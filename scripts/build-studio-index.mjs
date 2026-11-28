@@ -31,6 +31,9 @@ export function buildStudioIndex(manifests) {
         alt: a.alt ?? '',
         ...(a.asset_path ? { src: a.asset_path } : {}),
         ...(a.host_url ? { url: a.host_url } : {}),
+        // Content Pack v2 (Feature 038): chapters for the lesson video, the lesson a Short belongs to.
+        ...(a.chapters ? { chapters: a.chapters } : {}),
+        ...(a.related_video ? { related: a.related_video } : {}),
       });
     }
   }

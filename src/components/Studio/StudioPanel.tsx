@@ -21,7 +21,7 @@ import styles from './studio.module.css';
 import Flashcards, { type Card } from './Flashcards';
 
 type Locale = 'en' | 'ur';
-export type StudioItem = { kind: string; part?: number; title: string; audience: 'all' | 'teacher'; alt: string; src?: string; url?: string };
+export type StudioItem = { kind: string; part?: number; title: string; audience: 'all' | 'teacher'; alt: string; src?: string; url?: string; chapters?: { t: string; title: string }[]; related?: string };
 // `teasers` (Feature 030) sits beside the topic keys; topic keys always contain a slash.
 type StudioIndex = Record<string, Record<Locale, StudioItem[]>>;
 
@@ -43,6 +43,16 @@ const T = {
   animation: { en: 'Animations', ur: 'متحرک خاکے' },
   flashcards: { en: 'Flashcards', ur: 'فلیش کارڈ' },
   deck: { en: 'Presentation', ur: 'پریزنٹیشن' },
+  longform: { en: 'Lesson video', ur: 'سبق کی ویڈیو' },
+  short: { en: 'Shorts', ur: 'شارٹس' },
+  infographic: { en: 'Infographic', ur: 'انفوگرافک' },
+  deck_pdf: { en: 'Slides (PDF)', ur: 'سلائیڈز (PDF)' },
+  chapters: { en: 'Chapters', ur: 'ابواب' },
+  downloadPdf: { en: 'Open or download the PDF', ur: 'PDF کھولیں یا ڈاؤن لوڈ کریں' },
+  packDisclosure: {
+    en: 'Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.',
+    ur: 'یہ مواد AI کی مدد سے تیار کیا گیا؛ اسے textbook.com.pk کی اساتذہ کی تربیت کی فیکلٹی نے لکھا اور جانچا۔',
+  },
   deckOpen: { en: 'Open full screen', ur: 'پوری اسکرین میں کھولیں' },
   deckDownload: { en: 'Download PowerPoint', ur: 'پاورپوائنٹ ڈاؤن لوڈ کریں' },
   deckNote: { en: 'The unit in slides, made from its own text. Use the arrow keys to move.', ur: 'یونٹ سلائیڈز میں، اسی کے متن سے بنایا گیا۔ آگے پیچھے جانے کے لیے تیر والی کلیدیں استعمال کریں۔' },
@@ -170,6 +180,36 @@ export default function StudioPanel({ courseCode, unitNo, topicNo, locale }: { c
     };
     add('poster', (it, loc) => <Json item={it[0]} locale={locale} render={(d) => <StudioPoster data={d as never} locale={loc} />} />);
     add('mindmap', (it, loc) => <Json item={it[0]} locale={locale} render={(d) => <StudioMindMap tree={d as never} locale={loc} storageKey={`studio-recall:${courseCode}:${unitNo}:${topicNo}:${loc}`} />} />);
+    // Content Pack v2 (Feature 038): the lesson video first, its Shorts, the infographic and the slides PDF.
+    add('longform', (it, loc) => (
+      <div className={styles.parts}>
+        {it.filter((i) => i.url).map((i) => (
+          <div key={i.url} className={styles.part}>
+            <h4>{i.title}</h4>
+            <p className={styles.note}>{i.alt}</p>
+            <MediaFrame url={i.url!} title={i.title} locale={locale} />
+            {i.chapters && i.chapters.length > 0 && (
+              <details><summary>{T.chapters[loc]}</summary>
+                <ol>{i.chapters.map((c) => <li key={c.t}><code>{c.t}</code> {c.title}</li>)}</ol>
+              </details>
+            )}
+          </div>
+        ))}
+      </div>
+    ));
+    add('short', (it) => <Listen items={it} locale={locale} />);
+    add('infographic', (it) => (
+      <figure className={styles.part}>
+        <img src={it[0].src} alt={it[0].alt} loading="lazy" style={{ maxWidth: '100%', height: 'auto' }} />
+        <figcaption className={styles.note}>{it[0].title}</figcaption>
+      </figure>
+    ));
+    add('deck_pdf', (it, loc) => (
+      <div className={styles.parts}>
+        <p className={styles.note}>{it[0].alt}</p>
+        <a href={it[0].src} target="_blank" rel="noopener noreferrer">{T.downloadPdf[loc]}</a>
+      </div>
+    ));
     add('audio', (it) => <Listen items={it} locale={locale} />);
     add('video', (it) => <Listen items={it} locale={locale} />);
     // Feature 032 phase B: the unit's web slide deck and its PowerPoint.
@@ -227,7 +267,8 @@ export default function StudioPanel({ courseCode, unitNo, topicNo, locale }: { c
         <p className={styles.eyebrow}>{T.eyebrow[locale]}</p>
         <h2 id="studio-panel-title" className={styles.title}>{T.title[locale]}</h2>
         {/* The Gemini Notebook disclaimer covers Notebook items; animations carry their own note. */}
-        {tabs.some((t) => !['animation', 'flashcards', 'deck'].includes(t.id)) && <p className={styles.note}>{T.disclaimer[locale]}</p>}
+        {tabs.some((t) => !['animation', 'flashcards', 'deck', 'longform', 'short', 'infographic', 'deck_pdf'].includes(t.id)) && <p className={styles.note}>{T.disclaimer[locale]}</p>}
+        {tabs.some((t) => ['longform', 'short', 'infographic', 'deck_pdf'].includes(t.id)) && <p className={styles.note}>{T.packDisclosure[locale]}</p>}
       </div>
       <Tabs items={tabs} label={T.tabs[locale]} />
     </section>

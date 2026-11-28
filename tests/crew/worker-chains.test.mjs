@@ -42,6 +42,10 @@ test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
     'studio_media': ['claude', 'claude_crew'],
     'studio_publish': ['claude', 'claude_crew'],
     'audio_overview': ['claude', 'claude_crew'],
+    // Feature 038 content packs: MCP- and CDP-bound, like the Study Studio.
+    'pack_prep': ['claude', 'claude_crew'],
+    'pack_make': ['claude', 'claude_crew'],
+    'pack_finish': ['claude', 'claude_crew'],
     'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'],
     'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2'],
     'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew'],

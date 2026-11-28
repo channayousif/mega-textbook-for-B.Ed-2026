@@ -121,6 +121,10 @@ export const STAGES = {
   social_roundup: { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex'], skill: 'social-updates' },
   studio_media:   { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
   studio_publish: { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
+  // Content packs (Feature 038): MCP-bound (NotebookLM, youtube-uploader) and CDP-bound (Gemini, ElevenLabs on davinci).
+  pack_prep: { chain: ['claude', 'claude_crew'], skill: 'studio-pack' },
+  pack_make: { chain: ['claude', 'claude_crew'], skill: 'studio-pack' },
+  pack_finish: { chain: ['claude', 'claude_crew'], skill: 'studio-pack' },
   // The old name of studio_media, kept so board rows queued before the rename still launch.
   audio_overview: { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
   // Self-maintenance (scripts/crew/maintenance.mjs, intel.mjs). The distill job leads with agy and
@@ -151,7 +155,7 @@ export const OUTSIDE_SERVICE_STAGES = ['illustrate', 'teaser_clips', 'audio_over
 
 export const STAGE_ORDER = ['salvage', 'fix', 'maint_review', 'pr_review', 'maint_survey', 'maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill', 'intel_distill',
   'repair_en', 'review_en', 'review_ur', 'translate', 'figures', 'plan_illustrations', 'illustrate', 'author',
-  'media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'studio_media', 'audio_overview', 'teaser_script', 'social_roundup',
+  'media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script', 'social_roundup',
   'refresh_figures', 'flashcards', 'slides'];
 
 /** Text in a worker's log that means "out of quota", not "bad work". */
