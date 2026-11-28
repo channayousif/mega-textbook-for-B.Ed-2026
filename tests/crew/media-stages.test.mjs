@@ -171,3 +171,10 @@ test('content packs: one job per pack phase up to the owner gate, scoped to the 
   assert.match(t, /PRIVATE/);
   assert.match(mediaScope({ course: 'EFMP-301', unit: 4, topic: 1, stage: 'pack_make' }), /specs\/studio\/packs\/efmp-301\/unit-04\/topic-01\//);
 });
+
+test('pack_prep writes text in the text slots; pack_make and pack_finish hold a notebook lane', async () => {
+  const { stageLanes } = await import('../../scripts/crew/resources.mjs');
+  assert.equal(stageLanes('pack_prep'), null);
+  assert.deepEqual(stageLanes('pack_make'), ['notebook', 'notebook2']);
+  assert.deepEqual(stageLanes('pack_finish'), ['notebook', 'notebook2']);
+});
