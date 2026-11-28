@@ -5295,3 +5295,25 @@ content-improvement loop with no further cycle.
 - **Limits:** Certifies no content and authorises no publication. The Supabase migration, the cast
   sheets, each pack script and each publication still need the owner's approval. PLAN-v2 approved
   and ADR-0040 adopted by the owner on 2026-11-28 ("approve plan, stage 1, run adr").
+
+## D-2026-0105 - The Gemini app is a media producer on both Pro accounts, first for images
+
+- **Status:** confirmed
+- **Gate:** none (Feature 038; amends the producer order of ADR-0036 and ADR-0037 point 3, as D-2026-0102 did for Meta)
+- **Scope:** images and lesson-video assembly through gemini.google.com in the davinci workspace Chromes
+- **Decided by:** curriculum owner, 2026-11-28 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. `gemini` (profile 1, CDP 18802) and `gemini2` (profile 2, CDP 18803 through the media tunnel) are
+     image producers through `scripts/generate-illustration.mjs` (ADR-0029 point 4 unchanged), first in
+     the automatic order, paced on `gemini.image` / `gemini2.image`.
+  2. Gemini Task runs (Neon) assemble lesson segments and Shorts from our own skill
+     (`specs/studio/gemini/skills/pack-lesson/SKILL.md`) and our narration, through
+     `scripts/media/pack/gemini-task.mjs`, paced on `gemini.task` / `gemini2.task`. Outputs are drafts
+     that pass QG1, QG2 and the owner's spot-check like any other media.
+  3. Gemini makes no spoken audio; narration stays with NotebookLM or Flow voices.
+  4. Third-party skill files are never run; pack skills forbid outside research (spec FR-011).
+- **Basis:** the spike of 2026-11-28 (`specs/studio/gemini/spike-2026-11-28.md`) and the owner's reply
+  "yes, its better than others with more control".
+- **Limits:** No paid plan changes. Visible watermarks only through official settings; SynthID and C2PA
+  untouched (ADR-0040 point 5). Daily limits are not published, so the pacing caps are provisional
+  until measured.

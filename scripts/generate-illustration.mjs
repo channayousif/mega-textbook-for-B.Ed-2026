@@ -22,10 +22,11 @@
  *      static/img/figures/<course>/unit-NN/<figId>.webp;
  *   3. sets the row's Src and moves it to `generated`.
  *
- * Cast mode (Feature 038, ADR-0040 point 6): `--cast <slug> [--view "<view>"]` makes one test or sheet
+ * Cast mode (Feature 038, ADR-0040 point 6): `--cast <slug> [--view "<view>"] [--ref <png>]...` makes one test or sheet
  * image of a Content Pack character from specs/studio/characters/<slug>/prompt-block.txt and the cast
  * style token, with no figure manifest and no Pakistan scene house style. The PNG goes to
- * ~/studio-media/cast/ (outside git) for the owner to review before a sheet is locked.
+ * ~/studio-media/cast/ (outside git) for the owner to review before a sheet is locked. `--ref` attaches an
+ * approved image as a reference (used by the Gemini producers, D-2026-0105; others ignore it).
  *
  * It never places a figure or marks it `placed`: that happens only after a human or Claude has
  * inspected the image for pedagogy, cultural accuracy and absence of text (ADR-0029 point 3).
@@ -70,7 +71,7 @@ function die(msg) {
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const opt = (name) => (args.indexOf(name) >= 0 ? args[args.indexOf(name) + 1] : null);
-const [course, unitArg] = args.filter((a, i) => !a.startsWith('--') && !['--id', '--producer', '--cast', '--view'].includes(args[i - 1]));
+const [course, unitArg] = args.filter((a, i) => !a.startsWith('--') && !['--id', '--producer', '--cast', '--view', '--ref'].includes(args[i - 1]));
 const castSlug = opt('--cast');
 if (castSlug && !/^[a-z][a-z0-9-]{1,30}$/.test(castSlug)) die(`bad --cast slug ${castSlug}`);
 if (!castSlug && (!course || !unitArg)) die('usage: <course> <unit> [--id fig-UN-M] [--producer auto|agy|agy2|gflow|gflow2|codex|meta] [--dry-run]');
@@ -101,7 +102,9 @@ function castRow(slug) {
   const view = opt('--view') || 'front view, full body, standing, neutral friendly expression, character reference sheet pose';
   const castBrief = [readFileSync(blockFile, 'utf8').trim(), `Show: ${view}, alone on a plain paper-white background, no props unless named.`, style,
     'Absolutely no text, letters, numbers, labels, logos or watermarks anywhere in the image. One character only. Portrait.'].join(' ');
-  return { id: `cast-${slug}-${view.split(',')[0].replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`, kind: 'illustration', status: 'prompt-only', prompt: 'portrait', castBrief };
+  const refs = args.flatMap((a, i) => (a === '--ref' ? [resolve(args[i + 1])] : []));
+  for (const f of refs) if (!existsSync(f)) die(`no reference image ${f}`);
+  return { id: `cast-${slug}-${view.split(',')[0].replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`, kind: 'illustration', status: 'prompt-only', prompt: 'portrait', castBrief, refs };
 }
 
 const rows = castSlug ? [castRow(castSlug)] : parseManifest(readFileSync(manifestFile, 'utf8')) || [];
@@ -218,7 +221,7 @@ async function produce(row, png) {
     clearStaged(png);
     const started = Date.now();
     try {
-      const { model } = await PRODUCER_FNS[producer]({ brief, png, stagingDir, aspect: aspectOf(row.prompt) });
+      const { model } = await PRODUCER_FNS[producer]({ brief, png, stagingDir, aspect: aspectOf(row.prompt), refs: row.refs ?? [] });
       clearImageQuota(producer); // it produced an image: its quota is back
       return { producer, model, seconds: Math.round((Date.now() - started) / 1000) };
     } catch (e) {
