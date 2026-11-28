@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Voice lines and sound effects from ElevenLabs (Feature 038, D-2026-0106; FREE plan only).
 //
-//   node scripts/media/pack/elevenlabs.mjs tts --text "<line>" --out line.mp3
+//   node scripts/media/pack/elevenlabs.mjs tts --text "<line>" [--cast noor|sami|lena|zara | --voice <Name>] --out line.mp3
 //   node scripts/media/pack/elevenlabs.mjs sfx --prompt "<sound>" [--seconds 1.5] [--pick 1-4] --out whoosh.wav
 //
 // For Short hooks, cast skit lines, occasional Urdu Short voices and sound effects. Long-form narration
@@ -9,7 +9,8 @@
 // `elevenlabs.credits` (monthly pool 9,000, hard stop). Free plan: credit "elevenlabs.io" in the
 // description of any upload that uses it, and only while the channel is not monetised.
 // Do not import this file from any content gate.
-import { resolve } from 'node:path';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve, join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { elevenTts, elevenSfx, estimateCredits, ATTRIBUTION } from '../producers/elevenlabs.mjs';
 import { pace, paceRecord, PaceHold } from '../pacing.mjs';
@@ -23,11 +24,19 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const text = opt('--text'); const prompt = opt('--prompt'); const seconds = opt('--seconds') ? Number(opt('--seconds')) : null;
   if ((cmd === 'tts' && !text) || (cmd === 'sfx' && !prompt)) usage();
   if (text && [...text].length > 500) { console.error('keep a line under 500 characters (free credits; long narration belongs to NotebookLM)'); process.exit(2); }
+  // A cast member's voice comes from specs/studio/characters/<slug>/voice.yaml (`elevenlabs_voice:`).
+  let voice = opt('--voice') ?? null;
+  if (opt('--cast')) {
+    const f = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', 'specs', 'studio', 'characters', opt('--cast'), 'voice.yaml');
+    if (!existsSync(f)) { console.error(`no character ${opt('--cast')}`); process.exit(2); }
+    voice = readFileSync(f, 'utf8').match(/^elevenlabs_voice:\s*(\S+)/m)?.[1] ?? null;
+    if (!voice) { console.error(`no elevenlabs_voice in ${f}`); process.exit(2); }
+  }
   const units = cmd === 'tts' ? estimateCredits({ text }) : estimateCredits({ seconds });
   try { await pace('elevenlabs.credits', units); } catch (e) { if (e instanceof PaceHold) { console.error(`held: ${e.message}`); process.exit(3); } throw e; }
   paceRecord('elevenlabs.credits', units);
   try {
-    const r = cmd === 'tts' ? await elevenTts({ text, out: resolve(out) }) : await elevenSfx({ prompt, out: resolve(out), seconds, pick: Number(opt('--pick') ?? 1) });
+    const r = cmd === 'tts' ? await elevenTts({ text, out: resolve(out), voice }) : await elevenSfx({ prompt, out: resolve(out), seconds, pick: Number(opt('--pick') ?? 1) });
     console.log(`✓ ${resolve(out)} (${r.model}, ~${r.credits} credits). Credit line for descriptions: "${ATTRIBUTION}"`);
   } catch (e) { console.error(`✗ elevenlabs ${cmd}: ${e.message}`); process.exit(1); }
 }

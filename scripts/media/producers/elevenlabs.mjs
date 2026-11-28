@@ -83,13 +83,44 @@ async function audioAfter(s, since, { mime = /audio|mpeg|opus|wav/i, waitMs = 90
   throw new Error('ElevenLabs audio never finished loading');
 }
 
-/** One voice line to an MP3 file, with the account's currently selected voice. */
-export async function elevenTts({ text, out, cdpUrl = EL_CDP_URL }) {
+/**
+ * Pick a voice from "My voices" by its name (the part before " - "), and check it took. Path found by hand
+ * on 2026-11-28: the settings-panel voice control opens the voice browser; its "My voices" tab lists the
+ * account's voices; clicking a row only previews it, and the row's "Use" button selects it.
+ */
+async function selectVoice(s, voice) {
+  const tag = `${voice} - `;
+  const SHOWN = `[...document.querySelectorAll('button')].some((b) => /^Select voice - /.test(b.getAttribute('aria-label') || '') && (b.getAttribute('aria-label') || '').includes(${JSON.stringify(tag)}))`;
+  if (await s.evaluate(SHOWN)) return;
+  await s.click(await s.evaluate(RECT(`[...document.querySelectorAll('button')].find((b) => /^Select voice - /.test(b.getAttribute('aria-label') || ''))`)));
+  let tab = null;
+  for (let w = 0; w < 8000 && !tab; w += 800) {
+    await sleep(800);
+    tab = await s.evaluate(RECT(`[...document.querySelectorAll('button, [role=tab]')].find((b) => b.offsetParent && /^my voices$/i.test(b.innerText.trim()))`));
+  }
+  if (!tab) throw new Error('ElevenLabs voice browser did not open');
+  await s.click(tab);
+  await sleep(1500);
+  const ROW = `(() => { const n = [...document.querySelectorAll('*')].find((e) => e.childElementCount === 0 && e.offsetParent && e.textContent.trim().startsWith(${JSON.stringify(tag)})); let r = n; for (let i = 0; i < 6 && r && r.getBoundingClientRect().width < 600; i++) r = r.parentElement; return r; })()`;
+  const row = await s.evaluate(RECT(ROW));
+  if (!row) throw new Error(`voice "${voice}" is not in My voices`);
+  await s.click(row); // shows the row's Use button (and plays a preview)
+  await sleep(1200);
+  const use = await s.evaluate(RECT(`[...(${ROW}).querySelectorAll('button')].find((b) => b.innerText.trim() === 'Use')`));
+  if (!use) throw new Error(`no Use button for "${voice}"`);
+  await s.click(use);
+  await sleep(1500);
+  if (!(await s.evaluate(SHOWN))) throw new Error(`voice "${voice}" did not get selected`);
+}
+
+/** One voice line to an MP3 file, with `voice` from My Voices (or the selected voice when omitted). */
+export async function elevenTts({ text, out, voice = null, cdpUrl = EL_CDP_URL }) {
   const release = chromeLock(cdpUrl);
   let s;
   try {
     s = await session(cdpUrl, EL_TTS);
     await open(s, EL_TTS);
+    if (voice) await selectVoice(s, voice);
     await s.click(await s.evaluate(RECT(`document.querySelector('.ProseMirror')`)));
     await s.evaluate(`(() => { const p = document.querySelector('.ProseMirror'); const r = document.createRange(); r.selectNodeContents(p); const g = getSelection(); g.removeAllRanges(); g.addRange(r); })()`);
     for (const type of ['keyDown', 'keyUp']) await s.send('Input.dispatchKeyEvent', { type, key: 'Delete', code: 'Delete' });
@@ -101,7 +132,7 @@ export async function elevenTts({ text, out, cdpUrl = EL_CDP_URL }) {
     await s.click(await s.evaluate(RECT(`[...document.querySelectorAll('button')].find((b) => /Generate speech/.test(b.innerText))`)));
     const { bytes } = await audioAfter(s, since, { mime: /mpeg|audio/i });
     writeFileSync(out, bytes);
-    return { model: 'ElevenLabs text to speech (free plan, selected voice)', credits: estimateCredits({ text }) };
+    return { model: `ElevenLabs text to speech (free plan, ${voice ?? 'selected voice'})`, credits: estimateCredits({ text }) };
   } finally {
     s?.close();
     release();
