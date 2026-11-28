@@ -54,6 +54,11 @@ is healthy, the review waits while every other kind of job keeps flowing.
    `unit-NN.banner.md` gets `plan_illustrations` (at most two in flight), then `illustrate`; until
    its images are placed it is neither reviewed nor listed as awaiting G3. A `pass` whose own unit
    files changed after the review is reviewed again before it reaches the desk.
+   **Reviews wait for the deploy** (2026-W48 M1): `review_en` and `review_ur` are held while the
+   production deploy (`~/deploy/deployed-sha`) differs from `HEAD` on the unit's English dir, Urdu
+   mirror or figure folder, the same `git diff` `renderStep` gives reviewers. Repair, translate and
+   figure work still run. A missing or unknown SHA fails open, so reviews are never held on an
+   unreadable deploy state.
    **One course at a time** (owner ruling 2026-10-28, `focusCourse` in `scripts/crew/planner.mjs`):
    a course is started once it has an authored unit or crew work in flight on the board. The focus
    is the started course with crew work left and the fewest jobs remaining (ties in catalog order);
