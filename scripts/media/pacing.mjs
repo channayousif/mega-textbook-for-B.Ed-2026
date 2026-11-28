@@ -64,6 +64,8 @@ export const DEFAULTS = {
     'gemini.image': { gapMs: 90e3, jitterMs: 45e3, perHourCount: 12, perDayCount: 40 },
     'gemini2.image': { gapMs: 90e3, jitterMs: 45e3, perHourCount: 12, perDayCount: 40 },
     'gemini.task': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
+    // ElevenLabs FREE plan (D-2026-0106): 10,000 credits a month; keep 1,000 spare. Units are credits.
+    'elevenlabs.credits': { gapMs: 30e3, jitterMs: 20e3, perHourCount: 20, perDayUnits: 1500, monthlyPool: 9000, afterPoolPerDay: 0 },
     'gemini2.task': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
     'agy.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
     'agy2.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },

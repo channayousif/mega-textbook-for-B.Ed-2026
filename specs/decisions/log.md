@@ -5317,3 +5317,22 @@ content-improvement loop with no further cycle.
 - **Limits:** No paid plan changes. Visible watermarks only through official settings; SynthID and C2PA
   untouched (ADR-0040 point 5). Daily limits are not published, so the pacing caps are provisional
   until measured.
+
+## D-2026-0106 - ElevenLabs free plan for sound effects and short voice lines
+
+- **Status:** confirmed
+- **Gate:** none (Feature 038)
+- **Scope:** sound effects, Short hooks, cast skit lines and occasional Urdu Short voices
+- **Decided by:** curriculum owner, 2026-11-28 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. The owner's ElevenLabs account (signed in in the davinci workspace Chrome, profile 1) is a producer
+     for sound effects and short voice lines through `scripts/media/pack/elevenlabs.mjs`, on the FREE plan
+     (10,000 credits a month), paced on `elevenlabs.credits` with a 9,000-credit monthly pool and a hard stop.
+  2. Long-form narration stays with NotebookLM.
+  3. Every upload that uses ElevenLabs audio carries the line "Some voices and sound effects:
+     elevenlabs.io" in its description.
+- **Basis:** owner messages 2026-11-28: "i have also logged in elevenlabs account on dava in chrome
+  profile. it will be useful for audio and sound effects", and the answer "Free: SFX and short voices".
+- **Limits:** The Free plan carries no commercial licence for speech and music: if the channel is
+  monetised, the plan must be upgraded first or ElevenLabs audio removed from monetised videos. No plan
+  changes or purchases by agents.

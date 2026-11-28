@@ -18,6 +18,8 @@ import { locate } from './highlights.mjs';
 import { SITE, SUBSCRIBE_URL, playlistFor } from '../brand.mjs';
 
 export const DISCLOSURE = 'Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.';
+/** Added to the description when a pack uses ElevenLabs audio (D-2026-0106, free plan). */
+export { ATTRIBUTION as ELEVENLABS_CREDIT } from '../producers/elevenlabs.mjs';
 const LONG_DASH = /[\u2014\u2015\u2E3A\u2E3B]/;
 const PLATFORMS = ['youtube', 'instagram', 'tiktok', 'facebook', 'linkedin'];
 
@@ -60,6 +62,7 @@ export function buildDescription(meta) {
   if (meta.chapters?.every((c) => c.t)) lines.push('Chapters', ...meta.chapters.map((c) => `${c.t} ${c.title}`), '');
   if (meta.sources?.length) lines.push('Sources', ...meta.sources.map((s) => `- ${s}`), '');
   lines.push(`Subscribe: ${SUBSCRIBE_URL}`, '', DISCLOSURE);
+  if (meta.uses_elevenlabs) lines.push('Some voices and sound effects: elevenlabs.io');
   return lines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
 }
 
