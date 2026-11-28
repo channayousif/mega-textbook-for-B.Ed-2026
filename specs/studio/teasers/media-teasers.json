@@ -3779,7 +3779,7 @@
    "id": "giss-401",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "qa3-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -3794,6 +3794,17 @@
     "clips": {
      "verdict": "pass",
      "by": "claude"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Claude QG1",
+     "date": "2026-11-29",
+     "notes": "29.0 s, 1080x1920, -15.5 LUFS, peak -2.9 dBTP; nine frames checked: captions visible and RTL, end card shows the exact address, thumbnail reads at feed size. The subscribe pill briefly covers the presenter eyes in the punched-in hook shot."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "at": "2026-11-28T19:09:31Z",
+     "notes": "list_videos: NPmuqqmQ30k private on the channel, title and description intact, custom thumbnail served; update_video reported thumbnail and teaser playlist success. The tool reports no processing status, and the private Short was not played."
     }
    },
    "clips": [
@@ -3984,9 +3995,29 @@
     {
      "state": "clips-qa",
      "at": "2026-11-28T12:38:34.033Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-28T19:07:16.383Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-28T19:07:16.552Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-28T19:07:36.469Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-28T19:09:31.363Z"
     }
    ],
-   "script_sha256": "686d0c21bf9eb90bd2054dc9f1191e4831253a884a5872d24378ed23bf3c41e2"
+   "script_sha256": "686d0c21bf9eb90bd2054dc9f1191e4831253a884a5872d24378ed23bf3c41e2",
+   "encoded_file": "~/studio-media/teasers/giss-401/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/giss-401/ur/teaser.thumb.jpg",
+   "youtube_id": "NPmuqqmQ30k",
+   "uploaded_at": "2026-11-28T19:07:36Z"
   },
   {
    "key": "guhq-301-ur",
