@@ -1,6 +1,6 @@
 ---
 id: crew-efpg-402-u08-review_en
-title: crew G3 English review EFPG-402 unit 8
+title: crew review_en EFPG-402 unit 8
 stage: misc
 date: 2026-11-29
 surface: agent
@@ -16,26 +16,24 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efpg-402/crew-efpg-402-u08-review_en.misc.prompt.md
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en.json
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/manifest.json
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/assessment-solutions.md
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/summary.md
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/validate-content.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-depth-gate.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-figures.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-no-em-dash.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-no-answer-keys.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-docs-sync.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-concept-graph.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-bloom-bands.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-content.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/build-content-status.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/measure-figure-text.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/measure-figure-text-ci-fonts.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/render-review.txt
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/asset-http-check.txt
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/render-inspect.json
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/render-inspect.log
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/build-content-status.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-bloom-bands.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-concept-graph.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-content.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-depth-gate.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-docs-sync.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-figures.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-no-answer-keys.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/check-no-em-dash.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/measure-figure-text-ci-fonts.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/measure-figure-text.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/render-review.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/logs/validate-content.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/manifest.json
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/desktop-index.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/desktop-topic-01.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/desktop-topic-02.png
@@ -50,10 +48,11 @@ files:
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/narrow360-topic-04.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/narrow360-topic-05.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/narrow360-unit-assessment.png
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/render-inspect.json
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/renders/render-inspect.log
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en/summary.md
  - specs/content/efpg-402/tasks.md
- - history/prompts/efpg-402/crew-efpg-402-u08-review_en.misc.prompt.md
 tests:
- - node scripts/review-evidence.mjs validate specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en.json
  - npm run check:content
 ---
 
@@ -85,33 +84,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Independent G3 English review of EFPG-402 Unit 8 completed as agent:qwen. Disposition revise: one blocking sources finding (topic-03 action-research definition misattributed to the SEP scientific-method entry) plus ten advisory/uncertain findings. Contract report validated, advisory tracker row appended, G3 left open and unticked.
+Produced and committed the validated advisory G3 revise report for EFPG-402 Unit 8 (one blocking sources misattribution finding, ten advisories, full production render and gate evidence, advisory tracker row and PHR), leaving G3 open and uncertified.
 
 ## Outcome
 
 - Impact: review_en for EFPG-402 Unit 8 by qwen (attempt 1).
-- Tests: node scripts/review-evidence.mjs validate PASS (structurally valid: revise); npm run check:content exit 0; all deterministic content checks exit 0; measure-figure-text and --ci-fonts exit 0 on 20 EN SVGs; render-inspect exit 1 (WebP-as-SVG tool limitation plus fig-U8-10 lazy-load artifact, assets confirmed HTTP 200).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 36 file(s), listed above.
-- Next prompts: a separate author repairs the blocking sources finding and advisories; the parent prepares a fresh manifest and a fresh reviewer rechecks (at most two cycles per stage).
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Advisory G3 evidence report at specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en.json (33 evidence files: manifest, 14 logs, 16 render artifacts, assessment-solutions.md, summary.md) and an advisory G3 tracker row. No content, registry, translation_status or gate status changed.
-- Decisions the team must respect: G3 stays advisory and unticked; no certification, no initials, no signature. The independent MCQ key B,C,B,B,C,B,B,C,B,B matches the supplied key exactly, so the bank is correct; the blocking issue is source attribution, not assessment correctness.
-- Pending / next owner: a separate repair_en author (not this reviewer) to fix finding 1 and the advisories; then a fresh independent G3 review on a new manifest.
+- Shipped / changed: Produced and committed the validated advisory G3 revise report for EFPG-402 Unit 8 (one blocking sources misattribution finding, ten advisories, full production render and gate evidence, advisory tracker row and PHR), leaving G3 open and uncertified.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Blocking: topic-03.mdx:42 action-research definition cites Hepburn & Andersen (SEP scientific-method), whose bound excerpt does not define action research; attribute correctly (bind a Carr & Kemmis / Kemmis & McTaggart excerpt or present as the unit's synthesis) and keep the SEP citation on the scientific-method analogy only.
-  - fig-U8-9.svg:41 names "5E" but lists only Engage, explore, explain; align EN/UR light/dark and the manifest prompt to all five Es.
-  - MCQ key is A0/B7/C3/D0; rebalance option positions. sources/unit-08.md:14 "No claim rests on it alone" overstates the Yadav scientific-temper attribution; Shulman PCK and the fig-U8-10 four-era periodization are unbound.
-  - render-review exit 1 is a tool limitation (Section D probes .svg URLs for the .webp illustrations fig-U8-12..16) plus a fig-U8-10 desktop lazy-load capture artifact; fig-U8-10.svg and all WebPs serve HTTP 200 and pages are clean at three viewports and A4 print. Do not treat these as content defects.
+  - Blocking repair is source attribution only: topic-03.mdx:42 needs a real action-research source bound (or the definition presented as the unit's synthesis), keeping the SEP citation on the scientific-method analogy; the assessment bank itself is correct. Mirror any repair in the Urdu draft.
+  - fig-U8-9.svg:41 lists 3 of the 5 Es (fix EN/UR, light/dark + manifest prompt); MCQ key A0/B7/C3/D0 needs position rebalancing (UR option order mirrors EN); sources/unit-08.md:14 "no claim rests on it alone" overstates the Yadav grounding.
+  - render-review exit 1 is the render-inspect WebP-as-SVG tool defect plus a fig-U8-10 lazy-load artifact (assets confirmed HTTP 200, pages clean), same as Unit 5; it blocks a pass disposition but is not a content defect, so do not "repair" the WebPs.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none in the unit's assessment (independent key matched); source-attribution defect in topic-03.
-- Graders run and results (PASS/FAIL): review-evidence validate PASS; check:content PASS; render-inspect exit 1 (tool limitation, not content).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
