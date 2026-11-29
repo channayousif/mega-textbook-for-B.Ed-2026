@@ -10,7 +10,7 @@ import {
   isMediaStage, MAX_AWAITING_SCRIPTS, MEDIA_STAGES, ownerLine,
 } from '../../scripts/crew/media.mjs';
 import { isCorpusStage } from '../../scripts/crew/planner.mjs';
-import { STAGES } from '../../scripts/crew/workers.mjs';
+import { STAGES, pickWorker } from '../../scripts/crew/workers.mjs';
 import { recordClip, advanceTeaser } from '../../scripts/notebook-studio/teaser.mjs';
 import { makeClips } from '../../scripts/media/teaser-clips.mjs';
 
@@ -26,8 +26,12 @@ test('media stages exist for the claude worker and never start or focus a course
     assert.ok(STAGES[s], s);
     assert.equal(isCorpusStage(s), false, s);
   }
-  // MCP-bound steps: claude, then claude_crew (same MCP servers) when claude is cooling (2026-11-25).
-  for (const s of ['teaser_clips', 'media_assemble', 'media_publish', 'studio_media', 'studio_publish']) assert.deepEqual(STAGES[s].chain, ['claude', 'claude_crew']);
+  // MCP-bound steps: claude, then claude_crew (same MCP servers) when claude is cooling (2026-11-25),
+  // then qwen, whose ~/.qwen/settings.json carries the same three servers (2026-11-30).
+  for (const s of ['teaser_clips', 'media_assemble', 'media_publish', 'studio_media', 'studio_publish']) assert.deepEqual(STAGES[s].chain, ['claude', 'claude_crew', 'qwen']);
+  const until = new Date(Date.now() + 36e5).toISOString();
+  const bothCooling = { claude: { state: 'cooling', until }, claude_crew: { state: 'cooling', until } };
+  assert.equal(pickWorker('media_publish', { health: bothCooling, running: [] }), 'qwen');
 });
 
 test('a dry run queues teaser_script for a course with no teaser and waits for the owner at scripted', () => {

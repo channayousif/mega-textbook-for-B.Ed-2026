@@ -180,8 +180,8 @@ private items and replies `crew approve-studio <course> <unit> [except <key>...]
 The owner may also decide every owner gate on the Decisions page (`/app/admin/decisions`, Feature 035), which queues the same commands (`via: web`).
 
 Approvals live in `~/.crew/mega-book/media.json`. Clip, upload and NotebookLM stages run on the
-claude worker, or on claude_crew when claude is cooling (both have the gflow, youtube-uploader and
-gemini-notebook-studio MCP servers).
+claude worker, then claude_crew when claude is cooling, then qwen when both are (all three have the
+gflow, youtube-uploader and gemini-notebook-studio MCP servers; qwen joined 2026-11-30).
 
 **Producer lanes** (`scripts/crew/resources.mjs`; owner, 2026-11-25: "different media producers in
 parallel, each producer max one slot" in media hours). Every outside-service stage runs on a lane

@@ -179,6 +179,10 @@ Server: `anwerj/youtube-uploader-mcp` v0.3.1 (MIT).
   `claude mcp add youtube-uploader -s user -- ~/.local/bin/youtube-uploader-mcp -client_secret_file ~/.config/gcloud/notebook-client.json -working_dir ~/.config/youtube-uploader`
 - **Tokens** live in `~/.config/youtube-uploader/.youtube_uploader_channels_cache` (mode 0600,
   outside the repo).
+- **The same server for the `qwen` crew worker** is registered in `~/.qwen/settings.json` under
+  `mcpServers` with the identical binary and flags (that `-working_dir` is the sign-in, so nothing is
+  re-authenticated) plus `discoveryTimeoutMs: 60000`, which qwen's discovery needs on this host. Check
+  with `qwen mcp list`; the three media servers must read `Connected` from the job's working directory.
 
 Steps for the owner:
 1. Create the YouTube brand channel **textbook.com.pk**.
