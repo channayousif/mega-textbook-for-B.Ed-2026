@@ -38,6 +38,39 @@ export function claudeRouting(stage, env = process.env) {
   };
 }
 
+/**
+ * The `qwen` worker's model per stage (owner, 2026-11-30, ADR-0039 amendment): qwen4-max where
+ * judgement dominates or a gate is easy to fail (authoring, reviews, planning, surveying, Urdu
+ * translation, SVG geometry, salvage, code refactoring); qwen3.8-flash for the brief-following
+ * chores, which is most of what a last-ranked fallback worker is asked to do. The tiers mirror
+ * CLAUDE_ROUTING's Opus set and add the Urdu, SVG and code stages, so both workers agree on what
+ * counts as judgement work. This CLI has `--model` but no `--effort` flag, so the table holds model
+ * names only. Override one stage without a code change: CREW_QWEN_MODEL_<STAGE>=qwen4-max (stage
+ * name upper-cased). CREW_QWEN_MODEL overrides every stage; a per-stage value overrides it.
+ */
+export const QWEN_ROUTING = {
+  default: 'qwen3.8-flash',
+  author: 'qwen4-max',
+  salvage: 'qwen4-max',
+  review_en: 'qwen4-max',
+  review_ur: 'qwen4-max',
+  translate: 'qwen4-max',
+  figures: 'qwen4-max',
+  refresh_figures: 'qwen4-max',
+  plan_illustrations: 'qwen4-max',
+  teaser_script: 'qwen4-max',
+  intel_distill: 'qwen4-max',
+  maint_survey: 'qwen4-max',
+  maint_refactor: 'qwen4-max',
+  maint_adr: 'qwen4-max',
+  maint_review: 'qwen4-max',
+};
+
+export function qwenRouting(stage, env = process.env) {
+  const key = String(stage || '').toUpperCase();
+  return env[`CREW_QWEN_MODEL_${key}`] || env.CREW_QWEN_MODEL || QWEN_ROUTING[stage] || QWEN_ROUTING.default;
+}
+
 /** `family` is the model family; review stages never use the author's family. */
 export const WORKERS = {
   claude: {
@@ -86,14 +119,14 @@ export const WORKERS = {
   },
   // Qwen Code on the owner's Alibaba ModelStudio token plan (ADR-0030 amendment 2026-11-30). `--yolo`
   // is required, not a shortcut: a headless text run under auto or ask-permissions drops the shell,
-  // monitor, edit and write_file tools, so the worker could not commit. The model stays pinned so the
-  // family recorded on the job matches the model that wrote the diff: the token plan may route `auto`
-  // to deepseek or glm. It runs on the owner's ~/.qwen config; HOME isolation, the way agy2 does it,
-  // is a follow-up if crew runs crowd the interactive history.
+  // monitor, edit and write_file tools, so the worker could not commit. The model is pinned per stage
+  // by QWEN_ROUTING so the family recorded on the job matches the model that wrote the diff: the token
+  // plan may route `auto` to deepseek or glm. It runs on the owner's ~/.qwen config; HOME isolation,
+  // the way agy2 does it, is a follow-up if crew runs crowd the interactive history.
   qwen: {
     family: 'qwen',
     maxConcurrent: 1,
-    cmd: (prompt) => ['qwen', ['-p', prompt, '--yolo', '--model', process.env.CREW_QWEN_MODEL || 'qwen4-max']],
+    cmd: (prompt, stage) => ['qwen', ['-p', prompt, '--yolo', '--model', qwenRouting(stage)]],
   },
 };
 

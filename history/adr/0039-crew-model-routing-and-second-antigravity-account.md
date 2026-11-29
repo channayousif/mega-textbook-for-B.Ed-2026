@@ -113,15 +113,53 @@
   gh and ssh credentials, file permissions on worktrees and sudo plumbing for the crew. Rejected
   as heavier than the risk warrants.
 
+## Amendment 2026-11-30 (the qwen worker's model per stage)
+
+Owner instruction: "set qwen model for light tasks to qwen3.8-flash in the crew, for heavy/complex
+tasks qwen4-max is ok". This extends decision 1 to the eighth worker, which ADR-0030's amendment of
+the same day added; decision 1's "other workers keep their own model settings" now excepts `qwen`.
+
+- **`QWEN_ROUTING` and `qwenRouting(stage)`** in `scripts/crew/workers.mjs`, beside `CLAUDE_ROUTING`.
+  `qwen4-max` on 14 stages: `author`, `salvage`, `review_en`, `review_ur`, `translate`, `figures`,
+  `refresh_figures`, `plan_illustrations`, `teaser_script`, `intel_distill`, `maint_survey`,
+  `maint_refactor`, `maint_adr`, `maint_review`. `qwen3.8-flash` on the other 13 that carry qwen:
+  `repair_en`, `fix`, `flashcards`, `slides`, `teaser_clips`, `media_assemble`, `media_publish`,
+  `studio_media`, `studio_publish`, `audio_overview`, `social_roundup`, `maint_docs`, `maint_skill`.
+- **The tiers are Claude's Opus set plus the Urdu, SVG and code stages.** The owner chose that over
+  mirroring Claude exactly, because bilingual translation, SVG geometry loops and refactoring are
+  where a flash model is likeliest to fail a gate and spend a job attempt. Both workers therefore
+  agree on what counts as judgement work, and G3/G5 reviews stay on the stronger model.
+- **Model only, no effort.** This CLI exposes `--model` and has no `--effort` flag, so the table holds
+  model names rather than Claude's `{model, effort}` pairs. `qwen3.8-flash` defaults to reasoning
+  effort `xhigh` and `qwen4-max` to `high`; neither is adjustable per run today.
+- **Precedence:** `CREW_QWEN_MODEL_<STAGE>` beats `CREW_QWEN_MODEL`, which beats the table, which
+  falls back to flash. The global knob keeps working as documented, and one stage can still be moved
+  without a code change.
+- **A new stage cannot silently inherit flash.** `tests/crew/qwen-routing.test.mjs` pins that the two
+  named tiers partition exactly the stages whose chain carries qwen, so adding qwen to a chain fails
+  the suite until the stage is classified.
+- **Verified, not assumed.** `qwen3.8-flash` is a real entry on the owner's token plan
+  (`~/.qwen/settings.json`, image and video modalities, 1M context). A headless run in a crew worktree
+  with `--model qwen3.8-flash` exited 0, used its shell tool and recorded `"model":"qwen3.8-flash"` in
+  its session log. The crew suite passes 243 of 243.
+- **Residual risk.** `PROVIDER_RE` matches only `model is not supported`, `failed to authenticate` and
+  `UNAUTHENTICATED (code 401)`, so a provider wording for an unknown model would not cool the worker
+  and could spend attempts. The headless smoke above is the gate before landing, and the same check
+  applies to any future model name. `QUOTA_RE` still has no observed qwen limit wording.
+- **No re-ranking.** qwen stays last in every chain that carries it, so this changes which model runs
+  when qwen is the fallback, never who authors a stage's work. `illustrate` and `pr_review` still do
+  not carry qwen.
+
 ## References
 
 - Feature plan: `specs/034-backlog-tracking/plan.md`; session plan approved 2026-11-26.
-- Code: `scripts/crew/workers.mjs` (`CLAUDE_ROUTING`, `claudeRouting`, `agy2`, `agy2_claude`),
+- Code: `scripts/crew/workers.mjs` (`CLAUDE_ROUTING`, `claudeRouting`, `QWEN_ROUTING`, `qwenRouting`,
+  `agy2`, `agy2_claude`),
   `scripts/crew/crew.mjs` (`launch` passes the stage), `ops/crew/bin/agy2`, `ops/crew/README.md`.
 - Tooling: `scripts/ops/claude-usage.mjs`, `.claude/agents/{implementer,scout,content-checker}.md`,
   `.claude/skills/quota-wise/SKILL.md`, AGENTS.md "Model routing and context".
-- Tests: `tests/crew/claude-routing.test.mjs`, `tests/crew/worker-chains.test.mjs`,
-  `tests/unit/claude-usage.test.mjs`.
+- Tests: `tests/crew/claude-routing.test.mjs`, `tests/crew/qwen-routing.test.mjs`,
+  `tests/crew/worker-chains.test.mjs`, `tests/unit/claude-usage.test.mjs`.
 - PRs: #901 (routing, subagents, usage meter), #902 (agy2 workers), #903 (AGENTS.md).
 - PHRs: `history/prompts/034-backlog-tracking/20261287-claude-quota-routing.green.prompt.md`,
   `20261288-agy2-crew-workers.green.prompt.md`.
