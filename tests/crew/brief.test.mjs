@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { briefRules } from '../../scripts/crew/brief.mjs';
 
-const g2Refresh = "After changing any English unit file or its figures manifest, sources, coverage or concepts, the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.";
+const g2Refresh = "After changing any English unit file, or any file under `specs/content/<course>/` that names the unit (its figures manifest, sources, coverage, concepts and `translations/unit-NN/`; `reviews/` and `intake/` do not count), the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.";
 
 for (const self of [false, true]) {
   test(`brief rules preserve host protections and require local gates (self=${self})`, () => {
@@ -14,7 +14,7 @@ for (const self of [false, true]) {
       'keep all scratch files inside your worktree (for example `.crew/`)',
       'never use `/tmp`',
       'a review job may run `scripts/render-inspect.mjs` only with `--base https://textbook.com.pk`, never against a local server',
-      'Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` on every added or edited SVG until it exits 0.',
+      'Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` and again with `--ci-fonts` (the CI fallback face) on every added or edited SVG until both exit 0.',
       '`static/content-status.json` is git-ignored: run `npm run build:content-status` right before `npm run check:content` and never look it up through git',
     ]) assert.ok(rules.includes(sentence), sentence);
     assert.ok(!rules.includes('a dev server or Playwright'));
@@ -35,4 +35,15 @@ test('plan_illustrations tells the worker to leave the Urdu topic files alone; a
   assert.ok(STAGE_TASK.plan_illustrations(job).includes(sentence));
   assert.ok(!STAGE_TASK.author(job).includes(sentence));
   assert.ok(!STAGE_TASK.plan_illustrations(job).includes('\u2014'));
+});
+
+// 2026-W48 M2 (2026-11-28 C6, 2026-11-23 C2 and 2026-11-28 C1 digests).
+test('corpus briefs ask for the CI-font SVG check and a G2 refresh after unit-scoped course files', async () => {
+  const rules = briefRules({ stage: 'translate' }, false);
+  assert.ok(rules.includes('`--ci-fonts`'));
+  assert.ok(rules.includes('until both exit 0'));
+  assert.ok(rules.includes('`translations/unit-NN/`'));
+  const { STAGE_TASK } = await import('../../scripts/crew/crew.mjs');
+  const task = STAGE_TASK.refresh_figures({ course: 'EFPG-402', unit: 2 });
+  assert.ok(task.includes('`node scripts/measure-figure-text.mjs <every changed svg>` and again with `--ci-fonts` until both exit 0'));
 });
