@@ -14,7 +14,7 @@ links:
   spec: null
   ticket: null
   adr: history/adr/0030-crew-replaces-paperclip-control-plane.md
-  pr: 974
+  pr: 975
 files:
   - scripts/crew/workers.mjs
   - tests/crew/worker-chains.test.mjs
@@ -176,8 +176,10 @@ seven worker entries; ADR-0030 section 2 still described the 2026-10-17 four-wor
   drops the editing and shell tools; the model stays pinned so the recorded family is honest; qwen's
   media MCP servers are host-local in `~/.qwen/settings.json` and are copied from `~/.claude.json`, so a
   server URL or working_dir change has to be made in both configs.
-- Pending / next owner: PR #974 touches `scripts/` and `history/adr/`, both protected paths, so the crew
-  will not auto-merge it and the owner approves. After merge the control checkout must pull
+- Pending / next owner: PR #974 merged as 5a37e558f with the worker and the 21 text chains; commit 2 is
+  PR #975, which carries the six media chains, the tests and this amendment. Both touch `scripts/`,
+  `history/adr/` and `.claude/`, all protected paths, so the crew will not auto-merge them and the owner
+  approves. After merge the control checkout must pull
   (`/home/a2ahs/crew-system`), then `crew.mjs health qwen cooling <ISO>` plus one tick proves the gate
   end to end. Owner also owns the separate `agent_jobs` PR: `scripts/agent-job.mjs:21` is
   only the client half, because migration 0046 repeats the provider list as inline checks on
