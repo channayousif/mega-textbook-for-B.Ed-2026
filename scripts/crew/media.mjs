@@ -18,13 +18,16 @@
  */
 import { ledgerOf } from './resources.mjs';
 
-export const MEDIA_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish', 'audio_overview', 'studio_media', 'studio_publish'];
+export const MEDIA_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish', 'audio_overview', 'studio_media', 'studio_publish', 'pack_prep', 'pack_make', 'pack_finish'];
+/** Content Pack v2 phases (Feature 038, ADR-0040): one job runs every agent step of its phase up to an owner gate. */
+export const PACK_STAGES = ['pack_prep', 'pack_make', 'pack_finish'];
+export const PACK_PHASE = { intake: 'pack_prep', angle: 'pack_prep', script: 'pack_prep', notebooklm: 'pack_make', flow: 'pack_make', longform: 'pack_make', shorts: 'pack_make', static: 'pack_finish', metadata: 'pack_finish', qa: 'pack_finish', publish: 'pack_finish', learn: 'pack_finish' };
 export const STUDIO_STAGES = ['studio_media', 'studio_publish', 'audio_overview'];
 export const isMediaStage = (stage) => MEDIA_STAGES.includes(stage);
 /** Scripts waiting for the owner, at most: drafting more only piles up review work. */
 export const MAX_AWAITING_SCRIPTS = 6;
 /** Finish what was started first: publish, then assemble, then clips, then new scripts. */
-const PRIORITY = ['media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'studio_media', 'audio_overview', 'teaser_script'];
+const PRIORITY = ['media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script'];
 
 export const teaserKey = (code) => `${code.toLowerCase()}-ur`;
 const newer = (a, b) => Date.parse(a ?? 0) > Date.parse(b ?? 0);
@@ -301,6 +304,10 @@ export function mediaTask(j) {
       return studioTask(j);
     case 'studio_publish':
       return studioPublishTask(j);
+    case 'pack_prep':
+    case 'pack_make':
+    case 'pack_finish':
+      return packTask(j);
     default:
       throw new Error(`not a media stage: ${j.stage}`);
   }
@@ -340,8 +347,37 @@ function studioPublishTask(j) {
   return `The owner watched the private Study Studio items of ${c} Unit ${u} and approved them with \`crew approve-studio\` (via ${a.via} at ${a.at}). Approved keys: ${a.keys.join(', ')}${a.except?.length ? `; kept private: ${a.except.join(', ')} (change nothing about them)` : ''}. For each approved key still at \`qa3-pass\`: \`${L} advance ${c} ${u} <key> approved --json '{"gates":{"owner":{"verdict":"approve","by":"owner","date":"${a.at.slice(0, 10)}","note":"crew approve-studio via ${a.via}"}}}'\`. Then for each approved item (and any already \`approved\` from an earlier run) set exactly that video public with youtube-uploader \`update_video\` (privacy_status public), confirm with \`list_videos\`, and \`${L} advance ${c} ${u} <key> public --json '{"published_at":"<now ISO>"}'\`. Then run \`node scripts/notebook-studio/place-media.mjs ${c} ${u}\`, \`node scripts/check-studio-manifest.mjs\` and \`node scripts/build-studio-index.mjs\`, and commit the ledger, the unit's Studio manifest and your PHR. Change no other video.`;
 }
 
+/**
+ * Pack jobs from each pack's derived stages (scripts/media/pack/pack.mjs derive). A pack whose first open
+ * stage waits for the owner gets no job and is listed for the owner; QA, publish and learn are the owner's.
+ * At most one pack job per pack; the caller limits how many run.
+ */
+export function packNeeds(packs) {
+  const jobs = []; const owner = [];
+  for (const p of packs) {
+    const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
+    if (!open) continue;
+    if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
+      owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);
+      continue;
+    }
+    jobs.push({ course: p.course.toUpperCase(), unit: p.unit, topic: p.topic, stage: PACK_PHASE[open.stage], step: open.stage });
+  }
+  return { jobs, owner };
+}
+
+function packTask(j) {
+  const ref = `${j.course.toLowerCase()} ${j.unit} ${j.topic}`;
+  const phase = { pack_prep: 'intake, angle and the script draft', pack_make: 'the NotebookLM pack, the long-form lesson and the Shorts', pack_finish: 'static assets, metadata and the site embed' }[j.stage];
+  return `Work the content pack for ${j.course} Unit ${j.unit} Topic ${j.topic} (studio-pack skill), phase ${j.stage}: ${phase}. Start with \`node scripts/media/pack/pack.mjs status ${ref}\` and do each next step it names, in order, until a stage waits for the owner, the phase ends, or a producer holds. Follow the skill for each step: prompts in \`specs/studio/prompts/pack/\`, the Gemini skills in \`specs/studio/gemini/skills/\` through \`scripts/media/pack/gemini-task.mjs\` (always Neon), images through \`scripts/generate-illustration.mjs\`, voices and sound effects through \`scripts/media/pack/elevenlabs.mjs\` (free plan: short lines only, credit line in descriptions). Never approve the script, cut points, Shorts or publication yourself: those are the owner's (\`pack.mjs approve-script\`, \`debrand.mjs confirm\`, highlights approval, the private spot-check). Every claim must trace to the topic page. Upload only PRIVATE. ${PACE_UPLOAD} ${paceNlm()} A hold is normal: stop with one CREW-HANDOFF line naming the next allowed time. Finish with \`node scripts/media/pack/pack.mjs sync ${ref}\` and print one CREW-HANDOFF line with what now waits for the owner. Commit the pack's text files and your PHR. ${NEVER_PUBLIC}`;
+}
+
 /** Files a media job may touch. */
 export function mediaScope(j) {
+  if (PACK_STAGES.includes(j.stage)) {
+    const c = j.course.toLowerCase(), pad = String(j.unit).padStart(2, '0'), tp = String(j.topic).padStart(2, '0');
+    return `${j.course} Unit ${j.unit} Topic ${j.topic} content pack only: \`specs/studio/packs/${c}/unit-${pad}/topic-${tp}/\`, its static assets under \`static/studio/${c}/unit-${pad}/topic-${tp}/\`, its rows in \`specs/studio/${c}/unit-${pad}.json\`, plus your PHR. Video, audio and images in progress live under ~/studio-media/packs and never enter git.`;
+  }
   if (STUDIO_STAGES.includes(j.stage)) {
     const c = j.course.toLowerCase(), pad = String(j.unit).padStart(2, '0');
     return `${j.course} Unit ${j.unit} Study Studio only: \`specs/studio/${c}/media-unit-${pad}.json\`, the unit's manifest \`specs/studio/${c}/unit-${pad}.json\`, its mind map labels files \`specs/studio/${c}/unit-${pad}-topic-NN-mindmap-labels.json\` and the placed mind map and study guide files under \`static/studio/${c}/unit-${pad}/\`, plus your PHR. Audio and video files live under ~/studio-media and never enter git.`;

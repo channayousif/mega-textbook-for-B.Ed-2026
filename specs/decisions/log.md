@@ -5295,3 +5295,44 @@ content-improvement loop with no further cycle.
 - **Limits:** Certifies no content and authorises no publication. The Supabase migration, the cast
   sheets, each pack script and each publication still need the owner's approval. PLAN-v2 approved
   and ADR-0040 adopted by the owner on 2026-11-28 ("approve plan, stage 1, run adr").
+
+## D-2026-0105 - The Gemini app is a media producer on both Pro accounts, first for images
+
+- **Status:** confirmed
+- **Gate:** none (Feature 038; amends the producer order of ADR-0036 and ADR-0037 point 3, as D-2026-0102 did for Meta)
+- **Scope:** images and lesson-video assembly through gemini.google.com in the davinci workspace Chromes
+- **Decided by:** curriculum owner, 2026-11-28 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. `gemini` (profile 1, CDP 18802) and `gemini2` (profile 2, CDP 18803 through the media tunnel) are
+     image producers through `scripts/generate-illustration.mjs` (ADR-0029 point 4 unchanged), first in
+     the automatic order, paced on `gemini.image` / `gemini2.image`.
+  2. Gemini Task runs (Neon) assemble lesson segments and Shorts from our own skill
+     (`specs/studio/gemini/skills/pack-lesson/SKILL.md`) and our narration, through
+     `scripts/media/pack/gemini-task.mjs`, paced on `gemini.task` / `gemini2.task`. Outputs are drafts
+     that pass QG1, QG2 and the owner's spot-check like any other media.
+  3. Gemini makes no spoken audio; narration stays with NotebookLM or Flow voices.
+  4. Third-party skill files are never run; pack skills forbid outside research (spec FR-011).
+- **Basis:** the spike of 2026-11-28 (`specs/studio/gemini/spike-2026-11-28.md`) and the owner's reply
+  "yes, its better than others with more control".
+- **Limits:** No paid plan changes. Visible watermarks only through official settings; SynthID and C2PA
+  untouched (ADR-0040 point 5). Daily limits are not published, so the pacing caps are provisional
+  until measured.
+
+## D-2026-0106 - ElevenLabs free plan for sound effects and short voice lines
+
+- **Status:** confirmed
+- **Gate:** none (Feature 038)
+- **Scope:** sound effects, Short hooks, cast skit lines and occasional Urdu Short voices
+- **Decided by:** curriculum owner, 2026-11-28 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. The owner's ElevenLabs account (signed in in the davinci workspace Chrome, profile 1) is a producer
+     for sound effects and short voice lines through `scripts/media/pack/elevenlabs.mjs`, on the FREE plan
+     (10,000 credits a month), paced on `elevenlabs.credits` with a 9,000-credit monthly pool and a hard stop.
+  2. Long-form narration stays with NotebookLM.
+  3. Every upload that uses ElevenLabs audio carries the line "Some voices and sound effects:
+     elevenlabs.io" in its description.
+- **Basis:** owner messages 2026-11-28: "i have also logged in elevenlabs account on dava in chrome
+  profile. it will be useful for audio and sound effects", and the answer "Free: SFX and short voices".
+- **Limits:** The Free plan carries no commercial licence for speech and music: if the channel is
+  monetised, the plan must be upgraded first or ElevenLabs audio removed from monetised videos. No plan
+  changes or purchases by agents.
