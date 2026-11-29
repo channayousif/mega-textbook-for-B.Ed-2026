@@ -27,7 +27,7 @@ import { activeImageQuota, recordImageQuota, availableProducers, producerStatus 
 import { STATE_DIR, WT_DIR, LOG_DIR, load, save, ACTIVE, TERMINAL, jobId, now } from './state.mjs';
 import { send, reply, readInbox } from './notify.mjs';
 import { reviewFindingsSection, parseHandoff, priorHandoffsSection } from './handoff.mjs';
-import { freshChecks, workMade } from './checks.mjs';
+import { freshChecks, mergedMainWithoutWork, readBrief, workMade } from './checks.mjs';
 import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows } from './batch.mjs';
 import { stagesFor, awaitingG3, mirrorComplete, pickLatestReport, specUnitNumbers, authorQueue, focusCourse, IN_FLIGHT, isCorpusStage, limitIllustrate, limitPlanIllustrations, refreshCandidate, pickRefresh, pickFlashcards, slidesCandidate, pickSlides } from './planner.mjs';
 import { illustrationFacts, g3UnitChanges, gateJsonEntries, unstructuredSchematics } from './review-facts.mjs';
@@ -950,7 +950,7 @@ tests:
 
 ## Prompt
 
-${readFileSync(join(j.worktree, '.crew', 'brief.md'), 'utf8')}
+${readBrief(join(j.worktree, '.crew', 'brief.md'), j)}
 
 ## Response snapshot
 
@@ -1072,7 +1072,15 @@ function finishSuccess(board, j, logText) {
   const since = workMade({ ahead, made, startHead: j.startHead, parent: j.parent, base: j.base });
   if (!since) return { ok: false, why: 'the worker exited without committing any change' };
   const produced = sh('git', ['diff', '--name-only', since], wt, { allowFail: true }).out.split('\n');
-  if (!workFiles(produced).length) return { ok: false, why: 'the worker committed only a PHR (history/prompts/); a job must produce its stage\'s work, and the crew writes the PHR itself' };
+  const mainInHead = sh('git', ['merge-base', '--is-ancestor', 'origin/main', 'HEAD'], wt, { allowFail: true }).ok;
+  const mainInStart = j.startHead
+    ? sh('git', ['merge-base', '--is-ancestor', 'origin/main', j.startHead], wt, { allowFail: true }).ok
+    : mainInHead;
+  // A merge fix that only lands main (the branch already carried main's values) is a finished fix,
+  // not a PHR-only job; the content, registry and self-maintenance checks below still run. 2026-W48 M3.
+  if (!workFiles(produced).length && !mergedMainWithoutWork({ stage: j.stage, mainInHead, mainInStart })) {
+    return { ok: false, why: 'the worker committed only a PHR (history/prompts/); a job must produce its stage\'s work, and the crew writes the PHR itself' };
+  }
   if (selfJob(board, j)) {
     const changed = sh('git', ['diff', '--name-only', 'origin/main...HEAD'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
     const content = contentFiles(changed);
