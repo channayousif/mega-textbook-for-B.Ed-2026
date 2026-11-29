@@ -977,6 +977,132 @@
    "since": "2026-11-26T12:34:45.959Z",
    "card": "~/studio-media/social/2026-11-28-feature.jpg",
    "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-28-feature.jpg"
+  },
+  {
+   "id": "2026-11-30-content",
+   "kind": "content",
+   "date": "2026-11-30",
+   "state": "rejected",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:gicp-400-ur",
+      "teaser:efpg-401-ur"
+     ],
+     "card_en": "2 new 30-second course videos in Urdu",
+     "card_ur": "2 نئی 30 سیکنڈ کی کورس ویڈیوز اردو میں",
+     "en": "2 new 30-second videos on YouTube, in Urdu, introduce GICP-400 Ideology and Constitution of Pakistan and EFPG-401 Teaching of English.",
+     "ur": "یوٹیوب پر اردو میں 2 نئے 30 سیکنڈ کے تعارفی ویڈیو: GICP-400 نظریہ اور آئینِ پاکستان اور EFPG-401 انگریزی کی تدریس۔",
+     "link": "https://youtube.com/shorts/moAasL2nNZs",
+     "date": "2026-11-28T11:03:21Z"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GSOS-301:6",
+      "figures:GSOS-301:5"
+     ],
+     "card_en": "GSOS-301 Social Science (Sociology): 6 new diagrams",
+     "card_ur": "GSOS-301 سماجی علوم (عمرانیات): 6 نئے خاکے",
+     "en": "6 new pictures and diagrams in GSOS-301 Social Science (Sociology) make the ideas easier to see and understand.",
+     "ur": "GSOS-301 سماجی علوم (عمرانیات) میں 6 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-2/gsos-301/",
+     "date": "2026-11-28T15:44:06+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:gicp-400-ur",
+    "teaser:efpg-401-ur",
+    "figures:GSOS-301:6",
+    "figures:GSOS-301:5"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-29T22:32:30.382Z",
+   "since": "2026-11-28T10:02:14.177Z",
+   "rejected": {
+    "note": "regenerate: teaser highlight linked to YouTube, which check refuses; fixed highlight() to fall back to the site home (posted teasers used /)",
+    "at": "2026-11-29T22:36:09.062Z"
+   }
+  },
+  {
+   "id": "2026-11-30-content-2",
+   "kind": "content",
+   "date": "2026-11-30",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:gicp-400-ur",
+      "teaser:efpg-401-ur"
+     ],
+     "card_en": "2 new 30-second course videos in Urdu",
+     "card_ur": "2 نئی 30 سیکنڈ کی کورس ویڈیوز اردو میں",
+     "en": "2 new 30-second videos on YouTube, in Urdu, introduce GICP-400 Ideology and Constitution of Pakistan and EFPG-401 Teaching of English.",
+     "ur": "یوٹیوب پر اردو میں 2 نئے 30 سیکنڈ کے تعارفی ویڈیو: GICP-400 نظریہ اور آئینِ پاکستان اور EFPG-401 انگریزی کی تدریس۔",
+     "link": "/",
+     "date": "2026-11-28T11:03:21Z"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GSOS-301:6",
+      "figures:GSOS-301:5"
+     ],
+     "card_en": "GSOS-301 Social Science (Sociology): 6 new diagrams",
+     "card_ur": "GSOS-301 سماجی علوم (عمرانیات): 6 نئے خاکے",
+     "en": "6 new pictures and diagrams in GSOS-301 Social Science (Sociology) make the ideas easier to see and understand.",
+     "ur": "GSOS-301 سماجی علوم (عمرانیات) میں 6 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-2/gsos-301/",
+     "date": "2026-11-28T15:44:06+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:gicp-400-ur",
+    "teaser:efpg-401-ur",
+    "figures:GSOS-301:6",
+    "figures:GSOS-301:5"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-29T22:36:22.600Z",
+   "since": "2026-11-28T10:02:14.177Z",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-29T22:36:32.589Z"
+   },
+   "card": "~/studio-media/social/2026-11-30-content-2.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-30-content-2.jpg",
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122113234941545614",
+     "url": "https://www.facebook.com/1404300426106517_122113234941545614",
+     "at": "2026-11-29T22:38:00.159Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18033522416693128",
+     "url": "https://www.instagram.com/p/DgV63_Zj6xy/",
+     "at": "2026-11-29T22:38:00.159Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7532935925132107776",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7532935925132107776/",
+     "at": "2026-11-29T22:38:00.159Z"
+    }
+   }
   }
  ]
 }
