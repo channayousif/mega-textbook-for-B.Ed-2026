@@ -37,7 +37,8 @@ import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES } from './media.mjs';
+import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
@@ -322,9 +323,30 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   const before = added.length;
   if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
   if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, j.plan ? { plan: true } : {});
+  // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
+  const packs = packLedgers();
+  const pk = packNeeds(packs);
+  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, at: now() };
+  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
   added.push(...limitMedia(media, inFlight, { awaitingScripts }));
+}
+
+/** Every content pack on main (specs/studio/packs/<course>/unit-NN/topic-NN/topic.json) with its derived stages. */
+function packLedgers() {
+  const out = [];
+  const base = join(ROOT, 'specs/studio/packs');
+  if (!existsSync(base)) return out;
+  try {
+    for (const c of readdirSync(base)) for (const u of readdirSync(join(base, c))) for (const t of readdirSync(join(base, c, u))) {
+      const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
+      if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
+      const unit = Number(m[1]); const topic = Number(n[1]);
+      out.push({ course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+    }
+  } catch { /* a malformed pack folder never breaks planning */ }
+  return out;
 }
 
 /** Every Study Studio ledger on main: specs/studio/<course>/media-unit-NN.json. */
@@ -366,6 +388,7 @@ function mediaOwnerSection() {
 /** Launch-time guard for media jobs: FR-012/FR-013 checked against the current ledger and script. */
 function mediaHoldReason(j) {
   if (!isMediaStage(j.stage)) return null;
+  if (PACK_STAGES.includes(j.stage)) return load('control').packs === 'on' ? null : 'content packs are off (crew packs on)';
   if (STUDIO_STAGES.includes(j.stage)) {
     if (load('control').studio !== 'on') return 'media stages: Study Studio is off (crew studio on)';
     const media = load('media');
@@ -578,6 +601,9 @@ export const STAGE_TASK = {
   audio_overview: mediaTask,
   studio_media: mediaTask,
   studio_publish: mediaTask,
+  pack_prep: mediaTask,
+  pack_make: mediaTask,
+  pack_finish: mediaTask,
   social_roundup: socialTask,
   pr_review: (j) => `Act as the INDEPENDENT reviewer of PR #${j.pr} (branch \`${j.prBranch}\`, head ${String(j.headSha).slice(0, 7)}). Another model family wrote it and its CI is green. Read AGENTS.md, the PR description below and \`git diff origin/main...HEAD\`. Judge correctness (bugs, broken behaviour, missing or wrong tests), AGENTS.md rules (no em dash, PHR present, no secrets, smallest viable diff) and whether it does what its description says. Pass only what you would approve as a careful maintainer; small style preferences are not a reason to revise. Change nothing.\n\n${j.task}`,
   maint_review: (j) => `Act as the INDEPENDENT reviewer of maintenance PR #${j.pr} (weekly-maintenance skill, "Review"). Another model family wrote it. Read the task it answers and \`git diff origin/main...HEAD\`, check every acceptance item and the rules, and change nothing.\n\n${j.task}`,
@@ -1598,7 +1624,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1648,6 +1674,12 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     }
     if (['media', 'approve-script', 'publish', 'reject'].includes(v)) return mediaCommand(v, arg, control, via);
     if (['studio', 'approve-studio', 'reject-studio'].includes(v)) return studioCommand(v, arg, control, via);
+    if (v === 'packs') {
+      const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();
+      if (sub === 'on' || sub === 'off') { control.packs = sub; return `Content packs ${sub}${sub === 'on' ? ': the crew works each pack in specs/studio/packs up to the next owner gate (script, cut points, Shorts, publication), in media hours on the notebook lanes' : ''}`; }
+      const b = load('board');
+      return `Content packs ${control.packs === 'on' ? 'on' : 'off'}${b.packs ? `: ${b.packs.count} pack(s); waiting for you: ${b.packs.owner?.join('; ') || 'nothing'}` : ''}.`;
+    }
     if (['social', 'post', 'reject-post'].includes(v)) return socialCommand(v, arg, control, via);
     if (v === 'refresh') return refreshCommand(arg, control);
     if (v === 'flashcards') return flashcardsCommand(arg, control);
@@ -1772,7 +1804,7 @@ ${mediaPlanSection(board)}
 
 ## Media Studio (Feature 030)
 Decide on the web: https://textbook.com.pk/app/admin/decisions
-Crew media stages ${board.media?.on ? 'on' : 'off (\`crew media on\`)'}. Study Studio ${board.studio?.on ? 'on' : 'off (\`crew studio on\`)'}${board.studio ? `: ${board.studio.ledgers} unit ledger(s), ${board.studio.candidates} certified unit(s) eligible${board.studio.watch?.length ? `; waiting for your watch: ${board.studio.watch.join(', ')} (\`crew approve-studio <course> <unit>\`)` : ''}` : ''}.
+Crew media stages ${board.media?.on ? 'on' : 'off (\`crew media on\`)'}. Study Studio ${board.studio?.on ? 'on' : 'off (\`crew studio on\`)'}${board.studio ? `: ${board.studio.ledgers} unit ledger(s), ${board.studio.candidates} certified unit(s) eligible${board.studio.watch?.length ? `; waiting for your watch: ${board.studio.watch.join(', ')} (\`crew approve-studio <course> <unit>\`)` : ''}` : ''}. Content packs ${board.packs?.on ? 'on' : 'off (\`crew packs on\`)'}${board.packs?.count ? `: ${board.packs.count} pack(s)${board.packs.owner?.length ? `; waiting for you: ${board.packs.owner.join('; ')}` : ''}` : ''}.
 ${mediaOwnerSection()}
 
 ## Social updates (Feature 031)

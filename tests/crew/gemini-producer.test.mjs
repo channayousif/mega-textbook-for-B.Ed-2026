@@ -10,6 +10,7 @@ test('page state, image prompt and task completion', () => {
   assert.equal(pageState({ text: 'Ready to roll!', hasComposer: true }), 'ok');
   assert.equal(pageState({ text: 'Sign in to continue', hasComposer: false }), 'signed-out');
   assert.equal(pageState({ text: "You've reached your daily limit for images", hasComposer: true }), 'limited');
+  assert.equal(pageState({ text: "I can search for images, but can't create any for you at the moment. You might be signed out", hasComposer: true }), 'signed-out');
   assert.equal(imagePrompt('Noor,\n front view', '3:4 portrait'), 'Create one image, 3:4 portrait. Noor, front view');
   assert.equal(taskDone('You said x\nRendered lesson MP4\nComplete\nGemini said\nDone.\nComplete\nNeon'), true);
   assert.equal(taskDone('You said x\nGemini said\nWorking on it\nStop response'), false);

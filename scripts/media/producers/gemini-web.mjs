@@ -28,6 +28,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** What the page says: `signed-out`, `limited` (a usage message) or `ok`. Pure, for tests. */
 export function pageState({ text = '', hasComposer = false }) {
+  // A signed-out session still shows a composer, then answers "You might be signed out" (seen 2026-11-29 on profile 2).
+  if (/you might be signed out|sign in to connect to google apps|can't create any for you at the moment/i.test(text)) return 'signed-out';
   if (/(sign in|log in) to (continue|use gemini)|^sign in$/im.test(text) && !hasComposer) return 'signed-out';
   if (/(reached|hit) (your|the) (daily |image |task )?limit|limit (resets|for today)|try again (later|tomorrow)|you('ve| have) used (all|your)/i.test(text)) return 'limited';
   return hasComposer ? 'ok' : 'signed-out';
@@ -158,6 +160,7 @@ export async function geminiImage({ brief, png, aspect = '16:9 landscape', refs 
       await sleep(5000);
       const st = pageState(JSON.parse(await s.evaluate(STATE_JS)));
       if (st === 'limited') throw new QuotaError(name, 'Gemini image limit reached');
+      if (st === 'signed-out') throw new UnavailableError(name, 'Gemini is signed out in this Chrome profile (sign in on the davinci desktop)');
       found = await s.evaluate(`(() => { const i = [...document.querySelectorAll('main img')].find((x) => x.naturalWidth >= 400 && x.complete && !${JSON.stringify([...before])}.includes(x.src)); return i ? { w: i.naturalWidth, h: i.naturalHeight } : null; })()`);
     }
     if (!found) throw new Error(`Gemini made no image within ${Math.round(waitMs / 1000)} s`);
