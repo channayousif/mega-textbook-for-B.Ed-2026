@@ -123,19 +123,21 @@ export const STAGES = {
   // Feature 032 phase B: a unit's slide outline, web deck and PowerPoint (owner switch `crew slides on`).
   slides: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: null },
   // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow,
-  // youtube-uploader and gemini-notebook-studio MCP servers, which the claude and claude_crew workers
-  // have (~/.claude-crew/.claude.json carries the same servers); a script draft needs none. claude_crew
-  // stands in when claude is cooling, so one cooling worker no longer stalls media (2026-11-25).
+  // youtube-uploader and gemini-notebook-studio MCP servers, which the claude, claude_crew and qwen
+  // workers have (~/.claude-crew/.claude.json and ~/.qwen/settings.json carry the same servers, and the
+  // uploader's sign-in is one shared working_dir, which the youtube lane's one-job limit keeps safe); a
+  // script draft needs none. claude_crew stands in when claude is cooling, so one cooling worker no
+  // longer stalls media (2026-11-25), and qwen takes the job when both are (2026-11-30).
   teaser_script:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'studio-teaser' },
-  teaser_clips:   { chain: ['claude', 'claude_crew'], skill: 'studio-teaser' },
-  media_assemble: { chain: ['claude', 'claude_crew'], skill: 'studio-teaser' },
-  media_publish:  { chain: ['claude', 'claude_crew'], skill: 'studio-teaser' },
+  teaser_clips:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  media_assemble: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  media_publish:  { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   // The roundup runs scripts and gh only (no MCP), so any worker can carry it.
   social_roundup: { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'], skill: 'social-updates' },
-  studio_media:   { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
-  studio_publish: { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
+  studio_media:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
+  studio_publish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // The old name of studio_media, kept so board rows queued before the rename still launch.
-  audio_overview: { chain: ['claude', 'claude_crew'], skill: 'studio-media' },
+  audio_overview: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Self-maintenance (scripts/crew/maintenance.mjs, intel.mjs). The distill job leads with agy and
   // codex so the daily model call does not spend the Claude quota the weekly survey needs.
   intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'intel-distill' },

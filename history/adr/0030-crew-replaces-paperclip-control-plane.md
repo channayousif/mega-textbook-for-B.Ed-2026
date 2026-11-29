@@ -184,11 +184,13 @@ openclaw is needed as the communication channel, and LongCat is already covered 
   outranks a worker section 3 ranked. It takes a job only when every worker ahead of it is cooling or
   down. That state was live when this amendment was ordered: 0 running, 26 queued, every worker cooling,
   and agy not recoverable before 2026-12-03.
-- **Scope in two steps.** 21 of the 29 stages carry it now: every stage whose chain contains `claude`,
-  except the MCP-bound media work. The six media stages (`teaser_clips`, `media_assemble`,
-  `media_publish`, `studio_media`, `studio_publish`, and the legacy `audio_overview`) stay
-  `claude, claude_crew` until `gflow`, `youtube-uploader` and `gemini-notebook-studio` are configured for
-  qwen in `~/.qwen/settings.json`, which is host-local and never committed. `illustrate` stays
+- **Scope in two steps.** 21 of the 29 stages carried it when this was ordered: every stage whose chain
+  contains `claude`, except the MCP-bound media work. The second step landed the same day. `gflow`,
+  `youtube-uploader` and `gemini-notebook-studio` were copied from the claude config into
+  `~/.qwen/settings.json` (host-local, never committed) and verified with `qwen mcp list` and a headless
+  tool listing from a crew worktree, so the six media stages (`teaser_clips`, `media_assemble`,
+  `media_publish`, `studio_media`, `studio_publish`, and the legacy `audio_overview`) are now
+  `claude, claude_crew, qwen` and 27 of the 29 stages carry it. `illustrate` stays
   `agy, codex`: ADR-0036 makes an image producer of a worker only when it can produce images, and qwen's
   image models on the same plan are a separate call. `pr_review` stays `agy, agy2, codex`, which is the
   reviewer account's non-anthropic rule, not a qwen limitation.

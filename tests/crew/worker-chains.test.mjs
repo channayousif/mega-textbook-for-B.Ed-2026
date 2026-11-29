@@ -36,15 +36,16 @@ test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
     'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
     'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
     'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew (same MCP servers).
+    // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
+    // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
     'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    'teaser_clips': ['claude', 'claude_crew'],
-    'media_assemble': ['claude', 'claude_crew'],
-    'media_publish': ['claude', 'claude_crew'],
+    'teaser_clips': ['claude', 'claude_crew', 'qwen'],
+    'media_assemble': ['claude', 'claude_crew', 'qwen'],
+    'media_publish': ['claude', 'claude_crew', 'qwen'],
     'social_roundup': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'],
-    'studio_media': ['claude', 'claude_crew'],
-    'studio_publish': ['claude', 'claude_crew'],
-    'audio_overview': ['claude', 'claude_crew'],
+    'studio_media': ['claude', 'claude_crew', 'qwen'],
+    'studio_publish': ['claude', 'claude_crew', 'qwen'],
+    'audio_overview': ['claude', 'claude_crew', 'qwen'],
     'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'],
     'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'],

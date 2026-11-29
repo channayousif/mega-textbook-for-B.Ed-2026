@@ -16,7 +16,7 @@ on it.
 | claude_crew | `claude-crew -p` (Claude Code with `CLAUDE_CONFIG_DIR=~/.claude-crew`, `ANTHROPIC_BASE_URL=https://api.longcat.chat/anthropic`, model `LongCat-2.5`) | longcat | fix (mechanical gate repairs); two slots |
 | agy2 | `agy2 -p` (agy with `HOME=~/.agy2`, `ops/crew/bin/agy2`) | google | none: right after agy in every chain except illustrate (a second Antigravity account, Feature 034) |
 | agy2_claude | `agy2 -p --model claude-opus-4-6-thinking` | anthropic | none: right after agy_claude in every chain |
-| qwen | `qwen -p --yolo --model qwen4-max` | qwen | none: last in every chain that carries claude, except the MCP-bound media stages (ADR-0030 amendment 2026-11-30) |
+| qwen | `qwen -p --yolo --model qwen4-max` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30) |
 
 **Second Antigravity account (Feature 034).** `agy2` runs agy with `HOME=~/.agy2`, a profile with its
 own `.gemini` login that links `.gitconfig`, `.ssh`, `.nvm`, `.local` and `~/.config/{gh,git}` back to the
@@ -29,12 +29,16 @@ owner's Alibaba ModelStudio token plan: `qwen -p "<brief>" --yolo --model qwen4-
 `CREW_QWEN_MODEL` overriding the model. `--yolo` is required, not a shortcut: a headless text run under
 auto or ask-permissions drops the shell, monitor, edit and write_file tools, so the worker could not
 commit. `qwen` is its own family, so ADR-0019 lets it review any other worker's work and any other
-worker review its work. It ranks last in the 21 chains that need no MCP server, taking a job only when
-every worker ahead of it is cooling or down. The six MCP-bound media stages (`teaser_clips`,
-`media_assemble`, `media_publish`, `studio_media`, `studio_publish`, `audio_overview`) wait until
-`gflow`, `youtube-uploader` and `gemini-notebook-studio` are configured for it in `~/.qwen/settings.json`
-(host-local, never committed), and `illustrate` stays `agy, codex` because ADR-0036 admits an image
-producer only for a worker that produces images. No wrapper is needed: `tick.sh` already exports
+worker review its work. It ranks last in all 27 chains that carry it, taking a job only when every
+worker ahead of it is cooling or down. Six of those are the MCP-bound media stages (`teaser_clips`,
+`media_assemble`, `media_publish`, `studio_media`, `studio_publish`, `audio_overview`): they joined on
+2026-11-30 once `gflow`, `youtube-uploader` and `gemini-notebook-studio` were added to
+`~/.qwen/settings.json` (host-local, never committed) with the same URLs, commands and args the claude
+config carries, and `qwen mcp list` reports all three Connected from a crew worktree. The YouTube
+sign-in is not duplicated: qwen points at the same `-working_dir ~/.config/youtube-uploader` as claude,
+and the youtube lane runs one job at a time, so the two never write it concurrently. `illustrate`
+stays `agy, codex` because ADR-0036 admits an image producer only for a worker that produces images.
+No wrapper is needed: `tick.sh` already exports
 `$HOME/.nvm/versions/node/v22.22.1/bin` on PATH, where the `qwen` launcher lives (the same directory as
 `codex`). Two known gaps: `QUOTA_RE`
 has never seen a qwen limit message, so a first refusal may spend a job attempt before the worker
@@ -255,8 +259,9 @@ any state to `qa3-pass` and plans the next certified unit; `studio_publish` runs
 `crew approve-studio <course> <unit>` and is the other job allowed to set a video public. Jobs that
 write one ledger never overlap, at most six scripts wait for the owner, and `teaser_clips` is held
 without spending an attempt while gflow is offline or out of quota. Clip, upload and NotebookLM
-stages run on claude, or claude_crew when claude is cooling (both have the gflow, youtube-uploader
-and gemini-notebook-studio MCP servers). Approvals live in `~/.crew/mega-book/media.json`.
+stages run on claude, or claude_crew when claude is cooling, then qwen when both are (all three have
+the gflow, youtube-uploader and gemini-notebook-studio MCP servers). Approvals live in
+`~/.crew/mega-book/media.json`.
 
 **Producer lanes** (`scripts/crew/resources.mjs`; owner, 2026-11-25: "different media producers in
 parallel, each producer max one slot" in media hours). Every outside-service stage runs on a lane
