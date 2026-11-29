@@ -14,7 +14,7 @@ links:
   spec: null
   ticket: null
   adr: history/adr/0030-crew-replaces-paperclip-control-plane.md
-  pr: null
+  pr: 974
 files:
   - scripts/crew/workers.mjs
   - tests/crew/worker-chains.test.mjs
@@ -126,7 +126,7 @@ seven worker entries; ADR-0030 section 2 still described the 2026-10-17 four-wor
   owner ruling; `illustrate`, `pr_review` and the six media chains are unchanged; `--yolo` is mandatory
   for any Qwen Code crew worker because headless auto drops the editing and shell tools; the model
   stays pinned so the recorded family is honest.
-- Pending / next owner: this PR touches `scripts/` and `history/adr/`, both protected paths, so the crew
+- Pending / next owner: PR #974 touches `scripts/` and `history/adr/`, both protected paths, so the crew
   will not auto-merge it and the owner approves. Owner also owns the second commit (the three media MCP
   servers in `~/.qwen/settings.json`, then the six media chains plus `tests/crew/media-stages.test.mjs`
   and the `worker-chains` expected map) and the separate `agent_jobs` PR: `scripts/agent-job.mjs:21` is
