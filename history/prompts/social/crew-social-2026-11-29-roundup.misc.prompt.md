@@ -1,8 +1,8 @@
 ---
 id: crew-social-2026-11-29-roundup
-title: crew social_roundup 2026-11-29 (posted 2026-11-30 content)
+title: crew social_roundup SOCIAL unit 11290
 stage: misc
-date: 2026-11-30
+date: 2026-11-29
 surface: agent
 model: qwen
 feature: social
@@ -11,18 +11,17 @@ user: crew
 command: crew social_roundup
 labels: ["crew", "qwen", "social_roundup"]
 links:
-  spec: specs/031-social-updates/spec.md
+  spec: specs/content/social/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - scripts/social/updates.mjs
- - tests/unit/social-updates.test.mjs
- - specs/social/updates.json
  - history/prompts/social/crew-social-2026-11-29-roundup.misc.prompt.md
+ - scripts/social/updates.mjs
+ - specs/social/updates.json
+ - tests/unit/social-updates.test.mjs
 tests:
  - npm run check:content
- - npx vitest run tests/unit/social-updates.test.mjs
 ---
 
 ## Prompt
@@ -52,28 +51,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Collected the deployed work since the 2026-11-28 roundup: two Urdu course teasers (GICP-400, EFPG-401) and six new GSOS-301 diagrams. The generated content draft failed `check` because the teaser highlight's link was its YouTube permalink, which the tool refuses (links must stay on textbook.com.pk). Fixed `highlight()` in scripts/social/updates.mjs so an external permalink falls back to the site home `/` (the posted 2026-11-23 teaser highlight already used `/`), added a regression test, rejected the bad-link draft and re-collected with the original `--since` to rebuild it as 2026-11-30-content-2. Check passed, auto-approved (pilot is over), rendered and read the card (nothing clipped, Urdu right to left, address visible), and published to Facebook, Instagram and LinkedIn. No new feature draft today; the leftover 2026-11-28-feature draft stays rendered and awaiting the owner. Wrote the ledger snapshot and this PHR.
+Published the 2026-11-30 content roundup (2 Urdu teasers + 6 GSOS-301 diagrams) to Facebook, Instagram and LinkedIn, fixed the teaser-highlight link bug in scripts/social/updates.mjs with a regression test, and committed the ledger snapshot with PHR 2491.
 
 ## Outcome
 
-- ✅ Impact: social_roundup for 2026-11-29 by qwen (attempt 1); 2026-11-30 content post live on three platforms; a latent teaser-link bug fixed so future teaser highlights pass check.
-- 🧪 Tests: npm run check:content all 14 gates PASS; npx vitest run tests/unit/social-updates.test.mjs 16/16 PASS (via scripts/heavy.sh).
-- 📁 Files: scripts/social/updates.mjs (link fallback), tests/unit/social-updates.test.mjs (regression test), specs/social/updates.json (snapshot), this PHR.
-- 🔁 Next prompts: the crew planner derives the next stage from main after merge; the owner still owes a decision on 2026-11-28-feature.
-- 🧠 Reflection: the generator and its own check disagreed on teaser links; the fix mirrors the check rule and the posted precedent rather than relaxing the check.
+- Impact: social_roundup for SOCIAL Unit 11290 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: published the 2026-11-30 content roundup (2 Urdu teasers + 6 GSOS-301 diagrams) to Facebook, Instagram and LinkedIn as post 2026-11-30-content-2; fixed the teaser-highlight link bug in scripts/social/updates.mjs with a regression test; committed the ledger snapshot.
-- Decisions the team must respect: highlight links must stay on textbook.com.pk; an external permalink (a teaser's YouTube URL) falls back to `/`. Do not relax checkDraft's link rule. G3/G5 stay advisory; this PR certifies nothing.
-- Pending / next owner: owner still needs `crew post 2026-11-28-feature` (or `crew reject-post`); its card is rendered and in the public social-cards bucket. The rejected 2026-11-30-content entry is kept in the ledger as the honest trail of the regenerate; the live post is 2026-11-30-content-2.
+- Shipped / changed: Published the 2026-11-30 content roundup (2 Urdu teasers + 6 GSOS-301 diagrams) to Facebook, Instagram and LinkedIn, fixed the teaser-highlight link bug in scripts/social/updates.mjs with a regression test, and committed the ledger snapshot with PHR 2491.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Owner still owes `crew post 2026-11-28-feature` (or `crew reject-post`); its card is rendered and in the public social-cards bucket.
+  - scripts/social/updates.mjs changed (teaser highlights now link to `/`, not YouTube) with a regression test; the rejected `2026-11-30-content` ledger entry is the intentional regenerate trail, the live post is `2026-11-30-content-2`.
+  - Pilot is over (ledger config.pilot=false), so content roundups auto-approve and publish; feature posts still wait for the owner.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: collect() attaches a YouTube permalink to teaser items and highlight() used it as the link, which checkDraft rejects; any teaser highlight in the top five would fail check until fixed.
-- Graders run and results (PASS/FAIL): check:content PASS; social-updates unit tests PASS; updates.mjs check 2026-11-30-content-2 PASS.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
