@@ -160,8 +160,10 @@ the same day added; decision 1's "other workers keep their own model settings" n
   `.claude/skills/quota-wise/SKILL.md`, AGENTS.md "Model routing and context".
 - Tests: `tests/crew/claude-routing.test.mjs`, `tests/crew/qwen-routing.test.mjs`,
   `tests/crew/worker-chains.test.mjs`, `tests/unit/claude-usage.test.mjs`.
-- PRs: #901 (routing, subagents, usage meter), #902 (agy2 workers), #903 (AGENTS.md).
+- PRs: #901 (routing, subagents, usage meter), #902 (agy2 workers), #903 (AGENTS.md),
+  #978 (qwen model per stage).
 - PHRs: `history/prompts/034-backlog-tracking/20261287-claude-quota-routing.green.prompt.md`,
-  `20261288-agy2-crew-workers.green.prompt.md`.
+  `20261288-agy2-crew-workers.green.prompt.md`,
+  `2492-qwen-per-stage-model-routing.misc.prompt.md`.
 - Related ADRs: [0030](0030-crew-replaces-paperclip-control-plane.md),
   [0019](0019-independent-agents-for-g3-g5-review.md) (review independence).

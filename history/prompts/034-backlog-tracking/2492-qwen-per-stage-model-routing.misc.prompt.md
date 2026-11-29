@@ -14,7 +14,7 @@ links:
   spec: null
   ticket: null
   adr: history/adr/0039-crew-model-routing-and-second-antigravity-account.md
-  pr: null
+  pr: 978
 files:
   - scripts/crew/workers.mjs
   - tests/crew/qwen-routing.test.mjs
@@ -135,7 +135,7 @@ off `origin/main` fe3a060b1, which already carries #975's media chains and the b
   chain must be classified in `tests/crew/qwen-routing.test.mjs`; this CLI has no `--effort` flag, so
   do not add effort routing without a mechanism; `--yolo` stays mandatory; qwen stays last in every
   chain and is still absent from `illustrate` and `pr_review`.
-- Pending / next owner: this PR touches `scripts/` and `history/adr/`, both protected, so it needs the
+- Pending / next owner: PR #978 touches `scripts/` and `history/adr/`, both protected, so it needs the
   owner's approval and the same reviewer-account path #975 used. After merge the control checkout
   `/home/a2ahs/crew-system` picks it up on the next tick. Still open: the `agent_jobs` provider
   migration, `QUOTA_RE`'s missing qwen wording, qwen HOME isolation, and whether qwen should join
