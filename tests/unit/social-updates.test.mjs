@@ -54,6 +54,22 @@ describe('copy', () => {
     expect(t.en.length).toBeLessThanOrEqual(320);
     expect(t.card_en.length).toBeLessThanOrEqual(68);
   });
+
+  it('links a teaser highlight to the site, not its YouTube permalink, so check passes', () => {
+    const yt = 'https://youtube.com/shorts/moAasL2nNZs';
+    const one = highlight('teaser', [{ id: 'teaser:gicp-400-ur', course_code: 'GICP-400', permalink: yt }], titles);
+    expect(one.link).toBe('/');
+    const group = highlight('teaser', [
+      { id: 'teaser:gicp-400-ur', course_code: 'GICP-400', permalink: yt },
+      { id: 'teaser:efpg-401-ur', course_code: 'EFPG-401', permalink: 'https://youtube.com/shorts/BBBBBBBBBBB' },
+    ], titles);
+    expect(group.link).toBe('/');
+    const [d] = buildDrafts({ date: 'd', events: [
+      { id: 'teaser:gicp-400-ur', type: 'teaser', date: '2026-11-28T11:00:00Z', course_code: 'GICP-400', permalink: yt },
+      { id: 'teaser:efpg-401-ur', type: 'teaser', date: '2026-11-28T11:00:00Z', course_code: 'EFPG-401', permalink: 'https://youtube.com/shorts/BBBBBBBBBBB' },
+    ] });
+    expect(checkDraft(d)).toEqual([]);
+  });
 });
 
 describe('animated figures (Feature 032)', () => {
