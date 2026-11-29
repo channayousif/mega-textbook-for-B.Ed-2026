@@ -9,8 +9,11 @@ test('agy_claude stands in for claude when claude is cooling', () => {
 
 test('agy_claude is anthropic, so it never reviews claude-authored work', () => {
   assert.equal(WORKERS.agy_claude.family, 'anthropic');
-  const health = Object.fromEntries(['agy', 'agy2', 'codex', 'claude_crew'].map((w) => [w, { state: 'down' }]));
-  assert.equal(pickWorker('review_en', { health, running: [], excludeFamilies: ['anthropic'] }), null);
+  // qwen (2026-11-30) is a fifth family, so the review is no longer stranded here; it waits (null)
+  // only when qwen is down as well.
+  const down = (workers) => Object.fromEntries(workers.map((w) => [w, { state: 'down' }]));
+  assert.equal(pickWorker('review_en', { health: down(['agy', 'agy2', 'codex', 'claude_crew']), running: [], excludeFamilies: ['anthropic'] }), 'qwen');
+  assert.equal(pickWorker('review_en', { health: down(['agy', 'agy2', 'codex', 'claude_crew', 'qwen']), running: [], excludeFamilies: ['anthropic'] }), null);
 });
 
 test('every chain names only known workers', () => {
@@ -19,35 +22,35 @@ test('every chain names only known workers', () => {
 
 test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
   const expected = {
-    'salvage': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'],
-    'author': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'],
-    'repair_en': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'],
-    'figures': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew'],
-    'plan_illustrations': ['claude', 'agy_claude', 'agy2_claude'],
+    'salvage': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'author': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'repair_en': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'figures': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'plan_illustrations': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
     'illustrate': ['agy', 'codex'],
-    'review_en': ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude'],
-    'translate': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew'],
-    'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex'],
-    'fix': ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude'],
-    'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex'],
-    'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex'],
-    'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex'],
-    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude'],
+    'review_en': ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
+    'translate': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'],
+    'fix': ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
+    'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew (same MCP servers).
-    'teaser_script': ['claude', 'agy_claude', 'agy2_claude'],
+    'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
     'teaser_clips': ['claude', 'claude_crew'],
     'media_assemble': ['claude', 'claude_crew'],
     'media_publish': ['claude', 'claude_crew'],
-    'social_roundup': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex'],
+    'social_roundup': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'],
     'studio_media': ['claude', 'claude_crew'],
     'studio_publish': ['claude', 'claude_crew'],
     'audio_overview': ['claude', 'claude_crew'],
-    'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'],
-    'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2'],
-    'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew'],
-    'maint_adr': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2'],
-    'maint_skill': ['claude', 'agy_claude', 'agy2_claude', 'codex'],
-    'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew'],
+    'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'],
+    'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'],
+    'maint_adr': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen'],
+    'maint_skill': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
     // Independent review of non-crew PRs for the reviewer account: never the anthropic family.
     'pr_review': ['agy', 'agy2', 'codex'],
   };
@@ -68,4 +71,37 @@ test('Feature 034: agy2 follows agy and agy2_claude follows agy_claude, never in
 test('agy2 stands in for agy when agy is cooling', () => {
   const health = { agy: { state: 'cooling', until: new Date(Date.now() + 36e5).toISOString() } };
   assert.equal(pickWorker('review_en', { health, running: [] }), 'agy2');
+});
+
+// qwen was added on 2026-11-30 as capacity for the week every worker was cooling at once (0 running,
+// 26 queued). The owner ruled it a fallback only: no stage's authorship order may change.
+test('qwen is a fallback: it never ranks first in any chain', () => {
+  for (const [stage, { chain }] of Object.entries(STAGES)) {
+    assert.notEqual(chain[0], 'qwen', stage);
+    if (chain.includes('qwen')) assert.equal(chain.indexOf('qwen'), chain.length - 1, `${stage}: qwen must be last`);
+  }
+});
+
+test('qwen is its own family, so it may review any existing worker\'s work', () => {
+  assert.equal(WORKERS.qwen.family, 'qwen');
+  assert.equal(WORKERS.qwen.maxConcurrent, 1);
+  const health = {};
+  // every original family can still be excluded and leave a reviewer for a qwen-eligible stage
+  for (const fam of ['anthropic', 'openai', 'google', 'longcat']) {
+    assert.ok(pickWorker('review_en', { health, running: [], excludeFamilies: [fam] }), fam);
+  }
+  // and a qwen-authored unit stays reviewable by the seven original workers
+  assert.equal(pickWorker('review_en', { health, running: [], excludeFamilies: ['qwen'] }), 'agy');
+});
+
+test('qwen carries a job when every ranked worker is cooling', () => {
+  const until = new Date(Date.now() + 36e5).toISOString();
+  const all = ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew'];
+  const health = Object.fromEntries(all.map((w) => [w, { state: 'cooling', until }]));
+  assert.equal(pickWorker('author', { health, running: [] }), 'qwen');
+  assert.equal(pickWorker('review_en', { health, running: [] }), 'qwen');
+  // one slot, and an unrelated worker cooling must not push text work onto qwen
+  assert.equal(pickWorker('author', { health: {}, running: [{ worker: 'qwen' }] }), 'claude');
+  const qwenBusy = Object.fromEntries(all.map((w) => [w, { state: 'cooling', until }]));
+  assert.equal(pickWorker('author', { health: qwenBusy, running: [{ worker: 'qwen' }] }), null);
 });
