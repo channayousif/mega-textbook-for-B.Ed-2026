@@ -1,8 +1,9 @@
 # Crew: the multi-agent workforce that replaced the Paperclip CEO
 
-The crew finishes the B.Ed corpus with five separately-billed agent CLI workers working in parallel,
-one unit-stage job each, in their own git worktrees. The existing content gates and CI are the only
-definition of done. Paperclip is paused (its data is kept); nothing here depends on it.
+The crew finishes the B.Ed corpus with eight worker slots over six separately-billed agent CLIs
+working in parallel, one unit-stage job each, in their own git worktrees. The existing content gates
+and CI are the only definition of done. Paperclip is paused (its data is kept); nothing here depends
+on it.
 
 ## Who does what
 
@@ -12,15 +13,33 @@ definition of done. Paperclip is paused (its data is kept); nothing here depends
 | codex | `codex exec` | openai | figures (SVG), translate (G4) |
 | agy | `agy -p` | google | review_en (G3), illustrate (ADR-0029; the image itself comes from `generate-illustration.mjs`, which tries agy, gflow, then Codex and holds the job only when all three are out, D-2026-0085; gflow images share one Flow project, recorded in `~/.cache/mega-book/gflow-project.json` and rotated every 50 images, or pinned with `GFLOW_PROJECT`) |
 | agy_claude | `agy -p --model claude-opus-4-6-thinking` | anthropic | none: next after claude in every chain that has claude (agy's separate Claude/GPT quota) |
-| opencode | `opencode run -m longcat/LongCat-2.0` | longcat | fix (mechanical gate repairs) |
+| claude_crew | `claude-crew -p` (Claude Code with `CLAUDE_CONFIG_DIR=~/.claude-crew`, `ANTHROPIC_BASE_URL=https://api.longcat.chat/anthropic`, model `LongCat-2.5`) | longcat | fix (mechanical gate repairs); two slots |
 | agy2 | `agy2 -p` (agy with `HOME=~/.agy2`, `ops/crew/bin/agy2`) | google | none: right after agy in every chain except illustrate (a second Antigravity account, Feature 034) |
 | agy2_claude | `agy2 -p --model claude-opus-4-6-thinking` | anthropic | none: right after agy_claude in every chain |
+| qwen | `qwen -p --yolo --model qwen4-max` | qwen | none: last in every chain that carries claude, except the MCP-bound media stages (ADR-0030 amendment 2026-11-30) |
 
 **Second Antigravity account (Feature 034).** `agy2` runs agy with `HOME=~/.agy2`, a profile with its
 own `.gemini` login that links `.gitconfig`, `.ssh`, `.nvm`, `.local` and `~/.config/{gh,git}` back to the
 real home. Install with `ln -s ~/crew-system/ops/crew/bin/agy2 ~/.local/bin/agy2` and sign in once
 with `HOME=~/.agy2 agy`. Until then the wrapper exits with `UNAUTHENTICATED (code 401)`, so both
 agy2 workers cool down like any refused provider instead of holding a job.
+
+**Qwen Code (the eighth worker, ADR-0030 amendment 2026-11-30).** `qwen` runs Qwen Code headless on the
+owner's Alibaba ModelStudio token plan: `qwen -p "<brief>" --yolo --model qwen4-max`, with
+`CREW_QWEN_MODEL` overriding the model. `--yolo` is required, not a shortcut: a headless text run under
+auto or ask-permissions drops the shell, monitor, edit and write_file tools, so the worker could not
+commit. `qwen` is its own family, so ADR-0019 lets it review any other worker's work and any other
+worker review its work. It ranks last in the 21 chains that need no MCP server, taking a job only when
+every worker ahead of it is cooling or down. The six MCP-bound media stages (`teaser_clips`,
+`media_assemble`, `media_publish`, `studio_media`, `studio_publish`, `audio_overview`) wait until
+`gflow`, `youtube-uploader` and `gemini-notebook-studio` are configured for it in `~/.qwen/settings.json`
+(host-local, never committed), and `illustrate` stays `agy, codex` because ADR-0036 admits an image
+producer only for a worker that produces images. No wrapper is needed: `tick.sh` already exports
+`$HOME/.nvm/versions/node/v22.22.1/bin` on PATH, where the `qwen` launcher lives (the same directory as
+`codex`). Two known gaps: `QUOTA_RE`
+has never seen a qwen limit message, so a first refusal may spend a job attempt before the worker
+cools, and every qwen log opens with the CLI's yolo-without-sandbox warning, which is informational but
+true, the worker runs at this user's privilege level.
 
 **Claude model per stage (Feature 034, quota efficiency).** The `claude` worker passes `--model` and
 `--effort` from `CLAUDE_ROUTING` in `scripts/crew/workers.mjs`: Opus (high) for author, review_en,
@@ -32,7 +51,7 @@ reports the effect by model and by kind (interactive, crew, subagent).
 openclaw is not a worker. It is the owner channel: Discord `#etextbook-platform` for everything,
 WhatsApp as well for urgent items and decisions.
 
-Every stage has a ranked chain over the five workers (`scripts/crew/workers.mjs`; a few stages,
+Every stage has a ranked chain over the eight workers (`scripts/crew/workers.mjs`; a few stages,
 such as `illustrate`, use only some of them). A worker that
 hits a quota, rate or session limit, or is refused by its provider (an unsupported model name or an
 authentication failure, `PROVIDER_RE`), is put on cooldown (30 min, 2 h, 6 h) without spending one of
