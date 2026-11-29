@@ -20,6 +20,7 @@
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { WORKERS, STAGES, STAGE_ORDER, OUTSIDE_SERVICE_STAGES, QUOTA_RE, PROVIDER_RE, IMAGE_QUOTA_RE, COOLDOWN_MIN, resetMinutes, pickWorker, imageQuotaReset, imageQuotaProducer, workFiles } from './workers.mjs';
 import { activeImageQuota, recordImageQuota, availableProducers, producerStatus } from '../lib/image-quota.mjs';
@@ -135,6 +136,41 @@ function specUnits() {
   return out;
 }
 
+/**
+ * The commit production last deployed (`~/deploy/deployed-sha`, written by scripts/deploy-prod.sh),
+ * or null when the file is missing or does not hold a full commit id. renderStep cites this SHA as
+ * the rendered input identity, so the planner asks about the same SHA.
+ */
+function deployedSha() {
+  const file = join(homedir(), 'deploy', 'deployed-sha');
+  if (!existsSync(file)) return null;
+  const sha = readFileSync(file, 'utf8').trim();
+  return /^[0-9a-f]{40}$/.test(sha) ? sha : null;
+}
+
+/**
+ * 2026-W48 M1 (dailies 2026-11-24 C5, 2026-11-25 C2, 2026-11-26 C2, 2026-11-27 C1 and
+ * 2026-11-28 C2): a review queued the moment a unit reached main ran against a deploy hours behind
+ * it, so `render-review` came back unavailable and an unresolved `uncertain` finding escalated
+ * (18 reports in five days: GCCE-400, EFMP-301, -303, -304, -408, -409, EFPG-402, EFPC-411,
+ * GENT-401). `stagesFor` holds `review_en`/`review_ur` while this is true. It is the same
+ * `git diff` renderStep gives reviewers (deployed SHA against HEAD on the unit's English dir, Urdu
+ * mirror and figure folder). Fails open: a missing SHA file, a malformed SHA or an unknown commit
+ * leaves reviews running rather than holding the corpus on an unreadable deploy state. Only units
+ * whose G3 or G5 is not done need it, since no review is planned once both are signed off.
+ */
+function deployPending(course, u, d) {
+  if (u.gates.G3 === 'done' && u.gates.G5 === 'done') return false;
+  if (!d) return false;
+  const sha = deployedSha();
+  if (!sha) return false;
+  if (spawnSync('git', ['-C', ROOT, 'cat-file', '-e', `${sha}^{commit}`], { stdio: 'ignore' }).status !== 0) return false;
+  const paths = [d.unitDir, d.urUnitDir, join(ROOT, 'static', 'img', 'figures', course.toLowerCase(), `unit-${pad(u.unit_no)}`)].map((p) => relative(ROOT, p));
+  // `git diff --quiet`: 0 no difference, 1 differences, anything else is an error (fail open).
+  const r = spawnSync('git', ['-C', ROOT, 'diff', '--quiet', sha, 'HEAD', '--', ...paths], { stdio: 'ignore' });
+  return r.status === 1;
+}
+
 /** What the planner needs to know about a unit on main (rules in scripts/crew/planner.mjs). */
 function unitFacts(course, u, bilingual, dirs) {
   const d = dirs.get(`${course}#${u.unit_no}`);
@@ -146,6 +182,7 @@ function unitFacts(course, u, bilingual, dirs) {
     g3Repaired: /repairs applied/i.test(trackerSuggestion(course, u.unit_no, 'G3')),
     g5Report: latestReport(course, u.unit_no, 'G5'),
     mirrorComplete: d ? mirrorComplete(listDir(d.unitDir), listDir(d.urUnitDir)) : false,
+    deployPending: deployPending(course, u, d),
     ...illustrationFacts(ROOT, course, u.unit_no),
     unstructuredSchematics: unstructuredSchematics(ROOT, course, u.unit_no),
     g3UnitChanges: u.gates.G3 === 'done' ? [] : g3UnitChanges(ROOT, course, u.unit_no, g3Report),
