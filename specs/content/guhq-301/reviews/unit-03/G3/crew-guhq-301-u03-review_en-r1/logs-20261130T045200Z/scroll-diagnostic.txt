@@ -1,0 +1,14 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+# scroll diagnostic, 2026-11-30T05:03:01.666Z, base https://textbook.com.pk, viewport 360x780
+
+## topic-01
+table[0] before: client=289 scroll=478 scrollLeft=0 tabindex=0 role=region aria-label="Scrollable table, scroll sideways to see all columns" lastHeader="Missing (0)" lastRight=515 (viewport 360)
+table[0] after scrollLeft=scrollWidth: scrollLeft=189 lastHeader="Missing (0)" left=228 right=326 reachable=true
+img /img/figures/guhq-301/unit-03/fig-U3-1.svg natural=279x150 complete=true
+img /img/figures/guhq-301/unit-03/fig-U3-2.svg natural=300x138 complete=true
+
+## topic-02
+table[0] before: client=289 scroll=481 scrollLeft=0 tabindex=0 role=region aria-label="Scrollable table, scroll sideways to see all columns" lastHeader="Missing (0)" lastRight=518 (viewport 360)
+table[0] after scrollLeft=scrollWidth: scrollLeft=192 lastHeader="Missing (0)" left=207 right=326 reachable=true
+img /img/figures/guhq-301/unit-03/fig-U3-3.svg natural=279x150 complete=true
+img /img/figures/guhq-301/unit-03/fig-U3-4.svg natural=300x146 complete=true

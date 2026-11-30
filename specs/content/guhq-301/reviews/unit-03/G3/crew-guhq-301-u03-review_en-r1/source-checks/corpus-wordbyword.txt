@@ -1,0 +1,488 @@
+# Corpus word-by-word labels, retrieved 2026-11-30T04:56:21Z from https://corpus.quran.com/wordbyword.jsp
+# format: location | transliteration/gloss | syntactic+morphological labels
+
+## 1:5
+1:1:1 | bis'mi In (the) name | P - prefixed preposition bi N - genitive masculine noun
+1:1:2 | l-lahi (of) Allah, | PN - genitive proper noun -> Allah
+1:1:3 | l-raḥmāni the Most Gracious, | ADJ - genitive masculine singular adjective
+1:1:4 | l-raḥīmi the Most Merciful. | ADJ - genitive masculine singular adjective
+1:2:1 | al-ḥamdu All praises and thanks | N - nominative masculine noun
+1:2:2 | lillahi (be) to Allah, | P - prefixed preposition lām PN - genitive proper noun -> Allah
+1:2:3 | rabbi the Lord | N - genitive masculine noun
+1:2:4 | l-ʿālamīna of the universe | N - genitive masculine plural noun
+1:3:1 | al-raḥmāni The Most Gracious, | ADJ - genitive masculine singular adjective
+1:3:2 | l-raḥīmi the Most Merciful. | ADJ - genitive masculine singular adjective
+1:4:1 | māliki (The) Master | N - genitive masculine active participle
+1:4:2 | yawmi (of the) Day | N - genitive masculine noun -> Day of Resurrection
+1:4:3 | l-dīni (of the) Judgment. | N - genitive masculine noun
+1:5:1 | iyyāka You Alone | PRON - 2nd person masculine singular personal pronoun -> Allah
+1:5:2 | naʿbudu we worship, | V - 1st person plural imperfect verb
+1:5:3 | wa-iyyāka and You Alone | CONJ - prefixed conjunction wa (and) PRON - 2nd person masculine singular personal pronoun -> Allah
+1:5:4 | nastaʿīnu we ask for help. | V - 1st person plural (form X) imperfect verb
+1:6:1 | ih'dinā Guide us | V - 2nd person masculine singular imperative verb PRON - 1st person plural object pronoun PRON - implicit subject pronoun -> Allah
+1:6:2 | l-ṣirāṭa (to) the path, | N - accusative masculine noun
+1:6:3 | l-mus'taqīma the straight. | ADJ - accusative masculine (form X) active participle
+
+## 2:2
+2:1:1 | alif-lam-meem Alif Laam Meem | INL - Quranic initials
+2:2:1 | dhālika That | DEM - masculine singular demonstrative pronoun
+2:2:2 | l-kitābu (is) the book | N - nominative masculine noun
+2:2:3 | lā no | NEG - negative particle
+2:2:4 | rayba doubt | N - accusative masculine noun
+2:2:5 | fīhi in it, | P - preposition PRON - 3rd person masculine singular object pronoun
+2:2:6 | hudan a Guidance | N - nominative masculine indefinite noun
+2:2:7 | lil'muttaqīna for the God-conscious. | P - prefixed preposition lām N - genitive masculine plural (form VIII) active participle
+2:3:1 | alladhīna Those who | REL - masculine plural relative pronoun
+2:3:2 | yu'minūna believe | V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+2:3:3 | bil-ghaybi in the unseen, | P - prefixed preposition bi N - genitive masculine noun
+2:3:4 | wayuqīmūna and establish | CONJ - prefixed conjunction wa (and) V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+2:3:5 | l-ṣalata the prayer, | N - accusative feminine noun
+2:3:6 | wamimmā and out of what | REM - prefixed resumption particle P - preposition REL - relative pronoun
+2:3:7 | razaqnāhum We have provided them | V - 1st person plural perfect verb PRON - subject pronoun PRON - 3rd person masculine plural object pronoun
+2:3:8 | yunfiqūna they spend. | V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+
+## 2:3
+2:1:1 | alif-lam-meem Alif Laam Meem | INL - Quranic initials
+2:2:1 | dhālika That | DEM - masculine singular demonstrative pronoun
+2:2:2 | l-kitābu (is) the book | N - nominative masculine noun
+2:2:3 | lā no | NEG - negative particle
+2:2:4 | rayba doubt | N - accusative masculine noun
+2:2:5 | fīhi in it, | P - preposition PRON - 3rd person masculine singular object pronoun
+2:2:6 | hudan a Guidance | N - nominative masculine indefinite noun
+2:2:7 | lil'muttaqīna for the God-conscious. | P - prefixed preposition lām N - genitive masculine plural (form VIII) active participle
+2:3:1 | alladhīna Those who | REL - masculine plural relative pronoun
+2:3:2 | yu'minūna believe | V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+2:3:3 | bil-ghaybi in the unseen, | P - prefixed preposition bi N - genitive masculine noun
+2:3:4 | wayuqīmūna and establish | CONJ - prefixed conjunction wa (and) V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+2:3:5 | l-ṣalata the prayer, | N - accusative feminine noun
+2:3:6 | wamimmā and out of what | REM - prefixed resumption particle P - preposition REL - relative pronoun
+2:3:7 | razaqnāhum We have provided them | V - 1st person plural perfect verb PRON - subject pronoun PRON - 3rd person masculine plural object pronoun
+2:3:8 | yunfiqūna they spend. | V - 3rd person masculine plural (form IV) imperfect verb PRON - subject pronoun
+
+## 2:20
+2:20:1 | yakādu Almost | V - 3rd person masculine singular imperfect verb
+2:20:2 | l-barqu the lightning | N - nominative masculine noun -> Lightning
+2:20:3 | yakhṭafu snatches away | V - 3rd person masculine singular imperfect verb
+2:20:4 | abṣārahum their sight. | N - accusative masculine plural noun PRON - 3rd person masculine plural possessive pronoun
+2:20:5 | kullamā Whenever | T - time adverb
+2:20:6 | aḍāa it flashes | V - 3rd person masculine singular (form IV) perfect verb
+2:20:7 | lahum for them | P - prefixed preposition lām PRON - 3rd person masculine plural personal pronoun
+2:20:8 | mashaw they walk | V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:20:9 | fīhi in it, | P - preposition PRON - 3rd person masculine singular object pronoun
+2:20:10 | wa-idhā and when | REM - prefixed resumption particle T - time adverb
+2:20:11 | aẓlama it darkens | V - 3rd person masculine singular (form IV) perfect verb
+2:20:12 | ʿalayhim on them | P - preposition PRON - 3rd person masculine plural object pronoun
+2:20:13 | qāmū they stand (still). | V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:20:14 | walaw And if | REM - prefixed resumption particle COND - conditional particle
+2:20:15 | shāa had willed | V - 3rd person masculine singular perfect verb
+2:20:16 | l-lahu Allah, | PN - nominative proper noun -> Allah
+2:20:17 | ladhahaba He would certainly have taken away | EMPH - emphatic prefix lām V - 3rd person masculine singular perfect verb
+2:20:18 | bisamʿihim their hearing, | P - prefixed preposition bi N - genitive masculine noun PRON - 3rd person masculine plural possessive pronoun
+2:20:19 | wa-abṣārihim and their sight. | CONJ - prefixed conjunction wa (and) N - genitive masculine plural noun PRON - 3rd person masculine plural possessive pronoun
+2:20:20 | inna Indeed, | ACC - accusative particle
+2:20:21 | l-laha Allah | PN - accusative proper noun -> Allah
+2:20:22 | ʿalā (is) on | P - preposition
+2:20:23 | kulli every | N - genitive masculine noun
+2:20:24 | shayin thing | N - genitive masculine indefinite noun
+2:20:25 | qadīrun All-Powerful. | N - nominative masculine indefinite noun
+2:21:1 | yāayyuhā O | VOC - prefixed vocative particle ya N - nominative noun
+2:21:2 | l-nāsu mankind! | N - nominative masculine plural noun
+2:21:3 | uʿ'budū worship | V - 2nd person masculine plural imperative verb PRON - subject pronoun
+2:21:4 | rabbakumu your Lord, | N - accusative masculine noun PRON - 2nd person masculine plural possessive pronoun
+2:21:5 | alladhī the One Who | REL - masculine singular relative pronoun
+2:21:6 | khalaqakum created you | V - 3rd person masculine singular perfect verb PRON - 2nd person masculine plural object pronoun
+2:21:7 | wa-alladhīna and those | CONJ - prefixed conjunction wa (and) REL - masculine plural relative pronoun
+2:21:8 | min from | P - preposition
+2:21:9 | qablikum before you, | N - genitive noun PRON - 2nd person masculine plural possessive pronoun
+2:21:10 | laʿallakum so that you may | ACC - accusative particle PRON - 2nd person masculine plural object pronoun
+2:21:11 | tattaqūna become righteous. | V - 2nd person masculine plural (form VIII) imperfect verb PRON - subject pronoun
+
+## 2:25
+2:25:1 | wabashiri And give good news | REM - prefixed resumption particle V - 2nd person masculine singular (form II) imperative verb
+2:25:2 | alladhīna (to) those who | REL - masculine plural relative pronoun
+2:25:3 | āmanū believe, | V - 3rd person masculine plural (form IV) perfect verb PRON - subject pronoun
+2:25:4 | waʿamilū and do | CONJ - prefixed conjunction wa (and) V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:25:5 | l-ṣāliḥāti [the] righteous deeds, | N - accusative feminine plural active participle
+2:25:6 | anna that | ACC - accusative particle
+2:25:7 | lahum for them | P - prefixed preposition lām PRON - 3rd person masculine plural personal pronoun
+2:25:8 | jannātin (will be) Gardens, | N - accusative feminine plural indefinite noun
+2:25:9 | tajrī flow | V - 3rd person feminine singular imperfect verb
+2:25:10 | min [from] | P - preposition
+2:25:11 | taḥtihā under them | N - genitive noun PRON - 3rd person feminine singular possessive pronoun
+2:25:12 | l-anhāru the rivers. | N - nominative masculine plural noun
+2:25:13 | kullamā Every time | T - time adverb
+2:25:14 | ruziqū they are provided | V - 3rd person masculine plural passive perfect verb PRON - subject pronoun
+2:25:15 | min'hā therefrom | P - preposition PRON - 3rd person feminine singular object pronoun
+2:25:16 | min of | P - preposition
+2:25:17 | thamaratin fruit | N - genitive feminine indefinite noun
+2:25:18 | riz'qan (as) provision, | N - accusative masculine indefinite noun
+2:25:19 | qālū they (will) say, | V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:25:20 | hādhā "This (is) | DEM - masculine singular demonstrative pronoun
+2:25:21 | alladhī the one which | REL - masculine singular relative pronoun
+2:25:22 | ruziq'nā we were provided | V - 1st person plural passive perfect verb PRON - subject pronoun
+2:25:23 | min from | P - preposition
+2:25:24 | qablu before." | N - genitive noun
+2:25:25 | wa-utū And they will be given | REM - prefixed resumption particle V - 3rd person masculine plural passive perfect verb PRON - subject pronoun
+2:25:26 | bihi therefrom | P - prefixed preposition bi PRON - 3rd person masculine singular personal pronoun
+2:25:27 | mutashābihan (things) in resemblance; | N - accusative masculine indefinite (form VI) active participle
+2:25:28 | walahum And for them | REM - prefixed resumption particle P - prefixed preposition lām PRON - 3rd person masculine plural personal pronoun
+2:25:29 | fīhā therein | P - preposition PRON - 3rd person feminine singular object pronoun
+2:25:30 | azwājun spouses | N - nominative masculine plural indefinite noun
+2:25:31 | muṭahharatun purified, | ADJ - nominative feminine singular indefinite (form II) passive participle
+2:25:32 | wahum and they | CIRC - prefixed circumstantial particle PRON - 3rd person masculine plural personal pronoun
+2:25:33 | fīhā therein | P - preposition PRON - 3rd person feminine singular object pronoun
+2:25:34 | khālidūna (will) abide forever. | N - nominative masculine plural active participle
+
+## 2:91
+2:91:1 | wa-idhā And when | REM - prefixed resumption particle T - time adverb
+2:91:2 | qīla it is said | V - 3rd person masculine singular passive perfect verb
+2:91:3 | lahum to them, | P - prefixed preposition lām PRON - 3rd person masculine plural personal pronoun
+2:91:4 | āminū "Believe | V - 2nd person masculine plural (form IV) imperative verb PRON - subject pronoun
+2:91:5 | bimā in what | P - prefixed preposition bi REL - relative pronoun
+2:91:6 | anzala has revealed | V - 3rd person masculine singular (form IV) perfect verb
+2:91:7 | l-lahu Allah," | PN - nominative proper noun -> Allah
+2:91:8 | qālū they say, | V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:91:9 | nu'minu "We believe | V - 1st person plural (form IV) imperfect verb
+2:91:10 | bimā in what | P - prefixed preposition bi REL - relative pronoun
+2:91:11 | unzila was revealed | V - 3rd person masculine singular (form IV) passive perfect verb
+2:91:12 | ʿalaynā to us." | P - preposition PRON - 1st person plural object pronoun
+2:91:13 | wayakfurūna And they disbelieve | REM - prefixed resumption particle V - 3rd person masculine plural imperfect verb PRON - subject pronoun
+2:91:14 | bimā in what | P - prefixed preposition bi REL - relative pronoun
+2:91:15 | warāahu (is) besides it, | LOC - accusative location adverb PRON - 3rd person masculine singular possessive pronoun
+2:91:16 | wahuwa while it | REM - prefixed resumption particle PRON - 3rd person masculine singular personal pronoun
+2:91:17 | l-ḥaqu (is) the truth | N - nominative masculine noun
+2:91:18 | muṣaddiqan confirming | N - accusative masculine indefinite (form II) active participle
+2:91:19 | limā what | P - prefixed preposition lām REL - relative pronoun
+2:91:20 | maʿahum (is) with them. | P - preposition PRON - 3rd person masculine plural object pronoun
+2:91:21 | qul Say, | V - 2nd person masculine singular imperative verb
+2:91:22 | falima "Then why | SUP - prefixed supplemental particle P - prefixed preposition lām INTG - interrogative noun
+2:91:23 | taqtulūna (did) you kill | V - 2nd person masculine plural imperfect verb PRON - subject pronoun
+2:91:24 | anbiyāa (the) Prophets | N - accusative masculine plural noun
+2:91:25 | l-lahi (of) Allah | PN - genitive proper noun -> Allah
+2:91:26 | min from | P - preposition
+2:91:27 | qablu before, | N - genitive noun
+2:91:28 | in if | COND - conditional particle
+2:91:29 | kuntum you were | V - 2nd person masculine plural perfect verb PRON - subject pronoun
+2:91:30 | mu'minīna believers?" | N - accusative masculine plural (form IV) active participle
+2:92:1 | walaqad And indeed | REM - prefixed resumption particle EMPH - emphatic prefix lām CERT - particle of certainty
+2:92:2 | jāakum came to you | V - 3rd person masculine singular perfect verb PRON - 2nd person masculine plural object pronoun
+2:92:3 | mūsā Musa | PN - nominative masculine proper noun -> Musa
+2:92:4 | bil-bayināti with [the] clear signs, | P - prefixed preposition bi N - genitive feminine plural noun
+2:92:5 | thumma then | CONJ - coordinating conjunction
+2:92:6 | ittakhadhtumu you took | V - 2nd person masculine plural (form VIII) perfect verb PRON - subject pronoun
+2:92:7 | l-ʿij'la the calf | N - accusative masculine noun -> Golden Calf
+2:92:8 | min from | P - preposition
+2:92:9 | baʿdihi after him | N - genitive noun PRON - 3rd person masculine singular possessive pronoun
+2:92:10 | wa-antum and you | CIRC - prefixed circumstantial particle PRON - 2nd person masculine plural personal pronoun
+2:92:11 | ẓālimūna (were) wrongdoers. | N - nominative masculine plural active participle
+
+## 2:148
+2:147:1 | al-ḥaqu The Truth | N - nominative masculine noun
+2:147:2 | min (is) from | P - preposition
+2:147:3 | rabbika your Lord, | N - genitive masculine noun PRON - 2nd person masculine singular possessive pronoun
+2:147:4 | falā so (do) not | REM - prefixed resumption particle NEG - negative particle
+2:147:5 | takūnanna be | V - 2nd person masculine singular imperfect verb EMPH - emphatic suffix nūn
+2:147:6 | mina among | P - preposition
+2:147:7 | l-mum'tarīna the doubters. | N - genitive masculine plural (form VIII) active participle
+2:148:1 | walikullin And for everyone | REM - prefixed resumption particle P - prefixed preposition lām N - genitive masculine indefinite noun
+2:148:2 | wij'hatun (is) a direction - | N - nominative feminine indefinite noun
+2:148:3 | huwa he | PRON - 3rd person masculine singular personal pronoun
+2:148:4 | muwallīhā turns towards it, | N - nominative masculine (form II) active participle PRON - 3rd person feminine singular possessive pronoun
+2:148:5 | fa-is'tabiqū so race | REM - prefixed resumption particle V - 2nd person masculine plural (form VIII) imperative verb PRON - subject pronoun
+2:148:6 | l-khayrāti (to) the good. | N - accusative feminine plural noun
+2:148:7 | ayna Wherever | COND - conditional noun
+2:148:8 | mā that | SUP - supplemental particle
+2:148:9 | takūnū you will be | V - 2nd person masculine plural imperfect verb, jussive mood PRON - subject pronoun
+2:148:10 | yati will bring | V - 3rd person masculine singular imperfect verb, jussive mood
+2:148:11 | bikumu you | P - prefixed preposition bi PRON - 2nd person masculine plural personal pronoun
+2:148:12 | l-lahu (by) Allah | PN - nominative proper noun -> Allah
+2:148:13 | jamīʿan together. | N - accusative masculine indefinite noun
+2:148:14 | inna Indeed, | ACC - accusative particle
+2:148:15 | l-laha Allah | PN - accusative proper noun -> Allah
+2:148:16 | ʿalā (is) on | P - preposition
+2:148:17 | kulli every | N - genitive masculine noun
+2:148:18 | shayin thing | N - genitive masculine indefinite noun
+2:148:19 | qadīrun All-Powerful. | N - nominative masculine indefinite noun
+
+## 2:152
+2:152:1 | fa-udh'kurūnī So remember Me, | REM - prefixed resumption particle V - 2nd person masculine plural imperative verb PRON - subject pronoun PRON - 1st person singular object pronoun
+2:152:2 | adhkur'kum I will remember you | V - 1st person singular imperfect verb, jussive mood PRON - 2nd person masculine plural object pronoun
+2:152:3 | wa-ush'kurū and be grateful | CONJ - prefixed conjunction wa (and) V - 2nd person masculine plural imperative verb PRON - subject pronoun
+2:152:4 | lī to Me | P - prefixed preposition lām PRON - 1st person singular personal pronoun
+2:152:5 | walā and (do) not | REM - prefixed resumption particle PRO - prohibition particle
+2:152:6 | takfurūni (be) ungrateful to Me. | V - 2nd person masculine plural imperfect verb, jussive mood PRON - subject pronoun PRON - 1st person singular object pronoun
+2:153:1 | yāayyuhā O you | VOC - prefixed vocative particle ya N - nominative noun
+2:153:2 | alladhīna who | REL - masculine plural relative pronoun
+2:153:3 | āmanū believe[d]! | V - 3rd person masculine plural (form IV) perfect verb PRON - subject pronoun
+2:153:4 | is'taʿīnū Seek help | V - 2nd person masculine plural (form X) imperative verb PRON - subject pronoun
+2:153:5 | bil-ṣabri through patience | P - prefixed preposition bi N - genitive masculine noun
+2:153:6 | wal-ṣalati and the prayer. | CONJ - prefixed conjunction wa (and) N - genitive feminine noun
+2:153:7 | inna Indeed, | ACC - accusative particle
+2:153:8 | l-laha Allah | PN - accusative proper noun -> Allah
+2:153:9 | maʿa (is) with | LOC - accusative location adverb
+2:153:10 | l-ṣābirīna the patient ones. | N - genitive masculine plural active participle
+
+## 2:157
+2:156:1 | alladhīna Those who, | REL - masculine plural relative pronoun
+2:156:2 | idhā when | T - time adverb
+2:156:3 | aṣābathum strikes them | V - 3rd person feminine singular (form IV) perfect verb PRON - 3rd person masculine plural object pronoun
+2:156:4 | muṣībatun a misfortune, | N - nominative feminine indefinite (form IV) active participle
+2:156:5 | qālū they say, | V - 3rd person masculine plural perfect verb PRON - subject pronoun
+2:156:6 | innā "Indeed, we | ACC - accusative particle PRON - 1st person plural object pronoun
+2:156:7 | lillahi belong to Allah | P - prefixed preposition lām PN - genitive proper noun -> Allah
+2:156:8 | wa-innā and indeed we | CONJ - prefixed conjunction wa (and) ACC - accusative particle PRON - 1st person plural object pronoun
+2:156:9 | ilayhi towards Him | P - preposition PRON - 3rd person masculine singular object pronoun
+2:156:10 | rājiʿūna will return." | N - nominative masculine plural active participle
+2:157:1 | ulāika Those | DEM - plural demonstrative pronoun
+2:157:2 | ʿalayhim on them | P - preposition PRON - 3rd person masculine plural object pronoun
+2:157:3 | ṣalawātun (are) blessings | N - nominative feminine plural indefinite noun
+2:157:4 | min from | P - preposition
+2:157:5 | rabbihim their Lord | N - genitive masculine noun PRON - 3rd person masculine plural possessive pronoun
+2:157:6 | waraḥmatun and Mercy. | CONJ - prefixed conjunction wa (and) N - nominative feminine indefinite noun
+2:157:7 | wa-ulāika And those | CONJ - prefixed conjunction wa (and) DEM - plural demonstrative pronoun
+2:157:8 | humu [they] | PRON - 3rd person masculine plural personal pronoun
+2:157:9 | l-muh'tadūna (are) the guided ones. | N - nominative masculine plural (form VIII) active participle
+
+## 2:183
+2:182:1 | faman But whoever | REM - prefixed resumption particle COND - conditional noun
+2:182:2 | khāfa fears | V - 3rd person masculine singular perfect verb
+2:182:3 | min from | P - preposition
+2:182:4 | mūṣin (the) testator | N - genitive masculine indefinite (form IV) active participle
+2:182:5 | janafan (any) error | N - accusative masculine indefinite noun
+2:182:6 | aw or | CONJ - coordinating conjunction
+2:182:7 | ith'man sin, | N - accusative masculine indefinite noun
+2:182:8 | fa-aṣlaḥa then reconciles | CONJ - prefixed conjunction fa (and) V - 3rd person masculine singular (form IV) perfect verb
+2:182:9 | baynahum between them, | LOC - accusative location adverb PRON - 3rd person masculine plural possessive pronoun
+2:182:10 | falā then (there is) no | RSLT - prefixed result particle NEG - negative particle
+2:182:11 | ith'ma sin | N - accusative masculine noun
+2:182:12 | ʿalayhi on him. | P - preposition PRON - 3rd person masculine singular object pronoun
+2:182:13 | inna Indeed, | ACC - accusative particle
+2:182:14 | l-laha Allah | PN - accusative proper noun -> Allah
+2:182:15 | ghafūrun (is) Oft-Forgiving, | N - nominative masculine singular indefinite noun
+2:182:16 | raḥīmun All-Merciful. | ADJ - nominative masculine singular indefinite adjective
+2:183:1 | yāayyuhā O you | VOC - prefixed vocative particle ya N - nominative noun
+2:183:2 | alladhīna who | REL - masculine plural relative pronoun
+2:183:3 | āmanū believe[d]! | V - 3rd person masculine plural (form IV) perfect verb PRON - subject pronoun
+2:183:4 | kutiba Is prescribed | V - 3rd person masculine singular passive perfect verb
+2:183:5 | ʿalaykumu for you | P - preposition PRON - 2nd person masculine plural object pronoun
+2:183:6 | l-ṣiyāmu [the] fasting | N - nominative masculine noun
+2:183:7 | kamā as | P - prefixed preposition ka SUB - subordinating conjunction
+2:183:8 | kutiba was prescribed | V - 3rd person masculine singular passive perfect verb
+2:183:9 | ʿalā to | P - preposition
+2:183:10 | alladhīna those | REL - masculine plural relative pronoun
+2:183:11 | min from | P - preposition
+2:183:12 | qablikum before you, | N - genitive noun PRON - 2nd person masculine plural possessive pronoun
+2:183:13 | laʿallakum so that you may | ACC - accusative particle PRON - 2nd person masculine plural object pronoun
+2:183:14 | tattaqūna (become) righteous. | V - 2nd person masculine plural (form VIII) imperfect verb PRON - subject pronoun
+
+## 2:282
+2:282:1 | yāayyuhā O you | VOC - prefixed vocative particle ya N - nominative noun
+2:282:2 | alladhīna who | REL - masculine plural relative pronoun
+2:282:3 | āmanū believe[d]! | V - 3rd person masculine plural (form IV) perfect verb PRON - subject pronoun
+2:282:4 | idhā When | T - time adverb
+2:282:5 | tadāyantum you contract with one another | V - 2nd person masculine plural (form VI) perfect verb PRON - subject pronoun
+2:282:6 | bidaynin any debt | P - prefixed preposition bi N - genitive masculine indefinite noun
+2:282:7 | ilā for | P - preposition
+2:282:8 | ajalin a term | N - genitive masculine indefinite noun
+2:282:9 | musamman fixed | ADJ - genitive masculine indefinite (form II) passive participle
+2:282:10 | fa-uk'tubūhu then write it. | RSLT - prefixed result particle V - 2nd person masculine plural imperative verb PRON - subject pronoun PRON - 3rd person masculine singular object pronoun
+2:282:11 | walyaktub And let write | CONJ - prefixed conjunction wa (and) IMPV - prefixed imperative particle lām V - 3rd person masculine singular imperfect verb, jussive mood
+2:282:12 | baynakum between you | LOC - accusative location adverb PRON - 2nd person masculine plural possessive pronoun
+2:282:13 | kātibun a scribe | N - nominative masculine indefinite active participle
+2:282:14 | bil-ʿadli in justice. | P - prefixed preposition bi N - genitive masculine noun
+2:282:15 | walā And not | CONJ - prefixed conjunction wa (and) NEG - negative particle
+2:282:16 | yaba (should) refuse | V - 3rd person masculine singular imperfect verb, jussive mood
+2:282:17 | kātibun a scribe | N - nominative masculine indefinite active participle
+2:282:18 | an that | SUB - subordinating conjunction
+2:282:19 | yaktuba he writes | V - 3rd person masculine singular imperfect verb, subjunctive mood
+2:282:20 | kamā as | P - prefixed preposition ka SUB - subordinating conjunction
+2:282:21 | ʿallamahu (has) taught him | V - 3rd person masculine singular (form II) perfect verb PRON - 3rd person masculine singular object pronoun
+2:282:22 | l-lahu Allah. | PN - nominative proper noun -> Allah
+2:282:23 | falyaktub So let him write | CONJ - prefixed conjunction fa (and) IMPV - prefixed imperative particle lām V - 3rd person masculine singular imperfect verb, jussive mood
+2:282:24 | walyum'lili and let dictate | CONJ - prefixed conjunction wa (and) IMPV - prefixed imperative particle lām V - 3rd person masculine singular (form IV) imperfect verb, jussive mood
+2:282:25 | alladhī the one | REL - masculine singular relative pronoun
+2:282:26 | ʿalayhi on whom | P - preposition PRON - 3rd person masculine singular object pronoun
+2:282:27 | l-ḥaqu (is) the right | N - nominative masculine noun
+2:282:28 | walyattaqi and let him fear | CONJ - prefixed conjunction wa (and) IMPV - prefixed imperative particle lām V - 3rd person masculine singular (form VIII) imperfect verb, jussive mood
+2:282:29 | l-laha Allah, | PN - accusative proper noun -> Allah
+2:282:30 | rabbahu his Lord, | N - accusative masculine noun PRON - 3rd person masculine singular possessive pronoun
+2:282:31 | walā and (let him) not | CONJ - prefixed conjunction wa (and) PRO - prohibition particle
+2:282:32 | yabkhas diminish | V - 3rd person masculine singular imperfect verb, jussive mood
+2:282:33 | min'hu from it | P - preposition PRON - 3rd person masculine singular object pronoun
+2:282:34 | shayan anything. | N - accusative masculine indefinite noun
+2:282:35 | fa-in Then if | REM - prefixed resumption particle COND - conditional particle
+2:282:36 | kāna is | V - 3rd person masculine singular perfect verb
+2:282:37 | alladhī the one | REL - masculine singular relative pronoun
+2:282:38 | ʿalayhi on him | P - preposition PRON - 3rd person masculine singular object pronoun
+2:282:39 | l-ḥaqu (is) the right, | N - nominative masculine noun
+2:282:40 | safīhan (of) limited understanding, | N - accusative masculine indefinite noun
+2:282:41 | aw or | CONJ - coordinating conjunction
+2:282:42 | ḍaʿīfan weak, | N - accusative masculine singular indefinite noun
+2:282:43 | aw or | CONJ - coordinating conjunction
+2:282:44 | lā not | NEG - negative particle
+2:282:45 | yastaṭīʿu capable | V - 3rd person masculine singular (form X) imperfect verb
+2:282:46 | an that | SUB - subordinating conjunction
+2:282:47 | yumilla (can) dictate | V - 3rd person masculine singular (form IV) imperfect verb, subjunctive mood
+2:282:48 | huwa he, | PRON - 3rd person masculine singular personal pronoun
+2:282:49 | falyum'lil then let dictate | RSLT - prefixed result particle IMPV - prefixed imperative particle lām V - 3rd person masculine singular (form IV) imperfect verb, jussive mood
+2:282:50 | waliyyuhu his guardian | N - nominative masculine noun PRON - 3rd person masculine singular possessive pronoun
+2:282:51 | bil-ʿadli with justice. | P - prefixed preposition bi N - genitive masculine noun
+2:282:52 | wa-is'tashhidū And call for evidence | CONJ - prefixed conjunction wa (and) V - 2nd person masculine plural (form X) imperative verb PRON - subject pronoun
+2:282:53 | shahīdayni two witnesses | N - accusative masculine dual noun
+2:282:54 | min among | P - preposition
+2:282:55 | rijālikum your men. | N - genitive masculine plural noun PRON - 2nd person masculine plural possessive pronoun
+2:282:56 | fa-in And if | REM - prefixed resumption particle COND - conditional particle
+2:282:57 | lam not | NEG - negative particle
+2:282:58 | yakūnā there are | V - 3rd person masculine dual imperfect verb, jussive mood PRON - subject pronoun
+2:282:59 | rajulayni two men | N - accusative masculine dual noun
+2:282:60 | farajulun then one man | REM - prefixed resumption particle N - nominative masculine indefinite noun
+2:282:61 | wa-im'ra-atāni and two women | CONJ - prefixed conjunction wa (and) N - nominative feminine dual noun
+2:282:62 | mimman of whom | P - preposition REL - relative pronoun
+2:282:63 | tarḍawna you agree | V - 2nd person masculine plural imperfect verb PRON - subject pronoun
+2:282:64 | mina of | P - preposition
+2:282:65 | l-shuhadāi [the] witnesses, | N - genitive masculine plural noun
+2:282:66 | an (so) that (if) | SUB - subordinating conjunction
+2:282:67 | taḍilla [she] errs, | V - 3rd person feminine singular imperfect verb, subjunctive mood
+2:282:68 | iḥ'dāhumā one of the two, | N - nominative feminine noun PRON - 3rd person masculine dual possessive pronoun
+2:282:69 | fatudhakkira then will remind | CONJ - prefixed conjunction fa (and) V - 3rd person feminine singular (form II) imperfect verb, subjunctive mood
+2:282:70 | iḥ'dāhumā one of the two | N - nominative feminine noun PRON - 3rd person masculine dual possessive pronoun
+2:282:71 | l-ukh'rā the other. | N - accusative feminine singular noun
+2:282:72 | walā And not | CONJ - prefixed conjunction wa (and) NEG - negative particle
+2:282:73 | yaba (should) refuse | V - 3rd person masculine singular imperfect verb, jussive mood
+2:282:74 | l-shuhadāu the witnesses | N - nominative masculine plural noun
+2:282:75 | idhā when | T - time adverb
+2:282:76 | mā that | SUB - subordinating conjunction
+2:282:77 | duʿū they are called. | V - 3rd person masculine plural passive perfect verb PRON - subject pronoun
+2:282:78 | walā And not | CONJ - prefixed conjunction wa (and) PRO - prohibition particle
+2:282:79 | tasamū (be) weary | V - 2nd person masculine plural imperfect verb, jussive mood PRON - subject pronoun
+2:282:80 | an that | SUB - subordinating conjunction
+2:282:81 | taktubūhu you write it - | V - 2nd person masculine plural imperfect verb, subjunctive mood PRON - subject pronoun PRON - 3rd person masculine singular object pronoun
+2:282:82 | ṣaghīran small | N - accusative masculine singular indefinite noun
+2:282:83 | aw or | CONJ - coordinating conjunction
+2:282:84 | kabīran large | N - accusative masculine singular indefinite noun
+2:282:85 | ilā for | P - preposition
+2:282:86 | ajalihi its term. | N - genitive masculine noun PRON - 3rd person masculine singular possessive pronoun
+2:282:87 | dhālikum That | DEM - 2nd person masculine plural demonstrative pronoun
+2:282:88 | aqsaṭu (is) more just | N - nominative masculine singular noun
+2:282:89 | ʿinda near | LOC - accusative location adverb
+2:282:90 | l-lahi Allah, | PN - genitive proper noun -> Allah
+2:282:91 | wa-aqwamu and more upright | CONJ - prefixed conjunction wa (and) N - nominative masculine singular noun
+2:282:92 | lilshahādati for evidence | P - prefixed preposition lām N - genitive feminine noun
+2:282:93 | wa-adnā and nearer | CONJ - prefixed conjunction wa (and) N - nominative masculine singular noun
+2:282:94 | allā that not | SUB - subordinating conjunction NEG - negative particle
+2:282:95 | tartābū you (have) doubt, | V - 2nd person masculine plural (form VIII) imperfect verb, subjunctive mood PRON - subject pronoun
+2:282:96 | illā except | EXP - exceptive particle
+2:282:97 | an that | SUB - subordinating conjunction
+2:282:98 | takūna be | V - 3rd person feminine singular imperfect verb, subjunctive mood
+2:282:99 | tijāratan a transaction | N - accusative feminine indefinite noun
+2:282:100 | ḥāḍiratan present, | ADJ - accusative feminine indefinite active participle
+2:282:101 | tudīrūnahā you carry out | V - 2nd person masculine plural (form IV) imperfect verb PRON - subject pronoun PRON - 3rd person feminine singular object pronoun
+2:282:102 | baynakum among you, | LOC - accusative location adverb PRON - 2nd person masculine plural possessive pronoun
+2:282:103 | falaysa then not | REM - prefixed resumption particle V - 3rd person masculine singular perfect verb
+2:282:104 | ʿalaykum on you | P - preposition PRON - 2nd person masculine plural object pronoun
+2:282:105 | junāḥun any sin | N - nominative masculine indefinite noun
+2:282:106 | allā that not | SUB - subordinating conjunction NEG - negative particle
+2:282:107 | taktubūhā you write it. | V - 2nd person masculine plural imperfect verb, subjunctive mood PRON - subject pronoun PRON - 3rd person feminine singular object pronoun
+2:282:108 | wa-ashhidū And take witness | REM - prefixed resumption particle V - 2nd person masculine plural (form IV) imperative verb PRON - subject pronoun
+2:282:109 | idhā when | T - time adverb
+2:282:110 | tabāyaʿtum you make commercial transaction. | V - 2nd person masculine plural (form VI) perfect verb PRON - subject pronoun
+2:282:111 | walā And not | REM - prefixed resumption particle NEG - negative particle
+2:282:112 | yuḍārra (should) be harmed | V - 3rd person masculine singular (form III) passive imperfect verb, subjunctive mood
+2:282:113 | kātibun (the) scribe | N - nominative masculine indefinite active participle
+2:282:114 | walā and not | CONJ - prefixed conjunction wa (and) NEG - negative particle
+2:282:115 | shahīdun (the) witness, | N - nominative masculine singular indefinite noun
+2:282:116 | wa-in and if | REM - prefixed resumption particle COND - conditional particle
+2:282:117 | tafʿalū you do, | V - 2nd person masculine plural imperfect verb, jussive mood PRON - subject pronoun
+2:282:118 | fa-innahu then indeed it | RSLT - prefixed result particle ACC - accusative particle PRON - 3rd person masculine singular object pronoun
+2:282:119 | fusūqun (is) sinful conduct | N - nominative masculine indefinite noun
+2:282:120 | bikum for you, | P - prefixed preposition bi PRON - 2nd person masculine plural personal pronoun
+2:282:121 | wa-ittaqū and fear | CONJ - prefixed conjunction wa (and) V - 2nd person masculine plural (form VIII) imperative verb PRON - subject pronoun
+2:282:122 | l-laha Allah. | PN - accusative proper noun -> Allah
+2:282:123 | wayuʿallimukumu And teaches | REM - prefixed resumption particle V - 3rd person masculine singular (form II) imperfect verb PRON - 2nd person masculine plural object pronoun
+2:282:124 | l-lahu Allah. | PN - nominative proper noun -> Allah
+2:282:125 | wal-lahu And Allah | CONJ - prefixed conjunction wa (and) PN - nominative proper noun -> Allah
+2:282:126 | bikulli of every | P - prefixed preposition bi N - genitive masculine noun
+2:282:127 | shayin thing | N - genitive masculine indefinite noun
+2:282:128 | ʿalīmun (is) All-Knower. | N - nominative masculine singular indefinite noun
+
+## 2:284
+2:284:1 | lillahi To Allah (belongs) | P - prefixed preposition lām PN - genitive proper noun -> Allah
+2:284:2 | mā whatever | REL - relative pronoun
+2:284:3 | fī (is) in | P - preposition
+2:284:4 | l-samāwāti the heavens | N - genitive feminine plural noun
+2:284:5 | wamā and whatever | CONJ - prefixed conjunction wa (and) REL - relative pronoun
+2:284:6 | fī (is) in | P - preposition
+2:284:7 | l-arḍi the earth. | N - genitive feminine noun -> Earth
+2:284:8 | wa-in And if | REM - prefixed resumption particle COND - conditional particle
+2:284:9 | tub'dū you disclose | V - 2nd person masculine plural (form IV) imperfect verb, jussive mood PRON - subject pronoun
+2:284:10 | mā what | REL - relative pronoun
+2:284:11 | fī (is) in | P - preposition
+2:284:12 | anfusikum yourselves | N - genitive feminine plural noun PRON - 2nd person masculine plural possessive pronoun
+2:284:13 | aw or | CONJ - coordinating conjunction
+2:284:14 | tukh'fūhu you conceal it, | V - 2nd person masculine plural (form IV) imperfect verb, jussive mood PRON - subject pronoun PRON - 3rd person masculine singular object pronoun
+2:284:15 | yuḥāsib'kum will call you to account | V - 3rd person masculine singular (form III) imperfect verb, jussive mood PRON - 2nd person masculine plural object pronoun
+2:284:16 | bihi for it | P - prefixed preposition bi PRON - 3rd person masculine singular personal pronoun
+2:284:17 | l-lahu Allah. | PN - nominative proper noun -> Allah
+2:284:18 | fayaghfiru Then, He will forgive | REM - prefixed resumption particle V - 3rd person masculine singular imperfect verb
+2:284:19 | liman [to] whom | P - prefixed preposition lām REL - relative pronoun
+2:284:20 | yashāu He wills, | V - 3rd person masculine singular imperfect verb
+2:284:21 | wayuʿadhibu and He will punish | CONJ - prefixed conjunction wa (and) V - 3rd person masculine singular (form II) imperfect verb
+2:284:22 | man whom | REL - relative pronoun
+2:284:23 | yashāu He wills. | V - 3rd person masculine singular imperfect verb
+2:284:24 | wal-lahu And Allah | REM - prefixed resumption particle PN - nominative proper noun -> Allah
+2:284:25 | ʿalā on | P - preposition
+2:284:26 | kulli every | N - genitive masculine noun
+2:284:27 | shayin thing | N - genitive masculine indefinite noun
+2:284:28 | qadīrun (is) All-Powerful. | N - nominative masculine indefinite noun
+
+## 99:1
+99:1:1 | idhā When | T - time adverb
+99:1:2 | zul'zilati is shaken | V - 3rd person feminine singular passive perfect verb
+99:1:3 | l-arḍu the earth | N - nominative feminine noun -> Earth
+99:1:4 | zil'zālahā (with) its earthquake, | N - accusative masculine noun PRON - 3rd person feminine singular possessive pronoun
+99:2:1 | wa-akhrajati And brings forth | CONJ - prefixed conjunction wa (and) V - 3rd person feminine singular (form IV) perfect verb
+99:2:2 | l-arḍu the earth | N - nominative feminine noun -> Earth
+99:2:3 | athqālahā its burdens, | N - accusative masculine plural noun PRON - 3rd person feminine singular possessive pronoun
+99:3:1 | waqāla And says | CONJ - prefixed conjunction wa (and) V - 3rd person masculine singular perfect verb
+99:3:2 | l-insānu man, | N - nominative masculine noun
+99:3:3 | mā "What | INTG - interrogative noun
+99:3:4 | lahā (is) with it?" | P - prefixed preposition lām PRON - 3rd person feminine singular personal pronoun
+99:4:1 | yawma-idhin That Day, | T - time adverb
+99:4:2 | tuḥaddithu it will report | V - 3rd person feminine singular (form II) imperfect verb
+99:4:3 | akhbārahā its news, | N - accusative masculine plural noun PRON - 3rd person feminine singular possessive pronoun
+99:5:1 | bi-anna Because | P - prefixed preposition bi ACC - accusative particle
+99:5:2 | rabbaka your Lord | N - accusative masculine noun PRON - 2nd person masculine singular possessive pronoun
+99:5:3 | awḥā inspired | V - 3rd person masculine singular (form IV) perfect verb
+99:5:4 | lahā [to] it. | P - prefixed preposition lām PRON - 3rd person feminine singular personal pronoun
+99:6:1 | yawma-idhin That Day | T - time adverb
+99:6:2 | yaṣduru will proceed | V - 3rd person masculine singular imperfect verb
+99:6:3 | l-nāsu the mankind | N - nominative masculine plural noun
+99:6:4 | ashtātan (in) scattered groups | N - accusative masculine plural indefinite noun
+99:6:5 | liyuraw to be shown | PRP - prefixed particle of purpose lām V - 3rd person masculine plural (form IV) passive imperfect verb, subjunctive mood PRON - subject pronoun
+99:6:6 | aʿmālahum their deeds. | N - accusative masculine plural noun PRON - 3rd person masculine plural possessive pronoun
+
+## 99:2
+99:1:1 | idhā When | T - time adverb
+99:1:2 | zul'zilati is shaken | V - 3rd person feminine singular passive perfect verb
+99:1:3 | l-arḍu the earth | N - nominative feminine noun -> Earth
+99:1:4 | zil'zālahā (with) its earthquake, | N - accusative masculine noun PRON - 3rd person feminine singular possessive pronoun
+99:2:1 | wa-akhrajati And brings forth | CONJ - prefixed conjunction wa (and) V - 3rd person feminine singular (form IV) perfect verb
+99:2:2 | l-arḍu the earth | N - nominative feminine noun -> Earth
+99:2:3 | athqālahā its burdens, | N - accusative masculine plural noun PRON - 3rd person feminine singular possessive pronoun
+99:3:1 | waqāla And says | CONJ - prefixed conjunction wa (and) V - 3rd person masculine singular perfect verb
+99:3:2 | l-insānu man, | N - nominative masculine noun
+99:3:3 | mā "What | INTG - interrogative noun
+99:3:4 | lahā (is) with it?" | P - prefixed preposition lām PRON - 3rd person feminine singular personal pronoun
+99:4:1 | yawma-idhin That Day, | T - time adverb
+99:4:2 | tuḥaddithu it will report | V - 3rd person feminine singular (form II) imperfect verb
+99:4:3 | akhbārahā its news, | N - accusative masculine plural noun PRON - 3rd person feminine singular possessive pronoun
+99:5:1 | bi-anna Because | P - prefixed preposition bi ACC - accusative particle
+99:5:2 | rabbaka your Lord | N - accusative masculine noun PRON - 2nd person masculine singular possessive pronoun
+99:5:3 | awḥā inspired | V - 3rd person masculine singular (form IV) perfect verb
+99:5:4 | lahā [to] it. | P - prefixed preposition lām PRON - 3rd person feminine singular personal pronoun
+99:6:1 | yawma-idhin That Day | T - time adverb
+99:6:2 | yaṣduru will proceed | V - 3rd person masculine singular imperfect verb
+99:6:3 | l-nāsu the mankind | N - nominative masculine plural noun
+99:6:4 | ashtātan (in) scattered groups | N - accusative masculine plural indefinite noun
+99:6:5 | liyuraw to be shown | PRP - prefixed particle of purpose lām V - 3rd person masculine plural (form IV) passive imperfect verb, subjunctive mood PRON - subject pronoun
+99:6:6 | aʿmālahum their deeds. | N - accusative masculine plural noun PRON - 3rd person masculine plural possessive pronoun
