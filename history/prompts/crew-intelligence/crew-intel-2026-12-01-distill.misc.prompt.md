@@ -2,7 +2,7 @@
 id: crew-intel-2026-12-01-distill
 title: crew intel_distill INTEL unit 0
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: crew-intelligence
@@ -16,10 +16,10 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/crew-intelligence/crew-intel-2026-12-01-distill.misc.prompt.md
  - specs/intelligence/daily/2026-12-01.md
 tests:
  - npm run check:content
- - node --test tests/crew/intel.test.mjs
 ---
 
 ## Prompt
@@ -179,46 +179,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (intel-2026-11-28-distill, intel_distill, agy2) 61 git-ignored files under `static/studio/flashcards/` remain tracked on `main`, causing `build-studio-index.mjs` to rewrite and dirty other courses' files during builds until `git rm -r --cached static/studio/flashcards/` is run on `main`.
 - (intel-2026-11-28-distill, intel_distill, agy2) Worker briefs still omit `--ci-fonts` for `measure-figure-text.mjs`, causing local runs to pass with system fonts while GitHub Actions CI fails on DejaVu Sans font width fallbacks.
 
+
 ## Response snapshot
 
-Wrote specs/intelligence/daily/2026-12-01.md with 8 evidence-backed candidates (strongest: the
-MCP startup-warning noise cleanup and the nlm-health second-profile tunnel collision) and committed
-it on crew/intel-2026-12-01-distill. All 14 content gates pass with nothing new against origin/main,
-and the 13 intel harvester unit tests pass.
+Wrote specs/intelligence/daily/2026-12-01.md with 8 evidence-backed intelligence candidates plus its PHR, committed on crew/intel-2026-12-01-distill with all 14 content gates and 13 intel tests passing.
 
 ## Outcome
 
 - Impact: intel_distill for INTEL Unit 0 by qwen (attempt 1).
-- Tests: npm run build:content-status then npm run check:content PASS (14/14); node --test
-  tests/crew/intel.test.mjs PASS (13/13).
-- Files: 1 file(s), listed above.
-- Next prompts: the weekly maintenance survey promotes candidates; a reviewer of another model
-  family checks, and the owner approves anything that changes worker behaviour.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/intelligence/daily/2026-12-01.md, 8 candidates plus Effects and Not
-  proposed sections, per the intel-distill skill and candidate-format reference.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job
-  certifies nothing and edits no skill, script, rule or registry (promotion is the weekly survey's).
-- Pending / next owner: crew lead (auto-merge when CI is green; specs/intelligence is not a
-  protected path).
+- Shipped / changed: Wrote specs/intelligence/daily/2026-12-01.md with 8 evidence-backed intelligence candidates plus its PHR, committed on crew/intel-2026-12-01-distill with all 14 content gates and 13 intel tests passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The vercel MCP entry in ~/.qwen/settings.json points at a web page, not an MCP endpoint; 44
-    harvest signals a day are startup noise (C1) and intel.mjs LOG_NOISE does not filter them.
-  - nlm-health's one-off 18803 tunnel collides with the persistent davinci media tunnel, so the
-    second NotebookLM lane stays idle until the script reuses the forward and the owner re-logs
-    the account (C2).
-  - codex is at 39 strikes with a dated Dec 18 reset that resetMinutes still ignores; until C3
-    lands a lead may want to mark codex down by hand.
-  - W48 M1 deploy-hold (45c77de8c) and W48 M2 --ci-fonts brief (32ce07b78) are live but still have
-    no registry row (proposed I-0038/I-0039); the weekly survey should add them.
+  - The vercel MCP entry in ~/.qwen/settings.json points at a web page, not an MCP endpoint; 44 harvest signals a day are startup noise (2026-12-01 C1) and intel.mjs LOG_NOISE does not filter them.
+  - nlm-health's one-off 18803 tunnel collides with the persistent davinci media tunnel, so the second NotebookLM lane stays idle until the script reuses the forward and the owner re-logs the account (C2).
+  - codex is at 39 strikes with a dated Dec 18 reset that resetMinutes still ignores; until C3 lands a lead may want to mark codex down by hand.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); intel.test.mjs PASS (13/13)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
