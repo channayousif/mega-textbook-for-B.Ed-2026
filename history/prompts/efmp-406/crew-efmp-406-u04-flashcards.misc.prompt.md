@@ -57,9 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-406-u04-author-conflict1, fix, opencode) Catalog registration, Urdu translation (G4) and independent reviews (G3/G5) for EFMP-406 Unit 4 remain pending per the author job's notes.
 - (efmp-406-u04-author-conflict1, fix, opencode) Shared glossary additions from the author job were staged earlier; if a later job consumes glossary.json, verify the EFMP-406 keys are present and registrations are not duplicated.
 
+
 ## Response snapshot
 
-Authored EFMP-406 Unit 4's bilingual flashcard deck (19 EN + 19 UR cards across topics 4.1 and 4.2), dropped efmp-406/4 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing. Unit 4 has no Urdu mirror yet (G4 pending) and terminology.csv has no EFMP-406 pair, so the Urdu cards reuse the five reviewed `glossary/unit-04.json` `definition_ur` values where they exist and otherwise propose surfaces attested in the unit's concept graph or the course's Urdu corpus; all non-glossary headwords are labelled proposals.
+Authored and committed EFMP-406 Unit 4's bilingual flashcard deck (9 + 10 EN/UR cards for topics 4.1 and 4.2) with its needed-list removal and PHR pair; all 14 content gates pass and the branch holds two conventional commits, unpushed.
 
 ## Outcome
 
@@ -71,13 +72,13 @@ Authored EFMP-406 Unit 4's bilingual flashcard deck (19 EN + 19 UR cards across 
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-406 Unit 4's bilingual flashcard deck (19 EN + 19 UR cards across topics 4.1 and 4.2), dropped efmp-406/4 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. Decks stay outside the review evidence: no tracker row and no gate-evidence refresh was needed or done.
+- Shipped / changed: Authored and committed EFMP-406 Unit 4's bilingual flashcard deck (9 + 10 EN/UR cards for topics 4.1 and 4.2) with its needed-list removal and PHR pair; all 14 content gates pass and the branch holds two conventional commits, unpushed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - the G4 urdu-mirror job must reconcile this deck's `ur` arrays with its own translated topic files (mode: this deck uses نمط, matching the published Urdu topics; the Unit 2 deck used طرز). Non-glossary Urdu headwords are proposals, not bank-approved terminology.
-  - the five staged unit-04 glossary terms are still absent from root glossary.json; verify keys and registrations before any job consumes that file (author-r1 note).
-  - `measure-figure-text.mjs` is still unrun on the four unit-04 SVGs; a visual job owes it before figures are accepted. This job added or edited no SVG.
+  - Unit 4 has no Urdu mirror yet (G4 pending) and no terminology.csv pair; the deck's ur arrays reuse the five reviewed glossary/unit-04.json definition_ur values but the other headwords are translator proposals (note نمط here vs the Unit 2 deck's طرز for mode), so the G4 urdu-mirror job must reconcile them against its own translated topic files.
+  - The five unit-04 glossary terms (Digital reading, Social media, Meta-analysis, Qualitative study, Licence) are still absent from root glossary.json; a job permitted to edit it should add them and keep the deck's wording in step.
+  - `measure-figure-text.mjs` is still unrun on the four unit-04 SVGs (a visual job owes it; this job added or edited no SVG, so it was not due here).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
