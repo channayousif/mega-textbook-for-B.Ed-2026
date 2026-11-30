@@ -1,0 +1,86 @@
+{
+ "id": "efmp-408",
+ "kind": "course",
+ "recipe": {
+  "name": "teaser",
+  "version": 3
+ },
+ "course_code": "EFMP-408",
+ "semester": 4,
+ "title": {
+  "en": "Educational Assessment and Evaluation (EFMP-408)",
+  "ur": "تعلیمی جانچ اور تشخیص (EFMP-408)"
+ },
+ "sources": [
+  "docs/semester-4/efmp-408/course-overview.mdx",
+  "catalog/courses.json"
+ ],
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, posters and screens are plain, blurred and unreadable. Recipe v2: in shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "narrator": {
+  "name": "presenter and voice-over",
+  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a navy blue shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "visual": "In a bright teacher-training college classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a cream dupatta covering her hair closes a plain notebook on her desk, looks up thoughtfully, then turns to the camera; quick push-in to a close-up as student teachers sit at wooden desks behind her."
+  },
+  {
+   "n": 2,
+   "beat": "learn",
+   "visual": "Smooth dolly shot along rows of wooden desks where a woman teacher in a modest dupatta moves between pupils in school uniform, leaning in to watch them work and ask questions; every notebook page is blurred and unreadable."
+  },
+  {
+   "n": 3,
+   "beat": "learn",
+   "visual": "Tracking shot through a classroom where pupils in uniform and girls in dupattas sit apart at wooden desks writing a test on blurred answer sheets, while a woman teacher in a modest dupatta walks slowly between the rows; every sheet is blurred and unreadable."
+  },
+  {
+   "n": 4,
+   "beat": "why",
+   "visual": "Rising crane shot over a sunlit classroom where a small group of teachers in modest dress sit in a circle with blurred papers, discussing results and nodding; focused, cooperative atmosphere."
+  },
+  {
+   "n": 5,
+   "beat": "cta",
+   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+  }
+ ],
+ "locales": {
+  "ur": {
+   "narration": [
+    "سبق تو پورا پڑھایا، مگر کیا بچوں نے واقعی سیکھا؟ یہ جانچنا کیسے ہے؟",
+    "اس کورس میں آپ assessment اور evaluation کا فرق، اور formative اور summative جانچ سمجھیں گے۔",
+    "test items بنانا، alternative assessment techniques، اور نتائج کی تشریح، تاکہ ہر فیصلہ شواہد پر ہو۔",
+    "پاکستانی اسکولوں میں fairness، validity اور اخلاقی جانچ، تاکہ روزمرہ تدریسی فیصلے شواہد سے ہوں۔",
+    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+   ],
+   "end_card": {
+    "headline": "تعلیمی جانچ اور تشخیص (EFMP-408)",
+    "cta": "پورا کورس مفت پڑھیں"
+   },
+   "youtube_title": "کیا بچوں نے واقعی سیکھا؟ تعلیمی جانچ اور تشخیص | EFMP-408",
+   "keywords": [
+    "educational assessment",
+    "تعلیمی جانچ اور تشخیص",
+    "B.Ed notes Urdu",
+    "بی ایڈ",
+    "assessment and evaluation",
+    "formative assessment",
+    "summative assessment",
+    "test items",
+    "EFMP-408"
+   ],
+   "course_summary": "سمسٹر 4 کا یہ پیشہ ورانہ کورس بتاتا ہے کہ کلاس روم کے اساتذہ سیکھنے، جانچ اور تشخیص کو کیسے جوڑتے ہیں۔ آپ formative اور summative جانچ سمجھیں گے اور دیکھیں گے کہ جانچ کے شواہد روزمرہ تدریسی فیصلوں میں کیسے مدد دیتے ہیں۔ کورس میں test items بنانے، alternative classroom assessment techniques، نتائج کی تشریح، اور پاکستانی اسکولوں میں fairness، validity اور اخلاقی طریقوں کی عملی مہارتیں شامل ہیں۔",
+   "objectives": [
+    "جانچ (assessment) کا تصور اور اس کی نوعیت سمجھ سکیں گے۔",
+    "standardized اور classroom tests میں فرق کر سکیں گے۔",
+    "اہداف کو سیکھنے کی جانچ کے ساتھ جوڑ سکیں گے۔",
+    "مختلف سطحوں کے test items بنا اور ان کا تجزیہ کر سکیں گے۔",
+    "مختلف alternative classroom assessment techniques سمجھ سکیں گے۔",
+    "مختلف assessment techniques کے test scores اور نتائج کی تشریح کر سکیں گے۔"
+   ]
+  }
+ }
+}
