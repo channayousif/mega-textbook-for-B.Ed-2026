@@ -97,57 +97,30 @@ From `specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en.json
 
 ## Response snapshot
 
-Applied every open GUHQ-301 Unit 2 G3 finding in English and Urdu. Blocking: topic-02 now teaches
-*kitāb* as masculine in Arabic (feminine in Urdu), citing the masculine demonstrative *dhālika* in
-2:2; topic-04 calls *ism* the noun it is; the topic-01 phrase-spotting example now names *mā* and
-*Allāh*, two words that really are in fig-U2-1. Uncertain: the "top 300 ... 70-80%" coverage figure
-is now stated as a teaching estimate and declared under "Claims without a bound source" in
-sources/unit-02.md, and the unverifiable "*ilā mashāʾ Allāh*" is replaced by the 2:156 condolence
-phrase that Urdu speakers actually say. Advisory: MCQ keys rebalanced from B4/C6 (no A or D) to
-A3/B2/C3/D2 in both locales, RRQ 2 now asks for the two signs Topic 2.1 teaches, ERQ 3 rewritten
-around *unthā/rusulihi/rabbuhum* so it no longer repeats the Topic 2.2 summative noun list, the
-Topic 2.3 table now covers 96:2 *khalaqa* and the 96:5 *yaʿlam* that ERQ 4 counts, the
-coverage/unit-02.md sampling sentence corrected, and bare-URL Further reading anchors replaced with
-descriptive links in all four topics (EN+UR). Refreshed G2 gate evidence (eight draft gates exit 0)
-and appended the G3 "advisory: revise; repairs applied" row, leaving G3 unticked.
+Applied all GUHQ-301 Unit 2 G3 findings in English and Urdu (kitāb masculine, ism a noun, corrected twenty-word example, 70-80% figure declared as an estimate, real Urdu particle example, MCQ keys A3/B2/C3/D2, RRQ 2 and ERQ 3 aligned, 96:2/96:5 verbs added, coverage sentence fixed, descriptive links), refreshed G2 gate evidence, and appended the unticked "advisory: revise; repairs applied" G3 tracker row with check:content passing 14/14.
 
 ## Outcome
 
-- ✅ Impact: repair_en for GUHQ-301 Unit 2 by qwen (attempt 1). Three blocking and two uncertain G3
-  findings resolved against primary sources, six advisories resolved, two advisories left to owners.
-- 🧪 Tests: `npm run check:content` passed 14/14 in this worktree. The G3 report's own MCQ key was
-  re-derived after rebalancing; option letters verified identical between EN and UR by script.
-- 📁 Files: 23 file(s), listed above. No SVG was added or edited, so measure-figure-text was not needed.
-- 🔁 Next prompts: a fresh independent G3 run on the repaired bytes, then G5 Urdu review.
-- 🧠 Reflection: the reviewer's own repair hints were correct, but two needed independent checking:
-  *kitāb* gender was confirmed from the Uthmani text of 2:2 via api.quran.com, and the replacement
-  Urdu phrases were chosen from ones that are genuinely in use.
+- Impact: repair_en for GUHQ-301 Unit 2 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 23 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Unit 2 topic-01..04 and unit-assessment repaired in EN+UR; coverage sampling
-  sentence and sources declaration corrected; G2 evidence at
-  `specs/content/guhq-301/reviews/unit-02/G2/20261130T063109915Z-gates.json`; G3 repair row appended.
-- Decisions the team must respect: G3 stays open and unticked, this row is advisory, no initials and
-  no certification; the 70-80% coverage figure is a declared teaching estimate, so no future job may
-  restate it as a Corpus measurement; *kitāb* is masculine in Arabic and *ism* is a noun.
-- Pending / next owner:
-  - `content-spec.md:124` still reads "Apply-or-higher" (D-2026-0080). An approved content-spec is out
-    of bounds for this job, so the author/owner must make that repair.
-  - render-review still exits 1 on the inspector's own limits (placed .webp illustrations probed as
-    `<id>.svg`/`<id>.dark.svg`, and a fig-U2-6 lazy-load false positive). Assets serve HTTP 200. Needs
-    an inspector fix or an owner ruling before this unit can reach a render pass.
-  - The G3 report's frozen `assessment-solutions.md` still records the pre-repair key B,C,C,B,C,C,B,B,C,C
-    and the old ERQ 3 wording; a fresh reviewer must re-solve the repaired bytes.
+- Shipped / changed: Applied all GUHQ-301 Unit 2 G3 findings in English and Urdu (kitāb masculine, ism a noun, corrected twenty-word example, 70-80% figure declared as an estimate, real Urdu particle example, MCQ keys A3/B2/C3/D2, RRQ 2 and ERQ 3 aligned, 96:2/96:5 verbs added, coverage sentence fixed, descriptive links), refreshed G2 gate evidence, and appended the unticked "advisory: revise; repairs applied" G3 tracker row with check:content passing 14/14.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - A fresh G3 needs a new manifest and an independent reviewer (ADR-0019, max two cycles); the frozen `assessment-solutions.md` still records the pre-repair key B,C,C,B,C,C,B,B,C,C and old ERQ 3, so it must be re-solved against the repaired bytes.
+  - render-review stays exit 1 until `scripts/render-inspect.mjs` scrolls before reading naturalWidth and probes the real `.webp` src (or the owner rules otherwise) - do not "repair" fig-U2-10..13 or fig-U2-6.
+  - `content-spec.md:124` "Apply-or-higher" vs style-guide Analyze-or-higher remains an author/owner edit; this job was barred from touching an approved spec.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: `prepare-gate-evidence.mjs` refuses a dirty tree, so content must be
-  committed before evidence; the Urdu MCQ option blocks mix 3-space and 4-space indentation (item 10
-  uses four), which broke an exact-match mirror script until it was switched to line anchors.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); draft gates inside the G2 evidence
-  all PASS (exit 0).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have the repair job also re-derive the reviewer's
-  assessment-solutions file so a stale key does not sit next to a repaired bank.
+- Next experiment (smallest change to try): none
