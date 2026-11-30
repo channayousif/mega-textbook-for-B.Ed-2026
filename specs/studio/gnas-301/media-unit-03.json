@@ -307,7 +307,7 @@
    "uploaded_at": "2026-11-28T21:10:09Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -349,6 +349,12 @@
      "date": "2026-11-29",
      "notes": "Urdu script throughout (no Devanagari). Covers the 85 dB damage zone, the logarithmic decibel ladder (72 to 88 dB about forty times), the health impacts beyond hearing (cardiovascular, sleep, school performance, stress hormone) and the closing action of measuring with a free app and teaching sensitive hours when traffic is low. No self-check or summative answer, no invented statistics.",
      "urdu_flag": "Technical terms were spoken as Urdu transliterations rather than kept in English Latin letters as ruled: hearing loss came out as \"کشور ہیارنگ لاؤس\", logarithmic as \"لاغرتمک\", cardiovascular as \"غلبی\", and \"forty times\" as \"40 گناہ\". Urdu-reader check recommended before wider rollout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-11-30",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U, contains_synthetic_media set; tags accepted as a comma string (no array/string mismatch this run); embed check deferred to the placement build"
     }
    },
    "history": [
@@ -375,6 +381,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T19:24:27.812Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-30T00:24:12.337Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-30T00:24:22.042Z"
     }
    ],
    "topic": 2,
@@ -390,7 +404,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.m4a",
    "sha256": "b0fa87469578ff6ce7770b5f6f198654a18fcdb97ed5dbff719f1420a926f893",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "lcMoSPPj95E",
+   "uploaded_at": "2026-11-30T00:24:12Z"
   },
   {
    "state": "qa2-pass",
@@ -946,12 +962,35 @@
    "uploaded_at": "2026-11-28T20:09:39Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-11-30",
+     "notes": "Every node matches topic-01: the six pollutants with sources and effects, the WHO 4.2 million / 99% figures and 2021 guidelines, the Lahore smog causes and inversion, and the source-pathway-receptor controls. Three labels corrected in en_fix: the misconception node had the claim reversed (now the topic wording Clean air means air you cannot see); the AQI node was the correction not a misconception, reframed to the misconception the topic refutes (The eye and the calendar measure air quality); School children was not among the surveyed vulnerable groups, replaced with the topic-grounded Pupils kept home on hazardous days. Urdu labels for every node follow owner register v2 (English technical terms), matching the placed Urdu study guide. No quiz answer or rubric content."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:03.925Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-30T00:21:20.256Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-30T00:21:20.306Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-30T00:22:32.894Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-11-30T00:22:46.816Z"
     }
    ],
    "topic": 1,
@@ -961,7 +1000,11 @@
    "alt": "Mind map of air pollution: the chain, the six pollutants, the Lahore smog case and the three control links.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t1-en-mindmap"
+   "key": "t1-en-mindmap",
+   "artifact_id": "d3bf10c3-101c-4136-ad28-f476960bbf32",
+   "file": "~/studio-media/gnas-301/unit-03/topic-01/t1-en-mindmap.json",
+   "sha256": "f8f6d53bd3d5df962083eadd8941634477400cb1d4e9f0835c552059826e067c",
+   "asset_path": "/studio/gnas-301/unit-03/topic-01/mindmap.en.json"
   },
   {
    "state": "planned",
