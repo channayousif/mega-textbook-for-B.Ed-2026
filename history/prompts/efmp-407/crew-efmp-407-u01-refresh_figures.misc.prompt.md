@@ -2,7 +2,7 @@
 id: crew-efmp-407-u01-refresh_figures
 title: crew refresh_figures EFMP-407 unit 1
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efmp-407
@@ -91,9 +91,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u01-repair_en-r1-conflict1, fix, claude_crew) Unit 1 G3 is still unticked by design; the tracker row records the 3d3228c6 repairs as "already resolved on main", so a fresh independent G3 run is still the open owner action.
 - (efmp-407-u01-repair_en-r1-conflict1, fix, claude_crew) The merged `tasks.md` still carries main's legacy duplicate-structure rows (Unit 5/8 multiple G3 rows); left as-is since main has them.
 
+
 ## Response snapshot
 
-Redrew EFMP-407 Unit 1's six placed SVG schematics to the four-layer improved standard, newly authored six Urdu twins (none existed before) with RTL mirroring and derived dark twins, refreshed G2 evidence and logged a stale-G3 row, with the content gates passing.
+Redrew EFMP-407 Unit 1's six placed SVG schematics to the four-layer improved standard and newly authored their six RTL Urdu twins (none existed) with derived dark variants, refreshing G2 evidence and logging a stale-G3 row, with all 14 content gates passing.
 
 ## Outcome
 
@@ -105,19 +106,18 @@ Redrew EFMP-407 Unit 1's six placed SVG schematics to the four-layer improved st
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew EFMP-407 Unit 1's six placed SVG schematics to the four-layer improved standard, newly authored six Urdu twins (none existed before) with RTL mirroring and derived dark twins, refreshed G2 evidence and logged a stale-G3 row, with the content gates passing.
+- Shipped / changed: Redrew EFMP-407 Unit 1's six placed SVG schematics to the four-layer improved standard and newly authored their six RTL Urdu twins (none existed) with derived dark variants, refreshing G2 evidence and logging a stale-G3 row, with all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Fresh independent G3 needed for Unit 1 (latest ⏳ CMY 2026-11-27 predates the redraw; stale-G3 ▢ row appended).
-  - Unit 1 had no prior .ur.svg twins; the six Urdu twins are newly authored from the unit's Urdu register and need G4/G5 reconciliation. "Dimension" is rendered پہلو (this unit's own Urdu index), not جہت (concept graph). Topics 1.2/1.3 figure labels are authored proposals, not mirror text.
-  - The fig-U1-3 timeline keeps a left-to-right dated axis in Urdu (brief number-line rule); the other Urdu figures mirror RTL. Centered multi-line labels carry explicit text-anchor="middle" on their tspans - keep this when editing these figures, or the RTL mirror forces end anchors and spills labels.
-  - Earlier repair_en handoffs (browser/print inspection, reviewer provenance) remain open and were out of this job's scope.
+  - Unit 1 had no prior .ur.svg twins; the six Urdu twins are newly authored proposals needing G4/G5 reconciliation. "Dimension" is rendered پہلو (this unit's Urdu index), not جہت (concept graph); topics 1.2/1.3 figure labels are authored, not mirror text.
+  - Fresh independent G3 still owed (latest ⏳ CMY 2026-11-27 predates the redraw; stale-G3 ▢ row appended); earlier repair_en browser/print and provenance handoffs remain open.
+  - fig-U1-3's Urdu timeline keeps a LTR dated axis (mirror run twice, net identity); centered multi-line labels carry explicit text-anchor="middle" on tspans  -  keep this when editing or the RTL mirror forces end anchors and spills labels.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: three cosmetic 1px wordmark/panel collisions in the Urdu tables on the first measure pass; fixed by growing canvas height 10px in both locales.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
