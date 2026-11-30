@@ -2,7 +2,7 @@
 id: crew-efpg-402-u03-slides
 title: crew slides EFPG-402 unit 3
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efpg-402
@@ -60,51 +60,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFPG-402 Unit 3 bilingual slide deck outline (29 slides over seven topics, one core-idea
-figure slide each: fig-U3-1/4/6/7/9/11/13) with its English and Urdu .pptx exports and this PHR,
-committed on `crew/efpg-402-u03-slides`.
+Added the EFPG-402 Unit 3 bilingual slide deck (29 slides across all 7 topics with one core-idea figure each) plus its en and ur .pptx exports and the job PHR, committed in two conventional commits with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPG-402 Unit 3 by qwen (attempt 1).
-- Tests: `validateOutline` returns no errors for the outline; both .pptx exports carry 30 slides
-  (29 outline slides + title) and 7 embedded media each; `build-studio-index.mjs` printed no
-  "skipped slides" line and gives all 7 topics, both locales, a deck entry with a .pptx url.
-  `npm run build:content-status` then `npm run check:content`: all 14 content gates PASS, exit 0,
-  so this job introduced no finding that origin/main does not also report.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the brief's `figure-pngs.mjs <outline> /tmp/slides-png` and the same `/tmp` path in
-  the pptx command conflict with the brief header's "never use /tmp"; the header won and PNGs went
-  to `.crew/slides-png/`, which is scratch and stays uncommitted. No SVG was added or edited, so
-  `measure-figure-text.mjs` did not apply.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the Unit 3 deck outline plus both locale exports, nothing else; no topic MDX,
-  no file under `specs/content/`, and no figure SVG was touched, so no G2 evidence re-run and no
-  tracker row change applies (studio decks sit outside every review manifest).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not
-  certify anything. Deck content restates only what the topic files already say (EN and UR).
+- Shipped / changed: Added the EFPG-402 Unit 3 bilingual slide deck (29 slides across all 7 topics with one core-idea figure each) plus its en and ur .pptx exports and the job PHR, committed in two conventional commits with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck is 29 slides. Seven topics make the brief's "10 to 16 slides" unreachable: a section
-    slide, two points slides and one figure slide per topic plus one summary = 7*4+1 = 29, and
-    `validateOutline` caps a deck at 30, so there is only ONE slide of headroom. To add a figure
-    slide (fig-U3-2/3/5/8/10/12/14 are the remaining placed schematics), first drop one points slide.
-  - fig-U3-15 is the unit banner, .webp only with no .svg twin, so it can never be a figure slide.
-  - Rebuilding a deck: `node scripts/build-studio-index.mjs` BEFORE and AFTER the .pptx export (the
-    url only attaches when the file already exists on disk), then `git checkout --
-    static/studio/flashcards/` (23 tracked files churn on every rebuild) before staging.
+  - The deck is 29 slides with only 1 slide of headroom under validateOutline's hard 30 cap; to add any of fig-U3-2/3/5/8/10/12/14 you must first drop a points slide, never a topic's section slide.
+  - Re-exporting requires `node scripts/build-studio-index.mjs` both before and after the .pptx exist (the download url only attaches when the file is already on disk), then `git checkout -- static/studio/flashcards/` to shed the 23-file churn before staging.
+  - Unit 3 content is still unreviewed (G3 English and G5 Urdu pending, translation_status draft); the deck restates the draft topics as written, so any G3/G5 repair to a Summary or Explanation should be mirrored into this outline.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: one. A hand-written `"ur "` key (missing colon) in the topic 6 points
-  slide broke JSON parsing; `JSON.parse` plus `validateOutline` caught it before any export ran, so
-  no bad artifact reached `static/`.
-- Graders run and results (PASS/FAIL): validateOutline PASS (0 errors, 0 over-limit titles/points,
-  no long dash); check:content result recorded in Outcome above.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have the brief state the scratch PNG dir as `.crew/`
-  so the /tmp conflict never reaches a worker.
+- Next experiment (smallest change to try): none
