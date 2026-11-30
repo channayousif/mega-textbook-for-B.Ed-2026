@@ -91,7 +91,10 @@ export function highlight(type, items, titles = courseTitles()) {
   const n = items.length;
   const e = items[0];
   const ids = items.map((i) => i.id);
-  const link = n === 1 && e.permalink ? e.permalink : (e.permalink ?? '/').replace(/\/unit-\d+\/?$/, '/');
+  const rawLink = n === 1 && e.permalink ? e.permalink : (e.permalink ?? '/').replace(/\/unit-\d+\/?$/, '/');
+  // A teaser's permalink is its YouTube URL, but the card and caption only ever link to the site,
+  // so an external permalink falls back to the home page (check refuses links off textbook.com.pk).
+  const link = /^\/|^https:\/\/textbook\.com\.pk\//.test(rawLink) ? rawLink : '/';
   const code = e.course_code;
   const nameEn = courseName(code, 'en', titles), nameUr = courseName(code, 'ur', titles);
   const h = (cardEn, cardUr, en, ur) => ({ type, ids, card_en: clean(cardEn), card_ur: clean(cardUr), en: clean(en), ur: clean(ur), link });
