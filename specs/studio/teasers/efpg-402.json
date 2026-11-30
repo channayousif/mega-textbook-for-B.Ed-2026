@@ -1,0 +1,78 @@
+{
+ "id": "efpg-402",
+ "kind": "course",
+ "recipe": {
+  "name": "teaser",
+  "version": 3
+ },
+ "course_code": "EFPG-402",
+ "semester": 4,
+ "title": {
+  "en": "Teaching of Science (EFPG-402)",
+  "ur": "سائنس کی تدریس (EFPG-402)"
+ },
+ "sources": [
+  "docs/semester-4/efpg-402/course-overview.mdx",
+  "catalog/courses.json"
+ ],
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government middle school and a simple science laboratory with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, pupils aged nine to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, beakers, picture cards and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "narrator": {
+  "name": "presenter and voice-over",
+  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "visual": "In a bright government middle-school science classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair holds a plain magnifying glass over a leaf on her desk, then turns to the camera; quick push-in to a close-up as pupils in uniform sit at wooden desks behind her."
+  },
+  {
+   "n": 2,
+   "beat": "learn",
+   "visual": "Smooth dolly shot along rows of wooden desks where pupils in uniform and girls in white dupattas examine plain leaves and stones with magnifying glasses in small groups, while a woman teacher in a modest dupatta shows a tablet with a blurred screen; every book, paper and screen is plain, blurred and unreadable."
+  },
+  {
+   "n": 3,
+   "beat": "learn",
+   "visual": "Tracking shot through a simple school science laboratory where pupils in uniform and a woman teacher in a modest dupatta pour clear water between plain unmarked beakers and tend a small potted plant on the bench, while closed blurred notebooks lie beside them; no labels, letters or writing anywhere in the frame."
+  },
+  {
+   "n": 4,
+   "beat": "why",
+   "visual": "Rising crane shot over a shaded school verandah where a woman teacher in a modest dupatta checks pupils' blurred notebooks while pupils in uniform raise their hands and nod, holding plain unmarked picture cards; a curious, cooperative atmosphere."
+  },
+  {
+   "n": 5,
+   "beat": "cta",
+   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+  }
+ ],
+ "locales": {
+  "ur": {
+   "narration": [
+    "سائنس پڑھانا مشکل لگتا ہے؟ بچوں میں تجسس اور مسئلے حل کرنے کی صلاحیت کیسے پیدا کریں؟",
+    "اس کورس میں آپ جدید methods اور approaches، teaching resources اور ICT کا استعمال سیکھیں گے۔",
+    "lesson plans بنائیں، laboratory میں practical work کروائیں، اور micro-teaching اور macro-teaching کی مشق کریں۔",
+    "مناسب tools سے learning کی جانچ سیکھیں؛ مقصد ایسا استاد ہے جو بچوں کو تنقیدی سوچ سکھائے۔",
+    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+   ],
+   "end_card": {
+    "headline": "سائنس کی تدریس (EFPG-402)",
+    "cta": "پورا کورس مفت پڑھیں"
+   },
+   "youtube_title": "سائنس پڑھانا مشکل لگتا ہے؟ سائنس کی تدریس | EFPG-402",
+   "keywords": [
+    "teaching of science",
+    "سائنس کی تدریس",
+    "B.Ed notes Urdu",
+    "بی ایڈ",
+    "general science",
+    "science lesson plan",
+    "science laboratory",
+    "micro-teaching",
+    "EFPG-402"
+   ],
+   "course_summary": "سمسٹر 4 کا یہ pedagogy کورس آپ کو General Science مؤثر انداز میں پڑھانے کے لیے تیار کرتا ہے۔ یہ physics، chemistry، biology اور mathematics سے اخذ کرتا ہے اور سائنس پڑھانے کے طریقوں، resources، lesson planning، laboratory میں practical work اور بچوں کی learning کی جانچ پر توجہ دیتا ہے۔ مقصد ایسا استاد ہے جو بچوں میں تجسس پیدا کرے، انہیں تنقیدی سوچ اور مسئلہ حل کرنا سکھائے۔ مثالیں پاکستان کے National Curriculum 2022-23 for Science کے مطابق چوتھی سے آٹھویں جماعت کی General Science سے لی گئی ہیں۔"
+  }
+ }
+}
