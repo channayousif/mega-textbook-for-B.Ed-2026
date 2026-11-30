@@ -17,7 +17,6 @@ links:
   pr: null
 files:
  - history/prompts/guhq-301/crew-guhq-301-u05-review_en.misc.prompt.md
- - specs/content/guhq-301/tasks.md
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en.json
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/advisory-tracker-row.md
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/assessment-solutions.md
@@ -48,9 +47,9 @@ files:
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/render-inspect.log
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/source-checks.md
  - specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/summary.md
+ - specs/content/guhq-301/tasks.md
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en.json
 ---
 
 ## Prompt
@@ -84,30 +83,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the validated advisory G3 English review of GUHQ-301 Unit 5 (disposition revise: one blocking fact defect - the MCQ 9 stem misstates 113:2 as beginning wa-min sharri - plus nine advisories) with its 29-file evidence folder, an appended advisory tracker row, and this PHR, committed on the branch without ticking G3 or pushing.
+Added the validated advisory G3 English review of GUHQ-301 Unit 5 (disposition revise: one blocking MCQ-9 verse-wording defect plus nine advisories) with its evidence folder, advisory tracker row and PHR, committed without ticking G3 or pushing.
 
 ## Outcome
 
 - Impact: review_en for GUHQ-301 Unit 5 by qwen (attempt 1).
-- Tests: npm run check:content passed (all 14 gates) and review-evidence validate passed (revise) in the job worktree.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 32 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the validated advisory G3 English review of GUHQ-301 Unit 5 (disposition revise: one blocking fact defect plus nine advisories) with its 29-file evidence folder, an appended advisory G3 tracker row in tasks.md, and this PHR, committed on the branch without ticking G3 or pushing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything. No reviewer initials, no signature, G3 not ticked.
+- Shipped / changed: Added the validated advisory G3 English review of GUHQ-301 Unit 5 (disposition revise: one blocking MCQ-9 verse-wording defect plus nine advisories) with its evidence folder, advisory tracker row and PHR, committed without ticking G3 or pushing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Author repair before a fresh G3: MCQ 9 stem must not say 113:2-5 "each begin with wa-min sharri" (113:2 = min sharri, no waw; only 113:3-5 have wa-). Advisories with precise locators in the report: 22:4 quote fidelity, sources "under 15 words" overclaim, register Al-Hilali + Dukes corpus, MCQ key A4/B6 rebalance, topic-01 activity ~35 vs 20 min, 112 equality lesson traceability, bare-URL links, coverage trace omissions.
+  - Author repair before a fresh G3: fix MCQ 9 stem (113:2 = min sharri, no waw); other advisories have precise locators in the report.
   - render-review exit 1 is only the WebP .svg-probe limitation (fig-U5-6/7, all assets HTTP 200, scroll diagnostic clean) - do not repair the WebPs or record a false exit 0; a pass needs an inspector real-src fix or owner ruling.
-  - Core scholarship is sound (Kadir PDF verified, 103:1-3 numbering correct, independent MCQ key matches 10/10); deployed SHA f761c87b6 matched HEAD. Unlike Unit 4, the advisory row IS appended to tasks.md (Units 2/3 pattern); tasks.md is excluded from the input manifest so the bundle stays valid.
+  - Advisory row IS appended to tasks.md (Units 2/3 pattern); G3 stays open/advisory, deployed SHA f761c87b6 matched HEAD; a fresh manifest + fresh independent reviewer recheck is owed (ADR-0019, two-cycle limit).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; review-evidence validate PASS (revise)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
