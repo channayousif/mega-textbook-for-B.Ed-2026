@@ -65,7 +65,7 @@ the 4 expected prompt-only findings until G6 renders them.
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 3 | G1 unit-spec | ▢ | | spec approved (D-2026-0065); row is the evaluator's to set, not the author's |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-305/reviews/unit-03/G2/20261114T065842199Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-305/reviews/unit-03/G2/20261130T183530802Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | |
 | Unit 3 | G4 ur-translation | ▢ | | |
 | Unit 3 | G5 ur-review | ▢ | | |
@@ -197,3 +197,4 @@ the PHR and Paperclip handoff. No G3/G5 certification or publication is claimed.
 | Unit 6 | G3 en-review | ▢ | agent:opencode | advisory: revise; repairs applied; report specs/content/efmp-305/reviews/unit-06/G3/20261108T203238Z-g3-desk-2a3b76c3.json; depth finding is stale (report input hashes predate commit 24d5f43d7; current EN estimates total 149 minutes, within the approved 140-170 band, and check:depth-gate exits 0); research-context advisory needs no edit (caveats preserved); UNICEF full-text retrieval reconfirmed 2026-11-10 with matching SHA-256 and corrected page locators, recorded in reviews/unit-06/G3/20261110-repair-notes.md (source record left unchanged to preserve Unit 1 and Unit 6 G2 evidence bindings); G3 left unticked, no certification |
 | Unit 3 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-305/reviews/unit-03/G3/20261122T175629Z-g3-desk-ced68686.json |
 | Unit 1 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
