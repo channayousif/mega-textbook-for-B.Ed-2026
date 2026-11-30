@@ -53,26 +53,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Drafted the EFMP-409 Urdu teaser script (teaser@3, QG0 pass) and advanced the efmp-409-ur ledger item to scripted awaiting owner approval, with PHR, all committed on the job branch.
+Drafted the EFMP-409 Urdu teaser script (teaser@3, QG0 pass) and advanced efmp-409-ur to scripted awaiting owner approval, with PHR, committed on the job branch.
 
 ## Outcome
 
 - Impact: teaser_script for EFMP-409 Unit 0 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates) before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the EFMP-409 overview uses the heading `## Course outcomes`, which `parseOverview` (scripts/notebook-studio/describe.mjs) does not match (it only matches `## Course learning outcomes`), so QG0 counts 0 learning outcomes. Including an `objectives` array would fail QG0; the ur locale therefore omits `objectives` and keeps `course_summary`, exactly as the sibling scripts gqur-301 and guhq-301 do for the same heading. No gate script, overview or catalog was edited.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Drafted the EFMP-409 Urdu teaser script (teaser@3, QG0 pass) and advanced the efmp-409-ur ledger item to scripted awaiting owner approval, with PHR, all committed on the job branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. No Flow credit before the owner's script approval (FR-012); no public/unlisted/scheduled upload (FR-013).
+- Shipped / changed: Drafted the EFMP-409 Urdu teaser script (teaser@3, QG0 pass) and advanced efmp-409-ur to scripted awaiting owner approval, with PHR, committed on the job branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
   - Owner approval pending via `crew approve-script efmp-409-ur`; no Flow credit before it (FR-012).
-  - Presenter wardrobe is a maroon shalwar kameez with a cream dupatta covering the hair (shots 1 and 5); at clip QA reject any take with readable text, maps, flags or emblems.
-  - Approved identity is sha256 f42b6c790fd2b469f20de33c2fb87428bc68027916b46a811240d933ddc9a018; if the script file changes, `teaser.mjs rehash` while still scripted and ask the owner again.
-  - The ur locale omits `objectives` because the overview heading is `## Course outcomes` (parseOverview only matches `## Course learning outcomes`), matching gqur-301/guhq-301; `course_summary` is present. Do not add an objectives array without a matching overview heading or QG0 will fail.
+  - ur locale omits `objectives` because the overview heading is `## Course outcomes` (parseOverview only matches `## Course learning outcomes`); adding an objectives array fails QG0.
+  - Approved identity sha256 f42b6c790fd2b469f20de33c2fb87428bc68027916b46a811240d933ddc9a018; if the script changes, `teaser.mjs rehash` while still scripted and re-ask the owner.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
