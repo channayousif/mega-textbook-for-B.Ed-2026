@@ -4,13 +4,22 @@ import { QWEN_ROUTING, STAGES, WORKERS, qwenRouting } from '../../scripts/crew/w
 
 // Owner, 2026-11-30 (ADR-0039 amendment): per-stage model for the qwen worker. qwen4-max where
 // judgement dominates or a gate is easy to fail, qwen3.8-flash for the brief-following chores.
+// The media stages that generate and then visually review media stay on max (owner, 2026-11-30).
 const MAX = ['author', 'salvage', 'review_en', 'review_ur', 'translate', 'figures', 'refresh_figures',
-  'plan_illustrations', 'teaser_script', 'intel_distill', 'maint_survey', 'maint_refactor', 'maint_adr', 'maint_review'];
-const FLASH = ['repair_en', 'fix', 'flashcards', 'slides', 'teaser_clips', 'media_assemble', 'media_publish',
-  'studio_media', 'studio_publish', 'audio_overview', 'social_roundup', 'maint_docs', 'maint_skill'];
+  'plan_illustrations', 'teaser_script', 'teaser_clips', 'studio_media', 'audio_overview',
+  'intel_distill', 'maint_survey', 'maint_refactor', 'maint_adr', 'maint_review'];
+const FLASH = ['repair_en', 'fix', 'flashcards', 'slides', 'media_assemble', 'media_publish',
+  'studio_publish', 'social_roundup', 'maint_docs', 'maint_skill'];
 
-test('judgement, Urdu, SVG and code stages run on qwen4-max', () => {
+test('judgement, Urdu, SVG, code and media-QA stages run on qwen4-max', () => {
   for (const s of MAX) assert.equal(qwenRouting(s, {}), 'qwen4-max', s);
+});
+
+test('media generation and review stay on max while assembly and publish stay on flash', () => {
+  for (const s of ['teaser_clips', 'studio_media', 'audio_overview']) assert.equal(qwenRouting(s, {}), 'qwen4-max', s);
+  for (const s of ['media_assemble', 'media_publish', 'studio_publish']) assert.equal(qwenRouting(s, {}), 'qwen3.8-flash', s);
+  // audio_overview is studio_media's legacy alias: the same work must not route to a different model
+  assert.equal(qwenRouting('audio_overview', {}), qwenRouting('studio_media', {}));
 });
 
 test('brief-following stages run on qwen3.8-flash', () => {

@@ -120,15 +120,23 @@ tasks qwen4-max is ok". This extends decision 1 to the eighth worker, which ADR-
 the same day added; decision 1's "other workers keep their own model settings" now excepts `qwen`.
 
 - **`QWEN_ROUTING` and `qwenRouting(stage)`** in `scripts/crew/workers.mjs`, beside `CLAUDE_ROUTING`.
-  `qwen4-max` on 14 stages: `author`, `salvage`, `review_en`, `review_ur`, `translate`, `figures`,
-  `refresh_figures`, `plan_illustrations`, `teaser_script`, `intel_distill`, `maint_survey`,
-  `maint_refactor`, `maint_adr`, `maint_review`. `qwen3.8-flash` on the other 13 that carry qwen:
-  `repair_en`, `fix`, `flashcards`, `slides`, `teaser_clips`, `media_assemble`, `media_publish`,
-  `studio_media`, `studio_publish`, `audio_overview`, `social_roundup`, `maint_docs`, `maint_skill`.
-- **The tiers are Claude's Opus set plus the Urdu, SVG and code stages.** The owner chose that over
-  mirroring Claude exactly, because bilingual translation, SVG geometry loops and refactoring are
-  where a flash model is likeliest to fail a gate and spend a job attempt. Both workers therefore
-  agree on what counts as judgement work, and G3/G5 reviews stay on the stronger model.
+  `qwen4-max` on 17 stages: `author`, `salvage`, `review_en`, `review_ur`, `translate`, `figures`,
+  `refresh_figures`, `plan_illustrations`, `teaser_script`, `teaser_clips`, `studio_media`,
+  `audio_overview`, `intel_distill`, `maint_survey`, `maint_refactor`, `maint_adr`, `maint_review`.
+  `qwen3.8-flash` on the other 10 that carry qwen: `repair_en`, `fix`, `flashcards`, `slides`,
+  `media_assemble`, `media_publish`, `studio_publish`, `social_roundup`, `maint_docs`, `maint_skill`.
+- **The tiers are Claude's Opus set plus the Urdu, SVG, code and media-QA stages.** The owner chose
+  that over mirroring Claude exactly, because bilingual translation, SVG geometry loops and
+  refactoring are where a flash model is likeliest to fail a gate and spend a job attempt. Both workers
+  therefore agree on what counts as judgement work, and G3/G5 reviews stay on the stronger model.
+- **Media refinement, same day, on evidence.** The first split put all six media stages on flash,
+  because Claude routes them to Sonnet. The first qwen clips job then showed what the stage actually
+  does: it generated seven Veo takes, read every strip and transcript at full resolution, rejected one
+  take for a drawn viewfinder overlay and another for a bindi-like forehead mark (a forbidden religious
+  symbol), and passed both retakes. That is visual and cultural judgement, not brief-following, so the
+  owner moved `teaser_clips` and `studio_media` to max. `audio_overview` is `studio_media`'s legacy
+  alias (no live board rows) and follows it, so one kind of work never routes to two models.
+  `media_assemble`, `media_publish` and `studio_publish` follow a written brief and stay on flash.
 - **Model only, no effort.** This CLI exposes `--model` and has no `--effort` flag, so the table holds
   model names rather than Claude's `{model, effort}` pairs. `qwen3.8-flash` defaults to reasoning
   effort `xhigh` and `qwen4-max` to `high`; neither is adjustable per run today.
@@ -141,7 +149,7 @@ the same day added; decision 1's "other workers keep their own model settings" n
 - **Verified, not assumed.** `qwen3.8-flash` is a real entry on the owner's token plan
   (`~/.qwen/settings.json`, image and video modalities, 1M context). A headless run in a crew worktree
   with `--model qwen3.8-flash` exited 0, used its shell tool and recorded `"model":"qwen3.8-flash"` in
-  its session log. The crew suite passes 243 of 243.
+  its session log. The crew suite passes 248 of 248 after the media refinement.
 - **Residual risk.** `PROVIDER_RE` matches only `model is not supported`, `failed to authenticate` and
   `UNAUTHENTICATED (code 401)`, so a provider wording for an unknown model would not cool the worker
   and could spend attempts. The headless smoke above is the gate before landing, and the same check
