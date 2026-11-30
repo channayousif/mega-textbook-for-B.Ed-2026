@@ -4398,6 +4398,31 @@
     }
    ],
    "script_sha256": "3cfd9b6e0a016f22cdf1daea67e042bb342837c8d8662c6efd1073a7289f9e69"
+  },
+  {
+   "key": "gcce-400-ur",
+   "id": "gcce-400",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T15:34:35.296Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T15:34:35.393Z"
+    }
+   ],
+   "script_sha256": "08f9dee2643369ebca0e3e12b89408c798bcf9c5d6410cd4a0cde22e68aafdd2"
   }
  ]
 }
