@@ -16,7 +16,7 @@ The course content-spec is approved; this tracker does not re-evaluate G0 or G1.
 | Unit 2 | G5 ur-review | ▢ | | Pending English review and Urdu translation; authored concept labels need register review. |
 | Unit 2 | G6 assets | ▣ | | Six English SVG schematics placed with derived dark variants; browser geometry check barred by crew brief and pending CI; Urdu and banner remain separate jobs. |
 | Unit 2 | G7 publish | ▢ | | Publication and catalog integration are outside this authoring job. |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-03/G2/20261127T223210699Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-03/G2/20261130T201949602Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | agent:codex-g3-reviewer | Advisory escalation only; G3 remains open. Source support, conflicting category guidance, readability and pedagogy require repairs; render/provenance incomplete. [Report](reviews/unit-03/G3/20261107-codex.json). No certification. |
 | Unit 3 | G4 ur-translation | ▣ | agent:opencode | Five Urdu pages and six RTL schematic variants with derived dark twins prepared from English acf1104dfa; draft pending independent G5 and CI render/A4 inspection. [Translation handoff](translation/unit-03.md). No completion or review certification claimed. |
 | Unit 3 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
@@ -106,3 +106,4 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 | Unit 8 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-407/reviews/unit-08/G3/20261127T192818Z-g3-desk-3c69d604.json |
 | Unit 1 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-407/reviews/unit-01/G3/20261127T192818Z-g3-desk-4cebdc22.json |
 | Unit 2 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/efmp-407/reviews/unit-02/G3/20261127T192818Z-g3-desk-72392980.json; F1 duplicated Unit 1 rows in the Unit 2 backward-design alignment table verified already absent (removed on main by cf6a68972), so no edit was needed; F2 course-overview line 46 now reads "Units 1 and 2 are available now" because Unit 2 is published under ADR-0026 (G2 auto:gates evidence) and its English pages are live; F3 browser, 360px, keyboard table scrolling and A4 print inspection remain unverified under the crew brief and need a permitted render job; G3 remains open and unsigned; fresh independent review required |
+| Unit 3 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
