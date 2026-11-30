@@ -57,9 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-406-u06-translate, translate, codex) Urdu remains draft; independent G5 and permitted browser, print and SVG geometry checks are pending.
 - (efmp-406-u06-translate, translate, codex) Urdu remains draft; independent G5 and permitted browser, print and SVG geometry checks are pending.
 
+
 ## Response snapshot
 
-Authored EFMP-406 Unit 6's bilingual flashcard deck (10 cards for topic 6.1 and 10 for topic 6.2, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-406/6 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
+Authored the EFMP-406 Unit 6 bilingual flashcard deck (10 terms per locale for each of topics 6.1 and 6.2, all headwords verbatim from the topic files and all definitions limited to what the topics say), removed efmp-406/6 from flashcards-needed.json, and committed both with PHR 20261330 on crew/efmp-406-u06-flashcards with all 14 content gates passing.
 
 ## Outcome
 
@@ -71,13 +72,13 @@ Authored EFMP-406 Unit 6's bilingual flashcard deck (10 cards for topic 6.1 and 
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-406 Unit 6's bilingual flashcard deck (10 cards for topic 6.1 and 10 for topic 6.2, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-406/6 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
+- Shipped / changed: Authored the EFMP-406 Unit 6 bilingual flashcard deck (10 terms per locale for each of topics 6.1 and 6.2, all headwords verbatim from the topic files and all definitions limited to what the topics say), removed efmp-406/6 from flashcards-needed.json, and committed both with PHR 20261330 on crew/efmp-406-u06-flashcards with all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - none of the 20 English headwords has a row in `specs/content/terminology.csv`, so all 20 Urdu headwords are the Urdu topic files' own surfaces (12 of them are translator proposals listed in `translations/unit-06/handoff.md`); do not cite them as bank-approved terminology.
-  - the deck follows the topic where `concepts/unit-06.md` labels the same idea differently (رسائی for the topic's *Access*, where the graph's phrase label is تعلیمی رسائی); reconcile there, not here.
-  - the two F1 Urdu defects stay open and no card depends on them: the truncated clause at `topic-02.mdx:46` and the omitted `کردار ہے؟` at `topic-01.mdx:76`. If a repair rewrites a sentence this deck quotes, mirror it into that card.
+  - All 20 Urdu headwords are Urdu topic-file surfaces, not bank terminology (terminology.csv has 0 of 20 pairs); 12 are proposals in translations/unit-06/handoff.md pending G5, so do not cite them as approved.
+  - The two open F1 Urdu defects (truncated clause at topic-02.mdx:46, missing `کردار ہے؟` at topic-01.mdx:76) sit in sentences no card cites; if a repair rewrites a quoted sentence, mirror it into that card.
+  - Any `build-studio-index.mjs` run rewrites ~23 tracked files under `static/studio/flashcards/` for other courses; `git checkout -- static/studio/flashcards/` before staging.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
