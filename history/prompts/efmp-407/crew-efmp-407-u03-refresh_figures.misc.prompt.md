@@ -2,7 +2,7 @@
 id: crew-efmp-407-u03-refresh_figures
 title: crew refresh_figures EFMP-407 unit 3
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efmp-407
@@ -17,6 +17,7 @@ links:
   pr: null
 files:
  - history/prompts/032-textbook-visuals/20261332-efmp-407-u03-refresh-figures.green.prompt.md
+ - history/prompts/efmp-407/crew-efmp-407-u03-refresh_figures.misc.prompt.md
  - specs/content/efmp-407/reviews/unit-03/G2/20261130T201949602Z-gates.json
  - specs/content/efmp-407/reviews/unit-03/G2/logs-20261130T201949602Z/check-bloom-bands.txt
  - specs/content/efmp-407/reviews/unit-03/G2/logs-20261130T201949602Z/check-concept-graph.txt
@@ -93,25 +94,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Redrew all six EFMP-407 Unit 3 placed SVG schematics (English, Urdu and dark twins) to the four-layer improved standard with RTL mirroring, refreshed G2 evidence and recorded a stale-G3 row, and all content gates pass with no finding that origin/main does not also report.
+Redrew EFMP-407 Unit 3's six placed SVG schematics (English, Urdu and dark twins) to the four-layer improved standard with RTL mirroring, refreshed G2 evidence and logged a stale-G3 row, with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: refresh_figures for EFMP-407 Unit 3 by qwen (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 35 file(s), listed above.
+- Files: 36 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew all six EFMP-407 Unit 3 placed SVG schematics (English, Urdu and dark twins) to the four-layer improved standard with RTL mirroring, refreshed G2 evidence and recorded a stale-G3 row, and all content gates pass with no new finding.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. svg-style-baseline.json was not edited; the topic MDX, assessments and figures manifest were not changed.
+- Shipped / changed: Redrew EFMP-407 Unit 3's six placed SVG schematics (English, Urdu and dark twins) to the four-layer improved standard with RTL mirroring, refreshed G2 evidence and logged a stale-G3 row, with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Fresh independent G3 needed for Unit 3 (latest G3 row ⏳ CMY 2026-11-27 predates the redraw; stale-G3 ▢ row appended); carried-over Urdu labels still need G5.
-  - Centered multi-line labels now carry explicit text-anchor="middle" on their tspans so the RTL mirror keeps them centered; keep this when editing these figures.
-  - Earlier repair_en/translate handoffs (F3 render, F4 host provenance, the stale "awaiting Urdu translation" note in the EN index.mdx) remain open and out of this job's scope.
+  - Fresh independent G3 needed for Unit 3 (latest ⏳ CMY 2026-11-27 predates the redraw; stale-G3 ▢ row appended); carried-over Urdu labels still need G5.
+  - Centered multi-line labels now carry explicit text-anchor="middle" on their tspans  -  keep this when editing these figures, or the RTL mirror forces end anchors and spills labels.
+  - Earlier repair_en/translate handoffs (F3 render, F4 host provenance, the stale "awaiting Urdu translation" note in the EN index.mdx) remain open and were out of this job's scope.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
