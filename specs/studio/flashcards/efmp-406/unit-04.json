@@ -1,0 +1,170 @@
+{
+ "course": "EFMP-406",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Technology",
+     "definition": "A tool people use to do a job. For literacy, the job might be hearing the sounds in a word, understanding a story, finding information or revising a message."
+    },
+    {
+     "term": "Digital tool",
+     "definition": "A tool that stores or processes information electronically. A phone can carry a story, record an explanation or display a draft."
+    },
+    {
+     "term": "Digital reading",
+     "definition": "Making meaning from text presented through a digital device, including decisions about navigation and sources."
+    },
+    {
+     "term": "Digital writing",
+     "definition": "Composing a text with a digital tool, often with opportunities to edit, link, combine modes and exchange responses."
+    },
+    {
+     "term": "Meta-analysis",
+     "definition": "A method that brings numerical findings from several studies together to examine an overall pattern. Its result describes a pattern across studies, not a prediction for every classroom."
+    },
+    {
+     "term": "Inference",
+     "definition": "An explanation drawn from clues rather than a statement directly written in the text; the reader names the supporting clue instead of presenting a guess as fact."
+    },
+    {
+     "term": "Mode",
+     "definition": "A way of making meaning, such as words, an image or sound. A school notice may combine a heading, a date, a picture and a short explanation."
+    },
+    {
+     "term": "Link",
+     "definition": "A connection that opens another location; following it is a reading decision because it can change the path through the information."
+    },
+    {
+     "term": "Navigation",
+     "definition": "Finding your way through the material. A paper reader may use page numbers and physical position; a screen reader may use a contents list, search function, headings or a back button."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ٹیکنالوجی",
+     "definition": "وہ آلہ جسے لوگ کوئی کام کرنے کے لیے استعمال کرتے ہیں۔ خواندگی میں وہ کام کسی لفظ کی آوازیں پہچاننا، کہانی سمجھنا، معلومات تلاش کرنا یا پیغام میں ترمیم کرنا ہو سکتا ہے۔"
+    },
+    {
+     "term": "ڈیجیٹل آلہ",
+     "definition": "وہ آلہ جو معلومات کو الیکٹرانکی طور پر محفوظ یا پروسیس کرتا ہے۔ فون ایک کہانی رکھ سکتا، وضاحت ریکارڈ کر سکتا یا مسودہ دکھا سکتا ہے۔"
+    },
+    {
+     "term": "ڈیجیٹل مطالعہ",
+     "definition": "ڈیجیٹل آلے پر پیش کیے گئے متن کا مفہوم سمجھنا، جس میں متن کے اندر راستہ تلاش کرنے اور ماخذ کے بارے میں فیصلے بھی شامل ہیں۔"
+    },
+    {
+     "term": "ڈیجیٹل تحریر",
+     "definition": "کسی ڈیجیٹل آلے کے ساتھ متن تیار کرنا، جس میں اکثر ترمیم کرنے، لنک جوڑنے، نمطوں کو ملانے اور جوابات لینے دینے کے مواقع ہوتے ہیں۔"
+    },
+    {
+     "term": "میٹا تجزیہ",
+     "definition": "ایک طریقہ جس میں کئی مطالعات کے عددی نتائج کو یکجا کر کے مجموعی رجحان کا جائزہ لیا جاتا ہے۔ اس کا نتیجہ مطالعات پر ایک رجحان بتاتا ہے، ہر کلاس روم کے لیے پیشین گوئی نہیں۔"
+    },
+    {
+     "term": "استنباط",
+     "definition": "وہ وضاحت جو قرائن سے اخذ کی جائے، نہ کہ متن میں صراحتاً لکھے گئے جملے سے۔ قاری وہ قرینہ بتائے جس سے بات کی تائید ہوتی ہے، اندازے کو حقیقت بتانے کے بجائے۔"
+    },
+    {
+     "term": "نمط",
+     "definition": "معنی بنانے کا ایک طریقہ، مثلاً الفاظ، تصویر یا آواز۔ ایک اسکولی اعلان سرخی، تاریخ، تصویر اور مختصر وضاحت پر مشتمل ہو سکتا ہے۔"
+    },
+    {
+     "term": "لنک",
+     "definition": "وہ ربط جو کوئی دوسرا مقام کھول دیتا ہے؛ اس پر چلنا پڑھنے کا فیصلہ ہے، کیونکہ یہ معلومات کے اندر سے گزرنے کا راستہ بدل سکتا ہے۔"
+    },
+    {
+     "term": "راستہ تلاش کرنا",
+     "definition": "مواد کے اندر اپنا راستہ ڈھونڈنا۔ کاغذی قاری صفحہ نمبروں اور جگہ سے فائدہ اٹھا سکتا ہے؛ اسکرین والا قاری فہرستِ مضامین، تلاش، سرخیوں یا بیک بٹن سے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Online communication",
+     "definition": "The exchange of messages through connected digital services. A message may be private, sent to a selected group or made public."
+    },
+    {
+     "term": "Social media",
+     "definition": "Digital services through which people create and exchange content and respond to one another. They can carry stories, comments, pictures, sound and links."
+    },
+    {
+     "term": "Qualitative study",
+     "definition": "Research that examines meanings and experiences through material such as interviews, observations and texts."
+    },
+    {
+     "term": "Copyright",
+     "definition": "Rights in creative work, including permissions for copying and adapting it. A writer can acknowledge a creator and still lack permission for a particular reuse."
+    },
+    {
+     "term": "Plagiarism",
+     "definition": "Presenting another person's words or ideas as your own. A writer can have permission to use a passage and still mislead a reader by presenting it as original writing."
+    },
+    {
+     "term": "Licence",
+     "definition": "A statement of the conditions under which a work may be used."
+    },
+    {
+     "term": "Accuracy",
+     "definition": "The responsible-use check of whether a claim is well supported."
+    },
+    {
+     "term": "Permission",
+     "definition": "The responsible-use check of whether a planned use is authorised."
+    },
+    {
+     "term": "Credit",
+     "definition": "Identifying whose work or words are being used. A useful credit names the creator, work and source, and records the licence or permission when relevant."
+    },
+    {
+     "term": "Privacy",
+     "definition": "The check of whether personal information should be exposed to this audience. A creator's permission to use a worksheet does not grant permission to expose the children who use it."
+    }
+   ],
+   "ur": [
+    {
+     "term": "آن لائن ابلاغ",
+     "definition": "جڑی ہوئی ڈیجیٹل خدمات کے ذریعے پیغامات کا تبادلہ۔ پیغام ذاتی ہو سکتا ہے، منتخب گروہ کو بھیجا جا سکتا ہے، یا عوامی کیا جا سکتا ہے۔"
+    },
+    {
+     "term": "سوشل میڈیا",
+     "definition": "ایسی ڈیجیٹل خدمات جن کے ذریعے لوگ مواد بناتے، ایک دوسرے تک پہنچاتے اور اس پر ردعمل دیتے ہیں۔ ان پر کہانیاں، تبصرے، تصاویر، آوازیں اور لنک جا سکتے ہیں۔"
+    },
+    {
+     "term": "کیفی مطالعہ",
+     "definition": "ایسی تحقیق جس میں انٹرویوز، مشاہدات اور متون جیسے مواد کے ذریعے معانی اور تجربات کا جائزہ لیا جاتا ہے۔"
+    },
+    {
+     "term": "کاپی رائٹ",
+     "definition": "تخلیقی کاموں کے حقوق، جن میں ان کی نقل بنانے اور تبدیل کرنے کی اجازتیں شامل ہیں۔ ایک مصنف تخلیق کار کو سہرا دے کر بھی کسی مخصوص استعمال کی اجازت سے محروم رہ سکتا ہے۔"
+    },
+    {
+     "term": "سرقہ",
+     "definition": "کسی اور کے الفاظ یا خیالات کو اپنا کہہ کر پیش کرنا۔ یہ کاپی رائٹ سے الگ ہے: کسی حصے کو استعمال کرنے کی اجازت ہو، پھر بھی اسے اپنی اصل تحریر بتا کر قاری کو گمراہ کیا جا سکتا ہے۔"
+    },
+    {
+     "term": "اجازت نامہ",
+     "definition": "کسی تخلیقی کام کے استعمال کی شرائط بیان کرنے والی اجازت۔"
+    },
+    {
+     "term": "درستگی",
+     "definition": "ذمہ دارانہ استعمال کی وہ جانچ کہ کیا کوئی دعویٰ مناسب ثبوت سے مستند ہے۔"
+    },
+    {
+     "term": "اجازت",
+     "definition": "ذمہ دارانہ استعمال کی وہ جانچ کہ کیا منصوبہ بند استعمال بااختیار منظور شدہ ہے۔"
+    },
+    {
+     "term": "سہرا",
+     "definition": "یہ بتانا کہ کام یا الفاظ کس کے ہیں۔ مؤثر سہرا تخلیق کار، کام اور ماخذ کا نام لیتا ہے، اور جہاں ضروری ہو، اجازت نامہ یا اجازت بھی درج کرتا ہے۔"
+    },
+    {
+     "term": "رازداری",
+     "definition": "یہ جانچ کہ ذاتی معلومات کو اس سامعین کے سامنے لایا جانا چاہیے یا نہیں۔ ورک شیٹ کے تخلیق کار کی اجازت اسے استعمال کرنے والے بچوں کو ظاہر کرنے کی اجازت نہیں دیتی۔"
+    }
+   ]
+  }
+ }
+}
