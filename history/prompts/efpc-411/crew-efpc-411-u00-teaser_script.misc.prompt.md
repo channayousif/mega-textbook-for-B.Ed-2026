@@ -50,32 +50,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Drafted the EFPC-411 Urdu teaser script (teaser@3, QG0 pass) and advanced efpc-411-ur to scripted awaiting owner approval, with PHR, committed on the job branch. The ur locale carries six objectives because this overview's heading is exactly `## Course learning outcomes` (parseOverview matches it and counts six numbered outcomes).
+Drafted the EFPC-411 Urdu teaser script (teaser@3, QG0 pass), advanced efpc-411-ur to scripted in the teaser ledger, and committed it with its PHR on the job branch.
 
 ## Outcome
 
 - Impact: teaser_script for EFPC-411 Unit 0 by qwen (attempt 1).
-- Tests: QG0 pass (teaser.mjs check efpc-411); npm run check:content run in the job worktree after build:content-status.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Drafted the EFPC-411 Urdu teaser script (teaser@3, QG0 pass) and advanced efpc-411-ur to scripted awaiting owner approval, with PHR, committed on the job branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. No Flow credit before the owner's script approval (FR-012); uploads stay private until the owner's crew publish (FR-013).
+- Shipped / changed: Drafted the EFPC-411 Urdu teaser script (teaser@3, QG0 pass), advanced efpc-411-ur to scripted in the teaser ledger, and committed it with its PHR on the job branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
   - Owner approval pending via `crew approve-script efpc-411-ur`; no Flow credit before it (FR-012).
-  - ur locale includes six `objectives` because the overview heading is exactly `## Course learning outcomes`; if the overview heading or outcome count changes, QG0 re-checks the count.
   - Approved identity sha256 e384b271e44d22985eee256f4efbda7a1bfa9f08f5d8b2810399756679ae89a1; if the script changes, `teaser.mjs rehash` while still scripted and re-ask the owner.
+  - ur objectives (6) are required here because the overview heading is exactly `## Course learning outcomes`; a heading/count change re-triggers the QG0 count check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): QG0 PASS; check:content PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
