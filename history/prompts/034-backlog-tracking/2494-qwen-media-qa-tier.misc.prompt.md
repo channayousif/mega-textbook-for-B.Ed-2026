@@ -14,7 +14,7 @@ links:
   spec: null
   ticket: null
   adr: history/adr/0039-crew-model-routing-and-second-antigravity-account.md
-  pr: null
+  pr: 1016
 files:
   - scripts/crew/workers.mjs
   - tests/crew/qwen-routing.test.mjs
