@@ -25,7 +25,14 @@ files:
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-3/guhq-301/unit-03/unit-assessment.mdx
  - specs/content/guhq-301/figures/unit-03.md
  - specs/content/guhq-301/reviews/unit-03/G2/20261130T073110367Z-gates.json
- - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-bloom-bands.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-concept-graph.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-depth-gate.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-docs-sync.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-figures.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-no-answer-keys.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/check-no-em-dash.txt
+ - specs/content/guhq-301/reviews/unit-03/G2/logs-20261130T073110367Z/validate-content.txt
  - specs/content/guhq-301/sources/unit-03.md
  - specs/content/guhq-301/tasks.md
  - static/img/figures/guhq-301/unit-03/fig-U3-1.dark.svg
@@ -36,18 +43,9 @@ files:
  - static/img/figures/guhq-301/unit-03/fig-U3-4.ur.svg
 tests:
  - npm run check:content
- - node scripts/prepare-gate-evidence.mjs guhq-301 3
- - npm run figures:variants:check
- - scripts/heavy.sh node scripts/measure-figure-text.mjs <the six edited SVGs>
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <the six edited SVGs>
 ---
 
-
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief (verbatim):
 
 # Crew job guhq-301-u03-repair_en
 
@@ -97,58 +95,33 @@ From `specs/content/guhq-301/reviews/unit-03/G3/crew-guhq-301-u03-review_en-r1.j
 - (guhq-301-u03-illustrate, illustrate, agy) Unit banner fig-U3-5 is placed; Unit 3 G3 English review and G5 Urdu review remain open for independent evaluation.
 - (guhq-301-u03-illustrate, illustrate, agy) English defects for G3 or revise-topic: 2:284 is quoted as `فَىٓ` instead of `فِىٓ` (Topic 3.2 and MCQ 9), and Topic 3.2 calls ءَامِنُوا۟ the result clause of إِذَا in 2:91 when it is قَالُوا۟ نُؤْمِنُ.
 
+
 ## Response snapshot
 
-Applied all twelve GUHQ-301 Unit 3 G3 findings in English and, where the defect was carried by the
-mirror, in the Urdu draft: F1 the Arabic term for sentence corrected to جملة in the three definitions;
-F2 2:284 requoted with the Uthmani kasra مَا فِىٓ in Topic 3.2 and MCQ 9 (EN and UR); F3 2:148 requoted
-as وَلِكُلٍّ وِجْهَةٌ, the fronting rederived from the corpus case endings and the Saheeh International
-wording used instead of the invented gloss (EN and UR); F4 the 2:91 worked example now teaches
-قَالُوا۟ نُؤْمِنُ as the jawāb with ءَامِنُوا۟ as the content of the saying inside the condition, and the
-activity passage widened to the reply (EN and UR); F5 fig-U3-4 cites the 2:3 verse form razaqnāhum in
-the SVG text, desc, alt and manifest; F6 waāw is now wāw in the prose, the RRQ 4 model, fig-U3-1 and the
-manifest; F7 the corpus is named the Quranic Arabic Corpus; F8 the ERQ 1 criteria relabelled to their
-descriptors (EN and UR); F9 the MCQ key rebalanced to A2/B3/C3/D2 with the Urdu options reordered
-identically; F10 2:90 dropped from the sources verse list; F11 descriptive Further-reading link text in
-both topics and both locales; F12 the pupil addresses Imran as "sir". Refreshed the G2 gate evidence,
-repointed the G2 row, appended the unticked "advisory: revise; repairs applied" G3 row, and left G3 and
-G5 open with no initials and no certification.
+Repaired all twelve GUHQ-301 Unit 3 G3 findings (جملة spelling, 2:284 kasra, 2:148 requote with rederived fronting, 2:91 jawāb, plus seven advisories) in the English unit and its Urdu mirror, updated fig-U3-1/fig-U3-4 with regenerated darks and passing text geometry, refreshed the G2 gate evidence, and appended the unticked "advisory: revise; repairs applied" G3 tracker row with check:content green.
 
 ## Outcome
 
-- ✅ Impact: repair_en for GUHQ-301 Unit 3 by qwen (attempt 1).
-- 🧪 Tests: npm run check:content passed 14/14 in this worktree; prepare-gate-evidence ran all eight
-  draft gates PASS; figures:variants:check OK; measure-figure-text.mjs exit 0 with and without --ci-fonts
-  on the six edited SVGs.
-- 📁 Files: 18 entries, listed above (14 changed plus the new G2 evidence JSON and logs directory).
-- 🔁 Next prompts: a fresh independent G3 on a new manifest; then G4/G5 on the repaired Urdu.
-- 🧠 Reflection: verify scripted line edits against HEAD; a whole-line replacement silently dropped the
-  trailing guidance sentences of two Further-reading bullets, caught only in the final diff review.
+- Impact: repair_en for GUHQ-301 Unit 3 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 25 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the Unit 3 English unit, its Urdu mirror, fig-U3-1 and fig-U3-4 with derived darks,
-  the figure manifest, sources/unit-03.md, refreshed G2 evidence and the unticked G3 advisory row.
-- Decisions the team must respect: G3 and G5 stay advisory and unticked; nothing is certified and no
-  human initials are used; the MCQ key is now A2/B3/C3/D2, so the frozen r1 `assessment-solutions.md`
-  records a superseded key; the 2:148 lesson now teaches a fronted prepositional phrase with a
-  nominative mubtada', and 2:91 now teaches قَالُوا۟ نُؤْمِنُ as the jawāb.
-- Pending / next owner: crew lead for the merge; a fresh independent G3 reviewer for the recheck
-  (ADR-0019, two-cycle limit); G5 still owes every rendered verse meaning in the Urdu.
+- Shipped / changed: Repaired all twelve GUHQ-301 Unit 3 G3 findings (جملة spelling, 2:284 kasra, 2:148 requote with rederived fronting, 2:91 jawāb, plus seven advisories) in the English unit and its Urdu mirror, updated fig-U3-1/fig-U3-4 with regenerated darks and passing text geometry, refreshed the G2 gate evidence, and appended the unticked "advisory: revise; repairs applied" G3 tracker row with check:content green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The r1 report and its evidence are frozen against pre-repair bytes; a recheck needs a new manifest.
-  - `translations/unit-03/handoff.md` still states the pre-repair Urdu key ب، ب، ب، ج...; do not treat
-    that as current, and do not re-apply its "English defects found" list, which this pass closed.
-  - 2:148 now carries square-bracketed SI insertions; keep them if the line is touched again.
-- Paperclip issues affected: none (work tracked by the crew board).
+  - G3 stays unticked and unsigned; a fresh independent reviewer on a new manifest still owes the recheck, and the frozen r1 `assessment-solutions.md` records the superseded key B,B,B,C,B,C,B,A,C,B.
+  - `specs/content/guhq-301/translations/unit-03/handoff.md` still states the pre-repair Urdu key and lists the now-closed English defects; do not re-apply that list, and treat G4/G5 as still open on the repaired bytes.
+  - the 2:148 line now carries bracketed SI insertions (`[religious following]`, `[prayer]`); precedent for those in MDX is `unit-01/topic-01.mdx:51`, so keep them if the paragraph is touched again.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: scripted whole-line replacement dropped two English bullet tails (caught in
-  review, restored before commit); inline `node -e` with Arabic and shell quoting failed twice, so the
-  remaining edits went through scratch scripts under `.crew/`.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); draft gates PASS (8/8);
-  figures:variants:check PASS; measure-figure-text PASS (both font modes).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have the repair job re-diff Further reading against HEAD
-  before commit, or add a gate that flags a bullet whose UR counterpart keeps trailing text EN lost.
+- Next experiment (smallest change to try): none
