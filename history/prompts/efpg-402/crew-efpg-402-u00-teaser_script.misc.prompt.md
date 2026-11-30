@@ -58,7 +58,7 @@ Drafted the EFPG-402 Urdu teaser script (teaser@3, QG0 pass), advanced efpg-402-
 ## Outcome
 
 - Impact: teaser_script for EFPG-402 Unit 0 by qwen (attempt 1).
-- Tests: npm run check:content run in the job worktree; all 14 content gates PASS, no finding beyond origin/main.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
@@ -66,17 +66,17 @@ Drafted the EFPG-402 Urdu teaser script (teaser@3, QG0 pass), advanced efpg-402-
 ## Handoff (for CEO and agents)
 
 - Shipped / changed: Drafted the EFPG-402 Urdu teaser script (teaser@3, QG0 pass), advanced efpg-402-ur to scripted in the teaser ledger, and committed it with its PHR on the job branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. No Flow credit before the owner approves the script (FR-012); no public upload before the owner's crew publish (FR-013).
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Owner approval pending via `crew approve-script efpg-402-ur`; no Flow credit before it (FR-012).
+  - Owner approval pending via `crew approve-script efpg-402-ur`; no Flow credit before it (FR-012), no public upload before the owner's `crew publish` (FR-013).
   - Approved identity sha256 3cfd9b6e0a016f22cdf1daea67e042bb342837c8d8662c6efd1073a7289f9e69; if the script changes, `teaser.mjs rehash` while still scripted and re-ask the owner.
-  - ur objectives are omitted here because the overview heading is `## Course objectives`, not `## Course learning outcomes`; parseOverview (describe.mjs) only matches the latter and counts 0, so any objectives array would fail the QG0 count check. course_summary is kept. If the heading is later changed to the exact outcomes heading, the count check re-triggers and objectives must then match the numbered list.
+  - ur objectives omitted because the overview heading is `## Course objectives` (parseOverview only matches `## Course learning outcomes`, counts 0); course_summary kept, so a heading change would re-trigger the QG0 count check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): teaser.mjs check efpg-402 PASS; check:content PASS (14/14 gates)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
