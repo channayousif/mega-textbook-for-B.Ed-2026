@@ -14,7 +14,7 @@ links:
   spec: specs/039-ux-audit-2026-11/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1013
 files:
   - specs/039-ux-audit-2026-11/spec.md
   - specs/039-ux-audit-2026-11/plan.md
@@ -295,7 +295,7 @@ milestones before anything was created; the real run made **#987-#1012** and wro
   gates the search work; the reading-page core is out of scope for repair; no answer key reaches the
   client in T013.
 - Pending / next owner: T016 (ADR consent), T018 (Cloudflare token scope and free-plan caps), T022,
-  T023, T024 and T025 (research and assistive-tech work) are owner-blocked. This PR adds only spec
+  T023, T024 and T025 (research and assistive-tech work) are owner-blocked. PR #1013 adds only spec
   files and a PHR, but the ruleset still requires an approving review, so it needs the same
   reviewer-account merge path #975 and #978 used. Feature 034's 22 pre-existing drift items were not
   touched.
