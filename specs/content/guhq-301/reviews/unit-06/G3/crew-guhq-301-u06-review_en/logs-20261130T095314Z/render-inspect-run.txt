@@ -1,0 +1,76 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GUHQ-301 Unit 6
+### route: /semester-3/guhq-301/unit-06  pages: 3  placed figures: 4
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-11-30T09:56:04.706Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-06/fig-U6-4.webp natural=1600x900 shown=true loading=lazy alt="A trainee teacher in a Sindh high school points to a line on the board split into a shorte"
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=7 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-06/fig-U6-5.webp natural=1600x900 shown=true loading=lazy alt="In a Mirpurkhas boys' high school a trainee teacher pauses at a board with a column of sho"
+   img /img/figures/guhq-301/unit-06/fig-U6-1.svg natural=272x150 shown=true loading=lazy alt="Timeline showing the Makki (610-622 CE) and Madani (622-632 CE) revelation periods with la"
+   img /img/figures/guhq-301/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false loading=lazy alt="Timeline showing the Makki (610-622 CE) and Madani (622-632 CE) revelation periods with la"
+   img /img/figures/guhq-301/unit-06/fig-U6-2.svg natural=300x131 shown=true loading=lazy alt="Table comparing Makki and Madani surahs across four dimensions: historical period, primary"
+   img /img/figures/guhq-301/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing Makki and Madani surahs across four dimensions: historical period, primary"
+   img /img/figures/guhq-301/unit-06/fig-U6-3.svg natural=0x0 shown=true loading=lazy alt="Diagram showing how a verse, its occasion of revelation, and the general principle connect"
+   img /img/figures/guhq-301/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram showing how a verse, its occasion of revelation, and the general principle connect"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/guhq-301/unit-06/fig-U6-3.svg
+   advisory bare-URL link text: https://doi.org/10.6007/ijarbss/v12-i6/13322 | https://quran.com
+
+-- unit-assessment: headings=10 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=1
+   figure[0] .figure client=328 scroll=1602 scroller=FIGURE.figure
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=4 spill=8
+   table[0] client=289 scroll=610 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=610 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=1602 scroller=FIGURE.figure
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+   figure[3] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-06/fig-U6-4.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=7 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-06/fig-U6-5.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-1.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-2.svg w=762 right=778 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-2.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-3.svg w=2 right=398 fits
+   printfig /img/figures/guhq-301/unit-06/fig-U6-3.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​","MCQ answer key​","RRQ model answers and mark schemes​","ERQ rubrics​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U6-1.light [timeline] viewBox=780x430 texts=24 wordmark@x=675.7 -> clean
+   fig-U6-1.dark [timeline] viewBox=780x430 texts=24 wordmark@x=675.7 -> clean
+   fig-U6-2.light [table] viewBox=780x340 texts=29 wordmark@x=675.7 -> clean
+   fig-U6-2.dark [table] viewBox=780x340 texts=29 wordmark@x=675.7 -> clean
+   fig-U6-3.light [diagram] viewBox=780x480 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-3.dark [diagram] viewBox=780x480 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-5.light MISSING (HTTP 404)
+   DEFECT variant light not served
+   fig-U6-5.dark MISSING (HTTP 404)
+   DEFECT variant .dark not served
+
+### finished: 2026-11-30T09:56:36.196Z
+### defects: 3
+###   topic-01: visible image did not load: /img/figures/guhq-301/unit-06/fig-U6-3.svg
+###   fig-U6-5: variant light not served
+###   fig-U6-5: variant .dark not served
+
+Artifacts: /home/a2ahs/crew-wt/guhq-301-u06-review_en/specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders

@@ -1,0 +1,8 @@
+### HTTP HEAD checks for assets flagged by render-inspect (production)
+### 2026-11-30T09:57:41Z
+fig-U6-3.svg HTTP 200
+fig-U6-3.dark.svg HTTP 200
+fig-U6-5.webp HTTP 200
+fig-U6-4.webp HTTP 200
+fig-U6-1.svg HTTP 200
+fig-U6-2.svg HTTP 200
