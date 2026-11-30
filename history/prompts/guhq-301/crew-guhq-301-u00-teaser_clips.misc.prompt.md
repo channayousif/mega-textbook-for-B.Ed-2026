@@ -1,0 +1,85 @@
+---
+id: crew-guhq-301-u00-teaser_clips
+title: crew teaser_clips GUHQ-301 unit 0
+stage: misc
+date: 2026-11-30
+surface: agent
+model: qwen
+feature: guhq-301
+branch: crew/guhq-301-u00-teaser_clips
+user: crew
+command: crew teaser_clips
+labels: ["crew", "qwen", "teaser_clips"]
+links:
+  spec: specs/content/guhq-301/content-spec.md
+  ticket: null
+  adr: null
+  pr: null
+files:
+ - history/prompts/guhq-301/crew-guhq-301-u00-teaser_clips.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
+tests:
+ - npm run check:content
+---
+
+## Prompt
+
+# Crew job guhq-301-u00-teaser_clips
+
+You are the qwen worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/guhq-301-u00-teaser_clips`.
+Read AGENTS.md first and obey it (CLAUDE.md only imports it): no em dash (U+2014) anywhere, heavy commands only through `scripts/heavy.sh`, never run `npm run build`, a dev server or the Playwright e2e suite (a review job may run `scripts/render-inspect.mjs` only with `--base https://textbook.com.pk`, never against a local server), keep all scratch files inside your worktree (for example `.crew/`), never use `/tmp`. Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` and again with `--ci-fonts` (the CI fallback face) on every added or edited SVG until both exit 0. `static/content-status.json` is git-ignored: run `npm run build:content-status` right before `npm run check:content` and never look it up through git, never mark G3/G5 done, never self-sign or use
+human initials, never edit the style guide, constitution, ADRs, gate scripts, catalog or an approved content-spec. After changing any English unit file, or any file under `specs/content/<course>/` that names the unit (its figures manifest, sources, coverage, concepts and `translations/unit-NN/`; `reviews/` and `intake/` do not count), the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.
+
+## Task
+The owner approved the guhq-301-ur script with `crew approve-script` (via web at 2026-11-27T23:19:16.967Z, script sha256 5705c610dc42646d66219867754f5c06ec4e12bbeb8781221cccab5ff9a5fb59). If the ledger item is still `scripted`, record it first: `node scripts/notebook-studio/teaser.mjs advance guhq-301-ur script-approved --json '{"gates":{"script":{"verdict":"approve","by":"owner","date":"2026-11-27","note":"crew approve-script via web"}}}'` (it refuses if the script changed). Then run `node scripts/media/teaser-clips.mjs guhq-301`: it makes every missing shot through gflow (recovering a clip Flow finished but did not report, never paying twice), records each take, and prints the QG1 result and the QG2 transcript match with a 3-frame strip. Read every strip image and transcript: fail a take with a drawn camera interface, readable text, a map or flag, wrong dress, or speech that misses the line; record each verdict with `node scripts/notebook-studio/teaser.mjs clipqa guhq-301-ur <shot> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"claude","notes":"..."}'`. Retake a failed shot once with `node scripts/media/teaser-clips.mjs guhq-301 --shots <n>` (at most two retakes per shot; never retake a shot because gflow timed out, the script recovers it). When every shot has a passing take, advance to `clips-generated` and then `clips-qa` with `{"gates":{"clips":{"verdict":"pass","by":"claude"}}}`. If teaser-clips.mjs exits 3, 4 or 5 (MEDIA-HOLD: quota, no producer, or held for the owner), stop: commit any takes it recorded, print its MEDIA-HOLD line as a CREW-HANDOFF line, and exit. Never make a video public, unlisted or scheduled: every upload is `privacy_status: private` and only the owner's `crew publish` starts the one job that may publish (FR-013).
+
+Follow `.claude/skills/studio-teaser/SKILL.md` exactly; read it and every file it references before starting.
+
+## Scope
+The GUHQ-301 teaser only: `specs/studio/teasers/guhq-301.json` and its own item in `specs/studio/teasers/media-teasers.json` (no other item), plus your PHR. Media files live under ~/studio-media and never enter git.
+
+## Continue, do not restart
+Earlier attempts may have left work on this branch. Check `git log origin/main..HEAD` and `git status` and build on it.
+
+## Done when
+1. `npm run check:content` reports no finding that origin/main does not also report (run it, read every
+   failure, fix those in your scope, rerun). Findings that already exist on main belong to other jobs.
+2. All work is committed on this branch with a conventional commit message. Do not push and do not open a PR.
+3. Your final output ends with one line: `CREW-SUMMARY: <what you changed, in one sentence>`.
+4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
+   (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
+
+## Notes from earlier jobs on this unit
+- (guhq-301-u00-teaser_script, teaser_script, claude) The optional Urdu `objectives` are missing because `parseOverview` only reads "## Course learning outcomes" and the GUHQ-301 overview says "## Course outcomes". Fix the parser or the heading, then add the 4 objectives (adding them does not reopen script approval).
+- (guhq-301-u00-teaser_script, teaser_script, claude) At clip review, reject any take that shows a book cover, Arabic script or calligraphy; the prompts forbid them, but Veo may still draw one for a Quran-themed scene.
+
+
+## Response snapshot
+
+Recorded the owner's guhq-301-ur script approval, generated and reviewed seven Veo takes (two retakes fixing a drawn viewfinder overlay and a bindi-like mark), advanced the teaser to clips-qa with a pass-with-notes gate, and committed the ledger plus PHR with all content gates passing.
+
+## Outcome
+
+- Impact: teaser_clips for GUHQ-301 Unit 0 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
+
+## Handoff (for CEO and agents)
+
+- Shipped / changed: Recorded the owner's guhq-301-ur script approval, generated and reviewed seven Veo takes (two retakes fixing a drawn viewfinder overlay and a bindi-like mark), advanced the teaser to clips-qa with a pass-with-notes gate, and committed the ledger plus PHR with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - guhq-301-ur is at clips-qa with a pass-with-notes clips gate (owner must-watch); media_assemble must use chosenTakes s1t1 s2t2 s3t1 s4t2 s5t1, since shots 2/4 take 1 are the failed overlay/bindi clips.
+  - Urdu objectives remain omitted (parseOverview reads "## Course learning outcomes", overview says "## Course outcomes"); scriptSha hashes the whole file, so adding objectives now breaks the approved sha and needs a fresh owner approval - the earlier note saying otherwise is wrong.
+  - Retake budget left is one each for shots 2/4 and two for shots 1/3/5; Flow balance about 454 credits after this job's 70; shots 2-5 carry uncovered-hair notes the owner may reject at spot-check.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none

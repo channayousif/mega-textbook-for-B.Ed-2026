@@ -4024,14 +4024,225 @@
    "id": "guhq-301",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass-with-notes",
+     "by": "claude",
+     "date": "2026-11-30",
+     "notes": "7 takes, 2 retakes (shots 2 and 4): take 1s failed on drawn viewfinder overlay (shot 2) and a bindi-like forehead mark with uncovered hair (shot 4); retakes clean. Chosen takes 1t1 2t2 3t1 4t2 5t1 all speak their lines (QG2 1.0; shot 5 0.929 only whisper Urdu-script textbook). Shots 2-5 pass-with-notes: some women hair uncovered though dress modest and dupattas present; no readable text, maps, flags, overlays or calligraphy in chosen takes"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-29T23:35:15.362Z",
+     "artifact_id": "7e368fea-dacc-4675-b803-2b6acf45a244",
+     "media_id": "7e368fea-dacc-4675-b803-2b6acf45a244",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-1-t1.mp4",
+     "sha256": "a8c41a4b0c02b7073d2966c843a2321268e8655195ac50f106748980daba6159",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "قرآن پڑھتے تو ہیں مگر کیا ہم اسے سمجھتے بھی ہیں؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 1.0 transcript exact; classroom, plain green board, blank notebook pages and plain cover, dupatta covers hair, no text/calligraphy/overlay"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-29T23:38:10.782Z",
+     "artifact_id": "95d7d9bc-6989-4670-81e3-398d8cba4a17",
+     "media_id": "95d7d9bc-6989-4670-81e3-398d8cba4a17",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-2-t1.mp4",
+     "sha256": "cdf56ebddde21f7ade67180b4ae42c2acd0f02b0c29ca703edcd6c4800b9a97a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس کورس میں آپ قرآن کی عربی کے حروف، الفاظ اور ان کی بناوٹ سیکھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "drawn camera viewfinder overlay: white corner brackets plus battery/REC icons top corners in every frame; standing tutor hair uncovered by dupatta; QG2 1.0 but picture fails; retake"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-29T23:41:59.206Z",
+     "artifact_id": "3c9993fe-cf97-44d0-ae23-dbb8709c9b4f",
+     "media_id": "3c9993fe-cf97-44d0-ae23-dbb8709c9b4f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-3-t1.mp4",
+     "sha256": "59c1742164359c6cacc2f80d1e3cd1d73f1a23a90f18ddd22777b45e3920ef3a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پھر گرامر اور جملے اور مختصر حصوں کا ترجمہ ان پر غور اور ان کا پس منظر.",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 1.0 (گرامر for grammar); verandah circle and whip-pan as scripted, no overlay/map/flag; modest dress but several women hair uncovered in first half (style asks dupattas covering hair); notebook pages faint unreadable pseudo-script; second half presenter dupatta covers hair"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-29T23:45:31.509Z",
+     "artifact_id": "bc61ff6c-14b8-4f38-ab32-a6e6be5d35d4",
+     "media_id": "bc61ff6c-14b8-4f38-ab32-a6e6be5d35d4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-4-t1.mp4",
+     "sha256": "02e664fb7edea1b5bc249bb95c1ff05c5f55ac7961302f282c2c15ba0e1c5c30",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک عملی کورس جس میں زیادہ وقت خود متن کے ساتھ مشکوں میں گزرتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "first woman carries a small red bindi-like dot on her forehead (religious symbol, forbidden by visual_style) and no dupatta, braided hair uncovered; several other women hair uncovered; charts and board screen blurred unreadable, QG2 1.0; retake"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-29T23:49:14.594Z",
+     "artifact_id": "209ecbb7-9d5b-4db1-964f-f1bed3757e1c",
+     "media_id": "209ecbb7-9d5b-4db1-964f-f1bed3757e1c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-5-t1.mp4",
+     "sha256": "2287602a9786b2e8ea4abce2105d9be3599e65e19bf29863327c8bd2578e0291",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پورا کورس مفت پڑھیں تیکسٹ بک ڈاٹ کام ڈاٹ پی کے پر لنک نیچے ہے",
+      "missing": [
+       "textbook"
+      ],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 0.929 only because whisper wrote the spoken textbook as تیکسٹ بک (every word spoken, address spelled out); corridor walk and phone with blank reflective screen as scripted, no overlay/text/map/flag, no bindi; dupatta on head but slipped back leaving front hair uncovered in close-up"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-11-29T23:56:38.920Z",
+     "artifact_id": "eb063ab3-1fd6-4e92-9cae-48e0ee74d826",
+     "media_id": "eb063ab3-1fd6-4e92-9cae-48e0ee74d826",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-2-t2.mp4",
+     "sha256": "7cc9b15b5cbc62d7997e4cc759f3d792e03d008830b950fbaff48cdbbb4fd276",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس کورس میں آپ قرآن کی عربی کے حروف، الفاظ اور ان کی بناوٹ سیکھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "retake removes the drawn viewfinder overlay; QG1 pass; QG2 1.0 exact line; dolly along desks, pupils dupattas cover hair, notebook pages blank; tutor and one pupil hair uncovered with dupattas draped (style asks covering); no text/map/flag/bindi"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2026-11-29T23:59:54.861Z",
+     "artifact_id": "f71600ec-da71-4fb6-afaf-21d9cb3f2bd9",
+     "media_id": "f71600ec-da71-4fb6-afaf-21d9cb3f2bd9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-4-t2.mp4",
+     "sha256": "713f6127550c875ca275bf51394595cb3a3a5a2d29f60f499c871b7945e71453",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک عملی کورس جس میں زیادہ وقت خود مطن کے ساتھ مشقوں میں گزرتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "retake removes the bindi-like mark and gives the first woman a blue headscarf covering hair; QG1 pass; QG2 1.0 (مطن for متن spelling only); crane over paired work, laptop screens blurred, notebooks blank, spiral page faint unreadable pseudo-script; several background women hair uncovered; no overlay/text/map/flag"
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -4040,6 +4251,18 @@
     {
      "state": "scripted",
      "at": "2026-11-27T20:18:06.153Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-29T23:33:19.717Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-29T23:54:47.311Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-30T00:04:14.016Z"
     }
    ],
    "script_sha256": "5705c610dc42646d66219867754f5c06ec4e12bbeb8781221cccab5ff9a5fb59"
