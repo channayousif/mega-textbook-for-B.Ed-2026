@@ -1,6 +1,6 @@
 ---
 id: crew-guhq-301-u02-review_en
-title: crew review GUHQ-301 unit 2 English at G3
+title: crew review_en GUHQ-301 unit 2
 stage: misc
 date: 2026-11-30
 surface: agent
@@ -8,26 +8,49 @@ model: qwen
 feature: guhq-301
 branch: crew/guhq-301-u02-review_en
 user: crew
-command: crew review
-labels: ["crew", "qwen", "review"]
+command: crew review_en
+labels: ["crew", "qwen", "review_en"]
 links:
   spec: specs/content/guhq-301/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-301/crew-guhq-301-u02-review_en.misc.prompt.md
  - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en.json
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/manifest.json
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/summary.md
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/limitations.md
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/assessment-solutions.md
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/source-checks.md
  - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/advisory-tracker-row.md
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/
- - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/assessment-solutions.md
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/limitations.md
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/check-docs-sync.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/check-figures.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/check-no-answer-keys.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/check-no-em-dash.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/check-unit-depth.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/lazy-load-diagnostic.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/measure-figure-text-ci-fonts.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/measure-figure-text.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/render-review.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/validate-content.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/logs-20261130T042153Z/verse-api-check.txt
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/manifest.json
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-index.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-topic-01.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-topic-02.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-topic-03.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-topic-04.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/desktop-unit-assessment.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-index.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-topic-01.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-topic-02.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-topic-03.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-topic-04.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/narrow360-unit-assessment.png
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/render-inspect.json
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders/render-inspect.log
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/source-checks.md
+ - specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/summary.md
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en.json
 ---
 
 ## Prompt
@@ -58,71 +81,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Ran as the independent G3 reviewer (agent:qwen) on a clean checkout at HEAD a5f8204fa. The
-deployed SHA b7f4be206 is an ancestor of HEAD and the unit's English dir and figures are
-byte-identical to it, so the production build was a valid rendered input. Prepared the
-106-input manifest, ran the six deterministic gates (all exit 0) plus measure-figure-text in
-both font modes (exit 0), and ran render-inspect against https://textbook.com.pk. Verified all
-40 cited verses against the Quran.com API (HTTP 200), the corpus root counts and the kitāb
-gender tag against the live dictionary/morphology pages, and the Dukes 2010 DOI via Crossref
-plus the LREC PDF. Solved all 25 assessment items independently (MCQ key matches 10/10). Wrote
-the advisory report, summary, limitations, assessment solutions, source checks and advisory
-tracker row, and validated the report.
+Added the validated advisory G3 English review of GUHQ-301 Unit 2 (disposition revise: three blocking grammar/fact defects, two uncertain findings, eight advisories) with its 31-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
 
 ## Outcome
 
-- ✅ Impact: advisory disposition `revise`. Three blocking content defects (topic-02 calls
-  kitāb feminine in Arabic though the Corpus tags it masculine at 2:2:2; topic-04 calls ism a
-  "particle" though it is a noun; topic-01 counts al-ḥamd among "the twenty" high-frequency
-  words though it is not in fig-U2-1), two uncertain findings (the unbound "top 300 ... 70-80%"
-  coverage attribution; the unverifiable Urdu phrase "ilā mashāʾ Allāh"), and eight advisories.
-  authority, coverage, assessment, accessibility and readability pass; sources and pedagogy fail.
-- 🧪 Tests: `npm run check:content` all 14 gates PASS; `node scripts/review-evidence.mjs validate`
-  exits 0 (`Report structurally valid: revise`).
-- 📁 Files: the G3 report JSON plus its evidence folder (manifest, six gate logs, two
-  measure-figure-text logs, render-review log, verse-api-check log, lazy-load diagnostic, twelve
-  render PNGs, render-inspect json/log, five markdown supporting documents) and this PHR.
-- 🔁 Next prompts: a separate author repairs the three blocking defects and resolves the two
-  uncertain findings; the parent prepares a fresh manifest and a fresh reviewer rechecks (at most
-  two cycles). Optional polish: rebalance the MCQ key, align RRQ 2 wording, de-duplicate ERQ 3,
-  add 96:2 khalaqa to the Topic 2.3 table, fix the coverage summary sentence, use descriptive
-  further-reading link text.
-- 🧠 Reflection: render-review exit 1 was again the known WebP/lazy-load tool limitation (eight
-  .webp .svg-probe 404s plus one fig-U2-6 lazy-load false positive); HTTP 200 checks and a scroll
-  diagnostic proved them false, so they were recorded as an advisory, not a content failure. The
-  real defects were grammatical facts contradicted by the bound Corpus, found by reading the
-  prose against the source rather than by the gates.
+- Impact: review_en for GUHQ-301 Unit 2 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 33 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en.json`
-  (advisory `revise`) with its evidence folder, and this PHR. No tracker row was edited, no gate
-  marked done, no signature, no `translation_status` change. The advisory tracker row is saved as
-  evidence (advisory-tracker-row.md), not appended to tasks.md.
-- Decisions the team must respect: G3 stays open; the report is advisory and cannot certify
-  (registry empty, no signing host). The render-review exit 1 is a tooling artifact, not a content
-  defect, and must not be "fixed" by editing the unit or recording a false exit 0. The kitāb
-  gender, ism-as-particle and al-ḥamd errors are real and must be repaired by an author, not by
-  the reviewer.
-- Pending / next owner: author repair of findings 1-5, then a fresh G3 run. The qualified-scholar
-  confirmation the sources file asks for remains with the owner/G3 desk (drafting note 7 scopes
-  the scholar requirement to interpretation Units 5-6); this agent confirmation is advisory.
-- Paperclip issues affected: none; `links.ticket` is null.
+- Shipped / changed: Added the validated advisory G3 English review of GUHQ-301 Unit 2 (disposition revise: three blocking grammar/fact defects, two uncertain findings, eight advisories) with its 31-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Author repair needed before a fresh G3: topic-02 kitāb is masculine in Arabic (not feminine); topic-04 ism is a noun (not a particle); topic-01 al-ḥamd is not among the twenty words; bind/declare the 70-80% coverage figure and replace "ilā mashāʾ Allāh".
+  - render-review exit 1 is the WebP/lazy-load inspector limitation (all assets HTTP 200, scroll diagnostic loads fig-U2-6) - do not "repair" the WebPs or record a false exit 0; a clean unit still needs an inspector scroll/real-src fix or owner ruling to reach pass.
+  - G3 stays open, report is advisory (deployed SHA b7f4be206 matched HEAD); after repair the parent must prepare a fresh manifest and a fresh reviewer rechecks (max two cycles); advisory tracker row is saved as evidence, not appended to tasks.md.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: `scripts/render-inspect.mjs` probes placed `.webp` illustrations as
-  `<id>.svg`/`<id>.dark.svg` (404 by construction) and reads desktop `naturalWidth` without
-  scrolling, so fig-U2-6 (offsetTop ~4845px) is flagged "visible image did not load". Both are
-  tool limitations confirmed by HTTP 200 checks and a scroll diagnostic.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14);
-  `node scripts/review-evidence.mjs validate` PASS; `scripts/heavy.sh node
-  scripts/measure-figure-text.mjs <16 EN svgs>` exit 0 (both normal and --ci-fonts);
-  `scripts/heavy.sh node scripts/render-inspect.mjs GUHQ-301 2 --base https://textbook.com.pk
-  --no-pdf` exit 1 (nine tool-limitation false positives).
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): author repair of the three blocking grammar/fact
-  errors, then a fresh manifest and re-review; separately, a scroll pass and real-src probe in
-  `scripts/render-inspect.mjs` would let a clean unit reach a pass disposition.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
