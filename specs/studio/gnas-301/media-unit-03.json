@@ -206,12 +206,87 @@
    "uploaded_at": "2026-11-28T00:11:00Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 92.485079,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 92.5,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 92.5
+      },
+      "loudness": {
+       "integrated_lufs": -17.1,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Covers the 85 dB damage zone, the logarithmic decibel ladder (72 to 88 dB about forty times), the health impacts beyond hearing (cardiovascular, sleep, learning, stress) and the morning-timing control from the worked example. No self-check or summative answer, no invented statistics. Conversational filler throughout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-11-29",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:02.828Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T19:10:12.954Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T19:13:09.959Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T19:13:50.295Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T19:17:44.529Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T19:17:44.584Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-28T21:10:10.095Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-28T21:10:43.433Z"
     }
    ],
    "topic": 2,
@@ -222,15 +297,84 @@
    "alt": "Two-minute audio brief on the decibel ladder, the health impacts beyond hearing and the three control links.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t2-en-audio-p1"
+   "key": "t2-en-audio-p1",
+   "artifact_id": "4b075666-f92c-455f-ae57-dc0b4dced9cb",
+   "file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-audio-p1.m4a",
+   "sha256": "fe4c63e6e59b7d407508d40185fe9151e52871202cb536b9c97aa339f52df312",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "PCdbqQHvww8",
+   "uploaded_at": "2026-11-28T21:10:09Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 84.961814,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 85,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 85
+      },
+      "loudness": {
+       "integrated_lufs": -16.8,
+       "true_peak_dbfs": -1.4
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Urdu script throughout (no Devanagari). Covers the 85 dB damage zone, the logarithmic decibel ladder (72 to 88 dB about forty times), the health impacts beyond hearing (cardiovascular, sleep, school performance, stress hormone) and the closing action of measuring with a free app and teaching sensitive hours when traffic is low. No self-check or summative answer, no invented statistics.",
+     "urdu_flag": "Technical terms were spoken as Urdu transliterations rather than kept in English Latin letters as ruled: hearing loss came out as \"کشور ہیارنگ لاؤس\", logarithmic as \"لاغرتمک\", cardiovascular as \"غلبی\", and \"forty times\" as \"40 گناہ\". Urdu-reader check recommended before wider rollout."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:02.987Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T19:18:32.858Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T19:21:34.725Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T19:22:11.307Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T19:24:27.722Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T19:24:27.812Z"
     }
    ],
    "topic": 2,
@@ -241,15 +385,81 @@
    "alt": "ڈیسیبل سیڑھی، سماعت سے بڑھ کر صحت کے اثرات اور تین قابو کے روابط پر دو منٹ کا بریف۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t2-ur-audio-p1"
+   "key": "t2-ur-audio-p1",
+   "artifact_id": "4088d49b-bea5-46d4-802d-9b8eb12df423",
+   "file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.m4a",
+   "sha256": "b0fa87469578ff6ce7770b5f6f198654a18fcdb97ed5dbff719f1420a926f893",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 107.76381,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 107.833333,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 107.833333
+      },
+      "loudness": {
+       "integrated_lufs": -16.9,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Covers hazard versus incident, the five hazard classes with the psychological class included, environment as source and health as arrival, environmental safety, and the closing action of the hazard-spotting walk and asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated about 35 words of nonsense after the closing sentence; a tail-only re-transcription of 82 s to 108 s came back clean and ends on the topic summary line, so the audio itself is clean."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:03.257Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T20:10:56.593Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T20:13:40.955Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T20:14:19.081Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T20:16:12.136Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T20:30:52.402Z"
     }
    ],
    "topic": 3,
@@ -260,15 +470,82 @@
    "alt": "Two-minute audio brief on the HSE idea of a hazard, the five hazard classes and environmental safety.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t3-en-audio-p1"
+   "key": "t3-en-audio-p1",
+   "artifact_id": "ddcbd833-73a5-4b79-b449-e748c07e3fec",
+   "file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.m4a",
+   "sha256": "cd608a57042fa270ca9424dad06388cffdf0a0399c33dcb41b2ef7726bf82a19",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 100.519184,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 100.519,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 100.5
+      },
+      "loudness": {
+       "integrated_lufs": -16.7,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Urdu script, clean start to finish. Covers the Dadu flood camp, the five hazard classes and that each is controlled differently, psychological hazards as real exposure, hazard the thing versus incident the event with the wet floor and the slip, environment the source and health the arrival, environmental safety as the management of that connection, the quiet hazards (heat, noise, dirty water), and the closing walk plus asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics.",
+     "urdu_flag": "Several Urdu words came out wrong or transliterated: \"قوک خلاصہ\" for the brief, \"خدرات\" for hazards, \"بارتا ہے\" for the sorting, \"پوٹینشل\" for potential, \"ہیلتھ سہت\" for health, \"محول\" for environment and \"کنیکشن\" for connection. Meaning still lands, but an Urdu-reader check is recommended before wider rollout."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:03.407Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T20:27:51.890Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T20:31:06.266Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T20:31:50.762Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T20:33:50.881Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T20:34:26.118Z"
     }
    ],
    "topic": 3,
@@ -279,15 +556,81 @@
    "alt": "ایچ ایس ای کے خطرے کا تصور، پانچ خطرے کی اقسام اور ماحولیاتی حفاظت پر دو منٹ کا بریف۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t3-ur-audio-p1"
+   "key": "t3-ur-audio-p1",
+   "artifact_id": "27c88335-e0e6-4924-bd95-027c0257bfc7",
+   "file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.m4a",
+   "sha256": "51135f49f4caacfe14de4ecd3d247466a8133d6369427aa7c509afd2c1f23fca",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 88.932426,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 89,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 89
+      },
+      "loudness": {
+       "integrated_lufs": -17,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Covers risk on the two axes of likelihood and severity, the risk grid ranking so the loudest hazard is not fixed first, the identify-assess-control-monitor cycle drawn as a loop because an unchecked control stops existing, the hierarchy of controls from remove to PPE, why PPE is last, and the closing action of scoring five hazards and handing the ranked list to the cooperating teacher. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated a few sentences after the closing line; a tail-only re-transcription of 68 s to 89 s came back clean and ends on the intended sentence."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:03.521Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T21:11:19.181Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T21:14:01.236Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T21:14:38.581Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T21:16:23.454Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T21:18:52.265Z"
     }
    ],
    "topic": 4,
@@ -298,15 +641,82 @@
    "alt": "Two-minute audio brief on the likelihood-severity grid, the risk management cycle and the hierarchy of controls.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t4-en-audio-p1"
+   "key": "t4-en-audio-p1",
+   "artifact_id": "52ccee52-fe54-4157-bdbc-cd2b2a149a6b",
+   "file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.m4a",
+   "sha256": "9906dfbc489538e95948ee976bba8881cbb1df89166bbd28f9223963401b0a61",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 98.127528,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-11-29",
+     "metrics": {
+      "duration_s": 98.166667,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 98.166667
+      },
+      "loudness": {
+       "integrated_lufs": -16.5,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-11-29",
+     "notes": "Urdu script, clean start to finish. Covers risk on the two axes with the broken window and the open tank, the risk grid ranking on evidence rather than noise, the identify, assess, control, monitor cycle drawn as a loop because an unchecked control stops working, the hierarchy remove, replace, guard, procedures, PPE with PPE last because it protects one person only while worn and only if correct, the closing mini risk assessment for the cooperating teacher, and the misconception that the paperwork comes after the danger. Technical terms (risk, control, loop, hierarchy of controls, personal protective equipment) stay in English as ruled. No self-check or summative answer, no invented statistics.",
+     "urdu_flag": "Several Urdu words came out as loose transliterations: \"لائکلیہوڈ\" and \"سیورٹی\" for likelihood and severity, \"شددت\" for severity, \"چہل کا ادمی\" for the hazard walk and \"ٹھو سبوت\" for the evidence. Meaning still lands, but an Urdu-reader check is recommended before wider rollout."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:03.671Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-11-28T21:28:13.500Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-11-28T21:31:19.635Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-11-28T21:31:57.180Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-11-28T21:35:14.597Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-11-28T21:36:06.775Z"
     }
    ],
    "topic": 4,
@@ -317,7 +727,12 @@
    "alt": "امکان و شدت کا گرڈ، خطرے کے انتظام کا چکر اور قابو کی درجہ بندی پر دو منٹ کا بریف۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t4-ur-audio-p1"
+   "key": "t4-ur-audio-p1",
+   "artifact_id": "55d38153-7f2c-48af-a66c-1b3cc34766bd",
+   "file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.m4a",
+   "sha256": "794f2645eb3f74d6a3708d229506947c2ca5d6f7e7c6fe37f99ceeb708e7c93d",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4.thumb.jpg"
   },
   {
    "state": "qa3-pass",
@@ -425,7 +840,7 @@
    "uploaded_at": "2026-11-28T01:12:00Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -472,6 +887,12 @@
      "date": "2026-11-28",
      "notes": "Meaning matches the unit: the Lahore smog frame, the air pollution chain, noise and the 85 dB zone, the five hazard classes, the risk grid and cycle, the hierarchy of controls and the closing loop; answers no self-check or summative question.",
      "urdu_flag": "The video came back in Devanagari-script Hindi-style speech, not the owner Urdu register; the transcript is not exact Urdu. Recommend an Urdu-reader check before wider rollout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-11-29",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, tags repaired in place via yt-describe.mjs; no GNAS-301 video playlist exists, so it is unattached; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -498,6 +919,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T00:59:59.332Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-28T20:09:39.455Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-28T20:10:36.209Z"
     }
    ],
    "topic": 1,
@@ -512,7 +941,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.mp4",
    "sha256": "95add235c7da63228ff8644f563c995d5787afa9a26a46f4e97c63fa4505695f",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
+   "youtube_id": "fP-E-FjaIOc",
+   "uploaded_at": "2026-11-28T20:09:39Z"
   },
   {
    "state": "planned",
