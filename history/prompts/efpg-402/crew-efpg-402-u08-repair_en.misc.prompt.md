@@ -22,6 +22,7 @@ files:
  - docs/semester-4/efpg-402/unit-08/topic-04.mdx
  - docs/semester-4/efpg-402/unit-08/topic-05.mdx
  - docs/semester-4/efpg-402/unit-08/unit-assessment.mdx
+ - history/prompts/efpg-402/crew-efpg-402-u08-repair_en.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efpg-402/unit-08/topic-01.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efpg-402/unit-08/topic-02.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efpg-402/unit-08/topic-03.mdx
@@ -29,26 +30,24 @@ files:
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efpg-402/unit-08/topic-05.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efpg-402/unit-08/unit-assessment.mdx
  - specs/content/efpg-402/figures/unit-08.md
- - specs/content/efpg-402/sources/unit-08.md
- - specs/content/efpg-402/translations/unit-08/handoff.md
- - specs/content/efpg-402/tasks.md
  - specs/content/efpg-402/reviews/unit-08/G2/20261130T030346380Z-gates.json
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/validate-content.txt
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-depth-gate.txt
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-figures.txt
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-concept-graph.txt
  - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-bloom-bands.txt
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-no-em-dash.txt
- - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-no-answer-keys.txt
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-concept-graph.txt
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-depth-gate.txt
  - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-docs-sync.txt
- - static/img/figures/efpg-402/unit-08/fig-U8-9.svg
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-figures.txt
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-no-answer-keys.txt
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/check-no-em-dash.txt
+ - specs/content/efpg-402/reviews/unit-08/G2/logs-20261130T030346380Z/validate-content.txt
+ - specs/content/efpg-402/sources/unit-08.md
+ - specs/content/efpg-402/tasks.md
+ - specs/content/efpg-402/translations/unit-08/handoff.md
  - static/img/figures/efpg-402/unit-08/fig-U8-9.dark.svg
- - static/img/figures/efpg-402/unit-08/fig-U8-9.ur.svg
+ - static/img/figures/efpg-402/unit-08/fig-U8-9.svg
  - static/img/figures/efpg-402/unit-08/fig-U8-9.ur.dark.svg
- - history/prompts/efpg-402/crew-efpg-402-u08-repair_en.misc.prompt.md
+ - static/img/figures/efpg-402/unit-08/fig-U8-9.ur.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs (default and --ci-fonts) on fig-U8-9 EN/UR light/dark
 ---
 
 ## Prompt
@@ -100,32 +99,33 @@ From `specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en.
 - (efpg-402-u08-illustrate, illustrate, agy) Banner fig-U8-11 and topic scenes fig-U8-12..16 are placed in English and Urdu files with refreshed G2 gate evidence.
 - (efpg-402-u08-illustrate, illustrate, agy) Independent qualified G3 English review and G5 Urdu review (with rendered page inspection) remain open in tasks.md.
 
+
 ## Response snapshot
 
-Applied every Unit 8 G3 finding in English and mirrored each edit into the Urdu draft: the action-research definition and the four-era periodization are now presented as the unit's synthesis (SEP citation kept only on the scientific-method analogy), the Yadav scientific-temper and Shulman PCK attributions were removed and the sources declaration qualified, the heat-capacity wording was corrected, fig-U8-9 (EN/UR, light/dark) and its manifest prompt list all five Es, the MCQ key was rebalanced to A2/B3/C2/D3, ERQ 3 invites a placement-observed problem with a generalized rubric, the Brundtland word-count declaration was corrected, and Further reading uses descriptive link text. Refreshed G2 gate evidence, repointed the G2 tracker row, appended the "advisory: revise; repairs applied" G3 row, and left G3 unticked.
+Repaired all EFPG-402 Unit 8 G3 findings in English and Urdu (definition/periodization as synthesis, attributions removed, sources declaration qualified, five Es in fig-U8-9, MCQ rebalanced A2/B3/C2/D3, ERQ 3 placement wording, Brundtland declaration, heat-capacity wording, descriptive links), refreshed G2 evidence and added the G3 repair row with G3 left unticked, and check:content passes 14/14.
 
 ## Outcome
 
-- ✅ Impact: repair_en for EFPG-402 Unit 8 by qwen (attempt 1); all blocking and advisory content findings resolved, the uncertain render-review finding recorded as a tool limitation.
-- 🧪 Tests: npm run check:content passed (14/14 gates); measure-figure-text exit 0 on fig-U8-9 EN/UR light/dark in both default and --ci-fonts faces; prepare-gate-evidence ran all 8 draft gates PASS.
-- 📁 Files: 30 file(s), listed above.
-- 🔁 Next prompts: a fresh independent qualified G3 English review (and G5 Urdu review) on the repaired bytes; the crew planner derives the next stage from main after merge.
-- 🧠 Reflection: the blocking sources finding was repaired by synthesis rather than binding a new Carr & Kemmis excerpt, as the review job's note explicitly sanctioned; no bound action-research source existed to bind.
+- Impact: repair_en for EFPG-402 Unit 8 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 30 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Applied the Unit 8 G3 findings in English and Urdu (definition and periodization as synthesis, attributions removed, sources declaration qualified, five Es in fig-U8-9, MCQ rebalance, ERQ 3 placement wording, Brundtland declaration, heat-capacity wording, descriptive links), refreshed G2 evidence and added the tracker row, leaving G3 unticked.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job certifies nothing. The action-research definition and fig-U8-10 periodization are the unit's synthesis (recorded in sources/unit-08.md); the content-spec asks for fig-U8-10 "from a bound source", a deviation the next reviewer should judge.
-- Pending / next owner: fresh independent G3 English review and G5 Urdu review (with rendered page inspection) remain open; crew lead merges when CI is green.
+- Shipped / changed: Repaired all EFPG-402 Unit 8 G3 findings in English and Urdu (definition/periodization as synthesis, attributions removed, sources declaration qualified, five Es in fig-U8-9, MCQ rebalanced A2/B3/C2/D3, ERQ 3 placement wording, Brundtland declaration, heat-capacity wording, descriptive links), refreshed G2 evidence and added the G3 repair row with G3 left unticked, and check:content passes 14/14.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - render-review still exits 1 on the WebP-as-SVG geometry URLs (fig-U8-12..16) plus a fig-U8-10 desktop lazy-load artifact; assets serve HTTP 200 and pages are clean. This is a render-inspect.mjs tool limitation, not a content defect; do not "repair" the WebPs.
-  - MCQ key is now A,C,D,B,D,A,D,C,B,B (A2/B3/C2/D3); Urdu option order mirrors English. The frozen review assessment-solutions.md still records the old key B,C,B,B,C,B,B,C,B,B.
-  - fig-U8-9 row 2 now uses three text lines (EN baselines 136/151/166; UR 195/222/249); geometry verified in both faces.
-- Paperclip issues affected: none (work tracked by the crew board).
+  - render-review still exits 1 on the WebP-as-SVG geometry URLs (fig-U8-12..16) plus a fig-U8-10 lazy-load artifact; assets serve HTTP 200 and pages are clean. This is a render-inspect.mjs tool limitation, not a content defect; do not "repair" the WebPs.
+  - The frozen review assessment-solutions.md still records the old MCQ key B,C,B,B,C,B,B,C,B,B; the repaired key is A,C,D,B,D,A,D,C,B,B (A2/B3/C2/D3). A fresh independent G3 (and G5 Urdu) review on the repaired bytes is still open.
+  - fig-U8-10's four-era periodization is now the unit's synthesis, deviating from content-spec's "from a bound source"; the next reviewer should judge this. The action-research definition is likewise a synthesis (no bound Carr & Kemmis excerpt existed to bind).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); measure-figure-text PASS (default and --ci-fonts); prepare-gate-evidence 8/8 PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
