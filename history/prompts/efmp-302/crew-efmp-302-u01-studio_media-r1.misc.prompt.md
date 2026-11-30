@@ -1,6 +1,6 @@
 ---
 id: crew-efmp-302-u01-studio_media-r1
-title: crew studio_media EFMP-302 unit 1 (retry r1)
+title: crew studio_media EFMP-302 unit 1
 stage: misc
 date: 2026-11-30
 surface: agent
@@ -62,33 +62,34 @@ Warning: running headless with --yolo / approval-mode=yolo and no sandbox. All t
 Warning: MCP server(s) failed to start: vercel. Continuing with built-in tools and any servers that did connect. Re-run with QWEN_CODE_DEBUG=1 to see per-server reasons.
 Loop detection halted the run (turn_tool_call_cap: the turn reached the per-turn tool-call limit). A per-turn tool-call cap was reached. The default is adaptive (allows up to 1000 diverse calls, halting only on repeated calls); an explicitly set `model.maxToolCallsPerTurn` is a hard cap. If the model was repeating the same call, investigate the repetition; otherwise unset the value to use the adaptive default, or raise it (set 0 to disable).
 
+
+
 ## Response snapshot
 
-Continued the EFMP-302 Unit 1 Study Studio on the healthy default NotebookLM account. Refreshed the expired default-profile auth with `scripts/media/nlm-health.mjs` (the second profile's refresh failed because tunnel port 18803 is already bound). Carried `t4-ur-audio-p1` from `generated` through download, QG1, encode and QG2 to `qa2-pass`, recording a `pass-with-notes` verdict and an `urdu_flag` for the owner's ear. All seven audio briefs are now at `qa2-pass`. Both pacing lanes are on hold (`nlm.studio` hourly cap 2 until 2026-11-30T01:59:21Z, `youtube.upload` hourly cap 1 until 2026-11-30T02:39:58Z), so per the brief nothing more was created or uploaded; the ledger advance and this PHR are committed and the run hands off. `npm run check:content` passed all 14 gates.
+Advanced t4-ur-audio-p1 to qa2-pass (download/QG1/encode/QG2 with urdu_flag), refreshed default-profile NotebookLM auth, and committed the ledger + PHR, stopping at the pacing hold with 7 audio briefs at qa2-pass and 8 items still planned.
 
 ## Outcome
 
-- ✅ Impact: studio_media for EFMP-302 Unit 1 by qwen (retry r1); one more audio brief reached qa2-pass.
-- 🧪 Tests: npm run check:content passed (14/14 gates) in the job worktree.
-- 📁 Files: 2 file(s), listed above.
-- 🔁 Next prompts: the crew resumes in the next media hours to upload the seven qa2-pass briefs and create the eight planned items.
-- 🧠 Reflection: stopped cleanly at the pacing hold instead of idling for the next slot (the prior attempt died on the tool-call cap).
+- Impact: studio_media for EFMP-302 Unit 1 by qwen (attempt 2).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: advanced t4-ur-audio-p1 to qa2-pass (download, QG1, encode, QG2 with urdu_flag); refreshed default-profile NotebookLM auth; committed the ledger and this PHR.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR certifies nothing. Every upload stays private; only the owner's `crew publish` publishes (FR-013).
+- Shipped / changed: Advanced t4-ur-audio-p1 to qa2-pass (download/QG1/encode/QG2 with urdu_flag), refreshed default-profile NotebookLM auth, and committed the ledger + PHR, stopping at the pacing hold with 7 audio briefs at qa2-pass and 8 items still planned.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `youtube.upload` is held until 2026-11-30T02:39:58Z (hourly cap 1, 2/4 today); the seven `qa2-pass` audio briefs (t1-ur, t2-en, t2-ur, t3-en, t3-ur, t4-en, t4-ur) are encoded and only need upload slots. `nlm.studio` is held until 2026-11-30T01:59:21Z (hourly cap 2, 3/6 today); the eight still-`planned` items (t1-en-video, t1-ur-video, four mind maps, two study guides) need creation slots.
-  - The original notebook 3b21d14f-ea35-479b-bee7-dbf6c9494841 lives on the second account whose Chrome is signed out. Use the rebuilt notebook 8c261482-2825-471a-84a2-ea273f7780cb on the default account; per-topic EN/UR source IDs are in `.crew/sources.json`. The mind map and study guide ledger items still name 3b21d14f; update `notebook_id` through `advance` when creating them.
-  - Default-profile auth was refreshed via nlm-health.mjs; the second profile is still failing (tunnel port 18803 already bound by an existing tunnel). t4-ur-audio carries an `urdu_flag` for the owner's ear.
-  - No EFMP-302 video playlist exists, so the unit videos go up without one. The owner can watch https://youtu.be/1EDcts9vRag now, but `crew approve-studio efmp-302 1` should wait until every audio and video item reaches qa3-pass.
+  - `youtube.upload` held until 2026-11-30T02:39:58Z (1/hr, 2/4 today) - the seven `qa2-pass` audio briefs (t1-ur, t2-en, t2-ur, t3-en, t3-ur, t4-en, t4-ur) are encoded and only need upload slots; `nlm.studio` held until 2026-11-30T01:59:21Z (2/hr, 3/6 today) - the eight `planned` items (t1-en-video, t1-ur-video, four mind maps, two study guides) need creation slots.
+  - Use rebuilt notebook 8c261482-2825-471a-84a2-ea273f7780cb on the default account (original 3b21d14f is on the signed-out second account); per-topic EN/UR source IDs are in `.crew/sources.json`, and the mind map/study guide ledger items still name 3b21d14f so update `notebook_id` via `advance` when creating them.
+  - t4-ur-audio carries an `urdu_flag` for the owner's ear; the second nlm profile is still failing (tunnel port 18803 already bound); no EFMP-302 video playlist exists so the unit videos go up without one, and `crew approve-studio efmp-302 1` should wait until every audio/video item reaches qa3-pass.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 1 earlier attempt(s) hit the per-turn tool-call cap; this run stopped at the pacing hold and committed cleanly.
+- Failure modes observed: 1 earlier attempt(s); see the board history
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
