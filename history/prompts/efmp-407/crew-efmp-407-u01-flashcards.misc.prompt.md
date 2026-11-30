@@ -2,7 +2,7 @@
 id: crew-efmp-407-u01-flashcards
 title: crew flashcards EFMP-407 unit 1
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efmp-407
@@ -57,9 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u01-repair_en-r1, repair_en, agy) Unit 1 G3 remains unticked pending fresh independent review and owner disposition under ADR-0019.
 - (efmp-407-u01-repair_en, repair_en, agy) English author repairs for Orr disclosure and RRQ-09 uncertainty are resolved; Unit 1 is unblocked for Urdu translation (G4).
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 1's bilingual flashcard deck (9 cards for topic 1.1, 10 for topic 1.2, 8 for topic 1.3, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-407/1 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
+Authored EFMP-407 Unit 1's bilingual flashcard deck (9/10/8 cards for topics 1.1-1.3, terms and definitions only from the unit's own files), dropped efmp-407/1 from flashcards-needed.json, filed both PHRs, and committed it all on the crew branch with all 14 content gates passing.
 
 ## Outcome
 
@@ -71,13 +72,13 @@ Authored EFMP-407 Unit 1's bilingual flashcard deck (9 cards for topic 1.1, 10 f
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-407 Unit 1's bilingual flashcard deck (9 cards for topic 1.1, 10 for topic 1.2, 8 for topic 1.3, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-407/1 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
+- Shipped / changed: Authored EFMP-407 Unit 1's bilingual flashcard deck (9/10/8 cards for topics 1.1-1.3, terms and definitions only from the unit's own files), dropped efmp-407/1 from flashcards-needed.json, filed both PHRs, and committed it all on the crew branch with all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - the unit's Urdu mirror stops at topic-01: `i18n/ur/.../semester-3/efmp-407/unit-01/` has only `index.mdx` and `topic-01.mdx`, so G4 still owes topic-02 and topic-03.
-  - 18 of the 27 Urdu headwords (all of topics 1.2 and 1.3) are proposals from `concepts/unit-01.md` Label UR and other units' Urdu, not mirror text or bank terms; reconcile them when G4 lands, starting with جہت against the unit index's پہلو.
-  - the deck uses ترقی for "Development" rather than the terminology.csv pair نشوونما, because this unit's Urdu reserves نشوونما for growth; do not "fix" the deck to the bank without checking the mirror.
+  - The unit's Urdu mirror stops at topic-01, so 18 of the 27 Urdu headwords (all of topics 1.2 and 1.3) are proposals from `concepts/unit-01.md` Label UR and other EFMP-407 Urdu units, not mirror text or bank terms; the G4 job must reconcile them, starting with جہت (deck/concept graph) against پہلو (this unit's own Urdu index).
+  - terminology.csv's only pair this deck hits is Development = نشوونما, deliberately not used: this unit's Urdu reserves نشوونما for growth and writes ترقی for development. Do not "correct" the deck to the bank.
+  - Unit 1 G3 is still unticked pending a fresh independent review (open owner action from the brief notes); if any repair rewords a quoted English sentence, mirror it into this deck.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
