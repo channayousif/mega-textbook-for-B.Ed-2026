@@ -16,90 +16,97 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-301/crew-guhq-301-u06-review_en.misc.prompt.md
  - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en.json
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/manifest.json
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/summary.md
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/source-checks.md
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/advisory-tracker-row.md
  - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/assessment-solutions.md
  - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/limitations.md
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/advisory-tracker-row.md
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/render-inspect.log
- - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/lazy-load-diagnostic.txt
  - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/asset-http-check.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-bloom-bands.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-concept-graph.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-depth-gate.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-docs-sync.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-figures.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-no-answer-keys.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/check-no-em-dash.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/exit-codes.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/lazy-load-diagnostic.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/measure-figure-text-ci-fonts.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/measure-figure-text.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/render-inspect-run.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/scroll-diagnostic-run.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/logs-20261130T095314Z/validate-content.txt
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/manifest.json
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/desktop-index.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/desktop-topic-01.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/desktop-unit-assessment.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/narrow360-index.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/narrow360-topic-01.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/narrow360-unit-assessment.png
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/render-inspect.json
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/renders/render-inspect.log
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/source-checks.md
+ - specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en/summary.md
  - specs/content/guhq-301/tasks.md
- - history/prompts/guhq-301/crew-guhq-301-u06-review_en.misc.prompt.md
 tests:
- - node scripts/review-evidence.mjs validate specs/content/guhq-301/reviews/unit-06/G3/crew-guhq-301-u06-review_en.json (structurally valid: escalate)
- - npm run check:content (14/14 gates PASS, exit 0)
- - scripts/heavy.sh node scripts/render-inspect.mjs GUHQ-301 6 --base https://textbook.com.pk --no-pdf (exit 1, tool limitation)
- - scripts/heavy.sh node scripts/measure-figure-text.mjs (normal and --ci-fonts, exit 0)
+ - npm run check:content
 ---
 
 ## Prompt
 
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
+# Crew job guhq-301-u06-review_en
 
-(The brief tasks the qwen worker as the INDEPENDENT G3 English reviewer of GUHQ-301 Unit 6,
-following .claude/skills/review-unit/SKILL.md and .claude/agents/g3-reviewer.md: produce the
-evidence report and an advisory tracker row under specs/content/guhq-301/reviews/unit-06/G3/,
-never tick G3, never self-sign or use human initials; inspect the production build at
-https://textbook.com.pk for render/print evidence, never build or serve locally; commit all work
-with a conventional message, do not push or open a PR; finish with CREW-SUMMARY.)
+You are the qwen worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/guhq-301-u06-review_en`.
+Read AGENTS.md first and obey it (CLAUDE.md only imports it): no em dash (U+2014) anywhere, heavy commands only through `scripts/heavy.sh`, never run `npm run build`, a dev server or the Playwright e2e suite (a review job may run `scripts/render-inspect.mjs` only with `--base https://textbook.com.pk`, never against a local server), keep all scratch files inside your worktree (for example `.crew/`), never use `/tmp`. Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` and again with `--ci-fonts` (the CI fallback face) on every added or edited SVG until both exit 0. `static/content-status.json` is git-ignored: run `npm run build:content-status` right before `npm run check:content` and never look it up through git, never mark G3/G5 done, never self-sign or use
+human initials, never edit the style guide, constitution, ADRs, gate scripts, catalog or an approved content-spec. After changing any English unit file, or any file under `specs/content/<course>/` that names the unit (its figures manifest, sources, coverage, concepts and `translations/unit-NN/`; `reviews/` and `intake/` do not count), the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.
+
+## Task
+Act as the INDEPENDENT G3 English reviewer of GUHQ-301 Unit 6 (review-unit skill, .claude/agents/g3-reviewer.md). You did not write this unit. Produce the evidence report the skill specifies and the advisory tracker row; write the report JSON directly under specs/content/guhq-301/reviews/unit-06/G3/ (supporting evidence may sit in a subfolder). Never tick G3, never add reviewer initials, never self-sign. For the rendered-page and print evidence, inspect the production build (CI-built from main) and never build or serve the site: if `git diff --quiet "$(cat ~/deploy/deployed-sha)" HEAD -- <this unit's English dir> static/img/figures/guhq-301/unit-06/` exits 0, run `scripts/heavy.sh node scripts/render-inspect.mjs GUHQ-301 6 --base https://textbook.com.pk --no-pdf`, record its log and PNGs (stage the folder with `git add --sparse`) as the `render-review` command evidence, and cite the deployed SHA as the rendered input identity. If the diff is not empty, the live site is not your input: record `render-review` as unavailable and name the deployed SHA and HEAD. Changed images can be served stale for up to 30 days, so treat a missing or mismatched asset as unverified, not as a content defect.
+
+Follow `.claude/skills/review-unit/SKILL.md` exactly; read it and every file it references before starting.
+
+## Scope
+GUHQ-301 Unit 6 only: its docs/licence and i18n files, its rows and folders under
+`specs/content/guhq-301/`, and `static/img/figures/guhq-301/unit-06/`.
+
+## Continue, do not restart
+Earlier attempts may have left work on this branch. Check `git log origin/main..HEAD` and `git status` and build on it.
+
+## Done when
+1. `npm run check:content` reports no finding that origin/main does not also report (run it, read every
+   failure, fix those in your scope, rerun). Findings that already exist on main belong to other jobs.
+2. All work is committed on this branch with a conventional commit message. Do not push and do not open a PR.
+3. Your final output ends with one line: `CREW-SUMMARY: <what you changed, in one sentence>`.
+4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
+   (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
+
 
 ## Response snapshot
 
-Ran the review-unit skill on the frozen English unit (author run commit:cbb8a50d7). Prepared the
-input manifest (92 inputs), ran the eight deterministic gates (all exit 0) plus measure-figure-text
-in normal and --ci-fonts modes (exit 0). Re-retrieved primary sources live: api.quran.com Uthmani +
-Saheeh International for 93/108/107/49:13/22:4/5:3 (quotations faithful, verse divisions correct),
-and OpenAlex W4283369090 + DOI 10.6007/ijarbss/v12-i6/13322 (both resolve to the correct Kadir 2022
-paper whose abstract supports the generality rule). Solved all 25 assessment items independently;
-derived MCQ key B B B B B B B A B B equals the supplied key 10/10. Inspected production renders
-(deployed SHA f761c87b6, unit-06 dir and figures identical to HEAD 81ceff75b) at 1280/360/A4: no
-overflow, no clipping, scrollable rubric table, culturally appropriate illustrations. render-inspect
-exited 1 on the known tool limitation (below-fold fig-U6-3.svg lazy-load + placed fig-U6-5.webp
-probed as .svg/.dark.svg); proved false via asset-http-check.txt (all HTTP 200) and an
-incremental-scroll diagnostic (every figure loads, wide table last column reachable at 360px).
-
-Wrote the contract report (disposition escalate, all seven criteria pass on content, five advisory
-findings), summary, source-checks, assessment-solutions, limitations and advisory-tracker-row under
-reviews/unit-06/G3/; validated the report; appended an advisory G3 tracker row (status ▢, no
-initials). npm run check:content passes 14/14 (no finding beyond origin/main).
+Completed the independent G3 English review of GUHQ-301 Unit 6, committing a validated advisory report (escalate: all seven criteria pass on content, five advisory findings, render-review exit 1 proven a tool limitation) with full evidence and an unticked advisory tracker row.
 
 ## Outcome
 
-- ✅ Impact: Independent G3 evidence for GUHQ-301 Unit 6 recorded; content verified factually sound
-  (no blocking/uncertain finding); escalation is the render-review tool limitation, not content.
-- 🧪 Tests: review-evidence validate (valid: escalate); check:content 14/14 PASS; render-inspect
-  exit 1 (tool artifact, proven); measure-figure-text exit 0 both modes; eight gates exit 0.
-- 📁 Files: report JSON + 6 evidence docs + renders/ + logs-20261130T095314Z/ under
-  reviews/unit-06/G3/; one advisory row in specs/content/guhq-301/tasks.md; this PHR.
-- 🔁 Next prompts: a repair job may address advisories F1-F4; a fresh independent reviewer on a
-  fresh manifest owes any recheck; the render-review inspector fix or owner ruling is the pass blocker.
-- 🧠 Reflection: Unit 6 is the first GUHQ unit with no blocking content defect; the honest
-  disposition is escalate (tool limitation), not pass (contract needs render-review exit 0) and not
-  revise (no blocking content defect). Did not repair assets or record a false exit 0.
+- Impact: review_en for GUHQ-301 Unit 6 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 32 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: G3 advisory evidence report (escalate) for GUHQ-301 Unit 6 + advisory tracker
-  row; no unit prose, translation_status, registry or gate status changed; G3 not ticked, no initials.
-- Decisions the team must respect: render-review exit 1 is the render-inspect .webp-probe +
-  lazy-load tool limitation (proven HTTP 200 + scroll diagnostic), NOT a content defect; do not
-  repair the assets; a clean pass needs an inspector fix or an owner ruling. Content has only
-  advisory findings F1-F4 (MCQ key B9/A1; concept-graph mis-maps; sources verse over-listing;
-  bare-URL further reading).
-- Pending / next owner: owner/tooling decides the render-inspect fix or ruling; a qualified Islamic
-  Studies scholar (content-spec drafting note 7) and the protected acceptance host owe certification;
-  next author may fix F1-F4; any recheck needs a fresh manifest + fresh independent reviewer (ADR-0019).
-- Paperclip issues affected: none (no ticket; links.ticket null).
+- Shipped / changed: Completed the independent G3 English review of GUHQ-301 Unit 6, committing a validated advisory report (escalate: all seven criteria pass on content, five advisory findings, render-review exit 1 proven a tool limitation) with full evidence and an unticked advisory tracker row.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - render-review exit 1 is the render-inspect .webp-probe + below-fold lazy-load tool limitation (flagged assets HTTP 200, incremental-scroll diagnostic clean); a pass needs an inspector fix or owner ruling, do not repair the assets.
+  - four advisory content findings for the next author - F1 MCQ key B9/A1 with no C/D (rebalance), F2 concepts/unit-06.md mis-maps MCQ-02/RRQ-02 under asbab and MCQ-06 under Madani, F3 sources/unit-06.md lists uncited 2:114/2:183/2:275/109:1-6, F4 topic-01 Further reading bare-URL anchors.
+  - G3 advisory only (escalate), not certified; content-spec drafting note 7 still needs a qualified Islamic Studies scholar and the protected acceptance host; any recheck needs a fresh manifest and fresh independent reviewer (ADR-0019 two-cycle limit).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: render-inspect false exit 1 on placed .webp illustrations and below-fold
-  SVG lazy-load (recurring across GUHQ units); avoided by proving HTTP 200 + incremental scroll.
-- Graders run and results (PASS/FAIL): review-evidence validate PASS; check:content PASS (14/14);
-  deterministic gates PASS; render-review FAIL (tool limitation, documented).
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): inspector scroll-before-measure + probe actual .webp src
-  would let factually clean units like this one reach a pass without an owner ruling.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
