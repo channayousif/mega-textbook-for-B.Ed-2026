@@ -53,18 +53,25 @@ with `CREW_CLAUDE_MODEL_<STAGE>` / `CREW_CLAUDE_EFFORT_<STAGE>`. `node scripts/o
 reports the effect by model and by kind (interactive, crew, subagent).
 
 **Qwen model per stage (owner, 2026-11-30, ADR-0039 amendment).** The `qwen` worker passes `--model`
-from `QWEN_ROUTING` in `scripts/crew/workers.mjs`: `qwen4-max` on the 14 stages where judgement
+from `QWEN_ROUTING` in `scripts/crew/workers.mjs`: `qwen4-max` on the 17 stages where judgement
 dominates or a gate is easy to fail (author, salvage, review_en, review_ur, translate, figures,
-refresh_figures, plan_illustrations, teaser_script, intel_distill, maint_survey, maint_refactor,
-maint_adr, maint_review), and `qwen3.8-flash` on the other 13 (repair_en, fix, flashcards, slides,
-teaser_clips, media_assemble, media_publish, studio_media, studio_publish, audio_overview,
-social_roundup, maint_docs, maint_skill). The tiers are Claude's Opus set plus the Urdu, SVG and code
-stages, so both workers agree on what counts as judgement work; a stage added to a qwen chain later
+refresh_figures, plan_illustrations, teaser_script, teaser_clips, studio_media, audio_overview,
+intel_distill, maint_survey, maint_refactor, maint_adr, maint_review), and `qwen3.8-flash` on the other
+10 (repair_en, fix, flashcards, slides, media_assemble, media_publish, studio_publish, social_roundup,
+maint_docs, maint_skill). The tiers are Claude's Opus set plus the Urdu, SVG, code and media-QA stages,
+so both workers agree on what counts as judgement work; a stage added to a qwen chain later
 must be classified in `tests/crew/qwen-routing.test.mjs`, which pins the partition. This CLI has no
 `--effort` flag, so only the model is routed. Override one stage on the host with
 `CREW_QWEN_MODEL_<STAGE>`; `CREW_QWEN_MODEL` overrides every stage and a per-stage value overrides it.
 Both models read images and video and carry a 1M context, so a flash-tier job can still read the
 rendered-page evidence a review produces.
+
+`teaser_clips` and `studio_media` generate media and then review it visually, including cultural and
+religious accuracy, so they stay on max (owner, 2026-11-30, after the first qwen clips job rejected a
+drawn viewfinder overlay and a bindi-like forehead mark and passed both retakes). `audio_overview` is
+`studio_media`'s legacy alias and follows it, so the same work never routes to two different models.
+Assembly and publish (`media_assemble`, `media_publish`, `studio_publish`) follow a written brief and
+stay on flash.
 
 openclaw is not a worker. It is the owner channel: Discord `#etextbook-platform` for everything,
 WhatsApp as well for urgent items and decisions.

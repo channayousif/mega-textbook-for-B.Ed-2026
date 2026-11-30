@@ -41,12 +41,17 @@ export function claudeRouting(stage, env = process.env) {
 /**
  * The `qwen` worker's model per stage (owner, 2026-11-30, ADR-0039 amendment): qwen4-max where
  * judgement dominates or a gate is easy to fail (authoring, reviews, planning, surveying, Urdu
- * translation, SVG geometry, salvage, code refactoring); qwen3.8-flash for the brief-following
- * chores, which is most of what a last-ranked fallback worker is asked to do. The tiers mirror
- * CLAUDE_ROUTING's Opus set and add the Urdu, SVG and code stages, so both workers agree on what
- * counts as judgement work. This CLI has `--model` but no `--effort` flag, so the table holds model
- * names only. Override one stage without a code change: CREW_QWEN_MODEL_<STAGE>=qwen4-max (stage
- * name upper-cased). CREW_QWEN_MODEL overrides every stage; a per-stage value overrides it.
+ * translation, SVG geometry, salvage, code refactoring, and the media stages that review generated
+ * clips and audio); qwen3.8-flash for the brief-following chores, which is most of what a
+ * last-ranked fallback worker is asked to do. The tiers mirror CLAUDE_ROUTING's Opus set and add the
+ * Urdu, SVG, code and media-QA stages, so both workers agree on what counts as judgement work.
+ * `teaser_clips` and `studio_media` generate and then visually review media, including cultural and
+ * religious accuracy, so they stay on max (owner, 2026-11-30, after the first qwen clips job rejected
+ * a drawn viewfinder overlay and a bindi-like mark); `audio_overview` is `studio_media`'s legacy alias
+ * and follows it. Assembly and publish steps stay on flash. This CLI has `--model` but no `--effort`
+ * flag, so the table holds model names only. Override one stage without a code change:
+ * CREW_QWEN_MODEL_<STAGE>=qwen4-max (stage name upper-cased). CREW_QWEN_MODEL overrides every stage;
+ * a per-stage value overrides it.
  */
 export const QWEN_ROUTING = {
   default: 'qwen3.8-flash',
@@ -59,6 +64,9 @@ export const QWEN_ROUTING = {
   refresh_figures: 'qwen4-max',
   plan_illustrations: 'qwen4-max',
   teaser_script: 'qwen4-max',
+  teaser_clips: 'qwen4-max',
+  studio_media: 'qwen4-max',
+  audio_overview: 'qwen4-max',
   intel_distill: 'qwen4-max',
   maint_survey: 'qwen4-max',
   maint_refactor: 'qwen4-max',
