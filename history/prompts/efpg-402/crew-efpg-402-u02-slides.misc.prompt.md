@@ -57,27 +57,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpg-402-u02-repair_en, repair_en, claude) Not flagged by G3 but worth checking: Topic 2.2's "thicker textbook" note says the NCP measures textbook quality, which looks unsupported.
 - (efpg-402-u02-repair_en, repair_en, claude) The Topic 2.3 activity asks groups to trace the water cycle at Grades 4, 6 and 8, but I only saw a Grade 4 SLO; fig-U2-5's Grade 8 matter wording is also unchecked against the NCP.
 
+
 ## Response snapshot
 
-Added the EFPG-402 Unit 2 bilingual slide deck outline (19 slides over the unit's five topics: a section slide and two points slides each, three core-idea schematics fig-U2-1, fig-U2-5 and fig-U2-9, and one summary) plus its English and Urdu .pptx exports and the job PHR, committed on crew/efpg-402-u02-slides with all 14 content gates passing.
+Added the EFPG-402 Unit 2 bilingual slide deck outline (19 slides over five topics with fig-U2-1/5/9 as core-idea figure slides) with its English and Urdu .pptx exports and the job PHR, committed on `crew/efpg-402-u02-slides` with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPG-402 Unit 2 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14 gates green, no new finding versus origin/main).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: The unit's Studio slide deck at specs/studio/slides/efpg-402/unit-02.json with unit-02.en.pptx and unit-02.ur.pptx beside it; the web .html decks and static/studio-index.json stay git-ignored and are rebuilt by build-studio-index.mjs.
-- Decisions the team must respect: every point restates the topic Summary or Explanation in EN and UR, with no new facts, numbers or examples, so a later content revision of a topic must be mirrored into the deck; the deck runs 19 slides because five topics already fill sixteen before any figure slide; no G3/G5 status, tracker row or review evidence was touched, and Studio files stay outside every review manifest.
+- Shipped / changed: Added the EFPG-402 Unit 2 bilingual slide deck outline (19 slides over five topics with fig-U2-1/5/9 as core-idea figure slides) with its English and Urdu .pptx exports and the job PHR, committed on `crew/efpg-402-u02-slides` with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unused core-idea candidates are fig-U2-4 (curriculum to classroom chain) and fig-U2-7 (six-criterion table); fig-U2-11 and fig-U2-12 to fig-U2-16 are .webp only with no .svg twin, so they can never be figure slides.
-  - If the deck is ever re-exported, run scripts/build-studio-index.mjs again AFTER the .pptx files exist, because readSlides only attaches the download url when the file is already on disk, and restore static/studio/flashcards/ afterwards (the rebuild dirties 23 tracked files there).
-  - The unit's open G3/G5 items are unchanged by this job: ADR-0019's two-cycle limit for this submission is reached, and i18n/ur/.../efpg-402/unit-02/topic-03.mdx:54 still cites S-08-A-14 for the Grade 7 transport-system outcome.
+  - Deck is 19 slides (5 topics make the 10-16 range unreachable with figures kept); to trim, cut figure slides, never a topic's section slide.
+  - Unused core-idea candidates are fig-U2-4 (curriculum-to-classroom chain) and fig-U2-7 (six-criterion table); fig-U2-11 and fig-U2-12..16 are .webp-only, so they can never be figure slides.
+  - Any re-export needs build-studio-index re-run after the .pptx exist, plus `git checkout -- static/studio/flashcards/` (23 tracked files churn).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
