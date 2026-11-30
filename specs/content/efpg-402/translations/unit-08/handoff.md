@@ -25,7 +25,11 @@ Date: 2026-11-27. Producer: crew agy worker (job efpg-402-u08-translate). Source
 ## English points for the G3 reviewer (translated faithfully, not changed)
 
 - Topic 8.1 and ERQ-01: The community water safety scenario links biological pathogens and filtration to local Sindh flood realities.
-- Topic 8.2 and ERQ-02: Lee Shulman's PCK framework and the Knowledge-Skills-Dispositions model are presented consistently across the topic and rubric.
+- Topic 8.2 and ERQ-02: the PCK concept and the Knowledge-Skills-Dispositions model are presented consistently across the topic and rubric (the unbound "Coined by Lee Shulman" attribution was removed in the 2026-11-30 repair_en job).
 - Topic 8.3 and ERQ-03: The action-research cycle follows the classic Plan-Act-Observe-Reflect progression.
 - Topic 8.4 and ERQ-04: The infusion model connects elementary science to six SDGs and uses UNESCO 2017's cognitive, socio-emotional, and behavioral domains.
 - Topic 8.5 and ERQ-05: The historical timeline and low-cost STEM challenge design emphasize low-cost resourcefulness in underprivileged schools.
+
+## Repair_en mirror (2026-11-30)
+
+The crew repair_en job (efpg-402-u08-repair_en) applied the G3 report `reviews/unit-08/G3/crew-job-efpg-402-u08-review_en.json` to the English files and mirrored every edit into this Urdu draft: the action-research definition and four-era periodization are now the unit's synthesis, the Yadav scientific-temper and Shulman PCK attributions were removed, the heat-capacity wording was corrected, fig-U8-9 (EN and UR, light and dark) lists all five Es, the MCQ key was rebalanced to A2/B3/C2/D3 (Urdu option order mirrors English), ERQ 3 invites a placement-observed problem, and Further reading uses descriptive link text. `translation_status` stays `draft`; independent G5 review is still pending. The Urdu `.ur.svg` edits were verified with `measure-figure-text` (both default and `--ci-fonts`).

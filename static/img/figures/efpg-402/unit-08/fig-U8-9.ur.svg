@@ -38,8 +38,9 @@ text { font-size: 14px; fill: var(--ink); }
 
 <text class="sh" x="740" y="205">2۔ 5E استفساری ماڈل</text>
 <text class="cell" x="740" y="230">(Inquiry Model)</text>
-<text class="cell" x="556" y="205">Engage, Explore, Explain...</text>
-<text class="cell" x="556" y="232">تعریف سے پہلے شواہد کی کھوج</text>
+<text class="cell" x="556" y="195">Engage, Explore, Explain,</text>
+<text class="cell" x="556" y="222">Elaborate, Evaluate;</text>
+<text class="cell" x="556" y="249">تعریف سے پہلے شواہد کی کھوج</text>
 <text class="cell" x="296" y="205">وضاحت سے پہلے مختلف برتنوں سے</text>
 <text class="cell" x="296" y="232">پانی کے بخارات بننے کا موازنہ</text>
 
