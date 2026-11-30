@@ -17,6 +17,7 @@ links:
   pr: null
 files:
  - history/prompts/032-textbook-visuals/20261320-efmp-406-u02-flashcards.green.prompt.md
+ - history/prompts/efmp-406/crew-efmp-406-u02-flashcards.misc.prompt.md
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/efmp-406/unit-02.json
 tests:
@@ -59,26 +60,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored and committed the EFMP-406 Unit 2 bilingual flashcard deck (19 English and 19 Urdu cards across topics 2.1 and 2.2) plus its PHR, and removed efmp-406/2 from flashcards-needed.json, with all 14 content gates passing.
+Authored the bilingual EFMP-406 Unit 2 flashcard deck (19 English and 19 Urdu cards across topics 2.1 and 2.2) with its PHRs, removed efmp-406/2 from flashcards-needed.json, and left all 14 content gates passing.
 
 ## Outcome
 
 - Impact: flashcards for EFMP-406 Unit 2 by qwen (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 3 file(s), listed above.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the EFMP-406 Unit 2 bilingual flashcard deck (19 English and 19 Urdu cards across topics 2.1 and 2.2) plus its PHR, and removed efmp-406/2 from flashcards-needed.json, with all 14 content gates passing.
+- Shipped / changed: Authored the bilingual EFMP-406 Unit 2 flashcard deck (19 English and 19 Urdu cards across topics 2.1 and 2.2) with its PHRs, removed efmp-406/2 from flashcards-needed.json, and left all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `node scripts/build-studio-index.mjs --coverage` dirties tracked files under static/studio/flashcards/ for other courses (23 here); run `git checkout -- static/studio/flashcards/` before committing or they leak into this unit's PR.
-  - terminology.csv has no EFMP-406 row at all, so this deck took every Urdu headword from the Urdu topic file itself (تنقیدی خواندگی, ڈیجیٹل شناخت, کثیر طرز خواندگی, طرز and the rest appear there verbatim). Units 3 to 6 must do the same.
-  - this branch and the unmerged crew/efmp-406-u01-flashcards each delete an adjacent line of specs/studio/flashcards-needed.json, so their batch merge will conflict there; keep both deletions.
-  - unrelated to this deck, fig-U2-5/6/7 are still prompt-only (upstream image quota 429) and `specs/content/efmp-406/translations/unit-02/handoff.md` says no Urdu files were authored even though both Urdu topic files exist, so an illustrate job and a state reconciliation are still owed.
+  - This branch and unmerged `crew/efmp-406-u01-flashcards` each delete an adjacent line of `specs/studio/flashcards-needed.json`; their batch merge will conflict there, keep both deletions.
+  - Unit 2 state is inconsistent: both EN topic files still carry the "Urdu translation is not yet available" note and `specs/content/efmp-406/translations/unit-02/handoff.md:20` says "No Urdu files were authored", yet `i18n/ur/…/unit-02/topic-01.mdx` and `topic-02.mdx` exist as drafts; that handoff also records unrepaired G3 findings in `unit-assessment.mdx` (RRQ 2, 3, 9 ask less than the scheme awards).
+  - fig-U2-5/6/7 remain prompt-only (upstream image quota 429), so an illustrate job still owes the `<Figure>` swap in EN and UR plus a G2 evidence refresh.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
