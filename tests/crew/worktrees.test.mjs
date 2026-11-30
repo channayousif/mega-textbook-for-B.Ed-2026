@@ -5,7 +5,7 @@ import { join, resolve } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { runInNewContext } from 'node:vm';
 import { briefRules } from '../../scripts/crew/brief.mjs';
-import { mergeTrackerRows } from '../../scripts/crew/batch.mjs';
+import { mergeTrackerRows, resolvableConflictFiles, FLASHCARDS_NEEDED } from '../../scripts/crew/batch.mjs';
 
 // Exercise the orchestrator functions without importing its stateful CLI entry point.
 const source = readFileSync(new URL('../../scripts/crew/crew.mjs', import.meta.url), 'utf8');
@@ -88,7 +88,7 @@ for (const oursDeletes of [true, false]) {
     assert.throws(() => git('merge', '--no-edit', 'other'));
     let generated = 0;
     const resolveConflicts = loadFunction('resolveSharedConflicts', '\n/**', {
-      join, writeFileSync,
+      join, writeFileSync, resolvableConflictFiles, FLASHCARDS_NEEDED,
       sh(cmd, args, cwd, { allowFail = false } = {}) {
         if (cmd === 'node') {
           generated++;
@@ -123,7 +123,7 @@ function trackerRepo(t) {
   git('branch', 'other');
   const commit = (text) => { writeFileSync(file, text); git('add', '-u'); git('commit', '-qm', 'change'); };
   const resolveConflicts = loadFunction('resolveSharedConflicts', '\n/**', {
-    join, writeFileSync, spawnSync, mergeTrackerRows,
+    join, writeFileSync, spawnSync, mergeTrackerRows, resolvableConflictFiles, FLASHCARDS_NEEDED,
     sh(cmd, args, cwd, { allowFail = false } = {}) {
       try { return { ok: true, out: git(...args) }; }
       catch (error) { if (!allowFail) throw error; return { ok: false, out: '' }; }
@@ -167,6 +167,61 @@ test('a course tracker conflict where both sides rewrite one row differently is 
   assert.match(git('diff', '--name-only', '--diff-filter=U'), /specs\/content\/gpks-402\/tasks\.md/);
   git('merge', '--abort');
 });
+
+// 2026-W48 M4 (digest 2026-11-28 C4): the coverage report is regenerated, staged, and every other
+// tracked file the generator rewrote is restored, so the merge commit carries only the resolution.
+for (const generatorOk of [true, false]) {
+  test(`a flashcards-needed.json conflict is regenerated and committed (generator ok: ${generatorOk})`, (t) => {
+    const wt = fixture(t);
+    const git = (...args) => execFileSync('git', args, { cwd: wt, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+    git('init', '-q');
+    git('config', 'user.email', 'test@example.invalid');
+    git('config', 'user.name', 'Crew test');
+    mkdirSync(join(wt, 'specs/studio'), { recursive: true });
+    mkdirSync(join(wt, 'static/studio/flashcards/gpks-402'), { recursive: true });
+    const coverage = join(wt, 'specs/studio/flashcards-needed.json');
+    const deck = join(wt, 'static/studio/flashcards/gpks-402/unit-01.json');
+    writeFileSync(coverage, '{"units":["gpks-402/1"]}\n');
+    writeFileSync(deck, '{"1":{"en":[]}}\n');
+    git('add', '.');
+    git('commit', '-qm', 'base');
+    git('branch', 'other');
+    writeFileSync(coverage, '{"units":["gpks-402/1","gpks-402/2"]}\n');
+    git('add', '-u');
+    git('commit', '-qm', 'ours');
+    git('checkout', '-q', 'other');
+    writeFileSync(coverage, '{"units":[]}\n');
+    git('add', '-u');
+    git('commit', '-qm', 'theirs');
+    git('checkout', '-q', '-');
+    assert.throws(() => git('merge', '--no-edit', 'other'));
+    const calls = [];
+    const resolveConflicts = loadFunction('resolveSharedConflicts', '\n/**', {
+      join, writeFileSync, resolvableConflictFiles, FLASHCARDS_NEEDED,
+      sh(cmd, args, cwd, { allowFail = false } = {}) {
+        if (cmd === 'node') {
+          calls.push(Array.from(args));
+          if (!generatorOk) return { ok: false, out: '' };
+          writeFileSync(join(cwd, 'specs/studio/flashcards-needed.json'), '{"units":["gpks-402/2"]}\n');
+          writeFileSync(join(cwd, 'static/studio/flashcards/gpks-402/unit-01.json'), '{"1":{"en":[{"term":"rewritten"}]}}\n');
+          return { ok: true, out: '' };
+        }
+        try { return { ok: true, out: git(...args) }; }
+        catch (error) { if (!allowFail) throw error; return { ok: false, out: '' }; }
+      },
+    });
+    assert.equal(resolveConflicts(wt), generatorOk);
+    assert.deepEqual(calls, [['scripts/build-studio-index.mjs', '--coverage']]);
+    if (!generatorOk) {
+      assert.match(git('diff', '--name-only', '--diff-filter=U'), /specs\/studio\/flashcards-needed\.json/);
+      git('merge', '--abort');
+      return;
+    }
+    assert.equal(git('status', '--porcelain'), '');
+    assert.equal(readFileSync(coverage, 'utf8'), '{"units":["gpks-402/2"]}\n');
+    assert.equal(readFileSync(deck, 'utf8'), '{"1":{"en":[]}}\n');
+  });
+}
 
 test('common brief rules keep every worker scratch file inside its worktree', () => {
   const rules = briefRules;

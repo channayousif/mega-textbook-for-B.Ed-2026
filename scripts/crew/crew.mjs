@@ -28,7 +28,7 @@ import { STATE_DIR, WT_DIR, LOG_DIR, load, save, ACTIVE, TERMINAL, jobId, now } 
 import { send, reply, readInbox } from './notify.mjs';
 import { reviewFindingsSection, parseHandoff, priorHandoffsSection } from './handoff.mjs';
 import { freshChecks, mergedMainWithoutWork, readBrief, workMade } from './checks.mjs';
-import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows } from './batch.mjs';
+import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows, resolvableConflictFiles, FLASHCARDS_NEEDED } from './batch.mjs';
 import { stagesFor, awaitingG3, mirrorComplete, pickLatestReport, specUnitNumbers, authorQueue, focusCourse, IN_FLIGHT, isCorpusStage, limitIllustrate, limitPlanIllustrations, refreshCandidate, pickRefresh, pickFlashcards, slidesCandidate, pickSlides } from './planner.mjs';
 import { illustrationFacts, g3UnitChanges, gateJsonEntries, unstructuredSchematics } from './review-facts.mjs';
 import { walkUnits, walkCourses } from '../lib/content-roots.mjs';
@@ -1327,9 +1327,11 @@ function queueCiFixes(board, red, events) {
 /**
  * Files every unit touches, so concurrent branches conflict in them on almost every batch:
  * glossary.json (terms appended at the end), the course tracker specs/content/<course>/tasks.md
- * (each unit job appends and rewrites its own rows; 125 of 129 exclusions in W45 F2) and, on
- * older branches, static/content-status.json. When a batch merge conflicts in these alone,
- * resolve it here instead of spending a merge-fix job: glossary by mergeGlossary, content-status
+ * (each unit job appends and rewrites its own rows; 125 of 129 exclusions in W45 F2), the generated
+ * specs/studio/flashcards-needed.json (every flashcards job regenerates it; 2026-W48 M4, digest
+ * 2026-11-28 C4) and, on older branches, static/content-status.json. When a batch merge conflicts in
+ * these alone, resolve it here instead of spending a merge-fix job: glossary by mergeGlossary,
+ * flashcards-needed.json by regenerating it with build-studio-index.mjs --coverage, content-status
  * by regenerating it, and a tracker by mergeTrackerRows, which keys table rows by Unit, Stage and
  * occurrence number (summary rows use Unit and occurrence): a row changed or removed on one
  * side takes that side, new rows from both sides are kept (ours first) after their table's last
@@ -1341,8 +1343,8 @@ function queueCiFixes(board, red, events) {
  */
 function resolveSharedConflicts(wt) {
   const files = sh('git', ['diff', '--name-only', '--diff-filter=U'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
+  if (!resolvableConflictFiles(files)) return false;
   const trackers = files.filter((f) => /^specs\/content\/[^/]+\/tasks\.md$/.test(f));
-  if (!files.length || !files.every((f) => f === 'glossary.json' || f === 'static/content-status.json' || trackers.includes(f))) return false;
   for (const f of trackers) {
     // Read stages untrimmed: sh() trims, which would drop the tracker's final newline.
     const stage = (n) => { const r = spawnSync('git', ['show', `:${n}:${f}`], { cwd: wt, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }); return r.status === 0 ? r.stdout : null; };
@@ -1362,6 +1364,17 @@ function resolveSharedConflicts(wt) {
     // conflict by removing its index entries, then rebuild the ignored working copy.
     sh('git', ['rm', '-f', '--cached', '--', 'static/content-status.json'], wt);
     if (!sh('node', ['scripts/report-content-status.mjs'], wt, { allowFail: true }).ok) return false;
+  }
+  if (files.includes(FLASHCARDS_NEEDED)) {
+    // 2026-W48 M4: the coverage report is generated, so the merged tree's own regeneration is its
+    // correct value (digest 2026-11-28 C4). The generator also rewrites the tracked decks under
+    // static/studio/flashcards/ (gitignored but 61 are tracked); restore every other tracked file
+    // it touched so the merge commit carries only the coverage resolution.
+    if (!sh('node', ['scripts/build-studio-index.mjs', '--coverage'], wt, { allowFail: true }).ok) return false;
+    // Skip the conflicted paths themselves: they are unmerged, and the coverage file is staged below.
+    const rewritten = sh('git', ['diff', '--name-only'], wt, { allowFail: true }).out.split('\n').filter((f) => f && !files.includes(f));
+    for (const f of rewritten) sh('git', ['checkout', '--', f], wt, { allowFail: true });
+    sh('git', ['add', '--', FLASHCARDS_NEEDED], wt);
   }
   if (files.includes('glossary.json')) sh('git', ['add', '--', 'glossary.json'], wt);
   return sh('git', ['commit', '-q', '--no-edit'], wt, { allowFail: true }).ok;
