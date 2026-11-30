@@ -1,0 +1,30 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+# scroll diagnostic  GUHQ-301 unit 4  base=https://textbook.com.pk  viewport=360x780  browser=chromium 149.0.7827.0
+# started: 2026-11-30T05:35:36.719Z
+
+-- index: visibleImgs=1 unloadedAfterScroll=0
+   img /img/figures/guhq-301/unit-04/fig-U4-7.webp natural=1376
+
+-- topic-01: visibleImgs=3 unloadedAfterScroll=0
+   img /img/figures/guhq-301/unit-04/fig-U4-8.webp natural=1376
+   img /img/figures/guhq-301/unit-04/fig-U4-1.svg natural=225
+   img /img/figures/guhq-301/unit-04/fig-U4-2.svg natural=279
+   table[0] fits (client=328 scroll=328)
+   table[1] client=289 scroll=474 lastHeader="Missing (0)" lastColRight before=511 afterScroll=326 viewport=360 reachable=true
+
+-- topic-02: visibleImgs=3 unloadedAfterScroll=0
+   img /img/figures/guhq-301/unit-04/fig-U4-9.webp natural=1376
+   img /img/figures/guhq-301/unit-04/fig-U4-3.svg natural=300
+   img /img/figures/guhq-301/unit-04/fig-U4-4.svg natural=217
+   table[0] client=289 scroll=484 lastHeader="Missing (0)" lastColRight before=521 afterScroll=326 viewport=360 reachable=true
+
+-- topic-03: visibleImgs=3 unloadedAfterScroll=0
+   img /img/figures/guhq-301/unit-04/fig-U4-10.webp natural=1376
+   img /img/figures/guhq-301/unit-04/fig-U4-5.svg natural=300
+   img /img/figures/guhq-301/unit-04/fig-U4-6.svg natural=234
+   table[0] client=328 scroll=358 lastHeader="The job it does in the r" lastColRight before=373 afterScroll=343 viewport=360 reachable=true
+   table[1] client=289 scroll=429 lastHeader="Missing (0)" lastColRight before=466 afterScroll=326 viewport=360 reachable=true
+
+-- unit-assessment: visibleImgs=0 unloadedAfterScroll=0
+
+# finished: 2026-11-30T05:36:10.650Z

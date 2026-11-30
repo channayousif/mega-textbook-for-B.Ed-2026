@@ -1,0 +1,18 @@
+# HTTP asset checks against https://textbook.com.pk (render-review input identity: deployed SHA a5f8204fa010252f3405d146454625832cd7503d)
+# run: 2026-11-30T05:25:31Z
+fig-U4-7.webp 200
+fig-U4-8.webp 200
+fig-U4-9.webp 200
+fig-U4-10.webp 200
+fig-U4-1.svg 200
+fig-U4-1.dark.svg 200
+fig-U4-2.svg 200
+fig-U4-2.dark.svg 200
+fig-U4-3.svg 200
+fig-U4-3.dark.svg 200
+fig-U4-4.svg 200
+fig-U4-4.dark.svg 200
+fig-U4-5.svg 200
+fig-U4-5.dark.svg 200
+fig-U4-6.svg 200
+fig-U4-6.dark.svg 200
