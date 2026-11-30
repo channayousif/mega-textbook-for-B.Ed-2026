@@ -1,0 +1,232 @@
+{
+ "course": "EFMP-407",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Peace education",
+     "definition": "The teaching and learning that helps learners prevent conflict, resolve disputes without violence and build the social conditions for lasting peace. It is a core part of education for sustainable development."
+    },
+    {
+     "term": "Negative peace",
+     "definition": "Peace understood only as the absence of war, physical violence or riots. The guns are quiet, but the underlying tensions, discrimination and grievances remain unresolved beneath the surface."
+    },
+    {
+     "term": "Positive peace",
+     "definition": "The presence of constructive social conditions: mutual trust, social justice, protection of human dignity, fair sharing of common resources and established channels for non-violent conflict resolution. It addresses the root causes of conflict before they escalate into violence."
+    },
+    {
+     "term": "Gender",
+     "definition": "The socially constructed roles, responsibilities and opportunities assigned to women, men, girls and boys in a given society. Because of them, environmental degradation and climate disasters are not experienced identically by men and women."
+    },
+    {
+     "term": "Gender equality",
+     "definition": "Women and men enjoying equal rights, social opportunities, economic resources and voices in decision-making. In a classroom it means dismantling unconscious stereotypes through daily routines such as equal questioning time and equitable duties."
+    },
+    {
+     "term": "Social justice",
+     "definition": "The fair and equitable distribution of social benefits, educational opportunities and environmental protections across all segments of society, with particular care for the vulnerable, poor and marginalized."
+    },
+    {
+     "term": "Environmental injustice",
+     "definition": "The burdens of industrial development, such as chemical pollution, smoke, untreated municipal sewage and toxic garbage dumps, concentrated near low-income settlements while affluent groups enjoy the benefits."
+    },
+    {
+     "term": "Waari",
+     "definition": "Canal water turns in rural Sindh and Balochistan, over which neighbouring families or villages frequently come into conflict. Without peaceful mechanisms to negotiate distribution, competition leads to legal battles, economic sabotage or physical confrontation."
+    }
+   ],
+   "ur": [
+    {
+     "term": "امن کی تعلیم",
+     "definition": "وہ تعلیم اور سیکھنا جو سیکھنے والوں کو تنازع روکنے، جھگڑے تشدد کے بغیر سلجھانے اور پائیدار امن کے لیے ضروری سماجی حالات بنانے میں مدد دیتی ہے۔ یہ پائیدار ترقی کے لیے تعلیم کا بنیادی حصہ ہے۔"
+    },
+    {
+     "term": "منفی امن",
+     "definition": "امن کو صرف جنگ، جسمانی تشدد یا فسادات کے فقدان سمجھنا۔ اس میں ہتھیار خاموش رہتے ہیں مگر بنیادی کشیدگی، امتیاز اور شکایات سطح کے نیچے غیر حل شدہ باقی رہتی ہیں۔"
+    },
+    {
+     "term": "مثبت امن",
+     "definition": "سازگار سماجی حالات کا موجود ہونا: باہمی اعتماد، سماجی انصاف، انسانی وقار کا تحفظ، مشترکہ وسائل کی منصفانہ تقسیم اور غیر پرتشدد تنازع سلجھانے کے قائم شدہ راستے۔ یہ کشیدگی کو تشدد میں بدلنے سے پہلے اس کی جڑوں کو حل کرتا ہے۔"
+    },
+    {
+     "term": "صنف",
+     "definition": "کسی معاشرے میں خواتین، مردوں، لڑکیوں اور لڑکوں کو سماجی طور پر دیے گئے کردار، ذمہ داریاں اور مواقع۔ اسی وجہ سے ماحولیاتی بگاڑ اور آب و ہوا کی آفات کے اثرات مردوں اور خواتین پر یکساں نہیں ہوتے۔"
+    },
+    {
+     "term": "صنفی مساوات",
+     "definition": "خواتین اور مردوں کا برابر حقوق، سماجی مواقع، معاشی وسائل اور فیصلہ سازی میں آواز سے بہرہ مند ہونا۔ کلاس روم میں اس کا مطلب یکساں سوالی وقت اور منصفانہ فرائض جیسے روزانہ کے معمولات سے غیر شعوری تصورات کو توڑنا ہے۔"
+    },
+    {
+     "term": "سماجی انصاف",
+     "definition": "سماجی فوائد، تعلیمی مواقع اور ماحولیاتی تحفظوں کی معاشرے کے تمام طبقات میں منصفانہ اور یکساں تقسیم، خاص طور پر کمزور، غریب اور نظرانداز کیے گئے لوگوں کا خیال رکھتے ہوئے۔"
+    },
+    {
+     "term": "ماحولیاتی ناانصافی",
+     "definition": "صنعتی ترقی کے بوجھ، جیسے کیمیائی آلودگی، دھواں، بغیر صاف کیے بلدیتی نالیاں اور زہریلے کچرے کے ڈھیر، کم آمدنی والی بستیوں پر مرتکز ہونا جبکہ دولت مند طبقات فوائد حاصل کرتے ہیں۔"
+    },
+    {
+     "term": "وااری",
+     "definition": "دیہی سندھ اور بلوچستان میں نہر کے پانی کی باریں، جن پر پڑوسی خاندان یا گاؤں اکثر آمنے سامنے آ جاتے ہیں۔ تقسیم کے پرامن طریقوں کے فقدان میں یہ مقابلہ عدالتی مقدموں، معاشی نقصان یا جسمانی تصادم پر جا سکتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Inclusive education",
+     "definition": "A continuous process of removing barriers and responding to the diverse needs of all learners. Disability is an important dimension of inclusion, but it is not the only one: inclusion means all."
+    },
+    {
+     "term": "Access",
+     "definition": "The essential baseline of inclusion: whether every child can physically, safely and legally enter the school and classroom. It covers ramps, level paths and separate toilets, and fee-free enrolment, free textbooks and flexible attendance."
+    },
+    {
+     "term": "Participation",
+     "definition": "The pillar of inclusion in which every learner has a voice, feels valued and actively contributes to classroom life through a safe, non-coercive climate and collaborative group work with rotated tasks."
+    },
+    {
+     "term": "Achievement",
+     "definition": "The pillar fulfilled only when every child actually learns and masters the curriculum. It calls for multiple entry points into a concept, frequent checks of understanding and sustainability competence for all learners."
+    },
+    {
+     "term": "Human rights",
+     "definition": "Education is not a charitable privilege bestowed by the state but a fundamental, inalienable right, established internationally by the UDHR and the UNCRC and nationally by Article 25A."
+    },
+    {
+     "term": "Article 25A",
+     "definition": "The article of Pakistan's Constitution, added by the Eighteenth Amendment, that makes education an enforceable fundamental right: the State shall provide free and compulsory education to all children of the age of five to sixteen years."
+    },
+    {
+     "term": "Differentiated instruction",
+     "definition": "Providing multiple entry points into a concept, such as visual diagrams, spoken explanations, concrete objects and peer support, so that learners of diverse paces and reading fluency all reach the same understanding."
+    },
+    {
+     "term": "Formative feedback",
+     "definition": "Checking understanding frequently through non-threatening retrieval methods rather than high-stakes ranking tests. It is listed under the achievement pillar of the inclusive classroom."
+    },
+    {
+     "term": "Structural discrimination",
+     "definition": "Discrimination carried by the system rather than by an intended act. In this topic, low expectations for disadvantaged pupils represent structural discrimination."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شمولیتی تعلیم",
+     "definition": "رکاوٹوں کو دور کرنے اور تمام سیکھنے والوں کی مختلف ضرورتوں کا جواب دینے کا مسلسل عمل۔ معذوری شمولیت کا ایک اہم پہلو ہے مگر واحد نہیں: شمولیت کا مطلب سب ہے۔"
+    },
+    {
+     "term": "رسائی",
+     "definition": "شمولیت کی بنیادی شرط: کیا ہر بچہ جسمانی طور پر، محفوظ اور قانونی طریقے سے اسکول اور کلاس روم میں داخل ہو سکتا ہے۔ اس میں ڈھلوانیں، ہموار راستے اور الگ ٹوائلٹ کے ساتھ مفت داخلہ، کتب اور لچکدار حاضری شامل ہے۔"
+    },
+    {
+     "term": "شرکت",
+     "definition": "شمولیت کا وہ پہلو جس میں ہر سیکھنے والے کی آواز ہوتی ہے اور وہ خود کو اہم سمجھتا ہے، اور محفوظ و غیر جبری ماحول اور گردش شدہ فرائض کے ساتھ گروہی کام کے ذریعے کلاسیاتی زندگی میں بڑھ چڑھ کر حصہ ڈالتا ہے۔"
+    },
+    {
+     "term": "کامیابی",
+     "definition": "وہ پہلو جس کی تکمیل تب ہوتی ہے جب ہر بچہ واقعی سیکھے اور نصاب پر عبور حاصل کرے۔ اس کے لیے تصور تک متعدد راستے، سمجھ کی بار بار جانچ اور تمام سیکھنے والوں کے لیے پائیداری کی صلاحیت ضروری ہے۔"
+    },
+    {
+     "term": "انسانی حقوق",
+     "definition": "تعلیم ریاست کی طرف سے عنایت کیا گیا احسان نہیں بلکہ بنیادی اور غیر منقولہ انسانی حق ہے، جو عالمی سطح پر UDHR اور UNCRC اور ملکی سطح پر دفعہ 25-A سے قائم ہوا۔"
+    },
+    {
+     "term": "دفعہ 25-A",
+     "definition": "پاکستان کے آئین کی وہ دفعہ جو اٹھارہویں ترمیم سے شامل ہوئی اور تعلیم کو قابلِ نفاذ بنیادی حق بنا دیتی ہے: ریاست پانچ سے سولہ سال کے تمام بچوں کو مفت اور لازمی تعلیم فراہم کرے گی۔"
+    },
+    {
+     "term": "متنوع ہدایات",
+     "definition": "ایک ہی تصور تک متعدد راستے دینا، جیسے تصویری خاکے، زبانی وضاحت، ٹھوس اشیاء اور ہم مرتبوں کی مدد، تاکہ مختلف رفتار اور پڑھنے کی صلاحیت کے سیکھنے والے ایک ہی سمجھ تک پہنچ سکیں۔"
+    },
+    {
+     "term": "تشکیلی تاثرات",
+     "definition": "زیادہ دباؤ والی درجہ بندی کے امتحانات کے بجائے غیر خطرناک بازیافت کے طریقوں سے سمجھ کی کثرت سے جانچ۔ یہ شمولیت سے بھرپور کلاس روم کے پہلوئے کامیابی کے تحت بیان کیا گیا ہے۔"
+    },
+    {
+     "term": "ساختی امتیاز",
+     "definition": "ایسا امتیاز جو کسی ارادی عمل کے بجائے نظام کے اندر موجود ہو۔ اس موضوع میں محروم طلبہ سے کم توقعات ساختی امتیاز کی مثال ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Indigenous knowledge systems",
+     "definition": "Cumulative bodies of knowledge, practices, skills and beliefs about the relationship of human beings with one another and with their local ecosystems. They evolve through long observation, trial, adaptation and intergenerational transmission, not laboratory textbooks."
+    },
+    {
+     "term": "Traditional ecological knowledge (TEK)",
+     "definition": "The name also used for indigenous knowledge systems. Seed selection, reading bird flight to predict monsoon rains, crop rotation and seasonal grazing bans apply conclusions verified by generations of observation and natural experimentation."
+    },
+    {
+     "term": "Karez",
+     "definition": "A traditional subterranean aqueduct that captures groundwater from alluvial fans at the base of mountains and carries it kilometres downhill to fields entirely by natural gravity. Its flow adjusts to the water table, so it cannot drain an aquifer dry."
+    },
+    {
+     "term": "Shabana",
+     "definition": "The customary community governance through which karez water is distributed: each family receives an allocated time turn based on agreed community shares and its share in the physical maintenance of the shafts."
+    },
+    {
+     "term": "Rod-Kohi",
+     "definition": "Spate irrigation practised in the piedmont plains of Dera Ghazi Khan, Dera Ismail Khan and western Sindh, where temporary earthen embankments divert torrential monsoon floodwater onto terraced fields, trapping moisture and depositing fertile silt."
+    },
+    {
+     "term": "Glacier grafting",
+     "definition": "The technique called phaalo in high-altitude Karakoram and Himalayan valleys, in which ice is transported and combined at height to build a small ice reservoir that feeds gravity-contoured meltwater canals during the dry season."
+    },
+    {
+     "term": "Two-eyed seeing",
+     "definition": "Learning to see from one eye with the strengths of indigenous knowledge and ways of knowing, and from the other eye with the strengths of Western modern scientific tools, and using both eyes together for the benefit of all."
+    },
+    {
+     "term": "Circular, reciprocal worldview",
+     "definition": "The outlook embodied by indigenous knowledge systems, in which human welfare is fundamentally inseparable from the health of land, rivers and non-human living species, unlike models that treat nature as separate raw materials for immediate profit."
+    },
+    {
+     "term": "Earthen granary",
+     "definition": "The kothi, a traditional grain store whose breathing earthen walls keep temperature even and humidity low, used with dried neem leaves that repel weevils and disrupt insect reproduction. It leaves no chemical residue in food or soil."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مقامی اور روایتی علمی نظام",
+     "definition": "انسانوں کے باہمی تعلق اور اپنے مقامی ماحول سے تعلق کے بارے میں علم، طریقوں، مہارتوں اور یقینوں کا جمع شدہ خزانہ۔ یہ نصابی کتب کے بجائے طویل مشاہدے، آزمائش، مطابقت اور نسلاً بدر نسلاً منتقلی سے مرتب ہوتا ہے۔"
+    },
+    {
+     "term": "روایتی ماحولیاتی علم",
+     "definition": "مقامی علمی نظاموں کے لیے بھی استعمال ہونے والا نام۔ بیجوں کا انتخاب، پرندوں کی اڑان سے مون سون کی پیش گوئی، فصلوں کی گردش اور موسمی چرائی پر پابندیاں نسلوں کے مشاہدے اور فطری آزمائش سے تصدیق شدہ نتائج پر مبنی ہیں۔"
+    },
+    {
+     "term": "کریز",
+     "definition": "بلوچستان کی روایتی زیرِ زمین آبکش نہر جو پہاڑوں کی تلہٹی پر جمی مٹی سے زیرِ زمین پانی جمع کر کے صرف کششِ ثقل سے کلومیٹر دور نیچے کھیتوں تک پہنچاتی ہے۔ بہاؤ پانی کی سطح کے مطابق ڈھلتا رہتا ہے، اس لیے یہ ذخیرہ خالی نہیں کر سکتی۔"
+    },
+    {
+     "term": "شبانہ",
+     "definition": "کریز کے پانی کی تقسیم کا روایتی اجتماعی انتظام، جس میں ہر خاندان کو طے شدہ حصوں اور گدوں کی دیکھ بھال میں اس کے حصے کے مطابق وقت کی باری ملتی ہے۔"
+    },
+    {
+     "term": "روڈ کوہی (سیلابی آبپاشی)",
+     "definition": "ڈیرہ غازی خان، ڈیرہ اسماعیل خان اور مغربی سندھ کے پہاڑی دامن کے میدانوں میں عارضی مٹی کے بندھن بنا کر مون سون کی تیز سیلابی آب کو سیڑھی دار کھیتوں میں موڑنا، جس سے نمی گہری جمع ہوتی ہے اور زرخیز اوپری مٹی بھی جم جاتی ہے۔"
+    },
+    {
+     "term": "گلیشیئر کی پیوند کاری",
+     "definition": "قراقرم اور ہمالیہ کی اونچی وادیوں میں پھالو کے نام سے موسوم طریقہ، جس میں برف کو اونچائی پر لے جا کر جوڑا جاتا ہے تاکہ ایک چھوٹا برف کا ذخیرہ بنے جو خشک موسم میں کششِ ثقل والے گدھروں کو پانی دیتا ہے۔"
+    },
+    {
+     "term": "دو رخی نگاہ",
+     "definition": "ایک آنکھ سے مقامی علم اور جاننے کے روایتی طریقوں کی خوبیوں سے دیکھنا، دوسری آنکھ سے جدید مغربی سائنسی آلات کی خوبیوں سے، اور دونوں آنکھوں کو سب کے مفاد کے لیے یکجا استعمال کرنا۔"
+    },
+    {
+     "term": "دوری اور باہمی طرزِ نگاہ",
+     "definition": "مقامی علمی نظاموں میں پنہاں وہ نقطۂ نظر جس میں انسانی بہبود زمین، دریوں اور دیگر جانداروں کی صحت سے بنیادی طور پر الگ نہیں، برخلاف ان ماڈلوں کے جو فطرت کو فوری منافع کے لیے نکالنے والے الگ الگ خام مال سمجھتے ہیں۔"
+    },
+    {
+     "term": "مٹی کا گودام (کوتھی)",
+     "definition": "روایتی غلہ گودام جس کی مٹی کی دیواریں سانس لیتی ہیں اور درجہ حرارت و نمی کو معتدل رکھتی ہیں؛ خشک نیم کے پتے اسی میں کیڑے دور کرتے ہیں اور ان کی افزائش روکتے ہیں۔ یہ غذا یا مٹی میں کوئی کیمیائی باقیات نہیں چھوڑتا۔"
+    }
+   ]
+  }
+ }
+}
