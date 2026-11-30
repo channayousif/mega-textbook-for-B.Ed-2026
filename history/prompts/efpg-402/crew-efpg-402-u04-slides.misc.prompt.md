@@ -2,7 +2,7 @@
 id: crew-efpg-402-u04-slides
 title: crew slides EFPG-402 unit 4
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efpg-402
@@ -25,6 +25,7 @@ tests:
 ---
 
 ## Prompt
+
 # Crew job efpg-402-u04-slides
 
 You are the qwen worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/efpg-402-u04-slides`.
@@ -56,70 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpg-402-u04-repair_en, repair_en, agy) G3 remains open and unticked pending a fresh independent qualified review run.
 - (efpg-402-u04-repair_en, repair_en, agy) Section D of render-inspect.mjs fails on raster illustrations due to requesting .svg extensions for .webp files; desktop, narrow, and print inspections are clean.
 
+
 ## Response snapshot
 
-Read all five English topic files of Unit 4 and their five Urdu mirrors, plus the unit index and the
-Unit 4 figure manifest. Wrote `specs/studio/slides/efpg-402/unit-04.json`: the unit title
-"Teaching-Learning Resources" / "تدریسی اور تعلیمی وسائل" and a subtitle naming EFPG-402 Teaching of
-Science, Unit 4, then 22 slides, being a section slide and two points slides for topics 4.1, 4.2, 4.3
-and 4.5, three points slides for topic 4.4, one figure slide per topic (fig-U4-2, fig-U4-3, fig-U4-5,
-fig-U4-8, fig-U4-9) and one summary slide. Checked the outline against `validateOutline` directly: no
-errors, 22 slides inside the 30 cap, longest title 67 characters, longest point 96 characters, no long
-dash anywhere. Rendered the five figure pairs to PNG with `scripts/studio/figure-pngs.mjs` under
-`scripts/heavy.sh` into `.crew/slides-png` (the brief named `/tmp/slides-png`, which its own host rule
-forbids, so the scratch dir stayed inside the worktree), exported `unit-04.en.pptx` and
-`unit-04.ur.pptx` with `scripts/studio/slides-pptx.py` under `uv`, then rebuilt the studio index so
-`readSlides` attached both download urls. Verified all 10 topic slots (5 topics x 2 locales) in
-`static/studio-index.json` carry a `url`, and that each .pptx holds 23 slide parts (22 outline slides
-plus the title slide) and 5 media parts (the 5 figure slides). Reverted the 23-file
-`static/studio/flashcards/` churn the index rebuild caused. No SVG was added or edited, so
-`measure-figure-text.mjs` did not apply. Ran `npm run build:content-status` then `npm run check:content`.
+Added the EFPG-402 Unit 4 bilingual slide deck (22 slides: section, core-idea figure and 2-3 points slides per topic plus a summary) with its en/ur .pptx exports and the job PHR, committed in two conventional commits with all 14 content gates passing.
 
 ## Outcome
 
-- Impact: slides for EFPG-402 Unit 4 by qwen (attempt 1). The branch started level with origin/main, so
-  there was no earlier work on it to build on.
-- Tests: `npm run check:content` passed in the job worktree before the commit, all 14 content gates.
+- Impact: slides for EFPG-402 Unit 4 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the "10 to 16 slides" range in the brief cannot hold a five-topic unit with the mandated
-  structure; seventeen slides arrive before any figure is placed. Kept the mandated structure and the
-  one-core-idea-figure rule, went to twenty-two, and recorded the reason and the five rejected
-  schematics in the outline `note`, as the u01, u02 and u03 slides jobs did at 19, 19 and 29.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/slides/efpg-402/unit-04.json` (22-slide bilingual outline) plus
-  `static/studio/slides/efpg-402/unit-04.en.pptx` and `unit-04.ur.pptx`, and this PHR.
-- Decisions the team must respect: one core-idea schematic per topic was kept, choosing fig-U4-2,
-  fig-U4-3, fig-U4-5, fig-U4-8 and fig-U4-9 over fig-U4-1, fig-U4-4, fig-U4-6, fig-U4-7 and fig-U4-10;
-  the reasoning is in the outline `note`. Topic 4.4 carries three points slides, which the brief allows,
-  because its explanation holds three distinct claims. G3/G5 stay advisory; this PR certifies nothing and
-  touches no tracker row, no review evidence and no content file.
+- Shipped / changed: Added the EFPG-402 Unit 4 bilingual slide deck (22 slides: section, core-idea figure and 2-3 points slides per topic plus a summary) with its en/ur .pptx exports and the job PHR, committed in two conventional commits with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck is 22 slides, so eight slides of headroom remain under `validateOutline`'s hard 30 cap; the
-    five unused placed schematics listed in the `note` are the candidates, and adding one means no drop.
-  - Unit 4 is still unreviewed (G3 English open and unticked, G4/G5 Urdu pending, `translation_status`
-    draft on all six files). The deck restates the draft Summary and Explanation as written, so a G3/G5
-    repair to either must be mirrored into this outline and both .pptx re-exported.
-  - The carried G3 advisories name fig-U4-6 and fig-U4-9. fig-U4-9 is a figure slide here and its caption
-    repeats the manifest alt text, which lists farm, clinic, workshop, canal and kiln; if a repair renames
-    a resource in fig-U4-9 or content-spec.md:307, this deck's caption must follow.
-  - Re-exporting means `node scripts/build-studio-index.mjs` both before and after the .pptx exist, then
-    `git checkout -- static/studio/flashcards/` to shed the rebuild churn before staging.
+  - Unit 4 is still unreviewed (G3 open/unticked, G5 Urdu pending, translation_status draft); the deck restates the draft Summary/Explanation as written, so any G3/G5 repair to either must be mirrored into unit-04.json and both .pptx re-exported.
+  - 8 slides of headroom remain under the hard 30 cap; the five unused schematics (fig-U4-1/4/6/7/10) can be added without dropping anything.
+  - fig-U4-9 is a figure slide here and its caption repeats the manifest alt text  -  the carried G3 advisory about fig-U4-9 "museum" wording, if actioned, must be mirrored into this deck.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: one self-caught. The first draft of the outline put a point on topic 4.2's first
-  slide that came from the classroom situation rather than the Summary or Explanation, and topic 4.3's
-  first slide claimed "which a kit does not allow", a comparison the topic never makes; both were rewritten
-  from Explanation wording before any export. A Urdu typo in a slide title ("لیب نہ ھنا") was also caught
-  in the same pass.
-- Graders run and results (PASS/FAIL): validateOutline PASS (0 errors); build-studio-index PASS (no
-  "skipped slides" for efpg-402/unit-04); figure-pngs PASS (10 PNGs); slides-pptx en PASS, ur PASS (23
-  slides, 5 media each); check:no-em-dash PASS inside check:content; check:content PASS (14/14).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): the brief could state the real slide budget as
-  topics x 3 + 1 + figures instead of "10 to 16", which every five-topic or larger unit overshoots.
+- Next experiment (smallest change to try): none
