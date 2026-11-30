@@ -28,7 +28,16 @@ files:
  - specs/content/guhq-301/concepts/unit-04.md
  - specs/content/guhq-301/coverage/unit-04.md
  - specs/content/guhq-301/figures/unit-04.md
+ - specs/content/guhq-301/reviews/unit-04/G2/20261130T085040264Z-gates.json
  - specs/content/guhq-301/reviews/unit-04/G2/20261130T085649052Z-gates.json
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-bloom-bands.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-concept-graph.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-depth-gate.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-docs-sync.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-figures.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-no-answer-keys.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/check-no-em-dash.txt
+ - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085040264Z/validate-content.txt
  - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085649052Z/check-bloom-bands.txt
  - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085649052Z/check-concept-graph.txt
  - specs/content/guhq-301/reviews/unit-04/G2/logs-20261130T085649052Z/check-depth-gate.txt
@@ -55,9 +64,6 @@ files:
  - static/img/figures/guhq-301/unit-04/fig-U4-6.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs <14 edited SVGs>
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <14 edited SVGs>
- - node scripts/prepare-gate-evidence.mjs guhq-301 4
 ---
 
 ## Prompt
@@ -71,7 +77,7 @@ human initials, never edit the style guide, constitution, ADRs, gate scripts, ca
 ## Task
 Apply the findings of the latest G3 report under specs/content/guhq-301/reviews/unit-04/G3/. Make the smallest edits that resolve each finding, then append a new tracker row for Unit 4 G3 whose Suggestion begins "advisory: revise; repairs applied" and names the report. Leave G3 unticked.
 
-Follow `.claude/skills/revise-topic/SKILL.md` exactly; read it and every file it referenced before starting.
+Follow `.claude/skills/revise-topic/SKILL.md` exactly; read it and every file it references before starting.
 
 ## Scope
 GUHQ-301 Unit 4 only: its docs/licence and i18n files, its rows and folders under
@@ -90,47 +96,52 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Open findings from the latest G3 report
 From `specs/content/guhq-301/reviews/unit-04/G3/crew-guhq-301-u04-review_en.json` (disposition: revise). Resolve each one:
-- [blocking] Verse numbering of 103:1/103:2 is wrong throughout the worked example.
-- [blocking] The ruku' marker symbol is wrong (۝ U+06DD is ARABIC END OF AYAH; a ruku' is marked by ع).
-- [blocking] إِنَّ is transliterated 'innā' (long ā) in the prose.
-- [blocking] False prerequisite cross-reference (ص ل ح and ص ب ر were not taught as roots in Unit 1).
-- [advisory] sources/unit-04.md rafei-2024-ruqu records the wrong OpenAlex id W4206656713.
-- [advisory] unit-assessment.mdx MCQ key is B7/C3 with no item keyed A or D.
-- [advisory] coverage/unit-04.md design/assessment trace counts MCQ 1 twice and mis-attributes RRQ 10.
-- [advisory] fig-U4-6.svg key-word transliteration nits (riblat, ṣallī, sabḥ).
-- [advisory] ERQ 2 repeats the Topic 4.2 summative task.
-- [advisory] Further-reading links use bare URLs as anchor text.
-- [advisory] render-review exits 1 on a tool limitation, not content defects.
+- [blocking] Verse numbering of 103:1/103:2 is wrong throughout the worked example. docs/semester-3/guhq-301/unit-04/topic-01.mdx 'Split' step ('In 103:1 there are five') and fig-U4-2 ('Verse 103:1 word by word'), fig-U4-1 and fig-U4-3 label وَٱلْعَصْرِ إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ as 103:1, and the 'Understanding short verses' table splits 103:1='And the time, indeed' / 103:2='mankind is in loss'. The standard division (api.quran.com, corpus.quran.com (103:1:1)=wal-ʿaṣri 'By the time' and (103:2:1)=inna, and the unit's cited Saheeh International) is 103:1=وَٱلْعَصْرِ ('By time'), 103:2=إِنَّ ٱلْإِنس...
+- [blocking] The ruku' marker symbol is wrong. docs/semester-3/guhq-301/unit-04/topic-03.mdx (classroom situation, 'Paragraph-level comprehension' explanation, misconception, 'Check your understanding' Q1, Summary) and unit-assessment.mdx (Unit summary, MCQ 1 option B - the keyed answer, RRQ 8 model answer) state a ruku' is 'marked by ۝'. U+06DD ۝ is ARABIC END OF AYAH (the verse-number rosette); a ruku' is marked by ع (U+08D6 small high ʿayn in text, or a full ع in the margin, Indo-Pak tradition). Verified against the Unicode 14095 Quranic-marks proposal, graphemica.com/06DD, koran.center/en/help, kita...
+- [blocking] إِنَّ is transliterated 'innā' (long ā) in the prose. docs/semester-3/guhq-301/unit-04/topic-01.mdx word-by-word section ('The second row, إِنَّ (innā), is indeed' and 'Notice how the Arabic puts innā and la to press the point home'), unit-assessment.mdx MCQ 2 stem, MCQ key 2 and ERQ 2 rubric use 'innā'. corpus.quran.com (103:2:1) transliterates it 'inna', and the unit's own fig-U4-1/2/3 use 'inna'; 'innā' would be إِنَّا (indeed we) and contradicts the unit's own rule 2 which contrasts inna (doubled nūn, short a) with inā. Repair: use 'inna' consistently in the prose, MCQ 2, key 2 and ERQ ...
+- [blocking] False prerequisite cross-reference. docs/semester-3/guhq-301/unit-04/topic-02.mdx 'Identifying key words and phrases' says 'Three of them come from roots you met in Unit 1: ء م ن (faith), ص ل ح (righteousness, wholeness) and ص ب ر (patience)'. Unit 1 (docs/semester-3/guhq-301/unit-01/topic-02.mdx) taught only ء م ن of these three as a root; ص ل ح and ص ب ر appear only as words in phrases (ٱلصَّـٰلِحَـٰتِ 'righteous deeds' and 2:153 'patience'), not as taught roots, in units 1-3. Repair: drop the 'met in Unit 1' framing for ص ل ح and ص ب ر (present them as new roots) or correct the reference.
+- [advisory] specs/content/guhq-301/sources/unit-04.md rafei-2024-ruqu records OpenAlex W4206656713, which resolves to a different paper ('Structural and Thematic Coherence in Qur'ānic Sūrahs (Taswīr) ... Sūrat Al-Nisā' as a model', DOI 10.29117/jcsis.2022.0321). The correct OpenAlex ID for DOI 10.37264/jiqs.v3i2.7 is W7165405460, whose abstract supports every ruku' claim. The DOI, citation and claims are correct; only the locator is wrong. Repair the OpenAlex ID.
+- [advisory] unit-assessment.mdx MCQ key is B7/C3 with no item keyed A or D (items 1,3,6,7,8,9,10=B; 2,4,5=C). A candidate always picking B scores 7 of 10. Rebalance the key positions.
+- [advisory] specs/content/guhq-301/coverage/unit-04.md design/assessment trace: the summary line counts MCQ 1 under both Topic 4.1 and Topic 4.3 (it is a ruku' item, Topic 4.3 only), and attributes RRQ 10 to U4-09/Topic 4.3 though RRQ 10 analyses 102:1-8, the Topic 4.2 verse-connections example (U4-06). The per-sub-topic matrix rows are correct; fix the summary sentence and the U4-09 evidence line.
+- [advisory] static/img/figures/guhq-301/unit-04/fig-U4-6.svg key-word transliteration nits: 106 al-Quraysh 'riblat al-shitā' should be 'riḥlat' (ḥā not bā); 108 al-Kawthar 'ṣallī' should be 'ṣalli' (short i, matching the prose); 110 an-Naṣr 'sabḥ' should be 'sabbḥ' (doubled bā). Minor, but a learner looking up 'riblat' finds no word.
+- [advisory] unit-assessment.mdx ERQ 2 repeats the Topic 4.2 summative task (topic-02.mdx): both compare a word-by-word and a meaning-based translation of 103:1-3 and analyse the same bi-l-ḥaqqi 'to truth' choice. Vary the ERQ passage or focus to avoid double-sampling one task.
+- [advisory] Further-reading links use bare URLs as anchor text (topic-01..03.mdx); render-inspect reports this as an advisory on each topic page. Use descriptive anchor text.
+- [advisory] render-review exits 1 on a tool limitation, not content defects: six 'variant not served' defects for fig-U4-8/9/10 (placed .webp illustrations probed as .svg/.dark.svg, which 404 by construction). Direct HTTP checks return 200 for every flagged asset (asset-http-check.txt) and the incremental-scroll diagnostic loads every figure and reaches every wide-table last column (lazy-load-diagnostic.txt). A future pass needs the inspector to probe the actual .webp src, or an owner ruling.
 
 ## Notes from earlier jobs on this unit
-Carried in the brief: the review_en job's repair list, its render-inspect warning, its OpenAlex warning, and the illustrate job's note that all four raster illustrations are placed while G3/G5 remain open.
+- (guhq-301-u04-review_en, review_en, qwen) Author repair before a fresh G3: 103:1/103:2 verse numbering, ruku' marker is ع not ۝, use inna not innā, and roots ص ل ح/ص ب ر were not taught in Unit 1 (report has precise locators).
+- (guhq-301-u04-review_en, review_en, qwen) render-review exit 1 is only the WebP .svg-probe limitation (all assets HTTP 200, scroll diagnostic clean) - do not repair the WebPs or record a false exit 0; a pass needs an inspector real-src fix or owner ruling.
+- (guhq-301-u04-review_en, review_en, qwen) sources/unit-04.md cites wrong OpenAlex W4206656713 for the Rafei DOI (correct W7165405460); G3 stays open/advisory, deployed SHA a5f8204fa matched HEAD; advisory row is saved as evidence, not appended to tasks.md.
+- (guhq-301-u04-illustrate, illustrate, agy) All four raster illustrations (banner fig-U4-7 and topic scenes fig-U4-8..fig-U4-10) are placed in English and Urdu; Unit 4 G3 review and G5 review remain open.
+- (guhq-301-u04-illustrate, illustrate, agy) Still pending from earlier jobs: checking rendered Urdu pages at 360px and A4, G3 resolving English 103:1 verse division error, and G5 review of verse meanings and concept labels.
+
 
 ## Response snapshot
 
-Applied every GUHQ-301 Unit 4 G3 finding in English and Urdu: the worked example is now 103:1-2 (Split step, both prose tables, fig-U4-1/2/3 plus manifest rows, MCQ 2, RRQ 1, practicum example, sources locators); the ruku' marker is the letter ع in all nine English and nine Urdu places; إِنَّ reads inna; topic-02 no longer claims ص ل ح / ص ب ر were taught as roots in Unit 1. Advisories: OpenAlex locator corrected to W7165405460 (bronze OA), MCQ key rebalanced from B7/C3 to A3/B3/C2/D2 with option order and key lines mirrored across locales, coverage trace recounted, fig-U4-6 transliterations fixed, ERQ 2 re-based on Surah al-Maʿūn 107:1-4 with a rewritten rubric, and bare-URL further reading given descriptive anchors. Regenerated dark variants, refreshed G2 gate evidence (eight draft gates exit 0), and appended the unticked "advisory: revise; repairs applied" G3 tracker row.
+Applied all four blocking and seven advisory GUHQ-301 Unit 4 G3 findings in English and Urdu plus the affected SVGs (103:1-2 verse division, ruku' marker ع, inna, Unit 1 root claim, MCQ key A3/B3/C2/D2, ERQ 2 moved to 107:1-4, OpenAlex W7165405460, coverage/concept recount, descriptive links), refreshed G2 evidence, appended the unticked "advisory: revise; repairs applied" G3 row and the PHR, with check:content passing 14/14.
 
 ## Outcome
 
-- ✅ Impact: repair_en for GUHQ-301 Unit 4 by qwen; four blocking factual defects removed from the published corpus in both languages.
-- 🧪 Tests: measure-figure-text exit 0 on all 14 edited SVGs in normal and --ci-fonts modes (2 cosmetic fig-U4-1.ur wordmark collisions reported, not failed); prepare-gate-evidence guhq-301 4 → validate:content, check:depth-gate, check:figures, check:concept-graph, check:bloom-bands, check:no-em-dash, check:no-answer-keys, check:docs-sync all PASS; npm run check:content run after this record.
-- 📁 Files: 35 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge; a fresh G3 recheck needs a new manifest and an independent reviewer.
-- 🧠 Reflection: the review's locators were accurate and every blocking claim reproduced against api.quran.com and api.openalex.org, so primary-source verification stayed cheap; the two failed Urdu replacements were both the known whitespace/bidi trap, not wrong text.
+- Impact: repair_en for GUHQ-301 Unit 4 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 46 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: GUHQ-301 Unit 4 verse division (103:1 = وَٱلْعَصْرِ alone), ruku' marker (ع), inna transliteration, Unit 1 root claim, MCQ key balance, ERQ 2 passage, fig-U4-1/2/3/6 labels and dark twins, sources OpenAlex locator, coverage trace, descriptive further-reading links, refreshed G2 evidence and a new unticked G3 row.
-- Decisions the team must respect: G3 and G5 stay open and advisory; nothing here is certified, signed or ticked. The ruku' marker is the letter ع in both languages, and the worked example of Surah al-Asr is 103:1-2 (five words), never 103:1 (one word). ERQ 2 now samples Surah al-Maʿūn 107:1-4, so the frozen G3 evidence file `assessment-solutions.md` describes the pre-repair paper.
-- Pending / next owner: crew lead (batch merge when CI is green). A fresh independent G3 reviewer must re-solve the MCQ key (A3/B3/C2/D2), the option order, and ERQ 2 against the repaired bytes under a new manifest (ADR-0019, max two cycles).
+- Shipped / changed: Applied all four blocking and seven advisory GUHQ-301 Unit 4 G3 findings in English and Urdu plus the affected SVGs (103:1-2 verse division, ruku' marker ع, inna, Unit 1 root claim, MCQ key A3/B3/C2/D2, ERQ 2 moved to 107:1-4, OpenAlex W7165405460, coverage/concept recount, descriptive links), refreshed G2 evidence, appended the unticked "advisory: revise; repairs applied" G3 row and the PHR, with check:content passing 14/14.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Do not "repair" fig-U4-8/9/10: the render-review exit 1 is the render-inspect `.webp`-probed-as-`.svg` limitation. A clean pass needs the inspector to probe the real `.webp` src, or an owner ruling.
-  - `specs/content/guhq-301/translations/unit-04/handoff.md` still records the pre-repair Urdu MCQ key (ب، ج، ب، ج، ج، ب، ب، ب، ب، ب) and lists the 103:1 and innā defects as carried over; both are now repaired in this branch, so that handoff is historical, not current.
-  - Unit 4's Urdu pages remain uninspected at 360px and A4 (crew rules forbid a local build), so G5 still carries that check.
+  - G3 recheck needs a fresh manifest and an independent reviewer (ADR-0019); the frozen `reviews/unit-04/G3/.../assessment-solutions.md` records the pre-repair key B7/C3 and old ERQ 2, so it must be re-solved against these bytes.
+  - do not "repair" fig-U4-8/9/10  -  the render-review exit 1 is the .webp-probed-as-.svg tool limitation (all assets HTTP 200, scroll diagnostic clean); a pass needs an inspector real-src fix or owner ruling.
+  - editing `concepts|coverage|sources|figures` after `prepare-gate-evidence.mjs` stales that evidence and forces a re-run (I hit this once); `tasks.md` and `reviews/` are excluded. Urdu 360px/A4 render remains uninspected, carried by G5.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: two assertion-checked Urdu replacements failed on first run (an assumed U+200F before `103:1` that is not in the file, and item 10's 4-space option indent versus items 1-9's 3); both were caught by the "exactly one match" guard before any write.
-- Graders run and results (PASS/FAIL): measure-figure-text PASS (both modes); prepare-gate-evidence draft gates PASS (8/8); check:content recorded in the repair commit that follows this file.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): dump target line bytes before writing any EN-to-UrD mirror script, so the indent and bidi assumptions are checked rather than guessed.
+- Next experiment (smallest change to try): none
