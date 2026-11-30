@@ -1,0 +1,85 @@
+{
+ "id": "efpc-411",
+ "kind": "course",
+ "recipe": {
+  "name": "teaser",
+  "version": 3
+ },
+ "course_code": "EFPC-411",
+ "semester": 4,
+ "title": {
+  "en": "School Observation (EFPC-411)",
+  "ur": "اسکول کا مشاہدہ (EFPC-411)"
+ },
+ "sources": [
+  "docs/semester-4/efpc-411/course-overview.mdx",
+  "catalog/courses.json"
+ ],
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government primary school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, checklists, posters and screens are plain, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "narrator": {
+  "name": "presenter and voice-over",
+  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "visual": "In a bright teacher-training college classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair closes a plain notebook on her desk, looks up thoughtfully, then turns to the camera; quick push-in to a close-up as student teachers sit at wooden desks behind her."
+  },
+  {
+   "n": 2,
+   "beat": "learn",
+   "visual": "Smooth dolly shot along rows of wooden desks in a bright seminar room where student teachers in modest shalwar kameez and dupattas practise with plain blank checklists and blurred rating sheets, a woman tutor in a modest dupatta leaning over to guide one; every page is blurred and unreadable."
+  },
+  {
+   "n": 3,
+   "beat": "learn",
+   "visual": "Tracking shot past the back row of a sunlit government primary school classroom where two student teachers in modest dress sit quietly observing, one writing in a blurred notebook while pupils in uniform work at wooden desks and a woman teacher in a dupatta teaches at a plain green blackboard with no writing."
+  },
+  {
+   "n": 4,
+   "beat": "why",
+   "visual": "Rising crane shot over a shaded school verandah where a small group of student teachers in modest dress compile a plain folder of blurred observation papers, comparing notes and nodding as they reflect together; focused, cooperative atmosphere."
+  },
+  {
+   "n": 5,
+   "beat": "cta",
+   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+  }
+ ],
+ "locales": {
+  "ur": {
+   "narration": [
+    "کیا آپ جانتے ہیں کہ ایک اچھا استاد کلاس روم کو کیسے دیکھتا اور سمجھتا ہے؟",
+    "چار ہفتوں کے seminars میں آپ observation کے tools مثلاً checklists اور rating scales سیکھیں گے۔",
+    "پھر پندرہ دن کی supervised school placement میں حقیقی کلاس رومز کا منظم مشاہدہ کریں گے۔",
+    "observation portfolio میں reflective reports لکھیں؛ یہی غور و فکر پیشہ ورانہ ترقی کی بنیاد ہے۔",
+    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+   ],
+   "end_card": {
+    "headline": "اسکول کا مشاہدہ (EFPC-411)",
+    "cta": "پورا کورس مفت پڑھیں"
+   },
+   "youtube_title": "ایک اچھا استاد کلاس روم کو کیسے دیکھتا ہے؟ اسکول کا مشاہدہ | EFPC-411",
+   "keywords": [
+    "school observation",
+    "اسکول کا مشاہدہ",
+    "classroom observation",
+    "کلاس روم کا مشاہدہ",
+    "B.Ed notes Urdu",
+    "بی ایڈ",
+    "teaching practicum",
+    "EFPC-411"
+   ],
+   "course_summary": "سمسٹر 4 کا یہ عملی کورس مستقبل کے اساتذہ کو منظم کلاس روم مشاہدے کے اصول، tools اور ethics سے متعارف کراتا ہے۔ طالب اساتذہ سطحی تاثرات سے آگے بڑھ کر تدریس کے انتظامی، نصابی، اخلاقی اور تدریسی پہلوؤں کا جائزہ لیتے ہیں۔ کورس تین مراحل پر مشتمل ہے: چار ہفتوں کے تیاری seminars، پندرہ دن کی supervised school placement، اور reflective reports کے ساتھ observation portfolio۔",
+   "objectives": [
+    "کلاس روم مشاہدے کے اہم تصورات، اصول اور ماڈلز بیان کریں، بشمول observation techniques، tools اور protocols۔",
+    "کلاس روم کے تعاملات، teaching strategies اور طلبہ کے رویے کا تجزیہ کریں تاکہ مؤثر تدریسی طریقے اور بہتری کے پہلو پہچانے جا سکیں۔",
+    "معیاری tools سے منظم کلاس روم مشاہدہ کریں اور نتائج کو درست طور پر دستاویز کریں۔",
+    "مشاہداتی تجربات پر غور کر کے خود آگاہی اور مؤثر تدریس و تعلم کی گہری سمجھ پیدا کریں۔",
+    "مشاہدے کے دوران اخلاقی اور پیشہ ورانہ رویہ دکھائیں، رازداری، ثقافتی تنوع اور تعلیمی ماحول کی سالمیت کا احترام کریں۔",
+    "مشاہداتی نتائج کو منظم reports اور تعمیری feedback کے ذریعے مؤثر انداز میں پیش کریں، استاد کی کارکردگی اور طلبہ کے نتائج دونوں کو مدنظر رکھتے ہوئے۔"
+   ]
+  }
+ }
+}

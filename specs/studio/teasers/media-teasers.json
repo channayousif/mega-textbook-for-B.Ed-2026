@@ -4348,6 +4348,31 @@
     }
    ],
    "script_sha256": "f42b6c790fd2b469f20de33c2fb87428bc68027916b46a811240d933ddc9a018"
+  },
+  {
+   "key": "efpc-411-ur",
+   "id": "efpc-411",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T13:04:21.653Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T13:04:21.786Z"
+    }
+   ],
+   "script_sha256": "e384b271e44d22985eee256f4efbda7a1bfa9f08f5d8b2810399756679ae89a1"
   }
  ]
 }
