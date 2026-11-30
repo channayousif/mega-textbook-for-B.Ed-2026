@@ -57,9 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-406-u05-illustrate, illustrate, agy) Upstream image model gemini-3.1-flash-image quota remains exhausted (HTTP 429 RESOURCE_EXHAUSTED) resetting at 2026-11-17T11:00:06Z.
 - (efmp-406-u05-illustrate, illustrate, agy) Figures fig-U5-5 through fig-U5-7 remain preserved at prompt-only across unit-05.banner.md and unit-05.md with all 14 content gates passing.
 
+
 ## Response snapshot
 
-Authored EFMP-406 Unit 5's bilingual flashcard deck (19 EN + 19 UR cards across topics 5.1 and 5.2), dropped efmp-406/5 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing.
+Authored EFMP-406 Unit 5's bilingual flashcard deck (9 cards for topic 5.1, 10 for topic 5.2, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-406/5 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
 
 ## Outcome
 
@@ -71,13 +72,13 @@ Authored EFMP-406 Unit 5's bilingual flashcard deck (19 EN + 19 UR cards across 
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-406 Unit 5's bilingual flashcard deck (19 EN + 19 UR cards across topics 5.1 and 5.2), dropped efmp-406/5 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. Decks stay outside the review evidence, so this job ran no G2 evidence refresh and changed no tracker row. The deck renders "Evaluation" as قدر پیمائی because that is what Topic 5.2 writes in bold; the course concept graph still carries جائزہ for it and is left untouched for the Urdu job to reconcile.
-- Notes for the next job on this unit:
-  - fig-U5-5 to fig-U5-7 are still prompt-only and their `{/* FIGURE[...] */}` markers remain in both topic-01 and topic-02; the illustrate job owes the `<Figure>` swap in EN and UR plus a G2 evidence refresh.
-  - only five of the 19 Urdu headwords are terminology.csv bank pairs (تشخیص, تشکیلی تشخیص, مجموعی جائزہ, جماعتی تشخیص, معیارِ جانچ); the rest are the Urdu topic files' own forms, not bank-approved terminology. If G5 or an owner ruling changes Unit 5 wording, mirror it into this deck, especially the seven stage names in topic 5.1 card 8.
-  - `build-studio-index.mjs --coverage` dirtied 23 tracked files under `static/studio/flashcards/` this run too; revert that path before committing.
+- Shipped / changed: Authored EFMP-406 Unit 5's bilingual flashcard deck (9 cards for topic 5.1, 10 for topic 5.2, English and Urdu, every term and definition drawn only from that unit's own topic files), dropped efmp-406/5 from flashcards-needed.json, recorded both PHRs, and committed all of it on the crew branch with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - fig-U5-5 to fig-U5-7 are still prompt-only, with `{/* FIGURE[...] */}` markers present in both topic-01 and topic-02; the illustrate job owes the `<Figure>` swap in EN and UR plus a G2 evidence refresh.
+  - this deck renders "Evaluation" as قدر پیمائی (Topic 5.2's bold form) while `concepts/unit-05.md` CON:EFMP-406-5-9 uses جائزہ and already flags the clash for the Urdu job; reconcile there and mirror any wording change into the deck, especially the seven stage names in topic 5.1 card 8.
+  - 14 of the 19 Urdu headwords are topic-file forms, not bank-approved terminology; do not cite them as such.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
