@@ -20,7 +20,6 @@ files:
  - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs ~/studio-media/teasers/guhq-301/ur/teaser.mp4 --kind short --stage encoded
 ---
 
 ## Prompt
@@ -57,32 +56,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-301-u00-teaser_script, teaser_script, claude) The optional Urdu `objectives` are missing because `parseOverview` only reads "## Course learning outcomes" and the GUHQ-301 overview says "## Course outcomes". Fix the parser or the heading, then add the 4 objectives (adding them does not reopen script approval).
 - (guhq-301-u00-teaser_script, teaser_script, claude) At clip review, reject any take that shows a book cover, Arabic script or calligraphy; the prompts forbid them, but Veo may still draw one for a Quran-themed scene.
 
+
 ## Response snapshot
 
-Assembled the guhq-301-ur Short from chosen takes s1t1 s2t2 s3t1 s4t2 s5t1 at teaser@3 1.4x (29.5 s, under the 30 s limit), passed QG1 encoded (1080x1920, -15.9 LUFS, -3.1 dBTP, no silence or black runs), checked ten frames plus the end card and the thumbnail at feed size, advanced the ledger through assembled, qa-pass, uploaded-private and qa3-pass. Uploaded private as YouTube UZvUtY20H9Q with the AI-content disclosure on, paced (check go, record after), set the teaser playlist PLCJn7gAoYIJs and the custom thumbnail via update_video, and confirmed via list_videos that it is private with title and description intact. All 14 content gates pass.
+Assembled the guhq-301-ur Urdu teaser Short (29.5 s, QG1 pass) and uploaded it private as YouTube UZvUtY20H9Q with playlist, thumbnail and AI disclosure, advancing the ledger to qa3-pass with all content gates passing and the work committed on the crew branch.
 
 ## Outcome
 
-- Impact: media_assemble for GUHQ-301 Unit 0 by qwen (attempt 1); the Short waits on the owner spot-check at qa3-pass.
-- Tests: media-qa short/encoded PASS; npm run check:content PASS (14/14 gates, no findings).
+- Impact: media_assemble for GUHQ-301 Unit 0 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: the owner watches https://youtube.com/shorts/UZvUtY20H9Q and replies crew publish guhq-301-ur or crew reject guhq-301-ur <note>; media_publish runs only after crew publish.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: guhq-301-ur assembled (29.5 s, teaser@3), QG1 pass, uploaded private as UZvUtY20H9Q with playlist and thumbnail set, QG3 pass; ledger at qa3-pass; PHR written; all content gates pass.
-- Decisions the team must respect: the video stays private until the owner's crew publish (FR-013); the clips gate is pass-with-notes, so this item is on the owner must-watch sheet (uncovered hair on some women in shots 2-5, also visible in the thumbnail's shot-2 frame).
-- Pending / next owner: owner spot-check of UZvUtY20H9Q, then crew publish guhq-301-ur or crew reject guhq-301-ur <note>. The pinned_comment line is available from teaser.mjs meta guhq-301-ur for the publish job.
+- Shipped / changed: Assembled the guhq-301-ur Urdu teaser Short (29.5 s, QG1 pass) and uploaded it private as YouTube UZvUtY20H9Q with playlist, thumbnail and AI disclosure, advancing the ledger to qa3-pass with all content gates passing and the work committed on the crew branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Urdu objectives remain omitted; scriptSha hashes the whole script file, so adding them now breaks the approved sha and needs a fresh owner approval.
-  - list_videos reports no processing status and a private Short cannot be played without the owner sign-in; playback verification is left to the owner spot-check (same convention as efpg-401-ur and giss-401-ur).
-  - youtube.upload pacing is 2/4 today after this upload; the next upload needs the 45 min (+jitter) gap.
+  - guhq-301-ur is at qa3-pass, private YouTube UZvUtY20H9Q; owner must-watch (uncovered-hair notes on shots 2-5, also in the thumbnail's shot-2 frame); publish job gets pinned_comment from `teaser.mjs meta guhq-301-ur`.
+  - Urdu objectives remain omitted; scriptSha hashes the whole script file, so adding them breaks the approved sha and needs a fresh owner approval.
+  - youtube.upload pacing is 2/4 today after this upload; the next upload needs the 45 min (+jitter) gap; list_videos reports no processing status, so playback verification stays with the owner spot-check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): media-qa short/encoded PASS; check:content PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
