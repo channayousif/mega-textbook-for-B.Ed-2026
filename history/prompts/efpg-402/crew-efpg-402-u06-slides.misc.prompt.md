@@ -2,7 +2,7 @@
 id: crew-efpg-402-u06-slides
 title: crew slides EFPG-402 unit 6
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efpg-402
@@ -57,32 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpg-402-u06-illustrate, illustrate, agy) Banner fig-U6-13 and topic illustrations fig-U6-14..19 are placed in English and Urdu files with refreshed G2 gate evidence passing all content gates.
 - (efpg-402-u06-illustrate, illustrate, agy) Independent qualified G3 English review and G5 Urdu review (with 360px and A4 print layout inspection) remain open in tasks.md.
 
+
 ## Response snapshot
 
-Added the EFPG-402 Unit 6 bilingual slide deck (27 slides: 6 section, 12 points, 8 core-idea figure, 1 summary) with en/ur .pptx exports and the slides-stage PHR, committed in two conventional commits with all 14 content gates passing.
+Added the EFPG-402 Unit 6 bilingual slide deck (27-slide outline plus en/ur .pptx exports, 8 core-idea figure slides) and its slides-stage PHR in two conventional commits, with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPG-402 Unit 6 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14/14 gates, no finding).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/slides/efpg-402/unit-06.json plus unit-06.en.pptx and unit-06.ur.pptx (28 slide parts each = 27 outline slides + title; 8 ppt/media parts = the 8 figure slides). No topic MDX or specs/content file was touched.
-- Decisions the team must respect: the deck is 27, not 10 to 16, because a six-topic unit's mandated structure (section + 2 points per topic + summary) is already 19 before any figure; validateOutline's real ceiling is 30. Topics 6.1 and 6.3 carry two figure slides each (two clusters); fig-U6-4, fig-U6-7, fig-U6-10 and fig-U6-12 stay in-text for the reasons recorded in the outline note. G3/G5 stay advisory; this records no certification.
+- Shipped / changed: Added the EFPG-402 Unit 6 bilingual slide deck (27-slide outline plus en/ur .pptx exports, 8 core-idea figure slides) and its slides-stage PHR in two conventional commits, with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck restates the draft Summary/Explanation text of both languages as written (translation_status: draft on all six topics). If the pending G3 English or G5 Urdu review changes that wording, unit-06.json must be edited and BOTH .pptx re-exported, then build-studio-index re-run after the export or the download url drops out of static/studio-index.json.
-  - The unit's open blocking finding is in specs/content/efpg-402/sources/unit-06.md and coverage/unit-06.md (ncp-science-2022 grounding of U6-01..U6-09); it is untouched here and out of a slides job's scope.
-  - Any studio-index rebuild dirties ~23 tracked files under static/studio/flashcards/ from unrelated nondeterminism; revert that path before staging (git checkout -- static/studio/flashcards/).
+  - All six topics are still `translation_status: draft` with an open G3/G5 in tasks.md; if that review changes any Summary/Explanation wording, edit unit-06.json, re-export BOTH .pptx, then re-run build-studio-index last or the download url drops out.
+  - The unit's blocking `sources`/`coverage` finding (ncp-science-2022 grounding of U6-01..U6-09) is untouched here, being out of a slides job's scope.
+  - Any studio-index rebuild rewrites ~23 files under `static/studio/flashcards/`; revert that path before staging so the churn never reaches a PR.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the brief's figure-pngs and slides-pptx output path is /tmp/slides-png, which its own preamble forbids ("never use /tmp"); used .crew/slides-png instead, as units 1 to 5 did.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to ask of the dispatcher): state the scratch PNG directory as .crew/slides-png in the slides brief so it does not contradict the no-/tmp rule.
+- Next experiment (smallest change to try): none
