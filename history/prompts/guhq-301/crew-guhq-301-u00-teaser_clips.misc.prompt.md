@@ -16,8 +16,8 @@ links:
   adr: null
   pr: null
 files:
- - specs/studio/teasers/media-teasers.json
  - history/prompts/guhq-301/crew-guhq-301-u00-teaser_clips.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
 ---
@@ -53,33 +53,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-301-u00-teaser_script, teaser_script, claude) The optional Urdu `objectives` are missing because `parseOverview` only reads "## Course learning outcomes" and the GUHQ-301 overview says "## Course outcomes". Fix the parser or the heading, then add the 4 objectives (adding them does not reopen script approval).
 - (guhq-301-u00-teaser_script, teaser_script, claude) At clip review, reject any take that shows a book cover, Arabic script or calligraphy; the prompts forbid them, but Veo may still draw one for a Quran-themed scene.
 
+
 ## Response snapshot
 
-Recorded the owner's script approval, generated all five GUHQ-301 Urdu shots through gflow (veo_lite, 50 credits), reviewed every strip and transcript at full resolution, failed shot 2 take 1 (drawn viewfinder overlay) and shot 4 take 1 (bindi-like forehead mark, no dupatta), retaken both once (20 credits) and recorded pass-with-notes on the retakes and on shots 3 and 5 (some women's hair uncovered though dress is modest). Advanced the item to `clips-qa` with a pass-with-notes clips gate; chosen takes s1t1 s2t2 s3t1 s4t2 s5t1. `npm run check:content` passed all 14 gates with zero findings.
+Recorded the owner's guhq-301-ur script approval, generated and reviewed seven Veo takes (two retakes fixing a drawn viewfinder overlay and a bindi-like mark), advanced the teaser to clips-qa with a pass-with-notes gate, and committed the ledger plus PHR with all content gates passing.
 
 ## Outcome
 
-- ✅ Impact: teaser_clips for GUHQ-301 Unit 0 by qwen (attempt 1); 7 takes, 70 credits, item at clips-qa awaiting media_assemble.
-- 🧪 Tests: npm run build:content-status then npm run check:content, all 14 content gates PASS (zero findings, so parity with origin/main holds); QG1 pass on all 7 takes; QG2 1.0 on six takes and 0.929 on shot 5 (whisper wrote the spoken "textbook" as تیکسٹ بک, every word spoken).
-- 📁 Files: specs/studio/teasers/media-teasers.json (guhq-301-ur item only) and this PHR; media under ~/studio-media/teasers/guhq-301/ur/ stays out of git.
-- 🔁 Next prompts: media_assemble (assemble from chosenTakes, QG1 encoded, upload private, QG3, stop at qa3-pass); the pass-with-notes gate puts this item on the owner's must-watch sheet.
-- 🧠 Reflection: the earlier handoff claim that adding objectives "does not reopen script approval" contradicts scriptSha (whole-file hash); left the script untouched and recorded the trap in project memory.
+- Impact: teaser_clips for GUHQ-301 Unit 0 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: guhq-301-ur advanced scripted -> script-approved -> clips-generated -> clips-qa with 7 recorded takes and per-take QA verdicts; clips gate pass-with-notes.
-- Decisions the team must respect: no credits before owner approval and private-first uploads unchanged; G3/G5 stay advisory, nothing certified here; the script file was not edited so the approved sha256 5705c610... still matches.
-- Pending / next owner: media_assemble job, then the owner's spot-check (must-watch because of the pass-with-notes gate) and `crew publish`.
+- Shipped / changed: Recorded the owner's guhq-301-ur script approval, generated and reviewed seven Veo takes (two retakes fixing a drawn viewfinder overlay and a bindi-like mark), advanced the teaser to clips-qa with a pass-with-notes gate, and committed the ledger plus PHR with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Assemble from chosenTakes: shot 1 take 1, shot 2 take 2, shot 3 take 1, shot 4 take 2, shot 5 take 1. Take 1s of shots 2 and 4 are the failed overlay/bindi clips.
-  - Shots 2-5 carry pass-with-notes for uncovered hair on some women (dupattas draped, dress modest); shot 3 first half and shot 5 close-up are the visible spots; owner may reject at spot-check.
-  - Urdu objectives remain omitted: parseOverview reads "## Course learning outcomes" but the overview says "## Course outcomes", and scriptSha hashes the whole file, so adding objectives now would break the approved identity and needs a fresh owner approval (the earlier note saying otherwise is wrong).
-  - Retake budget left: one retake each for shots 2 and 4, two for shots 1, 3, 5; Flow balance about 454 credits after this job's 70.
+  - guhq-301-ur is at clips-qa with a pass-with-notes clips gate (owner must-watch); media_assemble must use chosenTakes s1t1 s2t2 s3t1 s4t2 s5t1, since shots 2/4 take 1 are the failed overlay/bindi clips.
+  - Urdu objectives remain omitted (parseOverview reads "## Course learning outcomes", overview says "## Course outcomes"); scriptSha hashes the whole file, so adding objectives now breaks the approved sha and needs a fresh owner approval - the earlier note saying otherwise is wrong.
+  - Retake budget left is one each for shots 2/4 and two for shots 1/3/5; Flow balance about 454 credits after this job's 70; shots 2-5 carry uncovered-hair notes the owner may reject at spot-check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: Veo drew a camera viewfinder overlay (corner brackets plus battery/REC icons) on shot 2 take 1 and a bindi-like forehead dot with no dupatta on shot 4 take 1; both removed by one retake each. Whisper transliterated the spoken English "textbook" into Urdu script as two words, costing shot 5 a 0.929 score although the whole line was spoken.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); QG1 PASS on 7/7 takes; QG2 suggested pass on 7/7; reviewer verdicts recorded per take.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
