@@ -175,8 +175,10 @@ openclaw is needed as the communication channel, and LongCat is already covered 
 
 ## Amendment 2026-11-30 (eighth worker: qwen)
 
-- **Eight workers, five families.** Adds `qwen` (`qwen -p --yolo --model qwen4-max`, family `qwen`,
-  one slot) to the fleet. Sections 2 and 3 name the 2026-10-17 fleet (four workers, opencode for
+- **Eight workers, five families.** Adds `qwen` (`qwen -p --yolo --model <model>`, family `qwen`,
+  one slot) to the fleet. The model was pinned to `qwen4-max` when this amendment was written and is
+  routed per stage by [0039](0039-crew-model-routing-and-second-antigravity-account.md)'s amendment of
+  2026-11-30. Sections 2 and 3 name the 2026-10-17 fleet (four workers, opencode for
   LongCat); as of this amendment `scripts/crew/workers.mjs` holds `claude`, `codex`, `agy`,
   `agy_claude`, `agy2`, `agy2_claude`, `claude_crew` (Claude Code against api.longcat.chat on
   LongCat-2.5, two slots) and `qwen`, over five families. `qwen` is the sixth separately-billed account.

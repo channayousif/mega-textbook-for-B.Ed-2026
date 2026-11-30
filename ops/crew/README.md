@@ -16,7 +16,7 @@ on it.
 | claude_crew | `claude-crew -p` (Claude Code with `CLAUDE_CONFIG_DIR=~/.claude-crew`, `ANTHROPIC_BASE_URL=https://api.longcat.chat/anthropic`, model `LongCat-2.5`) | longcat | fix (mechanical gate repairs); two slots |
 | agy2 | `agy2 -p` (agy with `HOME=~/.agy2`, `ops/crew/bin/agy2`) | google | none: right after agy in every chain except illustrate (a second Antigravity account, Feature 034) |
 | agy2_claude | `agy2 -p --model claude-opus-4-6-thinking` | anthropic | none: right after agy_claude in every chain |
-| qwen | `qwen -p --yolo --model qwen4-max` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30) |
+| qwen | `qwen -p --yolo --model <per stage>` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30) |
 
 **Second Antigravity account (Feature 034).** `agy2` runs agy with `HOME=~/.agy2`, a profile with its
 own `.gemini` login that links `.gitconfig`, `.ssh`, `.nvm`, `.local` and `~/.config/{gh,git}` back to the
@@ -25,8 +25,8 @@ with `HOME=~/.agy2 agy`. Until then the wrapper exits with `UNAUTHENTICATED (cod
 agy2 workers cool down like any refused provider instead of holding a job.
 
 **Qwen Code (the eighth worker, ADR-0030 amendment 2026-11-30).** `qwen` runs Qwen Code headless on the
-owner's Alibaba ModelStudio token plan: `qwen -p "<brief>" --yolo --model qwen4-max`, with
-`CREW_QWEN_MODEL` overriding the model. `--yolo` is required, not a shortcut: a headless text run under
+owner's Alibaba ModelStudio token plan: `qwen -p "<brief>" --yolo --model <model>`, where the model comes
+from `QWEN_ROUTING` per stage (below). `--yolo` is required, not a shortcut: a headless text run under
 auto or ask-permissions drops the shell, monitor, edit and write_file tools, so the worker could not
 commit. `qwen` is its own family, so ADR-0019 lets it review any other worker's work and any other
 worker review its work. It ranks last in all 27 chains that carry it, taking a job only when every
@@ -51,6 +51,20 @@ review_ur, maint_survey and maint_review; Opus (medium) for plan_illustrations, 
 intel_distill and maint_adr; Sonnet (medium) for every other stage. Override one stage on the host
 with `CREW_CLAUDE_MODEL_<STAGE>` / `CREW_CLAUDE_EFFORT_<STAGE>`. `node scripts/ops/claude-usage.mjs`
 reports the effect by model and by kind (interactive, crew, subagent).
+
+**Qwen model per stage (owner, 2026-11-30, ADR-0039 amendment).** The `qwen` worker passes `--model`
+from `QWEN_ROUTING` in `scripts/crew/workers.mjs`: `qwen4-max` on the 14 stages where judgement
+dominates or a gate is easy to fail (author, salvage, review_en, review_ur, translate, figures,
+refresh_figures, plan_illustrations, teaser_script, intel_distill, maint_survey, maint_refactor,
+maint_adr, maint_review), and `qwen3.8-flash` on the other 13 (repair_en, fix, flashcards, slides,
+teaser_clips, media_assemble, media_publish, studio_media, studio_publish, audio_overview,
+social_roundup, maint_docs, maint_skill). The tiers are Claude's Opus set plus the Urdu, SVG and code
+stages, so both workers agree on what counts as judgement work; a stage added to a qwen chain later
+must be classified in `tests/crew/qwen-routing.test.mjs`, which pins the partition. This CLI has no
+`--effort` flag, so only the model is routed. Override one stage on the host with
+`CREW_QWEN_MODEL_<STAGE>`; `CREW_QWEN_MODEL` overrides every stage and a per-stage value overrides it.
+Both models read images and video and carry a 1M context, so a flash-tier job can still read the
+rendered-page evidence a review produces.
 
 openclaw is not a worker. It is the owner channel: Discord `#etextbook-platform` for everything,
 WhatsApp as well for urgent items and decisions.
