@@ -1,0 +1,163 @@
+# Quran.com API re-retrieval for GUHQ-301 Unit 5  2026-11-30T09:28:18.962Z
+
+[2:114] ruku=15
+  Uthmani: وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَـٰجِدَ ٱللَّهِ أَن يُذْكَرَ فِيهَا ٱسْمُهُۥ وَسَعَىٰ فِى خَرَابِهَآ ۚ أُو۟لَـٰٓئِكَ مَا كَانَ لَهُمْ أَن يَدْخُلُوهَآ إِلَّا خَآئِفِينَ ۚ لَهُمْ فِى ٱلدُّنْيَا خِزْىٌ وَلَهُمْ فِى ٱلْـَٔاخِرَةِ عَذَابٌ عَظِيمٌ
+  SI(20):  And who are more unjust than those who prevent the name of Allāh from being mentioned [i.e., praised] in His mosques and strive toward their destruction. It is not for them to enter them except in fear. For them in this world is disgrace, and they will have in the Hereafter a great punishment.
+
+[5:33] ruku=90
+  Uthmani: إِنَّمَا جَزَٰٓؤُا۟ ٱلَّذِينَ يُحَارِبُونَ ٱللَّهَ وَرَسُولَهُۥ وَيَسْعَوْنَ فِى ٱلْأَرْضِ فَسَادًا أَن يُقَتَّلُوٓا۟ أَوْ يُصَلَّبُوٓا۟ أَوْ تُقَطَّعَ أَيْدِيهِمْ وَأَرْجُلُهُم مِّنْ خِلَـٰفٍ أَوْ يُنفَوْا۟ مِنَ ٱلْأَرْضِ ۚ ذَٰلِكَ لَهُمْ خِزْىٌ فِى ٱلدُّنْيَا ۖ وَلَهُمْ فِى ٱلْـَٔاخِرَةِ عَذَابٌ عَظِيمٌ
+  SI(20):  Indeed, the penalty<sup foot_note=196188>1</sup> for those who wage war<sup foot_note=196187>2</sup> against Allāh and His Messenger and strive upon earth [to cause] corruption is none but that they be killed or crucified or that their hands and feet be cut off from opposite sides or that they be exiled from the land. That is for them a disgrace in this world; and for them in the Hereafter is a great punishment,
+
+[22:4] ruku=285
+  Uthmani: كُتِبَ عَلَيْهِ أَنَّهُۥ مَن تَوَلَّاهُ فَأَنَّهُۥ يُضِلُّهُۥ وَيَهْدِيهِ إِلَىٰ عَذَابِ ٱلسَّعِيرِ
+  SI(20):  It has been decreed for him [i.e., every devil] that whoever turns to him - he will misguide him and will lead him to the punishment of the Blaze.
+
+[38:29] ruku=395
+  Uthmani: كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ
+  SI(20):  [This is] a blessed Book which We have revealed to you, [O Muḥammad], that they might reflect upon its verses and that those of understanding would be reminded.
+
+[47:24] ruku=446
+  Uthmani: أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَآ
+  SI(20):  Then do they not reflect upon the Qur’ān, or are there locks upon [their] hearts?
+
+[54:17] ruku=465
+  Uthmani: وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ
+  SI(20):  And We have certainly made the Qur’ān easy for remembrance, so is there any who will remember?
+
+[92:17] ruku=536
+  Uthmani: وَسَيُجَنَّبُهَا ٱلْأَتْقَى
+  SI(20):  But the righteous one will avoid it
+
+[92:18] ruku=536
+  Uthmani: ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ
+  SI(20):  [He] who gives [from] his wealth to purify himself
+
+[93:1] ruku=537
+  Uthmani:  وَٱلضُّحَىٰ
+  SI(20):  By the morning brightness
+
+[93:2] ruku=537
+  Uthmani: وَٱلَّيْلِ إِذَا سَجَىٰ
+  SI(20):  And [by] the night when it covers with darkness,<sup foot_note=197778>1</sup>
+
+[93:3] ruku=537
+  Uthmani: مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ
+  SI(20):  Your Lord has not taken leave of you, [O Muḥammad], nor has He detested [you].
+
+[93:4] ruku=537
+  Uthmani: وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ
+  SI(20):  And the Hereafter is better for you than the first [life].
+
+[93:5] ruku=537
+  Uthmani: وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ
+  SI(20):  And your Lord is going to give you, and you will be satisfied.
+
+[93:6] ruku=537
+  Uthmani: أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ
+  SI(20):  Did He not find you an orphan and give [you] refuge?
+
+[93:7] ruku=537
+  Uthmani: وَوَجَدَكَ ضَآلًّا فَهَدَىٰ
+  SI(20):  And He found you lost and guided [you],
+
+[93:8] ruku=537
+  Uthmani: وَوَجَدَكَ عَآئِلًا فَأَغْنَىٰ
+  SI(20):  And He found you poor and made [you] self-sufficient.
+
+[103:1] ruku=547
+  Uthmani:  وَٱلْعَصْرِ
+  SI(20):  By time,<sup foot_note=197812>1</sup>
+
+[103:2] ruku=547
+  Uthmani: إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ
+  SI(20):  Indeed, mankind is in loss,
+
+[103:3] ruku=547
+  Uthmani: إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ
+  SI(20):  Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.
+
+[108:1] ruku=552
+  Uthmani:  إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ
+  SI(20):  Indeed, We have granted you, [O Muḥammad], al-Kawthar.
+
+[108:2] ruku=552
+  Uthmani: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ
+  SI(20):  So pray to your Lord and offer sacrifice [to Him alone].
+
+[108:3] ruku=552
+  Uthmani: إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ
+  SI(20):  Indeed, your enemy is the one cut off.<sup foot_note=197824>1</sup>
+
+[109:1] ruku=553
+  Uthmani:  قُلْ يَـٰٓأَيُّهَا ٱلْكَـٰفِرُونَ
+  SI(20):  Say, "O disbelievers,
+
+[109:2] ruku=553
+  Uthmani: لَآ أَعْبُدُ مَا تَعْبُدُونَ
+  SI(20):  I do not worship what you worship.
+
+[109:3] ruku=553
+  Uthmani: وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ
+  SI(20):  Nor are you worshippers of what I worship.
+
+[109:4] ruku=553
+  Uthmani: وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ
+  SI(20):  Nor will I be a worshipper of what you worship.
+
+[109:5] ruku=553
+  Uthmani: وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ
+  SI(20):  Nor will you be worshippers of what I worship.
+
+[109:6] ruku=553
+  Uthmani: لَكُمْ دِينُكُمْ وَلِىَ دِينِ
+  SI(20):  For you is your religion, and for me is my religion."
+
+[110:1] ruku=554
+  Uthmani:  إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ
+  SI(20):  When the victory of Allāh has come and the conquest,<sup foot_note=197825>1</sup>
+
+[110:2] ruku=554
+  Uthmani: وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا
+  SI(20):  And you see the people entering into the religion of Allāh in multitudes,
+
+[110:3] ruku=554
+  Uthmani: فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا
+  SI(20):  Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.<sup foot_note=197826>1</sup>
+
+[112:1] ruku=556
+  Uthmani:  قُلْ هُوَ ٱللَّهُ أَحَدٌ
+  SI(20):  Say, "He is Allāh, [who is] One,<sup foot_note=197829>1</sup>
+
+[112:2] ruku=556
+  Uthmani: ٱللَّهُ ٱلصَّمَدُ
+  SI(20):  Allāh, the Eternal Refuge.<sup foot_note=197830>1</sup>
+
+[112:3] ruku=556
+  Uthmani: لَمْ يَلِدْ وَلَمْ يُولَدْ
+  SI(20):  He neither begets nor is born,
+
+[112:4] ruku=556
+  Uthmani: وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ
+  SI(20):  Nor is there to Him any equivalent."
+
+[113:1] ruku=557
+  Uthmani:  قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ
+  SI(20):  Say, "I seek refuge in the Lord of daybreak
+
+[113:2] ruku=557
+  Uthmani: مِن شَرِّ مَا خَلَقَ
+  SI(20):  From the evil of that which He created
+
+[113:3] ruku=557
+  Uthmani: وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ
+  SI(20):  And from the evil of darkness when it settles
+
+[113:4] ruku=557
+  Uthmani: وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ
+  SI(20):  And from the evil of the blowers in knots<sup foot_note=197831>1</sup>
+
+[113:5] ruku=557
+  Uthmani: وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+  SI(20):  And from the evil of an envier when he envies."
+
+# done

@@ -1,0 +1,47 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### incremental-scroll diagnostic  GUHQ-301 Unit 6
+### host: https://textbook.com.pk  browser: chromium 149.0.7827.0
+### started: 2026-11-30T09:58:27.080Z
+### purpose: prove the render-inspect exit-1 defects are lazy-load / webp-probe artifacts, not content defects
+
+== desktop index (HTTP 200) ==
+   img /img/figures/guhq-301/unit-06/fig-U6-4.webp natural=1600x900 shown=true -> LOADED
+   figure[0] client=860 scroll=860 wide=false scrollLeftAfter=0
+
+== desktop topic-01 (HTTP 200) ==
+   img /img/figures/guhq-301/unit-06/fig-U6-5.webp natural=1600x900 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-1.svg natural=272x150 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   img /img/figures/guhq-301/unit-06/fig-U6-2.svg natural=300x131 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   img /img/figures/guhq-301/unit-06/fig-U6-3.svg natural=244x150 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   table client=821 scroll=820 lastHeader="Missing (0)" lastColRight before=881 afterScroll=881 viewport=1280 reachable=true tabindex=null role=null aria="null"
+   figure[0] client=807 scroll=807 wide=false scrollLeftAfter=0
+   figure[1] client=807 scroll=807 wide=false scrollLeftAfter=0
+   figure[2] client=860 scroll=860 wide=false scrollLeftAfter=0
+   figure[3] client=860 scroll=860 wide=false scrollLeftAfter=0
+
+== desktop unit-assessment (HTTP 200) ==
+
+== narrow360 index (HTTP 200) ==
+   img /img/figures/guhq-301/unit-06/fig-U6-4.webp natural=1600x900 shown=true -> LOADED
+   figure[0] client=328 scroll=1602 wide=true scrollLeftAfter=1274
+
+== narrow360 topic-01 (HTTP 200) ==
+   img /img/figures/guhq-301/unit-06/fig-U6-5.webp natural=1600x900 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-1.svg natural=272x150 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   img /img/figures/guhq-301/unit-06/fig-U6-2.svg natural=300x131 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   img /img/figures/guhq-301/unit-06/fig-U6-3.svg natural=244x150 shown=true -> LOADED
+   img /img/figures/guhq-301/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false -> hidden (dark twin, not fetched by design)
+   table client=289 scroll=610 lastHeader="Missing (0)" lastColRight before=647 afterScroll=326 viewport=360 reachable=true tabindex=0 role=region aria="Scrollable table, scroll sideways to see all columns"
+   figure[0] client=275 scroll=1602 wide=true scrollLeftAfter=1327
+   figure[1] client=275 scroll=275 wide=false scrollLeftAfter=0
+   figure[2] client=328 scroll=328 wide=false scrollLeftAfter=0
+   figure[3] client=328 scroll=328 wide=false scrollLeftAfter=0
+
+== narrow360 unit-assessment (HTTP 200) ==
+
+### finished: 2026-11-30T09:59:16.783Z

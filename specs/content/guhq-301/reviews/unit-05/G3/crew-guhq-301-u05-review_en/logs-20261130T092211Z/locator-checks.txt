@@ -1,0 +1,19 @@
+# Locator resolution checks  2026-11-30T09:28:56Z
+## Crossref Kadir DOI 10.6007/ijarbss/v12-i6/13322
+title: The Rules of Interpretation: Review on Asbab Al-Nuzul in Tafsir Al-Mishbah
+container: International Journal of Academic Research in Business and Social Sciences
+vol/issue/page: 12 6 undefined
+published: [ [ 2022, 6, 7 ] ]
+license: undefined
+
+## Crossref Al-Hilali DOI 10.31185/lark.5636
+title: &lt;b&gt;Comparative Assessment of Literal vs. Interpretive Approaches in English Translations of the Holy  Quran&lt;/b&gt;
+container: lark
+vol/issue/page: 18 3 780-771
+published: [ [ 2026, 7, 1 ] ]
+
+## OpenAlex W4283369090 (claimed Kadir)
+title: The Rules of Interpretation: Review on Asbab Al-Nuzul in Tafsir Al-Mishbah
+doi: https://doi.org/10.6007/ijarbss/v12-i6/13322
+publication_year: 2022
+oa: true diamond
