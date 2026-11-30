@@ -2,7 +2,7 @@
 id: crew-efmp-407-u02-flashcards
 title: crew flashcards EFMP-407 unit 2
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efmp-407
@@ -57,12 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u02-repair_en, repair_en, claude) Course-overview line 46 ("Unit 1 is available now") still needs Unit 2 added when Unit 2 is published.
 - (efmp-407-u02-repair_en, repair_en, claude) Browser, 360px, keyboard table-scrolling and A4 print inspection of Unit 2 is still open and needs a permitted render job, using `render-inspect.mjs` against `https://textbook.com.pk`.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 2's bilingual flashcard deck (10/9/10 cards for topics 2.1-2.3, terms and definitions only
-from the unit's own files, all 29 Urdu headwords attested in the unit's complete Urdu mirror), dropped efmp-407/2
-from flashcards-needed.json, filed both PHRs, and committed it all on the crew branch with all 14 content gates
-passing.
+Authored EFMP-407 Unit 2's bilingual flashcard deck (29 EN + 29 UR cards, 10/9/10 across topics 2.1-2.3, every term and definition taken only from the unit's own English topics and their Urdu mirror), removed efmp-407/2 from flashcards-needed.json, filed the PHR pair at ID 20261333, and committed it all in two commits with all 14 content gates passing.
 
 ## Outcome
 
@@ -74,23 +72,13 @@ passing.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-407 Unit 2's bilingual flashcard deck (10/9/10 cards for topics 2.1-2.3, terms
-  and definitions only from the unit's own files, all 29 Urdu headwords attested in the unit's complete Urdu
-  mirror), dropped efmp-407/2 from flashcards-needed.json, filed both PHRs, and committed it all on the crew branch
-  with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything.
+- Shipped / changed: Authored EFMP-407 Unit 2's bilingual flashcard deck (29 EN + 29 UR cards, 10/9/10 across topics 2.1-2.3, every term and definition taken only from the unit's own English topics and their Urdu mirror), removed efmp-407/2 from flashcards-needed.json, filed the PHR pair at ID 20261333, and committed it all in two commits with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - terminology.csv has no EFMP-407 rows at all, so none of this deck's 29 Urdu headwords is bank-approved; they
-    are the Urdu topic files' own surfaces. The bank's only near hit, Cognitive Development = ادراکی نشوونما, is
-    deliberately not used: the deck's card is the learning domain Cognitive, headed ادراکی as this topic writes it.
-  - The mirror is complete but still draft (translation_status: draft, G4 unticked). If the G4 acceptance or a G5
-    review re-terms a bolded surface, mirror it into the deck, especially پائیدار ترقی کے لیے تعلیم versus the bare
-    ESD, and فائدے اور نقصان کا تبادلہ for trade-off.
-  - Unit 2 G3 is still unticked and unsigned pending fresh independent review (ADR-0019), and Unit 2 browser,
-    360px, keyboard table-scrolling and A4 print inspection still need a permitted render job against
-    https://textbook.com.pk. The course-overview availability line is already fixed on main, so do not redo it.
+  - Unit 2's Urdu mirror is complete but still draft (translation_status: draft, G4 unticked); if G4 acceptance or G5 re-terms a bolded surface, mirror it into the deck, especially پائیدار ترقی کے لیے تعلیم vs the bare ESD and فائدے اور نقصان کا تبادلہ.
+  - None of the deck's 29 Urdu headwords is bank-approved (terminology.csv has no EFMP-407 rows); do not "correct" ادراکی to the bank's نشوونما compound.
+  - Still open on this unit and not touched here: G3 unsigned pending fresh independent review, and browser/360px/keyboard table-scroll/A4 print inspection needs a permitted `render-inspect.mjs` run against https://textbook.com.pk. The brief's course-overview line 46 note is already resolved on main.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
