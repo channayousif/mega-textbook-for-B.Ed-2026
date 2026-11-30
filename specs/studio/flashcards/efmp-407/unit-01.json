@@ -1,0 +1,240 @@
+{
+ "course": "EFMP-407",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Development",
+     "definition": "Change that makes people's lives better: more income, better health, more schooling, more choices."
+    },
+    {
+     "term": "Sustainable",
+     "definition": "Able to continue without using up what the activity depends on. A well is sustainable if the rain refills it as fast as people draw from it."
+    },
+    {
+     "term": "Sustainable development",
+     "definition": "It joins the two words and asks whether a better life today can continue, and whether it can reach everyone, now and later. Its best-known definition meets the needs of the present without harming the ability of future generations to meet their own needs."
+    },
+    {
+     "term": "Needs",
+     "definition": "The first key idea in the definition: people's essential needs come first, above all the needs of the world's poor. Food, safe water, shelter, work and schooling are not luxuries."
+    },
+    {
+     "term": "Limits",
+     "definition": "The second key idea: the environment can only meet present and future needs up to a point, and that point depends on our technology and on how society is organised. A new way of irrigating can move the limit, not remove it."
+    },
+    {
+     "term": "Future generations",
+     "definition": "The generations after the present one. The definition says development must meet today's needs without harming their ability to meet their own needs, and the worked example asks what is left for later."
+    },
+    {
+     "term": "Ecological literacy",
+     "definition": "Orr's concept, described in secondary accounts of Orr (1992), of understanding how the natural world supports human life. The original book was not directly consulted for this unit."
+    },
+    {
+     "term": "Brundtland definition",
+     "definition": "The World Commission on Environment and Development (1987) described sustainable development as development that meets the needs of the present without harming the ability of future generations to meet their own needs: meet today's needs, and leave your grandchildren able to meet theirs."
+    },
+    {
+     "term": "World Conservation Strategy",
+     "definition": "The 1980 document in which, as Purvis et al. (2019) trace it, the phrase sustainable development first appeared prominently."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ترقی",
+     "definition": "وہ تبدیلی جو لوگوں کی زندگی بہتر بناتی ہے: آمدنی میں اضافہ، بہتر صحت، زیادہ تعلیم، زیادہ اختیارات۔"
+    },
+    {
+     "term": "پائیدار",
+     "definition": "ایسا قابلِ استمرار ہونا کہ جو چیز اس سرگرمی کے قائم رہنے کے لیے درکار ہے، وہ ختم نہ ہو۔ کوئی کنواں پائیدار ہے اگر بارش اسے اتنی ہی تیزی سے بھرے جتنی تیزی سے لوگ اس سے پانی نکالتے ہیں۔"
+    },
+    {
+     "term": "پائیدار ترقی",
+     "definition": "یہ دونوں الفاظ کو ملاتی ہے اور پوچھتی ہے کہ کیا آج کی بہتر زندگی قائم رہ سکتی ہے، اور کیا وہ ابھی اور آپ کے بعد سب تک پہنچ سکتی ہے۔ اس کی سب سے مشہور تعریف موجودہ کی ضروریات پوری کرنا ہے بغیر آئندہ نسلوں کی اپنی ضروریات پوری کرنے کی صلاحیت کو نقصان پہنچائے۔"
+    },
+    {
+     "term": "ضروریات",
+     "definition": "تعریف میں پہلا اہم خیال: لوگوں کی بنیادی ضروریات پہلے آتی ہیں، اور سب سے اہم دنیا کے غریبوں کی ضروریات ہیں۔ کھانا، صاف پانی، جائے رہائش، کام اور تعلیم لذّیات نہیں ہیں۔"
+    },
+    {
+     "term": "حدود",
+     "definition": "دوسرا اہم خیال: ماحول موجودہ اور آئندہ کی ضروریات صرف ایک حد تک پورا کر سکتا ہے، اور یہ حد ہماری ٹیکنالوجی اور معاشرے کے انتظام پر منحصر ہے۔ آبپاشی کا کوئی نیا طریقہ حد کو بدل سکتا ہے، اسے ختم نہیں کر سکتا۔"
+    },
+    {
+     "term": "آئندہ نسلیں",
+     "definition": "موجودہ نسل کے بعد آنے والی نسلیں۔ تعریف کے مطابق ترقی موجودہ کی ضروریات اس طرح پوری کرے کہ آئندہ نسلوں کی اپنی ضروریات پوری کرنے کی صلاحیت کو نقصان نہ پہنچے، اور حل شدہ مثال میں سوال یہ ہے کہ بعد کے لیے کیا بچتا ہے۔"
+    },
+    {
+     "term": "ماحولیاتی خواندگی",
+     "definition": "Orr (1992) کا وہ تصور جس کا مطلب ہے یہ سمجھنا کہ فطری دنیا انسانی زندگی کو کیسے سنبھالتی ہے۔ اس یونٹ کے لیے اصل کتاب سے براہِ راست رجوع نہیں کیا گیا۔"
+    },
+    {
+     "term": "برنٹ لینڈ تعریف",
+     "definition": "ماحول اور ترقی پر عالمی کمیشن (1987) نے پائیدار ترقی کو ایسی ترقی بیان کیا جو موجودہ کی ضروریات پوری کرے اور آئندہ نسلوں کی اپنی ضروریات پوری کرنے کی صلاحیت کو نقصان نہ پہنچائے۔ سادہ الفاظ میں: آج کی ضروریات پوری کریں اور اپنے پوتوں کو اپنی ضروریات پوری کرنے کے قابل چھوڑیں۔"
+    },
+    {
+     "term": "عالمی تحفظ کی حکمتِ عمل",
+     "definition": "وہ 1980 کی دستاویز جس میں Purvis et al. (2019) کے مطابق پائیدار ترقی کا لفظ پہلی بار نمایاں طور پر ظاہر ہوا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Stockholm Conference",
+     "definition": "The United Nations Conference on the Human Environment, held in Stockholm, Sweden, from 5 to 16 June 1972. The UN calls it the first world conference to make the environment a major issue, and representatives of 113 UN member states attended."
+    },
+    {
+     "term": "Stockholm Declaration",
+     "definition": "One of the three main things the 1972 conference produced, carrying 26 principles. Principle 1 gives people a responsibility to protect and improve the environment for present and future generations, and Principle 19 says education in environmental matters is essential."
+    },
+    {
+     "term": "United Nations Environment Programme",
+     "definition": "The programme created as a result of the 1972 Stockholm Conference, listed there as one of the three main things the conference produced."
+    },
+    {
+     "term": "Brundtland Report",
+     "definition": "The 1987 report of the World Commission on Environment and Development, whose full title is Our Common Future. There was no Brundtland conference; it came from a commission, and treating the report as a meeting is a common error."
+    },
+    {
+     "term": "Our Common Future",
+     "definition": "The full title of the Brundtland Report. It added the definition with its ideas of needs and limits, the finding that many development trends left more people poor and vulnerable while also damaging the environment, and credit for bringing the term into international policy."
+    },
+    {
+     "term": "World Commission on Environment and Development",
+     "definition": "The independent body the UN General Assembly set up in 1983 and chaired by Gro Harlem Brundtland of Norway, linked to governments and the UN but outside their control. It held public hearings on five continents and reported in 1987."
+    },
+    {
+     "term": "Rio+20",
+     "definition": "The name for the United Nations Conference on Sustainable Development, held in Rio de Janeiro from 20 to 22 June 2012, twenty years after the UN held its Earth Summit in the same city in 1992: Rio plus twenty years."
+    },
+    {
+     "term": "The Future We Want",
+     "definition": "The Rio+20 outcome document. It renewed the commitment to sustainable development, stated that economic, social and environmental aspects must be integrated, began the process that would produce global sustainable development goals, and decided to set up a high-level political forum."
+    },
+    {
+     "term": "Education for Sustainable Development",
+     "definition": "What Rio+20 resolved to promote, continuing beyond the UN Decade of Education for Sustainable Development, 2005 to 2014. Paragraph 234 also urged educational institutions to use good sustainability practices and teach sustainable development across subjects."
+    },
+    {
+     "term": "Sustainable Development Goals",
+     "definition": "The global goals that the open working group process, begun at Rio+20, went on to produce; the topic notes that you will study them in Unit 3."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسٹاک ہوم کانفرنس (1972)",
+     "definition": "انسانی ماحول پر اقوام متحدہ کا کانفرنس جو 5 سے 16 جون 1972 کو سویڈن کے اسٹاک ہوم میں ہوا۔ اقوام متحدہ اسے پہلا عالمی کانفرنس کہتا ہے جس نے ماحول کو ایک بڑا مسئلہ بنایا، اور اس میں 113 رکن ممالک کے نمائندے شریک ہوئے۔"
+    },
+    {
+     "term": "اسٹاک ہوم اعلامیہ",
+     "definition": "کانفرنس کی تین اہم پیداواروں میں سے ایک، جس میں 26 اصول ہیں۔ اصول 1 لوگوں پر ماحول کے تحفظ اور اسے بہتر بنانے کی ذمہ داری ڈالتا ہے موجودہ اور آئندہ نسلوں کے لیے، اور اصول 19 کہتا ہے کہ ماحولیاتی امور میں تعلیم نوجوانوں اور بڑوں دونوں کے لیے ضروری ہے۔"
+    },
+    {
+     "term": "اقوام متحدہ کا ماحولیاتی پروگرام (UNEP)",
+     "definition": "وہ پروگرام جو 1972 کی اسٹاک ہوم کانفرنس کے نتیجے میں وجود میں آیا، اور کانفرنس کی تین اہم پیداواروں میں سے ایک کے طور پر گنا گیا۔"
+    },
+    {
+     "term": "برنٹ لینڈ رپورٹ",
+     "definition": "ماحول اور ترقی پر عالمی کمیشن کی 1987 کی رپورٹ، جس کا پورا عنوان ہمارا مشترکہ مستقبل ہے۔ برنٹ لینڈ نام سے کوئی کانفرنس نہیں تھی: یہ ایک کمیشن کی رپورٹ ہے، اور اسے بیٹھک سمجھنا عام غلطی ہے۔"
+    },
+    {
+     "term": "ہمارا مشترکہ مستقبل",
+     "definition": "برنٹ لینڈ رپورٹ کا پورا عنوان۔ اس نے تین چیزیں شامل کیں: ضروریات اور حدود کے خیالات کے ساتھ تعریف، یہ بنیادی بات کہ بہت سے ترقیاتی رجحانات مزید لوگوں کو غریب اور بے بس چھوڑ رہے تھے جبکہ ماحول کو بھی نقصان پہنچا رہے تھے، اور اس اصطلاح کو بین الاقوامی پالیسی میں لانا۔"
+    },
+    {
+     "term": "ماحول اور ترقی پر عالمی کمیشن",
+     "definition": "وہ آزاد کمیشن جسے اقوام متحدہ کی جنرل اسمبلی نے 1983 میں قائم کیا اور جس کی صدر ناروے کی گر ہارلم برنٹ لینڈ تھیں۔ یہ حکومتوں اور اقوام متحدہ سے جڑا ہوا تھا مگر ان کے کنٹرول سے باہر تھا، پانچ براعظموں پر عوامی سماعتیں کیں، اور 1987 میں رپورٹ دی۔"
+    },
+    {
+     "term": "ریو+20",
+     "definition": "پائیدار ترقی پر اقوام متحدہ کے 2012 کے کانفرنس کا نام، جو 20 سے 22 جون کو ریو دی جانیرو میں ہوا، یعنی 1992 کی ارتھ سمٹ کے بعد اسی شہر میں بیس سال گزرنے پر: ریو پلس بیس سال۔"
+    },
+    {
+     "term": "The Future We Want",
+     "definition": "ریو+20 کا دستاویزِ نتائج۔ اس نے پائیدار ترقی کے عہد کو تازہ کیا، کہا کہ معاشی، سماجی اور ماحولیاتی پہلوؤں کو مربوط ہونا چاہیے، عالمی پائیدار ترقی کے اہداف کے عمل کا آغاز کیا، اور اعلیٰ سطح کا سیاسی فورم بنانے کا فیصلہ کیا۔"
+    },
+    {
+     "term": "پائیدار ترقی کی تعلیم",
+     "definition": "وہ تعلیم جسے ریو+20 نے بڑھانے کا عزم کیا اور 2005 سے 2014 تک کے اقوام متحدہ کے دہائی کے بعد بھی جاری رکھنے کا ارادہ کیا۔ پیراگراف 234 نے تعلیمی اداروں کو اپنے کیمپسوں اور علاقوں میں بہتر پائیداری کے عمل اپنانے اور پائیدار ترقی کو تمام مضامین میں پڑھانے کی ترغیب دی۔"
+    },
+    {
+     "term": "پائیدار ترقی کے اہداف",
+     "definition": "وہ عالمی اہداف جن کی تیاری کا عمل ریو+20 نے ایک کھلے ورکنگ گروپ کے ذریعے شروع کیا؛ موضوع لکھتا ہے کہ ان کا مطالعہ آپ یونٹ 3 میں کریں گے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Dimension",
+     "definition": "One side of a question that you must look at. Sustainability is usually discussed through three dimensions, which the Rio+20 outcome document asks countries to integrate."
+    },
+    {
+     "term": "Environmental dimension",
+     "definition": "The dimension that asks whether something protects the land, water, air and living things that life depends on. In the Dadu meeting the older teacher is speaking from this dimension."
+    },
+    {
+     "term": "Economic dimension",
+     "definition": "The dimension that asks whether something supports livelihoods, and whether people can carry its cost over time. It is wider than the first price: the cheapest floor today can be the most expensive floor if it must be rebuilt after the next flood."
+    },
+    {
+     "term": "Social dimension",
+     "definition": "The dimension that asks whether something is fair, whether it supports health, education and safety, and whether the people affected have a voice. A school that girls cannot attend has not met its purpose."
+    },
+    {
+     "term": "Trade-off",
+     "definition": "Gaining something on one side by giving up something on another. Barbier, writing in 1987, described three systems, biological, economic and social, and the trade-offs between them."
+    },
+    {
+     "term": "Three dimensions",
+     "definition": "The environmental, economic and social sides taken together. The Rio+20 outcome document speaks of the three dimensions of sustainable development and asks countries to integrate them, which means not leaving one of them out of a decision."
+    },
+    {
+     "term": "Three-pillar idea",
+     "definition": "The common picture of three overlapping circles, with sustainable development where they all meet, which Purvis et al. (2019) trace to the economist Barbier in 1987. They found no single origin and no rigorous theory behind it, so it is a tool for thinking, not a fact of nature."
+    },
+    {
+     "term": "Sindh Environmental Protection Act 2014",
+     "definition": "The Sindh law whose section 17 says the proponent of a project in a prescribed category cannot start construction or operation without filing an environmental examination or impact assessment with the provincial agency and getting approval; reviews must include public participation."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جہت",
+     "definition": "کسی سوال کا ایک پہلو جسے آپ کو دیکھنا ہو۔ پائیداری کا بیان عام طور پر تین جہات کے ذریعے کیا جاتا ہے، اور ریو+20 کی دستاویز ممالک سے کہتی ہے کہ انہیں مربوط کریں۔"
+    },
+    {
+     "term": "ماحولیاتی جہت",
+     "definition": "وہ جہت جو پوچھتی ہے کہ کیا یہ زمین، پانی، ہوا اور جانداروں کی حفاظت کرتا ہے جن پر زندگی منحصر ہے۔ دادو کی کمیٹی میں بزرگ استاد اسی جہت سے بات کر رہے تھے۔"
+    },
+    {
+     "term": "معاشی جہت",
+     "definition": "وہ جہت جو پوچھتی ہے کہ کیا یہ روزگار کو سہارا دیتا ہے اور کیا لوگ وقت کے ساتھ اس کی قیمت ادا کر سکتے ہیں۔ یہ پہلی قیمت سے وسیع ہے: آج کا سب سے سستا فرش اگلے سیلاب کے بعد دوبارہ بنانا پڑے تو سب سے مہنگا ہو سکتا ہے۔"
+    },
+    {
+     "term": "سماجی جہت",
+     "definition": "وہ جہت جو پوچھتی ہے کہ کیا یہ انصاف پر مبنی ہے، کیا صحت، تعلیم اور تحفظ کو سہارا دیتا ہے، اور کیا متاثرہ لوگوں کی آواز ہے۔ ایسا اسکول جس میں لڑکیاں نہ آ سکیں اپنا مقصد حاصل نہیں کرتا۔"
+    },
+    {
+     "term": "لین دین",
+     "definition": "ایک طرف سے کچھ حاصل کرنے کے لیے دوسری طرف سے کچھ دے دینا۔ باربریر نے 1987 میں تین نظام بیان کیے، حیاتیاتی، معاشی اور سماجی، اور ان کے درمیان لین دین۔"
+    },
+    {
+     "term": "تین جہات",
+     "definition": "ماحولیاتی، معاشی اور سماجی جہات مل کر۔ ریو+20 کی دستاویز پائیدار ترقی کی تین جہات کی بات کرتی ہے اور ممالک سے کہتی ہے کہ انہیں مربوط کریں، یعنی فیصلے میں کسی ایک کو چھوڑیں نہیں۔"
+    },
+    {
+     "term": "تین ستونوں کا خیال",
+     "definition": "تین ایک دوسرے میں داخل گولوں کی عام تصویر جس میں پائیدار ترقی وہ جگہ ہے جہاں تینوں ملتے ہیں، اور Purvis et al. (2019) اسے 1987 میں ماہرِ معاشیات باربریر سے جوڑتے ہیں۔ انہیں اس کا کوئی ایک اصل اور کوئی سخت نظریہ نہیں ملا؛ یہ سوچنے کا اوزار ہے، فطرت کا واقعہ نہیں۔"
+    },
+    {
+     "term": "سندھ ماحولیاتی تحفظ ایکٹ 2014",
+     "definition": "سندھ کا وہ قانون جس کی دفعہ 17 کہتی ہے کہ مقررہ زمرے کے منصوبے کا تجویز کرنے والا صوبائی ادارے کے پاس ماحولیاتی جانچ یا اثرات کا جائزہ جمع کروا کر اس کی منظوری لیے بغیر تعمیر یا چلائی شروع نہیں کر سکتا، اور اثرات کے جائزوں کے جائزے میں عوامی شرکت لازمی ہے۔"
+    }
+   ]
+  }
+ }
+}
