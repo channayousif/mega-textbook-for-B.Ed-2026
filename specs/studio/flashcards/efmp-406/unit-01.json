@@ -1,0 +1,178 @@
+{
+ "course": "EFMP-406",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Literacy",
+     "definition": "The ability to read and write: a literate person can take meaning from a text and can put meaning into one. It is a matter of degree and depends on the language, the script and the kind of text."
+    },
+    {
+     "term": "Decoding",
+     "definition": "Turning written symbols into words. A child who sounds out \"ک ت ا ب\" and says \"کتاب\" is decoding. Decoding on its own is not comprehension."
+    },
+    {
+     "term": "Encoding",
+     "definition": "Turning words into written symbols, as a child does when writing a word from dictation. Copying a sentence from the board is encoding, not composing."
+    },
+    {
+     "term": "Comprehension",
+     "definition": "Understanding the meaning of what is read. Decoding without comprehension is like reading aloud in a language you do not know."
+    },
+    {
+     "term": "Composing",
+     "definition": "Putting your own ideas into writing so that a reader can understand them. Writing a note to a friend is composing."
+    },
+    {
+     "term": "Numeracy",
+     "definition": "The ability to understand and use numbers in daily life, such as reading a price list, checking a bill or measuring medicine. Most definitions of literacy include it."
+    },
+    {
+     "term": "Functional literacy",
+     "definition": "Literacy that is good enough to meet the demands of a person's daily life and work, such as reading the instructions on a fertiliser bag, filling in a bank form or following a school notice."
+    },
+    {
+     "term": "Literacy practice",
+     "definition": "A shared, regular way in which a group of people uses and values reading and writing. Each practice has its own rules, language, purpose and idea of good reading or writing."
+    },
+    {
+     "term": "Autonomous model",
+     "definition": "Brian Street's name for the traditional skills view. It treats literacy as a skill that stands on its own, the same everywhere, separate from the people and places where it is used."
+    },
+    {
+     "term": "Ideological model",
+     "definition": "Street's name for the contemporary view. It accepts that skills matter but recognises that literacy is tied to the values, beliefs and power of a community, and is always used by real people for real purposes."
+    }
+   ],
+   "ur": [
+    {
+     "term": "خواندگی",
+     "definition": "پڑھنے اور لکھنے کی صلاحیت: خواندہ شخص متن کا مطلب سمجھ سکتا ہے اور متن کے ذریعے مطلب بیان کر سکتا ہے۔ یہ درجہ وار صلاحیت ہے اور زبان، رسم الخط اور متن کی قسم پر منحصر ہے۔"
+    },
+    {
+     "term": "علامتوں کو پڑھنا",
+     "definition": "لکھی ہوئی علامتوں کو الفاظ میں بدلنا۔ جو بچہ \"ک ت ا ب\" کی آوازیں ادا کر کے \"کتاب\" کہتا ہے وہ علامتوں کو پڑھ رہا ہے۔ محض علامتیں پڑھنا فہم نہیں ہے۔"
+    },
+    {
+     "term": "تحریری علامتوں میں لکھنا",
+     "definition": "الفاظ کو لکھی ہوئی علامتوں میں بدلنا، جیسے املا سن کر لفظ لکھنا۔ تختۂ سیاہ سے جملہ نقل کرنا تحریری علامتوں میں لکھنا ہے، اپنی بات تحریر کرنا نہیں۔"
+    },
+    {
+     "term": "فہم",
+     "definition": "پڑھی ہوئی چیز کا مطلب سمجھنا۔ فہم کے بغیر علامتوں کو پڑھنا ایسی زبان بلند آواز میں پڑھنے جیسا ہے جو آپ نہیں جانتے۔"
+    },
+    {
+     "term": "اپنی بات تحریر کرنا",
+     "definition": "اپنے خیالات اس طرح لکھنا کہ پڑھنے والا انہیں سمجھ سکے۔ دوست کو پیغام لکھنا اپنی بات تحریر کرنا ہے۔"
+    },
+    {
+     "term": "حسابی صلاحیت",
+     "definition": "روزمرہ زندگی میں اعداد کو سمجھنے اور استعمال کرنے کی صلاحیت، مثلاً قیمتوں کی فہرست پڑھنا، بل جانچنا یا دوا ناپنا۔ زیادہ تر تعریفوں میں یہ خواندگی کے ساتھ شامل ہوتی ہے۔"
+    },
+    {
+     "term": "فعال خواندگی",
+     "definition": "ایسی خواندگی جو کسی شخص کی روزمرہ زندگی اور کام کے تقاضے پورے کرنے کے لیے کافی ہو، مثلاً کھاد کی بوری پر ہدایات پڑھنا، بینک کا فارم بھرنا یا اسکول کے نوٹس پر عمل کرنا۔"
+    },
+    {
+     "term": "خواندگی کا طریقہ",
+     "definition": "کسی گروہ کا پڑھنے اور لکھنے کو استعمال کرنے اور اہمیت دینے کا مشترک، باقاعدہ طریقہ۔ ہر طریقے کے اپنے اصول، اپنی زبان، اپنا مقصد اور اچھے پڑھنے یا لکھنے کا اپنا تصور ہوتا ہے۔"
+    },
+    {
+     "term": "خودمختار ماڈل",
+     "definition": "Brian Street کا روایتی مہارتی نقطۂ نظر کے لیے استعمال کردہ نام۔ یہ خواندگی کو ایسی مہارت سمجھتا ہے جو اپنے بل پر قائم، ہر جگہ یکساں اور اسے استعمال کرنے والے لوگوں اور جگہوں سے الگ ہے۔"
+    },
+    {
+     "term": "نظریاتی ماڈل",
+     "definition": "Street کا عصری نقطۂ نظر کے لیے استعمال کردہ نام۔ یہ مہارتوں کی اہمیت مانتا ہے، مگر تسلیم کرتا ہے کہ خواندگی برادری کی اقدار، عقائد اور اختیار سے جڑی ہے اور ہمیشہ حقیقی لوگ اسے حقیقی مقاصد کے لیے حقیقی جگہوں پر استعمال کرتے ہیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Oral tradition",
+     "definition": "The first stage of literacy history, in which knowledge was kept in memory and passed on by speech. Oral cultures were not empty ones: they had demanding skills of memory, performance and careful listening."
+    },
+    {
+     "term": "Manuscript",
+     "definition": "A text copied by hand. Because copying was slow and expensive, books were rare and reading belonged to small groups such as scholars, religious teachers, officials and wealthy families."
+    },
+    {
+     "term": "Mass schooling",
+     "definition": "The stage at which governments made schooling compulsory, set up national systems to teach literacy to every child, and began to count literacy in censuses and surveys. It is when the traditional skills view became powerful."
+    },
+    {
+     "term": "Article 25A",
+     "definition": "The article of Pakistan's Constitution that places the duty of education on the state: it says the state shall provide free and compulsory education to all children aged five to sixteen."
+    },
+    {
+     "term": "Multiliteracies",
+     "definition": "Literacy across several languages and several modes, such as words, images, sound and screen layout as well as print. Researchers introduced the idea in the 1990s to describe reading and writing on screens."
+    },
+    {
+     "term": "New illiteracies",
+     "definition": "Papen's warning that as the level of literacy a society expects keeps rising, people who were literate for one stage can find themselves left behind in the next."
+    },
+    {
+     "term": "Learning to read",
+     "definition": "What children do in the early classes at school: they learn letters, sounds and words. It comes before reading to learn."
+    },
+    {
+     "term": "Reading to learn",
+     "definition": "Using reading to study subjects such as science, history and mathematics in the later classes. Each subject has its own vocabulary and its own kinds of text, such as tables, diagrams and word problems."
+    },
+    {
+     "term": "Lifelong learning",
+     "definition": "Learning that continues across the whole of life, in school and outside it, in childhood and in adulthood. A person does not complete literacy at the end of primary school."
+    },
+    {
+     "term": "Real literacies",
+     "definition": "The approach to adult literacy teaching that Papen describes for countries of the Global South. It starts from the texts in adult learners' own lives, such as signboards, official forms and religious texts."
+    }
+   ],
+   "ur": [
+    {
+     "term": "زبانی روایت",
+     "definition": "خواندگی کی تاریخ کا پہلا مرحلہ، جس میں علم یادداشت میں محفوظ رہتا اور بول کر منتقل ہوتا تھا۔ زبانی ثقافتیں خالی نہیں تھیں؛ ان میں یادداشت، پیش کش اور توجہ سے سننے کی مشکل مہارتیں تھیں۔"
+    },
+    {
+     "term": "مخطوطہ",
+     "definition": "ہاتھ سے نقل کیا ہوا متن۔ نقل کرنا سست اور مہنگا تھا، اس لیے کتابیں نایاب تھیں اور پڑھنا اہلِ علم، مذہبی اساتذہ، اہلکاروں اور امیر خاندانوں تک محدود تھا۔"
+    },
+    {
+     "term": "عام اسکولی تعلیم",
+     "definition": "وہ مرحلہ جب حکومتوں نے اسکولی تعلیم لازمی کی، ہر بچے کو خواندگی سکھانے کے قومی نظام قائم کیے، اور مردم شماریوں و سرویز میں خواندگی گننا شروع کیا۔ روایتی مہارتی نقطۂ نظر اسی مرحلے میں طاقتور ہوا۔"
+    },
+    {
+     "term": "آرٹیکل 25A",
+     "definition": "پاکستان کے آئین کا وہ آرٹیکل جو تعلیم کو ریاست کا فرض بناتا ہے: اس میں کہا گیا ہے کہ ریاست پانچ سے سولہ سال کے تمام بچوں کو مفت اور لازمی تعلیم فراہم کرے گی۔"
+    },
+    {
+     "term": "کثیر خواندگیاں",
+     "definition": "کئی زبانوں اور کئی صورتوں میں خواندگی، مثلاً الفاظ، تصاویر، آواز اور اسکرین کی ترتیب، ساتھ ہی طباعت میں بھی۔ یہ تصور محققین نے اس تبدیلی کو بیان کرنے کے لیے 1990 کی دہائی میں پیش کیا۔"
+    },
+    {
+     "term": "نئی ناخواندگیاں",
+     "definition": "Papen کی خبردار کرنے والی بات: جب معاشرے کی متوقع خواندگی کی سطح بڑھتی رہے تو جو لوگ ایک مرحلے کے لیے خواندہ تھے وہ اگلے مرحلے میں پیچھے رہ سکتے ہیں۔"
+    },
+    {
+     "term": "پڑھنا سیکھنا",
+     "definition": "ابتدائی جماعتوں میں بچے حروف، آوازیں اور الفاظ سیکھتے ہیں؛ اسے پڑھنا سیکھنا کہتے ہیں۔ یہ اگلی جماعتوں کے سیکھنے کے لیے پڑھنے سے پہلے آتا ہے۔"
+    },
+    {
+     "term": "سیکھنے کے لیے پڑھنا",
+     "definition": "اگلی جماعتوں میں پڑھنے کے ذریعے سائنس، تاریخ اور ریاضی جیسے مضامین سیکھنا۔ ہر مضمون کی اپنی اصطلاحات اور اپنے متون، مثلاً جدول، خاکے اور لفظی مسائل ہوتے ہیں۔"
+    },
+    {
+     "term": "تاحیات سیکھنا",
+     "definition": "وہ سیکھنا جو پوری زندگی جاری رہے، اسکول میں اور اسکول کے باہر، بچپن اور بالغ عمر میں۔ خواندگی اس کی واضح مثال ہے: شخص اسے پرائمری کے اختتام پر مکمل نہیں کرتا۔"
+    },
+    {
+     "term": "حقیقی خواندگیاں",
+     "definition": "Papen کا وہ طریقہ جو عالمی جنوب کے ملکوں میں بالغوں کو خواندگی سکھانے کے لیے بنا۔ یہ بالغ سیکھنے والوں کی اپنی زندگی کے متون سے شروع ہوتا ہے، مثلاً بورڈ، سرکاری فارم اور مذہبی متون۔"
+    }
+   ]
+  }
+ }
+}
