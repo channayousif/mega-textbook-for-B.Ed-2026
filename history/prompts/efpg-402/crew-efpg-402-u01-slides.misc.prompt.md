@@ -57,50 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpg-402-u01-illustrate, illustrate, agy) Refreshed G2 gate evidence recorded at specs/content/efpg-402/reviews/unit-01/G2/20261127T132403083Z-gates.json with all 14 content gates passing cleanly.
 - (efpg-402-u01-illustrate, illustrate, agy) G3 and G5 review stages remain open for independent qualified review; rendered Urdu layout inspection at 360px and A4 print remains pending G5.
 
+
 ## Response snapshot
 
-Added the EFPG-402 Unit 1 bilingual slide deck outline (19 slides: 5 sections, 10 points, 3 placed
-core-idea schematics, 1 summary) with its English and Urdu PowerPoint exports and a PHR, committed on
-crew/efpg-402-u01-slides with all 14 content gates passing.
+Added the EFPG-402 Unit 1 bilingual slide deck outline (19 slides over 5 topics with three core-idea schematics) plus its English and Urdu .pptx exports and the job PHR, committed on crew/efpg-402-u01-slides with all 14 content gates passing.
 
 ## Outcome
 
-- ✅ Impact: slides for EFPG-402 Unit 1 by qwen (attempt 1).
-- 🧪 Tests: npm run check:content passed in the job worktree (14/14 gates) before commit.
-- 📁 Files: 4 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: the brief's "10 to 16 slides" and its own mandated structure cannot both hold for a
-  five-topic unit, because a section slide per topic plus two points slides per topic plus a summary is
-  already 16 before any figure slide. Kept the mandated structure and the figure slides, exceeded the
-  range by three, and recorded the reason in the outline's `note` field instead of dropping content.
+- Impact: slides for EFPG-402 Unit 1 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFPG-402 Unit 1 slide deck outline plus its English and Urdu .pptx exports and this PHR.
-- Decisions the team must respect: every point restates the topic's own Summary or Explanation in EN and
-  UR, with no new facts, numbers or examples; the deck is Feature 032 Studio output and sits outside every
-  review manifest, so no G2 evidence refresh and no tracker row change were needed; G3/G5 stay advisory
-  and this commit certifies nothing.
+- Shipped / changed: Added the EFPG-402 Unit 1 bilingual slide deck outline (19 slides over 5 topics with three core-idea schematics) plus its English and Urdu .pptx exports and the job PHR, committed on crew/efpg-402-u01-slides with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck is 19 slides, above the brief's 10-16 range, for the arithmetic reason in the reflection. If
-    the owner wants the range honoured, drop the three figure slides or merge two points slides per topic;
-    do not solve it by cutting a topic, because the unit has five topics and each needs a section slide.
-  - Three of the ten placed schematics are used (fig-U1-1, fig-U1-4, fig-U1-8). The unused core candidates
-    are fig-U1-6 (aim, objective, classroom outcome) and fig-U1-10 (immunization timeline); fig-U1-11 is the
-    banner webp, not a schematic, and has no .svg twin, so it cannot be a figure slide.
-  - Rebuild the studio index AFTER exporting the .pptx files: `readSlides` only attaches the download url
-    when the file already exists. Then `git checkout -- static/studio/flashcards/`, because the index run
-    dirties 23 unrelated tracked decks under that path (the same churn the flashcards jobs report).
-  - The figure PNGs were rendered to `.crew/slides-png/` (worktree scratch, never `/tmp`, per the brief) and
-    are not committed; re-run `scripts/heavy.sh node scripts/studio/figure-pngs.mjs` there for a cheap re-export.
+  - Deck is 19 slides, above the brief's 10-16 range; if the owner wants the range, cut the 3 figure slides or merge points, never a topic's section slide.
+  - Unused core-idea candidates are fig-U1-6 (aim/objective/outcome chain) and fig-U1-10 (immunization timeline); fig-U1-11 is a webp banner with no .svg twin, so it can never be a figure slide.
+  - Re-run build-studio-index AFTER any pptx re-export (readSlides only attaches the url if the file exists), then `git checkout -- static/studio/flashcards/`.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none; validateOutline passed on the first attempt and no "skipped slides" line appeared.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14 gates), validateOutline PASS
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): give the slides brief a per-unit slide budget that scales with
-  the topic count (for example 2 per topic plus sections, summary and figures) so five-topic units stop
-  colliding with the fixed 10-16 range.
+- Next experiment (smallest change to try): none
