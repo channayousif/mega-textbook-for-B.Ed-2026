@@ -2,7 +2,7 @@
 id: crew-efpg-402-u05-slides
 title: crew slides EFPG-402 unit 5
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efpg-402
@@ -60,22 +60,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFPG-402 Unit 5 bilingual slide deck (23 slides: a section slide, a core-idea figure slide and two points slides per topic, except topic 5.2 with three points slides and topic 5.4 with two figure slides, plus one summary) with its en/ur .pptx exports and this job PHR, committed in two conventional commits with all 14 content gates passing.
+Added the EFPG-402 Unit 5 bilingual slide deck (23 slides: section + 2-3 points + core-idea figure per topic, plus a summary) with en/ur .pptx exports and the slides-stage PHR, committed in two conventional commits with all 14 content gates passing.
 
 ## Outcome
 
-- Impact: slides for EFPG-402 Unit 5 by qwen (attempt 1); branch started clean with no earlier-attempt work to build on.
-- Tests: npm run check:content passed (14/14 gates, after npm run build:content-status).
+- Impact: slides for EFPG-402 Unit 5 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/slides/efpg-402/unit-05.json` (23 slides, validateOutline clean, no long dashes), `static/studio/slides/efpg-402/unit-05.en.pptx` and `unit-05.ur.pptx` (24 slides each with the title slide; six embedded figure PNGs for the six figure slides); `static/studio-index.json` rebuilt after the export so every topic slot carries both .pptx urls (git-ignored file, not committed).
-- Decisions the team must respect: figure slides use only the six core-idea schematics (fig-U5-1, 3, 6, 7, 8, 9); fig-U5-4 was deliberately left out as a slide because the open repair note says it omits the fifth Herbartian step (Application), and fig-U5-2, 5, 10 restate points slides (reasons in the outline `note` field). G3/G5 stay advisory; this PR certifies nothing.
-- Pending / next owner: crew lead (auto-merge when CI is green). If a repair changes any topic's Summary or Explanation, or fixes fig-U5-4, mirror it into unit-05.json and re-export both .pptx; 7 slides of headroom remain under the 30 cap, so fig-U5-4 can join once repaired.
-- Notes for the next job on this unit: the deck restates the draft (translation_status: draft) EN and UR topic text as written; unit 5 is still unreviewed (G3 open, render tooling blocker on fig-U5-12..16 is repo tooling, not content).
+- Shipped / changed: Added the EFPG-402 Unit 5 bilingual slide deck (23 slides: section + 2-3 points + core-idea figure per topic, plus a summary) with en/ur .pptx exports and the slides-stage PHR, committed in two conventional commits with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - fig-U5-4 (EN+UR) still omits the fifth Herbartian step, so it has no figure slide here; once repaired, adding it keeps the deck at 24 of the 30-slide cap.
+  - the deck restates the draft Summary/Explanation text of both languages as written; any future G3/G5 topic repair (e.g. the 7-minute clean-up buffer check) must be mirrored into unit-05.json and both .pptx re-exported (figure PNGs are re-renderable from `.crew/`-dir command in the outline note flow).
+  - unit 5's G3 blocker remains the `render-inspect.mjs` section D `.webp` tooling bug for fig-U5-12..16; untouched here, it is repo tooling outside this unit's scope.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
