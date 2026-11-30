@@ -4423,6 +4423,31 @@
     }
    ],
    "script_sha256": "08f9dee2643369ebca0e3e12b89408c798bcf9c5d6410cd4a0cde22e68aafdd2"
+  },
+  {
+   "key": "gent-401-ur",
+   "id": "gent-401",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T18:04:53.670Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T18:04:58.593Z"
+    }
+   ],
+   "script_sha256": "cf5c58b6955fef8cbdec21228be5e71a7d981e0b799b7f74fbd876b4b9d2f81f"
   }
  ]
 }
