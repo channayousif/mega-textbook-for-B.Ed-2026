@@ -17,6 +17,7 @@ links:
   pr: null
 files:
  - history/prompts/032-textbook-visuals/20261325-efmp-406-u03-flashcards.green.prompt.md
+ - history/prompts/efmp-406/crew-efmp-406-u03-flashcards.misc.prompt.md
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/efmp-406/unit-03.json
 tests:
@@ -59,44 +60,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored and committed the EFMP-406 Unit 3 bilingual flashcard deck (19 English and 19 Urdu cards across
-the unit's two topics, 9 and 10) plus its PHR, and removed efmp-406/3 from flashcards-needed.json, with all
-14 content gates passing. The branch started clean at origin/main, so nothing earlier needed continuing.
+Authored EFMP-406 Unit 3's bilingual flashcard deck (19 EN + 19 UR cards across topics 3.1 and 3.2), dropped efmp-406/3 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: flashcards for EFMP-406 Unit 3 by qwen (attempt 1).
-- Tests: the scratch validation script passed (38 headwords verbatim in their own topic file, longest
-  definition 282 characters, no long dash), the coverage run printed no skip for this unit, and
-  npm run check:content passed in the job worktree before the PR is opened.
-- Files: 3 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the EFMP-406 Unit 3 bilingual flashcard deck (19 English and 19
-  Urdu cards across topics 3.1 and 3.2) plus its PHR, and removed efmp-406/3 from flashcards-needed.json,
-  with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything. Decks stay outside the review evidence, so no prepare-gate-evidence.mjs run and no tracker row
-  change belongs to this job.
-- Pending / next owner: crew lead (push and open the PR, auto-merge when CI is green unless a protected
-  path is touched). The illustrate job still owes fig-U3-5 to fig-U3-7.
+- Shipped / changed: Authored EFMP-406 Unit 3's bilingual flashcard deck (19 EN + 19 UR cards across topics 3.1 and 3.2), dropped efmp-406/3 from flashcards-needed.json, recorded its PHRs, and committed it all on the crew branch with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `node scripts/build-studio-index.mjs --coverage` dirties tracked files under static/studio/flashcards/
-    for 23 other units; run `git checkout -- static/studio/flashcards/` before committing or they leak into
-    this unit's PR.
-  - terminology.csv still has no EFMP-406 rows, so Unit 3 took its Urdu headwords from the Urdu topic files,
-    which match `specs/content/efmp-406/glossary/unit-03.json` and the proposed pairs in
-    `specs/content/efmp-406/translations/unit-03/handoff.md`. Those are translator proposals, not approved
-    terminology; an owner decision is what registers them.
-  - a raw substring test for a headword gives a false miss when the topic wraps the term across a hard line
-    break inside bold markers (it happened with "linguistic repertoire"); normalize markdown and whitespace
-    before matching.
-  - unrelated to this deck, fig-U3-5 to fig-U3-7 are still prompt-only and their `{/* FIGURE[...] */}`
-    markers are still in both topic-01 and topic-02, so the illustrate job owes the `<Figure>` swap in EN
-    and UR plus a G2 evidence refresh.
+  - fig-U3-5 to fig-U3-7 are still prompt-only and their `{/* FIGURE[...] */}` markers remain in both topic-01 and topic-02; the illustrate job owes the `<Figure>` swap in EN and UR plus a G2 evidence refresh.
+  - the Unit 3 Urdu headwords are translator-proposed forms from the topic files, not bank-approved terminology; if G5 or an owner ruling changes any Unit 3 wording, mirror it into this deck.
+  - `build-studio-index.mjs --coverage` dirtied 23 tracked files under `static/studio/flashcards/` this run too; revert that path before committing.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
