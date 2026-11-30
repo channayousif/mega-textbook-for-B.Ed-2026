@@ -80,6 +80,9 @@ bank (Spec 003, RLS-protected - different from this file's public self-study ans
    use `WebSearch` / `WebFetch` to find a **topically-related** open-access source (UNESCO,
    OECD, ERIC, a government standards document, an established open textbook). Verify the title,
    authors, year, and DOI/URL resolve. **Never invent a citation, DOI, or quotation.**
+   Cite Constitution of Pakistan Articles from the current consolidated text, and note where
+   the Twenty-seventh Amendment Act, 2025 moved or omitted an Article. (Evidence: digests
+   2026-11-23 C5, 2026-11-24 C9 and 2026-11-25 C9; registry I-0046.)
 4. If a sub-topic has no mapped reading and no verifiable topically-related open-access source:
    cover it from the guide text + general knowledge, add a `no-external-source` row to
    `sources/unit-NN.md`, and escalate the gap in `specs/gaps.md`.
@@ -168,6 +171,9 @@ Sections, in order:
   justification); `### RRQ model answers and mark schemes`; `### ERQ rubrics` (analytic; ≥ 1
   demands Analyze-or-higher). Prose only - **no** `answer_key:` / `answers:` / `marking_scheme:`
   / `rubric_answers:` front-matter keys anywhere. See `references/answers-block-formatting.md`.
+  Spread the 10 MCQ keys across A to D: each letter keys 2 or 3 items, none more than 4 and
+  none unused; count the key list before committing. (Evidence: digests 2026-11-25 C8,
+  2026-11-26 C5, 2026-11-27 C4 and 2026-11-28 C5; registry I-0045.)
 
 ### `unit-teacher-notes.mdx` - OPTIONAL
 
