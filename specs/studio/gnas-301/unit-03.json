@@ -40,6 +40,44 @@
     "verdict": "pass",
     "notes": "Every section matches the four topic texts and the glossary is accurate. Simple everyday Urdu with the technical terms kept in English, per the owner register v2. No quiz, answer-key or rubric sections, and no LaTeX markup."
    }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 3.1 mind map",
+   "artifact_id": "d3bf10c3-101c-4136-ad28-f476960bbf32",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-01/mindmap.en.json",
+   "alt": "Mind map of air pollution: the chain, the six pollutants, the Lahore smog case and the three control links.",
+   "generated_at": "2026-11-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-11-30",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-01: the six pollutants with sources and effects, the WHO 4.2 million / 99% figures and 2021 guidelines, the Lahore smog causes and inversion, and the source-pathway-receptor controls. Three labels corrected in en_fix: the misconception node had the claim reversed (now the topic wording Clean air means air you cannot see); the AQI node was the correction not a misconception, reframed to the misconception the topic refutes (The eye and the calendar measure air quality); School children was not among the surveyed vulnerable groups, replaced with the topic-grounded Pupils kept home on hazardous days. Urdu labels for every node follow owner register v2 (English technical terms), matching the placed Urdu study guide. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 3.1 - ہوا کی آلودگی",
+   "artifact_id": "d3bf10c3-101c-4136-ad28-f476960bbf32",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-01/mindmap.ur.json",
+   "alt": "Mind map of air pollution: the chain, the six pollutants, the Lahore smog case and the three control links.",
+   "generated_at": "2026-11-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-11-30",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-01: the six pollutants with sources and effects, the WHO 4.2 million / 99% figures and 2021 guidelines, the Lahore smog causes and inversion, and the source-pathway-receptor controls. Three labels corrected in en_fix: the misconception node had the claim reversed (now the topic wording Clean air means air you cannot see); the AQI node was the correction not a misconception, reframed to the misconception the topic refutes (The eye and the calendar measure air quality); School children was not among the surveyed vulnerable groups, replaced with the topic-grounded Pupils kept home on hazardous days. Urdu labels for every node follow owner register v2 (English technical terms), matching the placed Urdu study guide. No quiz answer or rubric content."
+   }
   }
  ]
 }
