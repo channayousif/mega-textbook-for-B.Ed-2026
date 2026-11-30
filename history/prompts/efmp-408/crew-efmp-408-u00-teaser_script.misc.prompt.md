@@ -16,9 +16,9 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-408/crew-efmp-408-u00-teaser_script.misc.prompt.md
  - specs/studio/teasers/efmp-408.json
  - specs/studio/teasers/media-teasers.json
- - history/prompts/efmp-408/crew-efmp-408-u00-teaser_script.misc.prompt.md
 tests:
  - npm run check:content
 ---
@@ -50,32 +50,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Drafted the EFMP-408 Urdu teaser script (teaser@3, QG0 pass) and added the efmp-408-ur ledger item, moved to scripted to wait for owner approval.
+Drafted the EFMP-408 Urdu teaser script (teaser@3, QG0 pass) and advanced the efmp-408-ur ledger item to scripted awaiting owner approval, with PHR, all committed on the job branch.
 
 ## Outcome
 
 - Impact: teaser_script for EFMP-408 Unit 0 by qwen (attempt 1).
-- Tests: QG0 (teaser.mjs check efmp-408) pass; npm run check:content all 14 gates passed in the job worktree.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
-- Next prompts: the owner approves with `crew approve-script efmp-408-ur`; the crew planner then derives teaser_clips from main after merge.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Drafted the EFMP-408 Urdu teaser script (teaser@3, QG0 pass) and added the efmp-408-ur ledger item, moved to scripted to wait for owner approval.
-- Decisions the team must respect: stop at scripted; no Flow credit before the owner's script approval (FR-012); no generator was called in this job; every future upload stays private until the owner's `crew publish` (FR-013).
-- Pending / next owner: owner approval of the Urdu narration via `crew approve-script efmp-408-ur`.
+- Shipped / changed: Drafted the EFMP-408 Urdu teaser script (teaser@3, QG0 pass) and advanced the efmp-408-ur ledger item to scripted awaiting owner approval, with PHR, all committed on the job branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The script carries all 6 Urdu objectives (the overview's "## Course learning outcomes" heading parses cleanly) plus course_summary; editing those later is metadata only and does not reopen approval.
-  - The presenter is a young woman in a navy blue shalwar kameez with a cream dupatta covering her hair (shots 1 and 5); keep the wardrobe consistent across takes, and at clip review reject any take with readable text, maps, flags or emblems.
-  - Script sha256 at approval time: 14454c82466fa1511e4eab1170e97db87ef3b9bda039aae5d95d8cd35b5f16e9; if the script file changes, rehash while still scripted and ask the owner again.
+  - Owner approval pending via `crew approve-script efmp-408-ur`; no Flow credit before it (FR-012).
+  - Presenter wardrobe is a navy blue shalwar kameez with a cream dupatta covering the hair (shots 1 and 5); at clip QA reject any take with readable text, maps, flags or emblems.
+  - Approved identity is sha256 14454c82466fa1511e4eab1170e97db87ef3b9bda039aae5d95d8cd35b5f16e9; if the script file changes, `teaser.mjs rehash` while still scripted and ask the owner again.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): QG0 PASS; check:content PASS (14/14 gates)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
