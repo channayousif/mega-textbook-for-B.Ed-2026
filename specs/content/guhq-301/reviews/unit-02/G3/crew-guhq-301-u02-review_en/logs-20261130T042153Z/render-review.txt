@@ -1,0 +1,180 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GUHQ-301 Unit 2
+### route: /semester-3/guhq-301/unit-02  pages: 6  placed figures: 12
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-11-30T04:24:22.536Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-02/fig-U2-9.webp natural=1376x768 shown=true loading=lazy alt="A trainee teacher in a Sindh middle school sorts blank word cards into three columns on th"
+   heading order: no skipped levels
+
+-- topic-01: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=3 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-02/fig-U2-10.webp natural=1376x768 shown=true loading=lazy alt="In a Nawabshah boys' primary school a Nazira group sits on a mat; one boy who has recited "
+   img /img/figures/guhq-301/unit-02/fig-U2-1.svg natural=165x150 shown=true loading=lazy alt="Table listing twenty high-frequency Qur'anic words with their meaning and a verse where ea"
+   img /img/figures/guhq-301/unit-02/fig-U2-1.dark.svg natural=0x0 shown=false loading=lazy alt="Table listing twenty high-frequency Qur'anic words with their meaning and a verse where ea"
+   img /img/figures/guhq-301/unit-02/fig-U2-2.svg natural=254x150 shown=true loading=lazy alt="Diagram showing the three parts of speech (ism, fi'l, harf) with two identifying signs and"
+   img /img/figures/guhq-301/unit-02/fig-U2-2.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram showing the three parts of speech (ism, fi'l, harf) with two identifying signs and"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://corpus.quran.com | https://quran.com | https://doi.org/10.63317/5ca39mfekwbt
+
+-- topic-02: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-02/fig-U2-11.webp natural=1376x768 shown=true loading=lazy alt="In a Mirpurkhas girls' middle school a Class 6 pupil points at a word box on the board wit"
+   img /img/figures/guhq-301/unit-02/fig-U2-3.svg natural=300x119 shown=true loading=lazy alt="Table showing the noun abd (servant) in singular, dual and plural, masculine and feminine,"
+   img /img/figures/guhq-301/unit-02/fig-U2-3.dark.svg natural=0x0 shown=false loading=lazy alt="Table showing the noun abd (servant) in singular, dual and plural, masculine and feminine,"
+   img /img/figures/guhq-301/unit-02/fig-U2-4.svg natural=300x115 shown=true loading=lazy alt="Table of detached and attached pronouns with a Qur'anic example for each"
+   img /img/figures/guhq-301/unit-02/fig-U2-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table of detached and attached pronouns with a Qur'anic example for each"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://corpus.quran.com | https://quran.com
+
+-- topic-03: headings=13 imgs=5 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=3 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-02/fig-U2-12.webp natural=1376x768 shown=true loading=lazy alt="After class in a high school near Larkana, a trainee teacher holds up two blank cards and "
+   img /img/figures/guhq-301/unit-02/fig-U2-5.svg natural=300x100 shown=true loading=lazy alt="Table showing the verb kataba (he wrote) conjugated in past, present and imperative for si"
+   img /img/figures/guhq-301/unit-02/fig-U2-5.dark.svg natural=0x0 shown=false loading=lazy alt="Table showing the verb kataba (he wrote) conjugated in past, present and imperative for si"
+   img /img/figures/guhq-301/unit-02/fig-U2-6.svg natural=0x0 shown=true loading=lazy alt="Flowchart for identifying a Qur'anic verb's tense: check for a prefix letter (present), th"
+   img /img/figures/guhq-301/unit-02/fig-U2-6.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart for identifying a Qur'anic verb's tense: check for a prefix letter (present), th"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/guhq-301/unit-02/fig-U2-6.svg
+   advisory bare-URL link text: https://corpus.quran.com | https://quran.com | https://doi.org/10.63317/5ca39mfekwbt
+
+-- topic-04: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=3 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-02/fig-U2-13.webp natural=1376x768 shown=true loading=lazy alt="In a Khairpur girls' high school a Class 8 pupil stands to ask why a small word changes th"
+   img /img/figures/guhq-301/unit-02/fig-U2-7.svg natural=221x150 shown=true loading=lazy alt="Table of common Qur'anic prepositions and particles with meaning and a verse example for e"
+   img /img/figures/guhq-301/unit-02/fig-U2-7.dark.svg natural=0x0 shown=false loading=lazy alt="Table of common Qur'anic prepositions and particles with meaning and a verse example for e"
+   img /img/figures/guhq-301/unit-02/fig-U2-8.svg natural=285x150 shown=true loading=lazy alt="Diagram showing how la, lam, lan and ma each change the verb yaktubu (he writes) to a diff"
+   img /img/figures/guhq-301/unit-02/fig-U2-8.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram showing how la, lam, lan and ma each change the verb yaktubu (he writes) to a diff"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://corpus.quran.com | https://quran.com | https://doi.org/10.63317/5ca39mfekwbt
+
+-- unit-assessment: headings=10 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=6 figures=3 spill=8
+   table[0] client=328 scroll=606 fits=false lastHeader="Occurrences" scroller=TABLE. (client=328 scroll=606 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=504 fits=false lastHeader="Occurrences" scroller=TABLE. (client=328 scroll=504 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=504 fits=false lastHeader="Occurrences" scroller=TABLE. (client=328 scroll=504 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=328 scroll=407 fits=false lastHeader="Example" scroller=TABLE. (client=328 scroll=407 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[4] client=328 scroll=328 fits=true lastHeader="Why" scroller=NONE
+   table[5] client=289 scroll=477 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=477 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=3 figures=3 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="Meaning" scroller=NONE
+   table[1] client=328 scroll=328 fits=true lastHeader="Meaning" scroller=NONE
+   table[2] client=289 scroll=481 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=481 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=5 figures=3 spill=8
+   table[0] client=328 scroll=500 fits=false lastHeader="How you know" scroller=TABLE. (client=328 scroll=500 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=419 fits=false lastHeader="Example" scroller=TABLE. (client=328 scroll=419 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=487 fits=false lastHeader="Meaning" scroller=TABLE. (client=328 scroll=487 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=328 scroll=410 fits=false lastHeader="Example" scroller=TABLE. (client=328 scroll=410 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[4] client=289 scroll=453 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=453 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-04: docHorizontalOverflow=0px tables=5 figures=3 spill=8
+   table[0] client=328 scroll=466 fits=false lastHeader="Example verse" scroller=TABLE. (client=328 scroll=466 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=435 fits=false lastHeader="Example" scroller=TABLE. (client=328 scroll=435 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=328 fits=true lastHeader="Meaning" scroller=NONE
+   table[3] client=328 scroll=582 fits=false lastHeader="Meaning" scroller=TABLE. (client=328 scroll=582 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[4] client=289 scroll=481 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=481 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-02/fig-U2-9.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-02/fig-U2-10.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-1.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-2.svg w=762 right=778 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-02/fig-U2-11.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-3.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-4.svg w=762 right=778 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-02/fig-U2-12.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-5.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-6.svg w=2 right=398 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-6.dark.svg w=0 right=0 fits
+
+-- topic-04 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-02/fig-U2-13.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-7.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-7.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-8.svg w=762 right=778 fits
+   printfig /img/figures/guhq-301/unit-02/fig-U2-8.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​","MCQ answer key​","RRQ model answers and mark schemes​","ERQ rubrics​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U2-1.light [table] viewBox=780x710 texts=91 wordmark@x=675.8 -> clean
+   fig-U2-1.dark [table] viewBox=780x710 texts=91 wordmark@x=675.8 -> clean
+   fig-U2-2.light [diagram] viewBox=780x460 texts=24 wordmark@x=675.7 -> clean
+   fig-U2-2.dark [diagram] viewBox=780x460 texts=24 wordmark@x=675.7 -> clean
+   fig-U2-3.light [table] viewBox=780x310 texts=26 wordmark@x=675.7 -> clean
+   fig-U2-3.dark [table] viewBox=780x310 texts=26 wordmark@x=675.7 -> clean
+   fig-U2-4.light [table] viewBox=780x300 texts=48 wordmark@x=675.7 -> clean
+   fig-U2-4.dark [table] viewBox=780x300 texts=48 wordmark@x=675.7 -> clean
+   fig-U2-5.light [table] viewBox=780x260 texts=31 wordmark@x=675.7 -> clean
+   fig-U2-5.dark [table] viewBox=780x260 texts=31 wordmark@x=675.7 -> clean
+   fig-U2-6.light [flowchart] viewBox=780x460 texts=26 wordmark@x=675.7 -> clean
+   fig-U2-6.dark [flowchart] viewBox=780x460 texts=26 wordmark@x=675.7 -> clean
+   fig-U2-7.light [table] viewBox=780x530 texts=69 wordmark@x=675.7 -> clean
+   fig-U2-7.dark [table] viewBox=780x530 texts=69 wordmark@x=675.7 -> clean
+   fig-U2-8.light [diagram] viewBox=780x410 texts=25 wordmark@x=675.7 -> clean
+   fig-U2-8.dark [diagram] viewBox=780x410 texts=25 wordmark@x=675.7 -> clean
+   fig-U2-10.light MISSING (HTTP 404)
+   DEFECT variant light not served
+   fig-U2-10.dark MISSING (HTTP 404)
+   DEFECT variant .dark not served
+   fig-U2-11.light MISSING (HTTP 404)
+   DEFECT variant light not served
+   fig-U2-11.dark MISSING (HTTP 404)
+   DEFECT variant .dark not served
+   fig-U2-12.light MISSING (HTTP 404)
+   DEFECT variant light not served
+   fig-U2-12.dark MISSING (HTTP 404)
+   DEFECT variant .dark not served
+   fig-U2-13.light MISSING (HTTP 404)
+   DEFECT variant light not served
+   fig-U2-13.dark MISSING (HTTP 404)
+   DEFECT variant .dark not served
+
+### finished: 2026-11-30T04:25:24.814Z
+### defects: 9
+###   topic-03: visible image did not load: /img/figures/guhq-301/unit-02/fig-U2-6.svg
+###   fig-U2-10: variant light not served
+###   fig-U2-10: variant .dark not served
+###   fig-U2-11: variant light not served
+###   fig-U2-11: variant .dark not served
+###   fig-U2-12: variant light not served
+###   fig-U2-12: variant .dark not served
+###   fig-U2-13: variant light not served
+###   fig-U2-13: variant .dark not served
+
+Artifacts: /home/a2ahs/crew-wt/guhq-301-u02-review_en/specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en/renders

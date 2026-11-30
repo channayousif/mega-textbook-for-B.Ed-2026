@@ -1,0 +1,3 @@
+command: npm run no-answer-keys (node scripts/check-no-answer-keys.mjs)
+exit_code: 0
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
