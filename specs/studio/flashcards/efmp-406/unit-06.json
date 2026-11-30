@@ -1,0 +1,178 @@
+{
+ "course": "EFMP-406",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Literacy challenge",
+     "definition": "A condition that makes it difficult to gain, use or continue reading and writing for meaningful purposes. A teacher begins with a specific learning situation, then asks which conditions are affecting it."
+    },
+    {
+     "term": "Developing contexts",
+     "definition": "The phrase draws attention to limits in resources and public services. It does not mean that children or families have less ability, and it does not mean that every school in a country faces the same conditions."
+    },
+    {
+     "term": "Literacy rate",
+     "definition": "The percentage of a defined population counted as literate under a stated definition. The age group, place, date and method matter, and a single percentage cannot replace a lesson-level assessment of reading practices."
+    },
+    {
+     "term": "Access",
+     "definition": "Being able to reach and use a learning opportunity. A school may be near enough for one child and difficult to reach for another because the route, transport or mobility needs differ."
+    },
+    {
+     "term": "Equity",
+     "definition": "Fairness in the support and opportunities learners receive. Giving everyone the same printed page is an equal distribution of paper, yet it can still be unfair if some children cannot see its print or understand its instructions."
+    },
+    {
+     "term": "Inclusion",
+     "definition": "Working to remove barriers to being present, taking part and achieving. It does not mean placing every child in the same room and doing nothing different, because a learner can be seated in a group but excluded from the thinking."
+    },
+    {
+     "term": "Out-of-school children",
+     "definition": "School-age children who are not enrolled in school. An official count must state the ages and education levels it covers, and this differs from a learner who is enrolled but absent, or present without learning."
+    },
+    {
+     "term": "Gender barriers",
+     "definition": "Unequal opportunities connected with expectations about girls and boys. They are not evidence that one sex learns reading less well, and two cases that both need attention can have different immediate barriers."
+    },
+    {
+     "term": "Language of instruction",
+     "definition": "This can hide what a learner knows. A child may understand a story when discussing it in Sindhi or another familiar language but struggle with unfamiliar written Urdu or English, so the teacher must identify the task being assessed."
+    },
+    {
+     "term": "Evidence plan",
+     "definition": "A short plan that keeps three things separate, such as 24 learners attending, 18 speaking during group work and 12 independently finding a reason. The numbers start questions rather than label children, and reporting improvement needs a comparable task."
+    }
+   ],
+   "ur": [
+    {
+     "term": "خواندگی کا مسئلہ",
+     "definition": "ایسی حالت جو معنی خیز مقاصد کے لیے پڑھنا اور لکھنا حاصل کرنے، استعمال کرنے یا جاری رکھنے کو مشکل بنا دے۔ استاد ایک مخصوص سیکھنے کی صورت حال سے آغاز کرتا ہے، پھر پوچھتا ہے کہ کون سی حالات اسے متاثر کر رہی ہیں۔"
+    },
+    {
+     "term": "ترقی پذیر ماحول",
+     "definition": "وسائل اور عوامی خدمات کی حدود پر توجہ مبذول کرانے والا لفظ۔ اس کا مطلب یہ نہیں کہ بچوں یا خاندانوں کی صلاحیت کم ہے، اور نہ یہ کہ کسی ملک کے ہر اسکول کے سامنے ایک جیسی حالات ہوں۔"
+    },
+    {
+     "term": "شرح خواندگی",
+     "definition": "ایک معین آبادی کا وہ فیصد جو ایک بیان شدہ تعریف کے تحت خواندہ گنی جاتی ہے۔ عمر کا گروہ، جگہ، تاریخ اور طریقہ اہم ہیں، اور ایک فیصد ان ساتوں کا سبق کی سطح پر تشخیص کا متبادل نہیں ہو سکتا۔"
+    },
+    {
+     "term": "رسائی",
+     "definition": "سیکھنے کے موقع تک پہنچنے اور اسے استعمال کرنے کی صلاحیت۔ ایک اسکول ایک بچے کے لیے جسمانی طور پر کافی قریب ہو سکتا ہے اور دوسرے کے لیے مشکل الوصول، کیونکہ راستہ، نقل و حمل یا تحریک کی ضروریات مختلف ہوتی ہیں۔"
+    },
+    {
+     "term": "انصاف",
+     "definition": "متعلمین کو ملنے والی مدد اور مواقع میں انصاف۔ سب کو ایک جیسا چھپا ہوا صفحہ دینا کاغذ کی مساوی تقسیم ہے، مگر اگر کچھ بچے اس کی چھاپائی نہیں دیکھ سکتے یا ہدایات نہیں سمجھتے تو یہ اب بھی ناجائز ہو سکتی ہے۔"
+    },
+    {
+     "term": "شمولیت",
+     "definition": "حاضری، شرکت اور کامیابی کی رکاوٹوں کو دور کرنے کے لیے کام کرنا۔ اس کا مطلب یہ نہیں کہ ہر بچے کو ایک ہی کمرے میں رکھ کر کچھ اور نہ کیا جائے، کیونکہ متعلم گروہ میں بیٹھا ہو سکتا ہے مگر سوچ سے خارج رہ سکتا ہے۔"
+    },
+    {
+     "term": "اسکول سے باہر بچے",
+     "definition": "وہ اسکولی عمر کے بچے جو اسکول میں داخل نہیں ہیں۔ کوئی سرکاری گنتی اس عمر اور تعلیمی سطحوں کا بیان کرنی چاہیے جو وہ شامل کرتی ہے، اور یہ اس متعلم سے مختلف ہے جو داخل ہو مگر ایک دن غیر حاضر رہے یا حاضر ہو مگر کچھ نہ سیکھے۔"
+    },
+    {
+     "term": "جنسی رکاوٹیں",
+     "definition": "لڑکیوں اور لڑکوں کے بارے میں توقعات سے جڑی غیر مساوی مواقع۔ یہ اس بات کا ثبوت نہیں کہ ایک جنس پڑھنا کم اچھی سیکھتی ہے، اور دونوں مثالوں کو توجہ درکار ہو سکتی ہے مگر ان کی فوری رکاوٹیں مختلف ہوتی ہیں۔"
+    },
+    {
+     "term": "تعلیمی زبان",
+     "definition": "متعلم کا علم چھپا سکتی ہے۔ کوئی بچہ سندھی یا کسی اور واقف زبان میں کہانی پر بات کرنے پر اسے سمجھ سکتا ہے، مگر غیر واقف تحریری اردو یا انگریزی میں دشواری پیش آ سکتی ہے، اس لیے استاد کو یہ پہچاننا ہوگا کہ کس کام کی تشخیص ہو رہی ہے۔"
+    },
+    {
+     "term": "شواہد منصوبہ",
+     "definition": "ایک مختصر منصوبہ جو تین چیزیں الگ رکھے، جیسے 24 متعلم جماعت میں حاضر، 18 گروہی کام کے دوران بولے اور 12 نے متن میں آزادانہ وجہ تلاش کی۔ یہ تعدادیں سوالات کا نقطۂ آغاز ہیں، بچوں پر لگانے والے لیبل نہیں، اور بہتری کی رپورٹ کے لیے مماثل کام درکار ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Contemporary literacy",
+     "definition": "Literacy that adds questions about whose voice is heard, which information deserves trust, and how words, images and digital tools shape messages. It does not remove the need to teach reading and writing; it gives that work purpose."
+    },
+    {
+     "term": "Trend",
+     "definition": "An observed direction of change. It differs from a prediction, which is a claim about what may happen, and from a commitment, which is a stated intention or target, and confusing these leads to weak planning."
+    },
+    {
+     "term": "Prediction",
+     "definition": "A claim about what may happen. A tool can become widely discussed without showing that it improves learning, so a teacher should ask which kind of statement is being made and what evidence would support it."
+    },
+    {
+     "term": "Commitment",
+     "definition": "A stated intention or target. A government can commit to a literacy target without having achieved it, and a deadline is not evidence of achievement, just as a future target is not a guarantee."
+    },
+    {
+     "term": "Education for All",
+     "definition": "The effort whose renewal at Dakar in 2000 set a 2015 target horizon. In this timeline 2000 marks the renewal rather than the beginning, and these dates organise a sequence of commitments instead of showing a steady rise in skills."
+    },
+    {
+     "term": "Sustainable Development Goals",
+     "definition": "The goals that followed in 2015 with a 2030 horizon. SDG 4 includes literacy and numeracy, equitable education and lifelong learning; target 4.6 concerns youth and adult literacy and numeracy, and target 4.5 concerns disparities and access."
+    },
+    {
+     "term": "Multimodal text",
+     "definition": "A text that combines modes such as words, images and sound. A short video can carry a persuasive claim through an image even when its spoken words sound neutral, and a printed poster can do something similar through size, layout and selected details."
+    },
+    {
+     "term": "Artificial intelligence",
+     "definition": "Computer systems that produce outputs such as text or images from patterns learned from data. A generated story can look polished while containing an error, an unsuitable assumption or an unsupported claim."
+    },
+    {
+     "term": "Decision record",
+     "definition": "A short note stating the goal, proposed benefit, access conditions, evidence and next step. It makes the reasoning visible to another teacher and prevents a successful-looking display from becoming the only memory of a trial."
+    },
+    {
+     "term": "Responsible reporting",
+     "definition": "Reporting that is itself a form of literacy: it connects a statement to evidence and acknowledges what the evidence cannot show. A claim stays proportionate, such as more learners in one class practising a specified skill under described conditions."
+    }
+   ],
+   "ur": [
+    {
+     "term": "عصری خواندگی",
+     "definition": "وہ خواندگی جو یہ سوالات شامل کرتی ہے کہ کس کی آواز سنی جاتی ہے، کون سی معلومات قابلِ اعتماد ہے، اور الفاظ، تصاویر اور ڈیجیٹل آلات پیغامات کو کیسے شکل دیتے ہیں۔ یہ پڑھنا اور لکھنا سکھانے کی ضرورت کو نہیں ہٹاتی، بلکہ اس کام کو مقصد دیتی ہے۔"
+    },
+    {
+     "term": "رجحان",
+     "definition": "تبدیلی کی مشاہدہ کردہ سمت۔ یہ پیش گوئی سے مختلف ہے، جو اس بارے میں دعویٰ ہے کہ کیا ہو سکتا ہے، اور وعدے سے بھی مختلف ہے، جو بیان کردہ ارادہ یا ہدف ہے؛ انہیں الجھانا کمزور منصوبہ بندی کی طرف لے جاتا ہے۔"
+    },
+    {
+     "term": "پیش گوئی",
+     "definition": "اس بارے میں دعویٰ کہ کیا ہو سکتا ہے۔ کوئی آلہ بہت بحث ہونے کے بعد بھی یہ نہیں دکھاتا کہ وہ سیکھنے کو بہتر کرتا ہے، اس لیے استاد کو پوچھنا چاہیے کہ کس قسم کا بیان کیا جا رہا ہے اور کون سے شواہد اس کی حمایت کریں گے۔"
+    },
+    {
+     "term": "وعدہ",
+     "definition": "بیان کردہ ارادہ یا ہدف۔ کوئی حکومت کسی خواندگی کے ہدف کا وعدہ کر سکتی ہے بغیر اسے حاصل کیے، اور ڈیڈ لائن کامیابی کا ثبوت نہیں، جیسے مستقبل کا ہدف بھی ضمانت نہیں۔"
+    },
+    {
+     "term": "تعلیم برائے سب",
+     "definition": "وہ کوشش جس کی 2000 میں ڈاکر میں تجدید ہوئی اور 2015 کا ہدف افق مقرر ہوا۔ اس ٹائم لائن میں 2000 تجدید کی علامت ہے، آغاز کی نہیں، اور یہ تاریخیں وعدوں کا سلسلہ منظم کرتی ہیں، مہارتوں میں مسلسل اضافہ نہیں دکھاتیں۔"
+    },
+    {
+     "term": "پائیدار ترقیاتی اہداف",
+     "definition": "وہ اہداف جو 2015 میں 2030 کے افق کے ساتھ تعلیم برائے سب کے بعد آئے۔ SDG 4 میں خواندگی اور حسابی صلاحیت، منصفانہ تعلیم اور تاحیات سیکھنا شامل ہے؛ ہدف 4.6 نوجوانوں اور بڑوں کی خواندگی سے اور ہدف 4.5 تفاوت اور رسائی سے متعلق ہے۔"
+    },
+    {
+     "term": "کثیر نمطی متن",
+     "definition": "وہ متن جو الفاظ، تصاویر اور آواز جیسی نمطوں کو جوڑتا ہے۔ ایک مختصر ویڈیو حتیٰ کہ اس کے بولے گئے الفاظ غیر جانبدار لگیں تب بھی تصویر کے ذریعے قائل کرنے والا دعویٰ لے جا سکتی ہے، اور چھپا ہوا پوسٹر سائز، ترتیب اور منتخب تفصیلات سے ایسا ہی کر سکتا ہے۔"
+    },
+    {
+     "term": "مصنوعی ذہانت",
+     "definition": "یہاں کمپیوٹری نظام جو ڈیٹا سے سیکھے گئے نمونوں سے متن یا تصاویر جیسے نتائج پیدا کرتے ہیں۔ تیار کردہ کہانی پولش شدہ دکھ سکتی ہے مگر اس میں غلطی، نامناسب مفروضہ یا غیر مدعوم دعویٰ ہو سکتا ہے۔"
+    },
+    {
+     "term": "فیصلہ ریکارڈ",
+     "definition": "مقصد، تجویز کردہ فائدہ، رسائی کی شرائط، شواہد اور اگلے قدم کو بتانے والا مختصر نوٹ۔ یہ ریکارڈ استدلال کو دوسرے استاد کے لیے نظر آئے بناتا ہے اور کامیاب نظر آنے والے ڈسپلے کو آزمائش کی واحد یادداشت بننے سے بچاتا ہے۔"
+    },
+    {
+     "term": "ذمہ دارانہ رپورٹنگ",
+     "definition": "رپورٹنگ جو خود خواندگی کی ایک شکل ہے: یہ بیان کو شواہد سے جوڑتی ہے اور تسلیم کرتی ہے کہ شواہد کیا نہیں دکھا سکتے۔ دعویٰ شواہد کے مطابق رہتا ہے، جیسے اس کلاس میں مزید متعلمین نے بیان کردہ حالات میں ایک مخصوص مشق ظاہر کی۔"
+    }
+   ]
+  }
+ }
+}
