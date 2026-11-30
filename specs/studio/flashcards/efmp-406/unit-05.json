@@ -1,0 +1,170 @@
+{
+ "course": "EFMP-406",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Teacher-centred lesson",
+     "definition": "A literacy lesson in which the person who does most of the talking, choosing and thinking is the teacher. In the opening scene the teacher reads the chapter aloud, pupils repeat difficult words after him and copy the answers from the textbook into their notebooks."
+    },
+    {
+     "term": "Learner-centred lesson",
+     "definition": "A lesson in which the learners do much more of the talking, choosing and thinking while the teacher plans, guides and checks. It does not mean that learners decide everything: the lesson is designed around what learners need to do in order to learn."
+    },
+    {
+     "term": "Learner-centred literacy instruction",
+     "definition": "Teaching reading, writing, speaking and listening that starts from what learners already know, gives them an active part in the work, and uses texts and purposes that matter to them. Its four features are starting from the learner, being active, having some choice, and thinking about texts."
+    },
+    {
+     "term": "Inquiry-based learning",
+     "definition": "Learning that starts from a real question and moves through finding, reading and judging information to reach an answer; the learners do the investigating. Harada and Yoshina add that pupils help decide the direction of the work, learning is social, and assessment is continuous."
+    },
+    {
+     "term": "Project-based learning",
+     "definition": "Learning organised around making a product over several days or weeks, such as a poster, a booklet, a radio script or a class newspaper, for a real audience. Most good projects contain an inquiry, and most inquiries end with something to share."
+    },
+    {
+     "term": "Information literacy",
+     "definition": "Knowing when you need information, and being able to find it, judge it and use it well. Gasque (2016) reports that teaching these skills through projects, with time to reflect on how information was found and used, makes learning more meaningful than teaching them separately."
+    },
+    {
+     "term": "Dewey's four conditions",
+     "definition": "The conditions Gasque (2016) reports Dewey set for a project to be truly educational: it grows from the pupils' interest, is worth doing for its own sake in life, raises problems that make pupils curious and send them to search, and lasts long enough to be done properly."
+    },
+    {
+     "term": "Stages of a literacy inquiry project",
+     "definition": "The seven plain stages into which the parts of a research project are put for a primary or middle-school literacy class: ask, find, read, judge, make, share and reflect. Every stage asks pupils to read or write something real, which is what makes it a literacy project and not only an outing."
+    },
+    {
+     "term": "Critical literacy",
+     "definition": "Asking pupils what a text means, who wrote it, why, and whether they agree, so that they think about texts and do not only read them. It is the literacy practised at the judge stage, where pupils compare sources and ask who wrote a text and whether it can be trusted."
+    }
+   ],
+   "ur": [
+    {
+     "term": "استاد مرکز سبق",
+     "definition": "وہ خواندگی کا سبق جس میں زیادہ تر بات، انتخاب اور سوچ کا کام استاد کرتا ہے۔ آغاز کی مثال میں استاد باب بلند آواز سے پڑھتا ہے، بچے مشکل الفاظ اس کے بعد دہراتے ہیں اور جواب درسی کتاب سے کاپیوں میں نقل کرتے ہیں۔"
+    },
+    {
+     "term": "متعلم مرکز سبق",
+     "definition": "وہ سبق جس میں بچے بات، انتخاب اور سوچ کا کہیں زیادہ حصہ کرتے ہیں، جبکہ استاد منصوبہ بناتا، رہنمائی کرتا اور جانچتا ہے۔ اس کا مطلب یہ نہیں کہ بچے ہر فیصلہ کریں؛ سبق اسی بنیاد پر بنتا ہے کہ سیکھنے کے لیے بچوں کو کیا کرنا چاہیے۔"
+    },
+    {
+     "term": "متعلم مرکز خواندگی کی تدریس",
+     "definition": "پڑھنے، لکھنے، بولنے اور سننے کی ایسی تدریس جو بچوں کے موجودہ علم سے شروع ہو، انہیں کام میں فعال حصہ دے، اور ایسے متن اور مقاصد استعمال کرے جو ان کے لیے اہم ہوں۔ اس کی چار خصوصیات آغاز متعلم سے، بچوں کا فعال ہونا، کچھ انتخاب، اور متن پر سوچنا ہیں۔"
+    },
+    {
+     "term": "تحقیق پر مبنی تعلم",
+     "definition": "وہ تعلم جو حقیقی سوال سے شروع ہو کر معلومات ڈھونڈنے، پڑھنے اور پرکھنے کے ذریعے جواب تک پہنچتا ہے؛ کھوج متعلم خود کرتے ہیں۔ Harada اور Yoshina کے مطابق اس میں بچے کام کی سمت طے کرنے میں شریک ہوتے ہیں، سیکھنا سماجی ہوتا ہے، اور تشخیص مسلسل ہوتی ہے۔"
+    },
+    {
+     "term": "منصوبہ پر مبنی تعلم",
+     "definition": "وہ تعلم جس میں کئی دنوں یا ہفتوں کا سیکھنا حقیقی سامعین یا قارئین کے لیے کوئی تخلیق بنانے کے گرد منظم ہوتا ہے، مثلاً پوسٹر، کتابچہ، ریڈیو کا مسودہ یا جماعتی اخبار۔ بیشتر اچھے منصوبوں میں تحقیق ہوتی ہے اور بیشتر تحقیقات کے آخر میں پیش کرنے کے لیے کچھ بنتا ہے۔"
+    },
+    {
+     "term": "معلوماتی خواندگی",
+     "definition": "یہ کہ معلومات کی ضرورت پہچانی جائے اور انہیں ڈھونڈنے، پرکھنے اور اچھی طرح استعمال کرنے پر قدرت ہو۔ Gasque (2016) کے مطابق منصوبوں کے ذریعے یہ مہارتیں سکھانا اور معلومات کی تلاش و استعمال پر غور کا وقت دینا، انہیں الگ مہارتوں کی طرح پڑھانے سے زیادہ بامعنی تعلم دیتا ہے۔"
+    },
+    {
+     "term": "ڈیوی کی چار شرائط",
+     "definition": "وہ شرائط جو Gasque (2016) کے مطابق ڈیوی نے کسی منصوبے کو واقعی تعلیمی ہونے کے لیے بتائیں: وہ بچوں کی دلچسپی سے جنم لے، زندگی میں بذات خود کرنے کے لائق ہو، ایسے مسائل اٹھائے جو تجسس پیدا کریں اور بچوں کو تلاش پر لگائیں، اور اسے مکمل کرنے کے لیے کافی وقت ملے۔"
+    },
+    {
+     "term": "خواندگی کے تحقیقی منصوبے کے مراحل",
+     "definition": "وہ سات سادہ مراحل جن میں پرائمری یا مڈل کی خواندگی جماعت کے لیے تحقیقی منصوبے کے عام حصے رکھے جاتے ہیں: سوال، تلاش، مطالعہ، پرکھ، تخلیق، پیش کش اور غور۔ ہر مرحلے میں بچے کوئی حقیقی چیز پڑھتے یا لکھتے ہیں، یہی اسے محض سیر کے بجائے خواندگی کا منصوبہ بناتا ہے۔"
+    },
+    {
+     "term": "تنقیدی خواندگی",
+     "definition": "یہ کہ بچوں سے پوچھا جائے کہ متن کا مطلب کیا ہے، کس نے اور کیوں لکھا، اور کیا وہ اس سے متفق ہیں؛ یعنی وہ متن صرف پڑھیں نہیں بلکہ اس پر سوچیں بھی۔ پرکھ کے مرحلے میں یہ ذرائع کے موازنے کی صورت میں آتی ہے۔ یہ اکائی 2 کی تنقیدی خواندگی سے جڑتی ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "ICT",
+     "definition": "Information and communication technology: devices and services that store, show and share information, such as phones, computers, projectors, radio, television and the internet. In literacy teaching it can bring new texts into the room and give pupils new ways to read, write and listen."
+    },
+    {
+     "term": "ICT integration",
+     "definition": "Choosing a device because it helps pupils do a specific literacy task better than they could without it, with the task planned into the lesson. The test is what pupils can now do with text that they could not do before; a device that is merely present is only being used."
+    },
+    {
+     "term": "ICT literacy",
+     "definition": "A teacher's own ability to use ICT confidently and well. Hafifah and Sulistyo (2020) surveyed 280 Indonesian higher-education lecturers and found that teachers with more ICT training had higher ICT literacy, and that technology now takes on some of the teacher's roles."
+    },
+    {
+     "term": "Assessment",
+     "definition": "Collecting evidence of what a learner knows and can do. A teacher assesses when she listens to a pupil read. It has two main purposes: formative, which guides the next step during learning, and summative, which records what has been achieved at the end of a period."
+    },
+    {
+     "term": "Evaluation",
+     "definition": "Making a judgement from assessment evidence, for example about a pupil's progress, a lesson or a whole programme. A teacher evaluates when she decides that the pupil needs more help with long words, or that her new reading programme is working."
+    },
+    {
+     "term": "Formative assessment",
+     "definition": "Assessment that happens during learning, to guide the next step. Mr Sajjad's September recording told him which pupils needed help. In inquiry-based learning it is continuous: a project notebook, short observation notes and a rubric shared with pupils at the start."
+    },
+    {
+     "term": "Summative assessment",
+     "definition": "Assessment that happens at the end of a period of learning, to record what has been achieved, such as an end-of-term examination."
+    },
+    {
+     "term": "Classroom assessment",
+     "definition": "The end of the line the EGRA toolkit draws where most of a literacy teacher's assessment belongs: short, less formal and low-stakes checks that teachers use to find out what individual pupils know and to improve teaching. Examinations sit at the other end."
+    },
+    {
+     "term": "Reading record",
+     "definition": "Listening to one pupil read aloud and noting errors and self-corrections. It shows decoding, fluency and the kinds of mistakes a pupil makes and needs no equipment, but it can miss comprehension unless questions are added about the passage."
+    },
+    {
+     "term": "Rubric",
+     "definition": "A table of criteria and levels that shows what counts as good work for a task and is shared with pupils. It is only as good as its criteria, so in a project it is given to pupils at the start, with a project notebook and short observation notes."
+    }
+   ],
+   "ur": [
+    {
+     "term": "آئی سی ٹی",
+     "definition": "معلومات و مواصلات کی ٹیکنالوجی: معلومات محفوظ، ظاہر اور مشترک کرنے والے آلات اور خدمات، مثلاً فون، کمپیوٹر، پروجیکٹر، ریڈیو، ٹیلی وژن اور انٹرنیٹ۔ خواندگی کی تدریس میں یہ کمرے میں نئے متن لا سکتی ہے اور بچوں کو پڑھنے، لکھنے اور سننے کے نئے طریقے دے سکتی ہے۔"
+    },
+    {
+     "term": "آئی سی ٹی کا انضمام",
+     "definition": "آلہ اس لیے چنا جائے کہ وہ بچوں کو خواندگی کا وہ خاص کام اس سے بہتر کرنے میں مدد دے جو اس کے بغیر ممکن ہو، اور یہ کام سبق کے منصوبے میں شامل ہو۔ کسوٹی یہ ہے کہ اب بچے متن کے ساتھ کیا کر سکتے ہیں جو پہلے نہیں کر سکتے تھے؛ صرف موجود ہونا استعمال ہے، انضمام نہیں۔"
+    },
+    {
+     "term": "آئی سی ٹی خواندگی",
+     "definition": "استاد کی اپنی وہ صلاحیت کہ وہ آئی سی ٹی کو اعتماد اور مہارت سے استعمال کرے۔ Hafifah اور Sulistyo (2020) نے انڈونیشیا کی اعلیٰ تعلیم کے 280 لیکچررز سے سروے کیا اور پایا کہ زیادہ تربت والے اساتذہ کی آئی سی ٹی خواندگی زیادہ تھی۔"
+    },
+    {
+     "term": "تشخیص",
+     "definition": "یہ شواہد جمع کرنا کہ متعلم کیا جانتا اور کر سکتا ہے۔ استاد بچے کو پڑھتے سنتے ہوئے تشخیص کرتی ہے۔ تشخیص کے دو بڑے مقاصد ہیں: تشکیلی، جو سیکھنے کے دوران اگلے قدم کی رہنمائی کرے، اور مجموعی، جو حاصل شدہ کامیابی درج کرے۔"
+    },
+    {
+     "term": "قدر پیمائی",
+     "definition": "شواہد سے فیصلہ کرنا، مثلاً بچے کی ترقی، سبق یا پورے پروگرام کے بارے میں۔ استاد تب قدر پیمائی کرتی ہے جب وہ فیصلہ کرتی ہے کہ بچے کو لمبے الفاظ میں مزید مدد چاہیے، یا کہ اس کا نیا مطالعہ پروگرام کامیاب ہے۔"
+    },
+    {
+     "term": "تشکیلی تشخیص",
+     "definition": "وہ تشخیص جو سیکھنے کے دوران اگلے قدم کی رہنمائی کرتی ہے۔ جناب سجاد کی ستمبر کی ریکارڈنگ نے بتایا کہ کن بچوں کو مدد چاہیے۔ تحقیقی تعلم میں یہ مسلسل ہوتی ہے: منصوبے کی کاپی، مختصر مشاہداتی نوٹس اور آغاز میں بچوں کو دیا ہوا معیارِ جانچ۔"
+    },
+    {
+     "term": "مجموعی جائزہ",
+     "definition": "وہ جو سیکھنے کی مدت کے آخر میں حاصل شدہ کامیابی درج کرتا ہے، مثلاً سہ ماہی امتحان۔"
+    },
+    {
+     "term": "جماعتی تشخیص",
+     "definition": "EGRA کے ٹول کٹ کے مطابق تشخیص کا وہ سرا جس پر خواندگی کے استاد کی زیادہ تر تشخیص ہوتی ہے: مختصر، کم رسمی اور کم نتائجی دباؤ والی جانچ، جس سے استاد ہر بچے کا علم معلوم کر کے تدریس بہتر کرتا ہے۔ امتحانات اسی سلسلے کے دوسرے سرے پر ہیں۔"
+    },
+    {
+     "term": "ریڈنگ ریکارڈ",
+     "definition": "بچے کو بلند آواز سے پڑھتے سن کر غلطیاں اور خود اصلاحیں نوٹ کرنا۔ یہ لفظ خوانی، روانی اور غلطیوں کی اقسام اچھی طرح دکھاتا ہے اور اسے کسی آلے کی ضرورت نہیں، مگر سوال نہ پوچھے جائیں تو تفہیم چھوٹ سکتی ہے۔"
+    },
+    {
+     "term": "معیارِ جانچ",
+     "definition": "کسوٹیوں اور درجوں کا جدول جو بتاتا ہے کہ کسی کام میں «اچھا» کیا ہے اور بچوں کو بھی دیا جاتا ہے۔ یہ اپنی کسوٹیوں سے بہتر نہیں ہو سکتا، اس لیے منصوبے کی کاپی اور مختصر مشاہداتی نوٹس کے ساتھ آغاز میں بچوں کو دیا جاتا ہے۔"
+    }
+   ]
+  }
+ }
+}
