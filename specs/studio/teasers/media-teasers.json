@@ -4024,7 +4024,7 @@
    "id": "guhq-301",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "qa3-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4041,6 +4041,18 @@
      "by": "claude",
      "date": "2026-11-30",
      "notes": "7 takes, 2 retakes (shots 2 and 4): take 1s failed on drawn viewfinder overlay (shot 2) and a bindi-like forehead mark with uncovered hair (shot 4); retakes clean. Chosen takes 1t1 2t2 3t1 4t2 5t1 all speak their lines (QG2 1.0; shot 5 0.929 only whisper Urdu-script textbook). Shots 2-5 pass-with-notes: some women hair uncovered though dress modest and dupattas present; no readable text, maps, flags, overlays or calligraphy in chosen takes"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "qwen QG1",
+     "date": "2026-11-30",
+     "notes": "media-qa short/encoded pass: 29.5 s at teaser@3 1.4x, 1080x1920, -15.9 LUFS, peak -3.1 dBTP, no silence or black runs; ten frames checked: captions fully visible and RTL (grammar/textbook isolates correct), follow reminder pill, end card shows the exact address /ur/semester-3/guhq-301/course-overview/; thumbnail hook reads at feed size. Carried clip notes for the owner: uncovered hair on some women in shots 2-5; the thumbnail frame (shot 2 tutor) also shows uncovered hair."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "qwen QG3",
+     "date": "2026-11-30",
+     "notes": "list_videos: UZvUtY20H9Q private on the channel, title and description intact, custom thumbnail served; update_video reported playlist PLCJn7gAoYIJs and thumbnail success. The tool reports no processing status and a private Short cannot be opened without the owner sign-in, so playback is left to the owner spot-check."
     }
    },
    "clips": [
@@ -4263,9 +4275,29 @@
     {
      "state": "clips-qa",
      "at": "2026-11-30T00:04:14.016Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-30T01:39:17.880Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-30T01:39:17.980Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-30T01:40:08.965Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-30T01:40:27.060Z"
     }
    ],
-   "script_sha256": "5705c610dc42646d66219867754f5c06ec4e12bbeb8781221cccab5ff9a5fb59"
+   "script_sha256": "5705c610dc42646d66219867754f5c06ec4e12bbeb8781221cccab5ff9a5fb59",
+   "encoded_file": "~/studio-media/teasers/guhq-301/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/guhq-301/ur/teaser.thumb.jpg",
+   "youtube_id": "UZvUtY20H9Q",
+   "uploaded_at": "2026-11-30T01:40:08Z"
   }
  ]
 }
