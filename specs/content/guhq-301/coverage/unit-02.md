@@ -43,4 +43,4 @@ All twelve guide leaves (Unit 02, Weeks 3-6; guide items 2.1-2.6, Week 5 and Wee
 - **U2-11**: la, lam, lan and ma negate different tenses; inna and qad add emphasis. Target: Remember, Analyze. Evidence: Topic 2.4 retrieval 2-4; MCQs 8, 10; RRQs 6, 9; ERQ 5.
 - **U2-12**: Grammar-based translation labels every word's part of speech, gender, number, tense and meaning. Target: Apply, Analyze. Evidence: Topic 2.4 summative; ERQs 2, 5.
 
-The first five MCQs and RRQs sample Topics 2.1-2.2, the remaining five sample Topics 2.3-2.4. ERQ 1 samples Topic 2.1, ERQs 2-3 sample Topics 2.1-2.2, ERQ 4 samples Topic 2.3, and ERQ 5 samples Topic 2.4.
+The first five MCQs sample Topics 2.1-2.2 and the remaining five sample Topics 2.3-2.4. The RRQs interleave: RRQs 1-4 and RRQ 10 sample Topics 2.1-2.2, and RRQs 5-9 sample Topics 2.3-2.4. ERQ 1 samples Topic 2.1, ERQs 2-3 sample Topics 2.1-2.2, ERQ 4 samples Topic 2.3, and ERQ 5 samples Topic 2.4.
