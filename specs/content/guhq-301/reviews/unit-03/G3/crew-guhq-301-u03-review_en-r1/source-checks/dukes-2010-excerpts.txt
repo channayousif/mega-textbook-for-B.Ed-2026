@@ -1,0 +1,116 @@
+# Dukes, Atwell & Sharaf (2010) LREC excerpts
+# Source: http://www.lrec-conf.org/proceedings/lrec2010/pdf/278_Paper.pdf (pdftotext -layout, two-column interleave)
+# DOI 10.63317/5ca39mfekwbt; retrieved 2026-11-30T05:04:23Z
+
+## abstract / introduction (head)
+ Syntactic Annotation Guidelines for the Quranic Arabic Dependency Treebank
+
+                             Kais Dukes, Eric Atwell and Abdul-Baquee M. Sharaf
+
+                            School of Computing, University of Leeds, LS2 9JT, United Kingdom
+                          E-mail: sckd@leeds.ac.uk, csc6ea@leeds.ac.uk, a.m.sharaf08@leeds.ac.uk
+
+
+                                                               Abstract
+The Quranic Arabic Dependency Treebank (QADT) is part of the Quranic Arabic Corpus (http://corpus.quran.com), an online
+linguistic resource organized by the University of Leeds, and developed through online collaborative annotation. The website has
+become a popular study resource for Arabic and the Quran, and is now used by over 1,500 researchers and students daily. This paper
+presents the treebank, explains the choice of syntactic representation (    ), and highlights key parts of the annotation guidelines. The
+text being analyzed is the Quran, the central religious book of Islam, written in classical Quranic Arabic (c. 600 CE). To date, all
+77,430 words of the Quran have a manually verified morphological analysis, and syntactic analysis is in progress. 11,000 words of
+Quranic Arabic have been syntactically annotated as part of a gold standard treebank (                       ). Annotation guidelines are
+especially important to promote consistency for a corpus which is being developed through online collaboration, since often many
+people will participate from different backgrounds and with different levels of linguistic expertise. The treebank is available online for
+collaborative correction to improve accuracy, with suggestions reviewed by expert Arabic linguists, and compared against existing
+published books of Quranic Syntax.
+
+
+
+                     1. Introduction                                   syntax and terminology for the Quranic Arabic Treebank
+                                                                       has attracted volunteer Quranic scholars and expert Arabic
+Annotating an Arabic corpus presents a set of unique
+                                                                       linguists to the project. In addition, the many detailed
+challenges when compared to linguistic annotation for
+                                                                       published works on Quranic syntax can be leveraged to
+texts in other languages, due to complex orthography and
+                                                                       verify syntactic annotation for each verse of the Quran.
+highly inflected morphology (Habash, 2007; Habash,
+Rambow & Roth, 2008). Annotation guidelines are
+especially important for a corpus developed through
+online collaboration. Correct annotation of the Quran
+requires not only a deep understanding of Arabic
+linguistics, but also of the source material, the Quran
+itself. Given the importance of the Quran to the Islamic
+faith, any syntactic annotation needs to be carefully
+considered since alternative parses for a sentence can
+
+## section 3.1 verbs, subjects, objects, passive
+range of linguistic constructions is available online at:
+http://corpus.quran.com/documentation/grammar.jsp.
+
+3.1 Verbs, Subjects and Objects
+Traditional grammar places linguistic constraints on the
+possible analysis of a sentence. On such constraint is that
+every verb must have a subject. This will be either an
+explicit terminal node of the graph (a word or
+                                                                      Figure 5: Syntactic annotation of a passive verb.
+morphological word segment), or otherwise an implicit
+hidden node used to fill this syntactic role. A verb may
+                                                                 The above dependency graph also contains a conditional
+optionally accept an object, and ditransitive verbs will
+                                                                 relation between the first word (99:1:1) and the following
+take two objects.
+                                                                 phrase. In Arabic, the word idhā appears as a conditional
+                                                                 particle when used in a temporal sense, and is usually
+                                                                 translated as "when". The clause following this word will
+                                                                 be the protasis of a conditional statement, and will often
+                                                                 be a clause or sentence beginning with a verb. The other
+                                                                 two dependencies in the graph are the cognate accusative
+                                                                 (           ), and the possessive construction (         )
+                                                                 also known as the genitive construction.
+
+                                                                 3.2 Hidden and Empty Nodes
+                                                                 Quranic Arabic is a pro-drop language. Certain verbs
+                                                                 imply a pronoun subject through inflection which may be
+                                                                 dropped from the sentence (Fischer & Rodgers, 2002).
+                                                                 Traditional Arabic grammar restores these dropped words
+                                                                 which are known as damīr mustatir (                       ).
+  Figure 4: A verb with its dependent subject and object.        Although this adds no new additional information to a
+                                                                 sentence, the advantage of this approach is that these
+Reading Figure 4 from right-to-left, the verb is followed        nodes satisfy constraints and can be referenced later, for
+by a subject and then its object. VSO word order is typical      example as part of anaphora resolution. Different inflected
+in Arabic, although other word orders are also possible          hidden pronouns are used depending on the verb’s person,
+and are not ambiguous, since a subject will always be            gender and number. An additional benefit of showing
+inflected for the nominative case, and objects are always        implicit hidden pronouns in the treebank is that an
+found in the accusative case (Haywood & Nahmad, 2005).           annotator can quickly determine if the verb has been
+                                                                 tagged with correct inflection features.
+Passive verbs do not have subjects associated with them.
+Instead, traditional Arabic grammar defines a syntactic          Figure 6 shows two sentences related through conjunction.
+role named nāib fā'il (          ) which may be translated as    Each sentence has a verb with an implicit subject pronoun,
+the "passive subject representative". As with active verbs,      shown in gray and in brackets in the dependency graph. In
+a similar constraint exists so that this role must always be     addition to hidden nodes, dependency graphs may also
+filled either explicitly or else implicitly through a hidden     include empty nodes used to fill syntactic roles. These are
+node. Figure 5 shows an example of a passive verb                shown in the treebank using the asterisk notation (*). For a
+followed by its subject representative.                          discussion of empty nodes, see (Dukes & Buckwalter,
+                                                                 2010).
+
+
+
+
+                                                             1825
+                                                              Certain chapters of the Quran begin with a preposition
+
+## dependency relation table (pass row)
+         pred                     Predicate of a subject         dependency treebank of 11,000 words in three months,
+   1
+         app                           Apposition                amounting to 14% of the total 77,430 words in the Quran.
+         spec                         Specification              The syntactic parses are initially verified by comparing
+         cpnd                     Compound (numbers)             against both existing trusted publications of Quranic
+         subj                       Subject of a verb            grammar, as well as the full annotation guidelines for the
+                                                                 project (see Figure 2).
+         pass                        Passive subject
+          obj                        Object of a verb            Given the importance of the Quran as a central religious
+         subjx                   Subject of a special verb       text, a wide variety of interested volunteers regularly
+   2
+         predx                  Predicate of a special verb      participate in the annotation effort online, effectively
+         impv                           Imperative               turning the project into a community effort through online
