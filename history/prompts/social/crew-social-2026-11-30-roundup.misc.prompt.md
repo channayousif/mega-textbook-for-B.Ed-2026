@@ -1,6 +1,6 @@
 ---
 id: crew-social-2026-11-30-roundup
-title: crew social_roundup social-2026-11-30-roundup
+title: crew social_roundup SOCIAL unit 11300
 stage: misc
 date: 2026-11-30
 surface: agent
@@ -11,7 +11,7 @@ user: crew
 command: crew social_roundup
 labels: ["crew", "qwen", "social_roundup"]
 links:
-  spec: specs/031-social-updates/spec.md
+  spec: specs/content/social/content-spec.md
   ticket: null
   adr: null
   pr: null
@@ -19,8 +19,7 @@ files:
  - history/prompts/social/crew-social-2026-11-30-roundup.misc.prompt.md
  - specs/social/updates.json
 tests:
- - node scripts/social/updates.mjs check 2026-11-30-content-3 (pass)
- - npm run check:content (14/14 content gates pass)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -50,70 +49,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Ran `node scripts/social/updates.mjs collect` (after a `--dry` pass). Since the last roundup
-(`since 2026-11-29T22:36:22.600Z`) it added one draft, `2026-11-30-content-3`, a content post with
-one highlight and no check findings: "GUHQ-301 Fehm-e-Quran - I: 2 units improved", over the
-deployed events `updated:GUHQ-301:3` and `updated:GUHQ-301:2`. No feature draft: no user-facing
-`feat(...)` PR had a merge commit in the deploy log since that time, so there was no `needs_copy`
-line to write and no `copy` call was needed.
-
-`check 2026-11-30-content-3` passed on the first run. Rendered the card through
-`scripts/heavy.sh node scripts/social/updates.mjs render 2026-11-30-content-3`, which wrote
-`~/studio-media/social/2026-11-30-content-3.jpg` and uploaded it to the public `social-cards`
-bucket. Read the JPEG: logo, eyebrow date, both headlines, the two-line English bullet and its
-Urdu line sit inside the margins, nothing is clipped, the Urdu runs right to left with the Latin
-course code at the far left exactly as in the card already published today
-(`2026-11-30-content-2.jpg`), and the "Read free: textbook.com.pk" pill and "English & اردو" are
-both visible.
-
-The ledger pilot is over (`config.pilot: false`), so `approve 2026-11-30-content-3 --by auto`
-succeeded and `publish` posted it to all three platforms. Pacing was checked first: media hours
-were open (15:19 PKT) and `social.facebook`, `social.instagram` and `social.linkedin` each
-reported `go` at 1/3 for the day.
-
-Took the snapshot and committed `specs/social/updates.json` with this PHR. `npm run check:content`
-passed all 14 content gates on this branch.
+Collected and published today's content roundup (GUHQ-301 Fehm-e-Quran - I, 2 units improved) to Facebook, Instagram and LinkedIn after checking and reading the rendered card, and committed the ledger snapshot with its PHR; all 14 content gates pass.
 
 ## Outcome
 
-- ✅ Impact: today's deployed work is announced. `2026-11-30-content-3` is live on Facebook,
-  Instagram and LinkedIn, and the ledger snapshot in git now records it.
-- 🧪 Tests: `updates.mjs check 2026-11-30-content-3` PASS; `npm run check:content` PASS (14/14
-  gates, run through `scripts/heavy.sh` after `npm run build:content-status`).
-- 📁 Files: `specs/social/updates.json` (ledger snapshot) and this PHR. No content, gate or script
-  file was touched.
-- 🔁 Next prompts: the owner decides `crew post 2026-11-28-feature` or
-  `crew reject-post 2026-11-28-feature <note>`; a publish run then posts it.
-- 🧠 Reflection: the deterministic content copy needed no hand writing, so the run stayed inside
-  the ledger's own paths. Comparing the new card with the card already published the same day was
-  the reliable way to confirm the Urdu bidi rendering is the established output, not a defect.
+- Impact: social_roundup for SOCIAL Unit 11300 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: published `2026-11-30-content-3` (GUHQ-301 Fehm-e-Quran - I, 2 units improved)
-  to Facebook (1404300426106517_122113423401545614), Instagram (DgXLfhWjOKT) and LinkedIn
-  (urn:li:share:7533113198682513409); card at
-  https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-30-content-3.jpg;
-  `specs/social/updates.json` snapshot committed with this PHR.
-- Decisions the team must respect: content roundups auto-approve and publish while
-  `config.pilot` is false; feature posts still wait for the owner's `crew post`, and a worker never
-  approves one. Cards and ledgers under `~/studio-media/` stay out of git; only the snapshot is
-  committed. Ledgers are written through the CLI only, never by hand.
-- Pending / next owner: the owner still owes a decision on `2026-11-28-feature` (drafted, 5
-  highlights, copy complete, card rendered and uploaded). Nothing else waits in the ledger.
-  Platform pacing after this post: 2/3 for each of the three platforms on 2026-11-30.
-- Paperclip issues affected: none (work tracked by the crew board).
+- Shipped / changed: Collected and published today's content roundup (GUHQ-301 Fehm-e-Quran - I, 2 units improved) to Facebook, Instagram and LinkedIn after checking and reading the rendered card, and committed the ledger snapshot with its PHR; all 14 content gates pass.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `2026-11-28-feature` is still `drafted` with its card rendered and uploaded; only the owner's `crew post`/`crew reject-post` moves it, so the next roundup must not touch it.
+  - the ledger `since` pointer is now `2026-11-30T10:19:44.597Z`; pacing after this post is 2/3 per platform for 2026-11-30, so a second content post today needs a 2 h gap.
+  - `zoom_image` is broken on this host (sharp module), so verify cards by reading the full JPEG and comparing with the last published card in `~/studio-media/social/`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: `zoom_image` on the rendered card failed with "sharp image module could
-  not be loaded" on this host, so the card was verified by reading the full JPEG instead; the full
-  read was enough for the clip/RTL/address checks.
-- Graders run and results (PASS/FAIL): `updates.mjs check` PASS; `npm run check:content` PASS
-  (14/14).
-- Prompt variant (if applicable): crew social_roundup brief (daily roundup), same brief as
-  2026-11-29.
-- Next experiment (smallest change to try): none needed; collect, check, render, approve and
-  publish each passed on the first attempt.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
