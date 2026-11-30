@@ -1,0 +1,256 @@
+{
+ "course": "EFMP-407",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Education for Sustainable Development (ESD)",
+     "definition": "Helps learners make informed and responsible choices about linked environmental, social and economic concerns, including effects on future generations."
+    },
+    {
+     "term": "UNESCO",
+     "definition": "The United Nations Educational, Scientific and Cultural Organization. Its 2017 learning-objectives guide offers a framework, an organised way to plan learning, for the Sustainable Development Goals."
+    },
+    {
+     "term": "Cognitive",
+     "definition": "The learning domain that concerns knowledge and thinking. It is one of the three domains through which this framework is approached."
+    },
+    {
+     "term": "Socio-emotional",
+     "definition": "The learning domain that concerns values, feelings and relationships. A pupil who explains a leak has not yet shown that they can listen fairly, so plan evidence for this demand separately."
+    },
+    {
+     "term": "Behavioural",
+     "definition": "The learning domain that concerns action. A pupil who follows a teacher’s instruction once has not necessarily learned to choose an action independently."
+    },
+    {
+     "term": "Competency",
+     "definition": "The ability to use learning in a situation. UNESCO identifies eight cross-cutting competencies; a competency grows through use across situations, not through a teacher’s tick beside a word."
+    },
+    {
+     "term": "Systems thinking",
+     "definition": "The competency that asks what affects what. Its classroom evidence is a pupil who links the inlet, the tank level and the overflow."
+    },
+    {
+     "term": "Anticipatory thinking",
+     "definition": "The competency that asks what might happen next. Its evidence is a group comparing a dry-week plan with a normal-week plan."
+    },
+    {
+     "term": "Normative thinking",
+     "definition": "The competency that asks which values guide a choice. Its evidence is pupils explaining why younger children’s access matters."
+    },
+    {
+     "term": "Self-awareness",
+     "definition": "The competency that asks what my own role or assumption is. Its evidence is a pupil explaining a change in their first proposal."
+    }
+   ],
+   "ur": [
+    {
+     "term": "پائیدار ترقی کے لیے تعلیم (ESD)",
+     "definition": "سیکھنے والوں کو باہم جڑے ماحولیاتی، معاشرتی اور معاشی معاملات پر باخبر اور ذمہ دار انتخاب کرنے میں مدد دیتی ہے، جن میں آئندہ نسلوں پر اثرات بھی شامل ہیں۔"
+    },
+    {
+     "term": "یونیسکو",
+     "definition": "اقوام متحدہ کا تعلیمی، سائنسی اور ثقافتی ادارہ۔ اس کی 2017 کی رہنما کتاب پائیدار ترقی کے اہداف کے لیے ایک خاکہ دیتی ہے، یعنی سیکھنے کی منظم منصوبہ بندی کا طریقہ۔"
+    },
+    {
+     "term": "ادراکی",
+     "definition": "سیکھنے کا وہ شعبہ جو علم اور سوچ سے متعلق ہے۔ یہ ان تین شعبوں میں سے ایک ہے جن کے ذریعے اس خاکے کو سمجھنے کا راستہ لیا جاتا ہے۔"
+    },
+    {
+     "term": "معاشرتی و جذباتی",
+     "definition": "سیکھنے کا وہ شعبہ جو اقدار، احساسات اور تعلقات سے متعلق ہے۔ رساؤ کی وضاحت کرنے والا بچہ ابھی یہ نہیں دکھاتا کہ وہ انصاف سے سن سکتا ہے، اس لیے اس تقاضے کے لیے الگ شواہد طے کریں۔"
+    },
+    {
+     "term": "عملی",
+     "definition": "سیکھنے کا وہ شعبہ جو عمل سے متعلق ہے۔ جو بچہ استاد کی ہدایت ایک بار مانتا ہے اس نے لازماً خود عمل چننا نہیں سیکھا۔"
+    },
+    {
+     "term": "صلاحیت",
+     "definition": "کسی صورت حال میں سیکھے ہوئے کو استعمال کرنے کی قابلیت۔ یونیسکو آٹھ مشترک صلاحیتیں بتاتا ہے؛ صلاحیت مختلف صورت حال میں استعمال سے بڑھتی ہے، کسی لفظ کے ساتھ نشان لگانے سے نہیں۔"
+    },
+    {
+     "term": "نظامی سوچ",
+     "definition": "وہ صلاحیت جو پوچھتی ہے کہ کس چیز کا کس پر اثر ہے۔ اس کا جماعتی ثبوت وہ بچہ ہے جو داخلی راستے، ٹینکی کی سطح اور باہر بہنے کو جوڑتا ہے۔"
+    },
+    {
+     "term": "پیش بینی کی سوچ",
+     "definition": "وہ صلاحیت جو پوچھتی ہے کہ آگے کیا ہو سکتا ہے۔ اس کا ثبوت وہ گروہ ہے جو خشک اور معمول کے ہفتے کے منصوبوں کا موازنہ کرتا ہے۔"
+    },
+    {
+     "term": "اقدار پر مبنی سوچ",
+     "definition": "وہ صلاحیت جو پوچھتی ہے کہ کون سی اقدار اس انتخاب کی رہنمائی کرتی ہیں۔ اس کا ثبوت بچوں کا یہ بیان ہے کہ چھوٹے بچوں کی رسائی کیوں اہم ہے۔"
+    },
+    {
+     "term": "خود آگاہی",
+     "definition": "وہ صلاحیت جو پوچھتی ہے کہ میرا اپنا کردار یا مفروضہ کیا ہے۔ اس کا ثبوت بچے کا اپنی پہلی تجویز میں تبدیلی کی وضاحت ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Environmental education (EE)",
+     "definition": "Develops understanding, concern and action about the environment and people’s relationships with it. Calling it only facts about nature misrepresents it, because it can itself include social questions, values, participation and action."
+    },
+    {
+     "term": "ESD",
+     "definition": "Explicitly connects environmental questions with social and economic questions about sustainable futures. It is not just a new name for environmental education; the two are overlapping traditions, not two sealed boxes."
+    },
+    {
+     "term": "Trade-off",
+     "definition": "Occurs when gaining one benefit brings a cost or loss elsewhere. Finding one does not mean every option is equally good: a plan may still be unacceptable if it creates avoidable harm or excludes pupils."
+    },
+    {
+     "term": "Topic",
+     "definition": "What a lesson is about; “Trees” is a topic. It is distinct from the method and the learning evidence, and an environmental topic alone cannot identify the whole approach."
+    },
+    {
+     "term": "Method",
+     "definition": "How the class works; “Group discussion” is a method. Read the objectives, questions and pupil products together, because a group method alone does not identify the approach either."
+    },
+    {
+     "term": "Learning evidence",
+     "definition": "What pupils actually produce. A pupil’s explanation of how a path affects roots, access and cost is evidence, and the mark goes on the link between evidence and judgement."
+    },
+    {
+     "term": "Four comparison moves",
+     "definition": "Describe the actual pupil work, identify the dimensions the work makes pupils connect, examine whether pupils explain a choice and its effects, then give a qualified judgement."
+    },
+    {
+     "term": "Qualified judgement",
+     "definition": "The careful fourth move. Saying that an account shows an EE emphasis with scope to develop an ESD task is better than claiming the lesson could never count as ESD."
+    },
+    {
+     "term": "Dimensions",
+     "definition": "The environmental, social and economic aspects a lesson links. Strong ESD evidence is the dimensions affecting the decision; listing “environment, society, economy” on a poster is weaker."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ماحولیاتی تعلیم (EE)",
+     "definition": "ماحول اور اس سے لوگوں کے تعلقات کے بارے میں سمجھ، فکر اور عمل پیدا کرتی ہے۔ اسے صرف فطرت کے حقائق کہنا غلط بیان ہے، کیونکہ خود اس میں معاشرتی سوالات، اقدار، شرکت اور عمل شامل ہو سکتے ہیں۔"
+    },
+    {
+     "term": "پائیدار ترقی کے لیے تعلیم",
+     "definition": "پائیدار مستقبل کے ماحولیاتی سوالات کو معاشرتی اور معاشی سوالات سے واضح طور پر جوڑتی ہے۔ یہ ماحولیاتی تعلیم کا صرف نیا نام نہیں؛ یہ باہم ملتی روایتیں ہیں، دو بند خانے نہیں۔"
+    },
+    {
+     "term": "فائدے اور نقصان کا تبادلہ",
+     "definition": "تب ہوتا ہے جب ایک فائدہ حاصل کرنے سے کہیں اور لاگت یا نقصان آئے۔ اس کا مطلب یہ نہیں کہ ہر انتخاب یکساں اچھا ہے؛ قابل اجتناب نقصان یا بچوں کو خارج کرنے والا منصوبہ پھر بھی ناقابل قبول ہو سکتا ہے۔"
+    },
+    {
+     "term": "موضوع",
+     "definition": "سبق جس بارے میں ہو؛ ”درخت“ موضوع ہے۔ یہ طریقے اور سیکھنے کے شواہد سے الگ ہے، اور نہ ماحولیاتی موضوع نہ گروہی طریقہ اکیلا پورا انداز پہچاننے کے لیے کافی ہے۔"
+    },
+    {
+     "term": "طریقہ",
+     "definition": "کام کرنے کا انداز؛ ”گروہی گفتگو“ طریقہ ہے۔ مقاصد، سوالات اور بچوں کی تیار کردہ چیزیں ساتھ پڑھیں، کیونکہ اکیلا گروہی طریقہ بھی پورا انداز طے نہیں کرتا۔"
+    },
+    {
+     "term": "سیکھنے کے شواہد",
+     "definition": "وہ چیز جو بچے حقیقتاً بناتے ہیں۔ بچے کی یہ وضاحت کہ راہ جڑوں، رسائی اور لاگت پر کیسے اثر ڈالتی ہے، ثبوت ہے؛ نمبر شواہد اور رائے کے تعلق پر دیں۔"
+    },
+    {
+     "term": "موازنے کے چار قدم",
+     "definition": "بچوں کا اصل کام بیان کریں، وہ جہتیں پہچانیں جنہیں کام بچوں سے جوڑتا ہے، دیکھیں کہ بچے انتخاب اور اس کے اثرات سمجھاتے ہیں یا نہیں، پھر حدود واضح کرکے رائے دیں۔"
+    },
+    {
+     "term": "حدود واضح کرکے رائے",
+     "definition": "موازنے کا چوتھا قدم۔ ”یہ بیان EE پر زور دکھاتا ہے اور اسے ESD کے کام میں بڑھانے کی گنجائش ہے“ کہنا اس سے زیادہ محتاط ہے کہ یہ سبق کبھی ESD نہیں ہو سکتا۔"
+    },
+    {
+     "term": "جہتیں",
+     "definition": "ماحولیاتی، معاشرتی اور معاشی پہلو جنہیں ایک سبق جوڑتا ہے۔ مضبوط ESD ثبوت یہ ہے کہ جہتیں فیصلے کو متاثر کرتی ہیں؛ پوسٹر پر صرف ”ماحول، معاشرہ، معیشت“ لکھنا کمزور ثبوت ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Assumption",
+     "definition": "Something we accept as true before checking it. In the opening case the assumption is that apparent waste proves a lack of care."
+    },
+    {
+     "term": "Transformative learning",
+     "definition": "Reconsidering a basic assumption that shapes how we understand a situation. A changed explanation matters more than repeating a new slogan."
+    },
+    {
+     "term": "Teaching cycle",
+     "definition": "Experience something puzzling, question the assumption behind the first explanation, reflect with evidence and other people, try a different action, then examine the new experience. It is a classroom scaffold, not four fixed stages."
+    },
+    {
+     "term": "Systems thinking",
+     "definition": "Examining relationships among parts and how they affect the whole over time. An arrow diagram with clearly stated reasons is a good beginning; it does not need advanced mathematics."
+    },
+    {
+     "term": "System boundary",
+     "definition": "States what a model includes and leaves outside. The village-tank boundary holds the tank, its inlet, outlets, users and the person who reports repairs, and leaves out the regional supply network."
+    },
+    {
+     "term": "Stock",
+     "definition": "An amount held at a given time, such as water in a tank. A stock can stay unchanged while water enters and leaves during the period."
+    },
+    {
+     "term": "Flow",
+     "definition": "What adds to or removes a stock, such as a delivery, use or leakage. In the worked example 100 + 40 - 30 - 10 leaves the end stock at 100 litres."
+    },
+    {
+     "term": "Feedback loop",
+     "definition": "Occurs when a change travels through linked effects and returns to influence its starting condition. In the balancing loop a lower level triggers a report, an extra delivery and a smaller shortage."
+    },
+    {
+     "term": "Delay",
+     "definition": "The time between an action and its effect. If a delivery takes two days, a report made today cannot solve today’s shortage."
+    },
+    {
+     "term": "Reflection",
+     "definition": "Weighing evidence and other people’s perspectives after an assumption is questioned. Reflection and systems thinking support each other: reflection can show that a model left out a quieter group of users."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مفروضہ",
+     "definition": "وہ بات جسے ہم جانچنے سے پہلے درست مان لیتے ہیں۔ ابتدائی مثال میں مفروضہ یہ ہے کہ نظر آنے والا ضیاع بے پروائی کا ثبوت ہے۔"
+    },
+    {
+     "term": "تبدیلی لانے والا سیکھنا",
+     "definition": "اس بنیادی مفروضے پر دوبارہ غور جو صورت حال کی ہماری سمجھ بناتا ہے۔ نیا نعرہ دہرانے سے زیادہ اہم وضاحت کا بدلنا ہے۔"
+    },
+    {
+     "term": "تدریسی چکر",
+     "definition": "الجھن والا تجربہ کرنا، پہلی وضاحت کے پیچھے مفروضے پر سوال اٹھانا، شواہد اور دوسروں کے ساتھ تامل کرنا، مختلف عمل آزمانا اور پھر نیا تجربہ جانچنا۔ یہ جماعتی سہارا ہے، چار مقررہ مرحلوں کا دعویٰ نہیں۔"
+    },
+    {
+     "term": "نظامی سوچ",
+     "definition": "حصوں کے تعلقات اور وقت کے ساتھ پورے نظام پر ان کے اثرات جانچنا۔ واضح وجوہات والا تیروں کا خاکہ اچھا آغاز ہے؛ اسے اعلیٰ ریاضی درکار نہیں۔"
+    },
+    {
+     "term": "نظام کی حد",
+     "definition": "بتاتی ہے کہ نمونے میں کیا شامل اور کیا باہر ہے۔ گاؤں کی ٹینکی کی پہلی حد میں ٹینکی، اس کے داخلی اور خارجی راستے، استعمال کرنے والے اور مرمت کی اطلاع دینے والا شامل ہیں، پورا علاقائی فراہمی کا جال باہر ہے۔"
+    },
+    {
+     "term": "ذخیرہ",
+     "definition": "کسی وقت موجود مقدار، جیسے ٹینکی کا پانی۔ مدت میں پانی آ کر اور جا کر بھی ذخیرہ نہ بدل سکتا ہے، اس لیے نہ بدلنا ضیاع نہ ہونے کا ثبوت نہیں۔"
+    },
+    {
+     "term": "بہاؤ",
+     "definition": "وہ چیز جو ذخیرے میں اضافہ یا کمی کرتی ہے، جیسے فراہمی، استعمال یا رساؤ۔ مثال میں 100 جمع 40، پھر 30 اور 10 منفی، سے آخری ذخیرہ 100 لیٹر رہتا ہے۔"
+    },
+    {
+     "term": "باز اثر کا چکر",
+     "definition": "تب بنتا ہے جب تبدیلی جڑے اثرات سے گزر کر ابتدائی حالت پر واپس اثر ڈالے۔ متوازن چکر میں کم سطح اطلاع، اضافی فراہمی اور گھٹی ہوئی کمی بناتی ہے۔"
+    },
+    {
+     "term": "تاخیر",
+     "definition": "عمل اور اثر کے درمیان وقت۔ اگر فراہمی میں دو دن لگیں تو آج کی اطلاع آج کی کمی حل نہیں کر سکتی۔"
+    },
+    {
+     "term": "تامل",
+     "definition": "مفروضے پر سوال کے بعد شواہد اور دوسروں کے زاویوں کو پرکھنا۔ تامل اور نظامی سوچ ایک دوسرے کی مدد کرتے ہیں: تامل دکھا سکتا ہے کہ نمونے نے کم بولنے والے صارفین چھوڑ دیے۔"
+    }
+   ]
+  }
+ }
+}
