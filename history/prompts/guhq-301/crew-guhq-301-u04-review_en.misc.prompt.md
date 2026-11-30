@@ -78,28 +78,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Added the validated advisory G3 English review of GUHQ-301 Unit 4 (disposition revise: four blocking fact defects - the 103:1/103:2 verse numbering, the ruku' marker symbol, the innā transliteration, and a false Unit-1 root cross-reference - plus seven advisories) with its 28-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
+Added the validated advisory G3 English review of GUHQ-301 Unit 4 (disposition revise: four blocking fact defects plus seven advisories) with its 28-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
 
 ## Outcome
 
 - Impact: review_en for GUHQ-301 Unit 4 by qwen (attempt 1).
-- Tests: npm run check:content passed (all 14 gates) in the job worktree; no finding beyond origin/main.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 30 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the validated advisory G3 English review of GUHQ-301 Unit 4 (disposition revise) with its 28-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
+- Shipped / changed: Added the validated advisory G3 English review of GUHQ-301 Unit 4 (disposition revise: four blocking fact defects plus seven advisories) with its 28-file evidence folder and PHR, committed on the branch without ticking G3 or pushing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Author repair needed before a fresh G3: (1) the worked example labels وَالْعَصْرِ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ as "103:1" but the standard division is 103:1=وَالْعَصْرِ / 103:2=إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ (fix fig-U4-1/2/3, Split step, both prose tables, MCQ 2, RRQ 1, ERQ 1/2, key); (2) a ruku' is marked by ع, not ۝ (U+06DD is end-of-ayah) - fix topic-03, MCQ 1 option B, RRQ 8, summaries; (3) use "inna" not "innā" (topic-01, MCQ 2, key 2, ERQ 2 rubric); (4) roots ص ل ح / ص ب ر were not taught in Unit 1 (only ء م ن) - fix the topic-02 cross-reference.
-  - Advisory: sources/unit-04.md cites OpenAlex W4206656713 (a different taswīr paper) for the Rafei DOI - correct ID is W7165405460; MCQ key B7/C3 no A/D; coverage trace MCQ 1 double-count + RRQ 10 mis-attribution; fig-U4-6 "riblat"/"ṣallī"/"sabḥ" nits; ERQ 2 repeats Topic 4.2 summative; bare-URL links.
-  - render-review exit 1 is the WebP inspector limitation (six .webp .svg-probe 404s; all assets HTTP 200, scroll diagnostic loads every figure and reaches every wide-table last column) - do not "repair" the WebPs or record a false exit 0; a clean unit still needs an inspector real-src fix or owner ruling to reach pass.
-  - G3 stays open, report is advisory (deployed SHA a5f8204fa matched HEAD); after repair the parent must prepare a fresh manifest and a fresh reviewer rechecks (max two cycles); advisory tracker row is saved as evidence, not appended to tasks.md.
+  - Author repair before a fresh G3: 103:1/103:2 verse numbering, ruku' marker is ع not ۝, use inna not innā, and roots ص ل ح/ص ب ر were not taught in Unit 1 (report has precise locators).
+  - render-review exit 1 is only the WebP .svg-probe limitation (all assets HTTP 200, scroll diagnostic clean) - do not repair the WebPs or record a false exit 0; a pass needs an inspector real-src fix or owner ruling.
+  - sources/unit-04.md cites wrong OpenAlex W4206656713 for the Rafei DOI (correct W7165405460); G3 stays open/advisory, deployed SHA a5f8204fa matched HEAD; advisory row is saved as evidence, not appended to tasks.md.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
