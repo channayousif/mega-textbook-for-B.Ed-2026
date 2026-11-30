@@ -20,15 +20,10 @@ files:
  - specs/studio/teasers/gcce-400.json
  - specs/studio/teasers/media-teasers.json
 tests:
- - node scripts/notebook-studio/teaser.mjs check gcce-400
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief (`.crew/brief.md`), verbatim:
 
 # Crew job gcce-400-u00-teaser_script
 
@@ -55,31 +50,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Drafted the GCCE-400 Urdu teaser script (teaser@3, QG0 pass on the first run), planned gcce-400-ur in the teaser ledger and advanced it to scripted with the script sha256 and the qg0 gate. All 14 content gates passed after `npm run build:content-status`. No generator was called and no approval recorded; the item stops at scripted for the owner.
+Drafted the GCCE-400 Urdu teaser script (teaser@3, QG0 pass), advanced gcce-400-ur to scripted in the teaser ledger, and committed both with the job PHR after all 14 content gates passed.
 
 ## Outcome
 
-- ✅ Impact: teaser_script for GCCE-400 Unit 0 by qwen (attempt 1). Five shots (hook, learn, learn, why, cta), presenter in shots 1 and 5, named camera moves (dolly, tracking, crane) in shots 2-4, Urdu narration 14-17 words a line within the 18-word budget.
-- 🧪 Tests: `teaser.mjs check gcce-400` QG0 pass; `npm run check:content` all 14 gates PASS in the job worktree.
-- 📁 Files: 3 file(s), listed above.
-- 🔁 Next prompts: the owner approves with `crew approve-script gcce-400-ur`; the crew planner derives the next stage from main after merge.
-- 🧠 Reflection: ur objectives omitted because the overview heading is `## Course outcomes`, which parseOverview counts as 0 outcomes; course_summary kept as the faithful Urdu rendering.
+- Impact: teaser_script for GCCE-400 Unit 0 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/teasers/gcce-400.json (teaser@3 Urdu script) and the gcce-400-ur ledger item at scripted, plus this PHR, committed on crew/gcce-400-u00-teaser_script.
-- Decisions the team must respect: no Flow credit before the owner's script approval (FR-012); no public, unlisted or scheduled upload before the owner's `crew publish` (FR-013); G3/G5 stay advisory, nothing here certifies content.
-- Pending / next owner: owner approval via `crew approve-script gcce-400-ur`; then the teaser_clips stage.
+- Shipped / changed: Drafted the GCCE-400 Urdu teaser script (teaser@3, QG0 pass), advanced gcce-400-ur to scripted in the teaser ledger, and committed both with the job PHR after all 14 content gates passed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
+  - Owner approval pending via `crew approve-script gcce-400-ur`; no Flow credit before it (FR-012), no public upload before `crew publish` (FR-013).
   - Approved identity sha256 08f9dee2643369ebca0e3e12b89408c798bcf9c5d6410cd4a0cde22e68aafdd2; if the script changes, `teaser.mjs rehash` while still scripted and re-ask the owner.
-  - ur objectives omitted because the overview heading is `## Course outcomes` (parseOverview only matches `## Course learning outcomes`, counts 0); course_summary kept, so a heading change would re-trigger the QG0 count check.
+  - ur objectives omitted because the overview heading is `## Course outcomes` (parseOverview counts 0); a heading change to `## Course learning outcomes` would re-trigger the QG0 count check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): QG0 PASS; check:content PASS (14/14 gates)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
