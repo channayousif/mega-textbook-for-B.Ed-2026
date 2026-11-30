@@ -27,9 +27,9 @@ All nine guide leaves (Unit 04, Weeks 9-11) map to their approved topic and exac
 - **U4-03**: A short verse yields to patient word-by-word work, and its verses form a shape. Target: Understand, Apply. Evidence: Topic 4.1 retrieval 3; RRQ 2.
 - **U4-04**: Meaning-based translation carries the message into natural English or Urdu; Al-Hilali (2026) places translations on a literal-to-interpretive spectrum. Target: Understand, Analyze. Evidence: Topic 4.2 retrieval 1, 6; MCQs 3-4; RRQ 6; ERQ 2.
 - **U4-05**: Key words, especially repeated ones, carry the theme of a passage. Target: Understand, Analyze. Evidence: Topic 4.2 retrieval 2; MCQ 5; RRQs 4, 7.
-- **U4-06**: Consecutive verses connect through shared phrases, pronouns and movement, so a verse is understood best with its neighbours. Target: Understand, Analyze. Evidence: Topic 4.2 retrieval 4; MCQ 6; RRQ 5.
+- **U4-06**: Consecutive verses connect through shared phrases, pronouns and movement, so a verse is understood best with its neighbours. Target: Understand, Analyze. Evidence: Topic 4.2 retrieval 4; MCQ 6; RRQs 5, 10.
 - **U4-07**: A ruku' is a paragraph-like semantic unit of the Qur'an, not only a numbered marker. Target: Remember, Understand. Evidence: Topic 4.3 retrieval 1, 3; MCQs 1, 8; RRQ 8.
 - **U4-08**: The theme of a passage is the main idea its key words keep returning to, and the ruku' structure shows how the verses support it. Target: Understand, Analyze. Evidence: Topic 4.3 retrieval 2, 4; MCQ 10; RRQ 9; ERQ 3.
-- **U4-09**: The short surahs of Juz 30 are practice ground: read one as a unit, find its key words and state its theme. Target: Apply, Analyze. Evidence: Topic 4.3 summative; RRQ 10; ERQ 4; ERQ 5.
+- **U4-09**: The short surahs of Juz 30 are practice ground: read one as a unit, find its key words and state its theme. Target: Apply, Analyze. Evidence: Topic 4.3 summative; ERQ 4; ERQ 5.
 
-MCQs 1-2 and 7 sample Topic 4.1, MCQs 3-6 and 9 sample Topic 4.2, MCQs 1, 8 and 10 sample Topic 4.3. RRQs 1-3 sample Topic 4.1, RRQs 4-7 sample Topic 4.2, RRQs 8-10 sample Topic 4.3. ERQ 1 samples Topic 4.1, ERQ 2 samples Topic 4.2, ERQ 3 samples Topic 4.3, and ERQs 4-5 integrate the unit.
+MCQs 2 and 7 sample Topic 4.1, MCQs 3-6 and 9 sample Topic 4.2, MCQs 1, 8 and 10 sample Topic 4.3. RRQs 1-3 sample Topic 4.1, RRQs 4-7 and 10 sample Topic 4.2, RRQs 8-9 sample Topic 4.3. ERQ 1 samples Topic 4.1, ERQ 2 samples Topic 4.2, ERQ 3 samples Topic 4.3, and ERQs 4-5 integrate the unit.
