@@ -2,7 +2,7 @@
 id: crew-efmp-407-u04-flashcards
 title: crew flashcards EFMP-407 unit 4
 stage: misc
-date: 2026-12-01
+date: 2026-11-30
 surface: agent
 model: qwen
 feature: efmp-407
@@ -57,12 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u04-translate-conflict1, fix, opencode) Unit 4 G2 row keeps the branch's refreshed gates pointer `20261107T111834578Z`, superseding main's stale `20261107T074842577Z`; main's Unit 3 rows are retained unchanged.
 - (efmp-407-u04-translate-conflict1, fix, opencode) `static/content-status.json` is git-ignored and was regenerated locally only; a root-scope job must regenerate it before publication.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 4's bilingual flashcard deck (30 EN + 30 UR cards, 10 across each of topics 4.1 to 4.3, every
-term and definition taken only from the unit's own English topics and their Urdu mirror), removed efmp-407/4 from
-flashcards-needed.json, filed the PHR pair at ID 20261335, and committed it all in two commits with all 14 content
-gates passing.
+Authored EFMP-407 Unit 4's bilingual flashcard deck (30 EN + 30 UR cards, 10 per topic, every front attested in its own topic file), moved the unit out of flashcards-needed.json, and committed it with its PHR pair in two commits, all 14 content gates passing.
 
 ## Outcome
 
@@ -74,22 +72,13 @@ gates passing.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-407 Unit 4's bilingual flashcard deck (30 EN + 30 UR cards, 10 across each of
-  topics 4.1 to 4.3, every term and definition taken only from the unit's own English topics and their Urdu mirror),
-  removed efmp-407/4 from flashcards-needed.json, filed the PHR pair at ID 20261335, and committed it all in two
-  commits with all 14 content gates passing.
+- Shipped / changed: Authored EFMP-407 Unit 4's bilingual flashcard deck (30 EN + 30 UR cards, 10 per topic, every front attested in its own topic file), moved the unit out of flashcards-needed.json, and committed it with its PHR pair in two commits, all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 4's Urdu mirror is complete but still draft (translation_status: draft, G4 unticked); if G4 acceptance or G5
-    re-terms a bolded surface, mirror it into the deck, especially شرکت کی رکاوٹ (chosen over the non-contiguous
-    "رسائی کی ایک رکاوٹ") and سرحد for Limitation (kept clear of Boundary's bold **حد**).
-  - Only one of the deck's 30 Urdu headwords is bank-approved (terminology.csv has no EFMP-407 rows and Lesson plan
-    = سبقی منصوبہ is its single pair); do not read the rest as frozen terminology.
-  - Still open on this unit and not touched here: G2 row still points at
-    specs/content/efmp-407/reviews/unit-04/G2/20261127T223211050Z-gates.json, independent G3 English review and G5
-    Urdu review remain uncertified, and browser/360px/A4 print inspection needs a permitted render-inspect.mjs run
-    against https://textbook.com.pk.
+  - Unit 4 G3 English and G5 Urdu reviews stay open and uncertified; this deck is advisory content, not review evidence, and no tracker row or G2 evidence file was touched.
+  - The mirror is still `translation_status: draft` with G4 unticked, so if G4/G5 re-terms a bolded Unit 4 surface it must be mirrored into `specs/studio/flashcards/efmp-407/unit-04.json`.
+  - Do not "fix" the two deliberate Urdu fronts شرکت کی رکاوٹ and سرحد back to literal renderings; both fail contiguity or collide with another card if changed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
