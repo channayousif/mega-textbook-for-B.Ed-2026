@@ -1,30 +1,29 @@
 ---
 id: crew-gnas-301-u03-studio_media-r1
-title: crew studio_media GNAS-301 unit 3 (retry r1)
+title: crew studio_media GNAS-301 unit 3
 stage: misc
 date: 2026-11-30
 surface: agent
-model: qwen_crew
+model: qwen
 feature: gnas-301
 branch: crew/gnas-301-u03-studio_media-r1
 user: crew
 command: crew studio_media
-labels: ["crew", "qwen_crew", "studio_media"]
+labels: ["crew", "qwen", "studio_media"]
 links:
-  spec: specs/029-notebook-studio/spec.md
+  spec: specs/content/gnas-301/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/gnas-301/crew-gnas-301-u03-studio_media-r1.misc.prompt.md
  - specs/studio/gnas-301/media-unit-03.json
- - specs/studio/gnas-301/unit-03.json
  - specs/studio/gnas-301/unit-03-topic-01-mindmap-labels.json
+ - specs/studio/gnas-301/unit-03.json
  - static/studio/gnas-301/unit-03/topic-01/mindmap.en.json
  - static/studio/gnas-301/unit-03/topic-01/mindmap.ur.json
- - history/prompts/gnas-301/crew-gnas-301-u03-studio_media-r1.misc.prompt.md
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -63,7 +62,7 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Feedback from the previous attempt
 worker exited 124 (timeout):
-Permission deny rule (.claude/settings.json): Write(video-studio/episodes/**/approvals.jsonl) is not matched by file permission checks — only Edit(path) rules are. Use Edit(video-studio/episodes/**/approvals.jsonl) instead (Edit rules cover all file-editing tools).
+Permission deny rule (.claude/settings.json): Write(video-studio/episodes/**/approvals.jsonl) is not matched by file permission checks  -  only Edit(path) rules are. Use Edit(video-studio/episodes/**/approvals.jsonl) instead (Edit rules cover all file-editing tools).
 I'll resume automatically when the background pace timer completes.
 
 Standing by for the 20:07:36Z upload window.
@@ -88,28 +87,34 @@ Standing by for the t4-ur encode, then the 22:10:09Z upload window.
 
 Standing by for the 22:10:09Z upload window; after that the NotebookLM daily cap stops further creation, so I will commit and hand off.
 
+
+
 ## Response snapshot
 
-Resumed the timed-out run: committed its uncommitted ledger advances, refreshed the default NotebookLM profile via nlm-health, created and placed the topic-01 mind map (EN + UR, three en_fix corrections), and uploaded t2-ur-audio-p1 private (lcMoSPPj95E) through QG3 to qa3-pass. Both media lanes then held; committed and handed off per the brief.
+Recovered the timed-out run's ledger, placed the GNAS-301 Unit 3 topic-01 mind map (EN+UR) with its labels file, and advanced the t2-ur audio brief to qa3-pass via a private YouTube upload, all committed with a passing check:content and a PHR.
 
 ## Outcome
 
-- ✅ Impact: studio_media for GNAS-301 Unit 3 by qwen_crew (retry r1); one mind map placed and one Urdu audio brief at qa3-pass.
-- 🧪 Tests: npm run check:content PASS (all 14 gates); node scripts/check-studio-manifest.mjs PASS (3 manifests).
-- 📁 Files: 6 file(s), listed above.
-- 🔁 Next prompts: the crew resumes the remaining mind maps and audio uploads in the next media hours.
-- 🧠 Reflection: the brief's hold-and-stop rule (vs the prior run's background timers) avoids the exit-124 timeout; one mind map and one upload fit a single run before both lanes hold.
+- Impact: studio_media for GNAS-301 Unit 3 by qwen (attempt 2).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 6 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: recovered and committed the prior run's ledger advances; placed the topic-01 mind map (mindmap.en.json + mindmap.ur.json) with its labels file; advanced t2-ur-audio-p1 to qa3-pass (private https://youtu.be/lcMoSPPj95E).
-- Decisions the team must respect: every upload stays private (FR-013); QG2 is the agent's own check, never a human sign-off; G3/G5 unchanged. mindmap en_fix keys must match the trimmed node name (normaliseMindMap trims before lookup), so a leading-space raw name is keyed without the space.
-- Pending / next owner: crew resumes in media hours. Remaining audio uploads at qa2-pass: t3-en, t3-ur, t4-en, t4-ur. Remaining mind maps planned: t2-en, t3-en, t4-en. nlm.studio next slot 2026-11-30T00:35:57Z (1/6 used today); youtube.upload next slot 2026-11-30T01:23:59Z (1/4 used today). Once all audio/video are qa3-pass and all mind maps/study guides placed, run the sheet and ask the owner to reply `crew approve-studio GNAS-301 3`.
+- Shipped / changed: Recovered the timed-out run's ledger, placed the GNAS-301 Unit 3 topic-01 mind map (EN+UR) with its labels file, and advanced the t2-ur audio brief to qa3-pass via a private YouTube upload, all committed with a passing check:content and a PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Remaining audio uploads at qa2-pass: t3-en, t3-ur, t4-en, t4-ur (youtube.upload next slot 2026-11-30T01:23:59Z, 1/4 used today); remaining mind maps planned: t2-en, t3-en, t4-en (nlm.studio next slot 2026-11-30T00:35:57Z, 1/6 used today).
+  - t1-en-mindmap is placed (EN+UR) and t2-ur-audio-p1 is private at qa3-pass (https://youtu.be/lcMoSPPj95E); once all audio/video reach qa3-pass and all mind maps/study guides are placed, run the sheet and ask the owner to reply `crew approve-studio GNAS-301 3`.
+  - mind map `en_fix` keys must match the trimmed node name (ingest.mjs normaliseMindMap trims before lookup)  -  the raw " AQI is the true measuring instrument" node carried a leading space.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: prior attempt exited 124 (timeout) waiting on background pace timers; this run stops on hold instead.
-- Graders run and results (PASS/FAIL): check:content PASS; check-studio-manifest PASS.
-- Prompt variant (if applicable): crew brief v1 (retry r1).
-- Next experiment (smallest change to try): none.
+- Failure modes observed: 1 earlier attempt(s); see the board history
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
