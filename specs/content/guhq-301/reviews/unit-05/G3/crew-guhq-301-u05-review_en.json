@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "course_code": "GUHQ-301",
+  "unit_no": 5,
+  "stage": "G3",
+  "disposition": "revise",
+  "reviewer_id": "agent:qwen",
+  "author_run_id": "commit:2d90513be079272f2bfb38cc854fbb744d0aea07",
+  "reviewer_run_id": "crew-job:guhq-301-u05-review_en",
+  "model": "Qwen Code CLI (crew qwen worker; model pin qwen4-max via scripts/crew/workers.mjs, CREW_QWEN_MODEL unset; exact deployment version unavailable)",
+  "started_at": "2026-11-30T09:22:11Z",
+  "completed_at": "2026-11-30T09:32:05Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "ec6f06eaef7aa424265bcbcfed059f6af726cc97a35c5693c20b03ee83f209eb",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-3/guhq-301/course-overview.mdx": "4bad9a7e32bc2139b217019fb1f6b91044900eb4750b5ab181e311a3fc2d7530",
+    "docs/semester-3/guhq-301/unit-05/index.mdx": "9a2d3638101c014976ca19aaac1572dc2df370a540ed93d318dd3b867df6d1d8",
+    "docs/semester-3/guhq-301/unit-05/topic-01.mdx": "d568af6b257ba83c66249652e6b25a17a1a59b1fdedbcc29b19c78f38386b2b7",
+    "docs/semester-3/guhq-301/unit-05/topic-02.mdx": "0be9754a748945850852e6a7e8115a7ac6d50f6b282a3af628663e77e04fb2dd",
+    "docs/semester-3/guhq-301/unit-05/unit-assessment.mdx": "6c5e263547c394381a15a2c6715e3199cc723aca5b725bfc53fcc8b1e24a47bf",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/guhq-301/concepts/unit-05.md": "6d0ce345b9e26aef1b878e51e069ca388725b93fdfb71ab9fe3946ccc535e031",
+    "specs/content/guhq-301/content-spec.md": "561f86540838d0dad73f5f694352ef3dcdad3f3c9212406871a64ee6bf7d482a",
+    "specs/content/guhq-301/coverage/unit-05.md": "8c440e6cf128cb5d8291857b1a0b941fa2b2957c2b9d1fa7125bff5340d47d2f",
+    "specs/content/guhq-301/figures/unit-05.banner.md": "f9d0acfbea6301aa42ac1d6132b2525db9b89bb1c93bd1d5b477c92c5d7b9bba",
+    "specs/content/guhq-301/figures/unit-05.md": "51ea1baff7e776950d392ddcfc6ad2fe4ebaf2696a273daff3ee63612b8b8eee",
+    "specs/content/guhq-301/sources/unit-05.md": "add098e38190fc329b06d29bf0f12516fe71a7836e1800960452583e279a0f81",
+    "specs/content/guhq-301/translations/unit-05/check-content-parity.txt": "a86f8440dc45ab796b3535a04e76c88186d1919a05712110f0b0da0ae655b274",
+    "specs/content/guhq-301/translations/unit-05/handoff.md": "dbede2e20947c148b316da062eabd12bf14a3f9c56e0b1551900ede4bf9150d2",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/guhq-301/unit-05/fig-U5-1.dark.svg": "3f4cd4561e15d2f13f5e4fe9738e063b9f4310200d7e2dd85f45a0422278cc83",
+    "static/img/figures/guhq-301/unit-05/fig-U5-1.svg": "7701a5dcc66385917c8e5597e14b407a0513a906f11692bc547275b5f11520eb",
+    "static/img/figures/guhq-301/unit-05/fig-U5-2.dark.svg": "3692c07d224fe496678db6254ddf96755e998a4c92a6c03049a9f9115d5f7a39",
+    "static/img/figures/guhq-301/unit-05/fig-U5-2.svg": "4dd533c4865a4b7c73a396afc5b6e451a6f14ca8563262f06d6c90e3b339b832",
+    "static/img/figures/guhq-301/unit-05/fig-U5-3.dark.svg": "e1b08a0d53c1922f2cbc8d83a2fdbc7cbd8d3c56a0f2a3bbcca1b8bf7d76dbe4",
+    "static/img/figures/guhq-301/unit-05/fig-U5-3.svg": "b06e629acf89712b78f76e5bd191c38fd3168e173f0d790b99a751a39b3b5ead",
+    "static/img/figures/guhq-301/unit-05/fig-U5-4.dark.svg": "8aac98f10c0193a221f9b0206d5743cba66bccce6f367fd619e38b47e604301e",
+    "static/img/figures/guhq-301/unit-05/fig-U5-4.svg": "9bcfe059819e9ab576a8aae234b964fc9eceb8a4d79c0f5df09e78b93176f028",
+    "static/img/figures/guhq-301/unit-05/fig-U5-5.webp": "f54c5e85e1130164aaf6999a133518dd450eaa7009e0ee06b632a352a7e59168",
+    "static/img/figures/guhq-301/unit-05/fig-U5-6.webp": "f827ae34b69ea68e6ff13207848d1490db48665e640c7f99d9027f8842cc691b",
+    "static/img/figures/guhq-301/unit-05/fig-U5-7.webp": "591e4be684361d42b11b64afd0556734445070bd3042a35fc3b85498f8d9ab6d"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/3rd 2026.txt:190-199 (guide Unit 05, Weeks 12-13, leaves 5.1-5.6)",
+        "specs/content/guhq-301/content-spec.md:273-323 (Unit 5 sub-topic checklist U5-01..U5-06, topic list, figure plan, assessment blueprint)",
+        "docs/semester-3/guhq-301/unit-05/topic-01..02.mdx Explanation headings match all six leaves; specs/content/guhq-301/coverage/unit-05.md maps each leaf to a file and section",
+        "docs/semester-3/guhq-301/unit-05/index.mdx outcomes trace to SLO:GUHQ-301-5-1/5-2 and guide outcome 4; catalog/courses.json GUHQ-301 entry present"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/source-checks.md (independent re-retrieval: Quran.com API for every cited verse; Kadir publisher PDF; Crossref/OpenAlex locators; 2:114 asbab)",
+        "docs/semester-3/guhq-301/unit-05/unit-assessment.mdx MCQ 9 stem \"verses 2-5 each begin with wa-min sharri\"; api.quran.com 113:2=مِن شَرِّ مَا خَلَقَ (min sharri, no waw), only 113:3-5 begin wa-min sharri (blocking)",
+        "docs/semester-3/guhq-301/unit-05/topic-01.mdx 22:4 quoted \"whoever takes him as a protector\"; SI and Kadir read \"whoever turns to him\" (advisory); sources/unit-05.md \"under 15 words\" claim false for 22:4/38:29/2:114/92:17-18 (advisory)",
+        "specs/content/guhq-301/sources/unit-05.md registers only quran-translation + kadir-2022-asbab; Al-Hilali 2026 cited in topic-01 (DOI 10.31185/lark.5636 resolves) and Dukes corpus in topic-02 unregistered (advisory); kadir OpenAlex W4283369090 verified as the same paper"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/guhq-301/coverage/unit-05.md (U5-01..U5-06 all mapped to file + Explanation heading)",
+        "docs/semester-3/guhq-301/unit-05/index.mdx est_reading_minutes 3 + topic-01 12 + topic-02 12 + unit-assessment 12 = 39 within the 25-40 band",
+        "specs/content/guhq-301/concepts/unit-05.md (7 concepts, prerequisites, assessment IDs); specs/content/guhq-301/figures/unit-05.md (two schematics per topic, fig-U5-3 flowchart); assessment-trace omissions recorded as advisory"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "docs/semester-3/guhq-301/unit-05/unit-assessment.mdx (10 MCQ, 10 RRQ, 5 ERQ; bands Remember-Apply / Understand-Analyze / Analyze-Evaluate/Create; ERQ 1 is the spec-required Evaluate weigh-two-commentaries item)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/assessment-solutions.md (independent key B A A B A B B B A B equals supplied key 10/10; RRQ/ERQ derivations consistent)",
+        "unit-assessment.mdx MCQ 9 stem misstates 113:2 wording (blocking, shared with sources); key distribution A4/B6 no C/D (advisory)"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/render-inspect.log (1280x900, 360x780, A4 794 print: no skipped headings, no missing alt, no document overflow, no print clipping; tables scroll with tabindex/role/aria-label)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/lazy-load-diagnostic.txt (every light figure loads after incremental scroll at 360px; every wide table last column reachable by swipe)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/measure-figure-text.txt and measure-figure-text-ci-fonts.txt (all 8 EN SVGs clean in both font modes)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/desktop-topic-01.png and desktop-topic-02.png (visual inspection: draft banner, culturally appropriate illustrations, blank/blurred boards, no sacred figures or scripture); render-review exit 1 is the webp-as-svg probe limitation, all assets HTTP 200 (specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/asset-http-check.txt)"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/guhq-301/unit-05/topic-01..02.mdx (HSC register; tafsir, siyaq, asbab al-nuzul, al-atqa and the generality rule defined at first use; worked examples and Urdu cognates)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-no-em-dash.txt (exit 0)"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/guhq-301/unit-05/topic-01..02.mdx (nine-part cycle in order; all three spec misconceptions corrected - translation-alone, context-does-not-affect-meaning, tafsir-only-for-scholars; activities feasible in Pakistani/Sindhi classrooms)",
+        "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/assessment-solutions.md (112 equality lesson overreaches the unit traceability rule - advisory; topic-01 activity timing ~35 vs stated 20 min - advisory)"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "resolved": false,
+      "message": "MCQ 9 stem misstates the Qur'anic wording. docs/semester-3/guhq-301/unit-05/unit-assessment.mdx MCQ 9 says a pupil \"notes that verses 2-5 each begin with wa-min sharri (and from the evil of)\". api.quran.com (Uthmani + Saheeh International) gives 113:2 = مِن شَرِّ مَا خَلَقَ (min sharri ma khalaq, \"From the evil of that which He created\", NO waw); only 113:3, 113:4 and 113:5 begin with wa-min sharri. The stem's premise is therefore false for verse 2. The keyed answer A (the verses list evils hanging on the refuge in verse 1) is otherwise correct. Repair: change the stem to \"verses 2-5 each begin with min sharri or wa-min sharri (from the evil of / and from the evil of)\", or \"verses 3-5 each begin with wa-min sharri and verse 2 with min sharri\". Shared with sources."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "22:4 quotation diverges from the named translation. docs/semester-3/guhq-301/unit-05/topic-01.mdx quotes 22:4 as \"It has been decreed for him that whoever takes him as a protector, he will misguide him and lead him to the punishment of the Blaze.\" Saheeh International (Quran.com translation 20) reads \"whoever turns to him - he will misguide him and will lead him to the punishment of the Blaze\", and the Kadir (2022) article's own rendering is also \"whoever turns to him\". The meaning of tawallahu is preserved but the words \"takes him as a protector\" are not SI's, yet the quote is presented as verbatim (\"22:4 says, ...\"). Repair: use the SI wording or mark the rendering as a paraphrase."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "sources/unit-05.md claims \"English quotations are under 15 words and cited by surah and ayah\", but four quotations exceed 15 words: 22:4 (~26), 38:29 (16), 2:114 (18) and 92:17-18 (17). The register overclaims and the style-guide Citation format expects short quotations. Repair: shorten the quotations to under 15 words or correct the sources-file claim."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Al-Hilali (2026) is cited in topic-01.mdx prose (\"Al-Hilali (2026) showed that English translations ... sit on a spectrum between literal and interpretive\") and in Further reading (DOI 10.31185/lark.5636, which Crossref confirms resolves to the literal-vs-interpretive paper), but it is NOT registered in specs/content/guhq-301/sources/unit-05.md (which lists only quran-translation and kadir-2022-asbab). The Dukes Quranic Arabic Corpus cited in topic-02 Further reading is likewise unregistered. The claims are supported (the bound al-hilali text exists), so this is register completeness, not a support failure. Repair: add al-hilali-2026-literal-interpretive and quranic-arabic-corpus rows to sources/unit-05.md."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "unit-assessment.mdx MCQ key is A4/B6 with no item keyed C or D (1,4,6,7,8,10=B; 2,3,5,9=A). A candidate always picking B scores 6 of 10. Rebalance the key positions (cf. the Unit 2/3 repairs)."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "topic-01.mdx activity \"Which principle is at work?\" says \"About 20 minutes\" but its steps total ~35 minutes: Read 3 min/passage x3 = 9, Classify 3x3 = 9, Match 4x3 = 12, Compare 5 = 35. Repair: state ~35 minutes or shorten the per-passage timings. (topic-02 activity correctly totals 20 minutes.)"
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "The 112 (al-Ikhlas) lesson overreaches the unit's own traceability rule. topic-02.mdx (\"the lesson is to keep worship sincere and to treat people as equal before God\"), fig-U5-4.svg (\"Keep worship sincere and equal\") and unit-assessment.mdx RRQ 10 model (\"the wording makes worship exclusive and equal ... treat people as equal before God\") assert an equality lesson that is not traceable to 112's wording (One, al-Samad, neither begets nor born, no equivalent). The unit teaches that a lesson must be traced to the wording, not bolted on. The sincerity lesson follows from tawhid; the human-equality claim does not. Repair: keep the sincerity lesson and drop or re-source the equality claim in prose, fig-U5-4 and the RRQ 10 model."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Further-reading links use bare URLs as anchor text (topic-01.mdx: doi.org/10.6007/..., quran.com, doi.org/10.31185/lark.5636; topic-02.mdx: quran.com, doi.org/10.6007/..., corpus.quran.com). render-inspect reports these as advisories on each topic page. Use descriptive anchor text."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "specs/content/guhq-301/coverage/unit-05.md assessment trace is incomplete/mis-assigned: the summary says \"MCQs 6-10 sample Topic 5.2\" but MCQ 6 tests the generality principle (Topic 5.1 / U5-02); and the per-sub-topic evidence lines omit MCQ 2 (U5-01), MCQ 6 (U5-02), MCQ 9 (U5-05), RRQ 2 (U5-01), RRQ 8 and RRQ 10. The per-leaf coverage rows are correct. Repair: fix the summary sentence and add the missing assessment IDs to the evidence lines."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "render-review exits 1 on a tool limitation, not content defects: four \"variant not served\" defects for fig-U5-6/7 (placed .webp illustrations probed as .svg/.dark.svg, which 404 by construction). Direct HTTP checks return 200 for every asset (asset-http-check.txt) and the incremental-scroll diagnostic loads every figure and reaches every wide-table last column (lazy-load-diagnostic.txt). A future pass needs the inspector to probe the actual .webp src, or an owner ruling."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-unit-depth.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 1,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/render-inspect.log"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/measure-figure-text.txt"
+    },
+    {
+      "name": "measure-figure-text-ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/measure-figure-text-ci-fonts.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/advisory-tracker-row.md": "0ceb5588c43c127403100596fa0f98aa7bcd857489459025393556b9533bb8d5",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/assessment-solutions.md": "69cedd1ec0ea7728f32fc720107e89ac5c7b880d26a7c6dd170c8cf9ce02915d",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/limitations.md": "fc4f02ccf020c7049afdee3eb1e24cb758625b6a327dbdc2336af5d4f1176103",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/asset-http-check.txt": "3aadd93aafa3ca2e62a53f952278992d11b26be3ca3e9e643d20716ba68e958e",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-docs-sync.txt": "cbc9f6e4b0b674cb49e2d9b795d81ed78f23dc431cba1130e4d64cf6d0bed749",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-figures.txt": "54a388cb9954b9d2f07f84e5385ac0003b94a6a54023abb188e864346958b04f",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-no-answer-keys.txt": "539ba62183931f332c562e346956452b9cf751e100de762601b786b497a7d612",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-no-em-dash.txt": "00405490c649d998b589b23505029de9134497966b02ff9ccefb1075aa414dd3",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/check-unit-depth.txt": "15021f8f88122b596e67cfd48c2ff282fde912e1b86bb03c2137bcf9d8e062fd",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/lazy-load-diagnostic.txt": "d4098179ff764969d26377a00bb286e513d6cc077ff41733e93cc0333ea1e7b8",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/locator-checks.txt": "ba91e4f83573152e12c977c80245b7df2897ae6e55f694709980d3a5628a7e82",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/measure-figure-text-ci-fonts.txt": "bfc06348bee4896a27570152ba3ba0a898e7eb16c5fd5a6df96601d384df7449",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/measure-figure-text.txt": "bfc06348bee4896a27570152ba3ba0a898e7eb16c5fd5a6df96601d384df7449",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/quran-api-retrieval.txt": "f8c1a109d19da1ed41e7f37767ce653fbf7f21dc27e288c8909591bdeadd3b33",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/logs-20261130T092211Z/validate-content.txt": "5b3153a9d41a11051bff1d2f0396cf26eaaf00ae79e3b894c202823645c0e6a6",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/manifest.json": "26111741b8e976a68893cb680a14bd703242ecc38da4df5faafccc0afbde305b",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/desktop-index.png": "8b1e7364796fd0c7d1fec2eb336dbc581c4e12cf077f92f11793e8b14dd77fc2",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/desktop-topic-01.png": "1462c5a9e8f08d75d95909d6d59c0317d4d764e151dd7b7c1e39c7968d2a4b49",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/desktop-topic-02.png": "11b3978284db357844236116ab5d4d1f41f2eb70da87dc0b11a291d225be7eae",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/desktop-unit-assessment.png": "b7cb5bfa92537a6a5fe33d372a456cd1a40e2da2346dd4ab25f320e770794cec",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/narrow360-index.png": "3374b1293139de54996cef9a7587846ab9e048a98db8ac48c396fa14e94c863a",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/narrow360-topic-01.png": "51c28c9687eee6324a367bd60d5df1ab9f5cf6d753df4dd18fe0fe9d305f9603",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/narrow360-topic-02.png": "8008f5f958e17b7db2d3a79ca8177e7ec08ccdd4d71f0d06afba4b82e918aafc",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/narrow360-unit-assessment.png": "7d51d684aa3a2308651be698f0df76cf748f0fb6721a444cfb4fafb2b41b02c0",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/render-inspect.json": "d4ed6223b31821d1e41d15c0515e48639af12ca6b09531f727485170d8b84e02",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders/render-inspect.log": "433d75a293fecb146e344160a32f50b5669e8c84077ee0bd853d9c5595ff3824",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/renders-console.txt": "9844050c86ac52d3ff918f2a1d0a7565a8094a31df485768253a82739c48f1f7",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/source-checks.md": "54430fbf8e37318684cb4b70c64499969913a5398d2c942a498119a5d41dcfb7",
+    "specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en/summary.md": "28340e11b23b2774eb042065284ad9b316e4c9aabbc4a55d3230c4d20437b46b"
+  }
+}

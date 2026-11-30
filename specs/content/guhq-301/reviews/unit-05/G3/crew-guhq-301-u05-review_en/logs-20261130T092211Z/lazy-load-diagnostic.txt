@@ -1,0 +1,11 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+# lazy-load + wide-table diagnostic  GUHQ-301 Unit 5 @ https://textbook.com.pk  360x780
+# date: 2026-11-30T09:26:35.981Z  browser: chromium 149.0.7827.0
+-- index: lightFigures=1 unloadedAfterScroll=0 docOverflow=0px
+-- topic-01: lightFigures=3 unloadedAfterScroll=0 docOverflow=0px
+   table[0] client=289 scroll=492 swipeReachable=true lastColVisibleAfterSwipe=true tabindex=0 role=region aria="Scrollable table, scroll sideways to see all columns"
+-- topic-02: lightFigures=3 unloadedAfterScroll=0 docOverflow=0px
+   table[0] client=328 scroll=381 swipeReachable=true lastColVisibleAfterSwipe=true tabindex=0 role=region aria="Scrollable table, scroll sideways to see all columns"
+   table[1] client=289 scroll=428 swipeReachable=true lastColVisibleAfterSwipe=true tabindex=0 role=region aria="Scrollable table, scroll sideways to see all columns"
+-- unit-assessment: lightFigures=0 unloadedAfterScroll=0 docOverflow=0px
+# done

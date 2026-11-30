@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "GUHQ-301",
+  "unit_no": 5,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/guhq-301/unit-05",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U5-1",
+    "fig-U5-2",
+    "fig-U5-3",
+    "fig-U5-4",
+    "fig-U5-6",
+    "fig-U5-7"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "fig-U5-6: variant light not served",
+    "fig-U5-6: variant .dark not served",
+    "fig-U5-7: variant light not served",
+    "fig-U5-7: variant .dark not served"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-11-30T09:25:12.330Z"
+}
