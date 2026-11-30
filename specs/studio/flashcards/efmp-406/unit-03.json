@@ -1,0 +1,170 @@
+{
+ "course": "EFMP-406",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Autonomous model",
+     "definition": "Brian Street's name for the skills view that literacy is a single set of skills inside a person's head, turning letters into sounds and sounds into letters. It treats the skill as standing on its own, working the same way in every place, and belonging to the individual."
+    },
+    {
+     "term": "Ideological model",
+     "definition": "Street's name for the view that literacy is social and cultural practice, embedded in, shaped by and shaping values, beliefs and power relations. Here ideological does not mean political propaganda: reading and writing carry a community's beliefs and power relations."
+    },
+    {
+     "term": "New Literacy Studies",
+     "definition": "The research current that began in the 1980s with Brian Street, Shirley Brice Heath and others and treated literacy as social and cultural practice. Papen notes that its social accounts complement cognitively oriented research instead of replacing it."
+    },
+    {
+     "term": "Literacy event",
+     "definition": "An observable occasion in daily life where a written text plays a meaningful role in human interaction, such as a teacher writing on a blackboard or a shopkeeper recording a credit entry in a ledger. The people, the physical text and the actions can all be seen."
+    },
+    {
+     "term": "Literacy practice",
+     "definition": "The shared habits, values and relationships that give literacy events their meaning, including who is authorized to interpret a text, what counts as good writing and what social status attaches to reading. It cannot be photographed directly."
+    },
+    {
+     "term": "Dominant literacies",
+     "definition": "The forms of reading and writing set down in official rules, promoted and demanded by state institutions such as schools, universities, courts and government bureaucracies. They are associated with standard language varieties, formal examinations and social gatekeeping."
+    },
+    {
+     "term": "Vernacular literacies",
+     "definition": "The forms of reading and writing that originate in everyday community life, family traditions, informal marketplaces and local cultural networks. They often appear in regional mother tongues, colloquial dialects or informal scripts, or mix writing with pictures, gesture and speech."
+    },
+    {
+     "term": "Learner identity",
+     "definition": "How pupils see themselves and how others see them. When a school treats only dominant school literacy as real literacy, it also sends a message about whether the child's home language, family and community are valued."
+    },
+    {
+     "term": "Skills view",
+     "definition": "The name Papen gives to the older treatment of literacy as a single set of skills inside a person's head. She writes that this view is pervasive, shaping educational policy and public opinion. Street named it the autonomous model."
+    }
+   ],
+   "ur": [
+    {
+     "term": "خود مختار ماڈل",
+     "definition": "برائن اسٹریٹ کا وہ نام جو مہارتوں کے نقطۂ نظر کو دیا گیا، یعنی خواندگی کو انسان کے سر کے اندر مہارتوں کا ایک ہی مجموعہ سمجھنا: حروف کو آوازوں میں بدلنا اور آوازوں کو حروف میں بدلنا۔ اس میں مہارت خود پر کھڑی ہوتی ہے، ہر جگہ ایک طرح کام کرتی ہے اور فرد کی اپنی ہوتی ہے۔"
+    },
+    {
+     "term": "نظریاتی ماڈل",
+     "definition": "اسٹریٹ کا وہ نام جس میں خواندگی سماجی اور ثقافتی عمل ہے: اقدار، عقائد اور طاقت کے رشتوں میں گھرا ہوا، ان سے شکل لیتا ہوا اور انہیں شکل دینے والا۔ یہاں نظریاتی کا مطلب سیاسی پروپیگنڈا نہیں، بلکہ یہ کہ پڑھنا لکھنا برادری کے عقائد اور طاقت کے رشتے اٹھائے ہوئے ہے۔"
+    },
+    {
+     "term": "نیو لٹریسی اسٹڈیز",
+     "definition": "تحقیق کی وہ روایت جو 1980 کی دہائی میں برائن اسٹریٹ، شرلی برائس ہیتھ اور دیگر کے کام سے شروع ہوئی اور خواندگی کو سماجی اور ثقافتی عمل قرار دیا۔ پاپن کے مطابق اس کے سماجی بیان ادراکی توجہ والی تحقیق کی تکمیل کرتے ہیں۔"
+    },
+    {
+     "term": "خواندگی کا واقعہ",
+     "definition": "روزمرہ زندگی کا دیکھے جا سکنے والا موقع جس میں لکھا ہوا متن انسانی تعامل میں معنی خیز کردار ادا کرے، جیسے استاد کا بلیک بورڈ پر لکھنا یا دکاندار کا کھاتے میں قرض کا اندراج کرنا۔ اس میں لوگ، متن اور سرگرمی دیکھی جا سکتی ہے۔"
+    },
+    {
+     "term": "خواندگی کا عمل",
+     "definition": "وہ مشترکہ عادات، اقدار اور رشتے جو خواندگی کے واقعات کو معنی دیتے ہیں، جن میں یہ شامل ہے کہ متن کی تشریح کا اختیار کس کو ہے، اچھی تحریر کیا سمجھی جاتی ہے، اور پڑھنے سے کیا سماجی وقار جڑتا ہے۔ اس کی براہ راست تصویر نہیں کھینچی جا سکتی۔"
+    },
+    {
+     "term": "غالب خواندگیاں",
+     "definition": "پڑھنے لکھنے کی وہ شکلیں جو سرکاری قواعد میں درج ہیں اور ریاستی اداروں جیسے اسکولوں، یونیورسٹیوں، عدالتوں، حکومتی بیوروکریسیوں اور رسمی کارپوریٹ ملازمتوں نے ان کا تقاضا کیا ہے۔ یہ معیاری لسانی شکلوں، رسمی امتحانوں اور سماجی دروازہ بندی سے جڑی ہیں۔"
+    },
+    {
+     "term": "مقامی خواندگیاں",
+     "definition": "پڑھنے لکھنے کی وہ شکلیں جو روزمرہ برادری کی زندگی، خاندانی روایات، غیر رسمی بازاروں اور مقامی ثقافتی شبکوں سے پیدا ہوتی ہیں۔ یہ اکثر علاقائی مادری زبانوں، عام بولیوں یا غیر رسمی تحریروں میں ظاہر ہوتی ہیں، یا ایسی شکلیں ہیں جن میں تحریر، تصاویر، اشارے اور گفتگو ملی ہوئی ہے۔"
+    },
+    {
+     "term": "متعلم کی شناخت",
+     "definition": "یہ کہ شاگرد خود کو کیسے دیکھتے ہیں اور دوسرے انہیں کیسے دیکھتے ہیں۔ جب اسکول صرف غالب اسکولی خواندگی کو حقیقی خواندگی سمجھے تو یہ پیغام بھی جاتا ہے کہ بچے کی گھریلو زبان اور اس کے خاندان اور برادری کی اہمیت نہیں۔"
+    },
+    {
+     "term": "مہارتوں کا نقطۂ نظر",
+     "definition": "پاپن کا وہ نام جو خواندگی کو انسان کے سر کے اندر مہارتوں کے ایک ہی مجموعے کے طور پر سمجھنے کے روایتی طریقے کو دیا گیا۔ پاپن لکھتے ہیں کہ یہ نقطۂ نظر وسیع الانتشار ہے اور تعلیمی پالیسی اور عوامی رائے کو شکل دیتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Civic literacy",
+     "definition": "The knowledge and skills that help a person understand public institutions, judge public information and take part in public life. The textbook groups it into four working dimensions for planning lessons, not a fixed or official standard."
+    },
+    {
+     "term": "Access and comprehension",
+     "definition": "The first dimension of civic literacy: the ability to locate, read and comprehend civic, administrative and legal documents, such as municipal notices, utility bills, public budget summaries and voter registration procedures."
+    },
+    {
+     "term": "Critical evaluation",
+     "definition": "The dimension of civic literacy that questions the credibility of public statements, detects political propaganda, identifies commercial or partisan bias, and distinguishes verified evidence from unsubstantiated claims in print and social media."
+    },
+    {
+     "term": "Civic voice and expression",
+     "definition": "The dimension of civic literacy that lets people articulate personal and community concerns through written petitions, formal letters to authorities, participation in town hall debates and constructive public dialogue."
+    },
+    {
+     "term": "Democratic collective action",
+     "definition": "The dimension of civic literacy that uses communication and collaborative inquiry to take part in local decision-making bodies such as School Management Committees, union councils, community welfare societies and trade associations."
+    },
+    {
+     "term": "Subtractive multilingualism",
+     "definition": "What happens when the school language is added by pushing the child's home language out, so that the child is discouraged or punished for using it."
+    },
+    {
+     "term": "Additive multilingualism",
+     "definition": "Language development in which the child keeps and develops the home language while adding Urdu and English."
+    },
+    {
+     "term": "Mother-Tongue-Based Multilingual Education (MTB-MLE)",
+     "definition": "An approach in which pupils first learn to read in a language they know, then move step by step into Urdu and English. The unit treats it as a reasoned position to examine and test, not a guaranteed outcome."
+    },
+    {
+     "term": "Translanguaging",
+     "definition": "The planned use of all the languages teachers and pupils know in order to understand and discuss new content. It is not a sign of poor discipline; used with a plan it can be a deliberate teaching tool."
+    },
+    {
+     "term": "Linguistic repertoire",
+     "definition": "The languages a teacher or pupil knows and can draw on. In translanguaging, all of them are used to understand and discuss new content, before pupils summarize and write their answers in the required academic language."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شہری خواندگی",
+     "definition": "وہ علم اور مہارتیں جو کسی شخص کو سرکاری ادارے سمجھنے، عوامی معلومات کا جائزہ لینے اور عوامی زندگی میں حصہ لینے میں مدد دیتی ہیں۔ درسی کتاب اسے سبق کی منصوبہ بندی کے لیے چار کام کے ابعاد میں گروہ کرتی ہے، کوئی مقررہ یا سرکاری معیار نہیں۔"
+    },
+    {
+     "term": "رسائی اور سمجھ",
+     "definition": "شہری خواندگی کا پہلا بعد: شہری، انتظامی اور قانونی دستاویزات، جیسے میونسپل نوٹس، یوٹیلیٹی بل، عوامی بجٹ کے خلاصے اور ووٹر رجسٹریشن کے طریقے، تلاش کرنے، پڑھنے اور سمجھنے کی صلاحیت۔"
+    },
+    {
+     "term": "تنقیدی جائزہ",
+     "definition": "شہری خواندگی کا وہ بعد جس میں عوامی بیانات کی قابلِ اعتمادی پر سوال کیا جاتا ہے، سیاسی پروپیگنڈے کا پتہ لگایا جاتا ہے، تجارتی یا جماعتی تعصب کی نشاندہی کی جاتی ہے، اور تصدیق شدہ شواہد کو غیر مصدقہ دعووں سے الگ کیا جاتا ہے۔"
+    },
+    {
+     "term": "شہری آواز اور اظہار",
+     "definition": "شہری خواندگی کا وہ بعد جس میں تحریری درخواستوں، حکام کو رسمی خطوط، ٹاؤن ہال بحثوں میں حصہ لینے اور تعمیری عوامی گفتگو کے ذریعے ذاتی اور برادری کے خدشات کا اظہار کیا جاتا ہے۔"
+    },
+    {
+     "term": "جمہوری اجتماعی عمل",
+     "definition": "شہری خواندگی کا وہ بعد جس میں مواصلت اور تعاونی تلاش کے ذریعے مقامی فیصلہ ساز اداروں میں حصہ لیا جاتا ہے، جیسے اسکول مینجمنٹ کمیٹیاں، یونین کونسلیں، برادری کی بہبود جمعیتیں اور تجارتی جمعیتیں۔"
+    },
+    {
+     "term": "اخراجی کثیر لسانیت",
+     "definition": "وہ صورت حال جس میں اسکول کی زبان گھریلو زبان کو باہر دھکیل کر شامل ہوتی ہے، یعنی بچے کو اس کی گھریلو زبان استعمال کرنے سے روکا جاتا ہے یا اسے سزا دی جاتی ہے۔"
+    },
+    {
+     "term": "اضافی کثیر لسانیت",
+     "definition": "زبانوں کی وہ نشوونما جس میں بچہ اردو اور انگریزی شامل کرتے ہوئے اپنی گھریلو زبان کو برقرار رکھتا ہے اور اسے آگے بڑھاتا ہے۔"
+    },
+    {
+     "term": "مادری زبان پر مبنی کثیر لسانی تعلیم",
+     "definition": "وہ تعلیمی طریقہ جس میں شاگرد پہلے اپنی جانی پہچانی زبان میں پڑھنا سیکھتے ہیں، پھر مرحلہ وار اردو اور انگریزی کی طرف بڑھتے ہیں۔ یہ یونٹ اسے دلیل پر مبنی مؤقف سمجھتا ہے جس کا جائزہ لیا اور آزمایا جا سکتا ہے، کوئی یقینی نتیجہ نہیں۔"
+    },
+    {
+     "term": "بین اللسانی عمل",
+     "definition": "ارادی منصوبہ بندی جس میں اساتذہ اور شاگرد نیا مواد سمجھنے اور اس پر بات کرنے کے لیے اپنی جانی پہچانی تمام زبانیں استعمال کرتے ہیں۔ یہ بد نظمی کی علامت نہیں؛ منصوبہ بندی کے ساتھ یہ ایک تدریسی آلہ بن سکتا ہے۔"
+    },
+    {
+     "term": "لسانی ذخیرہ",
+     "definition": "استاد یا شاگرد کی جانی پہچانی تمام زبانیں جو وہ استعمال کر سکتا ہے۔ بین اللسانی عمل میں ان سب پر انحصار ہو کر نیا مواد سمجھا جاتا ہے، پھر شاگرد اپنے نتائج کا خلاصہ مطلوبہ تعلیمی زبان میں لکھتے ہیں۔"
+    }
+   ]
+  }
+ }
+}
