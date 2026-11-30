@@ -38,8 +38,9 @@ text { font-size: 14px; fill: var(--ink); }
 
 <text class="sh" x="36" y="142">2. Inquiry &amp; 5E</text>
 <text class="cell" x="36" y="159">Instructional Model</text>
-<text class="cell" x="212" y="141">5E: Engage, explore, explain;</text>
-<text class="cell" x="212" y="158">evidence precedes definitions</text>
+<text class="cell" x="212" y="136">5E: Engage, Explore, Explain,</text>
+<text class="cell" x="212" y="151">Elaborate, Evaluate; evidence</text>
+<text class="cell" x="212" y="166">precedes definitions</text>
 <text class="cell" x="458" y="141">Pupils explore water evaporation rates from</text>
 <text class="cell" x="458" y="158">different dish surfaces before teacher lecture</text>
 
