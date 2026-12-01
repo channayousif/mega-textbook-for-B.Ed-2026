@@ -1,0 +1,170 @@
+{
+ "course": "EFMP-407",
+ "unit": 7,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "National education policy",
+     "definition": "A government's stated direction for education: it identifies aims and proposed action. Pakistan's National Education Policy (2009, section 6.2, Curriculum Reform, policy action 5) includes environmental learning within schooling."
+    },
+    {
+     "term": "Policy implementation",
+     "definition": "Putting a stated policy direction into practice through decisions, resources, teaching and follow-up. A written promise is the starting point for investigation, not evidence that every pupil received the promised learning opportunity."
+    },
+    {
+     "term": "ESD integration",
+     "definition": "Connecting sustainability learning with the aims, content, teaching and assessment of education, linking the environmental, social and economic dimensions. It does not mean adding an unrelated sustainability slogan to every lesson."
+    },
+    {
+     "term": "Three dimensions",
+     "definition": "The parts of sustainability recalled from earlier units: environmental care, social well-being and economic life. In a water lesson they give the issue physical meaning, ask whose needs count, and ask what each choice costs."
+    },
+    {
+     "term": "Commitment",
+     "definition": "The first of the five levels for reading a policy claim: a statement that names an aim. It is the starting point of inquiry, not proof that learners experienced the promised teaching."
+    },
+    {
+     "term": "Planned provision",
+     "definition": "The second of the five levels: the point at which learning outcomes, time or support are allocated. It shows that an aim entered the arrangements, not that pupils learned from them."
+    },
+    {
+     "term": "Learning product",
+     "definition": "The fourth of the five levels: pupil work that can be examined, such as the copied exercise books in the Hyderabad case. A product alone does not show understanding; a task must ask pupils to explain or apply the idea."
+    },
+    {
+     "term": "Learning outcome",
+     "definition": "The last of the five levels: what pupils can understand or do. Even one good pupil explanation does not prove a permanent change in how a school uses water."
+    },
+    {
+     "term": "Evidence ladder",
+     "definition": "The five levels used to follow an intention into practice: commitment, planned provision, an activity, a learning product and a learning outcome. It is an author-designed reading aid, not a government monitoring framework."
+    }
+   ],
+   "ur": [
+    {
+     "term": "قومی تعلیمی پالیسی",
+     "definition": "حکومت کی جانب سے تعلیم کے لیے بیان کردہ رہنما سمت، جس میں اہداف اور تجویز کردہ اقدامات بیان ہوتے ہیں۔ پاکستان کی قومی تعلیمی پالیسی (2009، دفعہ 6.2، نصاب میں اصلاح، پالیسی ایکشن 5) اسکولی تعلیم میں ماحولیاتی سیکھنے کو شامل کرتی ہے۔"
+    },
+    {
+     "term": "پالیسی پر عمل",
+     "definition": "بیان کردہ پالیسی سمت کو فیصلوں، وسائل، تدریس اور فالو اپ کے ذریعے عملی شکل دینے کا عمل۔ تحریری وعدہ تحقیق کا آغاز ہے، اس بات کا ثبوت نہیں کہ ہر شاگرد کو وعدہ شدہ سیکھنے کا موقع ملا۔"
+    },
+    {
+     "term": "پائیدار ترقی کی تعلیم کا انضمام",
+     "definition": "پائیداری کی تعلیم کو سیکھنے کے اہداف، مواد، تدریس اور تشخیص سے جوڑنا، اور ماحولیاتی، سماجی اور معاشی جہتوں کو باہم ملانا۔ اس کا مطلب یہ نہیں کہ ہر سبق میں بے تعلق پائیداری کا نعرہ لگایا جائے۔"
+    },
+    {
+     "term": "پائیداری کی تین جہتیں",
+     "definition": "وہ تین جہتیں جو پچھلے یونٹوں میں یاد کی گئی تھیں: ماحولیاتی خیال رکھنا، سماجی فلاح اور معاشی زندگی۔ پانی کے سبق میں یہ مسئلے کو مادّی معنی دیتی ہیں، پوچھتی ہیں کہ کس کی ضرورت شمار ہوتی ہے، اور ہر انتخاب کی لاگت بتاتی ہیں۔"
+    },
+    {
+     "term": "عہد",
+     "definition": "پالیسی کے دعوے کو پڑھنے کے پانچ درجوں میں پہلا درجہ: ایسا بیان جو ایک ہدف کا نام لیتا ہے۔ یہ تحقیق کا نقطۂ آغاز ہے، اس بات کا ثبوت نہیں کہ سیکھنے والوں نے وعدہ شدہ تدریس واقعی پائی۔"
+    },
+    {
+     "term": "منصوبہ بند فراہمی",
+     "definition": "پانچ درجوں میں دوسرا درجہ: جہاں سیکھنے کے نتائج، وقت یا معاونت مختص کی جاتی ہے۔ یہ ظاہر کرتا ہے کہ ہدف انتظاموں میں شامل ہوا، یہ نہیں کہ شاگردوں نے اس سے سیکھا۔"
+    },
+    {
+     "term": "سیکھنے کا حاصلِ کار",
+     "definition": "پانچ درجوں میں چوتھا درجہ: ایسا شاگردی کام جس کا معائنہ کیا جا سکے، جیسے حیدرآباد کی مثال میں نقل کی ہوئی کاپیاں۔ اکیلا حاصلِ کار سمجھ کو ظاہر نہیں کرتا؛ ایسا کام چاہیے جس میں شاگرد وضاحت یا اطلاق کریں۔"
+    },
+    {
+     "term": "نتیجہ ہائے تعلم",
+     "definition": "پانچ درجوں میں آخری درجہ: یہ کہ شاگرد کیا سمجھ سکتے یا کر سکتے ہیں۔ ایک بہترین شاگردی وضاحت بھی یہ ثابت نہیں کرتی کہ اسکول میں پانی کے استعمال کا طریقہ مستقل بدلا گیا۔"
+    },
+    {
+     "term": "شواہد کی سیڑھی",
+     "definition": "ارادے کو عمل تک لے جانے کے پانچ درجے: عہد، منصوبہ بند فراہمی، سرگرمی، سیکھنے کا حاصلِ کار اور نتیجہ ہائے تعلم۔ یہ مؤلف کا تیار کردہ پڑھنے کا ذریعہ ہے، سرکاری نگرانی کا ڈھانچہ نہیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Curriculum",
+     "definition": "The planned set of learning aims, content, experiences and assessment. A textbook is one resource within it, so a new book cover or an added chapter is not evidence that teaching and assessment have changed."
+    },
+    {
+     "term": "Curriculum reform",
+     "definition": "Revising that plan to improve what learners experience and learn. For sustainability it starts with what pupils should understand and be able to judge, then chooses a task that makes that understanding visible."
+    },
+    {
+     "term": "Alignment",
+     "definition": "The learning aim, teaching task and assessment ask for the same kind of learning. If the aim says compare, the task must give pupils alternatives and useful criteria; an assessment asking only for a definition cannot show that comparison was learned."
+    },
+    {
+     "term": "Trade-off",
+     "definition": "A choice in which improving one feature may make another harder to achieve. A cleaning routine may reduce waste while adding work, so the question becomes how to reduce that burden fairly rather than pretending it does not exist."
+    },
+    {
+     "term": "Teacher education",
+     "definition": "Planned learning that prepares or supports teachers. It covers education before entering the profession and learning that supports practising teachers."
+    },
+    {
+     "term": "Pre-service education",
+     "definition": "The kind of teacher education that happens before entering the profession, contrasted in this topic with learning that supports practising teachers."
+    },
+    {
+     "term": "In-service learning",
+     "definition": "Teacher education that supports practising teachers. A short workshop may introduce an approach, but attendance shows participation rather than teaching competence."
+    },
+    {
+     "term": "Initiative",
+     "definition": "An organised effort to improve some part of teacher preparation or support. An actual documented programme is distinct from an improvement you propose; this unit does not claim that every example already operates across Pakistan."
+    },
+    {
+     "term": "Supported preparation cycle",
+     "definition": "A proposed local design for a B.Ed group combining four steps: plan, rehearse, observe and revise. The group selects an outcome and anticipates a misconception, rehearses with peers acting as pupils, records what the teacher asks, then changes one part of the task and tries again."
+    },
+    {
+     "term": "School-community partnership",
+     "definition": "A proposed collaboration in which an adult is invited, with school permission, to explain local arrangements such as waste collection. The teacher prepares questions and treats the account as one source to examine, so participation does not remove the need for safe practice and critical thought."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نصاب",
+     "definition": "سیکھنے کے اہداف، مواد، تجربات اور تشخیص کا منصوبہ بند مجموعہ۔ ٹیکسٹ بک اس کے اندر ایک وسیلہ ہے، اس لیے نیا سرورق یا اضافہ شدہ باب اس بات کا ثبوت نہیں کہ تدریس اور تشخیص بدل گئے ہیں۔"
+    },
+    {
+     "term": "نصاب میں اصلاح",
+     "definition": "اس منصوبے میں نظرثانی تاکہ سیکھنے والے جو تجربہ کرتے اور جو سیکھتے ہیں وہ بہتر ہو۔ پائیداری کے لیے آغاز اس سے ہوتا ہے کہ شاگردوں کو کیا سمجھنا اور کیا فیصلہ کرنا چاہیے، پھر ایسی سرگرمی چنی جاتی ہے جو وہ سمجھ واضح کر دے۔"
+    },
+    {
+     "term": "ہم آہنگی",
+     "definition": "سیکھنے کا ہدف، تدریسی سرگرمی اور جانچ ایک ہی قسم کا سیکھنا مانگیں۔ اگر ہدف تقابل کہے تو سرگرمی میں شاگردوں کو متبادل اور مفید معیار ملنے چاہئیں؛ صرف تعریف مانگنے والی جانچ یہ نہیں دکھا سکتی کہ تقابل سیکھا گیا۔"
+    },
+    {
+     "term": "فائدے اور نقصان کا تبادلہ",
+     "definition": "ایسا انتخاب جس میں ایک پہلو بہتر بنانے سے دوسرا حاصل کرنا مشکل ہو جائے۔ مثلاً صفائی کا طریقہ ردی کم کرتے ہوئے کام بڑھا سکتا ہے، اس لیے سوال یہ ہوتا ہے کہ وہ بوجھ انصاف کے ساتھ کیسے کم کیا جائے، نہ یہ کہ اس سے انکار کیا جائے۔"
+    },
+    {
+     "term": "اساتذہ کی تعلیم",
+     "definition": "وہ منصوبہ بند سیکھنا جو اساتذہ کو تیار کرتا یا ان کی معاونت کرتا ہے۔ اس میں پیشہ اختیار کرنے سے پہلے کی تعلیم اور ملازمت کرنے والے اساتذہ کی معاونت کے لیے سیکھنا دونوں شامل ہیں۔"
+    },
+    {
+     "term": "پیشے میں آنے سے پہلے کی تربیت",
+     "definition": "اساتذہ کی تعلیم کی وہ قسم جو پیشہ اختیار کرنے سے پہلے ہوتی ہے۔ اس سبق میں اس کا موازنہ اسی سیکھنے سے کیا گیا ہے جو ملازمت کرنے والے اساتذہ کی معاونت کرتا ہے۔"
+    },
+    {
+     "term": "دورانِ ملازمت سیکھنا",
+     "definition": "وہ سیکھنا جو ملازمت کرنے والے اساتذہ کی معاونت کرتا ہے۔ مختصر ورکشاپ کوئی طریقہ متعارف کروا سکتی ہے، مگر حاضری شرکت ظاہر کرتی ہے، تدریسی قابلیت نہیں۔"
+    },
+    {
+     "term": "اقدام",
+     "definition": "اساتذہ کی تیاری یا معاونت کے کسی حصے کو بہتر بنانے کی منظم کوشش۔ ایک حقیقی دستاویزی پروگرام اور آپ کی تجویز کردہ بہتری میں فرق کریں؛ یہ یونٹ دعویٰ نہیں کرتا کہ ہر مثال پہلے سے پاکستان بھر میں رائج ہے۔"
+    },
+    {
+     "term": "معاونت کے ساتھ تیاری کا چکر",
+     "definition": "بی ایڈ گروپ کے لیے تجویز کردہ مقامی خاکہ جس میں چار قدم ہوتے ہیں: منصوبہ بنانا، مشق کرنا، دیکھنا اور نظرثانی کرنا۔ گروپ ایک نتیجہ چنتا اور غلط فہمی پہلے سے سوچتا ہے، ساتھی شاگرد بن کر مشق کرتے، دیکھا جاتا ہے کہ استاد کیا پوچھتا ہے، پھر سرگرمی کا ایک حصہ بدل کر دوبارہ کوشش کی جاتی ہے۔"
+    },
+    {
+     "term": "اسکول و برادری کی شراکت داری",
+     "definition": "ایک تجویز کردہ اشتراک جس میں اسکول کی اجازت سے کسی بڑے کو دعوت دی جاتی ہے تاکہ وہ مقامی انتظام، جیسے کچرا اٹھانے کا طریقہ، سمجھائے۔ استاد سوال تیار کرتا اور اس بیان کو جانچ کے لیے ایک مصدر مانتا ہے، اس لیے شرکت سے محفوظ عمل اور تنقیدی سوچ کی ضرورت ختم نہیں ہوتی۔"
+    }
+   ]
+  }
+ }
+}
