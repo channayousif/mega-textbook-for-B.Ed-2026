@@ -30,7 +30,7 @@ G1 unit-spec affirmed at intake (D-2026-0019). G2 en-draft cleared by determinis
 | Unit 2 | G6 assets | ▢ | | |
 | Unit 2 | G7 publish | ▢ | | |
 | Unit 3 | G1 unit-spec | ✅ | auto:gates | intake D-2026-0019; content-spec status: approved |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-03/G2/20261123T155534537Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-03/G2/20261201T073206871Z-gates.json |
 | Unit 3 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory preflight: escalate; provenance, authority and render handoff pending. advisory:specs/content/geng-300/reviews/unit-03/G3/20261017-crew-preflight.json; not certification; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 3 | G4 ur-translation | ▢ | | English-only course |
 | Unit 3 | G5 ur-review | ▢ | | English-only course |
@@ -63,3 +63,4 @@ G1 unit-spec affirmed at intake (D-2026-0019). G2 en-draft cleared by determinis
 | Unit 3 | G3 en-review | ⏳ | CMY | review:specs/content/geng-300/reviews/unit-03/G3/20261122T175629Z-g3-desk-0b752678.json |
 | Unit 3 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): fig-U3-3 did not render (malformed XML: bare ampersand); fixed, and "Q&A" now "Q and A" in its alt; the review above predates it; needs a fresh G3 run |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
