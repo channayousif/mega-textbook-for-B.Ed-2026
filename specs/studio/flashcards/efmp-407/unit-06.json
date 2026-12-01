@@ -1,0 +1,256 @@
+{
+ "course": "EFMP-407",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Economy",
+     "definition": "The whole system by which people produce, buy, sell and use goods and services."
+    },
+    {
+     "term": "Green economy",
+     "definition": "UNEP's working definition: an economy that improves human well-being and social equity while greatly reducing environmental risks and shortages of natural resources. An economy must meet both of these conditions."
+    },
+    {
+     "term": "Social equity",
+     "definition": "Fairness in who gains and who pays. It is the people condition of a green economy: do people live better, and are the gains shared fairly?"
+    },
+    {
+     "term": "Inclusive green economy",
+     "definition": "UNEP's later term, which stresses that a green economy must provide jobs and income as well as health and a safe environment."
+    },
+    {
+     "term": "Linear economy",
+     "definition": "An economy that takes materials from the earth, makes products and throws them away, so the straight line from take to make to dispose ends in waste."
+    },
+    {
+     "term": "Circular economy",
+     "definition": "An economy that designs out waste, keeps materials in use and restores nature. It says little about fairness, so it is not the whole of a green economy."
+    },
+    {
+     "term": "Consume",
+     "definition": "To use up goods and services."
+    },
+    {
+     "term": "Sustainable consumption",
+     "definition": "Using products and services that meet basic needs and improve the quality of life while keeping natural resources and environmental harm low over the product's whole life, so that future generations can meet their needs too. It is part of Goal 12 of the Sustainable Development Goals."
+    },
+    {
+     "term": "Immediate consumption",
+     "definition": "The kind of consumption a person controls directly, such as what to buy and where to buy it."
+    },
+    {
+     "term": "Contextual consumption",
+     "definition": "What surrounds a person's buying choice, such as rules, taxes, labels and what shops stock. Whether cheap alternatives exist and whether a ban is enforced is decided elsewhere."
+    }
+   ],
+   "ur": [
+    {
+     "term": "معیشت",
+     "definition": "وہ پورا نظام جس کے ذریعے لوگ اشیا اور خدمات پیدا کرتے، خریدتے، بیچتے اور استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "معیشتِ سبز",
+     "definition": "اقوام متحدہ کے ماحولیاتی پروگرام (UNEP) کی عملی تعریف: ایسی معیشت جو انسانی بہبود اور سماجی انصاف کو بہتر بنائے اور ساتھ ہی ماحولیاتی خطرات اور قدرتی وسائل کی قلت میں بہت کمی کرے۔ معیشت کو دونوں شرائط پوری کرنی ہیں۔"
+    },
+    {
+     "term": "سماجی انصاف",
+     "definition": "کس کو فائدہ ملتا ہے اور کون قیمت چکاتا ہے، اس میں انصاف ہونا۔ یہ معیشتِ سبز کی لوگوں والی شرط ہے: کیا لوگوں کی زندگی بہتر ہوتی ہے اور کیا فوائد منصفانہ تقسیم ہوتے ہیں؟"
+    },
+    {
+     "term": "سب کو شامل کرنے والی معیشتِ سبز",
+     "definition": "UNEP کی بعد کی اصطلاح، جس میں زور دیا جاتا ہے کہ معیشتِ سبز کو صحت اور محفوظ ماحول کے ساتھ روزگار اور آمدنی بھی فراہم کرنی چاہیے۔"
+    },
+    {
+     "term": "خطی معیشت",
+     "definition": "ایسی معیشت میں ہم زمین سے مواد لیتے، مصنوعات بناتے اور انہیں پھینک دیتے ہیں، یعنی لینا، بنانا اور پھینکنا سیدھی ترتیب میں ہیں جس کا انجام فضلہ ہے۔"
+    },
+    {
+     "term": "دائری معیشت",
+     "definition": "ایسی معیشت جس میں چیزوں کا ڈیزائن اس طرح بنایا جائے کہ فضلہ پیدا نہ ہو، مواد استعمال میں رہے اور قدرت بحال ہو۔ یہ انصاف کے بارے میں زیادہ کچھ نہیں بتاتی، اس لیے معیشتِ سبز کا پورا مفہوم نہیں۔"
+    },
+    {
+     "term": "صرف",
+     "definition": "اشیا اور خدمات کو استعمال کرنا۔"
+    },
+    {
+     "term": "پائیدار صرف",
+     "definition": "ایسی مصنوعات اور خدمات استعمال کرنا جو بنیادی ضروریات پوری کریں اور معیارِ زندگی بہتر کریں، جبکہ مصنوعات کی پوری زندگی میں قدرتی وسائل کا استعمال اور ماحولیاتی نقصان کم رکھیں، تاکہ آنے والی نسلیں بھی اپنی ضروریات پوری کر سکیں۔ یہ پائیدار ترقی کے اہداف کے ہدف 12 کا حصہ ہے۔"
+    },
+    {
+     "term": "براہِ راست صرف",
+     "definition": "صرف کی وہ قسم جس پر شخص خود قابو رکھتا ہے، مثلاً کیا خریدنا ہے اور کہاں سے خریدنا ہے۔"
+    },
+    {
+     "term": "ماحول سے جڑا صرف",
+     "definition": "اس انتخاب کے اردگرد کی صورتِ حال، مثلاً قواعد، ٹیکس، لیبل اور دکانوں میں دستیاب اشیا۔ سستے متبادل کا ہونا اور پابندی پر عمل ہونا کہیں اور طے پاتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Corporation",
+     "definition": "A corporation or company is a business set up to earn money for its owners."
+    },
+    {
+     "term": "Corporate social responsibility (CSR)",
+     "definition": "A company's responsibility for how its business affects people and the environment. Zulfiqar et al. describe it as requiring a safe and fair workplace, environmentally friendly policies, a fair sharing of benefits in society and ethical business practice."
+    },
+    {
+     "term": "Internal CSR",
+     "definition": "The part of CSR that concerns the company's own employees. In the study of Pakistani bank employees, those who saw their bank as responsible towards them felt more part of it, and this went with greater engagement in their work."
+    },
+    {
+     "term": "External CSR",
+     "definition": "The part of CSR that concerns everyone the company's work affects other than its own employees."
+    },
+    {
+     "term": "Charity",
+     "definition": "What a company gives away from its profits. CSR also asks how the company earned those profits, so the gift is real but does not cancel the harm: a mill can give desks and still pollute a canal."
+    },
+    {
+     "term": "Greenwashing",
+     "definition": "Misleading people about a company's environmental practices or about the environmental benefits of a product: poor environmental performance joined with positive talk about that performance, from words with no clear meaning to false claims."
+    },
+    {
+     "term": "Self-regulation",
+     "definition": "One scholar's short definition of CSR is international private business self-regulation. It reminds us that a company often sets and judges its own CSR."
+    },
+    {
+     "term": "Disclosure",
+     "definition": "Reporting a company's CSR activities. Pakistani law increasingly asks companies to disclose them, but disclosure is evidence, not proof: it makes companies tell without showing that what they tell is true or enough."
+    },
+    {
+     "term": "Certificate",
+     "definition": "A report from an outside auditor. It is stronger evidence than a company's own words, yet it shows only what someone reported at one time, so read it with what workers and neighbours say and with what can be seen."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کارپوریشن",
+     "definition": "ایسا کاروبار جو مالکان کے لیے پیسے کمانے کو قائم ہو۔"
+    },
+    {
+     "term": "کارپوریٹ سماجی ذمہ داری",
+     "definition": "لوگوں اور ماحول پر کاروبار کے اثرات کے لیے کمپنی کی ذمہ داری۔ Zulfiqar et al. کے مطابق اس میں محفوظ اور منصفانہ کام کی جگہ، ماحول دوست پالیسیاں، معاشرے میں فوائد کی منصفانہ تقسیم اور اخلاقی کاروباری عمل درکار ہیں۔"
+    },
+    {
+     "term": "اندرونی CSR",
+     "definition": "CSR کا وہ حصہ جو کمپنی کے اپنے ملازمین سے متعلق ہے۔ پاکستانی بینکوں کے مطالعے میں جن ملازمین کو لگا کہ بینک ان کے لیے ذمہ دارانہ رویہ رکھتا ہے، وہ خود کو اس کا زیادہ حصہ سمجھتے تھے اور ان کی کام میں وابستگی زیادہ تھی۔"
+    },
+    {
+     "term": "بیرونی CSR",
+     "definition": "CSR کا وہ حصہ جو کمپنی کے اپنے ملازمین کے سوا باقی سب سے متعلق ہے۔"
+    },
+    {
+     "term": "خیرات",
+     "definition": "وہ جو کمپنی اپنے منافع میں سے دیتی ہے۔ CSR یہ بھی پوچھتی ہے کہ کمپنی نے منافع کیسے کمایا، اس لیے تحفہ حقیقی ہوتے ہوئے نقصان ختم نہیں کرتا: مل ڈیسک دے کر بھی نہر آلودہ کر سکتی ہے۔"
+    },
+    {
+     "term": "گرین واشنگ",
+     "definition": "کمپنی کے ماحولیاتی طریقوں یا مصنوعات کے ماحولیاتی فوائد کے بارے میں لوگوں کو گمراہ کرنا، یعنی کمزور ماحولیاتی کارکردگی کے ساتھ اسی کارکردگی کے بارے میں مثبت باتیں کرنا۔ اس میں غیر واضح الفاظ سے لے کر جھوٹے دعوے تک شامل ہیں۔"
+    },
+    {
+     "term": "اپنی نگرانی خود کرنا",
+     "definition": "ایک عالم کی مختصر تعریف کے مطابق CSR بین الاقوامی نجی کاروبار کا اپنی نگرانی خود کرنا ہے۔ یہ یاد دلاتا ہے کہ کمپنی اکثر اپنی CSR خود طے کرتی اور خود ہی جانچتی ہے۔"
+    },
+    {
+     "term": "انکشاف",
+     "definition": "کمپنی کی اپنی CSR سرگرمیاں ظاہر کرنا۔ پاکستانی قانون کمپنیوں سے یہ تقاضے بڑھا رہا ہے، مگر انکشاف شہادت ہے، قطعی ثبوت نہیں: یہ کمپنیوں کو بتانے کا پابند کرتا ہے مگر ثابت نہیں کرتا کہ بتایا ہوا سچ یا کافی ہے۔"
+    },
+    {
+     "term": "سند",
+     "definition": "بیرونی جانچ کنندہ کی جانب سے رپورٹ۔ یہ کمپنی کے اپنے الفاظ سے مضبوط شہادت ہے مگر صرف اتنا بتاتی ہے کہ کسی نے ایک وقت پر کیا رپورٹ کیا، اسے کارکنوں اور پڑوسیوں کی بات اور نظر آنے والے حالات کے ساتھ پڑھنا چاہیے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Ethical consumerism",
+     "definition": "Letting your values about people, animals and the environment guide what you buy and do not buy. It asks what I should do, given what I value."
+    },
+    {
+     "term": "Positive choice",
+     "definition": "One of the two main forms of ethical consumerism: buying something because of how it was made, such as a fairly traded or environmentally friendly product."
+    },
+    {
+     "term": "Avoidance or boycott",
+     "definition": "The other main form of ethical consumerism: refusing to buy a certain product, or from a certain company."
+    },
+    {
+     "term": "Conscious consumers",
+     "definition": "People who know the issues and care, yet do not always choose the ethical item, because price, taste, convenience, family wishes and even mood often won. The researchers call this flexibility, not failure."
+    },
+    {
+     "term": "Behavioural spillover",
+     "definition": "Research showing that a person who makes one sustainable choice is more likely to make another, so habits spread within a person."
+    },
+    {
+     "term": "Label",
+     "definition": "A label or mark on a product is a claim. Ask what it claims and who checked it: each trustworthy label answers a narrow question and says nothing about the others."
+    },
+    {
+     "term": "Pakistan Energy Label",
+     "definition": "A label rating a fan from 1 to 5 stars, where a higher rating means a more efficient fan. Fan models are registered with NEECA and tested, and the label carries a QR code for checking. It tells you nothing about how the workers were treated."
+    },
+    {
+     "term": "PS mark",
+     "definition": "The mark of the Pakistan Standards and Quality Control Authority, showing that a product is meant to meet a Pakistan Standard; PSQCA publishes a list of items that must meet these standards. It concerns quality and safety for that product."
+    },
+    {
+     "term": "Halal logo",
+     "definition": "A mark showing that an article or process conforms to the relevant Pakistan Halal Standard, with a certificate from an accredited body. For a Muslim consumer it is a serious and specific assurance, not a claim about wages or packaging."
+    },
+    {
+     "term": "Fairtrade",
+     "definition": "A mark about producers receiving at least a minimum price, plus a premium, for certified products. Check whether it appears on the product at all, because it covers certified products only."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اخلاقی صارفیت",
+     "definition": "لوگوں، جانوروں اور ماحول کے بارے میں آپ کی اقدار یہ طے کرنے میں رہنما ہوں کہ آپ کیا خریدتے اور کیا نہیں خریدتے۔ یہ پوچھتی ہے کہ اپنی اقدار کو دیکھتے ہوئے مجھے کیا کرنا چاہیے۔"
+    },
+    {
+     "term": "مثبت انتخاب",
+     "definition": "اخلاقی صارفیت کی دو بنیادی صورتوں میں سے ایک: کسی چیز کو اس کے بننے کے طریقے کی وجہ سے خریدنا، مثلاً منصفانہ تجارت کی یا ماحول دوست مصنوعات۔"
+    },
+    {
+     "term": "اجتناب یا بائیکاٹ",
+     "definition": "اخلاقی صارفیت کی دوسری بنیادی صورت: کسی مخصوص چیز یا کمپنی سے خریدنے سے انکار کرنا۔"
+    },
+    {
+     "term": "باشعور صارفین",
+     "definition": "ایسے لوگ جو مسائل جانتے اور پروا کرتے ہیں، مگر ہمیشہ اخلاقی چیز نہیں چنتے، کیونکہ قیمت، ذائقہ، سہولت، گھر والوں کی خواہش اور مزاج بھی اکثر غالب آ جاتے ہیں۔ مصنفین اسے ناکامی نہیں بلکہ لچک کہتے ہیں۔"
+    },
+    {
+     "term": "رویہ جاتی پھیلاؤ",
+     "definition": "ایسی تحقیق کہ جو شخص ایک پائیدار انتخاب کرتا ہے، اس کے دوسرا ایسا انتخاب کرنے کا امکان بڑھ جاتا ہے، یعنی ایک شخص کے اندر عادتیں پھیلتی ہیں۔"
+    },
+    {
+     "term": "لیبل",
+     "definition": "مصنوعات کا لیبل یا نشان ایک دعویٰ ہے۔ پوچھیں کہ یہ کیا دعویٰ کرتا ہے اور کس نے جانچا ہے: ہر معتبر لیبل ایک محدود سوال کا جواب دیتا ہے اور دوسرے سوالوں کے بارے میں کچھ نہیں بتاتا۔"
+    },
+    {
+     "term": "پاکستان انرجی لیبل",
+     "definition": "پنکھے پر لگنے والا لیبل جو 1 سے 5 ستاروں کی درجہ بندی دیتا ہے؛ زیادہ درجہ زیادہ مؤثر پنکھا ظاہر کرتا ہے۔ پنکھوں کے ماڈل NEECA میں درج اور جانچے جاتے ہیں، اور لیبل پر تصدیق کے لیے QR کوڈ ہوتا ہے۔ یہ کارکنوں سے برتاؤ کے بارے میں کچھ نہیں بتاتا۔"
+    },
+    {
+     "term": "PS نشان",
+     "definition": "پاکستان اسٹینڈرڈز اینڈ کوالٹی کنٹرول اتھارٹی (PSQCA) کا نشان، جو ظاہر کرتا ہے کہ چیز کو پاکستانی معیار پورا کرنا چاہیے۔ PSQCA ان اشیا کی فہرست جاری کرتی ہے جن کے لیے یہ معیارات پورے کرنا لازم ہیں۔ یہ اسی مصنوعات کے معیار اور حفاظت سے متعلق ہے۔"
+    },
+    {
+     "term": "حلال نشان",
+     "definition": "نشان جو ظاہر کرتا ہے کہ چیز یا عمل متعلقہ پاکستان حلال معیار کے مطابق ہے، اور اس کی سند منظور شدہ ادارے سے آتی ہے۔ مسلمان صارف کے لیے یہ سنجیدہ اور مخصوص یقین دہانی ہے، اجرت یا پیکنگ کا دعویٰ نہیں۔"
+    },
+    {
+     "term": "فیئرٹریڈ",
+     "definition": "نشان جس سے متعلق ہے کہ تصدیق شدہ مصنوعات کے پیدا کنندگان کو کم از کم مقررہ قیمت اور اضافی رقم ملے۔ دیکھیں کہ نشان مصنوعات پر موجود بھی ہے یا نہیں، کیونکہ یہ صرف تصدیق شدہ مصنوعات کا احاطہ کرتا ہے۔"
+    }
+   ]
+  }
+ }
+}
