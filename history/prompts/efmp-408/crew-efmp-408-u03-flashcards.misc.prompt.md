@@ -57,12 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-408-u03-repair_en, repair_en, claude) The glossary finding is still open. Adding the unit's terms (Table of Specifications, blueprint, weightage, stem, distractor, matching, true/false) to `glossary.json` needs a job allowed to edit files outside the unit.
 - (efmp-408-u03-repair_en, repair_en, claude) The new MCQ 10 uses Amri as its keyed option; a reviewer may want it checked against a bound source.
 
+
 ## Response snapshot
 
-Authored and committed EFMP-408 Unit 3's bilingual flashcard deck (37 EN + 37 UR cards, 8/10/10/9 across topics
-3.1 to 3.4, every front verbatim in its own topic or mirror file, and no terminology.csv pair for any headword,
-so all 37 Urdu fronts are mirror-authored), moving the unit out of flashcards-needed.json with 14/14 content gates
-green.
+Authored EFMP-408 Unit 3's bilingual flashcard deck (37 EN + 37 UR cards across topics 3.1 to 3.4, every front verbatim in its own topic or mirror file, zero terminology.csv pairs), removed the unit from flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
 
 ## Outcome
 
@@ -74,29 +72,18 @@ green.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed EFMP-408 Unit 3's bilingual flashcard deck (37 EN + 37 UR cards,
-  8/10/10/9 across topics 3.1 to 3.4), moving the unit out of flashcards-needed.json with 14/14 content gates
-  green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything.
+- Shipped / changed: Authored EFMP-408 Unit 3's bilingual flashcard deck (37 EN + 37 UR cards across topics 3.1 to 3.4, every front verbatim in its own topic or mirror file, zero terminology.csv pairs), removed the unit from flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - An exact case-insensitive join of all 37 finished English headwords against `specs/content/terminology.csv`
-    returned zero pairs, so every Urdu front is the term as the unit's own mirror writes it. This deck certifies
-    nothing and Unit 3's G3 stays `▢` and unsigned; the `advisory-tracker-row.md` written by
-    `efmp-408-u03-review_en-r1` is still waiting for the host to append it.
-  - Sixteen English headwords (Test blueprint, Action verb, Cognitive mismatch, Marker unreliability, Analytic
-    scoring guide, Scoring objectivity, Modified true/false items, Premises, Responses, Strict homogeneity,
-    Absolute qualifiers, Hanging stem, Grammatical parallel, Length bias, Test-wiseness, Double-negative phrasing)
-    occur in their topic only in lower case, bolded or as a heading, so a repair that re-cases or rewords those
-    lines drops them from the verbatim test and silently breaks those cards.
-  - Five Urdu fronts are transliterations or coined phrases a G5 ruling could move: ہالہ اثر (halo effect),
-    ممتحن کی عدم اعتماديت (marker unreliability, with the mirror's `يت` spelling kept byte-for-byte),
-    لٹکتے متن سوال (hanging stem, quoted in the mirror), سوالات کے جائزے کی فہرست (item review checklist) and
-    مکمل اصلاح (sanitisation, taken from the summative-task bold rather than the workshop heading). Weightage
-    takes the mirror's bare وزن.
-  - Still open on this unit from earlier jobs, untouched here: the missing `glossary.json` entries for these unit
-    key terms, ERQ 4 criterion 1 printing 18 marks as 35% and 12 marks as 25%, MCQ 10's Amri keyed option not yet
-    checked against a bound source, and render/print inspection until a permitted render job runs against a deploy
-    at HEAD.
+  - 16 case-folded English fronts (Test blueprint, Action verb, Cognitive mismatch, Marker unreliability, Analytic scoring guide, Scoring objectivity, Modified true/false items, Premises, Responses, Strict homogeneity, Absolute qualifiers, Hanging stem, Grammatical parallel, Length bias, Test-wiseness, Double-negative phrasing) are the cards a re-casing or rewording repair silently breaks; mirror any such repair into unit-03.json.
+  - five Urdu fronts are transliterations or coins a G5 ruling could move: ہالہ اثر, ممتحن کی عدم اعتماديت (mirror's `يت` spelling kept), لٹکتے متن سوال, سوالات کے جائزے کی فہرست, مکمل اصلاح; Weightage takes the mirror's bare وزن.
+  - still open on this unit, untouched here: the glossary.json gap for these terms, ERQ 4 criterion 1 printing 18 marks as 35% / 12 as 25%, MCQ 10's unbound Amri key, render inspection until the deploy reaches HEAD, and the unappended advisory tracker row.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
