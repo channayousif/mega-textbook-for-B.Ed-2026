@@ -60,25 +60,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Wrote `specs/studio/slides/efmp-301/unit-08.json` (13 slides: 3 section, 6 points, 3 figure, 1 summary) and exported `unit-08.en.pptx` and `unit-08.ur.pptx`, 14 slide parts and 3 embedded figure PNGs each. `validateOutline` returns no errors; `build-studio-index.mjs` printed no "skipped slides" for this unit and, re-run after the export, attaches the `.pptx` download url to all three topic slots in both locales. Figure captions were checked programmatically against the unit MDX `alt` attributes and match verbatim in English and Urdu.
+Added the EFMP-301 Unit 8 bilingual slide deck (13-slide outline plus the en/ur .pptx exports and a misc PHR), verified against validateOutline, the MDX alt text and the studio index, with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFMP-301 Unit 8 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the PR was opened (14/14 content gates, including check:pipeline-gate, check:figures and check:no-em-dash).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the EFMP-301 Unit 8 bilingual slide deck (outline, English and Urdu .pptx, this PHR), committed as `feat(studio): add EFMP-301 Unit 8 slide deck` then `docs(phr): crew efmp-301-u08-slides`.
-- Decisions the team must respect: figure slides carry exactly one core-idea schematic per topic, and each caption is the published MDX `alt` verbatim. fig-U8-2, fig-U8-4 and fig-U8-6 were rejected as comparison tables whose rows the topic's points slide already restates, and fig-U8-2 additionally because its published Urdu alt reads "چار کاؤنٹرائزنگ اصولوں کا جدول", so a verbatim Urdu caption would inherit that defect. fig-U8-7 to fig-U8-10 are webp-only illustrations with no `.svg`/`.ur.svg` pair, so the PNG renderer cannot use them at all. The Urdu points use the glossary pair جماعتی انتظام rather than the defective transliteration that still stands in the topic mirrors.
+- Shipped / changed: Added the EFMP-301 Unit 8 bilingual slide deck (13-slide outline plus the en/ur .pptx exports and a misc PHR), verified against validateOutline, the MDX alt text and the studio index, with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu label defects the earlier fix job flagged are still open and are now visible inside this deck's embedded figures: fig-U8-1.ur reads "تعلمی وقت، تحفظ، شراکت" and "استقلال" where the topic prose says "تعلیمی وقت، حفاظت، شرکت" and "تسلسل"; fig-U8-3.ur names the centre zone "تاثرات" where the topic says "بازخورد"; fig-U8-5.ur titles the ladder "عروج کی سیڑھ" (missing the final ہ/ی of سیڑھی) and uses "سرپٹی" for the slip. A refresh_figures or G5 job owns these; a slides job must not edit them.
-  - If any review changes a Summary or Explanation, edit `unit-08.json`, re-export BOTH `.pptx`, then re-run `build-studio-index.mjs` last, or the download url drops out of the index.
-  - `node scripts/build-studio-index.mjs` dirties 23 tracked files under `static/studio/flashcards/` for other courses; `git checkout -- static/studio/flashcards/` before staging. Scratch PNGs went to `.crew/slides-png` (git-ignored), never `/tmp`, per the brief's host rule over the `/tmp/slides-png` example in its own Task line.
+  - The deck now embeds the known Urdu figure-label defects: fig-U8-1.ur reads "تعلمی وقت/تحفظ/شراکت/استقلال" where topic 8.1 says تعلیمی وقت، حفاظت، شرکت، تسلسل; fig-U8-3.ur names the centre "تاثرات" for feedback (topic says بازخورد); fig-U8-5.ur titles the ladder "عروج کی سیڑھ". A refresh_figures/G5 job owns these, not a slides job.
+  - Fixing any of those three SVGs means re-rendering the PNGs, re-exporting BOTH `unit-08.{en,ur}.pptx`, then re-running `build-studio-index.mjs` last, or the download url drops out of the index.
+  - The Urdu points deliberately use the glossary pair جماعتی انتظام instead of the "کاؤنٹرائزنگ" transliteration still standing in topics 8.1-8.3 and their figures; a G5 job should repair the mirrors, after which the deck points need no change.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
