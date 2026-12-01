@@ -60,7 +60,7 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored the bilingual EFMP-408 Unit 2 flashcard deck (28 EN + 28 UR cards across topics 2.1-2.3, 9/9/10; 24 English fronts verbatim and 4 case-folded in their own topic, 27 Urdu fronts in their own topic mirror and 1 in the unit index), removed the unit from flashcards-needed.json, and recorded it in PHR 20261344 plus its misc twin, with all 14 content gates green.
+Authored the bilingual EFMP-408 Unit 2 flashcard deck (28 EN + 28 UR cards, 9/9/10 across topics 2.1-2.3) from the unit's topic files and Urdu mirrors, dropped the unit from flashcards-needed.json, and filed its PHR pair, with all 14 content gates green.
 
 ## Outcome
 
@@ -72,13 +72,13 @@ Authored the bilingual EFMP-408 Unit 2 flashcard deck (28 EN + 28 UR cards acros
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the bilingual EFMP-408 Unit 2 flashcard deck (28 EN + 28 UR cards across topics 2.1-2.3, 9/9/10), removed the unit from flashcards-needed.json, and recorded it in PHR 20261344 plus its misc twin, with all 14 content gates green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. The Learning outcome card keeps the terminology bank form نتیجہ ہائے تعلم even though topic 2.1's mirror prose writes سیکھنے کے نتیجے.
+- Shipped / changed: Authored the bilingual EFMP-408 Unit 2 flashcard deck (28 EN + 28 UR cards, 9/9/10 across topics 2.1-2.3) from the unit's topic files and Urdu mirrors, dropped the unit from flashcards-needed.json, and filed its PHR pair, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - EFMP-408 u02 deck at specs/studio/flashcards/efmp-408/unit-02.json (28 EN + 28 UR, 9/9/10); units efmp-408/3 and efmp-408/5 still on flashcards-needed.json.
-  - 4 English fronts (Command word, Learning outcome, Table of specifications, Rubric) match their topic only case-folded, so a repair re-casing or rewording those lines needs the card changed too.
-  - Learning outcome is the one front not in its own topic mirror: the bank form is attested at unit-02/index.mdx:28 and in Unit 3 mirrors; reconcile it with topic 2.1's سیکھنے کے نتیجے at G5. Render/print inspection and the MCQ option-balance advisory are untouched by this job.
+  - Learning outcome card uses bank نتیجہ ہائے تعلم while `i18n/ur/…/efmp-408/unit-02/topic-01.mdx` writes سیکھنے کے نتیجے; G5 should reconcile the prose to the bank or move the card.
+  - 4 English fronts (Command word, Learning outcome, Table of specifications, Rubric) match only case-folded, so a repair re-casing those lines silently breaks the card.
+  - Unit 2 render/print inspection still unverified (live build 3910d2616 lags HEAD on index.mdx and fig-U2-7.webp); MCQ option-balance advisory (6 keys on B, 0 on D) untouched by this job.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
