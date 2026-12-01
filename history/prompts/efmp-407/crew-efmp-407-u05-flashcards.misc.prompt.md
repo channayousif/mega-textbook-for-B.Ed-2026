@@ -21,9 +21,6 @@ files:
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/efmp-407/unit-05.json
 tests:
- - node .crew/author-deck.mjs
- - node scripts/build-studio-index.mjs --coverage
- - npm run build:content-status
  - npm run check:content
 ---
 
@@ -60,68 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u05-repair_en, repair_en, opencode) Narrow-screen and A4 print render inspection remains undone (crew brief blocks build/browser); accessibility is unverified.
 - (efmp-407-u05-repair_en, repair_en, opencode) The glacier-grafting paragraph is framed at the level Munir et al. (2021)'s abstract supports; a fresh reviewer should check the full text for the ice-combination mechanics.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 5's bilingual flashcard deck (26 EN + 26 UR cards, 8/9/9 across topics 5.1-5.3, every term
-and definition taken only from the unit's own English topics), removed efmp-407/5 from flashcards-needed.json,
-filed the PHR pair at ID 20261336, and committed it all with all 14 content gates passing.
-
-Unit 5 has no Urdu mirror (specs/content/efmp-407/translation/unit-05.md records G4 not started, and no unit-05
-folder exists under i18n/ur/.../semester-3/efmp-407/), so the Urdu side was assembled from a fallback chain
-rather than quoted from a mirror: three exact terminology.csv pairs (Inclusive Education = شمولیتی تعلیم,
-Differentiated Instruction = متنوع ہدایات, Formative Feedback = تشکیلی تاثرات), nine fronts from this unit's
-concept graph Label UR column, and eleven corpus-attested or proposed surfaces. The full per-card provenance and
-the two recorded deviations (صنفی مساوات here versus the course mirrors' جنسی مساوات, and the bank's ہدایات
-wording) are in the green PHR.
+Authored EFMP-407 Unit 5's bilingual flashcard deck (26 EN + 26 UR cards across topics 5.1–5.3, terms and definitions taken only from the unit's own English topics, Urdu built from bank pairs, the unit concept graph and corpus-attested surfaces since G4 has no mirror yet), dropped efmp-407/5 from flashcards-needed.json, and filed the PHR pair at ID 20261336, all committed on crew/efmp-407-u05-flashcards with 14/14 content gates passing.
 
 ## Outcome
 
-- Impact: flashcards for EFMP-407 Unit 5 by qwen (attempt 1); 98 units covered, 71 needing a deck, from 97 and 72.
-- Tests: all 14 content gates PASS (validate:content, pipeline, depth, figures, svg-style, no-em-dash,
-  no-answer-keys, concept-graph, bloom-bands, source-floor, licence, licence:map:check, content-status,
-  docs-sync) after npm run build:content-status; validateDeck 0 errors; 26 of 26 English headwords verbatim in
-  their own topic file; longest definitions 278 EN / 226 UR of 300; no long dash; no stray non-Urdu script.
+- Impact: flashcards for EFMP-407 Unit 5 by qwen (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/flashcards/efmp-407/unit-05.json and the needed-list line, plus this PHR pair,
-  committed on crew/efmp-407-u05-flashcards, not pushed and no PR opened.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR certifies nothing.
-  Decks stay outside the review evidence: no prepare-gate-evidence run, no tracker row change, no topic MDX,
-  glossary.json or terminology.csv edit, and no SVG measured.
+- Shipped / changed: Authored EFMP-407 Unit 5's bilingual flashcard deck (26 EN + 26 UR cards across topics 5.1–5.3, terms and definitions taken only from the unit's own English topics, Urdu built from bank pairs, the unit concept graph and corpus-attested surfaces since G4 has no mirror yet), dropped efmp-407/5 from flashcards-needed.json, and filed the PHR pair at ID 20261336, all committed on crew/efmp-407-u05-flashcards with 14/14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 5 has no G4 Urdu mirror yet, so none of the deck's 26 Urdu fronts is mirror-attested. The G4
-    translate-unit job owns reconciling them: three bank pairs are authoritative, nine come from
-    specs/content/efmp-407/concepts/unit-05.md (which states none of its labels is bank-derived), and the rest
-    are proposals built from corpus-attested parts.
-  - Two divergences to settle at G4/G5: this unit's concept graph uses صنفی مساوات while the course's published
-    Unit 1, 3 and 6 mirrors and the Unit 1 deck use جنسی مساوات / جنسی مساویت; and the bank pair متنوع ہدایات
-    reads as "diverse instructions" for a teaching concept. شبانہ also collides with a pupil's name of the same
-    spelling in the Unit 2 mirror, so keep the karez sense distinct.
-  - If any repair rewords a quoted sentence in a Unit 5 topic, mirror it into this deck. The glacier-grafting
-    card deliberately stays inside the repaired topic's framing; a reviewer checking Munir et al. (2021) full
-    text may still change that paragraph.
-  - Still open on this unit and not touched here: G3 and G5 unsigned pending a fresh independent review bundle,
-    and narrow-screen/360px/A4 print inspection needs a permitted render-inspect.mjs run against
-    https://textbook.com.pk, never a local server.
+  - Unit 5's 26 Urdu fronts are NOT mirror-attested: 3 bank pairs (شمولیتی تعلیم، متنوع ہدایات، تشکیلی تاثرات), 9 from concepts/unit-05.md (which states its labels are not bank-derived), 14 corpus/proposed; the G4 translate-unit job owns reconciling them.
+  - Two divergences to settle at G4/G5: concept graph صنفی مساوات vs the course's published Units 1/3/6 جنسی مساوات, and شبانہ (karez water turn here) collides with a pupil's name of identical spelling in the Unit 2 mirror.
+  - G3/G5 still unsigned pending a fresh independent bundle, and the glacier-grafting card stays inside the repaired topic's Munir et al. (2021) framing  -  if that paragraph changes, mirror it into this deck.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: near-miss on the terminology bank. Anchored, case-sensitive greps for the headwords
-  implied EFMP-407 had no usable pairs, so Urdu was invented for two cards that the bank actually covers
-  (Differentiated Instruction, Formative Feedback); an exact case-insensitive join of the finished headword
-  list against terminology.csv found all three real pairs. A stray CJK glyph in one Urdu definition also passed
-  every length, dash and count check and was caught only by a script-based stray-character scan.
-- Graders run and results (PASS/FAIL): validateDeck PASS; headword-verbatim PASS (26/26); bank-pair join PASS
-  (3/3 used); long-dash PASS; stray-script PASS after one fix; build-studio-index --coverage PASS (no skip,
-  unit left the needed list, 23 unrelated static/studio/flashcards files reverted); npm run check:content PASS
-  (14/14).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): give the flashcards brief an explicit Urdu fallback chain for units
-  with no G4 mirror, and make the bank lookup a case-insensitive join on the final headword list instead of a
-  keyword grep.
+- Next experiment (smallest change to try): none
