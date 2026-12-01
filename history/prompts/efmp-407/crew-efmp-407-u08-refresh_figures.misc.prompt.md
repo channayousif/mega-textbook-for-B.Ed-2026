@@ -86,7 +86,7 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Redrew EFMP-407 Unit 8's four placed SVG schematics to the four-layer improved standard, rebuilt the RTL Urdu twins from the carried-over labels with derived dark variants, made fig-U8-3's five partner links all two-way to match its alt text, refreshed G2 evidence and logged a stale-G3 row, with all content gates passing.
+Redrew EFMP-407 Unit 8's four placed SVG schematics (fig-U8-1..4) to the four-layer improved standard with rebuilt RTL Urdu twins and derived dark variants, made fig-U8-3's five partner links two-way to match its alt text, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates passing.
 
 ## Outcome
 
@@ -98,12 +98,13 @@ Redrew EFMP-407 Unit 8's four placed SVG schematics to the four-layer improved s
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew EFMP-407 Unit 8's four placed SVG schematics to the four-layer improved standard, rebuilt the RTL Urdu twins from the carried-over labels with derived dark variants, made fig-U8-3's five partner links all two-way to match its alt text, refreshed G2 evidence and logged a stale-G3 row, with all content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. svg-style-baseline.json was not edited; topic MDX, assessments and the figures manifest were not changed.
+- Shipped / changed: Redrew EFMP-407 Unit 8's four placed SVG schematics (fig-U8-1..4) to the four-layer improved standard with rebuilt RTL Urdu twins and derived dark variants, made fig-U8-3's five partner links two-way to match its alt text, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - A fresh independent G3 is owed (latest ⏳ CMY 2026-11-27 row predate the redraw; a ▢ stale-G3 row was appended). The four .ur.svg are already wired into the UR topics, so G4 needs no wiring, but G5 must re-check the rebuilt Urdu labels and RTL geometry. fig-U8-5 banner remains a placed raster left untouched.
-  - fig-U8-3's hub-to-growers link is now two-way like the other four (the old one-way arrow contradicted the alt text and manifest prompt); the translation handoff's direction=rtl approach is superseded by mirror-swapped anchors without direction=rtl.
+  - fig-U8-3 hub-to-growers link is now two-way like the other four (old one-way arrow contradicted the alt/prompt); the new .ur.svg use mirror-swapped anchors without direction=rtl, superseding the translation handoff's bidi note. G5 should confirm.
+  - fresh G3 owed (▢ stale-G3 row appended; latest ⏳ CMY 2026-11-27 predates the redraw). G4 ▣/G5 ▢ stay open; the four .ur.svg are already wired into the UR topics, so G4 needs no wiring but G5 must re-check the rebuilt labels and RTL geometry.
+  - fig-U8-2 body is 13px for its five dense columns; fig-U8-4 uses three-line key-content cells and 96px rows so EN/UR share per-cell line counts. Keep EN/UR line counts matched on any future edit; fig-U8-5 banner stays a placed raster.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
