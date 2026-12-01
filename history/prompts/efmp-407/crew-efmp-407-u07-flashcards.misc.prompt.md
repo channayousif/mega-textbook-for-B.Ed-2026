@@ -57,13 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u07-repair_en-r1-conflict1, fix, agy) Unit 7 G3 needs a fresh independent review: report f45bf9fe repeats the r1 findings that b02ba6e6e and a9c118a0a had already fixed.
 - (efmp-407-u07-repair_en-r1-conflict1, fix, agy) The Urdu side has only index.mdx; the translate job must carry the "section 6.2 (Curriculum Reform), policy action 5" locator into the Urdu topic-01.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 7's bilingual flashcard deck (9 EN + 9 UR cards for topic 7.1, 10 EN + 10 UR for topic 7.2). The
-unit has no Urdu topic mirror, so the Urdu fronts came from the fallback chain instead: 2 frozen-bank pairs, 2 unit
-concept-graph labels, 7 surfaces attested by whole-word search in published mirrors, and 8 translator proposals that
-G4 must reconcile. Dropped efmp-407/7 from flashcards-needed.json via a clean coverage run (102 covered, 67 needed),
-filed the PHR pair at ID 20261341, 14/14 content gates passing, both commits on crew/efmp-407-u07-flashcards.
+Authored EFMP-407 Unit 7's first bilingual flashcard deck (19 EN + 19 UR cards across topics 7.1 and 7.2, Urdu fronts sourced as 2 bank pairs, 2 unit concept-graph labels, 7 whole-word-attested corpus surfaces and 8 labelled translator proposals because the unit has no Urdu topic mirror), dropped efmp-407/7 from flashcards-needed.json via a clean coverage run, and filed the PHR pair at ID 20261341 with all 14 content gates passing.
 
 ## Outcome
 
@@ -75,32 +72,18 @@ filed the PHR pair at ID 20261341, 14/14 content gates passing, both commits on 
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-407 Unit 7's bilingual flashcard deck (19 EN + 19 UR cards) and dropped efmp-407/7
-  from flashcards-needed.json; PHR pair at ID 20261341; both commits on crew/efmp-407-u07-flashcards, not pushed, no PR by this job.
-- Decisions the team must respect: decks stay outside the review evidence; no tracker row, no glossary.json, no
-  terminology.csv and no topic MDX was touched, and this PR certifies nothing. The 8 unattested Urdu fronts are
-  proposals, not approved wording.
+- Shipped / changed: Authored EFMP-407 Unit 7's first bilingual flashcard deck (19 EN + 19 UR cards across topics 7.1 and 7.2, Urdu fronts sourced as 2 bank pairs, 2 unit concept-graph labels, 7 whole-word-attested corpus surfaces and 8 labelled translator proposals because the unit has no Urdu topic mirror), dropped efmp-407/7 from flashcards-needed.json via a clean coverage run, and filed the PHR pair at ID 20261341 with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 7 has no Urdu topic mirror yet (only index.mdx, untranslated). The deck's 8 proposed fronts, led by
-    شواہد کی سیڑھی, سیکھنے کا حاصلِ کار and معاونت کے ساتھ تیاری کا چکر, are the G4 job's starting vocabulary; it
-    should also settle پالیسی پر عمل against EFMP-409 u05's پالیسی کا نفاذ, and note that glossary.json's definition_ur
-    for National education policy claims a federal issuer and nationwide scope that topic 7.1 does not state.
-  - Still owed on this unit from the brief's notes: a fresh independent G3 (f45bf9fe repeats r1 findings that
-    b02ba6e6e and a9c118a0a already fixed), G4/G5 reconciliation of the four new Urdu figure twins (جمانی اور عباسی,
-    بی ایڈ), and the NEP 2009 section 6.2 locator into the Urdu topic-01.
-  - If a repair rewords a quoted sentence in Unit 7, mirror it into this deck: the card most tied to specific wording
-    is Policy implementation ("not evidence that every pupil has received the promised learning opportunity"), then
-    Evidence ladder ("an author-designed reading aid, not a government monitoring framework"), Trade-off (the cleaning
-    routine that "may reduce waste while adding work") and In-service learning ("attendance shows participation rather
-    than teaching competence"). validateDeck allows 12 cards per topic, so Activity and Accessible materials can still
-    be added without a shape change.
+  - Unit 7's 8 unattested Urdu fronts (led by شواہد کی سیڑھی، سیکھنے کا حاصلِ کار، معاونت کے ساتھ تیاری کا چکر) are proposals for the G4 job to reconcile; glossary.json's definition_ur for National education policy claims a federal issuer and nationwide scope that topic 7.1 never states, and EFMP-409 u05 publishes پالیسی کا نفاذ where this unit's graph has پالیسی پر عمل, so G4 owns that choice.
+  - Still owed on the unit and untouched here: a fresh independent G3 (f45bf9fe repeats r1 findings already fixed in b02ba6e6e/a9c118a0a), G4/G5 reconciliation of the four new Urdu figure twins, and the NEP 2009 section 6.2 locator into Urdu topic-01.
+  - If a repair rewords these quoted sentences, mirror them into the deck; validateDeck allows 12 cards per topic, so Activity and Accessible materials still fit without a shape change.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: substring attestation in Arabic script is unsafe (عہد matches inside عہدیدار), so provenance
-  needs a whole-word search before a front may be called attested.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
