@@ -19,9 +19,31 @@ files:
  - history/prompts/032-textbook-visuals/20261337-efmp-407-u07-refresh-figures.green.prompt.md
  - history/prompts/efmp-407/crew-efmp-407-u07-refresh_figures.misc.prompt.md
  - specs/content/efmp-407/reviews/unit-07/G2/20261201T005432491Z-gates.json
- - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-bloom-bands.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-concept-graph.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-depth-gate.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-docs-sync.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-figures.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-no-answer-keys.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/check-no-em-dash.txt
+ - specs/content/efmp-407/reviews/unit-07/G2/logs-20261201T005432491Z/validate-content.txt
  - specs/content/efmp-407/tasks.md
- - static/img/figures/efmp-407/unit-07/fig-U7-{1,2,3,4}{,.ur,.dark,.ur.dark}.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-1.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-1.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-1.ur.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-1.ur.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-2.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-2.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-2.ur.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-2.ur.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-3.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-3.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-3.ur.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-3.ur.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-4.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-4.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-4.ur.dark.svg
+ - static/img/figures/efmp-407/unit-07/fig-U7-4.ur.svg
 tests:
  - npm run check:content
 ---
@@ -61,27 +83,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u07-repair_en-r1, repair_en, claude) The Urdu side has only `index.mdx`; the translate job must carry the "section 6.2 (Curriculum Reform), policy action 5" locator into the Urdu topic-01.
 - (efmp-407-u07-repair_en, repair_en, claude) G3 needs a fresh independent review of commits b02ba6e6e and a9c118a0a; the r1 report is now stale.
 
+
 ## Response snapshot
 
-Redrew EFMP-407 Unit 7's four placed SVG schematics to the four-layer improved standard and newly authored their four RTL Urdu twins (none existed) with derived dark variants, refreshing G2 evidence and logging a stale-G3 row, with the content gates passing.
+Redrew EFMP-407 Unit 7's four placed SVG schematics to the four-layer improved standard with newly authored RTL Urdu twins and derived dark variants, refreshed G2 evidence and logged a stale-G3 row, with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: refresh_figures for EFMP-407 Unit 7 by qwen (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 24 file(s), listed above.
+- Files: 28 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew EFMP-407 Unit 7's four placed SVG schematics to the four-layer improved standard and newly authored their four RTL Urdu twins (none existed) with derived dark variants, refreshing G2 evidence and logging a stale-G3 row, with the content gates passing.
+- Shipped / changed: Redrew EFMP-407 Unit 7's four placed SVG schematics to the four-layer improved standard with newly authored RTL Urdu twins and derived dark variants, refreshed G2 evidence and logged a stale-G3 row, with all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 7 had no prior .ur.svg twins; the four Urdu twins are newly authored proposals needing G4/G5 reconciliation. "Jumani and Abbasi" is جمانی اور عباسی and "B.Ed" بی ایڈ (proposals, not mirror text).
-  - Fresh independent G3 still owed (latest ⏳ CMY 2026-11-27 predates the redraw; stale-G3 ▢ row appended); the repair_en handoff to carry the NEP 2009 section 6.2 locator into Urdu topic-01 remains open.
-  - fig-U7-1 is a vertical timeline: its Urdu twin mirrors once (year column right, time top to bottom). Tables' row-label columns sit right; fig-U7-3's dashed feedback loop flips left. Centered single-line node labels keep text-anchor="middle".
+  - The four Urdu twins are newly authored proposals (no prior .ur.svg existed); G4/G5 must reconcile them, especially جمانی اور عباسی (Jumani and Abbasi) and بی ایڈ (B.Ed).
+  - Fresh independent G3 still owed (latest ⏳ CMY 2026-11-27 predates the redraw; ▢ stale-G3 row appended); the repair_en handoff to carry the NEP 2009 section 6.2 locator into Urdu topic-01 remains open.
+  - fig-U7-1 is a vertical timeline so its Urdu twin mirrors once (year column right), not the twice-LTR rule for horizontal number lines; fig-U7-5 banner is a placed raster left untouched.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
