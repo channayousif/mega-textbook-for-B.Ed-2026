@@ -28,18 +28,18 @@ files:
  - specs/content/geng-300/reviews/unit-02/G2/logs-20261201T055747873Z/check-no-em-dash.txt
  - specs/content/geng-300/reviews/unit-02/G2/logs-20261201T055747873Z/validate-content.txt
  - specs/content/geng-300/tasks.md
- - static/img/figures/geng-300/unit-02/fig-U2-1.svg
  - static/img/figures/geng-300/unit-02/fig-U2-1.dark.svg
- - static/img/figures/geng-300/unit-02/fig-U2-2.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-1.svg
  - static/img/figures/geng-300/unit-02/fig-U2-2.dark.svg
- - static/img/figures/geng-300/unit-02/fig-U2-3.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-2.svg
  - static/img/figures/geng-300/unit-02/fig-U2-3.dark.svg
- - static/img/figures/geng-300/unit-02/fig-U2-4.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-3.svg
  - static/img/figures/geng-300/unit-02/fig-U2-4.dark.svg
- - static/img/figures/geng-300/unit-02/fig-U2-5.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-4.svg
  - static/img/figures/geng-300/unit-02/fig-U2-5.dark.svg
- - static/img/figures/geng-300/unit-02/fig-U2-6.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-5.svg
  - static/img/figures/geng-300/unit-02/fig-U2-6.dark.svg
+ - static/img/figures/geng-300/unit-02/fig-U2-6.svg
 tests:
  - npm run check:content
 ---
@@ -79,27 +79,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-300-u02-plan_illustrations, plan_illustrations, claude) Once fig-U2-7 to fig-U2-10 are placed, the illustrate job must refresh the G2 evidence again (`node scripts/prepare-gate-evidence.mjs GENG-300 2` and repoint the tasks.md row).
 - (geng-300-u02-repair_en-r1-conflict1, fix, codex) Existing owner escalations remain open; fresh G3 review requires owner authorisation.
 
+
 ## Response snapshot
 
-Redrew GENG-300 Unit 2's six placed SVG schematics (fig-U2-1..6) to the four-layer improved standard with derived dark variants, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates passing. The course is English-only (no .ur.svg twins, no i18n unit-02 directory), so no Urdu rebuild was needed; fig-U2-7..10 stay placed rasters.
+Redrew all six GENG-300 Unit 2 SVG schematics to the four-layer improved standard with derived dark twins, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
 
 ## Outcome
 
 - Impact: refresh_figures for GENG-300 Unit 2 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14 gates, same as the origin/main baseline).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 24 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew GENG-300 Unit 2's six placed SVG schematics (fig-U2-1..6) to the four-layer improved standard with derived dark variants, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. svg-style-baseline.json untouched; topic MDX, assessments and manifest unchanged.
+- Shipped / changed: Redrew all six GENG-300 Unit 2 SVG schematics to the four-layer improved standard with derived dark twins, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GENG-300 is English-only: no .ur.svg twins and no i18n unit-02 directory exist. If Urdu is ever added, the six redrawn schematics need .ur.svg twins built from the new English geometry (mirror once for the tables, concept map and vertical flow; the flowchart has no horizontal number line).
-  - fresh G3 owed (▢ stale-G3 row appended; latest ⏳ CMY 2026-11-08 predates the redraw). Existing owner escalations from the illustrate and repair jobs remain open; fresh G3 requires owner authorisation.
-  - fig-U2-7..10 remain placed rasters; the redraws add no svg-style-baseline entry; canvas stays 780x470 (pinned by the topic MDX width/height props).
+  - GENG-300 is English-only (no .ur.svg twins, no i18n unit-02 dir); if Urdu is ever added, build the six twins from the new English geometry (mirror once; no horizontal number line here).
+  - fresh G3 owed (▢ stale-G3 row appended; latest ⏳ CMY 2026-11-08 predates the redraw); earlier owner escalations stay open and fresh G3 needs owner authorisation.
+  - fig-U2-7..10 remain placed rasters; the redraws add no svg-style-baseline entry and the canvas stays 780x470 (pinned by the topic MDX width/height props).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
