@@ -1,7 +1,6 @@
 {
  "note": "Units with no flashcard deck: the crew flashcards stage authors specs/studio/flashcards/<course>/unit-NN.json for them. Regenerate: node scripts/build-studio-index.mjs --coverage",
  "units": [
-  "efmp-407/6",
   "efmp-407/7",
   "efmp-407/8",
   "efmp-408/1",
