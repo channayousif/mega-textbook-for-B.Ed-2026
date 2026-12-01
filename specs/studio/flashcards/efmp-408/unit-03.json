@@ -1,0 +1,326 @@
+{
+ "course": "EFMP-408",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Table of Specifications",
+     "definition": "A two-dimensional planning framework that guides the development of an achievement test. One dimension outlines the content areas to be assessed, the other the cognitive levels expected of students."
+    },
+    {
+     "term": "Test blueprint",
+     "definition": "The name a Table of Specifications is often called. Professional test construction begins with building this comprehensive blueprint rather than with writing questions."
+    },
+    {
+     "term": "Content validity",
+     "definition": "The guarantee a blueprint is built to give: that assessment tasks represent a fair, balanced and proportionate sample of the knowledge and skills the curriculum specifies and that were taught in class."
+    },
+    {
+     "term": "Weightage",
+     "definition": "The proportion of total marks allocated to each content area and cognitive level. It is calculated from instructional time, curricular significance and cognitive complexity."
+    },
+    {
+     "term": "Instructional time spent",
+     "definition": "The number of classroom periods or instructional days devoted to a topic, giving a baseline for its relative importance. A topic that took 40% of teaching time should roughly take 40% of the marks."
+    },
+    {
+     "term": "Action verb",
+     "definition": "The verb in a learning objective that, under constructive alignment, dictates the nature of the assessment task. National curriculum SLOs use command words such as recall, explain, calculate and compare."
+    },
+    {
+     "term": "Cognitive mismatch",
+     "definition": "A frequent flaw where the stated objective targets one cognitive level but the question demands another, such as an objective asking students to analyse while the item tests only chronological recall."
+    },
+    {
+     "term": "Student Learning Outcomes",
+     "definition": "The curriculum statements that drafted questions must link directly to, once the Table of Specifications fixes the target marks for each cell of the blueprint."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جدولِ تخصیص",
+     "definition": "دو جہتی منصوبہ بندی کا ڈھانچہ جو کارکردگی آزمائش کی تیاری میں رہنمائی کرتا ہے۔ ایک جہت ان نصابی موضوعات کو بیان کرتی ہے جن کی تشخیص کی جانی ہے، دوسری ان ادراکی سطحوں کو جو طلبہ سے توقع کی جاتی ہے۔"
+    },
+    {
+     "term": "امتحانی خاکہ",
+     "definition": "جدولِ تخصیص کے لیے عام طور پر بولا جانے والا نام۔ پیشہ ورانہ آزمائش سازی سوالات لکھنے سے نہیں، بلکہ ایک جامع امتحانی خاکہ بنانے سے شروع ہوتی ہے۔"
+    },
+    {
+     "term": "مواد کی صداقت",
+     "definition": "وہ یقین جو امتحانی خاکہ دینے کے لیے بنایا جاتا ہے: یعنی تشخیصی کام ان علوم اور مہارتوں کا منصفانہ، متوازن اور متناسب نمونہ پیش کریں جو نصاب میں درج ہیں اور جماعت میں پڑھائے گئے ہیں۔"
+    },
+    {
+     "term": "وزن",
+     "definition": "ہر مواد کے شعبے اور ادراکی سطح کو کل نمبروں میں سے مختص کیا گیا تناسب۔ اس کا حساب تدریسی وقت، نصابی اہمیت اور ادراکی پیچیدگی کی بنیاد پر لگایا جاتا ہے۔"
+    },
+    {
+     "term": "تدریس پر صرف ہونے والا وقت",
+     "definition": "کسی موضوع کے لیے مختص جماعتی پیریڈز یا تدریسی دنوں کی تعداد، جو اس کی نسبتی اہمیت کی بنیاد دیتی ہے۔ جس موضوع نے تدریسی وقت کا 40% لیا، اسے آزمائش کے نمبروں میں بھی تقریباً 40% ملنا چاہیے۔"
+    },
+    {
+     "term": "عملی فعل",
+     "definition": "تعلیمی مقصد میں موجود وہ فعل جو تعمیری ہم آہنگی کے تحت تشخیصی کام کی نوعیت طے کرتا ہے۔ قومی نصاب کے SLOs یاد کریں، وضاحت کریں، حساب لگائیں اور موازنہ کریں جیسے حکمیہ الفاظ استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "ادراکی عدم مطابقت",
+     "definition": "اساتذہ کی آزمائشوں میں ایک عام نقص جس میں بیان کردہ تعلیمی نتیجہ ایک ادراکی سطح کا ہدف رکھتا ہے مگر سوال اصل میں کچھ اور مانگتا ہے، جیسے مقصد تجزیہ کہے اور سوال صرف تاریخ کی یاد داشت جانچے۔"
+    },
+    {
+     "term": "طالب علم کے نتیجہ ہائے تعلم",
+     "definition": "نصاب کے وہ بیانات جن سے لکھے گئے سوالات براہِ راست جڑے ہونے چاہئیں، جب جدولِ تخصیص خاکے کے ہر خانے کے ہدف نمبر طے کر دے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Subjective assessment",
+     "definition": "Items that require learners to construct their own responses, from brief phrases to multi-page essays, rather than select from pre-determined options. They show complex reasoning but unstandardised scoring creates examiner variance."
+    },
+    {
+     "term": "Extended-response essay items",
+     "definition": "Essay items that give students broad freedom to select, organise, integrate and evaluate ideas, deciding for themselves the scope and structure of the response."
+    },
+    {
+     "term": "Restricted-response essay items",
+     "definition": "Essay items that deliberately constrain the nature, length or organisation of the answer by specifying the exact parameters to be addressed."
+    },
+    {
+     "term": "Short-answer items",
+     "definition": "Items answered with a single word, phrase, mathematical calculation, symbol or a concise paragraph of two to three sentences, occupying the middle ground between long essays and rigid objective questions."
+    },
+    {
+     "term": "Marker unreliability",
+     "definition": "The greatest psychometric challenge in subjective testing. Without rigorous controls examiners fall prey to five well-documented scoring biases, so a grade can depend more on who marks the paper than on the student."
+    },
+    {
+     "term": "Halo Effect",
+     "definition": "A scoring bias in which a teacher’s overall impression of a student’s prior record, behaviour or background unconsciously colours the evaluation of the written paper."
+    },
+    {
+     "term": "Mechanics and Presentation Bias",
+     "definition": "The tendency to award higher marks for attractive handwriting, neat margins and polished language than for the same content in messy, hard-to-read script with spelling errors. The topic treats it as a form of the halo effect."
+    },
+    {
+     "term": "Order and Contrast Effects",
+     "definition": "The way a script is judged against those read just before it: a mediocre paper after three brilliant essays receives depressed marks, the same paper after five illiterate ones receives inflated marks."
+    },
+    {
+     "term": "Marker Fatigue and Drift",
+     "definition": "The way standards slip as an examiner grades long runs of booklets late into the night, becoming either excessively harsh or careless, so papers marked on Friday afternoon and Sunday morning are not judged alike."
+    },
+    {
+     "term": "Analytic scoring guide",
+     "definition": "A pre-drafted, point-by-point marking scheme that allocates specific marks to distinct conceptual components of an answer, such as stating the law, naming the variables or describing the setup."
+    }
+   ],
+   "ur": [
+    {
+     "term": "موضوعی تشخیص",
+     "definition": "ایسے سوالات جو سیکھنے والے سے طے شدہ متبادلات میں سے چننے کے بجائے اپنا جواب خود ترتیب دینے کا تقاضا کرتے ہیں، چاہے مختصر جملے ہوں یا متعدد صفحات پر پھیلے انشے۔ یہ پیچیدہ استدلال دکھاتے ہیں مگر غیر معیاری جانچ ممتحن کا فرق پیدا کرتی ہے۔"
+    },
+    {
+     "term": "تفصیلی جواب والے انشائی سوالات",
+     "definition": "انشائی سوالات جو طلبہ کو خیالات کے انتخاب، ترتیب، انضمام اور تجزیے کی وسیع آزادی دیتے ہیں، جس میں وہ خود اپنے جواب کے دائرے اور ساخت کا فیصلہ کرتے ہیں۔"
+    },
+    {
+     "term": "محدود جواب والے انشائی سوالات",
+     "definition": "انشائی سوالات جو جواب کی نوعیت، لمبائی یا ترتیب کو جان بوجھ کر محدود کر دیتے ہیں، یعنی زیرِ بحث آنے والی ٹھیک شرائط پہلے سے طے کر دیتے ہیں۔"
+    },
+    {
+     "term": "مختصر جواباتی سوالات",
+     "definition": "ایسے سوالات جن کا جواب ایک لفظ، فقرہ، حساب، علامت یا دو تین جملوں پر مشتمل مختصر بیان ہو۔ یہ لمبے انشوں اور سخت معروضی سوالات کے درمیان جگہ رکھتے ہیں۔"
+    },
+    {
+     "term": "ممتحن کی عدم اعتماديت",
+     "definition": "موضوعی جانچ کا سب سے بڑا نفسیاتی پیمائشی چیلنج۔ کڑے کنٹرول کے بغیر ممتحن پانچ دستاویزی تعصبوں کا شکار ہو جاتے ہیں، اس لیے نمبر طلبہ کی اصل اہلیت سے زیادہ اس بات پر منحصر ہو سکتے ہیں کہ پرچہ کون جانچ رہا ہے۔"
+    },
+    {
+     "term": "ہالہ اثر",
+     "definition": "جانچ کا وہ تعصب جس میں استاد کو طلبہ کے پچھلے ریکارڈ، رویے یا پس منظر کا مجموعی تاثر لکھے ہوئے جواب کی قدر پیمائی پر بے ہوش مخدوش کر دیتا ہے۔"
+    },
+    {
+     "term": "تحریری بناوٹ اور پیشکش کا تعصب",
+     "definition": "خوبصورت خط، صاف حاشیے اور سلیس زبان پر اسی مواد کے لیے زیادہ نمبر دینا جو بکھرے ہوئے، مشکل سے پڑھے جانے والے خط اور املا کی غلطیوں کے ساتھ پیش ہو۔ یہ ہالہ اثر کی ایک صورت ہے۔"
+    },
+    {
+     "term": "ترتیب اور تقابل کے اثرات",
+     "definition": "پرچے کا فیصلہ اس سے فوراً پہلے پڑھے گئے پرچوں کے مقابلے میں ہو جانا: تین بہترین انشوں کے بعد درمیانہ پرچہ کم نمبر پاتا ہے، جبکہ پانچ ناقص پرچوں کے بعد وہی پرچہ زیادہ نمبر پا لیتا ہے۔"
+    },
+    {
+     "term": "ممتحن کی تھکن اور بھٹکاؤ",
+     "definition": "لمبی ترتیب میں رات گئے تک پرچے جانچتے ہوئے معیار کا گر جانا، جو یا تو انتہائی سخت یا لاپرواہ ہو جاتا ہے، اس لیے جمعہ دوپہر اور اتوار صبح کے پرچے ایک جیسے نہیں جانچے جاتے۔"
+    },
+    {
+     "term": "تجزیاتی رہنمائے نمبرات",
+     "definition": "پہلے سے لکھی گئی مرحلہ وار جانچ رہنمائی جو جواب کے الگ الگ تصوراتی اجزاء پر مخصوص نمبر تقسیم کرتی ہے، جیسے قاعدہ بیان کرنے، متغیرات کے نام لکھنے یا تجرباتی انتظام کی وضاحت پر۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Scoring objectivity",
+     "definition": "What makes a test objective: any two qualified examiners scoring the paper arrive at the exact same total score because the scoring rules leave no room for subjective judgment. It is not about how easy items are."
+    },
+    {
+     "term": "Stem",
+     "definition": "The opening question, statement, problem or stimulus of a multiple-choice item that introduces the task. A high-performing item has a focused, self-contained stem the student understands before reading the options."
+    },
+    {
+     "term": "Alternatives",
+     "definition": "The list of suggested responses in a multiple-choice item from which the learner must choose. It comprises the keyed answer and the distractors."
+    },
+    {
+     "term": "Keyed Answer",
+     "definition": "The single unequivocally correct or best response among an item’s alternatives. It must be indisputably correct according to authoritative curriculum sources."
+    },
+    {
+     "term": "Distractors",
+     "definition": "The incorrect alternatives, also called foils, designed to attract students who lack genuine understanding. Effective ones are never silly or random; they represent authentic, commonly observed student errors."
+    },
+    {
+     "term": "Modified true/false items",
+     "definition": "True/false statements reworked to neutralise guessing: if the statement is false the student crosses out the incorrect underlined word and writes the correct factual term above it, turning a passive 50/50 guess into active retrieval."
+    },
+    {
+     "term": "Premises",
+     "definition": "The left-hand column of a matching exercise, holding the stimuli, problems or definitions. Longer, more detailed text belongs here, on the same single page as the responses."
+    },
+    {
+     "term": "Responses",
+     "definition": "The right-hand column of a matching exercise, holding the answers, terms or symbols each premise is connected to by a specified rule. There should always be more responses than premises."
+    },
+    {
+     "term": "Strict homogeneity",
+     "definition": "The first rule for building matching items: every entry in both columns must belong to the exact same conceptual class, so dates, names, definitions and formulas are never mixed in one matching block."
+    },
+    {
+     "term": "Absolute qualifiers",
+     "definition": "Words such as always, never, all, none and impossible in a true/false statement. Such statements are almost always false in real-world contexts, so they give test-wise students an unintended clue."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جانچ کی معروضیت",
+     "definition": "یہی ایک آزمائش کو معروضی بناتی ہے: اسے جانچنے والے کوئی بھی دو قابل ممتحن بالکل ایک ہی کل نمبر دیتے ہیں، کیونکہ جانچ کے قواعد ذاتی رائے کے لیے گنجائش نہیں چھوڑتے۔ اس کا تعلق سوالات کی آسانی سے نہیں۔"
+    },
+    {
+     "term": "متن سوال",
+     "definition": "کثیر الانتخابی سوال کا ابتدائی سوال، بیان، مسئلہ یا محرک جو یہ واضح کرتا ہے کہ طالب علم سے کیا کرنا ہے۔ اچھے سوال کا متن سوال مرکوز اور خود مکتفی ہوتا ہے۔"
+    },
+    {
+     "term": "متبادلات",
+     "definition": "کثیر الانتخابی سوال میں تجویز کردہ جوابات کی فہرست جس سے سیکھنے والا انتخاب کرتا ہے۔ اس میں درست جواب اور گمراہ کن متبادلات شامل ہوتے ہیں۔"
+    },
+    {
+     "term": "درست جواب",
+     "definition": "کثیر الانتخابی سوال کے متبادلات میں سے واحد بے شک درست یا بہترین جواب۔ مستند نصابی ذرائع کے مطابق اس کی درستی پر کوئی اختلاف نہ ہو۔"
+    },
+    {
+     "term": "گمراہ کن متبادلات",
+     "definition": "کثیر الانتخابی سوال کے غلط متبادلات، جنہیں foils بھی کہتے ہیں اور جو حقیقی سمجھ سے محروم طلبہ کو اپنی طرف کھچتے ہیں۔ مؤثر گمراہ کن متبادلات کبھی بے تکے یا بے ترتیب نہیں ہوتے بلکہ طلبہ کی عام غلطیوں کی نمائندگی کرتے ہیں۔"
+    },
+    {
+     "term": "ترمیم شدہ درست و غلط سوالات",
+     "definition": "درست و غلط جملوں کی وہ صورت جو اندازہ بے اثر کرنے کے لیے بنائی جاتی ہے: جملہ غلط ہو تو طالب علم غلط لفظ کاٹ کر اس کی جگہ درست حقیقی لفظ لکھتا ہے، جس سے غیر فعال 50/50 اندازہ فعال یاد داشت کا کام بن جاتا ہے۔"
+    },
+    {
+     "term": "مقدمات",
+     "definition": "جوڑ ملائیں کی مشق کا بایاں کالم جس میں محرکات، مسائل یا تعریفیں ہوتی ہیں۔ بنانے کے اصول لمبی اور تفصیلی عبارت اسی کالم میں رکھنے اور اسے جوابات کے ساتھ ایک ہی صفحے پر رکھنے کا کہتے ہیں۔"
+    },
+    {
+     "term": "جوابات",
+     "definition": "جوڑ ملائیں کی مشق کا دایاں کالم جس میں وہ جوابات، اصطلاحات یا علامات ہوتی ہیں جن سے ہر مقدمہ ایک طے شدہ اصول کے مطابق جڑتا ہے۔ مقدمات کے مقابلے میں جوابات ہمیشہ زیادہ ہونے چاہئیں۔"
+    },
+    {
+     "term": "سخت یکسانیت",
+     "definition": "جوڑ ملائیں کے سوالات بنانے کا پہلا اصول: دونوں کالموں کا ہر جزو بالکل ایک ہی تصوری صنف سے تعلق رکھے، اس لیے تاریخیں، نام، تعریفیں اور کلیے ایک ہی بلاک میں نہیں ملائی جاتیں۔"
+    },
+    {
+     "term": "قطعی الفاظ",
+     "definition": "درست و غلط جملے میں ہمیشہ، کبھی نہیں، سب، کوئی نہیں اور ناممکن جیسے قطعی الفاظ۔ حقیقی سیاق میں ایسے جملے تقریباً ہمیشہ غلط ہوتے ہیں، اس لیے یہ امتحان میں ہوشیار طلبہ کو غیر ارادی سراغ دے دیتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Hanging stem",
+     "definition": "An unfocused stem reduced to a single incomplete phrase, which forces the student to evaluate four disconnected propositions instead of reading one clearly stated problem."
+    },
+    {
+     "term": "Grammatical parallel",
+     "definition": "The rule that every response option must fit the stem grammatically. Leaving an indefinite article at the end of the stem matches only one option phonetically and gives the answer away."
+    },
+    {
+     "term": "Length bias",
+     "definition": "The flaw of writing the keyed option two to three times longer than the distractors, because the teacher qualified it carefully and jotted the others down hastily. Test-wise students pick the longest option when in doubt."
+    },
+    {
+     "term": "Test-wiseness",
+     "definition": "What a sloppy paper measures instead of subject mastery: the ability to exploit giveaway clues, work out puzzle-like wording and decipher language rather than show what one knows."
+    },
+    {
+     "term": "Inter-item cueing",
+     "definition": "A defect in which information given in one test question accidentally reveals the answer to another question on the same paper. Papers must be cross-checked so that items stay completely independent."
+    },
+    {
+     "term": "Double-negative phrasing",
+     "definition": "A stem built on two negatives, which causes severe cognitive interference under examination stress because students overlook the negative word. Such phrasing must be prohibited entirely."
+    },
+    {
+     "term": "Item Review Checklist",
+     "definition": "A systematic peer review of every item before printing, adapted from the AKU-EB and IBA Sukkur test development guidelines. Its checkpoints cover construct focus, stem clarity, negative words, option independence, clue elimination and distractor plausibility."
+    },
+    {
+     "term": "Mutually exclusive option overlaps",
+     "definition": "The defect of numerical options whose ranges share an endpoint, so a student whose calculation lands exactly on that number cannot choose. Corrected ranges run 1 to 5, 6 to 10, 11 to 15 and 16 to 20."
+    },
+    {
+     "term": "Item sanitisation",
+     "definition": "Auditing an authentic flawed item, naming every psychometric violation in it, and rewriting it as an exemplary four-option question that assesses genuine understanding without clues or tricks."
+    }
+   ],
+   "ur": [
+    {
+     "term": "لٹکتے متن سوال",
+     "definition": "ایسا غیر مرکوز متن سوال جو ایک ادھورے فقرے پر مشتمل ہو اور طالب علم کو چار غیر مربوط بیانات کی قدر پیمائی پر مجبور کر دے، جبکہ مسئلہ واضح اور مکمل طور پر بیان ہی نہیں ہوا۔"
+    },
+    {
+     "term": "سخت قواعدی مطابقت",
+     "definition": "یہ اصول کہ ہر جوابی متبادل کا متن سوال کے ساتھ قواعدی طور پر ٹھیک بیٹھنا ضروری ہے۔ متن سوال کے آخر میں چھوڑا گیا غیر معین حرفِ تعریف آواز سے صرف ایک متبادل سے میل کھاتا ہے اور جواب ظاہر کر دیتا ہے۔"
+    },
+    {
+     "term": "لمبائی کا تعصب",
+     "definition": "یہ نقص کہ درست متبادل گمراہ کن متبادلات سے دو تین گنا لمبا لکھا جائے، کیونکہ استاد نے اسے قیود کے ساتھ درست بنایا مگر باقی جلدی میں لکھے۔ ہوشیار طلبہ شک میں سب سے لمبا متبادل چن لیتے ہیں۔"
+    },
+    {
+     "term": "امتحانی چالاکی",
+     "definition": "لاپروائی سے لکھے گئے پرچے کی وہ ناپی ہوئی صلاحیت جو مضمون پر گرفت کی جگہ سامنے آتی ہے: جواب ظاہر کرنے والے سراغوں سے فائدہ اٹھانے، الجھی ہوئی عبارت سلجھانے اور پہیلیاں بوجھنے کی پھرتی۔"
+    },
+    {
+     "term": "سوالات کے درمیان اشارہ",
+     "definition": "ایسا نقص کہ ایک امتحانی سوال میں دی گئی معلومات اتفاقاً اسی پرچے کے کسی دوسرے سوال کا جواب ظاہر کر دیں۔ پرچوں کی منظم باہمی جانچ ضروری ہے تاکہ سوالات ایک دوسرے سے مکمل طور پر آزاد رہیں۔"
+    },
+    {
+     "term": "دوہری منفی عبارت",
+     "definition": "دو نفیوں پر کھڑا متن سوال، جو امتحان کے دباؤ میں شدید ذہنی مداخلت پیدا کرتا ہے کیونکہ طلبہ منفی لفظ نظر انداز کر کے پہلا درست بیان چن لیتے ہیں۔ ایسی عبارت پر مکمل پابندی ہونی چاہیے۔"
+    },
+    {
+     "term": "سوالات کے جائزے کی فہرست",
+     "definition": "پرچہ چھاپنے سے پہلے ہر سوال کا ساتھیوں سے منظم جائزہ، جو AKU-EB اور IBA سکھر کے رہنما اصولوں سے اخذ کی گئی ہے۔ اس کے چھ نکتے تصور پر توجہ، متن سوال کی وضاحت، منفی الفاظ، متبادلات کی خود مختاری، سراغوں کا خاتمہ اور گمراہ کن متبادلات کی قابلِ یقینی ہیں۔"
+    },
+    {
+     "term": "باہم خارج متبادلات کا ایک دوسرے پر چڑھ جانا",
+     "definition": "یہ نقص کہ عددی متبادلات کی حدود آپس میں مل جائیں، جس سے جس طالب علم کا حساب ٹھیک اسی عدد پر آئے وہ انتخاب نہیں کر سکتا۔ درست حدود ایسی ہوتی ہیں جو آپس میں نہیں ملتیں۔"
+    },
+    {
+     "term": "مکمل اصلاح",
+     "definition": "ناقص سوال کے ہر تکنیکی، قواعدی اور ادراکی نقص کی نشاندہی کر کے اسے دوبارہ ایک واضح، چار متوازی متبادلات والے اور سراغوں سے پاک سوال میں بدلنا، جو حقیقی فہم کی تشخیص کرے۔"
+    }
+   ]
+  }
+ }
+}

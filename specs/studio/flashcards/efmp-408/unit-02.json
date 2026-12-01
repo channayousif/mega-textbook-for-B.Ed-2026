@@ -1,0 +1,248 @@
+{
+ "course": "EFMP-408",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Instructional objective",
+     "definition": "A precise statement of what learners will be able to do by the end of a lesson, a unit or a course. It is written in observable and measurable language so that a teacher can look at pupil work and decide whether the objective has been met."
+    },
+    {
+     "term": "Bloom's Taxonomy",
+     "definition": "The most widely used framework for ordering those actions by difficulty. It groups cognitive tasks into six levels, from the recall of facts to the creation of something new, and each level has its own command verbs."
+    },
+    {
+     "term": "Command word",
+     "definition": "A verb that names an observable action. The HEC guide requires one in a learning outcome, and it is what makes an objective assessable: an objective without it cannot be checked in pupil work."
+    },
+    {
+     "term": "Learning outcome",
+     "definition": "A statement of what students should know, be able to do, or be able to demonstrate after completing a lesson or course. The HEC guide stresses that it must name an observable action."
+    },
+    {
+     "term": "Vague objective",
+     "definition": "An objective that names content or a textbook heading instead of what the learner will do with that content. It could be assessed by a recall test, a problem-solving task or an essay, and the teacher would not know which."
+    },
+    {
+     "term": "Cognitive domain",
+     "definition": "One of the three types of learning outcome, concerning knowledge and mental skills. It is the domain most classroom tests assess, and the domain that Bloom orders from Remember to Create."
+    },
+    {
+     "term": "Affective domain",
+     "definition": "Learning outcomes concerning growth in feelings: attitudes, motivation, values and appreciation. In a Pakistani classroom such objectives can support discipline, cooperation and care for living things."
+    },
+    {
+     "term": "Psychomotor domain",
+     "definition": "Learning outcomes concerning manual and physical skills. In science and practical subjects, psychomotor objectives are often the real point of a lesson."
+    },
+    {
+     "term": "Alignment",
+     "definition": "The condition in which the objective, the teaching activity and the assessment item all demand the same kind of thinking. When it breaks, pupils are assessed on something they were never taught to do."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تدریسی مقصد",
+     "definition": "یہ واضح اور قطعی بیان کہ سیکھنے والے کسی سبق، یونٹ یا کورس کے اختتام پر کیا کرنے کے قابل ہو جائیں گے۔ یہ مشاہدے اور پیمائش کے قابل زبان میں لکھا جاتا ہے تاکہ استاد طالب علم کا کام دیکھ کر فیصلہ کر سکے کہ مقصد پورا ہوا یا نہیں۔"
+    },
+    {
+     "term": "بلوم کی درجہ بندی",
+     "definition": "افعال کو مشکل کے لحاظ سے ترتیب دینے کا سب سے زیادہ استعمال ہونے والا فریم ورک، جو ادراکی کاموں کو حقائق یاد کرنے سے لے کر کوئی نئی چیز تخلیق کرنے تک چھ سطحوں میں تقسیم کرتا ہے۔"
+    },
+    {
+     "term": "فعال فعل",
+     "definition": "وہ فعل جو کسی مشاہدہ پذیر عمل کا نام لیتا ہے اور یہی چیز مقصد کو قابلِ جانچ بناتی ہے۔ جس مقصد میں فعال فعل نہ ہو، استاد یہ نہیں جان سکتا کہ مطلوبہ عمل ہوا یا نہیں۔"
+    },
+    {
+     "term": "نتیجہ ہائے تعلم",
+     "definition": "یہ بیان کہ طلبہ کو سبق یا کورس مکمل کرنے کے بعد کیا جاننا چاہیے، کیا کرنے کے قابل ہونا چاہیے، یا کیا مظاہرہ کرنے کے قابل ہونا چاہیے۔ اس میں ایسا فعال فعل ہونا چاہیے جو مشاہدہ پذیر عمل کو ظاہر کرے۔"
+    },
+    {
+     "term": "مبہم مقصد",
+     "definition": "ایسا مقصد جو مواد یا درسی کتاب کے عنوان کا نام لیتا ہے مگر یہ نہیں بتاتا کہ سیکھنے والا اس مواد کے ساتھ کیا کرے گا۔ ایسا مقصد نہ استاد کو پڑھانے کی رہنمائی کرتا ہے نہ ممتحن کو جانچ کی۔"
+    },
+    {
+     "term": "ادراکی شعبہ",
+     "definition": "سیکھنے کے نتائج کی وہ قسم جو علم اور ذہنی مہارتوں سے متعلق ہے۔ زیادہ تر جماعتی امتحانات اسی شعبے کو جانچتے ہیں اور بلوم کی درجہ بندی اسی کو ترتیب دیتی ہے۔"
+    },
+    {
+     "term": "جذباتی شعبہ",
+     "definition": "سیکھنے کے نتائج کی وہ قسم جو احساسات، رویوں، ترغیب اور اقدار کے فروغ سے متعلق ہے۔ پاکستانی کلاس روم میں اس کے مقاصد نظم و ضبط، باہمی تعاون اور جانداروں کے تحفظ میں مدد دے سکتے ہیں۔"
+    },
+    {
+     "term": "حرکی شعبہ",
+     "definition": "سیکھنے کے نتائج کی وہ قسم جو دستی اور جسمانی مہارتوں سے متعلق ہے۔ سائنس اور عملی مضامین میں حرکی مقاصد اکثر سبق کا اصل مرکز ہوتے ہیں۔"
+    },
+    {
+     "term": "ہم آہنگی",
+     "definition": "مقصد، تدریسی سرگرمی اور تشخیصی سوال، تینوں کا ایک ہی نوعیت کی سوچ کا تقاضا کرنا۔ جب یہ نہ ہو تو طلبہ سے ایسی چیز کی جانچ کی جاتی ہے جو انہیں کبھی سکھائی ہی نہیں گئی۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Validity",
+     "definition": "The degree to which the evidence from a test supports the inference a teacher wants to make. A score is not simply good or bad; it is good or bad for a particular use."
+    },
+    {
+     "term": "Reliability",
+     "definition": "The consistency of a measurement. A test is reliable when it gives roughly the same result on another occasion, in another form, or under another marker."
+    },
+    {
+     "term": "Content validity",
+     "definition": "Whether a test adequately samples the content that was taught. A paper that gives most of its items to one part of a unit while ignoring the rest has weak content validity."
+    },
+    {
+     "term": "Construct validity",
+     "definition": "Whether a test measures the skill or trait it claims to measure. If every item depends on a long English passage, a test of scientific reasoning may be measuring language instead."
+    },
+    {
+     "term": "Criterion validity",
+     "definition": "Whether performance on a test relates to an external criterion. Concurrent criterion validity asks about agreement with another accepted measure taken at the same time; predictive validity asks about later performance."
+    },
+    {
+     "term": "Test-retest reliability",
+     "definition": "Consistency shown by giving the same test to the same pupils on two occasions a short time apart and comparing the scores. It is low when a test is too short, its items are ambiguous, or conditions change."
+    },
+    {
+     "term": "Inter-rater reliability",
+     "definition": "The agreement between two or more teachers who mark the same scripts. Subjective items such as essays are especially vulnerable, because one teacher marking a script as good can be another marking it average."
+    },
+    {
+     "term": "Table of specifications",
+     "definition": "The standard tool for protecting content validity: a table that matches the items of a paper to the topics that were taught and to the levels of thinking they demand."
+    },
+    {
+     "term": "Rubric",
+     "definition": "A marking scheme with descriptors for each level. Giving two teachers the same analytic rubric before they re-mark raises inter-rater reliability without changing the test itself."
+    }
+   ],
+   "ur": [
+    {
+     "term": "صداقت",
+     "definition": "یہ حد کہ کسی ٹیسٹ کے شواہد اس نتیجے یا استدلال کی کس حد تک تائید کرتے ہیں جو استاد اس سے اخذ کرنا چاہتا ہے۔ یہ ٹیسٹ کی ذاتی صفت نہیں بلکہ اسکورز سے اخذ کردہ تشریحات کی صفت ہے۔"
+    },
+    {
+     "term": "اعتماديت",
+     "definition": "کسی پیمائش کی مستقل مزاجی اور یکسانیت؛ ٹیسٹ اس وقت قابلِ اعتماد ہے جب وہ دوسرے موقع پر، دوسری مساوی شکل میں یا دوسرے ممتحن کے چیک کرنے پر بھی تقریباً وہی نتائج دے۔"
+    },
+    {
+     "term": "مواد کی صداقت",
+     "definition": "کیا ٹیسٹ پڑھائے گئے مواد کی مناسب نمائندگی کرتا ہے۔ جو پرچہ یونٹ کے بیشتر حصے کو چھوڑ کر زیادہ سوالات ایک ہی حصے سے رکھے، اس کی مواد کی صداقت کمزور ہوتی ہے۔"
+    },
+    {
+     "term": "مفہومی صداقت",
+     "definition": "کیا ٹیسٹ واقعی اسی مہارت یا ذہنی صفت کی پیمائش کر رہا ہے جس کا اسے دعویٰ ہے۔ اگر ہر سوال میں انگریزی کی لمبی عبارت ہو تو سائنسی استدلال کا ٹیسٹ زبان کی تفہیم بن جاتا ہے۔"
+    },
+    {
+     "term": "کسوٹی صداقت",
+     "definition": "کیا ٹیسٹ کی کارکردگی کا کسی بیرونی معیار یا کسوٹی سے تعلق بنتا ہے؛ ہم وقت قسم اسی وقت لیے گئے دوسرے پیمانے سے مطابقت دیکھتی ہے اور پیشین گوئی قسم بعد کی کارکردگی۔"
+    },
+    {
+     "term": "مکرر آزمائشی اعتماد",
+     "definition": "وہی ٹیسٹ مختصر وقفے کے بعد انہی طلبہ کو دوبارہ دے کر دونوں اسکورز کا موازنہ کرنے سے ناپی جانے والی یکسانیت؛ ٹیسٹ کے چھوٹا، سوالات کے مبہم یا حالات بدلنے سے یہ گر جاتا ہے۔"
+    },
+    {
+     "term": "بین الممتحن اعتماد",
+     "definition": "دو یا زیادہ اساتذہ کے ایک ہی جوابی کاپیاں چیک کر کے دیے گئے نمبروں کا اتفاق۔ مضامین اور کھلے سوالات اس میں زیادہ کمزور ہوتے ہیں، اور واضح اوصاف اس کا بنیادی دفاع ہے۔"
+    },
+    {
+     "term": "جدولِ تخصیص",
+     "definition": "ایک جدول جو سوالات کو تدریسی موضوعات اور ادراکی سطحوں سے ملاتا ہے؛ یہ مواد کی صداقت کے تحفظ کا بنیادی ذریعہ ہے۔"
+    },
+    {
+     "term": "معیارِ جانچ",
+     "definition": "ہر سطح کے واضح اوصاف پر مشتمل شفاف اسکیم، جو بین الممتحن اعتماد کا بنیادی دفاع ہے۔ ایک ہی معیارِ جانچ پر دوبارہ چیکنگ سے نمبر قریب آ جاتے ہیں مگر پرچہ نہیں بدلتا۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Practicality",
+     "definition": "Whether a test can be administered, scored and used with the resources a school actually has. A test that is valid in principle but impossible to run is of no use to the pupils who sit it."
+    },
+    {
+     "term": "Usability",
+     "definition": "The partner of practicality. A test is usable when its results are easy to record, easy to interpret and useful to the people who act on them: the teacher, the head teacher and the parents."
+    },
+    {
+     "term": "Fairness",
+     "definition": "Every pupil having a genuine opportunity to show what they know and can do. A fair test does not favour pupils because of their language, gender, neighbourhood, school or disability."
+    },
+    {
+     "term": "Bias",
+     "definition": "Any feature of a test that systematically advantages one group of pupils over another for reasons unrelated to the skill being measured."
+    },
+    {
+     "term": "Language bias",
+     "definition": "Items written in formal English for Urdu-medium pupils, or in a regional language unfamiliar to some pupils, so that a science item ends up measuring reading rather than science."
+    },
+    {
+     "term": "Cultural and experiential bias",
+     "definition": "Items that assume experience with travel, airports, snow, foreign currency or city life, so a pupil can fail an item because of an unfamiliar context rather than the subject."
+    },
+    {
+     "term": "Gender bias",
+     "definition": "Examples that show only boys as doctors and only girls as nurses, or questions that assume one gender is naturally better at a subject."
+    },
+    {
+     "term": "Socio-economic bias",
+     "definition": "Items that assume access to books, the internet, tutoring or a quiet room to study."
+    },
+    {
+     "term": "Disability bias",
+     "definition": "A paper that cannot be read by a pupil with low vision, or a timed test that penalises a pupil who writes slowly for a physical reason."
+    },
+    {
+     "term": "Teaching-to-the-test bias",
+     "definition": "When a test covers only what the teacher happened to teach, pupils who had a different teacher or a disrupted year are penalised for circumstances beyond their control."
+    }
+   ],
+   "ur": [
+    {
+     "term": "عملی قابلیت",
+     "definition": "یہ پوچھتی ہے کہ ٹیسٹ کو اسکول کے پاس حقیقت میں موجود وسائل کے ساتھ منعقد، چیک اور استعمال کیا جا سکتا ہے یا نہیں۔ اصولی طور پر صادق ٹیسٹ بھی اگر منعقد نہ ہو سکے تو طلبہ کے کام کا نہیں ہوتا۔"
+    },
+    {
+     "term": "قابلِ استعمال ہونا",
+     "definition": "عملی قابلیت کا ہم سفر؛ ٹیسٹ اس وقت قابلِ استعمال ہے جب اس کے نتائج قلمبند کرنا آسان، ان کی تشریح سہل، اور وہ استاد، ہیڈ ماسٹر اور والدین کے لیے مفید ہوں جو ان پر عمل کرتے ہیں۔"
+    },
+    {
+     "term": "انصاف",
+     "definition": "ہر طالب علم کو یہ دکھانے کا حقیقی اور مساوی موقع ملے کہ وہ کیا جانتا ہے اور کیا کر سکتا ہے۔ منصفانہ ٹیسٹ زبان، جنس، محلے، اسکول یا معذوری کی بنیاد پر کسی کی طرفداری نہیں کرتا۔"
+    },
+    {
+     "term": "تعصب",
+     "definition": "ٹیسٹ کی وہ صفت جو ناپی جانے والی مہارت کے علاوہ کسی غیر متعلقہ وجہ سے طلبہ کے ایک گروہ کو دوسرے گروہ پر منظم انداز میں برتری یا نقصان پہنچاتی ہے۔"
+    },
+    {
+     "term": "لسانی تعصب",
+     "definition": "اردو میڈیم طلبہ کے لیے مشکل اور باضابطہ انگریزی میں، یا کسی ایسی علاقائی زبان میں سوال دینا جس سے کچھ بچے ناواقف ہوں؛ اس صورت میں سائنس کا سوال زبان کی فہم ناپنے لگتا ہے۔"
+    },
+    {
+     "term": "ثقافتی اور تجرباتی تعصب",
+     "definition": "ایسے سوالات جو ہوائی سفر، ہوائی اڈوں، برف باری، غیر ملکی کرنسی یا جدید شہری زندگی کا تجربہ پہلے سے فرض کر لیں، تاکہ طالب علم غیر مانوس سیاق کی وجہ سے ناکام ہو۔"
+    },
+    {
+     "term": "صنفی تعصب",
+     "definition": "ایسی مثالیں جن میں صرف لڑکوں کو ڈاکٹر اور صرف لڑکیوں کو نرس دکھایا گیا ہو، یا سوالات جو یہ فرض کر لیں کہ ایک جنس فطری طور پر کسی مضمون میں دوسری سے بہتر ہے۔"
+    },
+    {
+     "term": "معاشرتی و معاشی تعصب",
+     "definition": "ایسے سوالات جو کتابوں، انٹرنیٹ، ٹیوشن یا پڑھائی کے لیے پرسکون کمرے کی دستیابی کو پہلے سے فرض کر لیں۔"
+    },
+    {
+     "term": "معذوری سے متعلق تعصب",
+     "definition": "ایسا پرچہ جسے کمزور نظر والا طالب علم نہ پڑھ سکے، یا وقت کا ایسا سخت امتحان جو جسمانی مجبوری سے آہستہ لکھنے والے طالب علم کو غیر منصفانہ طور پر پیچھے چھوڑ دے۔"
+    },
+    {
+     "term": "امتحان کے مطابق محدود تدریس کا تعصب",
+     "definition": "جب ٹیسٹ صرف اسی چیز کا احاطہ کرے جو استاد اتفاقاً پڑھا چکا ہے، تو جن طلبہ کا استاد مختلف تھا یا جن کا سال متاثر رہا، وہ اپنے اختیار سے باہر حالات کی سزا پاتے ہیں۔"
+    }
+   ]
+  }
+ }
+}
