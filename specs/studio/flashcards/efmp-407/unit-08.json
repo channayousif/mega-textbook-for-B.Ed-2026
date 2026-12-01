@@ -1,0 +1,178 @@
+{
+ "course": "EFMP-407",
+ "unit": 8,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "School sustainability project",
+     "definition": "A structured, collaborative investigation and intervention, unlike a standalone event: pupils identify a genuine environmental or social challenge, design solutions, take collective action, monitor measurable indicators over time and evaluate their long-term impact."
+    },
+    {
+     "term": "Whole School Approach",
+     "definition": "The approach Wals et al. (2024) say sustainable schooling requires: sustainability is not confined to textbook chapters or isolated speeches, and learning connects four interrelated dimensions of school life."
+    },
+    {
+     "term": "Curriculum and pedagogy",
+     "definition": "The first dimension of a Whole School Approach: classroom lessons that engage pupils in authentic inquiry and critical problem-solving."
+    },
+    {
+     "term": "Campus operations",
+     "definition": "The dimension of a Whole School Approach in which the school's physical resources, including drinking water, electricity, vegetation and solid waste, are managed responsibly."
+    },
+    {
+     "term": "School ethos and culture",
+     "definition": "The dimension of a Whole School Approach in which teachers, pupils and staff build daily habits of care, equity and shared responsibility."
+    },
+    {
+     "term": "Community links",
+     "definition": "The dimension of a Whole School Approach in which the school works actively with families, local elders and civic institutions."
+    },
+    {
+     "term": "Baseline evidence",
+     "definition": "The evidence pupils collect in the first stage through observation walks, surveys or interviews, so the project grows out of their own school and surroundings instead of a generic idea copied from a textbook."
+    },
+    {
+     "term": "Project Plan Matrix",
+     "definition": "The five-column table a teacher constructs with the class before launching an initiative: task, who is responsible, timeline, resources needed and success indicator, so every task has a named person, a bounded time and a clear verification indicator."
+    },
+    {
+     "term": "Measurable indicators",
+     "definition": "Simple, verifiable signs of progress that pupils can record independently: resource indicators such as litres of water saved, ecological indicators such as saplings surviving, and social or behavioural indicators such as pupils on care rosters."
+    },
+    {
+     "term": "Continuous monitoring",
+     "definition": "An ongoing habit of scientific observation and civic stewardship rather than a single examination at the end of the year; without it, enthusiasm fades within days of the initial event and problems such as pest attacks or broken pipes are not caught early."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسکول کا پائیداری کا منصوبہ",
+     "definition": "کوئی الگ تھلگ تقریب نہیں بلکہ ایک منظم، مشترکہ تحقیق اور مداخلت، جس میں بچے کسی حقیقی ماحولیاتی یا سماجی مسئلے کی نشاندہی کرتے ہیں، حل تجویز کرتے ہیں، مل کر عمل کرتے ہیں، وقت کے ساتھ قابلِ پیمائش اشاریوں کی نگرانی کرتے ہیں اور اپنے طویل مدتی اثر کا جائزہ لیتے ہیں۔"
+    },
+    {
+     "term": "مکمل اسکول کا نقطۂ نظر",
+     "definition": "وہ نقطۂ نظر جو Wals et al. (2024) کے مطابق پائیدار تعلیم کے لیے ضروری ہے: پائیداری درسی کتاب کے ابواب یا الگ تھلگ تقریروں تک محدود نہیں رہتی، بلکہ سیکھنا اسکول کی زندگی کے چار باہم مربوط پہلوؤں کو جوڑتا ہے۔"
+    },
+    {
+     "term": "نصاب اور تدریسیات",
+     "definition": "مکمل اسکول کے نقطۂ نظر کا پہلا پہلو: جماعت کے اسباق جو بچوں کو حقیقی تحقیق اور تنقیدی انداز میں مسئلہ حل کرنے میں مشغول کرتے ہیں۔"
+    },
+    {
+     "term": "احاطے کا انتظام",
+     "definition": "مکمل اسکول کے نقطۂ نظر کا وہ پہلو جس میں اسکول کے مادی وسائل، جن میں پینے کا پانی، بجلی، سبزہ اور ٹھوس کچرا شامل ہیں، ذمہ داری سے سنبھالے جاتے ہیں۔"
+    },
+    {
+     "term": "اسکول کا مزاج اور ثقافت",
+     "definition": "مکمل اسکول کے نقطۂ نظر کا وہ پہلو جس میں اساتذہ، بچے اور عملہ دیکھ بھال، انصاف اور مشترکہ ذمہ داری کی روزمرہ عادات بناتے ہیں۔"
+    },
+    {
+     "term": "برادری سے روابط",
+     "definition": "مکمل اسکول کے نقطۂ نظر کا وہ پہلو جس میں اسکول خاندانوں، مقامی بزرگوں اور شہری اداروں کے ساتھ فعال طور پر کام کرتا ہے۔"
+    },
+    {
+     "term": "ابتدائی شواہد",
+     "definition": "چکر کے پہلے مرحلے میں بچوں کا جمع کردہ شواہد، جو مشاہداتی سیر، سروے یا انٹرویو کے ذریعے ملتا ہے، تاکہ منصوبہ درسی کتاب سے عام خیال نقل کرنے کے بجائے اپنے قریبی اسکول اور مقامی ماحول کی چھان بین سے نکلے۔"
+    },
+    {
+     "term": "منصوبے کا خاکہ",
+     "definition": "وہ پانچ کالموں والا خاکہ جو کوئی اقدام شروع کرنے سے پہلے استاد جماعت کے ساتھ مل کر بناتا ہے: کام، ذمہ دار، نظام الاوقات، درکار وسائل اور کامیابی کا اشاریہ، تاکہ ہر کام کے ساتھ نامزد فرد، محدود وقت اور جانچ کا واضح اشاریہ موجود ہو۔"
+    },
+    {
+     "term": "قابلِ پیمائش اشاریے",
+     "definition": "کامیابی کے سادہ اور قابلِ تصدیق اشاریے جو بچے خود درج کر سکیں: وسائل کے اشاریے جیسے بچایا گیا پانی، ماحولیاتی اشاریے جیسے بچ جانے والے پودے، اور سماجی و رویے کے اشاریے جیسے دیکھ بھال کی فہرستوں میں حصہ لینے والے بچے۔"
+    },
+    {
+     "term": "مسلسل نگرانی",
+     "definition": "سال کے آخر میں ایک بار کے امتحان کے بجائے سائنسی مشاہدے اور شہری نگہبانی کی ایک مسلسل عادت؛ اس کے بغیر ابتدائی تقریب کے چند دنوں کے اندر ہی جوش ماند پڑ جاتا ہے اور پودوں پر کیڑوں کا حملہ یا ٹوٹے پائپ جیسے مسائل جلد پکڑے نہیں جاتے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "School Management Committee (SMC)",
+     "definition": "The committee Section 16 of the Sindh Right of Children to Free and Compulsory Education Act, 2013 requires every government school to form: nine members headed by the principal or head teacher, with equal representation from teachers, parents, local government officials and school management."
+    },
+    {
+     "term": "School Improvement Plan (SIP)",
+     "definition": "The formal plan the SMC is legally tasked with preparing and recommending. Integrating a sustainability project into the school's annual plan gives it official authority, community oversight and access to approved school maintenance grants."
+    },
+    {
+     "term": "Contextual ecological knowledge",
+     "definition": "One of the two benefits of inviting the community in: local farmers, elders and artisans hold generations of accumulated knowledge about local soil conditions, groundwater fluctuations, seasonal weather patterns and native plant resilience that no generic textbook contains."
+    },
+    {
+     "term": "Social ownership and sustained protection",
+     "definition": "The other benefit of community involvement: when community members help build a school facility, whether a rainwater harvesting tank, a compost bed or a tree grove, they protect it from vandalism, animal grazing and neglect during holidays."
+    },
+    {
+     "term": "Information (Passive audience)",
+     "definition": "The lowest degree on the participation spectrum: the school simply informs community members of decisions already made, as when parents sit in rows at an annual function, listen and applaud, with no voice, no decision-making power and no ongoing responsibility."
+    },
+    {
+     "term": "Consultation",
+     "definition": "The middle degree of community participation: the school asks community members for their opinions through a survey or discussion, but school staff retain total control over whether those opinions are used."
+    },
+    {
+     "term": "Collaboration and co-ownership",
+     "definition": "Active partnership, the fullest degree of participation: parents, local elders and civic leaders work side by side with teachers and pupils from the beginning, share resources, make joint management decisions and co-evaluate results. Lasting initiatives occur when participation moves toward it."
+    },
+    {
+     "term": "Reporting",
+     "definition": "The bridge between action and sustained institutional habit: projects often fizzle out silently when nobody outside the classroom knows what was accomplished. Its four purposes are transparency and accountability, pedagogical validation, evidence-based improvement and community mobilization."
+    },
+    {
+     "term": "Transparency and accountability",
+     "definition": "The first purpose of reporting: showing parents, the SMC and district officials that school resources and grants were used honestly and productively."
+    },
+    {
+     "term": "Multimodal reporting plan",
+     "definition": "A reporting schedule that is purposeful, accessible and multimodal rather than a long document nobody reads: notice-board photographs, assembly demonstrations, concise written briefs and bilingual community meetings, each matched to its audience, language, content and frequency."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسکول مینجمنٹ کمیٹی (SMC)",
+     "definition": "وہ کمیٹی جو سندھ مفت اور لازمی تعلیم کے حقِ اطفال کے ایکٹ، 2013 کی دفعہ 16 کے تحت ہر سرکاری اسکول کے لیے قانوناً قائم کرنا لازم ہے: نو ارکان، جس کی سربراہی پرنسپل یا ہیڈ ٹیچر کرتا ہے، اور اساتذہ، داخل بچوں کے والدین، مقامی حکومت کے اہلکاروں اور اسکول انتظامیہ کی برابر نمائندگی۔"
+    },
+    {
+     "term": "اسکول کی بہتری کا منصوبہ",
+     "definition": "باقاعدہ وہ منصوبہ جسے تیار کرنا اور اس کی سفارش کرنا SMC کی مقررہ ذمہ داریوں میں شامل ہے۔ جب پائیداری کا کوئی منصوبہ اسکول کے سالانہ منصوبے میں شامل ہو جاتا ہے تو اسے سرکاری حیثیت، برادری کی نگرانی اور منظور شدہ دیکھ بھال گرانٹس تک رسائی مل جاتی ہے۔"
+    },
+    {
+     "term": "سیاق سے جڑا ماحولیاتی علم",
+     "definition": "برادری کو شامل کرنے سے ہونے والے دو فائدوں میں سے ایک: مقامی کسانوں، بزرگوں اور کاریگروں کے پاس مٹی کی حالت، زیرِ زمین پانی کے اتار چڑھاؤ، موسموں کے انداز اور مقامی پودوں کی سخت جانی کے بارے میں نسلوں کا جمع شدہ علم ہوتا ہے جو کسی عام درسی کتاب میں نہیں ملتا۔"
+    },
+    {
+     "term": "سماجی ملکیت اور مستقل حفاظت",
+     "definition": "برادری کی شمولیت کا دوسرا فائدہ: جب برادری کے افراد اسکول کی کوئی سہولت بنانے میں مدد کرتے ہیں، چاہے بارش کا پانی جمع کرنے کی ٹینکی ہو، کھاد کی کیاری ہو یا درختوں کا جھنڈ، تو وہ اسے توڑ پھوڑ، مویشیوں کے چرنے اور چھٹیوں میں غفلت سے بچاتے ہیں۔"
+    },
+    {
+     "term": "اطلاع (خاموش سامع)",
+     "definition": "شمولیت کے تسلسل پر نچلا درجہ: اسکول برادری کے افراد کو صرف پہلے سے کیے گئے فیصلوں سے آگاہ کرتا ہے، جیسے والدین کو سالانہ تقریب میں قطاروں میں بیٹھنے، تقریریں سننے اور تالیاں بجانے کے لیے بلایا جائے؛ برادری کی نہ آواز ہوتی ہے، نہ فیصلہ سازی کا اختیار، نہ مسلسل ذمہ داری۔"
+    },
+    {
+     "term": "مشاورت",
+     "definition": "برادری کی شمولیت کا درمیانی درجہ: اسکول سروے یا گفتگو کے ذریعے برادری کے افراد کی رائے پوچھتا ہے، مگر ان آرا کو استعمال کرنے یا نہ کرنے کا پورا اختیار اسکول کے عملے کے پاس رہتا ہے۔"
+    },
+    {
+     "term": "اشتراک اور مشترکہ ملکیت",
+     "definition": "فعال شراکت، شمولیت کا سب سے مکمل درجہ: والدین، مقامی بزرگ اور شہری رہنما شروع ہی سے اساتذہ اور بچوں کے شانہ بشانہ کام کرتے ہیں، وسائل بانٹتے ہیں، انتظام کے مشترکہ فیصلے کرتے ہیں اور نتائج کا مل کر جائزہ لیتے ہیں۔ دیرپا اقدام اسی وقت حاصل ہوتے ہیں جب شمولیت اس طرف بڑھے۔"
+    },
+    {
+     "term": "رپورٹنگ",
+     "definition": "عمل اور ادارے کی مستقل عادت کے درمیان اہم پُل، کیونکہ جماعت سے باہر کسی کو معلوم نہ ہونے پر منصوبے اکثر خاموشی سے دم توڑ دیتے ہیں۔ اسکول کی پائیداری کے ڈھانچے میں اس کے چار مقاصد ہیں: شفافیت اور جواب دہی، تدریسی توثیق، شواہد پر مبنی بہتری، اور برادری کو متحرک کرنا۔"
+    },
+    {
+     "term": "شفافیت اور جواب دہی",
+     "definition": "رپورٹنگ کا پہلا مقصد: والدین، SMC اور ضلعی افسران کو دکھانا کہ اسکول کے وسائل اور گرانٹس دیانت داری اور نتیجہ خیز طریقے سے استعمال ہوئے۔"
+    },
+    {
+     "term": "کثیر جہتی رپورٹنگ کا منصوبہ",
+     "definition": "رپورٹنگ کا ایسا منصوبہ جو بامقصد، قابلِ رسائی اور کثیر جہتی ہو، نہ کہ ایک لمبی دستاویز جسے کوئی نہ پڑھے: نوٹس بورڈ پر تصویروں کی نمائش، اسمبلی میں طلبہ کا مظاہرہ، مختصر تحریری خلاصے اور سندھی و اردو برادری کے اجلاس، ہر ایک اپنے سامعین، زبان، مواد اور تعدد کے مطابق۔"
+    }
+   ]
+  }
+ }
+}
