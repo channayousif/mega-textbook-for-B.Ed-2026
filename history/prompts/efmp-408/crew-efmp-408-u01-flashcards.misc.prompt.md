@@ -57,12 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-408-u01-repair_en, repair_en, claude) `sources/texts/npstp-2009.md` still lists only its Unit 6 use, on purpose, because Unit 6's G2 evidence includes a hash of that file; the Unit 1 use is recorded in `sources/unit-01.md`.
 - (efmp-408-u01-review_en, review_en, claude_crew) render-review is unavailable because the deploy lags HEAD on `index.mdx` and `fig-U1-4.webp`; a later permitted render job should confirm the live pages once the deploy catches up.
 
+
 ## Response snapshot
 
-Authored and committed EFMP-408 Unit 1's bilingual flashcard deck (25 EN + 25 UR cards, 8/8/9 across topics 1.1 to
-1.3, every front verbatim in its own topic or mirror file, all three terminology.csv pairs accepted because each
-one agrees with the published mirror), moving the unit out of flashcards-needed.json with 14/14 content gates
-green.
+Authored the bilingual EFMP-408 Unit 1 flashcard deck (25 EN + 25 UR cards across topics 1.1-1.3, every front verbatim in its own topic or mirror file), removed the unit from flashcards-needed.json, and recorded it in PHR 20261342 plus its misc twin, with all 14 content gates green.
 
 ## Outcome
 
@@ -74,23 +72,13 @@ green.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed EFMP-408 Unit 1's bilingual flashcard deck (25 EN + 25 UR cards, 8/8/9
-  across topics 1.1 to 1.3), moving the unit out of flashcards-needed.json with 14/14 content gates green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything.
+- Shipped / changed: Authored the bilingual EFMP-408 Unit 1 flashcard deck (25 EN + 25 UR cards across topics 1.1-1.3, every front verbatim in its own topic or mirror file), removed the unit from flashcards-needed.json, and recorded it in PHR 20261342 plus its misc twin, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All 25 Urdu fronts are mirror-attested, and 3 are bank pairs (Formative assessment, Summative assessment,
-    Diagnostic assessment); this deck certifies nothing and Unit 1's G3/G5 stay open and unsigned.
-  - Summative assessment keeps the bank's first accepted form, مجموعی جائزہ, which is also the form topic 1.2
-    writes. If a G5 ruling standardises the bank's second form (جامع تشخیص), card 3 of topic 2 changes with it.
-  - Seven English headwords (Instructional cycle, Test-centric environment, Assessment for learning, Assessment of
-    learning, Descriptive feedforward, Norm group, Cut score) occur in their topic only in lower case or inside
-    bold, so a repair that re-cases or rewords those lines drops them from the verbatim test and the cards.
-  - Still open on this unit from earlier jobs, untouched here: the two owner-level advisories on
-    `specs/content/efmp-408/sources/unit-01.md` (NPSTP notes 1 and 3 cited while MCQ 4 uses note 4 and ERQ 5
-    note 2) and `content-spec.md:100` (npstp-2009 missing from Unit 1 mapped readings, frozen spec), plus
-    render/print inspection until a permitted render job runs against a deploy at HEAD.
+  - EFMP-408 u01 deck at specs/studio/flashcards/efmp-408/unit-01.json (25 EN + 25 UR, 8/8/9); units efmp-408/2, /3 and /5 still on flashcards-needed.json.
+  - 7 English fronts (Instructional cycle, Test-centric environment, Assessment for learning, Assessment of learning, Descriptive feedforward, Norm group, Cut score) match their topic only case-folded or inside bold, so a repair re-casing or rewording those lines needs the card changed too.
+  - Summative assessment uses the bank's first form مجموعی جائزہ; a G5 ruling for جامع تشخیص changes topic-2 card 3. The unit's two owner-level advisories and render/print inspection are untouched by this job.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
