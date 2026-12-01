@@ -76,7 +76,7 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-07/G2/20261127T223212298Z-gates.json |
+| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-07/G2/20261201T005432491Z-gates.json |
 | Unit 7 | G3 en-review | ▢ | agent:opencode-g3-reviewer | Advisory escalation only; G3 remains open. Findings F1-F5 and missing render/provenance evidence: [report](reviews/unit-07/G3/crew-efmp-407-u07-review_en/crew-efmp-407-u07-review_en.json). No certification. |
 | Unit 7 | G3 en-review | ▢ | agent:opencode-g3-reviewer | advisory r1: revise; F1 blocking - NEP 2009 cited to section 6.1, passage is in section 6.2 (Curriculum Reform), policy action 5; repair in topic-01.mdx:33 and :107, sources/unit-07.md:7, sources/texts/nep-2009.md:7; F2-F6 advisory; report: specs/content/efmp-407/reviews/unit-07/G3/crew-efmp-407-u07-review_en-r1/crew-efmp-407-u07-review_en-r1.json |
 | Unit 7 | G3 en-review | ▢ | | advisory: revise; repairs applied at b02ba6e6e and a9c118a0a; report specs/content/efmp-407/reviews/unit-07/G3/crew-efmp-407-u07-review_en-r1/crew-efmp-407-u07-review_en-r1.json; F1 NEP 2009 locator now section 6.2 (Curriculum Reform), policy action 5; F4 `## Unverifiable sources` declaration added; F6 DOI given a descriptive label; needs a fresh G3 run |
@@ -108,3 +108,4 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 | Unit 2 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/efmp-407/reviews/unit-02/G3/20261127T192818Z-g3-desk-72392980.json; F1 duplicated Unit 1 rows in the Unit 2 backward-design alignment table verified already absent (removed on main by cf6a68972), so no edit was needed; F2 course-overview line 46 now reads "Units 1 and 2 are available now" because Unit 2 is published under ADR-0026 (G2 auto:gates evidence) and its English pages are live; F3 browser, 360px, keyboard table scrolling and A4 print inspection remain unverified under the crew brief and need a permitted render job; G3 remains open and unsigned; fresh independent review required |
 | Unit 3 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 1 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 7 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
