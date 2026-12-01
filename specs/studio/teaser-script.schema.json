@@ -29,7 +29,7 @@
         "type": "object", "additionalProperties": false, "required": ["n", "beat", "visual"],
         "properties": {
           "n": { "type": "integer", "minimum": 1, "maximum": 5 },
-          "beat": { "enum": ["hook", "learn", "why", "cta"] },
+          "beat": { "enum": ["hook", "value", "learn", "why", "cta"], "description": "teaser@4 (D-2026-0107) uses hook then value; learn and why are the syllabus-inventory beats of teaser@1-@3, cta is a spoken call to action." },
           "visual": { "type": "string", "minLength": 20 }
         }
       }

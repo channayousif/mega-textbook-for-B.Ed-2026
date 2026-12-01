@@ -3,7 +3,7 @@
  "kind": "course",
  "recipe": {
   "name": "teaser",
-  "version": 3
+  "version": 4
  },
  "course_code": "GENT-401",
  "semester": 4,
@@ -13,7 +13,10 @@
  },
  "sources": [
   "docs/semester-4/gent-401/course-overview.mdx",
-  "catalog/courses.json"
+  "catalog/courses.json",
+  "docs/semester-4/gent-401/unit-02/topic-02.mdx",
+  "docs/semester-4/gent-401/unit-05/topic-01.mdx",
+  "docs/semester-4/gent-401/unit-07/topic-02.mdx"
  ],
  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government teacher-training college and school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded verandah and a sunlit courtyard, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, cards, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
@@ -28,33 +31,33 @@
   },
   {
    "n": 2,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Smooth dolly shot along rows of wooden desks where student teachers in modest shalwar kameez and dupattas discuss ideas excitedly in pairs, gesturing with their hands, while a woman tutor in a modest dupatta listens and nods beside them; every notebook and paper on the desks is plain, blurred and unreadable."
   },
   {
    "n": 3,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Tracking shot around a small group of student teachers in modest dress at a table on a shaded college verandah, arranging plain unmarked cards into steps and comparing blurred notebooks as they plan a small venture together; no letters, labels or writing anywhere in the frame."
   },
   {
    "n": 4,
-   "beat": "why",
+   "beat": "value",
    "visual": "Rising crane shot over a sunlit school courtyard where pupils in uniform and a woman teacher in a modest dupatta set up a small stall of plain unmarked handmade craft items for a school community project, smiling and helping each other; a warm, enterprising atmosphere."
   },
   {
    "n": 5,
-   "beat": "cta",
+   "beat": "value",
    "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
   }
  ],
  "locales": {
   "ur": {
    "narration": [
-    "ایک آئیڈیا کیسے چلتا ہوا کاروبار بنتا ہے؟ یہ کورس آپ کو بتائے گا۔",
-    "اس کورس میں entrepreneurial mindset، مواقع پہچاننا اور market research کرنا سیکھیں گے۔",
-    "پھر قدم بہ قدم ایک business plan بنائیں: funding، marketing اور کاروبار بڑھانا۔",
-    "بطور استاد، یہ سوچ اسکولوں اور طلبہ کو علاقے کے مسائل حل کرنے میں مدد دے گی۔",
-    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+    "ایک آئیڈیا کیسے کاروبار بنتا ہے؟ آئیے تین قدم میں دیکھتے ہیں۔",
+    "موقع وہاں نہیں جہاں آئیڈیا دلچسپ ہو: مانگ اور اتنی لاگت کہ آپ پہنچا سکیں، دونوں چاہییں۔",
+    "لاگت دو قسم: fixed یعنی کرایہ اور تنخواہ، variable یعنی ہر بچے کا چاپ سامان۔",
+    "بجٹ اگلے مہینے کا plan ہوتا ہے، پھر آخر میں اصل number سے ملاتے ہیں۔",
+    "Pitch سات حصوں میں ہوتی ہے، مگر آغاز مسئلے سے: درد نہ لگے تو حل نہیں سنتے۔"
    ],
    "end_card": {
     "headline": "کاروباری صلاحیت (GENT-401)",

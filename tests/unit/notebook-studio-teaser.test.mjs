@@ -5,9 +5,9 @@ import {
   checkScript, loadScript, teaserRoute, shortMeta, socialMeta, recordCrosspost, SUBSCRIBE_URL, CAPTION_LIMIT, planTeaser, recordClip, setClipQa, advanceTeaser,
   chosenTakes, teaserSheet, WORD_BUDGET, MAX_RETAKES, TEASER_STATES,
 } from '../../scripts/notebook-studio/teaser.mjs';
-import { lengthCheck, buildFilter, speechSegments, silenceThreshold, captionSvg, endCardSvg, parseCropdetect, bidiUr, ctaSvg, ctaWindows, PLATFORM_CTA, END_SECONDS, PACE } from '../../scripts/notebook-studio/assemble-teaser.mjs';
+import { lengthCheck, buildFilter, speechSegments, silenceThreshold, captionSvg, endCardSvg, parseCropdetect, bidiUr, ctaSvg, ctaWindows, PLATFORM_CTA, CTA_BOX, SHOUTOUT_BOX, shoutoutPillSvg, END_SECONDS, PACE } from '../../scripts/notebook-studio/assemble-teaser.mjs';
 import { evaluate } from '../../scripts/notebook-studio/media-qa.mjs';
-import { loadRecipe, recipeFor, buildPrompt, CAMERA_MOVE_RE } from '../../scripts/media/recipes.mjs';
+import { loadRecipe, recipeFor, buildPrompt, brandingOf, brandSpeechIn, CAMERA_MOVE_RE } from '../../scripts/media/recipes.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const base = () => structuredClone(loadScript('efmp-301', ROOT));
@@ -97,6 +97,73 @@ describe('teaser recipes (Feature 030, US2)', () => {
     expect(v3.speed).toBe(1.4);
     expect({ ...v3, version: 2, speed: 1.25, description: '' }).toEqual({ ...v2, description: '' });
     expect(() => lengthCheck(v3, 30.4)).toThrow(/30 s limit of teaser@3/);
+  });
+  const v4 = () => {
+    const s = v2();
+    s.recipe = { name: 'teaser', version: 4 };
+    s.shots.forEach((shot, i) => { shot.beat = i === 0 ? 'hook' : 'value'; });
+    s.locales.ur.narration = [
+      'ایک بچہ پڑھ نہیں رہا - مسئلہ کہاں ہے؟',
+      'پڑھائی تین حصوں میں ٹوٹتی ہے: پہچان، آواز، مطلب۔',
+      'املا غلطی سمجھ نہیں، نظری یادداشت کا نشان ہوتی ہے۔',
+      'پہلے ہدف بتاؤ، پھر سبق: وجہ جان کر بچہ سوالات پوچھتا ہے۔',
+      'روزانہ دس منٹ کی آواز والی پڑھائی ایک ہفتے میں فرق دکھاتی ہے۔',
+    ];
+    s.locales.en.narration = [
+      'One pupil will not read - where is the problem really?',
+      'Reading splits into three parts: recognition, sound, meaning.',
+      'Spelling errors show visual memory, not weak understanding.',
+      'State the aim before the lesson and pupils start asking questions.',
+      'Ten minutes of daily oral reading shows a difference in a week.',
+    ];
+    return s;
+  };
+  it('teaser@4 teaches in every spoken line and holds about 90 per cent value', () => {
+    const r4 = loadRecipe('teaser', 4, ROOT);
+    expect(r4.beats.map((b) => b.beat).join()).toBe('hook,value,value,value,value');
+    expect(r4.brand_in_narration).toBe(false);
+    expect(checkScript(v4(), ROOT)).toEqual([]);
+  });
+  it('teaser@4 rejects the advert beats and any spoken site, price or subscription', () => {
+    const ad = v4();
+    ad.shots[4].beat = 'cta';
+    expect(checkScript(ad, ROOT).join()).toMatch(/shot 5 must be the value beat for teaser@4/);
+    const plug = v4();
+    plug.locales.ur.narration[4] = 'پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔';
+    expect(checkScript(plug, ROOT).join()).toMatch(/ur shot 5: says "textbook"/);
+    expect(checkScript(plug, ROOT).join()).toMatch(/90% value, 10% brand, D-2026-0107/);
+    const price = v4();
+    price.locales.ur.narration[1] = 'یہ کورس مفت ہے، ہر سبق اردو میں لکھا ہے۔';
+    expect(checkScript(price, ROOT).join()).toMatch(/ur shot 2: says "مفت"/);
+    const ask = v4();
+    ask.locales.ur.narration[0] = 'چینل پر ہر ہفتہ نیا سبق آتا ہے۔';
+    expect(checkScript(ask, ROOT).join()).toMatch(/ur shot 1: says "چینل"/);
+    const english = v4();
+    english.locales.en.narration[3] = 'Subscribe and the whole course is free on our channel.';
+    expect(checkScript(english, ROOT).join()).toMatch(/en shot 4: says "Subscribe"/);
+  });
+  it('keeps the teaser@1-@3 advert shape valid, so published scripts never reopen', () => {
+    expect(checkScript(v2(), ROOT)).toEqual([]);
+    expect(loadRecipe('teaser', 3, ROOT).beats).toBeUndefined();
+    expect(brandSpeechIn(loadRecipe('teaser', 3, ROOT), 'پورا کورس مفت پڑھیں textbook ڈاٹ کام پر')).toBe('');
+  });
+  it('pins the teaser@4 render: a 3 s end card and a small logo shoutout pill', () => {
+    expect(brandingOf(loadRecipe('teaser', 4, ROOT))).toMatchObject({
+      end_card_seconds: 3,
+      pill: { style: 'logo', windows: [0.15, 0.5, 0.8], show_seconds: 2.2 },
+    });
+    expect(brandingOf(loadRecipe('teaser', 3, ROOT))).toMatchObject({
+      end_card_seconds: 3, pill: { style: 'text', windows: [0.15, 0.5, 0.8], show_seconds: 2.2 },
+    });
+    const svg = shoutoutPillSvg({ locale: 'ur' });
+    expect(svg).toContain('textbook.com.pk');
+    expect(svg).toMatch(/<path fill="#123E43"/); // the logo-kit mark, not a drawn substitute
+    const { graph } = buildFilter([{ shot: 0, a: 0, b: 8 }, { shot: 1, a: 0, b: 8 }], {
+      cta: { at: [0.2, 0.6], show: 2, y: SHOUTOUT_BOX.y },
+    });
+    expect(graph).toContain(`overlay=x=(W-w)/2:y='${SHOUTOUT_BOX.y}-40`);
+    expect(buildFilter([{ shot: 0, a: 0, b: 8 }, { shot: 1, a: 0, b: 8 }], { cta: true }).graph)
+      .toContain(`overlay=x=(W-w)/2:y='${CTA_BOX.y}-40`);
   });
   it('fails an over-length teaser@2 Short and only warns for teaser@1', () => {
     expect(() => lengthCheck(loadRecipe('teaser', 2, ROOT), 31.2)).toThrow(/QG1: 31.2 s is over the 30 s limit of teaser@2/);

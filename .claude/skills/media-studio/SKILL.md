@@ -76,8 +76,14 @@ A used recipe is never edited; a change is a new version. A teaser script names 
   at most 18 Urdu words a line; voice 1.25x; a Short over 30 s fails QG1; `veo_lite` with no
   `duration` argument. The aspect ratio is a generator argument: never write "9:16" into a prompt
   (Veo then draws viewfinder marks).
-- `teaser@3` (current, owner 2026-11-22): teaser@2 with the voice at 1.4x. Veo Lite shots carry speech for
+- `teaser@3` (owner 2026-11-22): teaser@2 with the voice at 1.4x. Veo Lite shots carry speech for
   about 7 of their 8 seconds, so batch 3 ran 30.4-33.1 s at 1.25x; at 1.4x it fits 30 s.
+- `teaser@4` (current, owner 2026-12-01, D-2026-0107): value-first. Its `beats` are hook then four
+  value lines, so about 90% of the Short teaches and about 10% brands, the rule the Feature 038 packs
+  follow (D-2026-0104). `brand_in_narration: false` and `brand_words` keep the site, the price and a
+  subscription out of every spoken line (QG0 fails one); the brand is the 3 s end card plus a small
+  logo shoutout pill (`branding`) in place of the follow ask. Pace, budget and presenter rules carry
+  over from teaser@3 unchanged.
 
 ## Producers
 

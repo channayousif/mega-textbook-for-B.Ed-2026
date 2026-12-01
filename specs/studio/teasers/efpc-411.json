@@ -3,7 +3,7 @@
  "kind": "course",
  "recipe": {
   "name": "teaser",
-  "version": 3
+  "version": 4
  },
  "course_code": "EFPC-411",
  "semester": 4,
@@ -13,7 +13,10 @@
  },
  "sources": [
   "docs/semester-4/efpc-411/course-overview.mdx",
-  "catalog/courses.json"
+  "catalog/courses.json",
+  "docs/semester-4/efpc-411/unit-01/topic-02.mdx",
+  "docs/semester-4/efpc-411/unit-01/topic-03.mdx",
+  "docs/semester-4/efpc-411/unit-01/topic-04.mdx"
  ],
  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government primary school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, checklists, posters and screens are plain, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
@@ -28,22 +31,22 @@
   },
   {
    "n": 2,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Smooth dolly shot along rows of wooden desks in a bright seminar room where student teachers in modest shalwar kameez and dupattas practise with plain blank checklists and blurred rating sheets, a woman tutor in a modest dupatta leaning over to guide one; every page is blurred and unreadable."
   },
   {
    "n": 3,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Tracking shot past the back row of a sunlit government primary school classroom where two student teachers in modest dress sit quietly observing, one writing in a blurred notebook while pupils in uniform work at wooden desks and a woman teacher in a dupatta teaches at a plain green blackboard with no writing."
   },
   {
    "n": 4,
-   "beat": "why",
+   "beat": "value",
    "visual": "Rising crane shot over a shaded school verandah where a small group of student teachers in modest dress compile a plain folder of blurred observation papers, comparing notes and nodding as they reflect together; focused, cooperative atmosphere."
   },
   {
    "n": 5,
-   "beat": "cta",
+   "beat": "value",
    "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
   }
  ],
@@ -51,10 +54,10 @@
   "ur": {
    "narration": [
     "کیا آپ جانتے ہیں کہ ایک اچھا استاد کلاس روم کو کیسے دیکھتا اور سمجھتا ہے؟",
-    "چار ہفتوں کے seminars میں آپ observation کے tools مثلاً checklists اور rating scales سیکھیں گے۔",
-    "پھر پندرہ دن کی supervised school placement میں حقیقی کلاس رومز کا منظم مشاہدہ کریں گے۔",
-    "observation portfolio میں reflective reports لکھیں؛ یہی غور و فکر پیشہ ورانہ ترقی کی بنیاد ہے۔",
-    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+    "پوری کلاس ایک ساتھ نہیں دیکھی جاتی: ہر دورے میں ایک یا دو پہلو چنیں۔",
+    "مشاہدہ چار مرحلوں کا چکر ہے: پہلے دس سے پندرہ منٹ کی briefing، پھر دیکھنا۔",
+    "گھنٹے نہیں گنیں: استاد کتنی دیر بولا اور بچے کتنی دیر کام کیا، یہی اصل پیمانہ ہے۔",
+    "واپسی مخصوص ہونی چاہیے: بہت اچھا کیا، یہ صرف تعریف ہے، اگلے قدم کی سمت نہیں۔"
    ],
    "end_card": {
     "headline": "اسکول کا مشاہدہ (EFPC-411)",

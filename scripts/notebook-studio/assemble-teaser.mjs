@@ -19,10 +19,10 @@ import sharp from 'sharp';
 import { wrap, bidiUr } from './text-layout.mjs';
 import { buildThumbnail } from './thumbnail.mjs';
 import { loadScript, teaserRoute } from './teaser.mjs';
-import { recipeFor } from '../media/recipes.mjs';
+import { recipeFor, brandingOf } from '../media/recipes.mjs';
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
-import { BRAND } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
+import { BRAND, HOST, brandMark } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
 export const END_SECONDS = 3;
 export const PACE = { speed: 1.12, gap: 0.45, keep: 0.12, punch: 1.1, push: 0.0025, bpm: 124 };
 const FPS = 30;
@@ -119,6 +119,24 @@ export function ctaWindows(contentSeconds, { at = [0.15, 0.5, 0.8], show = 2.2 }
   });
 }
 
+/** Small brand shoutout pill for teaser@4: the kit mark and the address, no ask (D-2026-0107). */
+export const SHOUTOUT_BOX = { w: 640, h: 104, y: 232 };
+export function shoutoutPillSvg({ locale = 'ur', text = HOST } = {}) {
+  const { w, h } = SHOUTOUT_BOX;
+  const r = h / 2;
+  const mark = brandMark();
+  const size = h - 26;
+  const scale = size / mark.size;
+  // Mark on the reading-start side: right for Urdu, left for English.
+  const mx = locale === 'ur' ? w - 13 - size : 13;
+  const textX = locale === 'ur' ? (w - size) / 2 : (w + size) / 2;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+<rect x="3" y="3" width="${w - 6}" height="${h - 6}" rx="${r - 3}" fill="${BRAND.paper}" fill-opacity="0.94" stroke="${BRAND.amber}" stroke-width="5"/>
+<g transform="translate(${mx} ${(h - size) / 2}) scale(${scale.toFixed(4)})"><g ${mark.attrs}>${mark.inner}</g></g>
+<text x="${textX}" y="${r + 15}" font-size="44" font-weight="800" fill="${BRAND.teal}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(text)}</text>
+</svg>`;
+}
+
 /**
  * Speech spans of one shot from ffmpeg silencedetect output: pauses shorter than `gap` stay, longer
  * ones split the shot, and each span keeps `keep` seconds of air on both sides.
@@ -185,7 +203,11 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
   cuts.push(total);
   total += endSeconds;
   const content = total - endSeconds;
-  const windows = cta ? ctaWindows(content) : [];
+  // `cta` is true for the teaser@1-@3 follow reminder, or the recipe's own pill options: teaser@4
+  // shows a small logo shoutout in the top band instead of a spoken or on-screen ask (D-2026-0107).
+  const pill = typeof cta === 'object' && cta ? cta : {};
+  const windows = cta ? ctaWindows(content, pill) : [];
+  const pillY = pill.y ?? CTA_BOX.y;
   const p = [];
   if (windows.length) {
     // Input 1 is the reminder PNG: each window fades in while sliding down 40 px, then fades out.
@@ -194,7 +216,7 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
     windows.forEach(([a, b], i) => {
       p.push(`[c${i}]fade=t=in:st=${a}:d=0.25:alpha=1,fade=t=out:st=${(b - 0.25).toFixed(2)}:d=0.25:alpha=1[cf${i}]`);
       const outL = i === windows.length - 1 ? 'vout' : `vc${i}`;
-      p.push(`[${prev}][cf${i}]overlay=x=(W-w)/2:y='${CTA_BOX.y}-40*max(0,1-(t-${a})/0.25)':enable='between(t,${a},${b})'[${outL}]`);
+      p.push(`[${prev}][cf${i}]overlay=x=(W-w)/2:y='${pillY}-40*max(0,1-(t-${a})/0.25)':enable='between(t,${a},${b})'[${outL}]`);
       prev = outL;
     });
   } else p.push('[0:v]null[vout]');
@@ -279,11 +301,22 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   }
   const end = `${out}.end.png`;
   await sharp(Buffer.from(endCardSvg({ title: L.end_card.headline, cta: L.end_card.cta, url, locale, bio: PLATFORM_CTA[platform].bio }))).png().toFile(end);
+  // The recipe decides what the mid-roll layer is: the platform ask (teaser@1-@3) or a small brand
+  // shoutout pill with the kit mark (teaser@4, D-2026-0107).
+  const brand = brandingOf(recipe);
+  const logoPill = brand.pill.style === 'logo';
   const ctaPng = `${out}.cta.png`;
-  await sharp(Buffer.from(ctaSvg(platform, locale))).png().toFile(ctaPng);
+  await sharp(Buffer.from(logoPill
+    ? shoutoutPillSvg({ locale, text: brand.pill.text?.[locale] ?? HOST })
+    : ctaSvg(platform, locale))).png().toFile(ctaPng);
   const crops = shots.map(detectCrop);
   const segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s) => ({ shot, ...s })));
-  const built = buildFilter(segments, { crops, cta: true, pace: { ...PACE, speed } });
+  const built = buildFilter(segments, {
+    crops,
+    cta: { at: brand.pill.windows, show: brand.pill.show_seconds, ...(logoPill ? { y: SHOUTOUT_BOX.y } : {}) },
+    endSeconds: brand.end_card_seconds,
+    pace: { ...PACE, speed },
+  });
   const { parts, endPart, graph, video, audio, duration } = built;
   // Pass 1: each segment and the end card to a near-lossless intermediate, one ffmpeg at a time.
   const work = mkdtempSync(join(tmpdir(), 'teaser-'));

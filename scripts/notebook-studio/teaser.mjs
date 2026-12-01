@@ -87,14 +87,19 @@ export function checkScript(script, root = ROOT) {
   for (const s of script.sources) if (!existsSync(join(root, s))) f.push(`source missing: ${s}`);
   const ns = script.shots.map((s) => s.n);
   if (ns.join() !== '1,2,3,4,5') f.push(`shots must be numbered 1-5 in order (got ${ns.join()})`);
-  if (script.shots[0].beat !== 'hook') f.push('shot 1 must be the hook');
-  if (script.shots[4].beat !== 'cta') f.push('shot 5 must be the call to action');
   const text = JSON.stringify(script);
   if (LONG_DASH.test(text)) f.push('contains a long dash (use a spaced hyphen)');
   // Feature 030 (T018): the script's recipe sets the word budget and, from teaser@2, requires a named
   // camera move in the action shots. A script without `recipe` is teaser@1 (WORD_BUDGET).
   let recipe;
   try { recipe = recipeFor(script, root); } catch (e) { f.push(e.message); }
+  // A recipe that declares beats owns the beat order (teaser@4: a hook then four value lines, and the
+  // brand moves off the voice onto the end card and the pills, D-2026-0107). Recipes that predate the
+  // field keep the old shape: spoken hook, then a spoken call to action in shot 5.
+  if (!recipe?.beats?.length) {
+    if (script.shots[0].beat !== 'hook') f.push('shot 1 must be the hook');
+    if (script.shots[4].beat !== 'cta') f.push('shot 5 must be the call to action');
+  }
   if (recipe) f.push(...recipeFindings(recipe, script));
   try { teaserRoute(script, root); } catch (e) { f.push(e.message); }
   if (script.kind === 'course') {
@@ -208,7 +213,9 @@ export function seoParts(script, locale, root = ROOT) {
   const urt = urduTitle(script);
   const n = L.narration.map(clean);
   const beats = script.shots.map((x) => x.beat);
-  const learn = n.filter((_, i) => beats[i] === 'learn' || beats[i] === 'why');
+  // teaser@4 renamed the teaching beats to `value` (D-2026-0107); the older labels still describe the
+  // published v1-@3 scripts, so the description builder accepts all three.
+  const learn = n.filter((_, i) => beats[i] === 'value' || beats[i] === 'learn' || beats[i] === 'why');
   const keywordLine = ur ? `${urt} | ${en} (${code}) | B.Ed مفت کورس اردو میں` : `${en} (${code}) | ${urt} | Free B.Ed course`;
   const summary = n.filter((_, i) => beats[i] === 'hook').concat(learn.slice(0, 1)).join(' ');
   const keywords = [...new Set([en, urt, code, 'B.Ed', ...(L.keywords ?? [])].map(clean).filter(Boolean))];

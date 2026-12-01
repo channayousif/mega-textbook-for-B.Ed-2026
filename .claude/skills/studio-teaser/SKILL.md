@@ -1,8 +1,8 @@
 ---
 name: studio-teaser
 description: >-
-  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@3,
-  D-2026-0094): write a five-shot script, under 30 s once assembled, per course from its course overview, take the owner's script approval, generate
+  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@4,
+  D-2026-0094, D-2026-0107): write a five-shot script, under 30 s once assembled, per course from its course overview, take the owner's script approval, generate
   each shot with Google Flow (Veo, narration spoken per language) through the gflow-cli MCP on davinci
   (the owner's Windows PC is the fallback), check every take, assemble the Short with captions and a link end card, upload
   it private to the textbook.com.pk channel, take the owner's spot-check and publish. Use when asked
@@ -64,16 +64,23 @@ States: `planned → scripted → script-approved → clips-generated → clips-
 ## Stages
 
 1. **Script (Claude).** Read the course's `docs/semester-N/<code>/course-overview.mdx` (or
-   `licence/index.mdx`) and `catalog/courses.json`. Write `specs/studio/teasers/<id>.json` with
-   `"recipe": { "name": "teaser", "version": 3 }` (`specs/studio/recipes/teaser@3.json`, teaser@2 with a 1.4x voice):
-   - **Shots.** Five, with beats hook → learn → learn → why → cta. Shots 1 and 5: the on-screen
+   `licence/index.mdx`), `catalog/courses.json` and the unit pages that hold the teaching itself.
+   Write `specs/studio/teasers/<id>.json` with
+   `"recipe": { "name": "teaser", "version": 4 }` (`specs/studio/recipes/teaser@4.json`, teaser@3 with the value-first beats):
+   - **Shots.** Five, with beats hook → value → value → value → value (D-2026-0107, about 90% teaching
+     and 10% brand, the rule the content packs follow). Shot 1 poses the question the course answers;
+     shots 2-5 each teach one thing a teacher can use the next day: a rule, a distinction, a number,
+     or a misconception. Never a syllabus inventory and never the site, the price or a subscription -
+     no spoken line may name them, and QG0 fails one that does. Branding lives on the 3 s end card and
+     in the small logo shoutout pills. Shots 1 and 5: the on-screen
      presenter speaks to the camera. Shots 2-4: action with a named camera move (push-in, crane,
      dolly, tracking, whip-pan...), voiced by an unseen woman narrator.
    - **Style.** A shared `visual_style` and a `narrator` description of the presenter and the voice.
    - **Narration.** UR ≤ 18 words per shot (the recipe's budget). UR uses the simple spoken
-     register, with technical terms in English. Every fact must be on the source pages.
+     register, with technical terms in English. Every fact must be on the source pages, so list the
+     unit topic pages the value lines came from, not only the overview.
    - **Per locale.** Each locale also gets an `end_card` (headline, cta) and a `youtube_title`
-     (≤ 90 chars; `#Shorts` is added).
+     (≤ 90 chars; `#Shorts` is added). The `cta` is where the free course and the address are said.
 
    Run `T check <id>` until it passes. Then run `T plan <id> ur` (Urdu only, D-2026-0083) and
    `T advance <id>-<loc> scripted --json '{"script_sha256":"<sha256sum of the file>"}'`.
@@ -103,9 +110,9 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    (use `chosenTakes`, the latest passing take per shot; speed and the 30 s limit come from the
    script's recipe, `--speed` overrides). Each segment is rendered on its own and the parts are joined with the concat demuxer, so ffmpeg stays under 1 GB (one graph over every segment ran past 3.5 GB and was killed by the session memory cap). Pauses are found 8 dB under each shot's mean loudness (Veo Lite shots carry an ambience bed that a fixed -35 dB never cut). The assembler crops any letterbox bars
    Veo burned in (cropdetect), cuts pauses of 0.45 s or more and the dead head/tail of each shot,
-   speeds the voice (1.4x for teaser@3), joins segments with hard cuts plus a whoosh, punches in alternate segments,
+   speeds the voice (1.4x for teaser@3 and @4), joins segments with hard cuts plus a whoosh, punches in alternate segments,
    pushes in slowly, ducks a generated beat under the voice and ends on a 3 s zooming end card
-   (`PACE` in the script). Urdu captions keep the spaces beside English terms through `bidiUr`
+   (`PACE` in the script; the end-card length and the pill come from the recipe's `branding`). Urdu captions keep the spaces beside English terms through `bidiUr`
    (LTR isolates with NBSP padding); libass is not used (the static ffmpeg has no HarfBuzz). Then run
    `T advance <key> assembled --json '{"encoded_file":"…"}'`.
 7. **QG1 encoded.** Run `media-qa.mjs <out.mp4> --kind short --stage encoded`: ≤ 60 s, vertical,
@@ -164,9 +171,13 @@ States: `planned → scripted → script-approved → clips-generated → clips-
   `node scripts/notebook-studio/yt-describe.mjs teaser <key>` (in place, same ID, 50 units).
   Unit videos link the teaser playlist rather than a teaser ID, so a replaced teaser never leaves
   a dead link.
-- **Follow reminder.** Every render has one (`PLATFORM_CTA`, `ctaSvg`): a pill with a drawn bell
-  (YouTube) or person-plus icon, shown three times over the shots in the top safe band, never on
-  the end card. No platform logos.
+- **Follow reminder.** Every render has one layer over the shots in the top safe band, never on the
+  end card, and the recipe picks which (`branding.pill` in the recipe, `brandingOf`):
+  - teaser@1-@3: the platform ask (`PLATFORM_CTA`, `ctaSvg`), a pill with a drawn bell (YouTube) or
+    person-plus icon, shown three times. No platform logos.
+  - teaser@4 (D-2026-0107): a smaller shoutout pill (`shoutoutPillSvg`) carrying the logo-kit mark and
+    the address instead of an ask, because the spoken lines teach and the end card is the only call
+    to action (about 90% value, 10% brand).
 
 ## Setup and budget
 

@@ -1,0 +1,74 @@
+{
+ "name": "teaser",
+ "version": 4,
+ "description": "Recipe v4 (owner 2026-12-01, D-2026-0107): value-first, about 90% teaching and 10% brand, the same rule the Feature 038 content pack follows (D-2026-0104). Beat order is hook then four value lines: shots 2-5 each teach one concrete thing taken from a listed page, and no spoken line names the site, the price or a subscription - that stays on the 3 s end card and in the small logo shoutout pills. Presentation otherwise as teaser@3: an on-screen presenter in shots 1 and 5, an unseen woman narrator over action with a named camera move in shots 2-4, at most 18 Urdu words a line, Veo Lite at 1.4x, no duration argument.",
+ "shots": 5,
+ "model": "veo_lite",
+ "mode": "t2v",
+ "aspect": "9:16",
+ "word_budget": {
+  "en": 18,
+  "ur": 18
+ },
+ "speed": 1.4,
+ "max_seconds": 30,
+ "enforce_max_seconds": true,
+ "presenter_shots": [
+  1,
+  5
+ ],
+ "camera_move_shots": [
+  2,
+  3,
+  4
+ ],
+ "beats": [
+  { "shot": 1, "beat": "hook" },
+  { "shot": 2, "beat": "value" },
+  { "shot": 3, "beat": "value" },
+  { "shot": 4, "beat": "value" },
+  { "shot": 5, "beat": "value" }
+ ],
+ "brand_in_narration": false,
+ "brand_words": [
+  "\\btextbook\\b",
+  "dot\\s?com",
+  "\\.pk\\b",
+  "\\bsubscribe\\b",
+  "\\bfollow\\b",
+  "link in bio",
+  "free course",
+  "\\bchannel\\b",
+  "\\bsign ?up\\b",
+  "\\benroll\\b",
+  "ٹیکسٹ ?بک",
+  "ڈاٹ ?کام",
+  "ڈاٹ ?پی ?کے",
+  "سبسکرائب",
+  "چینل",
+  "مفت",
+  "فالو",
+  "ویب ?سائٹ",
+  "لنک نیچے"
+ ],
+ "branding": {
+  "end_card_seconds": 3,
+  "pill": {
+   "style": "logo",
+   "text": { "ur": "textbook ڈاٹ کام", "en": "textbook.com.pk" },
+   "windows": [0.15, 0.5, 0.8],
+   "show_seconds": 2.2
+  }
+ },
+ "presenter": {
+  "description": "a confident young Pakistani teacher in modest dress",
+  "entity_id": null,
+  "voice": null
+ },
+ "prompt": {
+  "head": "Vertical portrait video, 8 seconds, full frame edge to edge, no letterbox or black bars. ",
+  "presenter": " The presenter looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and unhurried but lively: \"{line}\"",
+  "voice_over": " An unseen woman narrator teaches one idea over the action as a voice-over only, in clear classroom Urdu with a lively, quick delivery; nobody on screen speaks: \"{line}\"",
+  "tail": " Upbeat pace, crisp warm daylight, realistic cinematic look. Modest dress. No camera interface, viewfinder marks, frame guides or recording indicators. No on-screen text, captions, letters, logos or watermarks; any papers or screens are blurred and unreadable."
+ }
+}

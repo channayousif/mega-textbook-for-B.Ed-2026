@@ -3,7 +3,7 @@
  "kind": "course",
  "recipe": {
   "name": "teaser",
-  "version": 3
+  "version": 4
  },
  "course_code": "GCCE-400",
  "semester": 4,
@@ -13,7 +13,10 @@
  },
  "sources": [
   "docs/semester-4/gcce-400/course-overview.mdx",
-  "catalog/courses.json"
+  "catalog/courses.json",
+  "docs/semester-4/gcce-400/unit-01/topic-02.mdx",
+  "docs/semester-4/gcce-400/unit-03/topic-01.mdx",
+  "docs/semester-4/gcce-400/unit-06/topic-02.mdx"
  ],
  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded courtyard and verandah, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
@@ -28,33 +31,33 @@
   },
   {
    "n": 2,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Smooth dolly shot along small groups of wooden desks where pupils in uniform and girls in white dupattas talk and take turns raising hands in a lively class discussion, while a woman teacher in a modest dupatta listens and nods beside them; every book, paper and notebook on the desks is plain, blurred and unreadable."
   },
   {
    "n": 3,
-   "beat": "learn",
+   "beat": "value",
    "visual": "Tracking shot through a shaded school courtyard where pupils in uniform and a woman teacher in a modest dupatta plan a community event together, arranging benches in a circle, setting out plain unmarked clay pots and planting a small sapling; no letters, labels or writing anywhere in the frame."
   },
   {
    "n": 4,
-   "beat": "why",
+   "beat": "value",
    "visual": "Rising crane shot over a school verandah where pupils in uniform from different backgrounds sit in one circle sharing plain unmarked craft work and colourful woven cloth, smiling and helping each other, while a woman teacher in a modest dupatta joins them; a warm, cooperative atmosphere of diversity and inclusion."
   },
   {
    "n": 5,
-   "beat": "cta",
+   "beat": "value",
    "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
   }
  ],
  "locales": {
   "ur": {
    "narration": [
-    "معاشرہ کیسے چلتا ہے اور عام لوگ اس میں کیسے حصہ لیتے ہیں؟ یہ کورس بتائے گا۔",
-    "اس کورس میں civics، citizenship، state، government، civil society اور حقوق اور ذمہ داریاں سیکھیں۔",
-    "community engagement کی اہمیت سمجھیں اور community storytelling، event planning اور service-learning کی سرگرمیاں کریں۔",
-    "تنوع اور شمولیت ہم آہنگی لاتے ہیں؛ آپ طلبہ کو باخبر، منصف اور فعال شہری بنائیں گے۔",
-    "پورا کورس مفت پڑھیں textbook ڈاٹ کام ڈاٹ پی کے پر۔ لنک نیچے ہے۔"
+    "شناختی کارڈ شہری ہونا ثابت کرتا ہے؟ یہ تو صرف رجسٹریشن ہے، شہری ہونا اس سے بڑا ہے۔",
+    "شہری تین چیزوں میں ہوتا ہے: قانونی حیثیت، حقوق اور فرائض کا عمل، اور تعلق کا احساس۔",
+    "بنیادی حقوق عام قانون سے اوپر ہوتے ہیں: سادہ اکثریت انہیں بدل نہیں سکتی۔",
+    "آزادی قانون کے نہ ہونے میں نہیں، قانون کے سائے میں ملتی ہے۔",
+    "آن لائن اخلاق نیا نہیں، وہی پرانا اخلاق ہے: شیئر کرنے سے پہلے پانچ سوالات پوچھیں۔"
    ],
    "end_card": {
     "headline": "شہریات اور سماجی شمولیت (GCCE-400)",
