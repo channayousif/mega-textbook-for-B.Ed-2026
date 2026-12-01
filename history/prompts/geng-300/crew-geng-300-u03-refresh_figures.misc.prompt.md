@@ -28,18 +28,18 @@ files:
  - specs/content/geng-300/reviews/unit-03/G2/logs-20261201T073206871Z/check-no-em-dash.txt
  - specs/content/geng-300/reviews/unit-03/G2/logs-20261201T073206871Z/validate-content.txt
  - specs/content/geng-300/tasks.md
- - static/img/figures/geng-300/unit-03/fig-U3-1.svg
  - static/img/figures/geng-300/unit-03/fig-U3-1.dark.svg
- - static/img/figures/geng-300/unit-03/fig-U3-2.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-1.svg
  - static/img/figures/geng-300/unit-03/fig-U3-2.dark.svg
- - static/img/figures/geng-300/unit-03/fig-U3-3.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-2.svg
  - static/img/figures/geng-300/unit-03/fig-U3-3.dark.svg
- - static/img/figures/geng-300/unit-03/fig-U3-5.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-3.svg
  - static/img/figures/geng-300/unit-03/fig-U3-5.dark.svg
- - static/img/figures/geng-300/unit-03/fig-U3-6.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-5.svg
  - static/img/figures/geng-300/unit-03/fig-U3-6.dark.svg
- - static/img/figures/geng-300/unit-03/fig-U3-7.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-6.svg
  - static/img/figures/geng-300/unit-03/fig-U3-7.dark.svg
+ - static/img/figures/geng-300/unit-03/fig-U3-7.svg
 tests:
  - npm run check:content
 ---
@@ -79,9 +79,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-300-u03-plan_illustrations, plan_illustrations, claude) The topic markers fig-U3-9 to fig-U3-11 are in English topic files only. The Urdu mirrors have none yet, and any later edit to these markers makes the Unit 3 G2 evidence stale again.
 - (geng-300-u03-repair_en-r1, repair_en, opencode) All three G3 findings are owner/render-host handoff, not author-repairable; G3 stays unticked.
 
+
 ## Response snapshot
 
-Redrew all six GENG-300 Unit 3 SVG schematics to the four-layer improved standard with derived dark twins, corrected old figure/manifest drift using prose-backed labels, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
+Redrew GENG-300 Unit 3's six SVG schematics (and derived dark twins) to the four-layer improved standard with prose-backed labels matching their alt/manifest contracts, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
 
 ## Outcome
 
@@ -93,14 +94,13 @@ Redrew all six GENG-300 Unit 3 SVG schematics to the four-layer improved standar
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew all six GENG-300 Unit 3 SVG schematics to the four-layer improved standard with derived dark twins, corrected old figure/manifest drift using prose-backed labels, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
+- Shipped / changed: Redrew GENG-300 Unit 3's six SVG schematics (and derived dark twins) to the four-layer improved standard with prose-backed labels matching their alt/manifest contracts, refreshed G2 evidence and appended a stale-G3 row, with all 14 content gates green and two commits on the branch.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GENG-300 is English-only (no .ur.svg twins, no i18n unit-03 dir); if Urdu is ever added, build the six twins from the new English geometry (mirror once; the fig-U3-2 curve keeps its left-to-right anxiety axis).
-  - fresh G3 owed (▢ stale-G3 row appended; latest ⏳ CMY 2026-11-22 predates the redraw); earlier owner escalations stay open (three-vs-four-unit authority conflict, intake Partition placeholder) and fresh G3 needs owner authorisation.
-  - fig-U3-8 (banner), fig-U3-9, fig-U3-10 and fig-U3-11 remain placed rasters; the redraws add no svg-style-baseline entry and the canvas stays 780x470 (pinned by the topic MDX width/height props).
-  - the redraws corrected figure/manifest drift (fig-U3-1 now six principles, fig-U3-2 anxiety/performance axes, fig-U3-3 seven stages, table columns per manifest); a fresh G3 should confirm prose alignment.
+  - GENG-300 is English-only (no .ur.svg twins, no i18n unit-03 dir); if Urdu is added, build the six twins from the new English geometry (mirror once; fig-U3-2 keeps its left-to-right anxiety axis).
+  - Fresh G3 owed (▢ stale-G3 row appended; latest ⏳ CMY 2026-11-22 predates the redraw); earlier owner escalations stay open (D-2026-0019 three-vs-four-unit conflict, intake Partition placeholder) and fresh G3 needs owner authorisation.
+  - The redraws corrected figure/manifest drift (fig-U3-1 six principles, fig-U3-2 axes, fig-U3-3 seven stages, table columns per manifest); visual inspection was programmatic (pixel contrast), not by eye, because this session had no image input.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
