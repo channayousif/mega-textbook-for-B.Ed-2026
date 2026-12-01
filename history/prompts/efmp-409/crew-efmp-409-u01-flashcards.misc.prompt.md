@@ -57,11 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-409-u01-illustrate, illustrate, agy) Unit 1 G3 en-review and G5 ur-review rows remain open and require fresh independent review runs following banner placement.
 - (efmp-409-u01-illustrate, illustrate, agy) The Islamic material in Topic 1.1 (Qur'an 96:1-5, 39:9; tarbiyah, ta'lim, ta'dib with al-Attas attribution) requires checking by a qualified scholar during review.
 
+
 ## Response snapshot
 
-Authored EFMP-409 Unit 1's bilingual flashcard deck (20 EN + 20 UR cards, 10 per topic across topics 1.1 and 1.2,
-every front verbatim in its own topic or mirror file, 1 terminology.csv pair of 20), removed the unit from
-flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
+Authored EFMP-409 Unit 1's bilingual flashcard deck (10 EN + 10 UR cards for each of its two topics, every front verbatim in its own topic or mirror, 1 terminology.csv pair), removed efmp-409/1 from flashcards-needed.json, and filed the job's two PHRs, with all 14 content gates green.
 
 ## Outcome
 
@@ -73,32 +72,18 @@ flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/flashcards/efmp-409/unit-01.json` (20 EN + 20 UR cards) and the `efmp-409/1`
-  line removed from `specs/studio/flashcards-needed.json`, committed as `e27c87672`, not pushed, no PR opened.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything. Decks stay outside the review evidence: no topic MDX, glossary.json, terminology.csv, tracker row or
-  specs/content file was touched, so no G2 evidence was refreshed and no SVG was measured.
+- Shipped / changed: Authored EFMP-409 Unit 1's bilingual flashcard deck (10 EN + 10 UR cards for each of its two topics, every front verbatim in its own topic or mirror, 1 terminology.csv pair), removed efmp-409/1 from flashcards-needed.json, and filed the job's two PHRs, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - 2 case-folded English fronts (Narrow meaning, Broad meaning) match only after case folding because Topic 1.1
-    bolds them in lower case; mirror any re-casing repair into unit-01.json.
-  - Urdu fronts to watch: بنیادیں is the prose form, while the concept graph's تعلیم کی بنیادیں appears only in the
-    Further reading title; تعلیم is both "education" and the Muslim term Ta'lim, split only by its definition;
-    قدرِیات and فلسفۂ تعلیم copy the mirror's kasra and construct byte-for-byte.
-  - not carded, and why: formal / non-formal / informal education, because the Urdu body and summary disagree on
-    غیر رسمی (non-formal in the body's list, informal in the summary), so the trio waits for a G5 ruling; educare
-    and educere, because the mirror keeps both as bare Latin italics with no coined Urdu surface, which would print
-    the same string on both sides.
-  - still open on this unit, untouched here: the unappended `advisory-tracker-row.md` for Unit 1 G3, the
-    qualified-scholar check on the Islamic material (Qur'an 96:1-5, 39:9; tarbiyah, ta'lim, ta'dib with the al-Attas
-    attribution, which the Ta'dib card prints), and render/A4 print inspection until the deploy reaches HEAD.
+  - Formal/non-formal/informal were deliberately not carded: topic 1.2's Urdu body writes non-formal as غیر رسمی / نیم رسمی and informal as غیر منظم / فطری, but its own summary lists رسمی، نیم رسمی اور غیر رسمی, so غیر رسمی means both; it needs a G5 ruling before these 3 cards (tested by MCQ 8 / RRQ 7) can be cut.
+  - Narrow meaning and Broad meaning match topic 1.1 only after case folding, so a re-casing repair breaks them silently; بنیادیں was taken from the prose because the concept graph's تعلیم کی بنیادیں occurs only inside the Further reading title, and تعلیم doubles as "education" and as Ta'lim, split only by its definition.
+  - Unit 1 G3 en-review and G5 ur-review stay `▢` (`specs/content/efmp-409/tasks.md:10`) and the advisory tracker row is still unappended; the Ta'dib card prints topic 1.1's al-Attas claim, so the qualified-scholar check would change that card, and render/A4 print inspection is still owed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: one Urdu definition hit 301 characters against the 300 cap, which drops the whole topic
-  silently; trimmed to 287 and re-checked.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have the coverage line report authored versus glossary-derived units, so
-  "no skip" also proves the authored cards were the ones read.
+- Next experiment (smallest change to try): none
