@@ -21,8 +21,6 @@ files:
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/efmp-407/unit-08.json
 tests:
- - node scripts/build-studio-index.mjs --coverage
- - npm run build:content-status
  - npm run check:content
 ---
 
@@ -59,44 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u08-repair_en-r1, repair_en, agy) G2 gate evidence at specs/content/efmp-407/reviews/unit-08/G2/20261110T024249494Z-gates.json remains valid and all 14 content gates pass.
 - (efmp-407-u08-repair_en-conflict1, fix, opencode) Unit 8 G3/G5 remain open and uncertified; the branch's advisory row leaves G3 unticked.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 8's bilingual flashcard deck (20 EN + 20 UR cards, 10 for each of topics 8.1 and 8.2).
-English terms and definitions come only from the unit's own topic files; the unit has a complete Urdu mirror, so
-all 20 Urdu fronts are verbatim substrings of their own topic's mirror and none is a proposal. An exact
-case-insensitive join of the finished headword list against terminology.csv returned 0 bank pairs, so the
-brief's first Urdu limb was empty for this unit. Dropped efmp-407/8 from flashcards-needed.json and filed the
-PHR pair at ID 20261339, all committed on crew/efmp-407-u08-flashcards with 14/14 content gates passing.
+Authored EFMP-407 Unit 8's bilingual flashcard deck (10 EN + 10 UR cards per topic, all 20 Urdu fronts verbatim from the unit's own mirror, 0 terminology.csv pairs), dropped efmp-407/8 from flashcards-needed.json via a clean coverage run, and filed the PHR pair at ID 20261339, with 14/14 content gates passing and both commits on crew/efmp-407-u08-flashcards.
 
 ## Outcome
 
 - Impact: flashcards for EFMP-407 Unit 8 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14 of 14 content gates) after npm run build:content-status.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/flashcards/efmp-407/unit-08.json (20 EN + 20 UR cards, 10 per topic) and the
-  needed-list line, plus the PHR pair, committed on crew/efmp-407-u08-flashcards.
-- Decisions the team must respect: decks stay outside the review evidence; this PR certifies nothing and touched
-  no tracker row, gate evidence, topic MDX, glossary.json or terminology.csv.
+- Shipped / changed: Authored EFMP-407 Unit 8's bilingual flashcard deck (10 EN + 10 UR cards per topic, all 20 Urdu fronts verbatim from the unit's own mirror, 0 terminology.csv pairs), dropped efmp-407/8 from flashcards-needed.json via a clean coverage run, and filed the PHR pair at ID 20261339, with 14/14 content gates passing and both commits on crew/efmp-407-u08-flashcards.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All 20 Urdu fronts are mirror-attested, so this deck needs no G4 reconciliation, unlike the Unit 5 deck.
-    Anchor institution and Learner agency were left out because the mirror only has an oblique form
-    (مرکزی (لنگر) ادارے) and a split phrase (اختیار اور پہل); they are the first candidates if G4 normalises them.
-  - If a repair rewords a quoted sentence in a Unit 8 topic, mirror it into this deck: the SMC card (Section 16,
-    nine members, four groups), the SIP card, the four reporting purposes and the monitoring consequence clause.
-  - Unit 8 G3 and G5 stay unticked and unsigned, and specs/content/efmp-407/tasks.md remains the collision point
-    for parallel EFMP-407 jobs; a concurrent deck branch will also conflict on flashcards-needed.json (keep both
-    deletions).
+  - Anchor institution and Learner agency were deliberately not carded: the mirror writes them only as the oblique مرکزی (لنگر) ادارے and the split اختیار اور پہل, so they need a G4 wording fix first; validateDeck allows 12 cards per topic, so they slot in as an 11th each.
+  - If a repair rewords a quoted sentence in Unit 8, mirror it into this deck: the SMC composition clause, the SIP benefits clause, the four reporting purposes, and the "enthusiasm fades within days" monitoring clause.
+  - Unit 8 G3/G5 stay open and uncertified (untouched by this job); at batch merge expect conflicts on `specs/content/efmp-407/tasks.md` and on `specs/studio/flashcards-needed.json` with the efmp-407/7 deck branch, where keeping both deletions is the fix.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
