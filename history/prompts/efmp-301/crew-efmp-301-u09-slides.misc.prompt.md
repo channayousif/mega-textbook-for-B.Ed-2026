@@ -57,9 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u09-refresh_figures, refresh_figures, claude) In fig-U9-5 Urdu, the label under the dashed arrow sits just clear of the curve; a reviewer may want to check it at mobile width.
 - (efmp-301-u09-illustrate, illustrate, agy) Unit 9 G3 stays unticked; owner must arrange current mobile/A4 rendering and authenticated independent review provenance.
 
+
 ## Response snapshot
 
-Added the EFMP-301 Unit 9 bilingual slide deck (13-slide outline plus the en/ur .pptx exports and a misc PHR), verified against validateOutline, the MDX alt text and the studio index, with all 14 content gates passing.
+Added the EFMP-301 Unit 9 bilingual slide deck (13-slide outline with verbatim-alt figure captions plus the en/ur .pptx exports and a misc PHR); all 14 content gates pass and every topic slot links both decks.
 
 ## Outcome
 
@@ -71,15 +72,13 @@ Added the EFMP-301 Unit 9 bilingual slide deck (13-slide outline plus the en/ur 
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFMP-301 Unit 9 bilingual slide deck (13-slide outline plus the en/ur .pptx exports and a misc PHR), verified against validateOutline, the MDX alt text and the studio index, with all 14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. One core-idea schematic per topic (fig-U9-1, fig-U9-4, fig-U9-5); fig-U9-2, fig-U9-3 and fig-U9-6 were rejected as comparison tables whose rows the points slides already restate, and fig-U9-7 to fig-U9-10 are webp-only illustrations with no SVG twin.
+- Shipped / changed: Added the EFMP-301 Unit 9 bilingual slide deck (13-slide outline with verbatim-alt figure captions plus the en/ur .pptx exports and a misc PHR); all 14 content gates pass and every topic slot links both decks.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu captions inherit the published Urdu alts verbatim, including two wording slips that a content or refresh_figures job owns, not a slides job: fig-U9-4's Urdu alt calls reliability معتبر and validity درست instead of the اعتمادیت/صداقت pair that topic 9.2 and the figure's own caption line use, and fig-U9-5's Urdu alt calls the dashed return arrow بکھری where the English says dashed.
-  - Carried over from the refresh_figures job: the Urdu label under fig-U9-5's dashed arrow sits just clear of the curve and should be checked at mobile width.
-  - fig-U9-7 (the unit index illustration) is referenced by both index.mdx files but has no row in specs/content/efmp-301/figures/unit-09.md; that manifest gap belongs to an illustrate or refresh_figures job.
-  - Unit 9 G3 is still unticked and needs a fresh independent run covering the redrawn figures (tasks.md line 179).
-  - Changing any of fig-U9-1, fig-U9-4 or fig-U9-5 means re-rendering the PNGs, re-exporting BOTH unit-09.{en,ur}.pptx, then re-running build-studio-index.mjs last, or the download url drops out of the index.
+  - fig-U9-7 is referenced by both unit index.mdx files but has no row in specs/content/efmp-301/figures/unit-09.md (manifest gap, not a slides fix).
+  - Urdu captions inherit two loose alt synonyms (fig-U9-4 معتبر/درست for اعتمادیت/صداقت; fig-U9-5 بکھری for "dashed"); the SVGs themselves are correct, so an illustrate/G5 job owns them.
+  - changing fig-U9-1/4/5 means re-rendering PNGs, re-exporting both unit-09.{en,ur}.pptx, then re-running build-studio-index.mjs last, or the download url drops out.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
