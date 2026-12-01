@@ -57,11 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-408-u05-illustrate, illustrate, agy) Banner figure fig-U5-7 is placed in English and Urdu index.mdx; Unit 5 G3 review and G5 review remain open for independent evaluation.
 - (efmp-408-u05-illustrate, illustrate, agy) Gap G-2026-235 (illustrative 4-point GPA scale in Topic 5.1) remains open for owner resolution.
 
+
 ## Response snapshot
 
-Authored EFMP-408 Unit 5's bilingual flashcard deck (28 EN + 28 UR cards across topics 5.1 to 5.3; 27 Urdu fronts
-verbatim in their own topic mirror and 1 bank form from this unit's Urdu key_terms), removed the unit from
-flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
+Authored EFMP-408 Unit 5's bilingual flashcard deck (28 EN + 28 UR cards, 10/8/10 across topics 5.1-5.3, every headword attested in its own topic and its mirror), dropped `efmp-408/5` from flashcards-needed.json, and filed the PHR pair in two commits on `crew/efmp-408-u05-flashcards` with all 14 content gates green.
 
 ## Outcome
 
@@ -73,25 +72,13 @@ flashcards-needed.json, and filed its two PHRs, with all 14 content gates green.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-408 Unit 5's bilingual flashcard deck (28 EN + 28 UR cards across topics 5.1 to
-  5.3, 10/8/10 per topic), removed `efmp-408/5` from flashcards-needed.json, and filed its two PHRs; no other file
-  changed and all 14 content gates are green.
+- Shipped / changed: Authored EFMP-408 Unit 5's bilingual flashcard deck (28 EN + 28 UR cards, 10/8/10 across topics 5.1-5.3, every headword attested in its own topic and its mirror), dropped `efmp-408/5` from flashcards-needed.json, and filed the PHR pair in two commits on `crew/efmp-408-u05-flashcards` with all 14 content gates green.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
-  Decks stay outside the review evidence, so there is no G2 evidence refresh and no tracker row change here.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - 13 case-folded English fronts (Item-based criteria, Examinee-based criteria, Criterion referencing, Grade point average, Comparator, Deviation, Outlier, Negative discrimination, Distractor, Plausibility, Reliability, Mastery test, Item bank) are the cards a re-casing or rewording repair silently breaks; mirror
-    any such repair into unit-05.json. Negative discrimination exists only inside fig-U5-6's alt text, so a figure
-    alt rewrite can drop it.
-  - Reliability keeps the bank and unit-index spelling اعتماديت while topic-03.mdx prose writes اعتمادیّت; four other
-    Urdu fronts are mirror-coined compounds (آئٹم پر مبنی, امیدوار پر مبنی, معیارِ کسوٹی تشریح,
-    غیر معمولی انتہائی عدد) that a G5 ruling could move.
-  - CGPA and range were left uncarded on purpose: the Urdu mirror has no CGPA surface (it prints the Latin acronym)
-    and topic 5.2 never defines range. Add those cards only if a G4 or terminology pass supplies the Urdu surface or
-    the definition.
-  - still open on this unit, untouched here: the deployed pages differ from the reviewed HEAD on `unit-05/index.mdx`
-    and `fig-U5-7.webp` so visual accessibility is unverified; 7 of 10 MCQs keyed B still needs distractor shuffling;
-    gap G-2026-235 (illustrative four-point GPA scale in Topic 5.1) still awaits the owner.
+  - 13 case-folded English fronts (Item-based criteria, Examinee-based criteria, Criterion referencing, Grade point average, Comparator, Deviation, Outlier, Negative discrimination, Distractor, Plausibility, Reliability, Mastery test, Item bank) are the cards a re-casing or rewording repair breaks silently; Negative discrimination exists only inside fig-U5-6's alt text, so an alt rewrite can drop it.
+  - Reliability keeps اعتماديت (bank + unit key_terms) while topic-03 prose writes اعتمادیّت; do not bend the card without a G5 ruling. CGPA and range were left uncarded on purpose (no Urdu surface for the first, no definition in 5.2 for the second) - add them only if a G4/terminology pass supplies those.
+  - still open on Unit 5 and untouched here: deployed pages differ from reviewed HEAD on `unit-05/index.mdx` and `fig-U5-7.webp` (visual accessibility unverified), 7 of 10 MCQs keyed B needs distractor shuffling, and gap G-2026-235 (illustrative four-point GPA scale in Topic 5.1) awaits the owner.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
