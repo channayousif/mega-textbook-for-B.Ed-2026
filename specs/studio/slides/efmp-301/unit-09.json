@@ -1,0 +1,245 @@
+{
+  "course": "EFMP-301",
+  "unit": 9,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest. 13 slides: 3 section + 6 points (two per topic) + 3 figure + 1 summary, inside the brief's 10 to 16 range. Figure slides take the one core-idea schematic per topic: fig-U9-1 (9.1 concept map of the four purposes and the decision each feeds), fig-U9-4 (9.2 target diagram of validity and reliability as independent properties) and fig-U9-5 (9.3 flowchart of the elicit-interpret-act cycle), with each caption verbatim from the unit MDX alt in that locale. Rejected: fig-U9-2, fig-U9-3 and fig-U9-6 are comparison tables whose rows the topic's first points slide already restates; fig-U9-7 to fig-U9-10 are webp-only illustrations with no .svg or .ur.svg twin, so the PNG renderer cannot use them. Two wording notes on the published Urdu alts, inherited verbatim by these captions and left to a content or refresh_figures job rather than silently rewritten here: fig-U9-4's Urdu alt calls reliability معتبر and validity درست instead of the glossary pair اعتمادیت and صداقت used by the topic and by the figure's own caption line, and fig-U9-5's Urdu alt calls the dashed return arrow بکھری (scattered) where the English says dashed.",
+  "title": {
+    "en": "Assessment and Evaluation",
+    "ur": "جانچ اور تشخیص"
+  },
+  "subtitle": {
+    "en": "EFMP-301 Educational Psychology, Unit 9",
+    "ur": "EFMP-301 تعلیمی نفسیات، یونٹ 9"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 9.1: Types and purposes of assessment",
+        "ur": "موضوع 9.1: جانچ کی اقسام اور مقاصد"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Four purposes, four decisions",
+        "ur": "چار مقصد، چار فیصلے"
+      },
+      "points": {
+        "en": [
+          "Assessment is evidence gathered about learning so that somebody can decide something",
+          "Diagnose asks what they bring, and feeds where to start and what to repair first",
+          "Form asks what is landing now, and feeds tomorrow's teaching move",
+          "Sum asks what has been mastered, and feeds readiness and grades",
+          "Certify asks what this person can do, and feeds selection beyond the classroom"
+        ],
+        "ur": [
+          "جانچ سیکھنے کے بارے میں ثبوت جمع کرنا ہے تاکہ کوئی کچھ فیصلہ کر سکے",
+          "تشخیص پوچھتا ہے وہ کیا لائے ہیں، اور کہاں سے شروع کریں کھلاتا ہے",
+          "تشکیلی پوچھتا ہے اب کیا اتر رہا ہے، اور کل کی تدریس کھلاتا ہے",
+          "مجموعی پوچھتا ہے کیا مکمل ہوا، اور تیاری اور نمبر کھلاتا ہے",
+          "تصدیق پوچھتا ہے یہ شخص کیا کر سکتا ہے، اور جماعت سے آگے کا فیصلہ کھلاتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Every purpose feeds a decision",
+        "ur": "ہر مقصد کسی فیصلے کو کھلاتا ہے"
+      },
+      "figure": "/img/figures/efmp-301/unit-09/fig-U9-1",
+      "caption": {
+        "en": "A concept map of assessment with four purpose branches - diagnose, form, sum and certify - each with its question, the decision it feeds, and a real instance.",
+        "ur": "جانچ کا تصوری نقشہ چار مقصد کی شاخوں کے ساتھ: تشخیص، تشکیلی، مجموعی اور تصدیق: ہر ایک کا سوال، وہ فیصلہ جو وہ کھلاتا ہے، اور ایک اصل مثال۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Name the decision first, choose the instrument second",
+        "ur": "پہلے فیصلہ نام لیں، پھر آلہ چنیں"
+      },
+      "points": {
+        "en": [
+          "Teacher-made and standardised instruments cut across all four purposes",
+          "Teacher-made work fits this class exactly and trades away comparability",
+          "Standardised work compares everywhere and trades away fit to this class",
+          "Neither family is better; a school needs both, answering different questions",
+          "The best assessment arrives while its decision is still open"
+        ],
+        "ur": [
+          "استاد ساختہ اور معیاری آلات چاروں مقصدوں کو پار کرتے ہیں",
+          "استاد ساختہ جانچ اسی جماعت کے لیے بالکل فٹ ہوتی ہے، موازنے کی قیمت پر",
+          "معیاری جانچیں ہر جگہ ایسی ہی دی اور نمبر دی جاتی ہیں، فٹ ہونے کی قیمت پر",
+          "کوئی خاندان بہتر نہیں؛ دونوں مختلف سوالوں کے جواب دیتے ہیں، اور اسکول کو دونوں چاہئیں",
+          "بہترین جانچ وہ ہے جو اُس وقت پہنچے جب اس کا فیصلہ ابھی کھلا ہو"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 9.2: Psychological tests and measurement",
+        "ur": "موضوع 9.2: نفسیاتی ٹیسٹ اور پیمائش"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "What a test standardises, and what a score is",
+        "ur": "معیار بنانا کیا طے کرتا ہے، اور نمبر کیا ہے"
+      },
+      "points": {
+        "en": [
+          "A test is a standardised instrument: fixed tasks, conditions and scoring rules",
+          "Standardisation buys comparability across pupils, classes and years",
+          "It buys that at the price of fit to any one class's current question",
+          "No test measures a subject in the abstract; every score is a performance on a sample",
+          "Quality lives in the interpretation of a score, not in the score itself"
+        ],
+        "ur": [
+          "ٹیسٹ ایک معیاری آلہ ہے: طے شدہ کام، طے شدہ شرائط اور طے شدہ نمبر دینے کے قواعد",
+          "معیار بنانا شاگردوں، جماعتوں اور برسوں میں موازنہ خریدتا ہے",
+          "یہ وہ موازنہ فٹ ہونے کی قیمت پر خریدتا ہے",
+          "کوئی ٹیسٹ مضمون کو خالص نہیں ناپتا؛ ہر نمبر کاموں کے نمونے پر کارکردگی ہے",
+          "کیفیت نمبر کی تشریح میں رہتی ہے، نمبر میں نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Validity and reliability are independent",
+        "ur": "صداقت اور اعتمادیت آزاد ہیں"
+      },
+      "figure": "/img/figures/efmp-301/unit-09/fig-U9-4",
+      "caption": {
+        "en": "A target diagram with four targets: reliable and valid with holes grouped at centre, reliable but not valid with holes grouped off-centre, valid in aim but not reliable with holes scattered around centre, and neither with holes scattered off-target, with a caption that the two properties are independent.",
+        "ur": "نشانے کا خاکہ چار نشانوں کے ساتھ: معتبر اور درست سوراخ مرکز میں گروپ، معتبر مگر غیر درست سوراخ مرکز سے باہر گروپ، درست نشانے پر مگر غیر معتبر سوراخ مرکز کے گرد بکھرے، اور نہ وہ نہ یہ سوراخ نشانے سے باہر بکھرے، کیپشن کے ساتھ کہ دونوں خصوصیتیں آزاد ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Validity, reliability and bias",
+        "ur": "صداقت، اعتمادیت اور تعصب"
+      },
+      "points": {
+        "en": [
+          "Validity belongs to the claim made about a score, not to the test itself",
+          "A valid interpretation rules out the rival explanations, or names the mixture honestly",
+          "Reliability is consistency across days, across equivalent items and across markers",
+          "The two are independent: a test can consistently measure the wrong mixture",
+          "No group of pupils should lose out to content or language irrelevant to what is measured"
+        ],
+        "ur": [
+          "صداقت نمبر کے بارے میں کیے گئے دعوے کی ہے، ٹیسٹ خود کی نہیں",
+          "درست تشریح متبادل وضاحتیں خارج کر دیتی ہے، یا ملاپ ایمانداری سے نام لیتی ہے",
+          "اعتمادیت پیمائش کا تسلسل ہے: دنوں میں، ہم پلہ سوالوں میں، نمبر دینے والوں میں",
+          "دونوں آزاد ہیں: کوئی ٹیسٹ غلط ملاپ کو مسلسل ناپ سکتا ہے",
+          "شاگردوں کا کوئی گروپ غیر متعلق مواد یا زبان سے باقاعدہ نقصان نہ اٹھائے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 9.3: Formative and summative evaluation",
+        "ur": "موضوع 9.3: تشکیلی اور مجموعی تشخیص"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "The formative cycle: elicit, interpret, act",
+        "ur": "تشکیلی چکر: ثبوت، تشریح، عمل"
+      },
+      "points": {
+        "en": [
+          "Formative evaluation shapes learning while learning is still under way",
+          "Elicit: gather the evidence now, with an instrument small enough to read the same day",
+          "Interpret: read it against the instructional goal, not against the class average",
+          "Act: choose the next teaching move; this third step is what makes it formative",
+          "Gathering and filing evidence alone does not make its use formative"
+        ],
+        "ur": [
+          "تشکیلی تشخیص تعلم کو تراشتی ہے جبکہ تعلم ابھی چل رہا ہو",
+          "ثبوت جمع کریں: آلہ اتنا چھوٹا کہ اُسی دن پڑھا اور اس پر عمل کیا جا سکے",
+          "تشریح کریں: ثبوت کو تدریسی ہدف کے مقابل پڑھیں، جماعت کی اوسط کے نہیں",
+          "عمل کریں: اگلا تدریسی قدم چنیں؛ تیسرا قدم ہی اسے تشکیلی بناتا ہے",
+          "صرف ثبوت جمع کر کے محفوظ کرنا استعمال کو تشکیلی نہیں بناتا"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "The cycle, and what makes it formative",
+        "ur": "چکر، اور اسے تشکیلی کیا بناتا ہے"
+      },
+      "figure": "/img/figures/efmp-301/unit-09/fig-U9-5",
+      "caption": {
+        "en": "A flowchart of the formative cycle: elicit evidence, interpret against the goal, act on the next teaching move, with a dashed return arrow for the next round, and a note that it is formative only if the evidence changes a decision while learning is live.",
+        "ur": "تشکیلی چکر کا فلو چارٹ: ثبوت جمع کریں، ہدف کے مقابل تشریح کریں، اگلے تدریسی قدم پر عمل کریں، اگلے چکر کے لیے بکھری واپسی تیر کے ساتھ، اور ایک نوٹ کہ یہ صرف تب تشکیلی ہے جب ثبوت فیصلہ بدلے جبکہ تعلم زندہ ہو۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "One evidence, two uses",
+        "ur": "ایک ثبوت، دو استعمال"
+      },
+      "points": {
+        "en": [
+          "Summative evaluation reports mastery, readiness and grades after instruction",
+          "A December result cannot change the lessons that already happened",
+          "It can guide later support, which is a formative use of summative evidence",
+          "Recording a quiz for a grade need not stop its errors shaping the next lesson",
+          "Assessment and feedback can influence motivation, with no fixed reaction"
+        ],
+        "ur": [
+          "مجموعی تشخیص تدریس کے بعد مہارت، تیاری اور نمبر بتاتی ہے",
+          "دسمبر کا نتیجہ گزرے ہوئے سبق نہیں بدل سکتا",
+          "وہ آئندہ کی مدد کی رہنمائی کر سکتا ہے: یعنی مجموعی ثبوت کا تشکیلی استعمال",
+          "کوئز کے نمبر درج کرنا اُس کی غلطیوں سے اگلا سبق بنانے سے نہیں روکتا",
+          "جانچ اور بازخورد حوصلے اور اعتماد پر اثر ڈال سکتی ہیں؛ کوئی مقرر ردعمل لازم نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Name the decision first, and let it choose the timing",
+        "ur": "پہلے فیصلے کا نام لیں اور فیصلے کو وقت چننے دیں"
+      },
+      "points": {
+        "en": [
+          "Assessment is evidence gathered for a decision, and the decision organises it",
+          "Four purposes: diagnose, form, sum and certify, each feeding a different decision",
+          "Validity asks whether the interpretation fits; reliability asks whether the measure repeats",
+          "Formative use changes teaching while learning is live; summative use reports mastery",
+          "Purpose defines the use; evidence must arrive before the decision it informs"
+        ],
+        "ur": [
+          "جانچ فیصلے کے لیے جمع کیا گیا ثبوت ہے، اور فیصلہ ہی اسے منظم کرتا ہے",
+          "چار مقصد: تشخیص، تشکیلی، مجموعی اور تصدیق: ہر ایک کا اپنا فیصلہ",
+          "صداقت پوچھتی ہے کیا تشریح ملتی ہے؛ اعتمادیت پوچھتی ہے کیا پیمائش دہرائی جائے",
+          "تشکیلی استعمال تعلم کے دوران تدریس بدلتا ہے؛ مجموعی استعمال مہارت بتاتا ہے",
+          "مقصد استعمال کی تعریف کرتا ہے؛ ثبوت متعلقہ فیصلے سے پہلے پہنچے"
+        ]
+      }
+    }
+  ]
+}
