@@ -1,0 +1,178 @@
+{
+ "course": "EFMP-409",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Philosophy",
+     "definition": "Careful, reasoned thinking about the most basic questions people can ask. The word comes from two Greek words, philia, love, and sophia, wisdom, so a philosopher is a lover or pursuer of wisdom. Philosophy is a search, not a finished set of answers."
+    },
+    {
+     "term": "Foundations of education",
+     "definition": "The ideas and forces that decide why schools exist, what they teach and how they teach it. Like a house's foundations they are not seen, yet they decide what can be built. The course guide lists five: philosophical, sociological, psychological, ideological and historical."
+    },
+    {
+     "term": "Narrow meaning",
+     "definition": "In its narrow meaning, education is the deliberate teaching that happens in schools, colleges and universities, which Kneller called the technical sense. A timetable, a syllabus, a trained teacher and an examination belong to this meaning."
+    },
+    {
+     "term": "Broad meaning",
+     "definition": "In its broad meaning, education is any experience that shapes a person's mind, character or physical ability, which Kneller called the broad sense. It begins before school and continues after the last examination, so it is lifelong."
+    },
+    {
+     "term": "Tarbiyah",
+     "definition": "The Arabic term for education that means nurturing and bringing up. It stresses guiding the whole growth of a person, including character."
+    },
+    {
+     "term": "Ta'lim",
+     "definition": "The Arabic term for education that means teaching and informing. It stresses passing on complete and correct knowledge."
+    },
+    {
+     "term": "Ta'dib",
+     "definition": "The Arabic term for education that means training in adab, right conduct. It stresses knowledge that shows itself in good action. Al-Attas preferred this word for education."
+    },
+    {
+     "term": "Metaphysics",
+     "definition": "The branch of philosophy that asks what is real. It tries to identify that which is real, for example whether a human being is only a body or also a mind and a soul. In school it becomes the question what a child is and what is worth studying."
+    },
+    {
+     "term": "Epistemology",
+     "definition": "The branch of philosophy that asks what is true and how we know, and studies the nature and extent of human knowledge. It asks whether knowledge comes from revelation, reason, the senses or authority. In school it becomes how pupils should come to know."
+    },
+    {
+     "term": "Axiology",
+     "definition": "The branch of philosophy, also called value theory, that asks what is good and valuable, the philosophical investigation of values. It has two parts: ethics studies right and wrong conduct and aesthetics studies beauty and art. In school it becomes which values to build."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فلسفہ",
+     "definition": "فلسفہ ان بنیادی ترین سوالات پر محتاط اور مدلل غور و فکر کا نام ہے جو انسان پوچھ سکتا ہے۔ یہ دو یونانی الفاظ سے نکلا ہے: philia یعنی محبت اور sophia یعنی دانائی، اس لیے فلسفی دانائی سے محبت کرنے والا کہلاتا ہے۔ فلسفہ مسلسل جستجو کا نام ہے، کوئی حتمی اور جامد جواب نہیں۔"
+    },
+    {
+     "term": "بنیادیں",
+     "definition": "وہ نظریات، افکار اور محرکات جو یہ طے کرتے ہیں کہ اسکول کیوں قائم کیے جاتے ہیں، ان میں کیا پڑھایا جاتا ہے اور کیسے پڑھایا جاتا ہے۔ مکان کی بنیادوں کی طرح یہ نظر نہیں آتیں مگر طے کرتی ہیں کہ اس پر کیا کچھ تعمیر ہو سکتا ہے۔ کورس گائیڈ پانچ بنیادیں بتاتی ہے۔"
+    },
+    {
+     "term": "محدود مفہوم",
+     "definition": "تعلیم کا محدود مفہوم وہ باقاعدہ و دانستہ تدریس ہے جو اسکولوں، کالجوں اور جامعات میں ہوتی ہے؛ نیلر نے اسے تکنیکی مفہوم کہا۔ اس میں معاشرہ اپنے اداروں کے ذریعے علم، اقدار اور مہارتیں ایک نسل سے دوسری نسل کو منتقل کرتا ہے۔ ٹائم ٹیبل، نصاب، تربیت یافتہ استاد اور امتحان اسی مفہوم کا حصہ ہیں۔"
+    },
+    {
+     "term": "وسیع مفہوم",
+     "definition": "تعلیم کا وسیع مفہوم ہر وہ تجربہ ہے جو کسی انسان کے ذہن، کردار یا جسمانی صلاحیت کو سنوارتا ہے؛ نیلر نے اسے تعلیم کا وسیع مفہوم کہا۔ یہ عمل اسکول جانے سے پہلے شروع ہوتا ہے اور آخری امتحان کے بعد بھی جاری رہتا ہے، اس لیے یہ تاحیات سیکھنے کا عمل ہے۔"
+    },
+    {
+     "term": "تربیت",
+     "definition": "تعلیم کے لیے مسلمان مفکرین کی وہ عربی اصطلاح جس کا بنیادی مفہوم پرورش اور نشوونما ہے۔ اس میں انسان کی ہمہ جہت نشوونما کی رہنمائی پر زور دیا جاتا ہے، بشمول اخلاق و کردار۔"
+    },
+    {
+     "term": "تعلیم",
+     "definition": "تعلیم کے لیے مسلمان مفکرین کی وہ عربی اصطلاح جس کا بنیادی مفہوم سکھانا اور آگاہ کرنا ہے۔ اس میں مکمل اور درست علم کی منتقلی پر زور دیا جاتا ہے۔"
+    },
+    {
+     "term": "تادیب",
+     "definition": "تعلیم کے لیے مسلمان مفکرین کی وہ عربی اصطلاح جس کا بنیادی مفہوم ادب اور حسنِ اخلاق کی تربیت ہے۔ اس میں وہ علم پر زور دیا جاتا ہے جو اچھے عمل کی صورت میں ظاہر ہو۔ سید محمد نقیب العطاس نے تعلیم کے لیے اسی لفظ کو ترجیح دی۔"
+    },
+    {
+     "term": "مابعد الطبیعیات",
+     "definition": "فلسفے کی وہ شاخ جو یہ پوچھتی ہے کہ حقیقت کیا ہے۔ یہ جو کچھ حقیقی ہے اس کی شناخت کی کوشش کرتی ہے، مثلاً کیا انسان محض ایک مادی جسم ہے یا وہ روح اور عقل بھی رکھتا ہے۔ اسکول میں یہ سوال یوں بنتا ہے کہ بچہ کیا ہے اور کون سا علم پڑھانے کے لائق ہے۔"
+    },
+    {
+     "term": "علمیات",
+     "definition": "فلسفے کی وہ شاخ جو یہ پوچھتی ہے کہ سچ کیا ہے اور ہم کیسے جانتے ہیں۔ یہ انسانی علم کی نوعیت اور حدود کا مطالعہ کرتی ہے اور پوچھتی ہے کہ علم وحی، عقل، حواس یا کسی مستند اتھارٹی سے حاصل ہوتا ہے۔ اسکول میں یہ سوال یوں بنتا ہے کہ طلبہ کو علم کیسے حاصل کرنا چاہیے۔"
+    },
+    {
+     "term": "قدرِیات",
+     "definition": "فلسفے کی وہ شاخ جو یہ پوچھتی ہے کہ کیا اچھا اور قابلِ قدر ہے؛ یہ اقدار کی فلسفیانہ تحقیق ہے۔ اس کے دو حصے ہیں: اخلاقیات، جو نیک اور بد اعمال کا مطالعہ کرتی ہے، اور جمالیات، جو حسن، خوبصورتی اور فن کا مطالعہ کرتی ہے۔ اسکول میں یہ سوال یوں بنتا ہے کہ کن اقدار کو فروغ دینا چاہیے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Aim",
+     "definition": "A broad, long-term purpose of education, the answer to the question why we educate at all. Objectives serve aims, so a lesson objective that serves no aim is a lesson without a reason."
+    },
+    {
+     "term": "Objective",
+     "definition": "A narrow, short-term target for one lesson or unit, such as pupils will be able to define evaporation. Objectives serve aims."
+    },
+    {
+     "term": "Scope",
+     "definition": "The range of a field, what it covers. Education is not limited to the classroom: it runs from early childhood to old age and works on the mind, the body, character, feelings and faith."
+    },
+    {
+     "term": "Philosophy of education",
+     "definition": "The field that asks about the nature and aims of education, what should be taught, how teaching and discipline should be done, who has the authority to educate, and what a fair share of education looks like. It also covers larger questions of education policy."
+    },
+    {
+     "term": "Curriculum",
+     "definition": "What is worth teaching. In the chain from a philosophy to the classroom the aims decide the curriculum, and it comes before the method and before the roles of teacher and pupil."
+    },
+    {
+     "term": "Individual aim",
+     "definition": "The aim that education should develop each child's full potential: mind, body, feelings and talents. Pakistan's National Education Policy 2009 aims at nurturing the total personality of the individual."
+    },
+    {
+     "term": "Social aim",
+     "definition": "The aim that education should prepare people to live together as good citizens. The policy aims to promote national cohesion by respecting all faiths and religions and recognising cultural and ethnic diversity."
+    },
+    {
+     "term": "Vocational aim",
+     "definition": "The aim that education should prepare people to earn a living. The policy aims to enable a person to earn a livelihood honestly through skills."
+    },
+    {
+     "term": "Moral aim",
+     "definition": "The aim that education should build good character: honesty, justice and responsibility. The policy aims to raise individuals committed to democratic and moral values."
+    },
+    {
+     "term": "Spiritual aim",
+     "definition": "The aim that education should nurture faith and inner life. The policy speaks of the spiritual needs of individuals and society. In the Muslim view this aim joins the others, because knowledge should lead to right conduct."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مقصد",
+     "definition": "مقصد ایک وسیع اور طویل مدتی غایت ہوتی ہے، یعنی اس سوال کا جواب کہ ہم بنیادی طور پر تعلیم دیتے ہی کیوں ہیں۔ اہداف مقاصد کی خدمت کرتے ہیں؛ ایسا سبقی ہدف جو کسی وسیع مقصد سے جڑا ہوا نہ ہو، بغیر سمت کے تدریس کے مترادف ہے۔"
+    },
+    {
+     "term": "ہدف",
+     "definition": "کسی ایک سبق یا یونٹ کے لیے ایک مخصوص اور قلیل مدتی حد، جیسے طلبہ عملِ تبخیر کی تعریف کرنے کے قابل ہو جائیں۔ اہداف مقاصد کی خدمت کرتے ہیں۔"
+    },
+    {
+     "term": "دائرہ کار",
+     "definition": "کسی شعبے کی وسعت، یعنی وہ کن امور کا احاطہ کرتا ہے۔ تعلیم کلاس روم کی چار دیواری سے کہیں زیادہ وسیع ہے: یہ ابتدائی بچپن سے بڑھاپے تک جاری رہتی ہے اور ذہن، جسم، کردار، جذبات اور روحانیت سب پر اثر انداز ہوتی ہے۔"
+    },
+    {
+     "term": "فلسفۂ تعلیم",
+     "definition": "وہ شعبہ جو تعلیم کی نوعیت اور مقاصد، کیا پڑھایا جانا چاہیے، تدریس اور نظم و ضبط کیسا ہونا چاہیے، تعلیم دینے کا حق کس کے پاس ہے، اور تعلیمی وسائل کی منصفانہ تقسیم کیسی ہونی چاہیے جیسے بنیادی سوالات اٹھاتا ہے۔ یہ تعلیمی پالیسی کے وسیع تر سوالات کا بھی احاطہ کرتا ہے۔"
+    },
+    {
+     "term": "نصاب",
+     "definition": "وہ مواد جو پڑھانے کے لائق ٹھہرتا ہے۔ فلسفے سے کمرۂ جماعت تک کے سلسلے میں مقاصد یہ طے کرتے ہیں کہ کون سی چیز پڑھانے کے لائق ہے، اور نصاب طریقۂ تدریس اور استاد و شاگرد کے کرداروں سے پہلے آتا ہے۔"
+    },
+    {
+     "term": "انفرادی مقصد",
+     "definition": "یہ مقصد کہ تعلیم ہر بچے کی مکمل صلاحیتوں کو نکھارے: ذہن، جسم، جذبات اور فطری استعداد۔ قومی تعلیمی پالیسی 2009 فرد کی ہمہ جہت شخصیت کی نشوونما کو مقصد بناتی ہے۔"
+    },
+    {
+     "term": "معاشرتی مقصد",
+     "definition": "یہ مقصد کہ تعلیم لوگوں کو اچھے شہریوں کے طور پر مل جل کر رہنے کے لیے تیار کرے۔ پالیسی تمام عقائد اور مذاہب کا احترام کرتے ہوئے اور ثقافتی و نسلی تنوع کو تسلیم کرتے ہوئے قومی ہم آہنگی کو فروغ دینا چاہتی ہے۔"
+    },
+    {
+     "term": "پیشہ ورانہ مقصد",
+     "definition": "یہ مقصد کہ تعلیم انسان کو روزگار کمانے کے لیے تیار کرے۔ پالیسی کا مقصد انسان کو اس قابل بنانا ہے کہ وہ مہارتوں کے ذریعے دیانت داری کے ساتھ روزی کما سکے۔"
+    },
+    {
+     "term": "اخلاقی مقصد",
+     "definition": "یہ مقصد کہ تعلیم اچھے کردار کی تعمیر کرے: دیانت داری، انصاف اور ذمہ داری۔ پالیسی جمہوری اور اخلاقی اقدار کے پابند افراد تیار کرنا چاہتی ہے۔"
+    },
+    {
+     "term": "روحانی مقصد",
+     "definition": "یہ مقصد کہ تعلیم ایمان اور باطنی زندگی کی آبیاری کرے۔ پالیسی افراد اور معاشرے کی روحانی ضروریات کا ذکر کرتی ہے۔ اسلامی نقطۂ نظر میں یہ مقصد باقی مقاصد سے جڑ جاتا ہے کیونکہ علم کو حسنِ عمل کی طرف لے جانا چاہیے۔"
+    }
+   ]
+  }
+ }
+}
