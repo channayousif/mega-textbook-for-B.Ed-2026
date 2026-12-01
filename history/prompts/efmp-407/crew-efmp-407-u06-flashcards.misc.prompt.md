@@ -57,13 +57,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u06-translate, translate, codex) G4 tracker unchanged per translate-unit Step 7; terminology proposals and validation logs are recorded in the handoff.
 - (efmp-407-u06-translate, translate, codex) Translation remains draft; browser geometry, narrow-screen/A4 inspection and independent G5 remain pending.
 
+
 ## Response snapshot
 
-Authored EFMP-407 Unit 6's bilingual flashcard deck (29 EN + 29 UR cards across topics 6.1 to 6.3, every headword
-and every Urdu front attested in its own topic file, since this unit does have a full G4 draft mirror), declined
-the unit's only terminology.csv pair (خود انضباطی, the classroom self-discipline sense) in favour of the mirror's
-اپنی نگرانی خود کرنا, dropped efmp-407/6 from flashcards-needed.json, and filed the PHR pair at ID 20261338, all
-committed on crew/efmp-407-u06-flashcards with 14/14 content gates passing.
+Authored and committed EFMP-407 Unit 6's bilingual flashcard deck (29 EN + 29 UR cards, 10/9/10 across topics 6.1–6.3, every front verbatim in its own topic or mirror file, the one terminology.csv pair declined as wrong-sense), moving the unit out of flashcards-needed.json with 14/14 content gates green.
 
 ## Outcome
 
@@ -75,19 +72,13 @@ committed on crew/efmp-407-u06-flashcards with 14/14 content gates passing.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored EFMP-407 Unit 6's bilingual flashcard deck (29 EN + 29 UR cards across topics 6.1 to
-  6.3), dropped efmp-407/6 from flashcards-needed.json, filed the PHR pair at ID 20261338; committed on
-  crew/efmp-407-u06-flashcards with 14/14 content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything, and decks stay outside the review evidence.
+- Shipped / changed: Authored and committed EFMP-407 Unit 6's bilingual flashcard deck (29 EN + 29 UR cards, 10/9/10 across topics 6.1–6.3, every front verbatim in its own topic or mirror file, the one terminology.csv pair declined as wrong-sense), moving the unit out of flashcards-needed.json with 14/14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All 29 Urdu fronts are mirror-attested (28 byte-for-byte, 1 after stripping the mirror's italic on *سب کو
-    شامل کرنے والی*), so unlike Unit 5 none is a translator proposal, but none is bank-approved either.
-  - The deck uses the mirror's اپنی نگرانی خود کرنا for Self-regulation and rejects the bank pair خود انضباطی as
-    the classroom sense; if G5 changes that mirror wording, change the card.
-  - G3/G5 still unsigned; the translate job's browser geometry and narrow-screen/A4 checks are still open, and
-    unit-06/index.mdx still shows the untranslated badge with translation_status: draft on every topic.
+  - All 29 Urdu fronts are mirror-attested (not proposals as in Unit 5), but none is bank-approved; this deck certifies nothing and G3/G5 stay open and unsigned.
+  - The deck rejects the unit's only bank pair (خود انضباطی = classroom sense) for the mirror's اپنی نگرانی خود کرنا; if G5 rewords that phrase in topic-02, change the card to match.
+  - `unit-06/index.mdx` still renders `<TranslationStatusBadge status="untranslated" />` with `translation_status: draft` on every topic despite the full mirror; fig-U6-1's EN/UR alt left-right swap is the expected RTL flip, not an error to fix.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
