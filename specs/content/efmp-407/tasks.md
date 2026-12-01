@@ -5,7 +5,7 @@ The course content-spec is approved; this tracker does not re-evaluate G0 or G1.
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-01/G2/20261127T223209988Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-01/G2/20261130T225130311Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | agent:codex-g3-reviewer | Advisory escalation only; G3 remains open. Findings F1-F8 and missing render/provenance evidence: [report](reviews/unit-01/G3/20261107-codex.json). No certification. |
 | Unit 1 | G4 ur-translation | ▢ | | separate job; English-only draft with untranslated notice |
 | Unit 1 | G5 ur-review | ▢ | | |
@@ -107,3 +107,4 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 | Unit 1 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-407/reviews/unit-01/G3/20261127T192818Z-g3-desk-4cebdc22.json |
 | Unit 2 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/efmp-407/reviews/unit-02/G3/20261127T192818Z-g3-desk-72392980.json; F1 duplicated Unit 1 rows in the Unit 2 backward-design alignment table verified already absent (removed on main by cf6a68972), so no edit was needed; F2 course-overview line 46 now reads "Units 1 and 2 are available now" because Unit 2 is published under ADR-0026 (G2 auto:gates evidence) and its English pages are live; F3 browser, 360px, keyboard table scrolling and A4 print inspection remain unverified under the crew brief and need a permitted render job; G3 remains open and unsigned; fresh independent review required |
 | Unit 3 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 1 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
