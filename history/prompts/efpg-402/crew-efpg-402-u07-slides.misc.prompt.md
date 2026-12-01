@@ -60,30 +60,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFPG-402 Unit 7 bilingual slide deck (21-slide outline plus en/ur .pptx exports, 5 core-idea figure slides) and its slides-stage PHR in two conventional commits, with all 14 content gates passing.
+slides for EFPG-402 Unit 7
 
 ## Outcome
 
 - Impact: slides for EFPG-402 Unit 7 by qwen (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14/14 content gates) after npm run build:content-status.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the branch had no earlier work to continue (`git log origin/main..HEAD` was empty and the tree was clean), so the deck was authored from scratch. The figure-pngs render ran through `scripts/heavy.sh` into `.crew/slides-png` rather than the `/tmp/slides-png` the task text names, because the job rules forbid `/tmp` and require scratch inside the worktree.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/slides/efpg-402/unit-07.json` (21 slides: 5 section, 10 points, 5 core-idea figure, 1 summary) and its `unit-07.en.pptx` / `unit-07.ur.pptx` exports (22 slides each: the 21 plus the title slide); no content file, tracker row or gate evidence was touched.
-- Decisions the team must respect: the deck exceeds the brief's 10 to 16 slide range on purpose; for a five-topic unit the mandated structure already fills 16 slides before any figure, so the reason is recorded in the outline `note`. Chosen schematics are fig-U7-1, fig-U7-4, fig-U7-6, fig-U7-8 and fig-U7-9 (one core idea per topic); fig-U7-2, fig-U7-3, fig-U7-5 and fig-U7-7 stay in-text because they duplicate a points slide or cover only half a topic, fig-U7-10 was skipped for its known "five" vs four-row alt error, and fig-U7-11 is a webp banner with no `.svg` twin so it can never be a figure slide.
+- Shipped / changed: slides for EFPG-402 Unit 7
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All five topics are still `translation_status: draft` with G3 English and G5 Urdu review open in tasks.md, and the unit's blocking `sources` finding (the NCP assessment attribution) is untouched here, being out of a slides job's scope. If that review changes any Summary or Explanation wording, edit unit-07.json, re-export BOTH .pptx, then re-run build-studio-index last or the download url drops out of the index.
-  - `topic-01.mdx:43` still carries the duplicated "gathering, gathering," flagged by the earlier review; the deck avoids it, but a repair job should fix the source and may want a point that quotes the corrected wording.
-  - Any studio-index rebuild rewrites ~23 files under `static/studio/flashcards/`; revert that path before staging so the churn never reaches a PR.
+  - Unit 7 topics are all still `translation_status: draft` with G3 en / G5 ur open in tasks.md, and the blocking `sources` finding (NCP assessment attribution) is untouched, being out of a slides job's scope.
+  - If any review changes a Summary or Explanation, edit `unit-07.json`, re-export BOTH `.pptx`, then re-run `build-studio-index.mjs` last, or the download url drops out of the index.
+  - `topic-01.mdx:43` still has the duplicated "gathering, gathering," the earlier review flagged; the deck works around it, a repair job should fix the source.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): the brief's "10 to 16 slides" is unsatisfiable for any unit of four or more topics; a per-unit formula (`topics * 3 + 1 + figures`) in the brief text would stop each slides job from having to re-justify the range in its outline note.
+- Next experiment (smallest change to try): none
