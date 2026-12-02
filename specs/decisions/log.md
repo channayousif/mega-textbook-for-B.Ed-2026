@@ -5295,3 +5295,43 @@ content-improvement loop with no further cycle.
 - **Limits:** Certifies no content and authorises no publication. The Supabase migration, the cast
   sheets, each pack script and each publication still need the owner's approval. PLAN-v2 approved
   and ADR-0040 adopted by the owner on 2026-11-28 ("approve plan, stage 1, run adr").
+
+## D-2026-0107 - Teaser Shorts teach first: 90% value, 10% brand (recipe teaser@4)
+
+- **Status:** confirmed
+- **Gate:** QG0 (`node scripts/notebook-studio/teaser.mjs check`) through
+  `specs/studio/recipes/teaser@4.json`
+- **Scope:** the live Media Studio teaser Short lane (Feature 029/030): `specs/studio/teasers/*.json`,
+  `scripts/media/recipes.mjs`, `scripts/notebook-studio/teaser.mjs` and `assemble-teaser.mjs`
+- **Decided by:** curriculum owner, 2026-12-01 (board-direct, relayed through Qwen Code)
+- **Decision:**
+  1. **Value after the hook.** A teaser is hook then four to six teaching lines, never hook then an
+     advert. Every shot after the hook teaches one thing a teacher can use the next day: a rule, a
+     distinction, a number or a misconception, taken from a page named in `sources`. Syllabus inventory
+     ("in this course you will learn") is retired.
+  2. **About 90% teaching, 10% brand,** the same split D-2026-0104 set for the content pack, now
+     applied to the teaser lane that is live while the pack system is still being built. No spoken line
+     names the site, the price or a subscription; `brand_in_narration: false` and `brand_words` make QG0
+     reject a script that does.
+  3. **Branding is on screen, not in the voice:** a 3 s end card carrying the ask, plus a small logo
+     shoutout pill (kit mark and address only, no ask) at 2.2 s in three windows.
+  4. **Unit topic pages may be cited** as fact sources, so a value line is checkable against the corpus.
+  5. **Five to seven shots, 30 to 60 s.** The reviewer's direction on PR #1039 (2026-12-02: "Change the
+     hard 30 s limit to a range of 30 s to 60 s. Our aim is to make viewer feel usefulness and
+     learnability of the unit within 60 seconds") retired the fixed length. Each script now picks its
+     depth inside 5 to 7 shots, so a unit with six classroom-usable ideas teaches six. Veo Lite clips
+     stay a fixed 8 s with no duration argument and 10 credits each, so a Short costs 50 to 70 credits;
+     QG1 fails one over 60 s and warns under 30 s, because the clips are already paid for when the film
+     is measured. 90/10 is still met by moving the brand off the voice, not by padding the Short.
+  6. **teaser@4 is a new immutable recipe.** teaser@1-@3 are frozen and published teasers stay as they
+     are, per D-2026-0104. The six scripts still at `scripted` were rewritten to v4 and rehashed; the
+     nineteen already past approval were left alone.
+- **Basis:** owner message 2026-12-01: "we have to ADD SOME VALUE FOR THE VIEWERS AFTER hook, here this
+  flow feels awkward that we start advertising ourselves immediately after the hook, add some value for
+  viewers, give some knowledge after it. follow 90/10 rule 90% value 10% CTA and branding, as already
+  instructed for course pack flow", with the answers "Rewrite the 3 scripted only", "Allow unit topic
+  pages" and "shot duration may be increased as per need, a three second endcard, and small shoutout
+  pills during video with logo."
+- **Limits:** Certifies no content and spends no credits. Each rewritten script needs the owner's fresh
+  script approval against its new sha256 before any Veo shot is generated. ADR-0040 (Content Pack v2)
+  still retires new teaser work in favour of packs; this ruling governs the teaser lane in the meantime.

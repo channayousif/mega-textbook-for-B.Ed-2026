@@ -27,10 +27,17 @@ import { loadScript, scriptSha, ledgerPath, loadLedger, recordClip } from '../no
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const EXIT = { quota: 3, unavailable: 4, held: 5 };
 
-/** Shots to make: the requested retakes, or every shot without a take. */
-export function shotsToMake(item, requested) {
-  if (requested?.length) return requested;
-  return [1, 2, 3, 4, 5].filter((n) => !item.clips.some((c) => c.shot === n));
+/** Shots to make: the requested retakes, or every shot of this script that has no take yet. The
+ *  script fixes the count (teaser@4 lets it be 5 to 7), so a requested shot outside it is a typo, not
+ *  work, and is refused before any credit is spent. */
+export function shotsToMake(item, requested, total) {
+  const n = total ?? 5;
+  if (requested?.length) {
+    const bad = requested.filter((x) => !(Number.isInteger(x) && x >= 1 && x <= n));
+    if (bad.length) throw new Error(`shot(s) ${bad.join(', ')}: this script has ${n} shots (${item.key})`);
+    return requested;
+  }
+  return Array.from({ length: n }, (_, i) => i + 1).filter((k) => !item.clips.some((c) => c.shot === k));
 }
 
 /** Clip ids already recorded anywhere in the teaser ledger: never adopt one twice. */
@@ -50,7 +57,7 @@ export async function makeClips(id, { shots, impls, log = console.log, root = RO
   const job = { key, script, recipe, locale: 'ur', outDir };
   impls ??= { 'gflow.video': gflowVideo(), 'gflow2.video': gflow2Video(), 'manual.flow': manualFlow() };
   const made = [];
-  for (const n of shotsToMake(item, shots)) {
+  for (const n of shotsToMake(item, shots, script.shots.length)) {
     const L = loadLedger(root);
     const take = L.items.find((i) => i.key === key).clips.filter((c) => c.shot === n).length + 1;
     const r = await produce('clip', job, n, { impls, ctx: { claimed: claimedIds(L), take } });

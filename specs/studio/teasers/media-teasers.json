@@ -4304,14 +4304,264 @@
    "id": "efmp-408",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "qa3-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-02",
+     "via": "owner chat instruction 2026-12-02: approve efmp-408-ur and continue the render"
+    },
+    "clips": {
+     "verdict": "pass-with-notes",
+     "by": "Qwen QG2",
+     "date": "2026-12-02",
+     "notes": "8 takes reviewed frame by frame. Shot 2 take 1 failed a burned-in layout glyph and was retaken clean (take 2). Five takes pass-with-notes: Veo gibberish on shot 4 wall posters (not stably legible) and whisper spelling variances on جانچ/75/curve, all speech complete."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Qwen QG1",
+     "date": "2026-12-02",
+     "notes": "media-qa encoded: 39.5 s inside the 30-60 band, 1080x1920 h264 30 fps, -15.9 LUFS integrated, -3.1 dBTP, 0 silences, 0 black runs. Visual pass over 9 frames: captions are the approved narration verbatim (assemble-teaser.mjs:312), fully visible in the lower third, Urdu reads RTL with English terms as inline LTR runs (Table of Specifications, Bloom, difficulty index, Criterion-referenced, cut score, exit ticket); shot 7 shows پانچ منٹ, matching the line. End card shows the exact address textbook.com.pk /ur/semester-4/efmp-408/course-overview/. Amber-outlined shoutout pill verified at 1:1 in all three windows (5.48-7.68, 18.25-20.45, 29.2-31.4): white fill, thick amber border, teal mark with orange accent, constant position, legible over skin tones, chalkboard and busy classroom backgrounds. Pill wording is textbook ڈاٹ کام (recipe branding.text.ur), not the Latin address."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Qwen QG3",
+     "date": "2026-12-02",
+     "notes": "list_videos: MeJmFE1Bo4A is on the channel private, title and description match the ledger meta exactly after bidi normalisation (65 and 2968 chars), thumbnail URL served, published_at 2026-12-02T12:34:01Z; update_video reported teaser playlist PLCJn7gAoYIJs and contains_synthetic_media success. The tool returns no duration and no playback stats, and a private Short cannot be opened without the owner sign-in, so this Short has NOT been watched: playback, Short-format registration and the publish decision stay with the owner (crew publish efmp-408-ur)."
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-02T11:45:03.135Z",
+     "artifact_id": "c1e74412-4716-4176-8a63-49a2a6064d9f",
+     "media_id": "c1e74412-4716-4176-8a63-49a2a6064d9f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-1-t1.mp4",
+     "sha256": "81c3114dc501b35e211139f5e040eaec107cfcb1f87d964c37b11e83b2f3feed",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سبق تو پورا پڑھایا، مگر کیا بچوں نے واقعی سیکھا؟ یہ جانچنا کیسے ہے؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Qwen QG2",
+      "notes": "Presenter on camera in a bright college classroom, navy shalwar kameez with cream dupatta over the hair, notebook closed then turning to lens on a push-in; ASR heard the line word for word, missing [], QG1 pass. Chalkboard carries faint illegible chalk marks rather than the plain board the prompt asked for, which is not readable text so the no-text rule holds."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-02T11:49:15.610Z",
+     "artifact_id": "dd47e4a1-56fd-484f-8f53-06a5c446cb09",
+     "media_id": "dd47e4a1-56fd-484f-8f53-06a5c446cb09",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-2-t1.mp4",
+     "sha256": "6ba4975663ec761ce679d5cb4f576a02a85d064061e40188d889a7b8f84d2396",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "درستگی کاغذ کی نہیں اس نتیجے کی ہوتی ہے جو آپ شواہد سے نکالتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "Qwen QG2",
+      "notes": "Burned-in white layout glyph (a square with two solid squares inside an L bracket) fixed at the same pixels in every frame while the dolly move shifted the scene behind it: corner near-white count 105-428 px across all 16 sampled frames. Drawn camera-interface artifact, so the take fails even though QG1 passed and the line was heard word for word."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-02T11:52:22.829Z",
+     "artifact_id": "6899b6b8-d960-4814-9230-b12a5d7a61b4",
+     "media_id": "6899b6b8-d960-4814-9230-b12a5d7a61b4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-3-t1.mp4",
+     "sha256": "c6cc0a1eaa3a94087cd95a4d59184414c8d2ee775ddb7dae5ca6da54a2d3c03d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جانج کا بیلنس رکھنے کے لیے table of specifications بنائیں. Content اور bloom کا دو رخی جدول.",
+      "missing": [
+       "جانچ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Tracking shot past pupils writing on blurred sheets with the teacher walking the rows, modest dupattas, wall charts too blurry to transcribe. QG2 score 0.941 only because whisper wrote جانج for جانچ at the clause end; every content word is present, so the line is fully spoken."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-02T11:56:40.798Z",
+     "artifact_id": "21e4b31c-8b35-4a51-be46-b013b6f4886d",
+     "media_id": "21e4b31c-8b35-4a51-be46-b013b6f4886d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-4-t1.mp4",
+     "sha256": "8bb2c1ba9866f562fa752ed401b4c3bd3ab03cf03e4626f70ebc7852f5a58a5c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ہر سوال کی difficulty index نکالیں 0.90 مطلب آسان 0.15 مطلب مشکل",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Rising crane over teachers in modest dress grouped over papers, ASR score 1. Weakness: the back-wall posters carry bold lettering-shaped marks. Not readable text: three independent 1:1 reads returned three different titles (ENGLISH GRAMMAR, BIOSFERA ECOPE, BIODIVERSITY HOPE), which is Veo gibberish rather than legible wording, so the no-readable-text rule holds. Weakest frame of the seven if the owner wants a swap."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-02T12:00:29.000Z",
+     "artifact_id": "143f1763-8995-47fc-85e2-3783cf2b1053",
+     "media_id": "143f1763-8995-47fc-85e2-3783cf2b1053",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-5-t1.mp4",
+     "sha256": "ba608ac2b286886d18c8ed8bea41b98f83e6df4581923c8de93fd30151f6f63c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.889,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ٹرائٹیرین ریفرنسٹ میں کت سکور ہوتا ہے مسئلان پچھتر فیصد سب بچے ماسٹر کر سکتے ہیں کرو نہیں",
+      "missing": [
+       "مثلا",
+       "75"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Orbit around the teacher stamping a stack of papers with a red ink pad beside her, sheets blank, no text anywhere in frame. QG2 0.889 is transcription noise, not missing speech: 75 was spoken correctly as پچھتر (the target writes digits) and curve came back as the phonetic کرو; only مثلاً is unclear in the audio."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-02T12:03:40.634Z",
+     "artifact_id": "b9102d8c-98a9-4b52-a450-ba3aecf7a96c",
+     "media_id": "b9102d8c-98a9-4b52-a450-ba3aecf7a96c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-6-t1.mp4",
+     "sha256": "593be405fd111bc3e55687558f8e4cec5b13c131315bad34202f786d86c705de",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "MCQ کے آپشنز مزاک نہ ہوں. بچوں کی اصل غلط فہمی رکھیں. تو ہر غلط جواب غلطی بتائیں.",
+      "missing": [
+       "بتایے"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Push-in over the shoulder as a red marker circles an option, then the teacher looks up at two pupils. The white pixels in the corner from t=6.5 are the paper and the red circle entering frame as the camera moves, not an overlay (absent in the first five sampled frames). At native 1:1 the question paper is faint illegible line noise, no readable text. QG2 0.944: heard بتائیں for the written بتائے, same sense."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-02T12:06:52.798Z",
+     "artifact_id": "212c70e0-1ec2-4947-bbce-2592acad33e7",
+     "media_id": "212c70e0-1ec2-4947-bbce-2592acad33e7",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-7-t1.mp4",
+     "sha256": "c4ee9bffde9a5ea516f3a99fdef812affae073519c02543f9d012e6fbea18228",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جانت سے کل کا سبق بدلنا چاہیے آخری پانچ منٹ میں ایک چھوٹا ایکزٹ ٹکٹ کافی ہے",
+      "missing": [
+       "جانچ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Closing presenter shot as the recipe requires: she walks the bright corridor toward camera in the navy shalwar kameez with the cream dupatta over her hair, push-in to a direct-to-lens close-up, pupils soft behind her, no glyph in the corner. Carries a white notebook rather than the scripted phone with a blurred screen, which still reads as the teacher leaving class. QG2 0.941 is the جانچ/جانت hearing again; the line is complete."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-12-02T12:18:02.751Z",
+     "artifact_id": "7b76a708-c013-495c-b27b-d86f8e96cff6",
+     "media_id": "7b76a708-c013-495c-b27b-d86f8e96cff6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-2-t2.mp4",
+     "sha256": "48cd45be2c99679031b2de03cf0400953831cbc315e18e9f2c285059772653ba",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "درستگی کاغذ کی نہیں اس نتیجے کی ہوتی ہے جو آپ شواہد سے نکالتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Qwen QG2",
+      "notes": "Retake is clean: corner near-white 0 px in every sampled frame (take 1 was 105-428). Teacher moves along the desk rows and leans in over a pupil writing, pupils in white shirts and dark vests, bright windowed classroom, no legible text on books, walls or clothing. ASR heard the line exactly, missing [], QG1 pass."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -4320,9 +4570,70 @@
     {
      "state": "scripted",
      "at": "2026-11-30T10:36:03.905Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:49.749Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T04:06:17.356Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-02T04:06:28.184Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.662Z",
+     "note": "owner script approval withdrawn: the script grew from five shots to seven for the 30 to 60 s band (reviewer, 2026-12-02)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-02"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.771Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-02T11:43:01.281Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-02T12:20:27.518Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-02T12:20:27.621Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-02T12:33:27.687Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-02T12:33:27.790Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-02T12:34:18.938Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-02T12:38:27.312Z"
     }
    ],
-   "script_sha256": "14454c82466fa1511e4eab1170e97db87ef3b9bda039aae5d95d8cd35b5f16e9"
+   "script_sha256": "7c3684b935012c877eeb225a0830ae31c9e1087c60df94c6e82b0c2793e67f01",
+   "encoded_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.mp4",
+   "thumbnail_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.thumb.jpg",
+   "youtube_id": "MeJmFE1Bo4A",
+   "uploaded_at": "2026-12-02T12:33:30Z"
   },
   {
    "key": "efmp-409-ur",
@@ -4345,9 +4656,19 @@
     {
      "state": "scripted",
      "at": "2026-11-30T12:20:35.687Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:50.274Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.106Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "f42b6c790fd2b469f20de33c2fb87428bc68027916b46a811240d933ddc9a018"
+   "script_sha256": "8594e2d868800e71d82f9e8ca1e4952ca3e1ef09b30800595a46a96d48a5cce1"
   },
   {
    "key": "efpc-411-ur",
@@ -4370,9 +4691,19 @@
     {
      "state": "scripted",
      "at": "2026-11-30T13:04:21.786Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:50.762Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.411Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "e384b271e44d22985eee256f4efbda7a1bfa9f08f5d8b2810399756679ae89a1"
+   "script_sha256": "9d90b00d7b2075092ed05f90243324b2bf141922b64d7398faa23eaa71db2634"
   },
   {
    "key": "efpg-402-ur",
@@ -4395,9 +4726,19 @@
     {
      "state": "scripted",
      "at": "2026-11-30T14:49:47.304Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:51.262Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.691Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "3cfd9b6e0a016f22cdf1daea67e042bb342837c8d8662c6efd1073a7289f9e69"
+   "script_sha256": "b5ebef712df39ed44a66a73db16c195c46cd5eda0820f621a62d4a982004d73c"
   },
   {
    "key": "gcce-400-ur",
@@ -4420,9 +4761,19 @@
     {
      "state": "scripted",
      "at": "2026-11-30T15:34:35.393Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:51.792Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.942Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "08f9dee2643369ebca0e3e12b89408c798bcf9c5d6410cd4a0cde22e68aafdd2"
+   "script_sha256": "2a97572c3df0754f39a4b4e38aae9a9d27e4578ba0be7b0cdf1cfda11972bec0"
   },
   {
    "key": "gent-401-ur",
@@ -4445,9 +4796,19 @@
     {
      "state": "scripted",
      "at": "2026-11-30T18:04:58.593Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:52.277Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:17.203Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "cf5c58b6955fef8cbdec21228be5e71a7d981e0b799b7f74fbd876b4b9d2f81f"
+   "script_sha256": "2546dbe992f8c9f2c5414ad2750dc99a2954703da9242b5ec67a1647b788e6c4"
   }
  ]
 }
