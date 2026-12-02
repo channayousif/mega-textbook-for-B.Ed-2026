@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://textbook.com.pk/specs/studio/teaser-script.schema.json",
   "title": "Study Studio teaser Short script (Feature 029, studio-teaser skill, D-2026-0082)",
-  "description": "One file per course (or the licence track) at specs/studio/teasers/<id>.json. Five 8-second Veo shots share one visual plan; each locale has its own spoken narration, because Veo speaks the line inside the clip. Facts come only from the listed source pages. The owner approves the script (in the teaser ledger) before any Flow credits are spent.",
+  "description": "One file per course (or the licence track) at specs/studio/teasers/<id>.json. Five to seven 8-second Veo shots share one visual plan (the script's recipe fixes the allowed range); each locale has its own spoken narration, because Veo speaks the line inside the clip. Facts come only from the listed source pages. The owner approves the script (in the teaser ledger) before any Flow credits are spent.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "kind", "title", "sources", "visual_style", "shots", "locales"],
@@ -24,11 +24,12 @@
       "properties": { "entity_id": { "type": "string" }, "name": { "type": "string" }, "description": { "type": "string" } }
     },
     "shots": {
-      "type": "array", "minItems": 5, "maxItems": 5,
+      "type": "array", "minItems": 5, "maxItems": 7,
+      "description": "The script's own depth inside its recipe's range: teaser@1-@3 fix five shots, teaser@4 lets each script pick 5 to 7 (reviewer, 2026-12-02). QG0 checks the count against the recipe, so this schema only bounds it.",
       "items": {
         "type": "object", "additionalProperties": false, "required": ["n", "beat", "visual"],
         "properties": {
-          "n": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "n": { "type": "integer", "minimum": 1, "maximum": 7 },
           "beat": { "enum": ["hook", "value", "learn", "why", "cta"], "description": "teaser@4 (D-2026-0107) uses hook then value; learn and why are the syllabus-inventory beats of teaser@1-@3, cta is a spoken call to action." },
           "visual": { "type": "string", "minLength": 20 }
         }
@@ -50,7 +51,7 @@
     "locale": {
       "type": "object", "additionalProperties": false, "required": ["narration", "end_card", "youtube_title"],
       "properties": {
-        "narration": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "type": "string", "minLength": 5 } },
+        "narration": { "type": "array", "minItems": 5, "maxItems": 7, "items": { "type": "string", "minLength": 5 }, "description": "One spoken line per shot; QG0 requires the count to equal the script's shot count, which its recipe bounds (teaser@4: 5 to 7)." },
         "end_card": {
           "type": "object", "additionalProperties": false, "required": ["headline", "cta"],
           "properties": { "headline": { "type": "string", "minLength": 3 }, "cta": { "type": "string", "minLength": 3 } }

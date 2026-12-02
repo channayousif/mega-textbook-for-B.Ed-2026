@@ -16,6 +16,7 @@
 //   node scripts/notebook-studio/teaser.mjs advance <key> <state> [--json '<fields>']
 //   node scripts/notebook-studio/teaser.mjs clip   <key> <shot> --json '<clip record>'   (record a take)
 //   node scripts/notebook-studio/teaser.mjs rehash <key>                   (new script hash while still scripted, after a revision)
+//   node scripts/notebook-studio/teaser.mjs withdraw <key> "<reason>"      (drop an owner script approval, back to scripted)
 //   node scripts/notebook-studio/teaser.mjs clipqa <key> <shot> <take> --json '<qa>'      (QG1/QG2 on a take)
 //   node scripts/notebook-studio/teaser.mjs block  <key> "<reason>" | unblock <key>
 //   node scripts/notebook-studio/teaser.mjs meta   <key>           metadata for upload_video
@@ -77,7 +78,8 @@ export function teaserRoute(script, root = ROOT) {
 }
 export const teaserUrl = (script, locale, root = ROOT) => `${SITE}${locale === 'ur' ? '/ur' : ''}${teaserRoute(script, root)}`;
 
-/** QG0: schema, sources exist, five shots in beat order, word budgets, no long dash, route resolves. */
+/** QG0: schema, sources exist, shots numbered 1-n in beat order, word budgets, no long dash, route
+ *  resolves. The script's recipe owns n (teaser@4 lets each script pick 5 to 7). */
 export function checkScript(script, root = ROOT) {
   const f = [];
   const ajv = new Ajv2020({ allErrors: true, strict: false });
@@ -86,19 +88,19 @@ export function checkScript(script, root = ROOT) {
   if (!validate(script)) return validate.errors.map((e) => `schema: ${e.instancePath || '/'} ${e.message}`);
   for (const s of script.sources) if (!existsSync(join(root, s))) f.push(`source missing: ${s}`);
   const ns = script.shots.map((s) => s.n);
-  if (ns.join() !== '1,2,3,4,5') f.push(`shots must be numbered 1-5 in order (got ${ns.join()})`);
+  if (ns.join() !== ns.map((_, i) => i + 1).join()) f.push(`shots must be numbered 1-${ns.length} in order (got ${ns.join()})`);
   const text = JSON.stringify(script);
   if (LONG_DASH.test(text)) f.push('contains a long dash (use a spaced hyphen)');
   // Feature 030 (T018): the script's recipe sets the word budget and, from teaser@2, requires a named
   // camera move in the action shots. A script without `recipe` is teaser@1 (WORD_BUDGET).
   let recipe;
   try { recipe = recipeFor(script, root); } catch (e) { f.push(e.message); }
-  // A recipe that declares beats owns the beat order (teaser@4: a hook then four value lines, and the
+  // A recipe that declares beats owns the beat order (teaser@4: a hook then value lines only, and the
   // brand moves off the voice onto the end card and the pills, D-2026-0107). Recipes that predate the
-  // field keep the old shape: spoken hook, then a spoken call to action in shot 5.
+  // field keep the old shape: spoken hook, then a spoken call to action in the last shot.
   if (!recipe?.beats?.length) {
     if (script.shots[0].beat !== 'hook') f.push('shot 1 must be the hook');
-    if (script.shots[4].beat !== 'cta') f.push('shot 5 must be the call to action');
+    if (script.shots.at(-1).beat !== 'cta') f.push(`shot ${script.shots.length} must be the call to action`);
   }
   if (recipe) f.push(...recipeFindings(recipe, script));
   try { teaserRoute(script, root); } catch (e) { f.push(e.message); }
@@ -159,7 +161,19 @@ export function setClipQa(ledger, key, shot, take, qa) {
 
 /** The take chosen for each shot: the latest take whose qa verdict passes. */
 export function chosenTakes(item) {
-  return [1, 2, 3, 4, 5].map((n) => item.clips.filter((c) => c.shot === n && OK.includes(c.qa?.verdict)).at(-1) ?? null);
+  return Array.from({ length: shotTotal(item) }, (_, i) => item.clips.filter((c) => c.shot === i + 1 && OK.includes(c.qa?.verdict)).at(-1) ?? null);
+}
+
+/**
+ * How many shots this teaser's script declares. The ledger checks must not count clips instead: a
+ * seven-shot Short is not complete with five takes. Falls back to the highest recorded shot (then to
+ * five, the count every recipe used before teaser@4) when the script file is not on disk, as in
+ * in-memory fixtures.
+ */
+export function shotTotal(item) {
+  try { return loadScript(item.id).shots.length; } catch { /* fixture, or the script was never written */ }
+  const hi = (item.clips ?? []).reduce((m, c) => Math.max(m, c.shot ?? 0), 0);
+  return hi || 5;
 }
 
 export function advanceTeaser(ledger, key, to, fields = {}, { now = new Date(), ledgers, currentSha } = {}) {
@@ -175,7 +189,7 @@ export function advanceTeaser(ledger, key, to, fields = {}, { now = new Date(), 
   if (OWNER_GATES[to] && get(next, `gates.${OWNER_GATES[to]}.by`) !== 'owner') throw new Error(`${key}: only the owner may pass gate ${OWNER_GATES[to]} (by is ${get(next, `gates.${OWNER_GATES[to]}.by`) ?? 'missing'})`);
   if (to === 'script-approved' && currentSha && next.script_sha256 !== currentSha) throw new Error(`${key}: the script file no longer matches the recorded hash; rehash and ask the owner again`);
   if (to === 'clips-generated') {
-    const missing = [1, 2, 3, 4, 5].filter((n) => !next.clips.some((c) => c.shot === n));
+    const missing = Array.from({ length: shotTotal(next) }, (_, i) => i + 1).filter((n) => !next.clips.some((c) => c.shot === n));
     if (missing.length) throw new Error(`${key}: no take yet for shot(s) ${missing.join(', ')}`);
   }
   if (to === 'clips-qa') {
@@ -336,6 +350,23 @@ export function rehashScript(ledger, key, sha, root = ROOT, now = new Date()) {
   item.history.push({ state: 'scripted', at: now.toISOString(), note: 'script revised and rehashed' });
   return { key, script_sha256: sha };
 }
+/**
+ * Pull an item back to `scripted` and drop the owner's script gate (FR-012). Used when a script is
+ * revised after approval: the approval named one exact hash, so it cannot cover the new text, and
+ * nothing may be spent until the owner approves again. Only `script-approved` can be withdrawn -
+ * anything past it has paid clips behind it.
+ */
+export function withdrawScript(ledger, key, reason, now = new Date()) {
+  const item = ledger.items.find((i) => i.key === key);
+  if (!item) throw new Error(`no item ${key}`);
+  if (item.state !== 'script-approved') throw new Error(`${key}: withdraw only a script approval (state ${item.state})`);
+  if (!reason) throw new Error(`${key}: withdraw needs a reason for the ledger history`);
+  const withdrawn = item.gates?.script;
+  delete item.gates.script;
+  item.state = 'scripted';
+  item.history.push({ state: 'scripted', at: now.toISOString(), note: `owner script approval withdrawn: ${reason}`, withdrawn_gate: withdrawn ?? null });
+  return { key, state: item.state, script_sha256: item.script_sha256, reason };
+}
 const shaFor = (L, key) => { const i = L.items.find((k) => k.key === key); return i && existsSync(scriptPath(i.id)) ? scriptSha(i.id) : undefined; };
 
 // ---------- CLI ----------
@@ -362,7 +393,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       out(socialMeta(loadScript(item.id), item.locale, y));
     } else {
       // Writes hold the ledger lock across load -> change -> save, so parallel runs cannot lose updates.
-      const WRITES = new Set(['plan', 'advance', 'clip', 'clipqa', 'block', 'unblock', 'crosspost', 'replace', 'thumb', 'rehash']);
+      const WRITES = new Set(['plan', 'advance', 'clip', 'clipqa', 'block', 'unblock', 'crosspost', 'replace', 'thumb', 'rehash', 'withdraw']);
       const run = () => {
       const L = loadLedger();
       if (cmd === 'status') out(L.items.map((i) => ({ key: i.key, state: i.state, takes: i.clips.length, blocked: i.blocked ?? null, youtube: i.youtube_id ?? null })));
@@ -370,6 +401,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       else if (cmd === 'advance') { out(advanceTeaser(L, x, y, json, { currentSha: shaFor(L, x) })); saveLedger(L); }
       else if (cmd === 'clip') { out(recordClip(L, x, Number(y), json, new Date(), { currentSha: shaFor(L, x) })); saveLedger(L); }
       else if (cmd === 'rehash') { out(rehashScript(L, x, scriptSha(L.items.find((k) => k.key === x)?.id ?? x))); saveLedger(L); }
+      else if (cmd === 'withdraw') { out(withdrawScript(L, x, y)); saveLedger(L); }
       else if (cmd === 'clipqa') { out(setClipQa(L, x, Number(y), Number(a[3]), json)); saveLedger(L); }
       else if (cmd === 'block') { const i = L.items.find((k) => k.key === x); if (!i) throw new Error(`no item ${x}`); i.blocked = y; saveLedger(L); out(i); }
       else if (cmd === 'unblock') { const i = L.items.find((k) => k.key === x); if (!i) throw new Error(`no item ${x}`); delete i.blocked; saveLedger(L); out(i); }
@@ -385,7 +417,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         saveLedger(L); out({ key: i.key, youtube_id: i.youtube_id, superseded_youtube_ids: i.superseded_youtube_ids });
       }
       else if (cmd === 'thumb') { const i = L.items.find((k) => k.key === x); if (!i) throw new Error(`no item ${x}`); if (!y || !/\.jpe?g$/.test(y)) throw new Error('thumb <key> <file.jpg>'); i.thumbnail_file = y; saveLedger(L); out({ key: i.key, thumbnail_file: y }); }
-      else { console.error('commands: check | status | plan | advance | clip | block | unblock | meta | social | crosspost | thumb | replace | sheet'); process.exit(2); }
+      else { console.error('commands: check | status | plan | advance | clip | block | unblock | meta | social | crosspost | thumb | replace | rehash | withdraw | sheet'); process.exit(2); }
       };
       if (WRITES.has(cmd)) withLock(ledgerPath(), run); else run();
     }

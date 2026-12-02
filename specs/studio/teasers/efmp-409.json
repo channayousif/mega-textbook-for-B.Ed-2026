@@ -15,7 +15,8 @@
   "docs/semester-4/efmp-409/course-overview.mdx",
   "catalog/courses.json",
   "docs/semester-4/efmp-409/unit-03/topic-04.mdx",
-  "docs/semester-4/efmp-409/unit-05/topic-02.mdx"
+  "docs/semester-4/efmp-409/unit-05/topic-02.mdx",
+  "docs/semester-4/efmp-409/unit-03/topic-03.mdx"
  ],
  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, posters and screens are plain, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
@@ -46,6 +47,11 @@
   {
    "n": 5,
    "beat": "value",
+   "visual": "Steadicam tracking shot along a shaded college courtyard where two student teachers in modest shalwar kameez and dupattas kneel beside a planted bed, sifting soil through their fingers and measuring a seedling against a blurred ruler while a woman teacher in a modest dupatta watches from the step behind them; the ruler is blurred and unreadable."
+  },
+  {
+   "n": 6,
+   "beat": "value",
    "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
   }
  ],
@@ -56,6 +62,7 @@
     "Pragmatism میں علم ایک اوزار ہے: جو خیال کام آئے وہی سچا، بچہ کر کے سیکھتا ہے۔",
     "پالیسی چھ جگہ رکتی ہے: رقم، حکمرانی، صلاحیت، تسلسل، اعداد اور سیاست۔",
     "رقم کے بغیر ہر ہدف صرف ایک خواہش ہوتی ہے؛ پہلے بجٹ، پھر تقریر۔",
+    "Naturalism بے ترتیبی نہیں: گرم چائے دانی چھونے والا بچہ خود احتیاط سیکھتا ہے، ڈنٹا نہیں۔",
     "پچاس سال بعد بھی ملک کی خواندگی 38.9 فیصد ہے، دیہی خواتین بعض صوبوں میں 27۔"
    ],
    "end_card": {

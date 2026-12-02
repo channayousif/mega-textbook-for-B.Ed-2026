@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-// Feature 029 studio-teaser stage 6: five Veo shots + per-shot captions + an end card -> one Short.
+// Feature 029 studio-teaser stage 6: the script's Veo shots (5 to 7 under teaser@4) + per-shot
+// captions + an end card -> one Short.
 //
-//   node scripts/notebook-studio/assemble-teaser.mjs <id> <locale> <out.mp4> <shot1.mp4> ... <shot5.mp4> [--platform youtube|tiktok|instagram|facebook|linkedin] [--speed 1.25]
+//   node scripts/notebook-studio/assemble-teaser.mjs <id> <locale> <out.mp4> <shot1.mp4> ... <shotN.mp4> [--platform youtube|tiktok|instagram|facebook|linkedin] [--speed 1.25]
 //
 // Each shot is scaled/cropped to 1080x1920 at 30 fps and gets its narration line as a burned-in
 // caption (Veo speaks the line; the caption makes it readable with sound off, and keeps Urdu
@@ -19,7 +20,7 @@ import sharp from 'sharp';
 import { wrap, bidiUr } from './text-layout.mjs';
 import { buildThumbnail } from './thumbnail.mjs';
 import { loadScript, teaserRoute } from './teaser.mjs';
-import { recipeFor, brandingOf } from '../media/recipes.mjs';
+import { recipeFor, brandingOf, shotRange } from '../media/recipes.mjs';
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
 import { BRAND, HOST, brandMark } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
@@ -274,27 +275,39 @@ const detectSilence = (f) => {
 const probeDuration = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], { encoding: 'utf8' }).trim());
 
 /**
- * QG1 length rule of the script's recipe (Feature 030, T019): over `max_seconds` fails when the recipe
- * enforces it (teaser@2), and only warns for teaser@1. Returns the warning, or null.
+ * QG1 length rule of the script's recipe (Feature 030, T019; the 30-60 s band is the reviewer's
+ * direction of 2026-12-02). Over `max_seconds` it fails when the recipe enforces it (teaser@2 onward)
+ * and only warns for teaser@1. Under `min_seconds` it warns whatever the recipe enforces: the clips
+ * are already paid for and one short shot cannot be recovered without spending again. Returns the
+ * warning, or null.
  */
 export function lengthCheck(recipe, seconds) {
-  if (!(seconds > recipe.max_seconds)) return null;
-  const msg = `${seconds.toFixed(1)} s is over the ${recipe.max_seconds} s limit of ${recipe.name}@${recipe.version}`;
-  if (recipe.enforce_max_seconds) throw new Error(`QG1: ${msg}; shorten the lines or raise the pace in a new recipe version`);
-  return msg;
+  const label = `${recipe.name}@${recipe.version}`;
+  if (seconds > recipe.max_seconds) {
+    const msg = `${seconds.toFixed(1)} s is over the ${recipe.max_seconds} s limit of ${label}`;
+    if (recipe.enforce_max_seconds) throw new Error(`QG1: ${msg}; shorten the lines or raise the pace in a new recipe version`);
+    return msg;
+  }
+  if (recipe.min_seconds != null && seconds < recipe.min_seconds) {
+    return `${seconds.toFixed(1)} s is under the ${recipe.min_seconds} s floor of ${label}; the viewer gets less of the unit than the recipe aims for`;
+  }
+  return null;
 }
 
 export async function assemble({ id, locale, out, shots, platform = 'youtube', speed }) {
   if (!PLATFORM_CTA[platform]) throw new Error(`unknown platform ${platform}`);
-  if (shots.length !== 5) throw new Error('a teaser has exactly five shots');
   const script = loadScript(id);
   const recipe = recipeFor(script);
+  const [lo, hi] = shotRange(recipe);
+  const n = script.shots.length;
+  if (shots.length !== n) throw new Error(`${id}: the script has ${n} shots, got ${shots.length} clip file(s)`);
+  if (n < lo || n > hi) throw new Error(`${id}: ${n} shots is outside the ${lo}-${hi} of ${recipe.name}@${recipe.version}`);
   speed ??= recipe.speed;
   const L = script.locales[locale];
   if (!L) throw new Error(`${id} has no ${locale} locale`);
   const url = `https://textbook.com.pk${locale === 'ur' ? '/ur' : ''}${teaserRoute(script)}`;
   const caps = [];
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < n; i++) {
     const p = `${out}.cap${i + 1}.png`;
     await sharp(Buffer.from(captionSvg(L.narration[i], locale))).png().toFile(p);
     caps.push(p);
@@ -346,14 +359,15 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   }
   const warning = lengthCheck(recipe, probeDuration(out));
   if (warning) console.warn(`warning: ${warning}`);
-  // Thumbnail (thumbnail.mjs): best frame across the raw shots 1-4 (no captions), the title's question
-  // as the hook, the course badge, the "free course" ribbon and a watch pill. Shot 5 is the shared
-  // closing shot, the same in every teaser, so it is left out to keep each thumbnail distinct.
+  // Thumbnail (thumbnail.mjs): best frame across the raw shots except the last one (no captions), the
+  // title's question as the hook, the course badge, the "free course" ribbon and a watch pill. The
+  // last shot is the shared closing shot, the same in every teaser, so it is left out to keep each
+  // thumbnail distinct however many shots this script picked.
   const hook = L.youtube_title.split(' | ')[0];
   const thumb = out.replace(/\.mp4$/, '') + '.thumb.jpg';
   await buildThumbnail({
     out: thumb, hook, badge: `${script.course_code ?? 'Licence'} · ${script.title[locale].replace(/\s*\([^)]*\)\s*/g, ' ').trim()}`,
-    kind: 'short', locale, aspect: 'portrait', frameFrom: [shots.slice(0, 4).map((f) => ({ file: f, samples: 5 }))],
+    kind: 'short', locale, aspect: 'portrait', frameFrom: [shots.slice(0, -1).map((f) => ({ file: f, samples: 5 }))],
   });
   return { encoded_file: out, thumbnail_file: thumb, recipe: { name: recipe.name, version: recipe.version }, speed, length_warning: warning, platform, end_card: end, captions: caps, expected_duration_s: duration, url, crops, segments, cta_windows: built.windows };
 }
@@ -366,8 +380,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const si = argv.indexOf('--speed');
   const speed = si >= 0 ? Number(argv.splice(si, 2)[1]) : undefined;
   const [id, locale, out, ...shots] = argv;
-  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length !== 5 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
-    console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shot5> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
+  // assemble() compares the count with the script and its recipe; here only the outer bound, so a
+  // wrong number of paths fails with the usage line rather than a stack trace.
+  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length < 5 || shots.length > 7 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
+    console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shotN> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
     process.exit(2);
   }
   assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed })

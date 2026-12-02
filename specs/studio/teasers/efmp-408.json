@@ -17,7 +17,9 @@
   "docs/semester-4/efmp-408/unit-01/topic-02.mdx",
   "docs/semester-4/efmp-408/unit-02/topic-02.mdx",
   "docs/semester-4/efmp-408/unit-03/topic-01.mdx",
-  "docs/semester-4/efmp-408/unit-05/topic-03.mdx"
+  "docs/semester-4/efmp-408/unit-05/topic-03.mdx",
+  "docs/semester-4/efmp-408/unit-01/topic-03.mdx",
+  "docs/semester-4/efmp-408/unit-03/topic-03.mdx"
  ],
  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, posters and screens are plain, blurred and unreadable. Recipe v2: in shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
@@ -48,6 +50,16 @@
   {
    "n": 5,
    "beat": "value",
+   "visual": "Slow orbit shot around a wooden desk where a woman teacher in a modest dupatta stamps blurred answer sheets one by one and sorts them into two piles while pupils in uniform work quietly behind her; every sheet is blurred and unreadable."
+  },
+  {
+   "n": 6,
+   "beat": "value",
+   "visual": "Handheld push-in over a woman teacher's shoulder as she circles one option on a blurred question paper with a red marker, then looks up at two pupils in uniform sitting at the front desk; the paper stays blurred and unreadable."
+  },
+  {
+   "n": 7,
+   "beat": "value",
    "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
   }
  ],
@@ -58,6 +70,8 @@
     "درستگی کاغذ کی نہیں، اس نتیجے کی ہوتی ہے جو آپ شواہد سے نکالتے ہیں۔",
     "جانچ کا balance رکھنے کے لیے Table of Specifications بنائیں: content اور Bloom کا دو رخی جدول۔",
     "ہر سوال کی difficulty index نکالیں: 0.90 مطلب آسان، 0.15 مطلب مشکل۔",
+    "Criterion-referenced میں cut score ہوتا ہے، مثلاً 75 فیصد: سب بچے master کر سکتے ہیں، curve نہیں۔",
+    "MCQ کے options مذاق نہ ہوں: بچوں کی اصل غلط فہمی رکھیں، تو ہر غلط جواب غلطی بتائے۔",
     "جانچ سے کل کا سبق بدلنا چاہیے۔ آخری پانچ منٹ میں ایک چھوٹا exit ticket کافی ہے۔"
    ],
    "end_card": {

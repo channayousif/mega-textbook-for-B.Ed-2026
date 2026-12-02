@@ -5305,10 +5305,10 @@ content-improvement loop with no further cycle.
   `scripts/media/recipes.mjs`, `scripts/notebook-studio/teaser.mjs` and `assemble-teaser.mjs`
 - **Decided by:** curriculum owner, 2026-12-01 (board-direct, relayed through Qwen Code)
 - **Decision:**
-  1. **Value after the hook.** A teaser is hook then four teaching lines, never hook then an advert.
-     Shots 2-5 each teach one thing a teacher can use the next day: a rule, a distinction, a number or
-     a misconception, taken from a page named in `sources`. Syllabus inventory ("in this course you
-     will learn") is retired.
+  1. **Value after the hook.** A teaser is hook then four to six teaching lines, never hook then an
+     advert. Every shot after the hook teaches one thing a teacher can use the next day: a rule, a
+     distinction, a number or a misconception, taken from a page named in `sources`. Syllabus inventory
+     ("in this course you will learn") is retired.
   2. **About 90% teaching, 10% brand,** the same split D-2026-0104 set for the content pack, now
      applied to the teaser lane that is live while the pack system is still being built. No spoken line
      names the site, the price or a subscription; `brand_in_narration: false` and `brand_words` make QG0
@@ -5316,8 +5316,13 @@ content-improvement loop with no further cycle.
   3. **Branding is on screen, not in the voice:** a 3 s end card carrying the ask, plus a small logo
      shoutout pill (kit mark and address only, no ask) at 2.2 s in three windows.
   4. **Unit topic pages may be cited** as fact sources, so a value line is checkable against the corpus.
-  5. **Five shots stay,** because Veo Lite clips are fixed at 8 s and the ledger, schema and assembler
-     carry five shots; 90/10 is met by moving brand off the audio, not by lengthening the Short.
+  5. **Five to seven shots, 30 to 60 s.** The reviewer's direction on PR #1039 (2026-12-02: "Change the
+     hard 30 s limit to a range of 30 s to 60 s. Our aim is to make viewer feel usefulness and
+     learnability of the unit within 60 seconds") retired the fixed length. Each script now picks its
+     depth inside 5 to 7 shots, so a unit with six classroom-usable ideas teaches six. Veo Lite clips
+     stay a fixed 8 s with no duration argument and 10 credits each, so a Short costs 50 to 70 credits;
+     QG1 fails one over 60 s and warns under 30 s, because the clips are already paid for when the film
+     is measured. 90/10 is still met by moving the brand off the voice, not by padding the Short.
   6. **teaser@4 is a new immutable recipe.** teaser@1-@3 are frozen and published teasers stay as they
      are, per D-2026-0104. The six scripts still at `scripted` were rewritten to v4 and rehashed; the
      nineteen already past approval were left alone.

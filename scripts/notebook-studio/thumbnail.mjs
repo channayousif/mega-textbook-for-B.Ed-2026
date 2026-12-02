@@ -190,7 +190,8 @@ export function unitThumbSpec(ledger, item, { mediaRoot = join(process.env.HOME 
     ?? ledger.items.find((i) => i.topic === item.topic && i.kind === 'video');
   const own = item.kind === 'video' ? [item.file, join(dir, `${item.key}.mp4`)] : [];
   const sib = sibling ? [sibling.file, join(dir, `${sibling.key}.mp4`)] : [];
-  const teaserShots = [1, 2, 3, 4, 5].map((n) => join(mediaRoot, 'teasers', ledger.course, item.locale, `shot-${n}-t1.mp4`));
+  // Up to seven shots: teaser@4 lets a script pick 5 to 7, and buildThumbnail skips missing files.
+  const teaserShots = [1, 2, 3, 4, 5, 6, 7].map((n) => join(mediaRoot, 'teasers', ledger.course, item.locale, `shot-${n}-t1.mp4`));
   return {
     hook: item.title,
     badge: `${ledger.course.toUpperCase()} · ${ur ? 'یونٹ' : 'Unit'} ${ledger.unit}`,

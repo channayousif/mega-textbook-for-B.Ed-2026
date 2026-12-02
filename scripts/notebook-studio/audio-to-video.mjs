@@ -77,7 +77,8 @@ export async function encode({ input, output, course, unit, topic, locale, kind,
   // topic's video overview, else of the course teaser shots; else the brand gradient.
   const dir = dirname(resolve(output));
   const sib = existsSync(dir) ? readdirSync(dir).filter((f) => new RegExp(`^t${topic}-${locale}-video.*\\.mp4$`).test(f) && !f.endsWith('.thumb.jpg')).map((f) => ({ file: join(dir, f), skipEnd: 4 })) : [];
-  const shots = [1, 2, 3, 4, 5].map((n) => ({ file: join(mediaRoot, 'teasers', course, locale, `shot-${n}-t1.mp4`), samples: 4 }));
+  // Up to seven shots: teaser@4 lets a script pick 5 to 7, and buildThumbnail skips missing files.
+  const shots = [1, 2, 3, 4, 5, 6, 7].map((n) => ({ file: join(mediaRoot, 'teasers', course, locale, `shot-${n}-t1.mp4`), samples: 4 }));
   await buildThumbnail({
     out: thumb, hook: hook ?? t, badge: `${course.toUpperCase()} · ${locale === 'ur' ? 'یونٹ' : 'Unit'} ${unit}`,
     kind: kind === 'video' ? 'video' : 'audio', locale, aspect: 'landscape',

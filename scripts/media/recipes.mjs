@@ -45,7 +45,22 @@ export const recipeFor = (script, root = ROOT) => {
   return loadRecipe(name, version, root);
 };
 
-export const isPresenterShot = (recipe, n) => recipe.presenter_shots.includes(n);
+/** Whether a shot is spoken to camera. `final_shot_presenter` lets a variable-length recipe close on
+ *  the presenter whatever depth its script picked, so `total` is needed for the last shot. */
+export const isPresenterShot = (recipe, n, total) =>
+  recipe.presenter_shots.includes(n) || (recipe.final_shot_presenter === true && n === total);
+
+/** The shot counts a script on this recipe may carry: a fixed integer, or the [min, max] pair of a
+ *  variable-length recipe (teaser@4 runs 5 to 7, reviewer 2026-12-02). One shot is one paid Veo clip,
+ *  so this is also the credit range of a Short. */
+export function shotRange(recipe) {
+  const s = recipe.shots;
+  const [lo, hi] = Array.isArray(s) ? [Math.min(...s), Math.max(...s)] : [s, s];
+  if (!Number.isInteger(lo) || !Number.isInteger(hi) || lo > hi || lo < 1 || hi > 10) {
+    throw new Error(`${recipe.name}@${recipe.version}: shots must be an integer or a [min, max] pair within 1-10 (got ${JSON.stringify(s)})`);
+  }
+  return [lo, hi];
+}
 
 /** The beat a recipe requires in shot n, or null when the recipe predates the beats field (v1-@3). */
 export const beatFor = (recipe, n) => (recipe.beats ?? []).find((b) => b.shot === n)?.beat ?? null;
@@ -78,19 +93,28 @@ export function brandSpeechIn(recipe, line) {
 export function buildPrompt(recipe, script, shot, locale = 'ur') {
   const line = script.locales?.[locale]?.narration?.[shot.n - 1];
   if (!line) throw new Error(`${script.id}: no ${locale} narration for shot ${shot.n}`);
-  const speech = (isPresenterShot(recipe, shot.n) ? recipe.prompt.presenter : recipe.prompt.voice_over).replace('{line}', line);
+  const total = script.shots?.length ?? shotRange(recipe)[1];
+  const speech = (isPresenterShot(recipe, shot.n, total) ? recipe.prompt.presenter : recipe.prompt.voice_over).replace('{line}', line);
   return recipe.prompt.head + shot.visual.trim() + speech + recipe.prompt.tail;
 }
 
-/** QG0 findings a recipe adds to a script: word budget per locale, camera moves in action shots,
- *  and from teaser@4 the beat order plus the 90/10 rule that keeps brand speech out of the narration. */
+/** QG0 findings a recipe adds to a script: the shot count it allows, word budget per locale, camera
+ *  moves in the action shots, and from teaser@4 the beat order plus the 90/10 rule that keeps brand
+ *  speech out of the narration. */
 export function recipeFindings(recipe, script) {
   const f = [];
   const words = (s) => s.trim().split(/\s+/).filter(Boolean).length;
+  const [lo, hi] = shotRange(recipe);
+  const total = script.shots?.length ?? 0;
+  if (total < lo || total > hi) {
+    f.push(`${total} shots, but ${recipe.name}@${recipe.version} allows ${lo === hi ? lo : `${lo} to ${hi}`} (one shot is one paid Veo clip)`);
+  }
   for (const loc of ['en', 'ur'].filter((l) => script.locales?.[l])) {
     const budget = recipe.word_budget[loc];
+    const lines = script.locales[loc].narration ?? [];
+    if (total && lines.length !== total) f.push(`${loc} narration has ${lines.length} lines for ${total} shots`);
     if (!budget) continue;
-    script.locales[loc].narration.forEach((line, i) => {
+    lines.forEach((line, i) => {
       const n = words(line);
       if (n > budget) f.push(`${loc} shot ${i + 1}: ${n} words, over the ${budget}-word budget of ${recipe.name}@${recipe.version}`);
       const brand = brandSpeechIn(recipe, clean(line));
@@ -99,7 +123,8 @@ export function recipeFindings(recipe, script) {
   }
   for (const n of recipe.camera_move_shots) {
     const shot = script.shots?.find((s) => s.n === n);
-    if (shot && !CAMERA_MOVE_RE.test(shot.visual)) f.push(`shot ${n}: name a camera move (push-in, crane, dolly, tracking, whip-pan...) as ${recipe.name}@${recipe.version} requires`);
+    if (!shot || isPresenterShot(recipe, n, total)) continue;
+    if (!CAMERA_MOVE_RE.test(shot.visual)) f.push(`shot ${n}: name a camera move (push-in, crane, dolly, tracking, whip-pan...) as ${recipe.name}@${recipe.version} requires`);
   }
   for (const b of recipe.beats ?? []) {
     const shot = script.shots?.find((s) => s.n === b.shot);

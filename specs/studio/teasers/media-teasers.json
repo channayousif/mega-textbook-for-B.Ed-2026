@@ -4304,16 +4304,11 @@
    "id": "efmp-408",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "scripted",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
-    },
-    "script": {
-     "verdict": "approve",
-     "by": "owner",
-     "date": "2026-12-02"
     }
    },
    "clips": [],
@@ -4339,9 +4334,24 @@
     {
      "state": "script-approved",
      "at": "2026-12-02T04:06:28.184Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.662Z",
+     "note": "owner script approval withdrawn: the script grew from five shots to seven for the 30 to 60 s band (reviewer, 2026-12-02)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-02"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.771Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "b96142b6923bd5c38c666da932da5f12734974b603a1c800e5a2bd7904e1973d"
+   "script_sha256": "7c3684b935012c877eeb225a0830ae31c9e1087c60df94c6e82b0c2793e67f01"
   },
   {
    "key": "efmp-409-ur",
@@ -4369,9 +4379,14 @@
      "state": "scripted",
      "at": "2026-12-01T08:49:50.274Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.106Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "a39b8235d33bf60887da4c58f19f77acb369201a76fa0e901614985add9f19d7"
+   "script_sha256": "8594e2d868800e71d82f9e8ca1e4952ca3e1ef09b30800595a46a96d48a5cce1"
   },
   {
    "key": "efpc-411-ur",
@@ -4399,9 +4414,14 @@
      "state": "scripted",
      "at": "2026-12-01T08:49:50.762Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.411Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "840c8fa905c28ac72f5dada78c0a61cd1e22eb87a5519b5dd66c5c670164c7d4"
+   "script_sha256": "9d90b00d7b2075092ed05f90243324b2bf141922b64d7398faa23eaa71db2634"
   },
   {
    "key": "efpg-402-ur",
@@ -4429,9 +4449,14 @@
      "state": "scripted",
      "at": "2026-12-01T08:49:51.262Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.691Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "bdd8f23074a6678a75bc00899ebfe705addd3c7c5c11176874638ee6b9179f1c"
+   "script_sha256": "b5ebef712df39ed44a66a73db16c195c46cd5eda0820f621a62d4a982004d73c"
   },
   {
    "key": "gcce-400-ur",
@@ -4459,9 +4484,14 @@
      "state": "scripted",
      "at": "2026-12-01T08:49:51.792Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.942Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "5c40373dc9a80fcc8f19dbb9eab80cc57b5dbafeba3e11eb25013d17531eea1e"
+   "script_sha256": "2a97572c3df0754f39a4b4e38aae9a9d27e4578ba0be7b0cdf1cfda11972bec0"
   },
   {
    "key": "gent-401-ur",
@@ -4489,9 +4519,14 @@
      "state": "scripted",
      "at": "2026-12-01T08:49:52.277Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:17.203Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "66c072dce72565cb2454001da17bbd93329e06ee84a473d9e69066fa647f6bcf"
+   "script_sha256": "2546dbe992f8c9f2c5414ad2750dc99a2954703da9242b5ec67a1647b788e6c4"
   }
  ]
 }

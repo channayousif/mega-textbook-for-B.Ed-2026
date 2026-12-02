@@ -2,7 +2,7 @@
 name: studio-teaser
 description: >-
   Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@4,
-  D-2026-0094, D-2026-0107): write a five-shot script, under 30 s once assembled, per course from its course overview, take the owner's script approval, generate
+  D-2026-0094, D-2026-0107): write a 5-to-7 shot script, 30 to 60 s once assembled, per course from its course overview, take the owner's script approval, generate
   each shot with Google Flow (Veo, narration spoken per language) through the gflow-cli MCP on davinci
   (the owner's Windows PC is the fallback), check every take, assemble the Short with captions and a link end card, upload
   it private to the textbook.com.pk channel, take the owner's spot-check and publish. Use when asked
@@ -23,7 +23,9 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
 - **Narration.** Veo speaks the narration, generated separately for EN and UR.
 - **Length.** About 45 s: five 8-second shots plus a 5 s end card. Superseded on pace (owner,
   2026-11-17, "slow and lame"): the assembler now cuts dead air, speeds the voice 12% and ends
-  on a 3 s card, so a teaser runs about 35 s (step 7).
+  on a 3 s card, so a teaser runs about 35 s (step 7). Superseded on the band (reviewer, 2026-12-02):
+  teaser@4 runs 30 to 60 s instead of a hard 30 s cap, and its scripts pick 5 to 7 shots, so a unit
+  with more to teach gets more value lines.
 - **First batch.** One teaser per course (17) plus the licence track.
 
 Owner ruling D-2026-0083 (2026-11-17): **Urdu teasers only for now.** Plan, generate and upload
@@ -67,14 +69,16 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    `licence/index.mdx`), `catalog/courses.json` and the unit pages that hold the teaching itself.
    Write `specs/studio/teasers/<id>.json` with
    `"recipe": { "name": "teaser", "version": 4 }` (`specs/studio/recipes/teaser@4.json`, teaser@3 with the value-first beats):
-   - **Shots.** Five, with beats hook → value → value → value → value (D-2026-0107, about 90% teaching
-     and 10% brand, the rule the content packs follow). Shot 1 poses the question the course answers;
-     shots 2-5 each teach one thing a teacher can use the next day: a rule, a distinction, a number,
+   - **Shots.** 5 to 7, with beats hook → value → value → ... (D-2026-0107, about 90% teaching
+     and 10% brand, the rule the content packs follow; the range is the reviewer's direction of
+     2026-12-02). Pick the depth the unit earns: each extra shot is one extra paid Veo clip
+     (10 credits), and a thin unit does not get padded. Shot 1 poses the question the course answers;
+     every later shot teaches one thing a teacher can use the next day: a rule, a distinction, a number,
      or a misconception. Never a syllabus inventory and never the site, the price or a subscription -
      no spoken line may name them, and QG0 fails one that does. Branding lives on the 3 s end card and
-     in the small logo shoutout pills. Shots 1 and 5: the on-screen
-     presenter speaks to the camera. Shots 2-4: action with a named camera move (push-in, crane,
-     dolly, tracking, whip-pan...), voiced by an unseen woman narrator.
+     in the small logo shoutout pills. Shot 1 and the last shot: the on-screen
+     presenter speaks to the camera. The shots in between: action with a named camera move (push-in,
+     crane, dolly, tracking, whip-pan...), voiced by an unseen woman narrator.
    - **Style.** A shared `visual_style` and a `narrator` description of the presenter and the voice.
    - **Narration.** UR ≤ 18 words per shot (the recipe's budget). UR uses the simple spoken
      register, with technical terms in English. Every fact must be on the source pages, so list the
@@ -106,9 +110,10 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    The former off-screen-only narrator and the NotebookLM speech check are retired: recipe v2 has
    an on-screen presenter, and QG2 is whisper (`scripts/media/qg2.mjs`: Workers AI, local whisper as fallback).
 6. **Assemble.**
-   `scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs <id> <loc> <out.mp4> <chosen shot1..5>`
-   (use `chosenTakes`, the latest passing take per shot; speed and the 30 s limit come from the
-   script's recipe, `--speed` overrides). Each segment is rendered on its own and the parts are joined with the concat demuxer, so ffmpeg stays under 1 GB (one graph over every segment ran past 3.5 GB and was killed by the session memory cap). Pauses are found 8 dB under each shot's mean loudness (Veo Lite shots carry an ambience bed that a fixed -35 dB never cut). The assembler crops any letterbox bars
+   `scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs <id> <loc> <out.mp4> <chosen shot1..N>`
+   (use `chosenTakes`, the latest passing take per shot, one path for each of the script's 5 to 7 shots;
+   speed and the length band come from the script's recipe, `--speed` overrides; teaser@4 fails over 60 s
+   and warns under 30 s). Each segment is rendered on its own and the parts are joined with the concat demuxer, so ffmpeg stays under 1 GB (one graph over every segment ran past 3.5 GB and was killed by the session memory cap). Pauses are found 8 dB under each shot's mean loudness (Veo Lite shots carry an ambience bed that a fixed -35 dB never cut). The assembler crops any letterbox bars
    Veo burned in (cropdetect), cuts pauses of 0.45 s or more and the dead head/tail of each shot,
    speeds the voice (1.4x for teaser@3 and @4), joins segments with hard cuts plus a whoosh, punches in alternate segments,
    pushes in slowly, ducks a generated beat under the voice and ends on a 3 s zooming end card
