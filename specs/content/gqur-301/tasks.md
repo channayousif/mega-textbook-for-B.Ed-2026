@@ -226,3 +226,9 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-02/G3/20261122T175629Z-g3-desk-35fbf39d.json |
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-06/G3/20261127T192818Z-g3-desk-64353eba.json |
 | Unit 8 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-08/G3/20261127T192818Z-g3-desk-245d174f.json |
+| Unit 10 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-10/G3/20261202T210304Z-g3-desk-bac6d2a2.json |
+| Unit 11 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-11/G3/20261202T210304Z-g3-desk-512b3bb9.json |
+| Unit 12 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-12/G3/20261202T210304Z-g3-desk-2fa529b7.json |
+| Unit 13 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-13/G3/20261202T210304Z-g3-desk-1f1c3527.json |
+| Unit 14 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-14/G3/20261202T210304Z-g3-desk-ffdd16b4.json |
+| Unit 15 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-15/G3/20261202T210304Z-g3-desk-5e3e2d33.json |
