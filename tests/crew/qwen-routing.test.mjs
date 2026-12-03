@@ -6,10 +6,10 @@ import { QWEN_ROUTING, STAGES, WORKERS, qwenRouting } from '../../scripts/crew/w
 // judgement dominates or a gate is easy to fail, qwen3.8-flash for the brief-following chores.
 // The media stages that generate and then visually review media stay on max (owner, 2026-11-30).
 const MAX = ['author', 'salvage', 'review_en', 'review_ur', 'translate', 'figures', 'refresh_figures',
-  'plan_illustrations', 'teaser_script', 'teaser_clips', 'studio_media', 'audio_overview',
+  'plan_illustrations', 'teaser_script', 'teaser_clips', 'studio_media', 'audio_overview', 'pack_prep', 'pack_make',
   'intel_distill', 'maint_survey', 'maint_refactor', 'maint_adr', 'maint_review'];
 const FLASH = ['repair_en', 'fix', 'flashcards', 'slides', 'media_assemble', 'media_publish',
-  'studio_publish', 'social_roundup', 'maint_docs', 'maint_skill'];
+  'studio_publish', 'social_roundup', 'maint_docs', 'maint_skill', 'pack_finish'];
 
 test('judgement, Urdu, SVG, code and media-QA stages run on qwen4-max', () => {
   for (const s of MAX) assert.equal(qwenRouting(s, {}), 'qwen4-max', s);

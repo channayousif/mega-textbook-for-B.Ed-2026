@@ -21,6 +21,7 @@ import { QUOTA_RE, resetMinutes } from '../../crew/workers.mjs';
 import { GFLOW_MCP_URL, GFLOW_FILES_URL } from './quota.mjs';
 import { pace, paceRecord, PaceHold, IMAGE_CHANNEL } from '../pacing.mjs';
 import { metaImage } from './meta.mjs';
+import { geminiImage } from './gemini-web.mjs';
 
 export class QuotaError extends Error {
   constructor(producer, message, resetAt = null) {
@@ -305,6 +306,12 @@ export const gflow2Producer = (args) => gflowProducer({ ...args, name: 'gflow2',
 
 export const metaProducer = ({ brief, png, aspect }) => metaImage({ brief, png, aspect, errors: { QuotaError, UnavailableError } });
 
+// ------------------------------------------------------------------ gemini (D-2026-0105)
+
+/** The Gemini app on Pro account 1 or 2; `refs` are reference images (cast sheets) sent with the brief. */
+export const geminiProducer = ({ brief, png, aspect, refs = [] }) => geminiImage({ brief, png, aspect, refs, name: 'gemini', errors: { QuotaError, UnavailableError } });
+export const gemini2Producer = ({ brief, png, aspect, refs = [] }) => geminiImage({ brief, png, aspect, refs, name: 'gemini2', errors: { QuotaError, UnavailableError } });
+
 // ------------------------------------------------------------------ codex
 
 export const CODEX_IMAGES = join(process.env.CODEX_HOME || join(homedir(), '.codex'), 'generated_images');
@@ -371,7 +378,7 @@ export function paced(name, fn, { pace: paceFn = pace, record = paceRecord } = {
   };
 }
 
-export const PRODUCER_FNS = { agy: paced('agy', agyProducer), agy2: paced('agy2', agy2Producer), gflow: paced('gflow', gflowProducer), gflow2: paced('gflow2', gflow2Producer), codex: paced('codex', codexProducer), meta: paced('meta', metaProducer) };
+export const PRODUCER_FNS = { gemini: paced('gemini', geminiProducer), gemini2: paced('gemini2', gemini2Producer), agy: paced('agy', agyProducer), agy2: paced('agy2', agy2Producer), gflow: paced('gflow', gflowProducer), gflow2: paced('gflow2', gflow2Producer), codex: paced('codex', codexProducer), meta: paced('meta', metaProducer) };
 
 /** Remove a stale staging file before a producer writes a new one. */
 export function clearStaged(png) {

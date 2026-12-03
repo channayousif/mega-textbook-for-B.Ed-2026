@@ -23,6 +23,7 @@ export const CLAUDE_ROUTING = {
   review_ur: { model: 'opus', effort: 'high' },
   plan_illustrations: { model: 'opus', effort: 'medium' },
   teaser_script: { model: 'opus', effort: 'medium' },
+  pack_prep: { model: 'opus', effort: 'medium' }, // writes the pack's angle and script (Feature 038)
   intel_distill: { model: 'opus', effort: 'medium' },
   maint_survey: { model: 'opus', effort: 'high' },
   maint_adr: { model: 'opus', effort: 'medium' },
@@ -67,6 +68,10 @@ export const QWEN_ROUTING = {
   teaser_clips: 'qwen4-max',
   studio_media: 'qwen4-max',
   audio_overview: 'qwen4-max',
+  // Content packs (Feature 038): the script and the media make/review steps need judgement; pack_finish
+  // (metadata, placement) stays on the default flash model like studio_publish.
+  pack_prep: 'qwen4-max',
+  pack_make: 'qwen4-max',
   intel_distill: 'qwen4-max',
   maint_survey: 'qwen4-max',
   maint_refactor: 'qwen4-max',
@@ -177,6 +182,11 @@ export const STAGES = {
   social_roundup: { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'], skill: 'social-updates' },
   studio_media:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   studio_publish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
+  // Content packs (Feature 038): MCP-bound (NotebookLM, youtube-uploader) and CDP-bound (Gemini, ElevenLabs on davinci),
+  // so they follow the Study Studio chain, qwen last.
+  pack_prep: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
+  pack_make: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
+  pack_finish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
   // The old name of studio_media, kept so board rows queued before the rename still launch.
   audio_overview: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Self-maintenance (scripts/crew/maintenance.mjs, intel.mjs). The distill job leads with agy and
@@ -207,7 +217,7 @@ export const OUTSIDE_SERVICE_STAGES = ['illustrate', 'teaser_clips', 'audio_over
 
 export const STAGE_ORDER = ['salvage', 'fix', 'maint_review', 'pr_review', 'maint_survey', 'maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill', 'intel_distill',
   'repair_en', 'review_en', 'review_ur', 'translate', 'figures', 'plan_illustrations', 'illustrate', 'author',
-  'media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'studio_media', 'audio_overview', 'teaser_script', 'social_roundup',
+  'media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script', 'social_roundup',
   'refresh_figures', 'flashcards', 'slides'];
 
 /** Text in a worker's log that means "out of quota", not "bad work". */

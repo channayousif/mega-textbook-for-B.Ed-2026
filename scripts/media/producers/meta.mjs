@@ -12,6 +12,8 @@
  * Only scripts/media/producers/image.mjs imports this file (ADR-0029 point 4: generate-illustration.mjs
  * stays the single entry point that calls an image service). Never import it from a content gate (FR-018).
  */
+import { chromeLock } from './cdp-lock.mjs';
+
 export const META_CDP_URL = process.env.META_CDP_URL || 'http://127.0.0.1:18802';
 export const META_HOME = 'https://www.meta.ai/';
 const WAIT_MS = 4 * 60 * 1000;
@@ -70,8 +72,9 @@ const CENTRE = (sel) => `(() => { const e = document.querySelector(${JSON.string
  */
 export async function metaImage({ brief, png, aspect = '16:9 landscape', cdpUrl = META_CDP_URL, errors, waitMs = WAIT_MS }) {
   const { QuotaError, UnavailableError } = errors;
+  const release = chromeLock(cdpUrl); // shared with the Gemini producer (D-2026-0105)
   let s;
-  try { s = await session(cdpUrl); } catch (e) { throw new UnavailableError('meta', `meta.ai Chrome unreachable at ${cdpUrl}: ${e.message}`); }
+  try { s = await session(cdpUrl); } catch (e) { release(); throw new UnavailableError('meta', `meta.ai Chrome unreachable at ${cdpUrl}: ${e.message}`); }
   try {
     await s.send('Page.enable');
     // A background tab is not laid out (every box 0 x 0, empty innerText): bring it to the front.
@@ -114,6 +117,7 @@ export async function metaImage({ brief, png, aspect = '16:9 landscape', cdpUrl 
     return { model: `Meta AI (meta.ai, ${img.w}x${img.h}${crop ? ', cropped' : ''})` };
   } finally {
     s.close();
+    release();
   }
 }
 

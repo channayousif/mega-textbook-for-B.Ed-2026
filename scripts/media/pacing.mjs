@@ -60,6 +60,13 @@ export const DEFAULTS = {
     'nlm2.studio': { gapMs: 15 * MIN, jitterMs: 3 * MIN, perHourCount: 2, perDayCount: 6 },
     // Meta AI on the owner's Meta account (D-2026-0102): a person's rhythm, kept modest.
     'meta.image': { gapMs: 2 * MIN, jitterMs: 60e3, perHourCount: 10, perDayCount: 30 },
+    // Gemini app on both Pro accounts (D-2026-0105). Limits are not published; start modest and measure.
+    'gemini.image': { gapMs: 90e3, jitterMs: 45e3, perHourCount: 12, perDayCount: 40 },
+    'gemini2.image': { gapMs: 90e3, jitterMs: 45e3, perHourCount: 12, perDayCount: 40 },
+    'gemini.task': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
+    // ElevenLabs FREE plan (D-2026-0106): 10,000 credits a month; keep 1,000 spare. Units are credits.
+    'elevenlabs.credits': { gapMs: 30e3, jitterMs: 20e3, perHourCount: 20, perDayUnits: 1500, monthlyPool: 9000, afterPoolPerDay: 0 },
+    'gemini2.task': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
     'agy.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
     'agy2.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
     'codex.image': { gapMs: 2 * MIN, jitterMs: 30e3, perHourCount: 6, perDayCount: 15 },
@@ -74,7 +81,7 @@ export const DEFAULTS = {
 export const CHANNELS = Object.keys(DEFAULTS.channels);
 
 /** Image producer names (producers/image.mjs) to pacing channels. */
-export const IMAGE_CHANNEL = { agy: 'agy.image', agy2: 'agy2.image', gflow: 'gflow.image', gflow2: 'gflow2.image', codex: 'codex.image', meta: 'meta.image' };
+export const IMAGE_CHANNEL = { gemini: 'gemini.image', gemini2: 'gemini2.image', agy: 'agy.image', agy2: 'agy2.image', gflow: 'gflow.image', gflow2: 'gflow2.image', codex: 'codex.image', meta: 'meta.image' };
 
 export class PaceHold extends Error {
   constructor(channel, message, resetAt) {

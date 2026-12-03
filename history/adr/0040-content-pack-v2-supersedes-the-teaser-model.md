@@ -11,6 +11,7 @@
   ADR-0037's engine, producer registry, shared gates, crew drafting rule and review isolation, the
   producer lanes of [ADR-0038](0038-crew-media-producer-lanes-and-per-producer-parallel-generation.md),
   media hours and pacing (D-2026-0100) and every owner gate are unchanged.
+- **Amended by:** D-2026-0105 (2026-11-28): pack compositions are rendered by Gemini Task (Neon) with our skills instead of Remotion on Kaggle; the host adds only the logo bug and closer (`scripts/media/pack/frame.mjs`). Point 3 reads with that substitution.
 - **Context:**
   - **Teasers are adverts.** Recipe teaser@3 makes a five-shot Veo Short under 30 s that ends on a
     call to action. It teaches nothing; viewers swipe away, platforms stop recommending, and almost

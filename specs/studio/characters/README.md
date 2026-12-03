@@ -2,12 +2,12 @@
 
 Season 1 cast for long-form lessons and Shorts. Status: **descriptions approved by the owner 2026-11-28** (cast approval page); sheets not yet generated or locked.
 
-| Slug | Name | Role | Flow voice |
-|---|---|---|---|
-| `noor` | Noor | The Mentor: experienced teacher educator, explains calmly | Sulafat (female, warm, mid) |
-| `sami` | Sami | The Trainee: pre-service teacher, asks viewers' questions, makes the common mistakes | Achird (male, friendly, mid) |
-| `lena` | Lena | The Skeptic: in-service teacher, challenges ideas, drives "myth vs fact" | Kore (female, firm, mid) |
-| `zara` | Zara | The Student: a pupil who shows the classroom side of a technique | Leda (female, youthful, mid-high) |
+| Slug | Name | Role | Flow voice (video) | ElevenLabs voice (Shorts, skits) |
+|---|---|---|---|---|
+| `noor` | Noor | The Mentor: experienced teacher educator, explains calmly | Sulafat (female, warm, mid) | Tina |
+| `sami` | Sami | The Trainee: pre-service teacher, asks viewers' questions, makes the common mistakes | Achird (male, friendly, mid) | Sid |
+| `lena` | Lena | The Skeptic: in-service teacher, challenges ideas, drives "myth vs fact" | Kore (female, firm, mid) | Cassidy |
+| `zara` | Zara | The Student: a pupil who shows the classroom side of a technique | Leda (female, youthful, mid-high) | Gudiya |
 
 Rules (ADR-0040 point 6, spec FR-006):
 
