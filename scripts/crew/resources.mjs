@@ -28,6 +28,9 @@ export function stageLanes(stage) {
     case 'illustrate': return IMAGE_LANES;
     case 'teaser_clips': return ['flow'];
     case 'studio_media': case 'audio_overview': return ['notebook', 'notebook2'];
+    // Content packs (Feature 038): NotebookLM is the scarce producer; Gemini and ElevenLabs share the Chrome lock.
+    // pack_prep only writes text (angle, script), so it uses the text slots like teaser_script.
+    case 'pack_make': case 'pack_finish': return ['notebook', 'notebook2'];
     case 'media_assemble': case 'media_publish': case 'studio_publish': return ['youtube'];
     case 'social_roundup': return ['social'];
     default: return null;

@@ -21,7 +21,7 @@ const recipe = loadRecipe('teaser', 2, ROOT);
 describe('producer registry and fallback', () => {
   it('lists producers per medium in fallback order', () => {
     expect(REGISTRY.clip).toEqual(['gflow.video', 'gflow2.video', 'manual.flow']);
-    expect(REGISTRY.image).toEqual(['agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta']);
+    expect(REGISTRY.image).toEqual(['gemini', 'gemini2', 'agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta']);
   });
   it('records a quota, falls back, and skips the producer while its quota holds', async () => {
     const quotaFile = join(tmp(), 'q.json');
@@ -35,7 +35,7 @@ describe('producer registry and fallback', () => {
     };
     const r1 = await produce('image', {}, 1, { impls, quotaFile });
     expect(r1).toMatchObject({ status: 'ok', producer: 'codex' });
-    expect(r1.tried.map((t) => t.status)).toEqual(['quota', 'unavailable', 'unavailable', 'unavailable', 'ok']);
+    expect(r1.tried.map((t) => t.status)).toEqual(['unavailable', 'unavailable', 'quota', 'unavailable', 'unavailable', 'unavailable', 'ok']); // gemini, gemini2 not configured here
     expect(activeQuota('agy', quotaFile).resetAt).toBe('2099-01-01T00:00:00.000Z');
     calls.length = 0;
     await produce('image', {}, 1, { impls, quotaFile });

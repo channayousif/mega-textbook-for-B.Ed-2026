@@ -17,10 +17,11 @@ export const IMAGE_QUOTA_FILE = process.env.MEGA_BOOK_IMAGE_QUOTA_FILE || join(h
 
 /** Owner ruling 2026-11-18: agy first, then gflow while the tunnel is up, then Codex. Owner ruling
  * 2026-11-27 (Feature 036): agy2, the second Google account's Antigravity, right after agy. */
-export const PRODUCERS = ['agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta'];
+/* Owner ruling 2026-11-28 (D-2026-0105): the Gemini app on both Pro accounts goes first ("better than others with more control"). */
+export const PRODUCERS = ['gemini', 'gemini2', 'agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta'];
 
 /** Hold used when a producer says its quota is gone but names no reset time. gflow quotas are daily. */
-export const FALLBACK_HOURS = { agy: 6, agy2: 6, gflow: 24, gflow2: 24, codex: 6, meta: 12 };
+export const FALLBACK_HOURS = { gemini: 12, gemini2: 12, agy: 6, agy2: 6, gflow: 24, gflow2: 24, codex: 6, meta: 12 };
 /** Kept for callers of the single-producer API. */
 export const UNKNOWN_RESET_HOURS = FALLBACK_HOURS.agy;
 
@@ -28,6 +29,8 @@ export const GFLOW_MCP_URL = process.env.GFLOW_MCP_URL || 'http://127.0.0.1:1880
 export const GFLOW_FILES_URL = process.env.GFLOW_FILES_URL || 'http://127.0.0.1:18801/';
 /** The davinci workspace Chrome's DevTools through the media tunnel, where meta.ai runs (D-2026-0102). */
 export const META_CDP_URL = process.env.META_CDP_URL || 'http://127.0.0.1:18802';
+/** The Gemini app per account: profile 1 shares the workspace Chrome; profile 2 is workspace-chrome-2 (D-2026-0105). */
+export const GEMINI_CDP_URLS = { gemini: process.env.GEMINI_CDP_URL || 'http://127.0.0.1:18802', gemini2: process.env.GEMINI2_CDP_URL || 'http://127.0.0.1:18803' };
 
 function readAll(file) {
   try {
@@ -100,6 +103,7 @@ export function availableProducers({ file = IMAGE_QUOTA_FILE, nowMs = Date.now()
     if (activeImageQuota(p, file, nowMs)) return false;
     if (p.startsWith('gflow')) return reachable ? reachable(p) : gflowReachable();
     if (p === 'meta') return reachable ? reachable(p) : portOpen(META_CDP_URL);
+    if (p.startsWith('gemini')) return reachable ? reachable(p) : portOpen(GEMINI_CDP_URLS[p]);
     return true;
   });
 }
@@ -111,6 +115,7 @@ export function producerStatus({ file = IMAGE_QUOTA_FILE, nowMs = Date.now(), re
     if (q) return `${p} out until ${q.resetAt}`;
     if (p.startsWith('gflow') && !(reachable ? reachable(p) : gflowReachable())) return `${p} offline`;
     if (p === 'meta' && !(reachable ? reachable(p) : portOpen(META_CDP_URL))) return `${p} offline`;
+    if (p.startsWith('gemini') && !(reachable ? reachable(p) : portOpen(GEMINI_CDP_URLS[p]))) return `${p} offline`;
     return `${p} ok`;
   }).join(' · ');
 }

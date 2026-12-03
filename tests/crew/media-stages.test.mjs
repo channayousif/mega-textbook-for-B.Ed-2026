@@ -153,3 +153,32 @@ test('an approved Short scheduled in YouTube gets no publish job and shows as sc
   const unscheduled = teaserNeeds({ courses: [{ code: 'GQUR-300' }], items: { 'gqur-300-ur': item('approved') }, shaOf: () => 'a'.repeat(64) });
   assert.deepEqual(unscheduled.jobs.map((j) => j.stage), ['media_publish']);
 });
+
+test('content packs: one job per pack phase up to the owner gate, scoped to the pack (Feature 038)', async () => {
+  const { packNeeds, PACK_STAGES, mediaTask, mediaScope } = await import('../../scripts/crew/media.mjs');
+  const st = (open, status = 'todo') => ['intake', 'angle', 'script', 'notebooklm', 'flow', 'longform', 'shorts', 'static', 'metadata', 'qa', 'publish', 'learn']
+    .map((s, i, all) => ({ stage: s, status: i < all.indexOf(open) ? 'done' : s === open ? status : 'todo' }));
+  const r = packNeeds([
+    { course: 'efmp-301', unit: 4, topic: 1, stages: st('angle') },
+    { course: 'efmp-301', unit: 4, topic: 2, stages: st('script', 'waiting-owner') },
+    { course: 'gqur-300', unit: 1, topic: 1, stages: st('longform', 'in-progress') },
+    { course: 'gqur-300', unit: 2, topic: 1, stages: st('qa') },
+    { course: 'gqur-300', unit: 3, topic: 1, stages: st('publish'), hasLinks: true },
+  ]);
+  assert.deepEqual(r.jobs.map((j) => `${j.course} ${j.unit}.${j.topic} ${j.stage} ${j.step}`), ['EFMP-301 4.1 pack_prep angle', 'GQUR-300 1.1 pack_make longform', 'GQUR-300 3.1 pack_finish publish']);
+  assert.equal(r.owner.length, 2);
+  assert.match(r.owner[0], /efmp-301 4\.2: script/);
+  for (const s of PACK_STAGES) assert.equal(isCorpusStage(s), false);
+  const t = mediaTask({ course: 'EFMP-301', unit: 4, topic: 1, stage: 'pack_make' });
+  assert.match(t, /pack\.mjs status efmp-301 4 1/);
+  assert.match(t, /Never approve the script/);
+  assert.match(t, /PRIVATE/);
+  assert.match(mediaScope({ course: 'EFMP-301', unit: 4, topic: 1, stage: 'pack_make' }), /specs\/studio\/packs\/efmp-301\/unit-04\/topic-01\//);
+});
+
+test('pack_prep writes text in the text slots; pack_make and pack_finish hold a notebook lane', async () => {
+  const { stageLanes } = await import('../../scripts/crew/resources.mjs');
+  assert.equal(stageLanes('pack_prep'), null);
+  assert.deepEqual(stageLanes('pack_make'), ['notebook', 'notebook2']);
+  assert.deepEqual(stageLanes('pack_finish'), ['notebook', 'notebook2']);
+});

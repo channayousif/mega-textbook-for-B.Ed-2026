@@ -1,0 +1,110 @@
+---
+name: studio-pack
+description: >-
+  Content Pack v2 (Feature 038, ADR-0040): make one teaching pack per topic, a long-form lesson video,
+  teaching Shorts cut from it, a slide deck, a mind map and an infographic, English first for teachers
+  worldwide with Urdu as a second layer, and put it on the topic page. Covers every stage from intake to
+  analytics, the producers (NotebookLM, Gemini Task on Neon, Gemini and Meta images, ElevenLabs free plan,
+  Flow), the owner gates and the hard provenance rules. Use when a crew brief names pack_prep, pack_make
+  or pack_finish, or when asked to "make the content pack for <course> unit N topic M", "make the lesson
+  video", "cut Shorts from the lesson", or "resume a pack".
+---
+
+# Studio pack
+
+One topic, one pack. About 90% teaching value and 10% brand. Read `specs/038-content-pack-v2/spec.md`
+and ADR-0040 once; this skill is the runbook. Media rules shared with every medium are in the
+`media-studio` skill (pacing, quotas, the davinci desktop).
+
+## Where things live
+
+| What | Where |
+|---|---|
+| Text artefacts (committed) | `specs/studio/packs/<course>/unit-NN/topic-NN/`: `topic.json`, `angle.md`, `script.md`, `script.approval.json`, `pack.json`, `cuts.json`, `highlights.json`, `metadata.json`, `qa.json`, `links.json`, `performance.csv` |
+| Media in progress (never committed) | `~/studio-media/packs/<course>/unit-NN/topic-NN/`: `notebooklm/{overview.mp4,deck.pdf,mindmap.png,infographic.png}`, `narration.mp4`, `longform.gemini.mp4`, `longform.mp4`, `shorts/short-NN.mp4` |
+| Placed static assets | `static/studio/<course>/unit-NN/topic-NN/{deck.en.pdf,mindmap.en.webp,infographic.en.webp}` |
+| Site rows | `specs/studio/<course>/unit-NN.json` (kinds `longform`, `short`, `infographic`, `deck_pdf`), rendered by StudioPanel |
+| Owner console | `/app/admin/content-packs` (table `content_packs`, migration 0060) |
+
+Always start with `node scripts/media/pack/pack.mjs status <course> <unit> <topic>`: it derives every
+stage from the files and names the next command. End with `pack.mjs sync` so the console shows it.
+
+## Stages
+
+1. **Intake.** `node scripts/media/pack/intake.mjs <course> <unit> <topic>`. Prefer topics that passed
+   G3: the disclosure line says the content was written and reviewed by faculty.
+2. **Angle.** Write `angle.md` with `specs/studio/prompts/pack/angle.md`.
+3. **Script.** Write `script.md` with `specs/studio/prompts/pack/script.md` (front matter: titles,
+   summary, tags, thumbnail text, pinned comment, platform captions). Blocks tagged
+   `[SHORT-CANDIDATE] hook: ...`; skits use the cast (`specs/studio/characters/`) at most 15 words a
+   line. Never answer the topic's self-check or summative questions. **Owner gate:**
+   `pack.mjs approve-script ... --by "curriculum owner"` (sha256 recorded; an edit re-opens it). Never
+   approve it yourself.
+4. **NotebookLM.** With `specs/studio/prompts/pack/notebooklm-steering.md` (topic page only, custom
+   style, the script's roadmap), make the Explainer video, slide deck, mind map and infographic into
+   `notebooklm/`. Pace `nlm.studio` / `nlm2.studio`.
+5. **Flow (optional).** Usually skipped (`pack.json` `"flow": "skip"`): Gemini makes the scenes. If used,
+   follow `specs/studio/flow/prompt-formula.md` and record the watermark status.
+6. **Long-form.**
+   - `debrand.mjs detect notebooklm/overview.mp4 --out cuts.json`. The NotebookLM end logo is the last
+     3 s after a cut; the title slide carries narration and is never cut.
+   - **Owner gate:** `debrand.mjs confirm cuts.json --by "<role>"`.
+   - `debrand.mjs render cuts.json --out narration.mp4`.
+   - `gemini-task.mjs --account gemini|gemini2 --skill specs/studio/gemini/skills/pack-lesson/SKILL.md
+     --file narration.mp4 --file <cast PNGs> --prompt-file <prompt with the exact narration text>`.
+     Neon is forced; Hydrogen has no ffmpeg. Fix transcription errors in the text first.
+   - `frame.mjs longform.gemini.mp4 --out longform.mp4` (logo bug and closer, -14 LUFS).
+7. **Shorts.**
+   - `captions.mjs longform.mp4 --lang en --out-dir <media>`.
+   - `highlights.mjs <words.json> --script script.md --out highlights.json`.
+   - **Owner gate:** approve candidates on the console or set `"approved": true`.
+   - Per approved Short: cut the narration slice, render with
+     `gemini-task.mjs --skill specs/studio/gemini/skills/pack-short/SKILL.md` (or
+     `reframe.mjs` for a plain slide Short), add skit lines with
+     `elevenlabs.mjs tts --cast <slug>` and sound effects with `elevenlabs.mjs sfx` if they help, then
+     `frame.mjs ... --out shorts/short-NN.mp4`.
+8. **Static.** Optimise the deck PDF, mind map and infographic into `static/studio/...` (images WebP,
+   readable on a phone). Check them against the topic page.
+9. **Metadata.**
+   - `metadata.mjs draft <course> <unit> <topic> --words <words.json>`, then fix what it lists until
+     `metadata.mjs check` passes.
+   - Subtitles: English SRT from `captions.mjs`; Urdu and 2-4 more with
+     `specs/studio/prompts/pack/translate.md`, marked `draft` until a fluent reader checks them.
+   - Set `"uses_elevenlabs": true` in metadata when ElevenLabs audio is used (adds the credit line).
+10. **QA (owner).** The checklist on the console; `qa.json` `{ "verdict": "pass", ... }`.
+11. **Publish.**
+    - `metadata.mjs youtube metadata.json --kind longform|short` gives the youtube-uploader payloads.
+      Upload **private**, set playlist and thumbnail.
+    - **Owner gate:** spot-check, then public.
+    - Shorts go out over 1-2 weeks, each with the lesson as its Related Video.
+    - Write `links.json`, then
+      `embed.mjs <course> <unit> <topic> --links links.json --place --review-by "<role>"` and
+      `node scripts/build-studio-index.mjs`.
+12. **Learn (owner).** 7- and 28-day analytics into `performance.csv`; winners get Urdu versions.
+
+## Producers (D-2026-0105, D-2026-0106)
+
+| Need | Producer |
+|---|---|
+| Narration | NotebookLM Explainer (long-form); ElevenLabs only for short lines (free plan, about 9,000 credits a month) |
+| Lesson and Short assembly | Gemini Task on Neon with our skills, both accounts (`gemini`, `gemini2`) |
+| Images and cast sheets | `generate-illustration.mjs` (Gemini first; `--cast <slug> --ref <approved png>`) |
+| Sound effects, skit lines | `elevenlabs.mjs sfx|tts --cast <slug>` |
+| Character video clips | Flow (optional) |
+
+Profile 1's Chrome (CDP 18802) is shared by Meta, nlm, Gemini and ElevenLabs. Producers take
+`/tmp/mega-book-cdp-18802.lock` themselves; never drive that Chrome by hand while a job holds it.
+
+## Hard rules
+
+- Never remove, blur, crop out or inpaint a watermark. Visible ones come off only with an official
+  setting or by regenerating. The NotebookLM corner mark stays (owner ruling 2026-11-28).
+- Never touch SynthID or C2PA. Nothing aims at making AI content undetectable.
+- Upload private first. Every upload carries the AI-content flag and the disclosure line; with
+  ElevenLabs audio, also "Some voices and sound effects: elevenlabs.io". Not on a monetised video
+  while on the free plan.
+- Every claim traces to the topic page or a listed source. Templates set the look, never the content.
+- Characters are clearly animated and never presented as real or credentialed experts.
+- Third-party skill files are never run.
+- No long dashes in anything you write.
+- Heavy local work goes through `scripts/heavy.sh`; renders run on Google's sandbox.
