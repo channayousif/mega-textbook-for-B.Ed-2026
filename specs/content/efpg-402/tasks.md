@@ -81,3 +81,7 @@ English-only authoring from the approved content-spec subsections. No publicatio
 | Unit 8 | G5 ur-review | ▢ | | Awaiting translation and independent review |
 | Unit 8 | G6 assets | ▣ | | Ten schematic SVGs (fig-U8-1 to fig-U8-10) placed with derived dark twins and verified with measure-figure-text; Urdu .ur.svg labels placed; banner fig-U8-11 placed; topic scenes fig-U8-12 to fig-U8-16 placed |
 | Unit 8 | G7 publish | ▢ | | No publication or deployment performed by this job |
+| Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/efpg-402/reviews/unit-02/G3/20261202T210304Z-g3-desk-2a37d1d9.json |
+| Unit 5 | G3 en-review | ⏳ | CMY | review:specs/content/efpg-402/reviews/unit-05/G3/20261202T210304Z-g3-desk-4682d500.json |
+| Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/efpg-402/reviews/unit-06/G3/20261202T210304Z-g3-desk-6a62c8a4.json |
+| Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/efpg-402/reviews/unit-07/G3/20261202T210304Z-g3-desk-3fe5a223.json |

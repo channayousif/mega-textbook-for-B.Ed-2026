@@ -111,3 +111,4 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 | Unit 7 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 8 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-407/reviews/unit-02/G3/20261202T210304Z-g3-desk-591da2d8.json |
