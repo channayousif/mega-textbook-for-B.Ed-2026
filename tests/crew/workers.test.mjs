@@ -23,6 +23,9 @@ test('a provider config or auth failure matches PROVIDER_RE, not QUOTA_RE', () =
     "ERROR: The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.",
     'Failed to authenticate. API Error: 403 Attention Required! | Cloudflare',
     'UNAUTHENTICATED (code 401): Request had invalid authentication credentials.',
+    // 2026-12-04: both agy accounts lost Antigravity eligibility overnight; 14 jobs went red.
+    'Error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.',
+    'Error: authentication timed out.\nerror: authentication failed or timed out',
   ]) {
     assert.ok(PROVIDER_RE.test(msg), msg);
     assert.ok(!QUOTA_RE.test(msg), `quota regex unchanged: ${msg}`);
