@@ -40,6 +40,7 @@ export const teacherNav: readonly NavItem[] = [
   { key: 'analytics', label: { en: 'Analytics', ur: 'تجزیات' }, to: '/app/teacher/analytics', activeMatch: /^\/app\/teacher\/(analytics|student|class)/, icon: 'analytics' },
   { key: 'quiz-authoring', label: { en: 'Quiz authoring', ur: 'کوئز تیاری' }, to: '/app/teacher/quiz-authoring', activeMatch: /^\/app\/teacher\/quiz-authoring/, icon: 'quiz' },
   { key: 'teaching-log', label: { en: 'Teaching log', ur: 'تدریسی نوٹ بک' }, to: '/app/teacher/teaching-log', activeMatch: /^\/app\/teacher\/teaching-log/, icon: 'log' },
+  { key: 'notes', label: { en: 'Notes', ur: 'نوٹس' }, to: '/app/teacher/notes', activeMatch: /^\/app\/teacher\/notes/, icon: 'notes' },
   { key: 'feedback', label: { en: 'Feedback & suggestions', ur: 'رائے اور تجاویز' }, to: '/app/teacher/feedback-suggestions', activeMatch: /^\/app\/teacher\/feedback-suggestions/, icon: 'feedback' },
   { key: 'review', label: { en: 'Review content', ur: 'مواد کا جائزہ' }, to: '/app/reviewer/apply', activeMatch: /^\/app\/reviewer/, icon: 'review' },
 ] as const;
@@ -53,6 +54,7 @@ export function activeKey(items: readonly NavItem[], pathname: string): string |
 /** Admin console pages (src/pages/app/admin/), in the order of the admin hub. */
 export const adminNav: readonly NavItem[] = [
   { key: 'admin-home', label: { en: 'Console', ur: 'کنسول' }, to: '/app/admin/', activeMatch: /^\/app\/admin\/?$/, icon: 'overview' },
+  { key: 'decisions', label: { en: 'Decisions', ur: 'فیصلے' }, to: '/app/admin/decisions', activeMatch: /^\/app\/admin\/decisions/, icon: 'queue' },
   { key: 'users', label: { en: 'Users and roles', ur: 'صارفین اور کردار' }, to: '/app/admin/users', activeMatch: /^\/app\/admin\/users/, icon: 'users' },
   { key: 'records', label: { en: 'Class records', ur: 'کلاسوں کا ریکارڈ' }, to: '/app/admin/records', activeMatch: /^\/app\/admin\/records/, icon: 'records' },
   { key: 'reviewers', label: { en: 'Reviewers', ur: 'جائزہ کار' }, to: '/app/admin/reviewers', activeMatch: /^\/app\/admin\/reviewers/, icon: 'shield' },
@@ -64,6 +66,7 @@ export const adminNav: readonly NavItem[] = [
   { key: 'content-status', label: { en: 'Content status', ur: 'مواد کی صورتحال' }, to: '/app/admin/overview', activeMatch: /^\/app\/admin\/overview/, icon: 'analytics' },
   { key: 'agent-jobs', label: { en: 'Agent jobs', ur: 'ایجنٹ کے کام' }, to: '/app/admin/agent-jobs', activeMatch: /^\/app\/admin\/agent-jobs/, icon: 'jobs' },
   { key: 'audit', label: { en: 'Privilege audit', ur: 'اختیارات کا ریکارڈ' }, to: '/app/admin/audit', activeMatch: /^\/app\/admin\/(audit|feedback\/?$)/, icon: 'audit' },
+  { key: 'guide', label: { en: 'Admin guide', ur: 'منتظم کی رہنمائی' }, to: '/app/admin/guide', activeMatch: /^\/app\/admin\/guide/, icon: 'reading' },
 ] as const;
 
 /** Reviewer tools, shown to accounts with the reviewer capability. */

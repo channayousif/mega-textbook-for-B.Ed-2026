@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows } from '../../scripts/crew/batch.mjs';
+import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows, resolvableConflictFiles, RESOLVABLE_CONFLICT_PATHS, FLASHCARDS_NEEDED } from '../../scripts/crew/batch.mjs';
 
 const at = (iso) => Date.parse(iso);
 
@@ -59,6 +59,20 @@ test('exclusionReason: zero, one and more than five paths', () => {
     exclusionReason('crew/x-u01-author', many),
     'crew/x-u01-author conflicts with main (glossary.json, specs/decisions/log.md, specs/content/efmp-301/tasks.md, specs/gaps.md, static/content-status.json and 1 more).',
   );
+});
+
+// 2026-W48 M4 (digest 2026-11-28 C4): flashcards-needed.json joins the paths a batch merge
+// resolves itself; the decision is pure so the dispatcher's fallback stays testable.
+test('resolvableConflictFiles: coverage file alone, with a tracker, an unknown file rejected', () => {
+  assert.deepEqual(RESOLVABLE_CONFLICT_PATHS, ['glossary.json', 'static/content-status.json', 'specs/studio/flashcards-needed.json']);
+  assert.equal(resolvableConflictFiles([FLASHCARDS_NEEDED]), true);
+  assert.equal(resolvableConflictFiles([FLASHCARDS_NEEDED, 'specs/content/efmp-409/tasks.md']), true);
+  assert.equal(resolvableConflictFiles([...RESOLVABLE_CONFLICT_PATHS, 'specs/content/efmp-409/tasks.md']), true);
+  assert.equal(resolvableConflictFiles([FLASHCARDS_NEEDED, 'docs/semester-1/eduf-101/unit-01/topic-01.mdx']), false);
+  assert.equal(resolvableConflictFiles(['specs/studio/flashcards/efmp-301/unit-01.json']), false);
+  assert.equal(resolvableConflictFiles(['specs/content/efmp-409/reviews/unit-01/G3/report.json']), false);
+  assert.equal(resolvableConflictFiles([]), false);
+  assert.equal(resolvableConflictFiles(null), false);
 });
 
 const tracker = [
@@ -243,6 +257,32 @@ test('mergeTrackerRows: a one-sided status block change is taken in either direc
   const eof = '# Tracker\n\n## Status: pending\n\nDetails.\n';
   const updated = eof.replace('pending', 'drafted').replace('Details.', 'Updated details.');
   assert.equal(mergeTrackerRows(eof, eof, updated), updated);
+});
+
+// EFMP-409's only level-two heading is its status block; the stage table follows the status prose
+// directly (2026-W48 M4, digest 2026-11-26 C1). The block must end at the first table row, or it
+// absorbs the whole table and parallel unit jobs lose the other side's new rows to ours' status.
+const statusOnlyTracker = [
+  '# EFMP-409 Foundations of Education - Task tracker',
+  '',
+  '## Status: content spec approved (G0/G1); Unit 1 English draft authored',
+  '',
+  'English-only authoring from the approved content-spec subsections. No publication or review certification is claimed by this tracker.',
+  '',
+  '| Unit | Stage | Status | Initials | Notes |',
+  '|---|---|---|---|---|',
+  '| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:unit-01.json |',
+  '',
+].join('\n');
+
+test('mergeTrackerRows: a status-only tracker keeps both sides\' new unit rows with ours\' status', () => {
+  const last = '| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:unit-01.json |';
+  const row2 = '| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:unit-02.json |';
+  const row3 = '| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:unit-03.json |';
+  const ours = insertAfter(statusOnlyTracker, last, row2).replace('Unit 1 English draft authored', 'Units 1 and 2 English drafts authored');
+  const theirs = insertAfter(statusOnlyTracker, last, row3).replace('Unit 1 English draft authored', 'Units 1 and 3 English drafts authored');
+  assert.equal(mergeTrackerRows(statusOnlyTracker, ours, theirs), insertAfter(ours, row2, row3));
+  assert.equal(mergeTrackerRows(statusOnlyTracker, theirs, ours), insertAfter(theirs, row3, row2));
 });
 
 test('mergeTrackerRows: summary occurrences stay separate from each other and empty stage keys', () => {

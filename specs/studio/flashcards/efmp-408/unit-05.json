@@ -1,0 +1,248 @@
+{
+ "course": "EFMP-408",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Marking",
+     "definition": "The process of deciding how many marks a piece of work earns. The teacher compares each response with an agreed scoring guide and records a number, answering how much of the task the pupil got right."
+    },
+    {
+     "term": "Grading",
+     "definition": "The process of turning one or more marks into a category that carries a shared meaning. The category may be a letter, a band, a percentage range or a word such as pass, merit or needs support."
+    },
+    {
+     "term": "Item-based criteria",
+     "definition": "The way the Boards of Intermediate and Secondary Education fix grades: the grade boundaries are set in advance as percentages of the marks available."
+    },
+    {
+     "term": "Examinee-based criteria",
+     "definition": "The way O-level examiners fix grades: senior examiners inspect the work of candidates near a borderline and promote those who belong with the group above."
+    },
+    {
+     "term": "Criterion referencing",
+     "definition": "How the HEC guide describes turning raw marks into grades: attention falls on what the learner has achieved rather than where the learner sits in a rank order, and grades are more inclusive than raw marks."
+    },
+    {
+     "term": "Percentage",
+     "definition": "Marks obtained shown as a fraction of the marks available, scaled to 100. It tells how much of this paper a pupil completed correctly and nothing else: not whether the paper was hard, nor whether the pupil improved."
+    },
+    {
+     "term": "Grade point average",
+     "definition": "An average built from grade points rather than marks, in which each course's grade counts in proportion to its credit hours. Because it rests on different ingredients than a percentage, the two can move in different directions."
+    },
+    {
+     "term": "Credit hour",
+     "definition": "The institutional measure of how much time a course takes. A course that meets for three periods a week over a semester carries three credit hours, so a course that took twice the time counts twice as much."
+    },
+    {
+     "term": "Report card",
+     "definition": "A structured summary of a pupil's achievement over a defined period, usually a term or a semester. It serves the pupil, the parent, the class teacher and the school, and it fails when it is only a mark list."
+    },
+    {
+     "term": "Comparator",
+     "definition": "What a mark needs alongside it before it tells a reader anything to act on, such as the class mean and the class range. A mark with no comparator and no comment gives a pupil nothing to do next."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نمبر دینا",
+     "definition": "وہ عمل جس میں یہ طے کیا جاتا ہے کہ کسی طالب علم کا کام کتنے نمبر حاصل کرتا ہے۔ استاد ہر جواب کا موازنہ پہلے سے طے شدہ اسکورنگ گائیڈ سے کرتا ہے اور ایک عدد درج کرتا ہے۔"
+    },
+    {
+     "term": "درجہ بندی",
+     "definition": "وہ عمل جس میں ایک یا ایک سے زیادہ نمبروں کو ایک ایسے زمرے میں تبدیل کیا جاتا ہے جو مشترکہ مفہوم رکھتا ہو۔ یہ زمرہ کوئی حرف، کوئی گروہ، فیصد کی حد یا کامیاب اور نمایاں جیسے کوئی لفظ ہو سکتا ہے۔"
+    },
+    {
+     "term": "آئٹم پر مبنی",
+     "definition": "وہ معیار جس میں گریڈ کی حدود پہلے سے ہی کل نمبروں کے فیصد کے طور پر طے ہوتی ہیں؛ ثانوی و اعلیٰ ثانوی تعلیمی بورڈز یہی معیار استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "امیدوار پر مبنی",
+     "definition": "وہ معیار جس میں سینئر ممتحنین بارڈر لائن کے قریب طلبہ کے کام کا معائنہ کرتے ہیں اور اوپر والے گروپ سے مطابقت رکھنے والوں کو اوپر ترقی دے دیتے ہیں۔"
+    },
+    {
+     "term": "معیارِ کسوٹی تشریح",
+     "definition": "وہ تشریح جس کے ذریعے خام نمبروں کو گریڈز میں بدلا جاتا ہے۔ اس سے توجہ رینک آرڈر میں طالب علم کے مقام کے بجائے اس بات پر مرکوز ہوتی ہے کہ طالب علم نے کیا سیکھا ہے، اور گریڈ خام نمبروں کی نسبت زیادہ شمولیتی ہوتے ہیں۔"
+    },
+    {
+     "term": "فیصد",
+     "definition": "حاصل کردہ نمبروں کو کل دستیاب نمبروں کے کسر کے طور پر ظاہر کرنا، جسے 100 کے پیمانے پر بدلا جاتا ہے۔ یہ صرف بتاتا ہے کہ طالب علم نے اس پرچے کا کتنا حصہ درست حل کیا؛ نہ کہ پرچہ مشکل تھا یا طالب علم نے بہتری دکھائی۔"
+    },
+    {
+     "term": "گریڈ پوائنٹ اوسط",
+     "definition": "وہ اوسط جو نمبروں کے بجائے گریڈ پوائنٹس سے بنتی ہے اور اس میں ہر کورس کا گریڈ اس کے کریڈٹ آورز کے حساب سے وزن پاتا ہے۔ چونکہ یہ فیصد سے الگ بنیادوں پر بنتی ہے، اس لیے یہ دونوں مختلف سمتوں میں جا سکتے ہیں۔"
+    },
+    {
+     "term": "کریڈٹ آور",
+     "definition": "اس بات کا ادارہ جاتی پیمانہ کہ ایک کورس کتنا تدریسی وقت لیتا ہے۔ جو کورس سمسٹر کے دوران ہفتے میں تین پیریڈز پڑھایا جائے اس کے تین کریڈٹ آورز ہوتے ہیں، اور وزن دینے سے دوگنا وقت لینے والے کورس کے گریڈ کا اثر بھی دوگنا شمار ہوتا ہے۔"
+    },
+    {
+     "term": "رپورٹ کارڈ",
+     "definition": "ایک مخصوص مدت، عام طور پر ایک ٹرم یا سمسٹر، کے دوران طالب علم کی تعلیمی کامیابی کا منظم خلاصہ۔ یہ طلبہ، والدین، کلاس ٹیچر اور اسکول سب کی ضرورت پوری کرتا ہے، اور محض نمبروں کی فہرست بن جائے تو اپنا مقصد کھو دیتا ہے۔"
+    },
+    {
+     "term": "تقابلی معیار",
+     "definition": "وہ چیز جو نمبر کے ساتھ رپورٹ کارڈ میں درج ہو تاکہ والدین اور طالب علم اس پر عمل کر سکیں، مثلاً جماعتی اوسط اور جماعتی وسعت۔ بغیر تقابلی معیار کے محض ایک نمبر طالب علم کو عمل کے لیے کچھ فراہم نہیں کرتا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Mean",
+     "definition": "The arithmetic average: add all the values and divide by how many there are. It uses every value, which is its strength and also its weakness, because a single extreme mark pulls it."
+    },
+    {
+     "term": "Median",
+     "definition": "The middle value once the data are ordered from smallest to largest; when the number of values is even, the average of the two middle values. It is generally the better measure of the centre when extreme values are present."
+    },
+    {
+     "term": "Mode",
+     "definition": "The value that occurs most often in a set. A set may have one mode, more than one, or none at all, so on a very hard test the mode might be a low score and on a very easy one, full marks."
+    },
+    {
+     "term": "Standard deviation",
+     "definition": "The standard number for spread: it measures how far data values are from their mean. A small one means the marks are clustered close to the mean, a large one that they are scattered. Spread is not quality."
+    },
+    {
+     "term": "Deviation",
+     "definition": "What each value leaves when the mean is subtracted from it. In the sample standard deviation every deviation is squared, the squares are added, the sum is divided by n minus 1, and the square root is taken."
+    },
+    {
+     "term": "Outlier",
+     "definition": "An extreme value in a score set, such as the single mark that pulls the mean. The median is generally the better measure of the centre when a set contains them, because it is not affected by their precise numerical values."
+    },
+    {
+     "term": "Spread",
+     "definition": "How scattered the marks in a set are, the other half of the story after the centre. It is the number that tells a teacher whether the class can be taught as one group or must be taught as several."
+    },
+    {
+     "term": "Ordered data",
+     "definition": "A score set arranged from smallest to largest. The median is read from it as the middle value, or as the average of the two middle values when the number of values is even."
+    }
+   ],
+   "ur": [
+    {
+     "term": "حسابی اوسط",
+     "definition": "ریاضیاتی اوسط: تمام قیمتوں کو جمع کریں اور ان کی کل تعداد پر تقسیم کر دیں۔ یہ ہر قیمت کو شمار کرتی ہے، جو اس کی طاقت بھی ہے اور اس کی کمزوری بھی، کیونکہ ایک واحد انتہائی نمبر اسے اپنی طرف کھینچ لیتا ہے۔"
+    },
+    {
+     "term": "وسطانیہ",
+     "definition": "وہ درمیانی عدد جب ڈیٹا کو چھوٹے سے بڑے کی ترتیب میں رکھا جائے؛ تعداد جفت ہو تو دو درمیانی اعداد کا اوسط۔ جب ڈیٹا میں انتہائی قیمتیں موجود ہوں تو وسطانیہ عام طور پر مرکز کا بہتر پیمانہ ہوتی ہے۔"
+    },
+    {
+     "term": "اعادہ",
+     "definition": "وہ قیمت جو سب سے زیادہ مرتبہ ظاہر ہو۔ کسی ڈیٹا سیٹ میں ایک اعادہ ہو سکتا ہے، ایک سے زیادہ ہو سکتے ہیں، یا کوئی بھی نہیں ہو سکتا۔ ایک بہت مشکل ٹیسٹ میں اعادہ کم ترین نمبر ہو سکتا ہے اور انتہائی آسان ٹیسٹ میں پورے نمبر۔"
+    },
+    {
+     "term": "معیاری انحراف",
+     "definition": "پھیلاؤ کا معیاری عدد، جو یہ ناپتا ہے کہ ڈیٹا کی قیمتیں اپنی حسابی اوسط سے کتنی دور ہیں۔ چھوٹا معیاری انحراف ظاہر کرتا ہے کہ نمبر اوسط کے قریب جڑے ہوئے ہیں اور بڑا ظاہر کرتا ہے کہ وہ دور دور بکھرے ہوئے ہیں۔"
+    },
+    {
+     "term": "انحراف",
+     "definition": "جب حسابی اوسط کو ہر قیمت میں سے تفریق کیا جائے تو ہر نتیجہ ایک انحراف کہلاتا ہے۔ نمونے کے معیاری انحراف کے حساب میں ہر انحراف کا مربع لیا جاتا ہے، تمام مربعات جمع کیے جاتے ہیں، اور پھر حاصل شدہ نتیجے کا جذر لیا جاتا ہے۔"
+    },
+    {
+     "term": "غیر معمولی انتہائی عدد",
+     "definition": "ڈیٹا سیٹ میں کوئی انتہائی قیمت، جیسے ایک ایسا واحد نمبر جو اوسط کو اپنی طرف کھینچ لے۔ وسطانیہ ان انتہائی اعداد کے اثر کو روکتی ہے کیونکہ یہ ان کی درست عددی قیمتوں سے متاثر نہیں ہوتی۔"
+    },
+    {
+     "term": "پھیلاؤ",
+     "definition": "نمبروں کا اوسط کے گرد کتنا پھیلنا، جو کہانی کا دوسرا رخ ہے۔ یہی وہ نکتہ ہے جو استاد کو بتاتا ہے کہ کلاس کو ایک ہی گروپ کے طور پر پڑھایا جا سکتا ہے یا الگ الگ گروپس میں پڑھانا ہوگا۔"
+    },
+    {
+     "term": "ترتیب شدہ ڈیٹا",
+     "definition": "چھوٹے سے بڑے کی ترتیب میں رکھا گیا ڈیٹا۔ وسطانیہ اسی سے لیا جانے والا عین درمیانی عدد ہوتی ہے، اور تعداد جفت ہو تو دو درمیانی اعداد کا اوسط۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Item difficulty index",
+     "definition": "The proportion of pupils who answer an item correctly, found by dividing that number by the number who attempted the item. It runs from 0 to 1 and describes how hard the item was for that group; it is a description, not a verdict."
+    },
+    {
+     "term": "Item discrimination index",
+     "definition": "How well an item separates pupils who did well on the whole test from pupils who did poorly: correct in the top group minus correct in the bottom group, divided by the number of pupils in the bottom group."
+    },
+    {
+     "term": "Upper group",
+     "definition": "The pupils with the highest total scores once the class is ranked by score. The guide divides the class into top, middle and bottom groups and shares any remainder equally between the top and bottom groups."
+    },
+    {
+     "term": "Lower group",
+     "definition": "The pupils with the lowest total scores in the ranked groups. The discrimination index subtracts its correct count from the top group's, and a bottom group that does better than the top is a warning."
+    },
+    {
+     "term": "Negative discrimination",
+     "definition": "A discrimination index below zero, where the bottom group did better than the top group. It signals a faulty item, such as a wrong key or ambiguous wording, and such an item should not count towards the pupils' marks."
+    },
+    {
+     "term": "Distractor",
+     "definition": "A wrong option an item offers. A distractor nobody chooses is wasted space, which is why plausibility asks whether the wrong options actually attracted pupils."
+    },
+    {
+     "term": "Plausibility",
+     "definition": "The third element of item analysis in the HEC guide. It asks whether the wrong options actually attracted pupils, so an option nobody chooses earns no place on the paper."
+    },
+    {
+     "term": "Reliability",
+     "definition": "What a test gains from items that separate its higher scorers from its lower ones. An item that behaves that way is contributing to the reliability of the test; an item that does not is noise."
+    },
+    {
+     "term": "Mastery test",
+     "definition": "A test of a basic skill that every pupil must have. It should contain items that almost everyone gets right, so a difficulty index near 1 is exactly what its teacher wants."
+    },
+    {
+     "term": "Item bank",
+     "definition": "The store of test items a school builds and reviews. After analysing an item the teacher records a note with it, so the next teacher who uses it knows what happened to it."
+    }
+   ],
+   "ur": [
+    {
+     "term": "آئٹم مشکل شاخص",
+     "definition": "طلبہ کا وہ تناسب جو کسی سوال کا درست جواب دیتے ہیں، یعنی درست جواب دینے والوں کی تعداد کو سوال حل کرنے والے کل طلبہ پر تقسیم کرنا۔ یہ 0 سے 1 تک ہوتا ہے، اور مشکل ایک وضاحت ہے، کوئی حتمی فیصلہ نہیں۔"
+    },
+    {
+     "term": "آئٹم امتیاز شاخص",
+     "definition": "یہ ناپتا ہے کہ کوئی سوال پورے ٹیسٹ میں اچھی کارکردگی دکھانے والے طلبہ کو کمزور کارکردگی دکھانے والوں سے کس حد تک الگ کرتا ہے۔ اس کے لیے بالائی گروپ کے درست جوابات میں سے زیریں گروپ کے درست جوابات تفریق کر کے انہیں زیریں گروپ کی کل تعداد پر تقسیم کیا جاتا ہے۔"
+    },
+    {
+     "term": "بالائی گروپ",
+     "definition": "طلبہ کی وہ تقسیم جس میں کل نمبروں کے لحاظ سے سب سے آگے والے شامل ہوتے ہیں۔ گائیڈ کے طریقے میں طلبہ کو بالائی، درمیانی اور زیریں گروپس میں تقسیم کیا جاتا ہے اور باقی بچنے والے طلبہ بالائی اور زیریں گروپس میں برابر بانٹ دیے جاتے ہیں۔"
+    },
+    {
+     "term": "زیریں گروپ",
+     "definition": "طلبہ کی وہ تقسیم جس میں کل نمبروں کے لحاظ سے سب سے کم والے شامل ہوتے ہیں۔ امتیاز شاخص میں بالائی گروپ کے درست جوابات سے اسی گروپ کے درست جوابات تفریق کیے جاتے ہیں۔"
+    },
+    {
+     "term": "منفی امتیاز شاخص",
+     "definition": "امتیاز شاخص کی وہ قدر جس میں زیریں گروپ بالائی گروپ سے بہتر کارکردگی دکھائے۔ یہ ناقص سوال کی نشاندہی کرتی ہے، جیسے غلط کلید یا مبہم عبارت، اور اس کے نمبر طلبہ کے مجموعے میں شامل نہیں ہونے چاہئیں۔"
+    },
+    {
+     "term": "غلط اختیارات",
+     "definition": "سوال کے وہ غلط اختیارات جو طالب علم کے سامنے رکھے جاتے ہیں۔ معقولیت یہی دیکھتی ہے کہ کیا انہوں نے واقعی طلبہ کو متوجہ کیا، اور ایسا غلط متبادل جسے کوئی بھی منتخب نہ کرے، جگہ کا ضیاع ہے۔"
+    },
+    {
+     "term": "معقولیت",
+     "definition": "گائیڈ میں آئٹم تجزیے کا تیسرا عنصر، جو یہ دیکھتا ہے کہ کیا غلط اختیارات نے واقعی طلبہ کو متوجہ کیا؛ ایسا غلط متبادل جسے کوئی بھی منتخب نہ کرے، جگہ کا ضیاع ہے۔"
+    },
+    {
+     "term": "اعتماديت",
+     "definition": "ٹیسٹ کی وہ صلاحیت جس میں اس کے سوالات سے اضافہ ہوتا ہے جب وہ زیادہ نمبر لینے والے طلبہ کو کم نمبر لینے والوں سے الگ کرتے ہیں۔ ایسا سوال اعتماديت میں اضافہ کر رہا ہوتا ہے، اور جو سوال ایسا نہیں کرتا وہ محض بے فائدہ شور ہے۔"
+    },
+    {
+     "term": "ماسٹری ٹیسٹ",
+     "definition": "کسی بنیادی مہارت کا ایسا ٹیسٹ جس کا ہر طالب علم کے پاس ہونا لازمی ہو۔ اس میں ایسے سوالات ہونے چاہئیں جنہیں تقریباً ہر کوئی درست حل کرے، لہٰذا 1 کے قریب p بالکل وہی ہے جو استاد چاہتا ہے۔"
+    },
+    {
+     "term": "آئٹم بینک",
+     "definition": "سوالات کا وہ ذخیرہ جسے اسکول بناتا اور جس کا جائزہ لیتا ہے۔ آئٹم تجزیے کے بعد استاد جس سوال کو بدلنا چاہے اس کے لیے نوٹ آئٹم بینک میں درج کرتا ہے تاکہ اسے استعمال کرنے والے اگلے استاد کو معلوم ہو سکے کہ کیا واقعہ پیش آیا تھا۔"
+    }
+   ]
+  }
+ }
+}

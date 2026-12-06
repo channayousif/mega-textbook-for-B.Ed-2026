@@ -1,0 +1,93 @@
+{
+ "id": "gent-401",
+ "kind": "course",
+ "recipe": {
+  "name": "teaser",
+  "version": 4
+ },
+ "course_code": "GENT-401",
+ "semester": 4,
+ "title": {
+  "en": "Entrepreneurship (GENT-401)",
+  "ur": "کاروباری صلاحیت (GENT-401)"
+ },
+ "sources": [
+  "docs/semester-4/gent-401/course-overview.mdx",
+  "catalog/courses.json",
+  "docs/semester-4/gent-401/unit-02/topic-02.mdx",
+  "docs/semester-4/gent-401/unit-05/topic-01.mdx",
+  "docs/semester-4/gent-401/unit-07/topic-02.mdx",
+  "docs/semester-4/gent-401/unit-05/topic-02.mdx"
+ ],
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government teacher-training college and school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded verandah and a sunlit courtyard, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, cards, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "narrator": {
+  "name": "presenter and voice-over",
+  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "visual": "In a bright teacher-training college classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair holds up a plain unmarked light bulb, smiles and turns to the camera; quick push-in to a close-up as student teachers sit at wooden desks behind her."
+  },
+  {
+   "n": 2,
+   "beat": "value",
+   "visual": "Smooth dolly shot along rows of wooden desks where student teachers in modest shalwar kameez and dupattas discuss ideas excitedly in pairs, gesturing with their hands, while a woman tutor in a modest dupatta listens and nods beside them; every notebook and paper on the desks is plain, blurred and unreadable."
+  },
+  {
+   "n": 3,
+   "beat": "value",
+   "visual": "Tracking shot around a small group of student teachers in modest dress at a table on a shaded college verandah, arranging plain unmarked cards into steps and comparing blurred notebooks as they plan a small venture together; no letters, labels or writing anywhere in the frame."
+  },
+  {
+   "n": 4,
+   "beat": "value",
+   "visual": "Rising crane shot over a sunlit school courtyard where pupils in uniform and a woman teacher in a modest dupatta set up a small stall of plain unmarked handmade craft items for a school community project, smiling and helping each other; a warm, enterprising atmosphere."
+  },
+  {
+   "n": 5,
+   "beat": "value",
+   "visual": "Overhead drone shot rising slowly above a college verandah table where student teachers in modest shalwar kameez and dupattas lay out small piles of coins and blurred ledger sheets, one pointing at a calculator whose screen is blurred while another counts printed notes; every number is blurred and unreadable."
+  },
+  {
+   "n": 6,
+   "beat": "value",
+   "visual": "Whip-pan across a small home workshop where a young woman entrepreneur in a modest dupatta hands a plain paper bag of goods to a customer, then a slow pull-back to shelves of handmade items and a closed cash box on the counter; all labels and notes are blurred and unreadable."
+  },
+  {
+   "n": 7,
+   "beat": "value",
+   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+  }
+ ],
+ "locales": {
+  "ur": {
+   "narration": [
+    "ایک آئیڈیا کیسے کاروبار بنتا ہے؟ آئیے تین قدم میں دیکھتے ہیں۔",
+    "موقع وہاں نہیں جہاں آئیڈیا دلچسپ ہو: مانگ اور اتنی لاگت کہ آپ پہنچا سکیں، دونوں چاہییں۔",
+    "لاگت دو قسم: fixed یعنی کرایہ اور تنخواہ، variable یعنی ہر بچے کا چاپ سامان۔",
+    "بجٹ اگلے مہینے کا plan ہوتا ہے، پھر آخر میں اصل number سے ملاتے ہیں۔",
+    "بیس ہزار مہینہ خرچ، فی بچہ سولہ سو بچت: تیرہ بچے یعنی break-even۔",
+    "قرض میں ملکیت رہتی ہے، مگر ہر مہینے ادائیگی؛ equity میں حصہ جاتا ہے، ادائیگی نہیں۔",
+    "Pitch سات حصوں میں ہوتی ہے، مگر آغاز مسئلے سے: درد نہ لگے تو حل نہیں سنتے۔"
+   ],
+   "end_card": {
+    "headline": "کاروباری صلاحیت (GENT-401)",
+    "cta": "پورا کورس مفت پڑھیں"
+   },
+   "youtube_title": "آئیڈیا کیسے کاروبار بنتا ہے؟ کاروباری صلاحیت | GENT-401",
+   "keywords": [
+    "entrepreneurship",
+    "کاروباری صلاحیت",
+    "business plan",
+    "market research",
+    "entrepreneurial mindset",
+    "B.Ed notes Urdu",
+    "بی ایڈ",
+    "GENT-401"
+   ],
+   "course_summary": "سمسٹر 4 کا یہ کورس بتاتا ہے کہ لوگ اپنے آئیڈیوں کو چلتے ہوئے کاروبار میں کیسے بدلتے ہیں۔ آپ entrepreneurial mindset، کاروباری مواقع پہچاننے اور پرکھنے، market research، اور نئے کاروبار کی planning، funding، marketing اور ترقی پڑھیں گے۔ بطور مستقبل کے استاد آپ دیکھیں گے کہ یہ سوچ اسکولوں اور طلبہ کو اپنے علاقے کے حقیقی مسائل حل کرنے میں کیسے مدد دیتی ہے۔ کورس میں آپ قدم بہ قدم ایک business plan بنائیں گے اور آخر میں اسے پیش کریں گے۔"
+  }
+ }
+}

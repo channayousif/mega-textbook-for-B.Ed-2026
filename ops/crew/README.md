@@ -1,8 +1,9 @@
 # Crew: the multi-agent workforce that replaced the Paperclip CEO
 
-The crew finishes the B.Ed corpus with five separately-billed agent CLI workers working in parallel,
-one unit-stage job each, in their own git worktrees. The existing content gates and CI are the only
-definition of done. Paperclip is paused (its data is kept); nothing here depends on it.
+The crew finishes the B.Ed corpus with eight worker slots over six separately-billed agent CLIs
+working in parallel, one unit-stage job each, in their own git worktrees. The existing content gates
+and CI are the only definition of done. Paperclip is paused (its data is kept); nothing here depends
+on it.
 
 ## Who does what
 
@@ -12,12 +13,70 @@ definition of done. Paperclip is paused (its data is kept); nothing here depends
 | codex | `codex exec` | openai | figures (SVG), translate (G4) |
 | agy | `agy -p` | google | review_en (G3), illustrate (ADR-0029; the image itself comes from `generate-illustration.mjs`, which tries agy, gflow, then Codex and holds the job only when all three are out, D-2026-0085; gflow images share one Flow project, recorded in `~/.cache/mega-book/gflow-project.json` and rotated every 50 images, or pinned with `GFLOW_PROJECT`) |
 | agy_claude | `agy -p --model claude-opus-4-6-thinking` | anthropic | none: next after claude in every chain that has claude (agy's separate Claude/GPT quota) |
-| opencode | `opencode run -m longcat/LongCat-2.0` | longcat | fix (mechanical gate repairs) |
+| claude_crew | `claude-crew -p` (Claude Code with `CLAUDE_CONFIG_DIR=~/.claude-crew`, `ANTHROPIC_BASE_URL=https://api.longcat.chat/anthropic`, model `LongCat-2.5`) | longcat | fix (mechanical gate repairs); two slots |
+| agy2 | `agy2 -p` (agy with `HOME=~/.agy2`, `ops/crew/bin/agy2`) | google | none: right after agy in every chain except illustrate (a second Antigravity account, Feature 034) |
+| agy2_claude | `agy2 -p --model claude-opus-4-6-thinking` | anthropic | none: right after agy_claude in every chain |
+| qwen | `qwen -p --yolo --model <per stage>` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30) |
+
+**Second Antigravity account (Feature 034).** `agy2` runs agy with `HOME=~/.agy2`, a profile with its
+own `.gemini` login that links `.gitconfig`, `.ssh`, `.nvm`, `.local` and `~/.config/{gh,git}` back to the
+real home. Install with `ln -s ~/crew-system/ops/crew/bin/agy2 ~/.local/bin/agy2` and sign in once
+with `HOME=~/.agy2 agy`. Until then the wrapper exits with `UNAUTHENTICATED (code 401)`, so both
+agy2 workers cool down like any refused provider instead of holding a job.
+
+**Qwen Code (the eighth worker, ADR-0030 amendment 2026-11-30).** `qwen` runs Qwen Code headless on the
+owner's Alibaba ModelStudio token plan: `qwen -p "<brief>" --yolo --model <model>`, where the model comes
+from `QWEN_ROUTING` per stage (below). `--yolo` is required, not a shortcut: a headless text run under
+auto or ask-permissions drops the shell, monitor, edit and write_file tools, so the worker could not
+commit. `qwen` is its own family, so ADR-0019 lets it review any other worker's work and any other
+worker review its work. It ranks last in all 27 chains that carry it, taking a job only when every
+worker ahead of it is cooling or down. Six of those are the MCP-bound media stages (`teaser_clips`,
+`media_assemble`, `media_publish`, `studio_media`, `studio_publish`, `audio_overview`): they joined on
+2026-11-30 once `gflow`, `youtube-uploader` and `gemini-notebook-studio` were added to
+`~/.qwen/settings.json` (host-local, never committed) with the same URLs, commands and args the claude
+config carries, and `qwen mcp list` reports all three Connected from a crew worktree. The YouTube
+sign-in is not duplicated: qwen points at the same `-working_dir ~/.config/youtube-uploader` as claude,
+and the youtube lane runs one job at a time, so the two never write it concurrently. `illustrate`
+stays `agy, codex` because ADR-0036 admits an image producer only for a worker that produces images.
+No wrapper is needed: `tick.sh` already exports
+`$HOME/.nvm/versions/node/v22.22.1/bin` on PATH, where the `qwen` launcher lives (the same directory as
+`codex`). Two known gaps: `QUOTA_RE`
+has never seen a qwen limit message, so a first refusal may spend a job attempt before the worker
+cools, and every qwen log opens with the CLI's yolo-without-sandbox warning, which is informational but
+true, the worker runs at this user's privilege level.
+
+**Claude model per stage (Feature 034, quota efficiency).** The `claude` worker passes `--model` and
+`--effort` from `CLAUDE_ROUTING` in `scripts/crew/workers.mjs`: Opus (high) for author, review_en,
+review_ur, maint_survey and maint_review; Opus (medium) for plan_illustrations, teaser_script,
+intel_distill and maint_adr; Sonnet (medium) for every other stage. Override one stage on the host
+with `CREW_CLAUDE_MODEL_<STAGE>` / `CREW_CLAUDE_EFFORT_<STAGE>`. `node scripts/ops/claude-usage.mjs`
+reports the effect by model and by kind (interactive, crew, subagent).
+
+**Qwen model per stage (owner, 2026-11-30, ADR-0039 amendment).** The `qwen` worker passes `--model`
+from `QWEN_ROUTING` in `scripts/crew/workers.mjs`: `qwen4-max` on the 17 stages where judgement
+dominates or a gate is easy to fail (author, salvage, review_en, review_ur, translate, figures,
+refresh_figures, plan_illustrations, teaser_script, teaser_clips, studio_media, audio_overview,
+intel_distill, maint_survey, maint_refactor, maint_adr, maint_review), and `qwen3.8-flash` on the other
+10 (repair_en, fix, flashcards, slides, media_assemble, media_publish, studio_publish, social_roundup,
+maint_docs, maint_skill). The tiers are Claude's Opus set plus the Urdu, SVG, code and media-QA stages,
+so both workers agree on what counts as judgement work; a stage added to a qwen chain later
+must be classified in `tests/crew/qwen-routing.test.mjs`, which pins the partition. This CLI has no
+`--effort` flag, so only the model is routed. Override one stage on the host with
+`CREW_QWEN_MODEL_<STAGE>`; `CREW_QWEN_MODEL` overrides every stage and a per-stage value overrides it.
+Both models read images and video and carry a 1M context, so a flash-tier job can still read the
+rendered-page evidence a review produces.
+
+`teaser_clips` and `studio_media` generate media and then review it visually, including cultural and
+religious accuracy, so they stay on max (owner, 2026-11-30, after the first qwen clips job rejected a
+drawn viewfinder overlay and a bindi-like forehead mark and passed both retakes). `audio_overview` is
+`studio_media`'s legacy alias and follows it, so the same work never routes to two different models.
+Assembly and publish (`media_assemble`, `media_publish`, `studio_publish`) follow a written brief and
+stay on flash.
 
 openclaw is not a worker. It is the owner channel: Discord `#etextbook-platform` for everything,
 WhatsApp as well for urgent items and decisions.
 
-Every stage has a ranked chain over the five workers (`scripts/crew/workers.mjs`; a few stages,
+Every stage has a ranked chain over the eight workers (`scripts/crew/workers.mjs`; a few stages,
 such as `illustrate`, use only some of them). A worker that
 hits a quota, rate or session limit, or is refused by its provider (an unsupported model name or an
 authentication failure, `PROVIDER_RE`), is put on cooldown (30 min, 2 h, 6 h) without spending one of
@@ -39,6 +98,11 @@ is healthy, the review waits while every other kind of job keeps flowing.
    `unit-NN.banner.md` gets `plan_illustrations` (at most two in flight), then `illustrate`; until
    its images are placed it is neither reviewed nor listed as awaiting G3. A `pass` whose own unit
    files changed after the review is reviewed again before it reaches the desk.
+   **Reviews wait for the deploy** (2026-W48 M1): `review_en` and `review_ur` are held while the
+   production deploy (`~/deploy/deployed-sha`) differs from `HEAD` on the unit's English dir, Urdu
+   mirror or figure folder, the same `git diff` `renderStep` gives reviewers. Repair, translate and
+   figure work still run. A missing or unknown SHA fails open, so reviews are never held on an
+   unreadable deploy state.
    **One course at a time** (owner ruling 2026-10-28, `focusCourse` in `scripts/crew/planner.mjs`):
    a course is started once it has an authored unit or crew work in flight on the board. The focus
    is the started course with crew work left and the fewest jobs remaining (ties in catalog order);
@@ -75,9 +139,11 @@ is healthy, the review waits while every other kind of job keeps flowing.
    own run passes, so main moved on before any run finished and production stopped deploying.
    `CREW_BATCH_EVERY_MIN` changes the interval. A batch PR closed by hand holds its jobs
    (`blocked`); a batch still red after two CI fixes stops batching until the lead acts.
-6. **PRs**: green CI leads to auto-merge (main auto-deploys). The merge uses `gh pr merge --admin`
-   because every PR comes from the owner account, which cannot approve its own PR. The owner ruled
-   "auto-merge when CI green" on 2026-10-17, so CI is the review gate. Red CI queues a fix job on the
+6. **PRs**: green CI leads to auto-merge (main auto-deploys). Every PR comes from the owner
+   account, which cannot approve its own PR. With the reviewer account configured (see "Reviewer
+   account" below) the crew approves the green PR as that account and merges it without the admin
+   bypass, pinned to the approved head; without it, the merge still uses `gh pr merge --admin`. The
+   owner ruled "auto-merge when CI green" on 2026-10-17, so CI is the review gate. Red CI queues a fix job on the
    same branch. A PR that touches a protected path (style guide, constitution, ADRs, scripts, catalog,
    `.github/`, an approved content-spec or intake) is never auto-merged: the owner is asked.
 7. **launch**: up to 3 jobs run at once, one per unit (a unit with `ready` or `batched` work waits for it to merge), and none start while the host has under
@@ -112,6 +178,26 @@ the files and prints the commit without pushing or touching the ledger.
 After a salvage PR merges, the tick deletes the Paperclip branches it replaced (its
 `supersedes` PRs' head branches and its `base`), unless an open PR still uses one
 (owner ruling, 2026-10-17). Each job does this once and logs `retired superseded branches`.
+
+## Reviewer account (owner ruling 2026-11-27)
+
+Only the owner's account works on the repo, so the `main` ruleset's "1 approving review" could only
+be met with `gh pr merge --admin`, and that bypass also let PRs with a red `e2e` onto main (#875/#876,
+#894/#900). A second GitHub user, driven by the crew (`scripts/crew/reviewer.mjs`), gives approvals:
+
+- **Crew PRs** (batches, maintenance): approved on the crew's own checks once CI is green, then
+  merged with `--match-head-commit` and no `--admin`. The approval text says no human read the diff.
+- **Other PRs** (owner sessions): each green, non-draft head gets one `pr_review` job on a model
+  family other than Claude (`agy`, `agy2`, `codex`), read-only, ending in `CREW-VERDICT`. A pass is
+  posted as the reviewer account's approval, a revise as its review comment. The owner still merges.
+  A new push gets a new review; three per PR at most.
+- **Setup (owner)**: create the account with 2FA, invite it with Write access, and as that account
+  make a fine-grained token for this repo only (Pull requests read/write, Contents read). Put
+  `REVIEWER_GH_TOKEN=<token>` in `~/.crew/mega-book/reviewer.env` (mode 600). The crew reads that
+  file only for its own `gh` calls; workers never inherit it. No file: everything above is off.
+- **Then**: the `main` ruleset drops its admin bypass and requires the `changes`, `build`,
+  `figure-geometry`, `rls` and `e2e` checks (skipped counts as passing, so content-only PRs still
+  merge).
 
 ## Weekly maintenance (Sunday 02:00 PKT)
 
@@ -157,6 +243,13 @@ one failure recurred 25 times before a person found it.
 
 ## Owner commands (Discord or WhatsApp, only from the owner's own ID)
 
+Every decision below can also be made on the **Decisions page** (`/app/admin/decisions`, Feature 035):
+it lists what waits on the owner with the script lines, review notes and YouTube links, and its
+buttons queue the same command. `scripts/crew/decisions-sync.mjs` (run by `tick.sh` with the
+sign-off key) applies queued decisions through `crew.mjs cmd ... --via web --json`, refuses a
+decision made on an older version of the item, marks it applied or refused with the reply, and
+pushes the fresh list (`owner_queue`). Approvals made there show `via: "web"` in `media.json`.
+
 - `C-007 merge` / `C-007 hold` / `C-007 yes ...`: answer a decision (free text after it is kept).
 - `crew status`, `crew pause`, `crew resume`, `crew prioritise EFMP-305`, `crew stop <job>`,
   `crew retry <job>`, `crew note <directions>`, `crew help`. A leading `/` is accepted.
@@ -181,11 +274,27 @@ Rules, producers and checks: `.claude/skills/media-studio/SKILL.md` (ADR-0037, D
 `crew approve-script` on the current script hash and spends Flow credits through
 `scripts/media/teaser-clips.mjs` (lost-clip recovery, never a second payment); `media_assemble`
 assembles and uploads **private**, then stops at `qa3-pass`; `media_publish` is queued only by
-`crew publish`, and is the one job allowed to set a video public; `audio_overview` makes planned
-NotebookLM audio. One media job is in flight at a time (they all write a shared ledger), at most six
-scripts wait for the owner, and `teaser_clips` is held without spending an attempt while gflow is
-offline or out of quota. Clip, upload and NotebookLM stages run only on the claude worker (it has
-the gflow and youtube-uploader MCP servers). Approvals live in `~/.crew/mega-book/media.json`.
+`crew publish`, and is one of the two jobs allowed to set a video public. Study Studio (`crew studio
+on`): `studio_media` (formerly `audio_overview`) resumes a unit's NotebookLM audio and video from
+any state to `qa3-pass` and plans the next certified unit; `studio_publish` runs only after
+`crew approve-studio <course> <unit>` and is the other job allowed to set a video public. Jobs that
+write one ledger never overlap, at most six scripts wait for the owner, and `teaser_clips` is held
+without spending an attempt while gflow is offline or out of quota. Clip, upload and NotebookLM
+stages run on claude, or claude_crew when claude is cooling, then qwen when both are (all three have
+the gflow, youtube-uploader and gemini-notebook-studio MCP servers). Approvals live in
+`~/.crew/mega-book/media.json`.
+
+**Producer lanes** (`scripts/crew/resources.mjs`; owner, 2026-11-25: "different media producers in
+parallel, each producer max one slot" in media hours). Every outside-service stage runs on a lane
+with at most one running job: `notebook` (NotebookLM: `studio_media`), `flow` (gflow images and Veo:
+`teaser_clips`, or `illustrate` pinned with `--producer gflow`), `agy` and `codex` (`illustrate`
+pinned to that producer), `youtube` (`media_assemble`, `media_publish`, `studio_publish`), `social`
+(`social_roundup`) and `meta` (reserved, specs/033). Lanes run in parallel and outside the text
+slots (`CREW_MAX_PARALLEL`); a lane takes a job only in media hours and while its paced channel has
+room today, the memory and disk floors still apply, and in media hours media jobs pick a worker
+before text jobs (the social roundup first). Jobs that write one ledger never overlap (the teaser
+ledger; each unit's Study Studio ledger). BOARD.md "Today's media plan" shows each lane, its next
+job and why it waits.
 
 Two paths deliver them, and each command is applied once:
 

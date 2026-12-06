@@ -14,7 +14,7 @@ G1 unit-spec drafted (pending G0 intake approval).
 |---|---|---|---|---|
 | Unit 1 | G0 course-intake | ▣ | | content-spec status: draft, pending G0/G1 intake |
 | Unit 1 | G1 unit-spec | ▢ | | pending G0 intake |
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-01/G2/20261118T123217889Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-01/G2/20261128T014424605Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | advisory: revise; figure text overflows and citation mismatches; report specs/content/gsos-301/reviews/unit-01/G3/7725a4f0-f3eb-4a48-aed1-23a2605c30d8.json; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 1 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/gsos-301/reviews/unit-01/G3/7725a4f0-f3eb-4a48-aed1-23a2605c30d8.json; X1 geometry verified across 24 variants; S1 EN/UR citations aligned; A1 G0/G1 closure remains CurriculumOwner action; X2 mobile/print inspection pending permitted browser review; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 1 | G3 en-review | ▢ | agent:agy | Advisory escalate (cycle 2/2, final): report specs/content/gsos-301/reviews/unit-01/G3/18895ffc-9133-4016-98ea-4feb32e69b98.json; prior X1 figure geometry and S1 citation/Further reading verified repaired; A1 G0/G1 intake closure remains CurriculumOwner action; visual 360px/print inspection unperformed under host constraints; G3 remains open, no certification; further cycles require recorded owner authorization |
@@ -28,7 +28,7 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 2 | G1 unit-spec | ▢ | | pending G0 intake |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-02/G2/20261118T134725423Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-02/G2/20261128T021403307Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | | Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 2 | G4 ur-translation | ▣ | auto:gates | full UR mirror (5 files) and 4 figure variants retained; 2026-10-19 semantic and untranslated-prose repairs; 13 draft gates pass; parity probe has only expected G4/G5 status and derived-status failures; render pending; translation_status stays draft; handoff: figures/unit-02.translation-handoff.md |
 | Unit 2 | G5 ur-review | ▢ | | |
@@ -40,7 +40,7 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 3 | G1 unit-spec | ▢ | | approved authority recorded in confirmed D-2026-0066; owner to reconcile gate metadata |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-03/G2/20261118T144711535Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-03/G2/20261128T030040050Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | agent:codex-g3-reviewer | Advisory escalate: specs/content/gsos-301/reviews/unit-03/G3/01a16968-f1c8-7233-add1-497c86787970.json; role conflict/strain, missing figures, assessment and source/mapping repairs; provenance/render evidence incomplete; no certification |
 | Unit 3 | G4 ur-translation | ▢ | agent:claude-translate-unit | Urdu mirror drafted (5 files, .ur.svg wired, key_terms bank-conformant; flip probe clean except G4/G5 rows) against English 27261f59; faithful to unrepaired English incl. G3 role conflict/strain and RRQ 3 defects; handoff reviews/unit-03/G4/translation-handoff.md; translation_status stays draft; awaits English repair and independent G5 |
 | Unit 3 | G5 ur-review | ▢ | | |
@@ -52,11 +52,11 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 4 | G1 unit-spec | ✅ | owner:D-2026-0066 | approved by confirmed intake decision D-2026-0066 (2026-10-10); content-spec status approved; nothing remains blocked at G0/G1 |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-04/G2/20261118T154709641Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-04/G2/20261128T033046340Z-gates.json |
 | Unit 4 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory escalate: specs/content/gsos-301/reviews/unit-04/G3/20261022-codex.json; numeric guidance, ERQ tables, RRQ demand and coverage mappings need author repair; provenance/source/render evidence incomplete; no certification; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 4 | G4 ur-translation | ▢ | | Blocked before translation: confirmed English assessment errors trigger translate-unit stop rule; separate author repair required; handoff reviews/unit-04/G4/translation-handoff.md; translation_status stays draft |
 | Unit 4 | G5 ur-review | ▢ | | |
-| Unit 4 | G6 assets | ▢ | | |
+| Unit 4 | G6 assets | ▣ | | Four schematic SVGs (fig-U4-1 to fig-U4-4) placed with dark variants; banner fig-U4-5 placed; topic scenes fig-U4-6 and fig-U4-7 placed |
 | Unit 4 | G7 publish | ▢ | | |
 
 **Unit 5 - Social Institutions:** English content authored to the Spec 008 per-topic layout: `index.mdx` + `topic-01..02.mdx` (nine-part cycles) + `unit-assessment.mdx` (10/10/5 bank + bounded answers) + `unit-teacher-notes.mdx`. Coverage, sources, figures and concepts committed; four schematic SVG figures (two concept maps, two tables) placed with dark variants. Urdu mirror not started.
@@ -64,19 +64,19 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 5 | G1 unit-spec | ▢ | | pending G0 intake |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-05/G2/20261118T164700080Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-05/G2/20261128T101445681Z-gates.json |
 | Unit 5 | G3 en-review | ▢ | | |
 | Unit 5 | G4 ur-translation | ▢ | | |
 | Unit 5 | G5 ur-review | ▢ | | |
 | Unit 5 | G6 assets | ▢ | | 4 EN SVG figures placed with dark variants; `.ur.svg` labels pending G4 |
 | Unit 5 | G7 publish | ▢ | | |
 
-**Unit 6 - Social Change and Social Problems:** English content authored to the Spec 008 v3.0 per-topic layout: `index.mdx` + `topic-01..02.mdx` (nine-part cycles) + `unit-assessment.mdx` (10/10/5 bank + bounded answers) + `unit-teacher-notes.mdx`. Governance artefacts (coverage, sources, figures, concepts) committed. Figures rendered and placed (4 SVGs + dark variants). G1 unit-spec drafted (pending G0 intake approval).
+**Unit 6 - Social Change and Social Problems:** English content authored to the Spec 008 v3.0 per-topic layout: `index.mdx` + `topic-01..02.mdx` (nine-part cycles) + `unit-assessment.mdx` (10/10/5 bank + bounded answers) + `unit-teacher-notes.mdx`. Governance artefacts (coverage, sources, figures, concepts) committed. Figures rendered and placed (4 SVGs + dark variants, 2 topic illustrations, unit banner). G1 unit-spec drafted (pending G0 intake approval).
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 6 | G1 unit-spec | ▢ | | pending G0 intake |
-| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-06/G2/20261118T180216051Z-gates.json |
+| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-06/G2/20261128T104455062Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | agent:agy | Advisory escalate: specs/content/gsos-301/reviews/unit-06/G3/a90a7de2-a9f8-4abe-9afa-e66589e688ca.json; citation misattribution, coverage/concept mapping repairs; visual render uninspected (brief prohibits build/server/browser); no certification |
 | Unit 6 | G4 ur-translation | ▢ | | Blocked before translation: unresolved English citation and coverage/concept mapping defects trigger translate-unit stop rule; separate author repair required; handoff reviews/unit-06/G4/translation-handoff.md; translation_status stays draft |
 | Unit 6 | G5 ur-review | ▢ | | |
@@ -114,3 +114,8 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit 6 | G3 en-review | ▢ | agent:opencode | advisory: revise; repairs applied; report specs/content/gsos-301/reviews/unit-06/G3/20261108T203238Z-g3-desk-c052da40.json; media claim, Sialkot typo, coverage/concept mappings and source-retrieval governance already repaired on main (commit 8a99e8e4e) and verified against this report; browser/print inspection remains unverified under brief restrictions; fresh independent review required; no certification |
 | Unit 4 | G3 en-review | ▢ | agent:agy | advisory: revise; repairs applied for report specs/content/gsos-301/reviews/unit-04/G3/20261108T203238Z-g3-desk-c9f8007e.json (crew gsos-301-u04-repair_en-r1, 2026-11-10); verified all findings are already resolved in current bytes (A1 MCQ 2 guidance gives 68.00% matching Table 10.2; A2 ERQ rubrics 1-5 have two columns throughout; A3 RRQ 1-2 demand Understand; C1 reinforcement mappings align MCQ 6 with U4-04 and MCQ 5 with U4-03; T1 tracker reflects confirmed D-2026-0066 approval; MCQ keys rebalanced to a1/b3/c3/d3 and RRQ 7/9 mark schemes detail analysis; teacher notes sequence feminist perspectives before activity; S1 declarations carry dates and D-2026-0001 authorisation); P1 provenance and X1 render inspection remain open under brief constraints; no Urdu mirror (G4 blocked pending fresh G3); fresh independent review required; G3 stays open (ADR-0019); no certification |
 | Unit 5 | G3 en-review | ▢ | agent:opencode | advisory: revise; repairs applied; report specs/content/gsos-301/reviews/unit-05/G3/20261108T203238Z-g3-desk-563e3167.json; the 20261108 desk report restates the 20261102 findings verbatim against the post-repair bytes, and every editable finding is already resolved in the current bytes by a72755753: the OpenStax 15.1 excerpt is bound in sources/unit-05.md with the social-cohesion and moral-guidance quotation; the WHO, World Bank and Council of Islamic Ideology sources are bound for the Lady Health Worker 1994 date, low-fee private schooling growth and the Article 230 advisory role; the blocking 360px/table-scroll/A4-print/figure-clipping render inspection remains unperformed because the brief prohibits build/server/Playwright; no new content edits required; permitted render inspection and fresh independent review required; no certification |
+| Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-02/G3/20261202T210304Z-g3-desk-e2102fe9.json |
+| Unit 3 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-03/G3/20261202T210304Z-g3-desk-122d1b3e.json |
+| Unit 4 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-04/G3/20261202T210304Z-g3-desk-b8011392.json |
+| Unit 5 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-05/G3/20261202T210304Z-g3-desk-d00bcf9e.json |
+| Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-06/G3/20261202T210304Z-g3-desk-72f77b88.json |

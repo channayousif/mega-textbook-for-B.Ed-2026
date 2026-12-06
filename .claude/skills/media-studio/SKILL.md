@@ -76,8 +76,14 @@ A used recipe is never edited; a change is a new version. A teaser script names 
   at most 18 Urdu words a line; voice 1.25x; a Short over 30 s fails QG1; `veo_lite` with no
   `duration` argument. The aspect ratio is a generator argument: never write "9:16" into a prompt
   (Veo then draws viewfinder marks).
-- `teaser@3` (current, owner 2026-11-22): teaser@2 with the voice at 1.4x. Veo Lite shots carry speech for
+- `teaser@3` (owner 2026-11-22): teaser@2 with the voice at 1.4x. Veo Lite shots carry speech for
   about 7 of their 8 seconds, so batch 3 ran 30.4-33.1 s at 1.25x; at 1.4x it fits 30 s.
+- `teaser@4` (current, owner 2026-12-01, D-2026-0107): value-first. Its `beats` are hook then four
+  value lines, so about 90% of the Short teaches and about 10% brands, the rule the Feature 038 packs
+  follow (D-2026-0104). `brand_in_narration: false` and `brand_words` keep the site, the price and a
+  subscription out of every spoken line (QG0 fails one); the brand is the 3 s end card plus a small
+  logo shoutout pill (`branding`) in place of the follow ask. Pace, budget and presenter rules carry
+  over from teaser@3 unchanged.
 
 ## Producers
 
@@ -88,9 +94,11 @@ stops and asks the owner, never falling back (the next route could spend credits
 
 | Medium | Fallback order | Notes |
 |---|---|---|
-| image | agy, gflow (Nano Banana), codex | `generate-illustration.mjs`; quota in `~/.cache/mega-book/image-quota.json` |
-| clip | gflow.video, manual.flow | `teaser-clips.mjs`; quota in `~/.cache/mega-book/media-quota.json` |
-| overview | nlm | NotebookLM; expired cookies are `unavailable`; refresh from davinci's workspace Chrome: `nlm login --provider openclaw --cdp-url http://127.0.0.1:18802` |
+| image | gemini, gemini2 (Gemini app on both Pro accounts over CDP 18802/18803, first; `--ref` passes reference images; D-2026-0105), agy, agy2 (second Google account, HOME=~/.agy2), gflow (Nano Banana), gflow2 (Nano Banana, second account), codex, meta (Meta AI over CDP in the davinci workspace Chrome, D-2026-0102) | `generate-illustration.mjs`; quota in `~/.cache/mega-book/image-quota.json` |
+| lesson segment | Gemini Task (Neon) with our skill `specs/studio/gemini/skills/pack-lesson/SKILL.md` and our narration; no TTS in Gemini (D-2026-0105) | `scripts/media/pack/gemini-task.mjs`; paced `gemini.task` / `gemini2.task` |
+| voice line, sound effect | ElevenLabs FREE plan in the davinci workspace Chrome (D-2026-0106); long narration stays with NotebookLM; credit `elevenlabs.io` in descriptions; not for monetised videos | `scripts/media/pack/elevenlabs.mjs tts|sfx`; paced `elevenlabs.credits` (9,000-credit monthly pool) |
+| clip | gflow.video, gflow2.video (second account's Flow credits), manual.flow | `teaser-clips.mjs`; quota in `~/.cache/mega-book/media-quota.json` |
+| overview | nlm | NotebookLM; expired cookies are `unavailable`; refresh from davinci's workspace Chrome: `nlm login --provider openclaw --cdp-url http://127.0.0.1:18802`; logins last about five hours, so `scripts/media/nlm-health.mjs` (tick.sh, every two hours from 14:00 PKT through media hours) checks both profiles, refreshes them from davinci and keeps a failing profile's notebook lane idle |
 | schematic | codex, claude | generate-figures |
 
 - **gflow.video** (`producers/gflow-video.mjs`): one Flow project per teaser
@@ -112,10 +120,12 @@ working day, not a bot (`scripts/media/pacing.mjs`). The producers enforce it th
 gap is slept, anything longer becomes a `quota` hold with `paced: true` and its reset time (the job
 waits; clips never fall back to `manual.flow` for a pacing hold).
 
-- **Media hours: 09:00-15:00 PKT.** Outside them no Flow, Gemini, Codex image, NotebookLM, YouTube or
-  Meta call is made, and the crew does not launch `illustrate`, `teaser_clips`, `audio_overview`,
-  `media_assemble`, `media_publish` or `social_roundup` (text and local stages run as usual). The
-  social roundup is due from 13:00 PKT.
+- **Media hours: 15:00-09:00 PKT, every hour except the owner's 09:00-15:00 office hours** (owner,
+  2026-11-25, correcting the first build, which had it the other way round). In office hours no Flow, Gemini, Codex image, NotebookLM, YouTube or
+  Meta call is made, and the crew does not launch `illustrate`, `teaser_clips`, `studio_media`,
+  `studio_publish`, `media_assemble`, `media_publish` or `social_roundup` (text and local stages run
+  as usual). The social roundup is due from 15:00 PKT (the opening of media hours). Daily caps
+  reset at 00:00 PKT, inside the window.
 - **Limits** (defaults; the owner may override any of them in `~/.config/mega-book/media-limits.json`):
 
 | Channel | Gap (+ random jitter) | Per hour | Per day |
@@ -143,23 +153,55 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
 - **QG0** script: `teaser.mjs check <id>` (schema, sources, beats, the recipe's word budget and
   camera moves, no long dash).
 - **QG1** technical: `scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs <file> --kind clip|short|audio|video [--stage encoded]`.
-- **QG2** meaning: `node scripts/media/qg2.mjs <clip> --line "<approved line>"` runs whisper turbo,
+- **QG2** meaning: `node scripts/media/qg2.mjs <clip> --line "<approved line>"` runs whisper turbo
+  (on Workers AI when `~/.config/mega-book/cloudflare-ai.env` exists, else or on refusal local whisper;
+  `--engine local` forces local; D-2026-0103),
   scores the transcript against the line (English words written in Urdu script still match; a
   spoken site address matches its spelled-out form) and writes a 3-frame strip. The verdict it
   suggests is only a suggestion: look at the strip (drawn camera interface, text, maps, dress) and
   record the verdict yourself. Calibrated on batch 3: the CTA and ordinary lines score 0.93-1.0.
+- **Drafts (Workers AI, D-2026-0103):** `node scripts/media/cfai-text.mjs youtube|caption|alt --context "<facts>"`
+  prints a DRAFT YouTube description, social caption or alt text from the facts given (Gemma, thinking
+  off, about 2-4 neurons each). Always check and edit it; it writes nothing. Workers AI usage is capped
+  at 9,000 of the free 10,000 neurons a day (UTC), ledger `~/.cache/mega-book/cfai-neurons.json`;
+  never images (owner ruling 2026-11-28).
 - **QG3** after upload: `list_videos` shows it private and processed with title and description intact.
 
 ## Crew stages and owner commands
 
-Off until the owner sends `crew media on` (`crew media off|status`). Stages
+Teasers are off until the owner sends `crew media on` (`crew media off|status`). Stages
 (`scripts/crew/media.mjs`): `teaser_script` (draft, QG0, stop at `scripted`), `teaser_clips` (after
 approval; held while gflow is offline or out of quota), `media_assemble` (assemble, upload private,
-QG3, stop at `qa3-pass`), `media_publish` (only after `crew publish`), `audio_overview`. One media
-job runs at a time; at most six scripts wait for the owner. Owner commands:
-`crew approve-script <key>`, `crew reject <key> <note>`, `crew publish <key>`. Approvals live in
-`~/.crew/mega-book/media.json`. Clip, upload and NotebookLM stages run only on the claude worker,
-which has the gflow and youtube-uploader MCP servers.
+QG3, stop at `qa3-pass`), `media_publish` (only after `crew publish`). At most six scripts wait for
+the owner. Owner commands: `crew approve-script <key>`, `crew reject <key> <note>`,
+`crew publish <key>`.
+
+The Study Studio has its own switch, `crew studio on|off|status` (owner, 2026-11-25: the crew plans,
+schedules and manages it). `studio_media` (formerly `audio_overview`, still accepted) resumes every
+item of a unit's ledger from any state up to `qa3-pass`, audio and video, and plans the next
+certified unit (G3 done; focus course, then catalogue order) when no unit is mid-way and fewer
+than two wait for the owner. It stops at `qa3-pass` with the owner sheet. The owner watches the
+private items and replies `crew approve-studio <course> <unit> [except <key>...]`, or
+`crew reject-studio <course> <unit> <key> <note>` to have one remade; only then does
+`studio_publish` set the approved items public and place them (`place-media.mjs`).
+
+The owner may also decide every owner gate on the Decisions page (`/app/admin/decisions`, Feature 035), which queues the same commands (`via: web`).
+
+Approvals live in `~/.crew/mega-book/media.json`. Clip, upload and NotebookLM stages run on the
+claude worker, then claude_crew when claude is cooling, then qwen when both are (all three have the
+gflow, youtube-uploader and gemini-notebook-studio MCP servers; qwen joined 2026-11-30).
+
+**Producer lanes** (`scripts/crew/resources.mjs`; owner, 2026-11-25: "different media producers in
+parallel, each producer max one slot" in media hours). Every outside-service stage runs on a lane
+with at most one running job: `notebook` (NotebookLM: `studio_media`), `flow` (gflow images and Veo:
+`teaser_clips`, or `illustrate` pinned with `--producer gflow`), `agy`, `agy2` and `codex` (`illustrate`
+pinned to that producer), `youtube` (`media_assemble`, `media_publish`, `studio_publish`), `social`
+(`social_roundup`) and `meta` (`illustrate` pinned to Meta AI, D-2026-0102). Lanes run in parallel and outside the text
+slots (`CREW_MAX_PARALLEL`); a lane takes a job only in media hours and while its paced channel has
+room today, the memory and disk floors still apply, and in media hours media jobs pick a worker
+before text jobs (the social roundup first). Jobs that write one ledger never overlap (the teaser
+ledger; each unit's Study Studio ledger). BOARD.md "Today's media plan" shows each lane, its next
+job and why it waits.
 
 ## Social cross-posting (D-2026-0084)
 
@@ -202,6 +244,14 @@ On davinci (user `ubuntu`, linger on; everything binds to localhost only):
 - `gflow-files` (user unit): `python3 -m http.server 18801` on that folder.
 - `workspace-chrome` (user unit): a normal Chrome profile (`~/.local/share/workspace-chrome`) on
   `:1` for NotebookLM, meta.ai and Meta Business Suite, DevTools on `127.0.0.1:9222`.
+- **Second Google account (Feature 036).** One `gflow serve` drives both Flow accounts per call:
+  profile `a2ahs-alpha` (first) and `a2ahs-beta` (second; `gflow auth login --browser chrome
+  --profile a2ahs-beta`). Each keeps its own project cache (`gflow-project2.json`,
+  `gflow-projects2.json`) and clip journal (`gflow-video-journal2.json`; CLI `journal --account 2`).
+  `workspace-chrome-2` (user unit) is the second account's NotebookLM Chrome
+  (`~/.local/share/workspace-chrome-2`, DevTools on `127.0.0.1:9223`, not tunnelled). Refresh its nlm
+  login with a one-off tunnel: `ssh -f -N -L 127.0.0.1:18803:127.0.0.1:9223 davinci`, then
+  `nlm login --profile second --provider openclaw --cdp-url http://127.0.0.1:18803`, then close the tunnel.
 
 The owner reaches the desktop from the laptop with `ssh -N -L 45901:127.0.0.1:15901
 textbook-editor` and a VNC viewer on `localhost:45901` (Windows reserves 5901 and 15901 on the

@@ -78,6 +78,7 @@ export function checkStudio(root = ROOT) {
       if (a.status !== 'placed') return;
       const p = join(root, 'static', a.asset_path);
       if (!existsSync(p)) { findings.push(`${where}: asset missing at static${a.asset_path}`); return; }
+      if (!/\.(json|md)$/.test(p)) return; // pack images and PDFs (Feature 038) have no text checks
       const body = readFileSync(p, 'utf8');
       if (LONG_DASH.test(body)) findings.push(`${where}: asset contains a long dash (use a spaced hyphen)`);
       if (p.endsWith('.json')) { try { JSON.parse(body); } catch { findings.push(`${where}: asset is not valid JSON`); } }
@@ -86,6 +87,7 @@ export function checkStudio(root = ROOT) {
   }
   for (const p of walk(join(root, 'static', 'studio'))) {
     if (MEDIA_EXT.test(p)) { findings.push(`${rel(p)}: media file in the repo; studio audio/video live in ~/studio-media and on YouTube`); continue; }
+    if (/\.(webp|png|jpe?g|pdf)$/i.test(p)) continue;
     if (ANSWER_FIELD.test(readFileSync(p, 'utf8'))) findings.push(`${rel(p)}: carries a quiz answer field; quiz items belong only in quiz_items`);
   }
 
@@ -102,7 +104,12 @@ export function checkStudio(root = ROOT) {
     const unit = Number(file.match(/media-unit-(\d{2})\.json$/)[1]);
     if (l.course !== course || l.unit !== unit) findings.push(`${rel(file)}: course/unit (${l.course}/${l.unit}) do not match the path`);
     const POST_UPLOAD = ['uploaded-private', 'qa3-pass', 'approved', 'public', 'placed'];
-    for (const i of l.items) if (POST_UPLOAD.includes(i.state) && !i.youtube_id) findings.push(`${rel(file)}: ${i.key} is ${i.state} without a youtube_id`);
+    for (const i of l.items) {
+      const doc = ['mindmap', 'studyguide'].includes(i.kind);
+      if (!doc && POST_UPLOAD.includes(i.state) && !i.youtube_id) findings.push(`${rel(file)}: ${i.key} is ${i.state} without a youtube_id`);
+      if (doc && i.youtube_id) findings.push(`${rel(file)}: ${i.key} is a ${i.kind} with a youtube_id`);
+      if (doc && i.state === 'placed' && !(i.asset_path && existsSync(join(root, 'static', i.asset_path)))) findings.push(`${rel(file)}: ${i.key} is placed but ${i.asset_path ?? 'its asset_path'} is not in static/`);
+    }
   }
   // studio-teaser (D-2026-0082): every teaser script passes QG0; the ledger has a known state and a
   // YouTube id once uploaded.

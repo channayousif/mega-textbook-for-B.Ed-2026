@@ -10,7 +10,7 @@ import {
   isMediaStage, MAX_AWAITING_SCRIPTS, MEDIA_STAGES, ownerLine,
 } from '../../scripts/crew/media.mjs';
 import { isCorpusStage } from '../../scripts/crew/planner.mjs';
-import { STAGES } from '../../scripts/crew/workers.mjs';
+import { STAGES, pickWorker } from '../../scripts/crew/workers.mjs';
 import { recordClip, advanceTeaser } from '../../scripts/notebook-studio/teaser.mjs';
 import { makeClips } from '../../scripts/media/teaser-clips.mjs';
 
@@ -26,7 +26,12 @@ test('media stages exist for the claude worker and never start or focus a course
     assert.ok(STAGES[s], s);
     assert.equal(isCorpusStage(s), false, s);
   }
-  for (const s of ['teaser_clips', 'media_assemble', 'media_publish']) assert.deepEqual(STAGES[s].chain, ['claude']);
+  // MCP-bound steps: claude, then claude_crew (same MCP servers) when claude is cooling (2026-11-25),
+  // then qwen, whose ~/.qwen/settings.json carries the same three servers (2026-11-30).
+  for (const s of ['teaser_clips', 'media_assemble', 'media_publish', 'studio_media', 'studio_publish']) assert.deepEqual(STAGES[s].chain, ['claude', 'claude_crew', 'qwen']);
+  const until = new Date(Date.now() + 36e5).toISOString();
+  const bothCooling = { claude: { state: 'cooling', until }, claude_crew: { state: 'cooling', until } };
+  assert.equal(pickWorker('media_publish', { health: bothCooling, running: [] }), 'qwen');
 });
 
 test('a dry run queues teaser_script for a course with no teaser and waits for the owner at scripted', () => {
@@ -113,12 +118,13 @@ test('a producer hold stops the run with a MEDIA-HOLD line the crew can read', a
 });
 
 test('the crew never publishes: only an owner-approved media_publish may, and no code sets public', () => {
-  for (const stage of MEDIA_STAGES.filter((s) => s !== 'media_publish')) {
+  for (const stage of MEDIA_STAGES.filter((s) => !['media_publish', 'studio_publish'].includes(s))) {
     const t = mediaTask({ stage, course: 'GQUR-300', unit: 1 });
     assert.match(t, /Never make a video public/, stage);
     assert.doesNotMatch(t, /privacy_status public/, stage);
   }
   assert.throws(() => mediaTask({ id: 'x', stage: 'media_publish', course: 'GQUR-300' }), /owner's crew publish/);
+  assert.throws(() => mediaTask({ id: 'x', stage: 'studio_publish', course: 'EFMP-301', unit: 4 }), /owner's crew approve-studio/);
   assert.match(mediaTask({ stage: 'media_publish', course: 'GQUR-300', publish: { at: '2026-11-21T10:00:00Z', via: 'discord', youtube_id: 'abc' } }), /abc\) public/);
   assert.equal(mediaLaunchProblem({ stage: 'media_publish' }, { item: item('qa3-pass'), approval: {} }), 'no owner publish approval');
   const approvals = {};
@@ -146,4 +152,33 @@ test('an approved Short scheduled in YouTube gets no publish job and shows as sc
   assert.match(ownerLine(r.owner), /scheduled to go public: gqur-300-ur/);
   const unscheduled = teaserNeeds({ courses: [{ code: 'GQUR-300' }], items: { 'gqur-300-ur': item('approved') }, shaOf: () => 'a'.repeat(64) });
   assert.deepEqual(unscheduled.jobs.map((j) => j.stage), ['media_publish']);
+});
+
+test('content packs: one job per pack phase up to the owner gate, scoped to the pack (Feature 038)', async () => {
+  const { packNeeds, PACK_STAGES, mediaTask, mediaScope } = await import('../../scripts/crew/media.mjs');
+  const st = (open, status = 'todo') => ['intake', 'angle', 'script', 'notebooklm', 'flow', 'longform', 'shorts', 'static', 'metadata', 'qa', 'publish', 'learn']
+    .map((s, i, all) => ({ stage: s, status: i < all.indexOf(open) ? 'done' : s === open ? status : 'todo' }));
+  const r = packNeeds([
+    { course: 'efmp-301', unit: 4, topic: 1, stages: st('angle') },
+    { course: 'efmp-301', unit: 4, topic: 2, stages: st('script', 'waiting-owner') },
+    { course: 'gqur-300', unit: 1, topic: 1, stages: st('longform', 'in-progress') },
+    { course: 'gqur-300', unit: 2, topic: 1, stages: st('qa') },
+    { course: 'gqur-300', unit: 3, topic: 1, stages: st('publish'), hasLinks: true },
+  ]);
+  assert.deepEqual(r.jobs.map((j) => `${j.course} ${j.unit}.${j.topic} ${j.stage} ${j.step}`), ['EFMP-301 4.1 pack_prep angle', 'GQUR-300 1.1 pack_make longform', 'GQUR-300 3.1 pack_finish publish']);
+  assert.equal(r.owner.length, 2);
+  assert.match(r.owner[0], /efmp-301 4\.2: script/);
+  for (const s of PACK_STAGES) assert.equal(isCorpusStage(s), false);
+  const t = mediaTask({ course: 'EFMP-301', unit: 4, topic: 1, stage: 'pack_make' });
+  assert.match(t, /pack\.mjs status efmp-301 4 1/);
+  assert.match(t, /Never approve the script/);
+  assert.match(t, /PRIVATE/);
+  assert.match(mediaScope({ course: 'EFMP-301', unit: 4, topic: 1, stage: 'pack_make' }), /specs\/studio\/packs\/efmp-301\/unit-04\/topic-01\//);
+});
+
+test('pack_prep writes text in the text slots; pack_make and pack_finish hold a notebook lane', async () => {
+  const { stageLanes } = await import('../../scripts/crew/resources.mjs');
+  assert.equal(stageLanes('pack_prep'), null);
+  assert.deepEqual(stageLanes('pack_make'), ['notebook', 'notebook2']);
+  assert.deepEqual(stageLanes('pack_finish'), ['notebook', 'notebook2']);
 });

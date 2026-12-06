@@ -5,7 +5,7 @@ import {
   highlight, contentHighlights, courseName, animationEvents, isFeature, buildDrafts, checkDraft, captionFor, altText, approve, reject, emptyLedger, postedIds, setCopy, pending,
 } from '../../scripts/social/updates.mjs';
 import { facebookPhotoForm, instagramImageQuery, linkedinImageInit, linkedinImagePost } from '../../scripts/notebook-studio/social-post.mjs';
-import { cardSvg } from '../../scripts/social/card.mjs';
+import { cardSvg, layout, CARD } from '../../scripts/social/card.mjs';
 import { publicUrl } from '../../scripts/social/publish.mjs';
 
 const ev = (over) => ({ id: 'unit:GCCE-400:1', type: 'unit', date: '2026-11-22T05:00:00Z', course_code: 'GCCE-400', unit_no: 1,
@@ -53,6 +53,22 @@ describe('copy', () => {
     const t = highlight('teaser', many, titles);
     expect(t.en.length).toBeLessThanOrEqual(320);
     expect(t.card_en.length).toBeLessThanOrEqual(68);
+  });
+
+  it('links a teaser highlight to the site, not its YouTube permalink, so check passes', () => {
+    const yt = 'https://youtube.com/shorts/moAasL2nNZs';
+    const one = highlight('teaser', [{ id: 'teaser:gicp-400-ur', course_code: 'GICP-400', permalink: yt }], titles);
+    expect(one.link).toBe('/');
+    const group = highlight('teaser', [
+      { id: 'teaser:gicp-400-ur', course_code: 'GICP-400', permalink: yt },
+      { id: 'teaser:efpg-401-ur', course_code: 'EFPG-401', permalink: 'https://youtube.com/shorts/BBBBBBBBBBB' },
+    ], titles);
+    expect(group.link).toBe('/');
+    const [d] = buildDrafts({ date: 'd', events: [
+      { id: 'teaser:gicp-400-ur', type: 'teaser', date: '2026-11-28T11:00:00Z', course_code: 'GICP-400', permalink: yt },
+      { id: 'teaser:efpg-401-ur', type: 'teaser', date: '2026-11-28T11:00:00Z', course_code: 'EFPG-401', permalink: 'https://youtube.com/shorts/BBBBBBBBBBB' },
+    ] });
+    expect(checkDraft(d)).toEqual([]);
   });
 });
 
@@ -161,6 +177,18 @@ describe('image posts and the card', () => {
     expect(svg).toContain('GCCE-400 Unit 1: Citizenship');
     expect(svg).toContain('Read free: textbook.com.pk');
     expect(svg).toContain('#e5a333');
+  });
+
+  // 2026-11-25: a five-highlight card with its "and N more" line drew the last lines under the
+  // address pill. The column must fit above the pill for any draft the builder can produce.
+  it('keeps every card line above the address pill', () => {
+    const many = Array.from({ length: 7 }, (_, i) => ev({ id: `unit:C${i}:1`, course_code: `C${i}` }));
+    const drafts = buildDrafts({ date: '2026-11-25', events: many });
+    for (const d of [...drafts, { ...drafts[0], headline: { en: 'A longer English headline here', ur: 'اردو' } }]) {
+      const { rows } = layout(d);
+      expect(rows.length).toBeGreaterThan(0);
+      for (const r of rows) expect(r.y).toBeLessThan(CARD.h - 168);
+    }
   });
 });
 

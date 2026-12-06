@@ -1,7 +1,34 @@
+import { readFileSync } from 'node:fs';
+
 /**
  * Pure helpers for judging a worker's result and a PR's CI (`gh pr view --json statusCheckRollup`),
  * kept apart from crew.mjs (which runs on import) so tests/crew/ can exercise them.
  */
+
+/**
+ * Did this attempt merge origin/main in, changing no work file of its own? A merge fix
+ * (`stage === 'fix'`) on a branch that already carries main's values commits a merge whose diff
+ * against its start is empty, so finishSuccess would read a correct fix as "only a PHR" and burn
+ * an attempt. Accept it only when origin/main is now an ancestor of HEAD and was not one of
+ * startHead, that is the merge itself brought main in. 2026-W48 M3; digests 2026-11-25 C5,
+ * 2026-11-26 C4, 2026-11-27 C5 and 2026-11-23 C1.
+ */
+export function mergedMainWithoutWork({ stage, mainInHead, mainInStart }) {
+  return stage === 'fix' && mainInHead && !mainInStart;
+}
+
+/**
+ * The job's brief, or a one-line placeholder naming the job when the worktree lost `.crew/brief.md`.
+ * A worker that deleted `.crew/` used to make writePhr throw ENOENT every tick, pinning a finished
+ * job in reap (gcce-400-u07-author, 2026-11-23 C1). 2026-W48 M3.
+ */
+export function readBrief(path, j) {
+  try {
+    return readFileSync(path, 'utf8');
+  } catch {
+    return `(brief not available: .crew/brief.md was missing from the worktree of crew job ${j.id})`;
+  }
+}
 
 /**
  * Did the job's branch gain work? `ahead` counts commits on HEAD that origin/main lacks, `made`

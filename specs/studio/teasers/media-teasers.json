@@ -2689,7 +2689,7 @@
    "id": "efmp-406",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -2700,6 +2700,29 @@
      "by": "owner",
      "date": "2026-11-22",
      "note": "crew approve-script via openclaw"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-11-25",
+     "notes": "Passing takes: shot 1 t1, 2 t1, 3 t1, 4 t1, 5 t2 (5 t1 failed on drawn viewfinder marks)."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "at": "2026-11-25T13:54:30Z",
+     "notes": "29.37 s, 1080x1920, -16.3 LUFS, -3.1 dBTP, no silence or black runs; nine-frame grid checked: captions fully visible, Urdu RTL correct, end card shows the exact address; thumbnail hook reads at phone size"
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Claude QG3",
+     "date": "2026-11-25",
+     "notes": "list_videos: DQxspPM4QmE private on the channel, processed, title and description intact; teaser playlist PLCJn7gAoYIJs and custom thumbnail set (update_video success)"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -2759,6 +2782,120 @@
       "by": "claude",
       "notes": "Computer-lab scene, students in blue uniforms and head scarves, teacher in modest dress; no readable text, map or flag. QG2 0.714 only because whisper wrote online/social in Urdu script and joined zimmedar; every word of the line is spoken. One background student face is soft."
      }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-25T04:49:49.251Z",
+     "artifact_id": "32f1033d-c21b-4dd7-9cee-9e08e99d3ac0",
+     "media_id": "32f1033d-c21b-4dd7-9cee-9e08e99d3ac0",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-406/ur/shot-2-t1.mp4",
+     "sha256": "6065973425b2c2d8e03b74bd9d0529a41e4840fedae8c69d3d11cc3c55b3ec31",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.857,
+      "qg2_suggested": "pass",
+      "heard": "اس کورس میں آپ کرٹیکل, ڈیجیکل, میڈیا, ویجول اور انفرمیشن لٹریسی کو سمجھیں گے",
+      "missing": [
+       "digital",
+       "visual"
+      ],
+      "strip": "~/studio-media/teasers/efmp-406/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Dolly along desks, pupils in uniform (girl in white dupatta) with a newspaper, picture card and tablet; newspaper print and screen are blurred and unreadable, no camera UI, map or flag. QG2 0.857: whisper spelled digital and visual in Urdu script; the whole line is spoken."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-25T04:56:07.120Z",
+     "artifact_id": "fa59eb1f-81f5-44bd-bb3c-91c9ac1e78f4",
+     "media_id": "fa59eb1f-81f5-44bd-bb3c-91c9ac1e78f4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-406/ur/shot-4-t1.mp4",
+     "sha256": "790eb90e3aee52b980eeff6e3c1f7bd18fd30fc3f90dd4fb0b937daf940696a0",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "heard": "چھ یونٹس تاکہ آپ لرنر سینٹریڈ اور پروجیکٹ بیس طریقوں سے\nہاج کی لٹریسی پڑھا سکیں",
+      "missing": [
+       "based",
+       "آج"
+      ],
+      "strip": "~/studio-media/teasers/efmp-406/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Rising view over a school courtyard with pupil groups on mats arranging photo and drawing cards on chart paper; girls in uniform with dupattas, teacher in modest shalwar kameez moving between groups. No readable text, camera UI, map or flag. QG2 0.875: whisper heard project-based as بیس and آج as ہاج; the line is spoken in full."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-25T05:00:41.238Z",
+     "artifact_id": "5e03eb2b-1a5f-4324-bfce-bf5370b94be0",
+     "media_id": "5e03eb2b-1a5f-4324-bfce-bf5370b94be0",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-406/ur/shot-5-t1.mp4",
+     "sha256": "816ee196f548bb97d54f816e04f61a79367eefe247774048e8288718b691e1b4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "heard": "پورا کورس مفت پڑھیں\ntextbook.com.p کے پر\nلنک نیچے ہے",
+      "missing": [
+       "ڈاٹ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-406/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Presenter, dress, corridor and phone with blank screen are right and the line is spoken (QG2 0.929, only ڈاٹ dropped by whisper), but the closing close-up shows drawn viewfinder corner marks (camera interface)."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 2,
+     "at": "2026-11-25T08:49:24.501Z",
+     "artifact_id": "c833692b-1ccd-45af-9025-06c698ceddcb",
+     "media_id": "c833692b-1ccd-45af-9025-06c698ceddcb",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-406/ur/shot-5-t2.mp4",
+     "sha256": "962e5c9e1363fca93a267f09b840595c1d5e23fcdc7aa7d8606af45a71f4226c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "heard": "پورا کورس مفت پڑھیں\ntextbook.com.p کے پر\nلنک نیچے ہے",
+      "missing": [
+       "ڈاٹ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-406/ur/qg2/shot-5-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Presenter in grey shalwar kameez and navy waistcoat walks the school corridor, holds up a phone with a blank screen, push-in to a smiling close-up; pupils in uniform soft behind. No viewfinder marks, readable text, map or flag. QG2 0.929: whisper dropped ڈاٹ inside the address; the line is spoken in full."
+     }
     }
    ],
    "history": [
@@ -2773,13 +2910,1734 @@
     {
      "state": "script-approved",
      "at": "2026-11-23T02:46:49.495Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-25T08:52:29.083Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-25T08:52:29.199Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-25T13:53:57.023Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-25T13:54:05.643Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-25T13:55:35.073Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-25T13:57:26.255Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-11-27T22:56:33.179Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-11-27T22:56:33.491Z"
     }
    ],
-   "script_sha256": "b209bab9a2d8420920e188d9c35cb6eb5f5ff90e8e36d15a94494aafaf63dc5b"
+   "script_sha256": "b209bab9a2d8420920e188d9c35cb6eb5f5ff90e8e36d15a94494aafaf63dc5b",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/efmp-406/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/efmp-406/ur/teaser.thumb.jpg",
+   "youtube_id": "DQxspPM4QmE",
+   "uploaded_at": "2026-11-25T13:56:00Z",
+   "published_at": "2026-11-27T22:56:33Z"
   },
   {
    "key": "efmp-407-ur",
    "id": "efmp-407",
+   "locale": "ur",
+   "kind": "short",
+   "state": "public",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-26",
+     "note": "crew approve-script via openclaw"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-11-26",
+     "notes": "5/5 shots pass; shot 3 take 1 failed on a drawn REC viewfinder overlay, take 2 passes; QG1 all pass, QG2 0.941-1.0"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "at": "2026-11-26T19:55:12Z",
+     "notes": "28.9 s, 1080x1920, -14.8 LUFS, -3.0 dBTP, no silence or black runs; frames checked: captions fully visible, Urdu RTL correct, end card shows the exact address /ur/semester-3/efmp-407/course-overview/; thumbnail hook reads at phone size"
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Claude QG3",
+     "date": "2026-11-27",
+     "notes": "list_videos: Xgx6-JJ5ReY private on the channel, processed, title and description intact; teaser playlist PLCJn7gAoYIJs and custom thumbnail set (update_video success)"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew publish via web"
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-26T18:04:50.119Z",
+     "artifact_id": "00f66900-6c68-440b-aeb5-18cd9c219f89",
+     "media_id": "00f66900-6c68-440b-aeb5-18cd9c219f89",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-1-t1.mp4",
+     "sha256": "a3e5018669c1d90d77e1690fecc349c0785c4ba4ffa6995d652f5b1c6ed80418",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "ماحول، معاشرہ اور معیشت کیا یہ سب ہماری کلاس روم سے جڑے ہیں؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-407/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; male presenter olive shalwar kameez and brown waistcoat holding a clay-potted sapling in a sunlit school garden, pupils in blue uniform behind; no text, map, flag or viewfinder marks"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-26T18:10:40.544Z",
+     "artifact_id": "b8a9ca2e-fbc3-4dbe-bce3-898636589f0d",
+     "media_id": "b8a9ca2e-fbc3-4dbe-bce3-898636589f0d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-2-t1.mp4",
+     "sha256": "260050164b1aa16a8a3f6bf7971e73d8cf06d9b69c7cc3bf29a0c546f72f9fa3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; pupils in uniform and girls in dupattas at wooden desks with leaves, a water jar and potted plants, notebooks blurred; no readable text, map, flag or viewfinder marks"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-26T18:17:12.010Z",
+     "artifact_id": "705bb9f0-c42c-4241-97cf-5fbfbfbad4bd",
+     "media_id": "705bb9f0-c42c-4241-97cf-5fbfbfbad4bd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-3-t1.mp4",
+     "sha256": "3d5c3436284aa139b488da53e4eaad7a859c88454cf2d3babe159b8c2d5d880c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "project-based or inquiry-based learning, systems thinking\nاور امن, gender equality اور green economy جیسے موضوعات بھی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-407/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "QG1 pass but QG2 1.0; drawn camera overlay: REC indicator top-left, battery icon top-right and viewfinder corner brackets in every frame; not usable without a heavy crop"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-26T18:25:49.056Z",
+     "artifact_id": "edf45ff0-9b5d-41bf-851c-ee7b0aa7025e",
+     "media_id": "edf45ff0-9b5d-41bf-851c-ee7b0aa7025e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-4-t1.mp4",
+     "sha256": "2dad90697544483b02028c65810019e0b5978764418810498db7c4c57e1aafbc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "heard": "آٹھ یونٹس پاکستان میں ای ایس ڈی کی پولیسی اور اسکول اور کمیونٹی کے ساتھ سسٹینیبیلٹی پروجیکٹس بنانا سیکھیں",
+      "missing": [
+       "esd"
+      ],
+      "strip": "~/studio-media/teasers/efmp-407/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.941 (whisper wrote units/ESD/community/sustainability projects in Urdu script; every word of the line is spoken); crane shot over a whitewashed courtyard, pupils teachers and parents planting saplings and passing watering cans; modest dress, no readable text, map, flag or viewfinder marks"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-26T18:30:35.824Z",
+     "artifact_id": "b57d7ae0-2fa2-45a5-89bc-e215c7a03b68",
+     "media_id": "b57d7ae0-2fa2-45a5-89bc-e215c7a03b68",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-5-t1.mp4",
+     "sha256": "33e942a0dbf668d42c755e5b63c7097aa24df821efdfb492840709630bd5a119",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "پورا کورس مفت پڑھیں\ntextbook.com.pk پر\nلنک نیچے ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-407/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 (heard the site address spelled out); presenter walks toward camera in a plant-lined corridor holding a phone with a blurred screen; no readable text, map, flag or viewfinder marks"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2026-11-26T18:37:29.670Z",
+     "artifact_id": "3bfbae03-84aa-48e7-a2d0-cb3fc330ff51",
+     "media_id": "3bfbae03-84aa-48e7-a2d0-cb3fc330ff51",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-407/ur/shot-3-t2.mp4",
+     "sha256": "772b4a39c41fcad20bdab601ebe81483fe554e681e4d25427f493a37e81e1144",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "heard": "project-based or inquiry-based learning, systems thinking or aman, gender equality or green economy\nجیسے موزواد بھی",
+      "missing": [
+       "موضوعات"
+      ],
+      "strip": "~/studio-media/teasers/efmp-407/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.944 (whisper wrote the Urdu اور as or and موضوعات as موزواد; every word of the line is spoken); retake without the REC overlay: pupils sort plain bottles, paper and cloth into baskets while a woman teacher in a modest dupatta leans in; no readable text, map, flag or viewfinder marks"
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-22T21:03:29.393Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-22T21:03:29.516Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-26T18:02:32.770Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-26T18:40:32.237Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-26T18:41:03.369Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-26T19:55:05.557Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-26T19:55:12.993Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-26T20:50:46.827Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-26T20:52:19.692Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-11-28T01:48:41.813Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-11-28T01:49:15.458Z"
+    }
+   ],
+   "script_sha256": "c4590a70ac6e9608e03150952efaeba6550f88f5ad53b2f9cfb6c9241acad874",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/efmp-407/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/efmp-407/ur/teaser.thumb.jpg",
+   "youtube_id": "Xgx6-JJ5ReY",
+   "uploaded_at": "2026-11-26T20:50:46Z",
+   "published_at": "2026-11-28T01:49:15Z"
+  },
+  {
+   "key": "efpg-401-ur",
+   "id": "efpg-401",
+   "locale": "ur",
+   "kind": "short",
+   "state": "public",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-26",
+     "note": "crew approve-script via openclaw"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-11-27",
+     "notes": "5/5 shots have a passing take; shot 1 take 2 (take 1 failed for a drawn REC overlay); shot 4 QG2 0.882 from whisper Urdu-script transcription, full line spoken"
+    },
+    "qa1": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG1",
+     "date": "2026-11-27",
+     "notes": "29.6 s, 1080x1920, -16.1 LUFS, peak -3.1 dBTP, no black or silent runs; nine frames, end card and thumbnail viewed: captions visible and RTL, end card shows the exact UR address. Notes for the owner: shot 1 book cover carries pseudo-Urdu lettering (no meaningful words); wall posters in shots 2-3 carry blurred pseudo-text; thumbnail badge text touches the box edge."
+    },
+    "qa3": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG3",
+     "date": "2026-11-27",
+     "notes": "list_videos: private on the channel, title and description intact, thumbnail served; playlist and thumbnail set. list_videos reports no processing status and a private Short cannot be opened without the owner sign-in, so playback is left to the owner spot-check."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew publish via web"
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-26T22:50:43.357Z",
+     "artifact_id": "d017aa0f-38c1-4711-896a-3c14b7e08a2b",
+     "media_id": "d017aa0f-38c1-4711-896a-3c14b7e08a2b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-1-t1.mp4",
+     "sha256": "ee87c3cd60265b9d58d762ffed5e88316758512b814a70ec7db21db57746a3e1",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "انگریزی پڑھانا مشکل لگتا ہے؟\nسننا، بولنا، پڑھنا اور لکھنا\nیہ چاروں مہارتیں کیسے سکھائیں؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 1.0, but drawn camera interface throughout: REC indicator top-left, battery icon top-right and viewfinder corner brackets; not usable without a heavy crop. The book cover is blurred pseudo-script, not the reason."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-26T23:02:32.762Z",
+     "artifact_id": "9291c266-6857-4f8d-ba5f-406dc96016ad",
+     "media_id": "9291c266-6857-4f8d-ba5f-406dc96016ad",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-2-t1.mp4",
+     "sha256": "47f46ca7450b9f9561c88120cd4e42d44905bc8635ed3844ab68827af7b2641d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "اس کورس میں آپ لسننگ، سپیکنگ، ریڈنگ اور رائٹنگ کی سرگرمیاں تیار کرنا سیکھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; dolly along desks, pupils in blue uniform and girls in white dupattas, teacher in modest dress; wall poster and notebooks carry only blurred unreadable pseudo-text, no camera UI, map or flag"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-26T23:06:56.821Z",
+     "artifact_id": "016b7cb1-44f4-42c5-b5d3-96cb35a3759d",
+     "media_id": "016b7cb1-44f4-42c5-b5d3-96cb35a3759d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-3-t1.mp4",
+     "sha256": "b6ccdc0a0b5389907a6ce1497b05238833f04b32046bd17de81930420c3c798a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "جدید methods اور approaches اور prose, poetry, composition اور grammar کے lesson plans بنانا بھی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; tracking shot of a woman teacher in a modest blue dupatta acting out a poem while pupils in green-uniform middle-school uniform hold plain picture cards; wall chart and clock blurred, no readable text, camera UI, map or flag"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-26T23:11:14.701Z",
+     "artifact_id": "e55dac0a-9c7a-43de-a422-fd33903cf10c",
+     "media_id": "e55dac0a-9c7a-43de-a422-fd33903cf10c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-4-t1.mp4",
+     "sha256": "0c15605c8e77108ce0847907bbdacc986a67d1d562b205c9f4627c192294185f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "heard": "آڈیو ویجول ایڈز کا مؤثر استعمال\nاور پہلی سے آٹھویں جماعت تک انگریزی میں ترقی کی جانچ",
+      "missing": [
+       "visual",
+       "aids"
+      ],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.882 (whisper wrote audio-visual aids in Urdu script; the whole line is spoken); crane-style view over a shaded verandah, teacher in modest cream dress holding a plain picture chart and a portable speaker, pupils in uniform raising hands; chart text is blurred pseudo-script, notebooks plain, no camera UI, map or flag"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-26T23:15:27.457Z",
+     "artifact_id": "ef69cf5b-7594-4aba-8010-80078e2c9463",
+     "media_id": "ef69cf5b-7594-4aba-8010-80078e2c9463",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-5-t1.mp4",
+     "sha256": "7cb2dca01bb080557b6c8254942eb12ef6233107de2da8cf0f93bd54676f52b6",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "پورا کورس مفت پڑیں\ntextbook.com.pk\nپر\nلنک نیچے ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 (heard the site address spelled out); presenter in maroon shalwar kameez and cream dupatta walks toward camera in a sunlit whitewashed corridor holding a phone with a dark blank screen, pupils in uniform soft behind; wall board blurred, no readable text, camera UI, map or flag"
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-11-26T23:24:31.859Z",
+     "artifact_id": "0d83994d-384f-432d-bc16-c74e0e88aa6c",
+     "media_id": "0d83994d-384f-432d-bc16-c74e0e88aa6c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-401/ur/shot-1-t2.mp4",
+     "sha256": "b865a23e0f95aa285bcac90582b0a48f008774f8e84cb0e25acc28c3fa6d7e3c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "انگریزی پڑھانا مشکل لگتا ہے سننا بولنا پڑھنا اور لکھنا یہ چاروں مہارتیں کیسے سکھائیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-401/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; presenter in maroon shalwar kameez and cream dupatta holds a red book and turns to camera in a bright classroom, pupils behind; no camera UI, map or flag. The book cover carries sharp Urdu-like pseudo-script (not meaningful words), the only blemish."
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-25T16:48:57.739Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-25T16:48:57.846Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-26T22:48:02.936Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-26T23:30:59.335Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-26T23:30:59.441Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-27T00:21:44.525Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-27T00:21:44.657Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-27T00:22:17.897Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-27T00:22:18.040Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-11-28T10:03:32.246Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-11-28T10:03:49.196Z"
+    }
+   ],
+   "script_sha256": "174b861e2957d023e1851daaef9034db85d4b8f75f3f4592a5adcd3b92017931",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/efpg-401/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/efpg-401/ur/teaser.thumb.jpg",
+   "youtube_id": "-mJSyWxcAyA",
+   "uploaded_at": "2026-11-27T00:22:17Z",
+   "published_at": "2026-11-28T10:03:49Z"
+  },
+  {
+   "key": "gicp-400-ur",
+   "id": "gicp-400",
+   "locale": "ur",
+   "kind": "short",
+   "state": "public",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-26",
+     "note": "crew approve-script via openclaw"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-11-27",
+     "notes": "Shots 1, 4, 5 take 1; shots 2, 3 take 3 (82% crops). 70 credits."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "at": "2026-11-27T10:14:00Z",
+     "notes": "encoded: 29.57 s, 1080x1920, -15.5 LUFS, -3.1 dBTP, no silence or black runs; frames checked (captions fully visible, Urdu RTL, follow reminder, end card address textbook.com.pk/ur/semester-3/gicp-400/course-overview/); thumbnail hook reads at feed size"
+    },
+    "qa3": {
+     "verdict": "pass",
+     "at": "2026-11-27T10:16:00Z",
+     "notes": "list_videos: private on the channel, custom thumbnail and teaser playlist PLCJn7gAoYIJs set; title and description intact"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew publish via web"
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-27T01:18:41.826Z",
+     "artifact_id": "2f248d61-4491-4fb2-8126-9f400f86b2ca",
+     "media_id": "2f248d61-4491-4fb2-8126-9f400f86b2ca",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-1-t1.mp4",
+     "sha256": "ab78554a92d7e208598f9c1ef30a6de289a478e82ea0a79a2063e1440962eb64",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "پاکستان کن نظریات پر بنا اور اس کا آئین ہمیں کیا حقوق دیتا ہے؟ آئیے جانے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Line matches (QG2 1.0). Presenter in navy shalwar kameez and white dupatta, plain blackboard, closed unmarked book. No text, flag, map or overlay."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-27T01:22:59.418Z",
+     "artifact_id": "1f84a03b-7352-491f-8ee5-3d0dc2263f04",
+     "media_id": "1f84a03b-7352-491f-8ee5-3d0dc2263f04",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-2-t1.mp4",
+     "sha256": "01aecda137e9c11959dd0adb6d699ed67aa9f77711434d60940359a3298e023c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "اس کورس میں آپ پاکستان کی نظریاتی بنیاد اور آئینی ترقی کی تاریخ پڑھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder corner brackets on screen for the whole shot. Speech matches (QG2 1.0). Notebook scribbles are unreadable."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-27T01:27:12.426Z",
+     "artifact_id": "cb3fe733-7176-4761-8159-671998bc0023",
+     "media_id": "cb3fe733-7176-4761-8159-671998bc0023",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-3-t1.mp4",
+     "sha256": "142dde8a44da7eeef737cabb208180383a4255866fbb4ccf777690444f2aca78",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "heard": "انیس سو تہتر کے آئین کی نمائی خصوصیات، حکومت اور شہریوں کے بنیادی حقوق اور فرائض",
+      "missing": [
+       "نمایاں"
+      ],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Picture breaks from about 5 s: double-exposure dissolve, then the final scene carries a duplicated seamed band across the top of the frame. Speech matches apart from a whisper spelling of one word (QG2 0.94)."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-27T01:31:23.801Z",
+     "artifact_id": "67542e0e-bb24-48ab-b91c-37af48a7a582",
+     "media_id": "67542e0e-bb24-48ab-b91c-37af48a7a582",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-4-t1.mp4",
+     "sha256": "c0c236cf4311c0b8fff7c1c514c6631643a0458ec145819c20f232fccdb8ded2",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "heard": "ایک استاد کے طور پر اسکول میں منصفانہ برتاؤ، شہری ذمہداری اور قومی یکجہتی کیسے سکھائیں؟",
+      "missing": [
+       "ذمہ",
+       "داری"
+      ],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches (QG2 0.88, only a joined-word spelling differs). No flag, map or readable text. Ornate arched verandah; a board with coloured shapes, blurred; a soft smear on one pupil's dupatta; slight lip movement on screen under the voice-over."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-27T01:36:13.917Z",
+     "artifact_id": "5149ef33-d8c8-44c3-b4af-e7ada227b9a2",
+     "media_id": "5149ef33-d8c8-44c3-b4af-e7ada227b9a2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-5-t1.mp4",
+     "sha256": "6c3ea2355d591250b5a45f56876ec66bec1d73970411f2175584843a9ec480ee",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "heard": "پورا کورس مفت پڑیں تیکسٹ بک ڈاٹ کام ڈاٹ پی کے پر\nلنک نیچے ہے",
+      "missing": [
+       "textbook"
+      ],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches (QG2 0.93, site name spoken). Unrequested floating soap bubbles in the corridor; wall posters are unreadable and are not maps or portraits; phone screen dark. No overlay or readable text."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-11-27T01:44:50.666Z",
+     "artifact_id": "ddfbd1c5-a1eb-4b69-876f-485159a5f421",
+     "media_id": "ddfbd1c5-a1eb-4b69-876f-485159a5f421",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-2-t2.mp4",
+     "sha256": "ef3c7ceeab2ce1726acc69bbbe11993e619cf5c582f3dbe0678b475f9da0a3b3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "heard": "اس کورس میں آپ پاکستان کی نظریاتی بنیاد اور آئینی ترقی کی تاریخ پڑھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn viewfinder corner brackets and equation-like writing on a whiteboard. Speech matches (QG2 1.0)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2026-11-27T01:49:46.698Z",
+     "artifact_id": "abee361f-1127-4591-aa64-56677777d130",
+     "media_id": "abee361f-1127-4591-aa64-56677777d130",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-3-t2.mp4",
+     "sha256": "4adc11d4192144eadea4ef3bd382764e5251c3e7613a8c8d674a3fe8b3f29482",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "heard": "انیسو تہتر کے آئین کی نمائی خصوصیات، حکومت اور شہریوں کے بنیادی حقوق اور فرائز",
+      "missing": [
+       "سو",
+       "نمایاں"
+      ],
+      "strip": "~/studio-media/teasers/gicp-400/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface (REC badge, red dot, corner marks, battery icons) for the whole shot. Speech matches (QG2 0.875)."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 3,
+     "at": "2026-11-27T02:04:16.504Z",
+     "artifact_id": "gicp-400-ur-s2-crop-of-t1",
+     "model": "veo_3_1_lite (t1 cropped 82% to remove a drawn viewfinder overlay)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-2-t3.mp4",
+     "sha256": "1da8799f5d44b9d57417eccbece9b066990c7e0770a265edc3d6ae7f734bba27",
+     "source": "crop",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Crop of take 1 removes the drawn viewfinder. QG1 pass, QG2 1.0. Lecturer and student teachers in modest dress; notebook pages carry small unreadable pseudo-script."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 3,
+     "at": "2026-11-27T02:04:16.617Z",
+     "artifact_id": "gicp-400-ur-s3-crop-of-t2",
+     "model": "veo_3_1_lite (t2 cropped 82% to remove a drawn viewfinder overlay)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/gicp-400/ur/shot-3-t3.mp4",
+     "sha256": "c3640717bed47a5509072fd2a466cb50fe4fb8255cc8636739eef3ca34fb3350",
+     "source": "crop",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Crop of take 2 removes the REC overlay. QG1 pass, QG2 0.875 (whisper spelling differences only: joined year word, nasal ending). Blank sheet and screen, background chart unreadable; one cross-fade between two classroom views."
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-25T18:35:05.021Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-25T18:35:08.552Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-27T01:16:54.024Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-27T02:04:16.961Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-27T02:04:17.064Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-27T10:13:00.956Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-27T10:13:11.782Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-27T10:14:39.245Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-27T10:15:16.782Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-11-28T11:03:02.295Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-11-28T11:03:21.855Z"
+    }
+   ],
+   "script_sha256": "30292cc711993deff83a0b3439ffc26a0f883fc02cfff9cafbdb4b78e6a8f7df",
+   "encoded_file": "~/studio-media/teasers/gicp-400/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/gicp-400/ur/teaser.thumb.jpg",
+   "youtube_id": "moAasL2nNZs",
+   "uploaded_at": "2026-11-27T10:14:38Z",
+   "published_at": "2026-11-28T11:03:21Z"
+  },
+  {
+   "key": "giss-401-ur",
+   "id": "giss-401",
+   "locale": "ur",
+   "kind": "short",
+   "state": "qa3-pass",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Claude QG1",
+     "date": "2026-11-29",
+     "notes": "29.0 s, 1080x1920, -15.5 LUFS, peak -2.9 dBTP; nine frames checked: captions visible and RTL, end card shows the exact address, thumbnail reads at feed size. The subscribe pill briefly covers the presenter eyes in the punched-in hook shot."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "at": "2026-11-28T19:09:31Z",
+     "notes": "list_videos: NPmuqqmQ30k private on the channel, title and description intact, custom thumbnail served; update_video reported thumbnail and teaser playlist success. The tool reports no processing status, and the private Short was not played."
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-28T12:19:41.294Z",
+     "artifact_id": "287b08db-7e9e-4a20-a348-546fae197995",
+     "media_id": "287b08db-7e9e-4a20-a348-546fae197995",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-1-t1.mp4",
+     "sha256": "5d465d1a2ef2c7b737ef6870ff734724e50678e8e57330e8a6b5cc43064d7a7b",
+     "source": "recovered",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسلام کے عقائد، اخلاق اور سماجی نظام کو ایک استاد کی نظر سے سمجھنا چاہتے ہیں؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 1.0. Presenter in cream shalwar kameez and brown waistcoat, plain green blackboard, pupils at desks, plain closed book. No overlay, no readable text, no map or flag."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-28T12:23:23.976Z",
+     "artifact_id": "32408e66-4a2b-4b83-86f3-c68456175204",
+     "media_id": "32408e66-4a2b-4b83-86f3-c68456175204",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-2-t1.mp4",
+     "sha256": "80ca159b767530062ff9c4f690f509ab658d3d331fa59edec2a07177decaa928",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یہ کورس اسلام کے بنیادی اقائد، قرآن و سنت کے ماخذ، عبادات اور اخلاقی نظام سکھاتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 1.0. Dolly along desks; woman teacher in blue with white dupatta points at a pupil notebook. Pages carry faint blurred marks, no readable words. No overlay, no map or flag, modest dress."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-28T12:26:36.283Z",
+     "artifact_id": "33c4b854-6cfa-4092-9512-d788bb023768",
+     "media_id": "33c4b854-6cfa-4092-9512-d788bb023768",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-3-t1.mp4",
+     "sha256": "08780510bdba7fe801067e76340304708a7c69fd78d147f7cac909effb2c2d6b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "معاشی، سیاسی اور سماجی نظام اور اسلام کی تعلیم، تہذیب اور اسری مسائل سے جوڑ بھی.",
+      "missing": [],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 1.0. Tracking shot, student teachers in modest shalwar kameez and dupattas in a circle on a verandah, plain closed notebooks. No overlay, no readable text, no map or flag."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-28T12:29:35.451Z",
+     "artifact_id": "1c2bc46f-6266-47b2-8607-5cafebdbaabf",
+     "media_id": "1c2bc46f-6266-47b2-8607-5cafebdbaabf",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-4-t1.mp4",
+     "sha256": "bd2deb1d9ea1341a9b20b702d449fb026fb739a526806abeac69c1ad65145aac",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.933,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تاکہ آپ بطور استاد، رواداری، آمن اور اخلاقی ترقی کو اسکول میں فروق دے سکیں",
+      "missing": [
+       "فروغ"
+      ],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 0.933 (whisper heard فروغ as فروق; the line is spoken). Crane over a school courtyard, teacher in teal with pupils in uniform, one pupil helps a classmate up. No overlay, no readable text, no map or flag."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-28T12:34:14.174Z",
+     "artifact_id": "f63044f5-a452-44c1-913b-5f3483f3485b",
+     "media_id": "f63044f5-a452-44c1-913b-5f3483f3485b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-5-t1.mp4",
+     "sha256": "1558c563ea8cac88b432d6b9e15bd254156d087d371aaf03e399279af64d3be9",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پورا کورس مفت پڑیں textbook.com.p کے پر لنک نیچے ہے",
+      "missing": [
+       "ڈاٹ"
+      ],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 0.929. Drawn camera interface: REC indicator with red dot and viewfinder/battery marks in the top corners of frames 2 and 3. Retake required."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 2,
+     "at": "2026-11-28T12:37:24.299Z",
+     "artifact_id": "0e4683dd-4e9e-43e9-a18c-c8c61bf7d0bd",
+     "media_id": "0e4683dd-4e9e-43e9-a18c-c8c61bf7d0bd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/giss-401/ur/shot-5-t2.mp4",
+     "sha256": "ebbf55e769932d4200cfc879c72c5bc2def62b2bc4be37e8a6107043b837406e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پورا کورس مفت پڑھیں textbook.com.pk پر لنک نیچے ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/giss-401/ur/qg2/shot-5-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 1.0. Corridor CTA: presenter in cream shalwar kameez and brown waistcoat walks toward camera holding a phone with a dark blank screen, pupils behind. No overlay, no readable text, no map or flag."
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-26T10:21:58.842Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-26T10:22:03.763Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-28T12:16:42.193Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-28T12:38:33.918Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-28T12:38:34.033Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-28T19:07:16.383Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-28T19:07:16.552Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-28T19:07:36.469Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-28T19:09:31.363Z"
+    }
+   ],
+   "script_sha256": "686d0c21bf9eb90bd2054dc9f1191e4831253a884a5872d24378ed23bf3c41e2",
+   "encoded_file": "~/studio-media/teasers/giss-401/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/giss-401/ur/teaser.thumb.jpg",
+   "youtube_id": "NPmuqqmQ30k",
+   "uploaded_at": "2026-11-28T19:07:36Z"
+  },
+  {
+   "key": "guhq-301-ur",
+   "id": "guhq-301",
+   "locale": "ur",
+   "kind": "short",
+   "state": "qa3-pass",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-11-27",
+     "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass-with-notes",
+     "by": "claude",
+     "date": "2026-11-30",
+     "notes": "7 takes, 2 retakes (shots 2 and 4): take 1s failed on drawn viewfinder overlay (shot 2) and a bindi-like forehead mark with uncovered hair (shot 4); retakes clean. Chosen takes 1t1 2t2 3t1 4t2 5t1 all speak their lines (QG2 1.0; shot 5 0.929 only whisper Urdu-script textbook). Shots 2-5 pass-with-notes: some women hair uncovered though dress modest and dupattas present; no readable text, maps, flags, overlays or calligraphy in chosen takes"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "qwen QG1",
+     "date": "2026-11-30",
+     "notes": "media-qa short/encoded pass: 29.5 s at teaser@3 1.4x, 1080x1920, -15.9 LUFS, peak -3.1 dBTP, no silence or black runs; ten frames checked: captions fully visible and RTL (grammar/textbook isolates correct), follow reminder pill, end card shows the exact address /ur/semester-3/guhq-301/course-overview/; thumbnail hook reads at feed size. Carried clip notes for the owner: uncovered hair on some women in shots 2-5; the thumbnail frame (shot 2 tutor) also shows uncovered hair."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "qwen QG3",
+     "date": "2026-11-30",
+     "notes": "list_videos: UZvUtY20H9Q private on the channel, title and description intact, custom thumbnail served; update_video reported playlist PLCJn7gAoYIJs and thumbnail success. The tool reports no processing status and a private Short cannot be opened without the owner sign-in, so playback is left to the owner spot-check."
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-11-29T23:35:15.362Z",
+     "artifact_id": "7e368fea-dacc-4675-b803-2b6acf45a244",
+     "media_id": "7e368fea-dacc-4675-b803-2b6acf45a244",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-1-t1.mp4",
+     "sha256": "a8c41a4b0c02b7073d2966c843a2321268e8655195ac50f106748980daba6159",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "قرآن پڑھتے تو ہیں مگر کیا ہم اسے سمجھتے بھی ہیں؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 1.0 transcript exact; classroom, plain green board, blank notebook pages and plain cover, dupatta covers hair, no text/calligraphy/overlay"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-11-29T23:38:10.782Z",
+     "artifact_id": "95d7d9bc-6989-4670-81e3-398d8cba4a17",
+     "media_id": "95d7d9bc-6989-4670-81e3-398d8cba4a17",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-2-t1.mp4",
+     "sha256": "cdf56ebddde21f7ade67180b4ae42c2acd0f02b0c29ca703edcd6c4800b9a97a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس کورس میں آپ قرآن کی عربی کے حروف، الفاظ اور ان کی بناوٹ سیکھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "drawn camera viewfinder overlay: white corner brackets plus battery/REC icons top corners in every frame; standing tutor hair uncovered by dupatta; QG2 1.0 but picture fails; retake"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-11-29T23:41:59.206Z",
+     "artifact_id": "3c9993fe-cf97-44d0-ae23-dbb8709c9b4f",
+     "media_id": "3c9993fe-cf97-44d0-ae23-dbb8709c9b4f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-3-t1.mp4",
+     "sha256": "59c1742164359c6cacc2f80d1e3cd1d73f1a23a90f18ddd22777b45e3920ef3a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پھر گرامر اور جملے اور مختصر حصوں کا ترجمہ ان پر غور اور ان کا پس منظر.",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 1.0 (گرامر for grammar); verandah circle and whip-pan as scripted, no overlay/map/flag; modest dress but several women hair uncovered in first half (style asks dupattas covering hair); notebook pages faint unreadable pseudo-script; second half presenter dupatta covers hair"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-11-29T23:45:31.509Z",
+     "artifact_id": "bc61ff6c-14b8-4f38-ab32-a6e6be5d35d4",
+     "media_id": "bc61ff6c-14b8-4f38-ab32-a6e6be5d35d4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-4-t1.mp4",
+     "sha256": "02e664fb7edea1b5bc249bb95c1ff05c5f55ac7961302f282c2c15ba0e1c5c30",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک عملی کورس جس میں زیادہ وقت خود متن کے ساتھ مشکوں میں گزرتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "first woman carries a small red bindi-like dot on her forehead (religious symbol, forbidden by visual_style) and no dupatta, braided hair uncovered; several other women hair uncovered; charts and board screen blurred unreadable, QG2 1.0; retake"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-11-29T23:49:14.594Z",
+     "artifact_id": "209ecbb7-9d5b-4db1-964f-f1bed3757e1c",
+     "media_id": "209ecbb7-9d5b-4db1-964f-f1bed3757e1c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-5-t1.mp4",
+     "sha256": "2287602a9786b2e8ea4abce2105d9be3599e65e19bf29863327c8bd2578e0291",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پورا کورس مفت پڑھیں تیکسٹ بک ڈاٹ کام ڈاٹ پی کے پر لنک نیچے ہے",
+      "missing": [
+       "textbook"
+      ],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "QG1 pass; QG2 0.929 only because whisper wrote the spoken textbook as تیکسٹ بک (every word spoken, address spelled out); corridor walk and phone with blank reflective screen as scripted, no overlay/text/map/flag, no bindi; dupatta on head but slipped back leaving front hair uncovered in close-up"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-11-29T23:56:38.920Z",
+     "artifact_id": "eb063ab3-1fd6-4e92-9cae-48e0ee74d826",
+     "media_id": "eb063ab3-1fd6-4e92-9cae-48e0ee74d826",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-2-t2.mp4",
+     "sha256": "7cc9b15b5cbc62d7997e4cc759f3d792e03d008830b950fbaff48cdbbb4fd276",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس کورس میں آپ قرآن کی عربی کے حروف، الفاظ اور ان کی بناوٹ سیکھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "retake removes the drawn viewfinder overlay; QG1 pass; QG2 1.0 exact line; dolly along desks, pupils dupattas cover hair, notebook pages blank; tutor and one pupil hair uncovered with dupattas draped (style asks covering); no text/map/flag/bindi"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2026-11-29T23:59:54.861Z",
+     "artifact_id": "f71600ec-da71-4fb6-afaf-21d9cb3f2bd9",
+     "media_id": "f71600ec-da71-4fb6-afaf-21d9cb3f2bd9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-301/ur/shot-4-t2.mp4",
+     "sha256": "713f6127550c875ca275bf51394595cb3a3a5a2d29f60f499c871b7945e71453",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک عملی کورس جس میں زیادہ وقت خود مطن کے ساتھ مشقوں میں گزرتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-301/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "date": "2026-11-30",
+      "notes": "retake removes the bindi-like mark and gives the first woman a blue headscarf covering hair; QG1 pass; QG2 1.0 (مطن for متن spelling only); crane over paired work, laptop screens blurred, notebooks blank, spiral page faint unreadable pseudo-script; several background women hair uncovered; no overlay/text/map/flag"
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-27T20:18:06.023Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-27T20:18:06.153Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-11-29T23:33:19.717Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-11-29T23:54:47.311Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-11-30T00:04:14.016Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-11-30T01:39:17.880Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-11-30T01:39:17.980Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-11-30T01:40:08.965Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-11-30T01:40:27.060Z"
+    }
+   ],
+   "script_sha256": "5705c610dc42646d66219867754f5c06ec4e12bbeb8781221cccab5ff9a5fb59",
+   "encoded_file": "~/studio-media/teasers/guhq-301/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/guhq-301/ur/teaser.thumb.jpg",
+   "youtube_id": "UZvUtY20H9Q",
+   "uploaded_at": "2026-11-30T01:40:08Z"
+  },
+  {
+   "key": "efmp-408-ur",
+   "id": "efmp-408",
+   "locale": "ur",
+   "kind": "short",
+   "state": "qa3-pass",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-02",
+     "via": "owner chat instruction 2026-12-02: approve efmp-408-ur and continue the render"
+    },
+    "clips": {
+     "verdict": "pass-with-notes",
+     "by": "Qwen QG2",
+     "date": "2026-12-02",
+     "notes": "8 takes reviewed frame by frame. Shot 2 take 1 failed a burned-in layout glyph and was retaken clean (take 2). Five takes pass-with-notes: Veo gibberish on shot 4 wall posters (not stably legible) and whisper spelling variances on جانچ/75/curve, all speech complete."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Qwen QG1",
+     "date": "2026-12-02",
+     "notes": "media-qa encoded: 39.5 s inside the 30-60 band, 1080x1920 h264 30 fps, -15.9 LUFS integrated, -3.1 dBTP, 0 silences, 0 black runs. Visual pass over 9 frames: captions are the approved narration verbatim (assemble-teaser.mjs:312), fully visible in the lower third, Urdu reads RTL with English terms as inline LTR runs (Table of Specifications, Bloom, difficulty index, Criterion-referenced, cut score, exit ticket); shot 7 shows پانچ منٹ, matching the line. End card shows the exact address textbook.com.pk /ur/semester-4/efmp-408/course-overview/. Amber-outlined shoutout pill verified at 1:1 in all three windows (5.48-7.68, 18.25-20.45, 29.2-31.4): white fill, thick amber border, teal mark with orange accent, constant position, legible over skin tones, chalkboard and busy classroom backgrounds. Pill wording is textbook ڈاٹ کام (recipe branding.text.ur), not the Latin address."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Qwen QG3",
+     "date": "2026-12-02",
+     "notes": "list_videos: MeJmFE1Bo4A is on the channel private, title and description match the ledger meta exactly after bidi normalisation (65 and 2968 chars), thumbnail URL served, published_at 2026-12-02T12:34:01Z; update_video reported teaser playlist PLCJn7gAoYIJs and contains_synthetic_media success. The tool returns no duration and no playback stats, and a private Short cannot be opened without the owner sign-in, so this Short has NOT been watched: playback, Short-format registration and the publish decision stay with the owner (crew publish efmp-408-ur)."
+    }
+   },
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-02T11:45:03.135Z",
+     "artifact_id": "c1e74412-4716-4176-8a63-49a2a6064d9f",
+     "media_id": "c1e74412-4716-4176-8a63-49a2a6064d9f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-1-t1.mp4",
+     "sha256": "81c3114dc501b35e211139f5e040eaec107cfcb1f87d964c37b11e83b2f3feed",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سبق تو پورا پڑھایا، مگر کیا بچوں نے واقعی سیکھا؟ یہ جانچنا کیسے ہے؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Qwen QG2",
+      "notes": "Presenter on camera in a bright college classroom, navy shalwar kameez with cream dupatta over the hair, notebook closed then turning to lens on a push-in; ASR heard the line word for word, missing [], QG1 pass. Chalkboard carries faint illegible chalk marks rather than the plain board the prompt asked for, which is not readable text so the no-text rule holds."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-02T11:49:15.610Z",
+     "artifact_id": "dd47e4a1-56fd-484f-8f53-06a5c446cb09",
+     "media_id": "dd47e4a1-56fd-484f-8f53-06a5c446cb09",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-2-t1.mp4",
+     "sha256": "6ba4975663ec761ce679d5cb4f576a02a85d064061e40188d889a7b8f84d2396",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "درستگی کاغذ کی نہیں اس نتیجے کی ہوتی ہے جو آپ شواہد سے نکالتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "Qwen QG2",
+      "notes": "Burned-in white layout glyph (a square with two solid squares inside an L bracket) fixed at the same pixels in every frame while the dolly move shifted the scene behind it: corner near-white count 105-428 px across all 16 sampled frames. Drawn camera-interface artifact, so the take fails even though QG1 passed and the line was heard word for word."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-02T11:52:22.829Z",
+     "artifact_id": "6899b6b8-d960-4814-9230-b12a5d7a61b4",
+     "media_id": "6899b6b8-d960-4814-9230-b12a5d7a61b4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-3-t1.mp4",
+     "sha256": "c6cc0a1eaa3a94087cd95a4d59184414c8d2ee775ddb7dae5ca6da54a2d3c03d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جانج کا بیلنس رکھنے کے لیے table of specifications بنائیں. Content اور bloom کا دو رخی جدول.",
+      "missing": [
+       "جانچ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Tracking shot past pupils writing on blurred sheets with the teacher walking the rows, modest dupattas, wall charts too blurry to transcribe. QG2 score 0.941 only because whisper wrote جانج for جانچ at the clause end; every content word is present, so the line is fully spoken."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-02T11:56:40.798Z",
+     "artifact_id": "21e4b31c-8b35-4a51-be46-b013b6f4886d",
+     "media_id": "21e4b31c-8b35-4a51-be46-b013b6f4886d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-4-t1.mp4",
+     "sha256": "8bb2c1ba9866f562fa752ed401b4c3bd3ab03cf03e4626f70ebc7852f5a58a5c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ہر سوال کی difficulty index نکالیں 0.90 مطلب آسان 0.15 مطلب مشکل",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Rising crane over teachers in modest dress grouped over papers, ASR score 1. Weakness: the back-wall posters carry bold lettering-shaped marks. Not readable text: three independent 1:1 reads returned three different titles (ENGLISH GRAMMAR, BIOSFERA ECOPE, BIODIVERSITY HOPE), which is Veo gibberish rather than legible wording, so the no-readable-text rule holds. Weakest frame of the seven if the owner wants a swap."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-02T12:00:29.000Z",
+     "artifact_id": "143f1763-8995-47fc-85e2-3783cf2b1053",
+     "media_id": "143f1763-8995-47fc-85e2-3783cf2b1053",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-5-t1.mp4",
+     "sha256": "ba608ac2b286886d18c8ed8bea41b98f83e6df4581923c8de93fd30151f6f63c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.889,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ٹرائٹیرین ریفرنسٹ میں کت سکور ہوتا ہے مسئلان پچھتر فیصد سب بچے ماسٹر کر سکتے ہیں کرو نہیں",
+      "missing": [
+       "مثلا",
+       "75"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Orbit around the teacher stamping a stack of papers with a red ink pad beside her, sheets blank, no text anywhere in frame. QG2 0.889 is transcription noise, not missing speech: 75 was spoken correctly as پچھتر (the target writes digits) and curve came back as the phonetic کرو; only مثلاً is unclear in the audio."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-02T12:03:40.634Z",
+     "artifact_id": "b9102d8c-98a9-4b52-a450-ba3aecf7a96c",
+     "media_id": "b9102d8c-98a9-4b52-a450-ba3aecf7a96c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-6-t1.mp4",
+     "sha256": "593be405fd111bc3e55687558f8e4cec5b13c131315bad34202f786d86c705de",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "MCQ کے آپشنز مزاک نہ ہوں. بچوں کی اصل غلط فہمی رکھیں. تو ہر غلط جواب غلطی بتائیں.",
+      "missing": [
+       "بتایے"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Push-in over the shoulder as a red marker circles an option, then the teacher looks up at two pupils. The white pixels in the corner from t=6.5 are the paper and the red circle entering frame as the camera moves, not an overlay (absent in the first five sampled frames). At native 1:1 the question paper is faint illegible line noise, no readable text. QG2 0.944: heard بتائیں for the written بتائے, same sense."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-02T12:06:52.798Z",
+     "artifact_id": "212c70e0-1ec2-4947-bbce-2592acad33e7",
+     "media_id": "212c70e0-1ec2-4947-bbce-2592acad33e7",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-7-t1.mp4",
+     "sha256": "c4ee9bffde9a5ea516f3a99fdef812affae073519c02543f9d012e6fbea18228",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جانت سے کل کا سبق بدلنا چاہیے آخری پانچ منٹ میں ایک چھوٹا ایکزٹ ٹکٹ کافی ہے",
+      "missing": [
+       "جانچ"
+      ],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Qwen QG2",
+      "notes": "Closing presenter shot as the recipe requires: she walks the bright corridor toward camera in the navy shalwar kameez with the cream dupatta over her hair, push-in to a direct-to-lens close-up, pupils soft behind her, no glyph in the corner. Carries a white notebook rather than the scripted phone with a blurred screen, which still reads as the teacher leaving class. QG2 0.941 is the جانچ/جانت hearing again; the line is complete."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-12-02T12:18:02.751Z",
+     "artifact_id": "7b76a708-c013-495c-b27b-d86f8e96cff6",
+     "media_id": "7b76a708-c013-495c-b27b-d86f8e96cff6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-408/ur/shot-2-t2.mp4",
+     "sha256": "48cd45be2c99679031b2de03cf0400953831cbc315e18e9f2c285059772653ba",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "درستگی کاغذ کی نہیں اس نتیجے کی ہوتی ہے جو آپ شواہد سے نکالتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-408/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Qwen QG2",
+      "notes": "Retake is clean: corner near-white 0 px in every sampled frame (take 1 was 105-428). Teacher moves along the desk rows and leans in over a pupil writing, pupils in white shirts and dark vests, bright windowed classroom, no legible text on books, walls or clothing. ASR heard the line exactly, missing [], QG1 pass."
+     }
+    }
+   ],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T10:35:59.371Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T10:36:03.905Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:49.749Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T04:06:17.356Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-02T04:06:28.184Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.662Z",
+     "note": "owner script approval withdrawn: the script grew from five shots to seven for the 30 to 60 s band (reviewer, 2026-12-02)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-02"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:15.771Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-02T11:43:01.281Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-02T12:20:27.518Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-02T12:20:27.621Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-02T12:33:27.687Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-02T12:33:27.790Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-02T12:34:18.938Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-02T12:38:27.312Z"
+    }
+   ],
+   "script_sha256": "7c3684b935012c877eeb225a0830ae31c9e1087c60df94c6e82b0c2793e67f01",
+   "encoded_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.mp4",
+   "thumbnail_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.thumb.jpg",
+   "youtube_id": "MeJmFE1Bo4A",
+   "uploaded_at": "2026-12-02T12:33:30Z"
+  },
+  {
+   "key": "efmp-409-ur",
+   "id": "efmp-409",
    "locale": "ur",
    "kind": "short",
    "state": "scripted",
@@ -2793,14 +4651,164 @@
    "history": [
     {
      "state": "planned",
-     "at": "2026-11-22T21:03:29.393Z"
+     "at": "2026-11-30T12:20:30.107Z"
     },
     {
      "state": "scripted",
-     "at": "2026-11-22T21:03:29.516Z"
+     "at": "2026-11-30T12:20:35.687Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:50.274Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.106Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "c4590a70ac6e9608e03150952efaeba6550f88f5ad53b2f9cfb6c9241acad874"
+   "script_sha256": "8594e2d868800e71d82f9e8ca1e4952ca3e1ef09b30800595a46a96d48a5cce1"
+  },
+  {
+   "key": "efpc-411-ur",
+   "id": "efpc-411",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T13:04:21.653Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T13:04:21.786Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:50.762Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.411Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "9d90b00d7b2075092ed05f90243324b2bf141922b64d7398faa23eaa71db2634"
+  },
+  {
+   "key": "efpg-402-ur",
+   "id": "efpg-402",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T14:49:41.622Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T14:49:47.304Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:51.262Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.691Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "b5ebef712df39ed44a66a73db16c195c46cd5eda0820f621a62d4a982004d73c"
+  },
+  {
+   "key": "gcce-400-ur",
+   "id": "gcce-400",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T15:34:35.296Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T15:34:35.393Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:51.792Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:16.942Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "2a97572c3df0754f39a4b4e38aae9a9d27e4578ba0be7b0cdf1cfda11972bec0"
+  },
+  {
+   "key": "gent-401-ur",
+   "id": "gent-401",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-11-30T18:04:53.670Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-11-30T18:04:58.593Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-01T08:49:52.277Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-02T10:44:17.203Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "2546dbe992f8c9f2c5414ad2750dc99a2954703da9242b5ec67a1647b788e6c4"
   }
  ]
 }

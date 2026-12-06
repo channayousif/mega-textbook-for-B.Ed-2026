@@ -17,7 +17,7 @@ import { join, resolve, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { produce } from './producers/index.mjs';
-import { gflowVideo } from './producers/gflow-video.mjs';
+import { gflowVideo, gflow2Video } from './producers/gflow-video.mjs';
 import { manualFlow } from './producers/manual-flow.mjs';
 import { recipeFor } from './recipes.mjs';
 import { qg2 } from './qg2.mjs';
@@ -27,10 +27,17 @@ import { loadScript, scriptSha, ledgerPath, loadLedger, recordClip } from '../no
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const EXIT = { quota: 3, unavailable: 4, held: 5 };
 
-/** Shots to make: the requested retakes, or every shot without a take. */
-export function shotsToMake(item, requested) {
-  if (requested?.length) return requested;
-  return [1, 2, 3, 4, 5].filter((n) => !item.clips.some((c) => c.shot === n));
+/** Shots to make: the requested retakes, or every shot of this script that has no take yet. The
+ *  script fixes the count (teaser@4 lets it be 5 to 7), so a requested shot outside it is a typo, not
+ *  work, and is refused before any credit is spent. */
+export function shotsToMake(item, requested, total) {
+  const n = total ?? 5;
+  if (requested?.length) {
+    const bad = requested.filter((x) => !(Number.isInteger(x) && x >= 1 && x <= n));
+    if (bad.length) throw new Error(`shot(s) ${bad.join(', ')}: this script has ${n} shots (${item.key})`);
+    return requested;
+  }
+  return Array.from({ length: n }, (_, i) => i + 1).filter((k) => !item.clips.some((c) => c.shot === k));
 }
 
 /** Clip ids already recorded anywhere in the teaser ledger: never adopt one twice. */
@@ -48,9 +55,9 @@ export async function makeClips(id, { shots, impls, log = console.log, root = RO
   if (item.gates?.script?.by !== 'owner' || item.script_sha256 !== sha) throw new Error(`${key}: the owner approved a different script (or none); no credits are spent`);
   const outDir = join(homedir(), 'studio-media', 'teasers', id, 'ur');
   const job = { key, script, recipe, locale: 'ur', outDir };
-  impls ??= { 'gflow.video': gflowVideo(), 'manual.flow': manualFlow() };
+  impls ??= { 'gflow.video': gflowVideo(), 'gflow2.video': gflow2Video(), 'manual.flow': manualFlow() };
   const made = [];
-  for (const n of shotsToMake(item, shots)) {
+  for (const n of shotsToMake(item, shots, script.shots.length)) {
     const L = loadLedger(root);
     const take = L.items.find((i) => i.key === key).clips.filter((c) => c.shot === n).length + 1;
     const r = await produce('clip', job, n, { impls, ctx: { claimed: claimedIds(L), take } });
@@ -71,12 +78,12 @@ export async function makeClips(id, { shots, impls, log = console.log, root = RO
       const q1 = spawnSync(join(root, 'scripts/heavy.sh'), ['node', join(root, 'scripts/notebook-studio/media-qa.mjs'), r.file, '--kind', 'clip'], { encoding: 'utf8' });
       out.qg1 = q1.status === 0 ? 'pass' : `fail: ${(q1.stdout || q1.stderr).trim().split('\n').slice(-3).join(' | ')}`;
       try {
-        const q2 = qg2(r.file, script.locales.ur.narration[n - 1]);
-        Object.assign(out, { qg2_score: q2.score, qg2_suggested: q2.suggested, heard: q2.heard, missing: q2.missing, strip: q2.strip });
+        const q2 = await qg2(r.file, script.locales.ur.narration[n - 1]);
+        Object.assign(out, { qg2_score: q2.score, qg2_suggested: q2.suggested, heard: q2.heard, missing: q2.missing, strip: q2.strip, qg2_engine: q2.engine });
       } catch (e) { out.qg2 = `not run: ${e.message}`; }
       update(ledgerPath(root), (Lw) => {
         const c = Lw.items.find((i) => i.key === key).clips.find((x) => x.shot === n && x.take === rec.take);
-        c.precheck = { qg1: out.qg1, qg2_score: out.qg2_score, qg2_suggested: out.qg2_suggested, heard: out.heard, missing: out.missing, strip: out.strip?.replace(homedir(), '~') };
+        c.precheck = { qg1: out.qg1, qg2_score: out.qg2_score, qg2_suggested: out.qg2_suggested, qg2_engine: out.qg2_engine, heard: out.heard, missing: out.missing, strip: out.strip?.replace(homedir(), '~') };
       });
     }
     log(`shot ${n} take ${rec.take}: ${r.source}, ${out.qg1 ?? ''} QG2 ${out.qg2_score ?? '-'} (${out.qg2_suggested ?? '-'})`);

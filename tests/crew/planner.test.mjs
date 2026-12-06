@@ -19,6 +19,28 @@ test('the Urdu review waits for an accepted G3', () => {
   assert.deepEqual(stagesFor(unit('done', 'done'), facts()), []);
 });
 
+test('a review waits until the deploy includes the unit (2026-W48 M1)', () => {
+  // Dailies 2026-11-24 C5, 2026-11-25 C2, 2026-11-26 C2, 2026-11-27 C1 and 2026-11-28 C2:
+  // 18 review reports in five days escalated because production trailed the reviewed commit.
+  const pending = { deployPending: true };
+  // review_en is held, fresh or re-review or stale pass alike.
+  assert.deepEqual(stagesFor(unit(), facts(pending)), []);
+  assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'pass' }, g3UnitChanges: ['docs/x/unit-01/index.mdx'] })), []);
+  // A repaired revise would be re-reviewed, and that wait is held too.
+  assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'revise' }, g3Repaired: true, g3Cycles: 1 })), []);
+  // review_ur is held once G3 is signed off.
+  assert.deepEqual(stagesFor(unit('done'), facts({ ...pending, g3Report: { disposition: 'pass' } })), []);
+  // Repair, translate and figure work are not bound to the render input and still run.
+  assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'revise' } })), ['repair_en']);
+  assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'pass' }, mirrorComplete: false })), ['translate']);
+  assert.deepEqual(stagesFor(unit('open', 'open', { figures: { prompt_only: 2 } }), facts({ ...pending, g3Report: { disposition: 'pass' } })), ['figures']);
+  // Both gates signed off: no review was planned anyway.
+  assert.deepEqual(stagesFor(unit('done', 'done'), facts(pending)), []);
+  // Deploy caught up: the holds lift.
+  assert.deepEqual(stagesFor(unit(), facts({ deployPending: false })), ['review_en']);
+  assert.deepEqual(stagesFor(unit('done'), facts({ deployPending: false, g3Report: { disposition: 'pass' } })), ['review_ur']);
+});
+
 test('English review, repair, figures, authoring and English-only courses', () => {
   assert.deepEqual(stagesFor(unit(), facts()), ['review_en']);
   assert.deepEqual(stagesFor(unit(), facts({ g3Report: { disposition: 'revise' } })), ['repair_en']);
@@ -174,11 +196,12 @@ test('illustrations go to illustrate, schematics to figures (2026-11-03: illustr
   assert.deepEqual(stagesFor(unit('open', 'open', { figures: { prompt_only: 1 } }), { ...passed, figureBacklog: { schematic: 0, illustration: 1 } }), ['illustrate']);
 });
 
-test('one illustrate job at a time: generation is serial', () => {
+test('one illustrate job per image producer lane (agy, agy2, gflow, gflow2, codex, meta) in flight', () => {
   const j = (id, stage) => ({ id, stage });
-  const added = [j('a', 'illustrate'), j('b', 'figures'), j('c', 'illustrate')];
-  assert.deepEqual(limitIllustrate(added, []).map((x) => x.id), ['a', 'b']);
-  assert.deepEqual(limitIllustrate(added, [j('z', 'illustrate')]).map((x) => x.id), ['b']);
+  const added = [j('a', 'illustrate'), j('b', 'figures'), ...['c', 'd', 'e', 'f', 'g', 'h'].map((id) => j(id, 'illustrate'))];
+  assert.deepEqual(limitIllustrate(added, []).map((x) => x.id), ['a', 'b', 'c', 'd', 'e', 'f', 'g']);
+  assert.deepEqual(limitIllustrate(added, [j('y', 'illustrate'), j('z', 'illustrate')]).map((x) => x.id), ['a', 'b', 'c', 'd', 'e']);
+  assert.deepEqual(limitIllustrate(added, ['u', 'v', 'w', 'x', 'y', 'z'].map((id) => j(id, 'illustrate'))).map((x) => x.id), ['b']);
 });
 
 test('a unit with no banner is planned, held from review and kept off the desk (D-2026-0081)', () => {

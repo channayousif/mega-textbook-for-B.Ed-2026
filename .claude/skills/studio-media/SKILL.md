@@ -22,6 +22,13 @@ Google Drive. Final visibility is **public**. Uploads go to the **textbook.com.p
 channel**. The last gate is an **owner spot-check sample**, after Claude has checked every
 transcript.
 
+**Run by the crew** (owner, 2026-11-25): with `crew studio on`, the crew's `studio_media` job
+does steps 1-8 for one unit at a time (certified units, G3 done), on the `notebook` lane in media
+hours, and stops at `qa3-pass` with the owner sheet; the owner replies `crew approve-studio <course>
+<unit>` and `studio_publish` does step 10 (no browser check in a crew job). NotebookLM creation is
+paced like uploads: `node scripts/media/pacing.mjs check nlm.studio` before each `studio_create`,
+`record nlm.studio` after (media-studio skill, "Pacing").
+
 The ledger `specs/studio/<course>/media-unit-NN.json` is the only record of progress. Read it
 first with `node scripts/notebook-studio/media-ledger.mjs status <course> <unit>`, and resume
 from there. Every state change goes through `media-ledger.mjs advance`; the script refuses
@@ -105,7 +112,11 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
    `node scripts/notebook-studio/yt-describe.mjs unit <course> <unit> <key>` (add `--dry-run` first).
    It reuses the youtube-uploader MCP's saved sign-in and prints no secret.
 6. **QG2 content (Claude).** Get a transcript:
-   - Add the source file (for a video, the m4a extracted with
+   - First choice (Feature 037, D-2026-0103): `node scripts/media/transcribe.mjs <file> --lang ur|en --out <file>.txt`.
+     Workers AI whisper returns Urdu in Urdu script (a 7.5-minute brief: about 60 s and 350 of the free
+     10,000 daily neurons); on any Workers AI failure it runs local whisper through `scripts/heavy.sh`.
+     It prints which engine it used. A video works directly (its audio is extracted).
+   - Otherwise add the source file (for a video, the m4a extracted with
      `ffmpeg -i in.mp4 -vn -c:a copy out.m4a`) to the course QA notebook with `source_add`
      (`source_type: "file"`), then read it with `source_get_content`.
    - If NotebookLM refuses audio sources, upload private first (stage 7) and check the YouTube
@@ -168,6 +179,10 @@ Server: `anwerj/youtube-uploader-mcp` v0.3.1 (MIT).
   `claude mcp add youtube-uploader -s user -- ~/.local/bin/youtube-uploader-mcp -client_secret_file ~/.config/gcloud/notebook-client.json -working_dir ~/.config/youtube-uploader`
 - **Tokens** live in `~/.config/youtube-uploader/.youtube_uploader_channels_cache` (mode 0600,
   outside the repo).
+- **The same server for the `qwen` crew worker** is registered in `~/.qwen/settings.json` under
+  `mcpServers` with the identical binary and flags (that `-working_dir` is the sign-in, so nothing is
+  re-authenticated) plus `discoveryTimeoutMs: 60000`, which qwen's discovery needs on this host. Check
+  with `qwen mcp list`; the three media servers must read `Connected` from the job's working directory.
 
 Steps for the owner:
 1. Create the YouTube brand channel **textbook.com.pk**.

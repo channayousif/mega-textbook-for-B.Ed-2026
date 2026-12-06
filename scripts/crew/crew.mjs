@@ -20,14 +20,15 @@
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { WORKERS, STAGES, STAGE_ORDER, OUTSIDE_SERVICE_STAGES, QUOTA_RE, PROVIDER_RE, IMAGE_QUOTA_RE, COOLDOWN_MIN, resetMinutes, pickWorker, imageQuotaReset, imageQuotaProducer, workFiles } from './workers.mjs';
 import { activeImageQuota, recordImageQuota, availableProducers, producerStatus } from '../lib/image-quota.mjs';
 import { STATE_DIR, WT_DIR, LOG_DIR, load, save, ACTIVE, TERMINAL, jobId, now } from './state.mjs';
 import { send, reply, readInbox } from './notify.mjs';
 import { reviewFindingsSection, parseHandoff, priorHandoffsSection } from './handoff.mjs';
-import { freshChecks, workMade } from './checks.mjs';
-import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows } from './batch.mjs';
+import { freshChecks, mergedMainWithoutWork, readBrief, workMade } from './checks.mjs';
+import { batchDue, batchCandidates, batchId, batchTitle, batchBody, exclusionReason, mergeTrackerRows, resolvableConflictFiles, FLASHCARDS_NEEDED } from './batch.mjs';
 import { stagesFor, awaitingG3, mirrorComplete, pickLatestReport, specUnitNumbers, authorQueue, focusCourse, IN_FLIGHT, isCorpusStage, limitIllustrate, limitPlanIllustrations, refreshCandidate, pickRefresh, pickFlashcards, slidesCandidate, pickSlides } from './planner.mjs';
 import { illustrationFacts, g3UnitChanges, gateJsonEntries, unstructuredSchematics } from './review-facts.mjs';
 import { walkUnits, walkCourses } from '../lib/content-roots.mjs';
@@ -37,10 +38,13 @@ import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, audioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES } from './media.mjs';
+import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
+import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
+import { laneHealthy } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
-import { withinHours, limits as paceLimits } from '../media/pacing.mjs';
+import { withinHours, nextOpen, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
@@ -48,6 +52,7 @@ import { update as updateLedger } from '../media/ledger.mjs';
 import { activeQuota as activeMediaQuota, recordQuota as recordMediaQuota } from '../media/producers/index.mjs';
 import { briefRules } from './brief.mjs';
 import { closePrDecisions, closeLandedDecisions } from './decisions.mjs';
+import { readReviewerToken, reviewerEnv, mergeArgs, approveArgs, commentArgs, crewApprovalBody, prsToReview, prReviewJob, prReviewAction, prReviewBody } from './reviewer.mjs';
 
 const ROOT = resolve(new URL('../..', import.meta.url).pathname);
 const MAX_PARALLEL = Number(process.env.CREW_MAX_PARALLEL || 3);
@@ -62,6 +67,8 @@ const PUSH_SETTLE_MS = 3 * 60e3;
 // Self-maintenance stages sit just after fixes: a handful a week, so the corpus queue cannot starve them.
 /** Self-maintenance (scripts/crew/maintenance.mjs) and intelligence (scripts/crew/intel.mjs) stages. */
 const isSelf = (stage) => /^(maint|intel)_/.test(stage);
+/** Stages that judge a PR and commit nothing; they end with a CREW-VERDICT line. */
+const REVIEW_STAGES = new Set(['maint_review', 'pr_review']);
 const INTEL_DIR = join(STATE_DIR, 'intel');
 /** A PR touching any of these is never auto-merged; the owner is asked instead. */
 const PROTECTED = [/^specs\/content\/style-guide\.md$/, /^\.specify\//, /^history\/adr\//, /^\.github\//,
@@ -74,8 +81,8 @@ const flag = (name) => args.includes(`--${name}`);
 const opt = (name) => { const i = args.indexOf(`--${name}`); return i >= 0 ? args[i + 1] : undefined; };
 const DRY = flag('dry-run');
 
-function sh(cmd, cmdArgs, cwd = ROOT, { allowFail = false } = {}) {
-  const r = spawnSync(cmd, cmdArgs, { cwd, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+function sh(cmd, cmdArgs, cwd = ROOT, { allowFail = false, env } = {}) {
+  const r = spawnSync(cmd, cmdArgs, { cwd, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, ...(env ? { env } : {}) });
   if (r.status !== 0 && !allowFail) throw new Error(`${cmd} ${cmdArgs.join(' ')}: ${(r.stderr || r.stdout).trim().slice(-800)}`);
   return { ok: r.status === 0, out: (r.stdout || '').trim(), err: (r.stderr || '').trim() };
 }
@@ -130,6 +137,41 @@ function specUnits() {
   return out;
 }
 
+/**
+ * The commit production last deployed (`~/deploy/deployed-sha`, written by scripts/deploy-prod.sh),
+ * or null when the file is missing or does not hold a full commit id. renderStep cites this SHA as
+ * the rendered input identity, so the planner asks about the same SHA.
+ */
+function deployedSha() {
+  const file = join(homedir(), 'deploy', 'deployed-sha');
+  if (!existsSync(file)) return null;
+  const sha = readFileSync(file, 'utf8').trim();
+  return /^[0-9a-f]{40}$/.test(sha) ? sha : null;
+}
+
+/**
+ * 2026-W48 M1 (dailies 2026-11-24 C5, 2026-11-25 C2, 2026-11-26 C2, 2026-11-27 C1 and
+ * 2026-11-28 C2): a review queued the moment a unit reached main ran against a deploy hours behind
+ * it, so `render-review` came back unavailable and an unresolved `uncertain` finding escalated
+ * (18 reports in five days: GCCE-400, EFMP-301, -303, -304, -408, -409, EFPG-402, EFPC-411,
+ * GENT-401). `stagesFor` holds `review_en`/`review_ur` while this is true. It is the same
+ * `git diff` renderStep gives reviewers (deployed SHA against HEAD on the unit's English dir, Urdu
+ * mirror and figure folder). Fails open: a missing SHA file, a malformed SHA or an unknown commit
+ * leaves reviews running rather than holding the corpus on an unreadable deploy state. Only units
+ * whose G3 or G5 is not done need it, since no review is planned once both are signed off.
+ */
+function deployPending(course, u, d) {
+  if (u.gates.G3 === 'done' && u.gates.G5 === 'done') return false;
+  if (!d) return false;
+  const sha = deployedSha();
+  if (!sha) return false;
+  if (spawnSync('git', ['-C', ROOT, 'cat-file', '-e', `${sha}^{commit}`], { stdio: 'ignore' }).status !== 0) return false;
+  const paths = [d.unitDir, d.urUnitDir, join(ROOT, 'static', 'img', 'figures', course.toLowerCase(), `unit-${pad(u.unit_no)}`)].map((p) => relative(ROOT, p));
+  // `git diff --quiet`: 0 no difference, 1 differences, anything else is an error (fail open).
+  const r = spawnSync('git', ['-C', ROOT, 'diff', '--quiet', sha, 'HEAD', '--', ...paths], { stdio: 'ignore' });
+  return r.status === 1;
+}
+
 /** What the planner needs to know about a unit on main (rules in scripts/crew/planner.mjs). */
 function unitFacts(course, u, bilingual, dirs) {
   const d = dirs.get(`${course}#${u.unit_no}`);
@@ -141,6 +183,7 @@ function unitFacts(course, u, bilingual, dirs) {
     g3Repaired: /repairs applied/i.test(trackerSuggestion(course, u.unit_no, 'G3')),
     g5Report: latestReport(course, u.unit_no, 'G5'),
     mirrorComplete: d ? mirrorComplete(listDir(d.unitDir), listDir(d.urUnitDir)) : false,
+    deployPending: deployPending(course, u, d),
     ...illustrationFacts(ROOT, course, u.unit_no),
     unstructuredSchematics: unstructuredSchematics(ROOT, course, u.unit_no),
     g3UnitChanges: u.gates.G3 === 'done' ? [] : g3UnitChanges(ROOT, course, u.unit_no, g3Report),
@@ -156,6 +199,7 @@ function plan() {
   const awaiting = [];
   const refreshCandidates = [];
   const slidesCandidates = [];
+  const studioCandidates = [];
   const queue = (course, unit, stage, extra = {}) => {
     const base = jobId(course, unit, stage);
     const prior = board.jobs.filter((j) => j.id === base || j.id.startsWith(`${base}-r`));
@@ -174,6 +218,9 @@ function plan() {
       for (const stage of stagesFor(u, facts)) queue(c.course_code, u.unit_no, stage);
       if (refreshCandidate(u, facts)) refreshCandidates.push({ course: c.course_code, unit: u.unit_no, count: facts.unstructuredSchematics });
       if (slidesCandidate(u, facts, existsSync(join(ROOT, 'specs', 'studio', 'slides', c.course_code.toLowerCase(), `unit-${pad(u.unit_no)}.json`)))) slidesCandidates.push({ course: c.course_code, unit: u.unit_no });
+      // Study Studio audio and video are made only from certified text (G3 done), so a later
+      // review cannot leave a published video saying something the unit no longer says.
+      if (u.authored && u.gates?.G3 === 'done') studioCandidates.push({ course: c.course_code, unit: u.unit_no });
     }
   }
   // Units an approved spec defines but nobody has written yet are not in the content status at all.
@@ -203,7 +250,9 @@ function plan() {
   if (held.length) added.splice(0, added.length, ...added.filter((j) => !held.includes(j)));
   const inFlight = board.jobs.filter((j) => IN_FLIGHT.includes(j.status));
   added.splice(0, added.length, ...limitPlanIllustrations(limitIllustrate(added, inFlight), inFlight));
-  planMedia(board, queue, added, inFlight);
+  const catalogIndex = (code) => { const i = catalogOrder.indexOf(code); return i < 0 ? 999 : i; };
+  studioCandidates.sort((a, b) => (b.course === board.focus.course) - (a.course === board.focus.course) || catalogIndex(a.course) - catalogIndex(b.course) || a.unit - b.unit);
+  planMedia(board, queue, added, inFlight, studioCandidates);
   planRefresh(board, queue, added, inFlight, refreshCandidates);
   planFlashcards(board, queue, added, inFlight);
   planSlides(board, queue, added, inFlight, slidesCandidates);
@@ -294,17 +343,51 @@ function teaserFacts(course) {
 }
 
 /**
- * Media Studio stages (scripts/crew/media.mjs), only while the owner has them on (`crew media on`).
- * Teasers for every B.Ed course with an overview page; audio for planned Notebook Studio items.
+ * Media Studio stages (scripts/crew/media.mjs). Teasers while the owner has them on (`crew media on`);
+ * Study Studio audio and video for certified units while `crew studio on` (owner, 2026-11-25: the crew
+ * plans, schedules and manages it). Each job then runs on its producer lane (resources.mjs).
  */
-function planMedia(board, queue, added, inFlight) {
+function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   const control = load('control');
   const { approvals } = load('media');
   const courses = walkCourses(ROOT).filter((c) => relative(ROOT, c.courseDir).startsWith('docs/') && existsSync(join(c.courseDir, 'course-overview.mdx'))).map((c) => ({ code: c.courseCode }));
   const items = Object.fromEntries(loadTeaserLedger(ROOT).items.map((i) => [i.key, i]));
   const { jobs, owner } = teaserNeeds({ courses, items, approvals, shaOf: (id) => (existsSync(scriptPath(id, ROOT)) ? scriptSha(id, ROOT) : undefined) });
-  board.media = { on: control.media === 'on', owner, at: now() };
-  if (control.media !== 'on') return;
+  const units = studioLedgers();
+  const studio = studioNeeds(units, { candidates: studioCandidates, approvals });
+  board.media = { on: control.media === 'on', owner: { ...owner, watch: studio.owner.watch }, at: now() };
+  board.studio = { on: control.studio === 'on', watch: studio.owner.watch, candidates: studioCandidates.length, ledgers: units.length, at: now() };
+  const before = added.length;
+  if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
+  if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, j.plan ? { plan: true } : {});
+  // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
+  const packs = packLedgers();
+  const pk = packNeeds(packs);
+  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, at: now() };
+  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step });
+  const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
+  const media = added.splice(before);
+  added.push(...limitMedia(media, inFlight, { awaitingScripts }));
+}
+
+/** Every content pack on main (specs/studio/packs/<course>/unit-NN/topic-NN/topic.json) with its derived stages. */
+function packLedgers() {
+  const out = [];
+  const base = join(ROOT, 'specs/studio/packs');
+  if (!existsSync(base)) return out;
+  try {
+    for (const c of readdirSync(base)) for (const u of readdirSync(join(base, c))) for (const t of readdirSync(join(base, c, u))) {
+      const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
+      if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
+      const unit = Number(m[1]); const topic = Number(n[1]);
+      out.push({ course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+    }
+  } catch { /* a malformed pack folder never breaks planning */ }
+  return out;
+}
+
+/** Every Study Studio ledger on main: specs/studio/<course>/media-unit-NN.json. */
+function studioLedgers() {
   const units = [];
   for (const d of existsSync(join(ROOT, 'specs/studio')) ? readdirSync(join(ROOT, 'specs/studio')) : []) {
     const dir = join(ROOT, 'specs/studio', d);
@@ -314,12 +397,24 @@ function planMedia(board, queue, added, inFlight) {
       if (m) units.push({ course: d.toUpperCase(), unit: Number(m[1]), items: JSON.parse(readFileSync(join(dir, f), 'utf8')).items ?? [] });
     }
   }
-  const before = added.length;
-  for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
-  for (const j of audioNeeds(units)) queue(j.course, j.unit, j.stage);
-  const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
-  const media = added.splice(before);
-  added.push(...limitMedia(media, inFlight, { awaitingScripts }));
+  return units;
+}
+
+/** The producer lanes for BOARD.md (resources.mjs todayPlan). Never breaks the board. */
+function mediaPlanSection(board) {
+  try {
+    const lim = paceLimits();
+    const nowMs = Date.now();
+    const use = Object.fromEntries(PACE_CHANNELS.filter((c) => !c.endsWith('tiktok')).map((c) => [c, dailyUse(c, paceEvents(c), lim, nowMs)]));
+    return todayPlan({
+      open: withinHours(nowMs, lim.hours),
+      nextOpenAt: new Date(nextOpen(nowMs, lim.hours)).toISOString(),
+      running: board.jobs.filter((j) => j.status === 'running' && isLaneStage(j.stage)),
+      queued: queueOrder(board, load('control')).filter((j) => isLaneStage(j.stage)),
+      waits: board.lanes?.waits ?? {},
+      use,
+    });
+  } catch (e) { return `(media plan unavailable: ${e.message})`; }
 }
 
 /** Owner actions across every media kind (scripts/media/status.mjs), for BOARD.md. Never breaks the board. */
@@ -330,8 +425,24 @@ function mediaOwnerSection() {
 /** Launch-time guard for media jobs: FR-012/FR-013 checked against the current ledger and script. */
 function mediaHoldReason(j) {
   if (!isMediaStage(j.stage)) return null;
+  if (PACK_STAGES.includes(j.stage)) return load('control').packs === 'on' ? null : 'content packs are off (crew packs on)';
+  if (STUDIO_STAGES.includes(j.stage)) {
+    if (load('control').studio !== 'on') return 'media stages: Study Studio is off (crew studio on)';
+    const media = load('media');
+    const key = studioKey(j.course, j.unit);
+    if (j.stage === 'studio_publish') {
+      const approval = media.approvals.studio?.[key];
+      const why = mediaLaunchProblem(j, { approval });
+      if (!why) j.studioApproval = approval;
+      return why;
+    }
+    // The owner's reject notes travel with the job that remakes those items.
+    const rejects = media.approvals.studioRejects?.[key];
+    if (rejects && !DRY) { j.rejects = rejects; delete media.approvals.studioRejects[key]; save('media', media); }
+    return null;
+  }
   if (load('control').media !== 'on') return 'media stages are off (crew media on)';
-  if (j.stage === 'teaser_clips' && (!gflowReachable() || activeMediaQuota('gflow.video'))) return 'hold: no clip producer (gflow offline or out of quota)';
+  if (j.stage === 'teaser_clips' && (!gflowReachable() || (activeMediaQuota('gflow.video') && activeMediaQuota('gflow2.video')))) return 'hold: no clip producer (gflow offline or both Flow accounts out of quota)';
   if (!['teaser_clips', 'media_publish'].includes(j.stage)) return null;
   const { item, sha } = teaserFacts(j.course);
   const approval = load('media').approvals[j.key ?? teaserKey(j.course)];
@@ -379,7 +490,7 @@ function mediaCommand(v, arg, control, via) {
     return `Media stages ${control.media === 'on' ? 'on' : 'off'}. Waiting on you: ${b.media ? ownerLine(b.media.owner) : 'not planned yet'}`;
   }
   const [rawKey, ...rest] = arg.split(/\s+/);
-  if (!rawKey) return `usage: crew ${v} <teaser key, e.g. gqur-300-ur>`;
+  if (!rawKey) return refuse(`usage: crew ${v} <teaser key, e.g. gqur-300-ur>`);
   const key = /-(ur|en)$/.test(rawKey.toLowerCase()) ? rawKey.toLowerCase() : `${rawKey.toLowerCase()}-ur`;
   const course = key.replace(/-(ur|en)$/, '').toUpperCase();
   const { item, sha } = teaserFacts(course);
@@ -390,7 +501,39 @@ function mediaCommand(v, arg, control, via) {
     msg = v === 'approve-script' ? approveScript(media.approvals, key, ctx)
       : v === 'publish' ? approvePublish(media.approvals, key, ctx)
         : rejectMedia(media.approvals, key, rest.join(' ').trim(), ctx);
-  } catch (e) { return e.message; }
+  } catch (e) { return refuse(e.message); }
+  save('media', media);
+  return msg;
+}
+
+/**
+ * Owner commands for the Study Studio: studio on|off|status, approve-studio <course> <unit>
+ * [except <key>...] (the spot-check), reject-studio <course> <unit> <key> <note>.
+ */
+function studioCommand(v, arg, control, via) {
+  const words = arg.split(/\s+/).filter(Boolean);
+  if (v === 'studio') {
+    const sub = (words[0] || 'status').toLowerCase();
+    if (sub === 'on' || sub === 'off') { control.studio = sub; return `Study Studio ${sub}${sub === 'on' ? ': the crew plans NotebookLM audio and video for certified units one at a time, makes them in media hours on the notebook lane, uploads them private, and asks you to watch them before anything goes public' : ''}`; }
+    const b = load('board');
+    return `Study Studio ${control.studio === 'on' ? 'on' : 'off'}${b.studio ? `: ${b.studio.ledgers} unit ledger(s), ${b.studio.candidates} certified unit(s) eligible; waiting for your watch: ${b.studio.watch?.join(', ') || 'nothing'}` : ''}.`;
+  }
+  const [course, unitArg, ...rest] = words;
+  const unit = Number(unitArg);
+  if (!course || !Number.isInteger(unit)) return refuse(`usage: crew ${v} <course> <unit>${v === 'approve-studio' ? ' [except <item key>...]' : ' <item key> <what must change>'}`);
+  const C = course.toUpperCase();
+  const f = join(ROOT, 'specs/studio', C.toLowerCase(), `media-unit-${String(unit).padStart(2, '0')}.json`);
+  if (!existsSync(f)) return refuse(`no Study Studio ledger for ${C} Unit ${unit}`);
+  const items = JSON.parse(readFileSync(f, 'utf8')).items ?? [];
+  const media = load('media');
+  const ctx = { items, via, at: now() };
+  let msg;
+  try {
+    if (v === 'approve-studio') {
+      const except = rest[0]?.toLowerCase() === 'except' ? rest.slice(1) : [];
+      msg = approveStudio(media.approvals, C, unit, { ...ctx, except });
+    } else msg = rejectStudio(media.approvals, C, unit, rest[0], rest.slice(1).join(' ').trim(), ctx);
+  } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
 }
@@ -398,7 +541,7 @@ function mediaCommand(v, arg, control, via) {
 // ---------------------------------------------------------------- social updates (Feature 031)
 
 /**
- * Queue the day's roundup (from 18:00 PKT, when a dry collect finds deployed work not yet posted)
+ * Queue the day's roundup (from 15:00 PKT, in media hours, when a dry collect finds deployed work not yet posted)
  * or a publish run (an approved post not yet posted everywhere). The ledger lives on this host
  * (scripts/social/updates.mjs), so state never waits on a batch merge.
  */
@@ -436,12 +579,12 @@ function socialPhase(board, events) {
 function socialCommand(v, arg, control, via) {
   if (v === 'social') {
     const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();
-    if (sub === 'on' || sub === 'off') { control.social = sub; return `social updates ${sub}${sub === 'on' ? ': a roundup of deployed work is drafted from 18:00 PKT each day; content posts publish once the first one is approved (the pilot), feature posts always wait for \`crew post <id>\`' : ''}`; }
+    if (sub === 'on' || sub === 'off') { control.social = sub; return `social updates ${sub}${sub === 'on' ? ': a roundup of deployed work is drafted from 15:00 PKT each day (media hours: every hour except 09:00-15:00); content posts publish once the first one is approved (the pilot), feature posts always wait for \`crew post <id>\`' : ''}`; }
     const b = load('board');
     return `Social updates ${control.social === 'on' ? 'on' : 'off'}. Waiting on you: ${b.social?.owner ? socialOwnerLine(b.social.owner) : 'nothing'}`;
   }
   const [id, ...rest] = arg.split(/\s+/);
-  if (!id) return `usage: crew ${v} <post id, e.g. 2026-11-22-feature>`;
+  if (!id) return refuse(`usage: crew ${v} <post id, e.g. 2026-11-22-feature>`);
   try {
     return updateLedger(SOCIAL_LEDGER, (L) => {
       if (v === 'reject-post') { rejectSocial(L, id, rest.join(' ').trim() || `rejected by the owner via ${via}`); return `rejected ${id}; its items return in the next roundup`; }
@@ -452,7 +595,7 @@ function socialCommand(v, arg, control, via) {
       if (ended) L.config.pilot = false;
       return `approved ${id}; it publishes at the next tick${ended ? '. Pilot passed: content roundups now publish without waiting for you' : ''}`;
     });
-  } catch (e) { return e.message; }
+  } catch (e) { return refuse(e.message); }
 }
 
 // ---------------------------------------------------------------- briefs
@@ -466,6 +609,8 @@ function socialCommand(v, arg, control, via) {
  */
 const renderStep = (j, ur) => ` For the rendered-page and print evidence, inspect the production build (CI-built from main) and never build or serve the site: if \`git diff --quiet "$(cat ~/deploy/deployed-sha)" HEAD -- <this unit's English dir>${ur ? ' <its Urdu mirror dir>' : ''} static/img/figures/${j.course.toLowerCase()}/unit-${pad(j.unit)}/\` exits 0, run \`scripts/heavy.sh node scripts/render-inspect.mjs ${j.course} ${j.unit}${ur ? ' --locale ur' : ''} --base https://textbook.com.pk --no-pdf\`, record its log and PNGs (stage the folder with \`git add --sparse\`) as the \`render-review\` command evidence, and cite the deployed SHA as the rendered input identity. If the diff is not empty, the live site is not your input: record \`render-review\` as unavailable and name the deployed SHA and HEAD. Changed images can be served stale for up to 30 days, so treat a missing or mismatched asset as unverified, not as a content defect.`;
 
+// refresh_figures measures with and without --ci-fonts (2026-W48 M2, 2026-11-28 C6 digest): local fonts alone
+// passed SVGs that failed CI's figure-geometry job.
 // plan_illustrations keeps the Urdu topic files untouched (2026-W47 M5, 2026-11-19 C2 digest): plan jobs
 // split between copying the marker into Urdu and adding nothing, and the illustrate job writes the Urdu <Figure>.
 export const STAGE_TASK = {
@@ -476,8 +621,8 @@ export const STAGE_TASK = {
   plan_illustrations: (j) => `Plan the raster images for ${j.course} Unit ${j.unit} (ADR-0029 point 5; owner ruling 2026-11-09: units authored before the author-unit skill planned them are backfilled). Read \`.claude/skills/author-unit/references/figure-prompts.md\` and model the banner on \`specs/content/efmp-304/figures/unit-02.banner.md\`. Write \`specs/content/${j.course.toLowerCase()}/figures/unit-${pad(j.unit)}.banner.md\` with one 16:9 banner row for the unit index (next free figure ID, Kind illustration, Status prompt-only). Then add one illustration scene per topic for its "A real classroom situation", unless the scene would only decorate: a \`FIGURE[...]\` marker in the English topic file and a matching prompt-only row in \`figures/unit-${pad(j.unit)}.md\`. The \`FIGURE[...]\` marker belongs in the English topic file only: do not edit the Urdu topic files, because the illustrate job adds the Urdu <Figure> with Urdu alt text when it places the image. Every prompt is a complete brief for a scene that teaches the unit's point: a Sindh school or classroom, Pakistani dress, no text, maps, flags or emblems, and never a prophet, companion, angel or other sacred person, nor scripture or calligraphy (this matters most for Islamic studies and Qur'an courses: show teachers and pupils learning, not sacred figures). Alt text describes what the image will show. Do not generate, place or draw any image and do not touch other figures: the illustrate job produces and places these rows.`,
   slides: (j) => `Make the slide deck for ${j.course} Unit ${j.unit} (Feature 032 phase B; model: specs/studio/slides/efmp-301/unit-04.json). Read every English topic file of the unit and its Urdu mirror. Write \`specs/studio/slides/${j.course.toLowerCase()}/unit-${pad(j.unit)}.json\` with the unit title and a subtitle naming the course code and title, then 10 to 16 slides: a section slide per topic, two or three points slides per topic and one summary slide, plus a figure slide for any placed schematic that carries a topic's core idea (figure is its base path, /img/figures/<course>/unit-NN/fig-..., without .svg). Every point restates the topic's Summary or Explanation in plain words (no new facts, numbers or examples), at most 5 points of at most 110 characters; each Urdu point says what the Urdu topic says. No long dashes. Run \`node scripts/build-studio-index.mjs\` (it must not print "skipped slides" for this unit), then \`node scripts/studio/figure-pngs.mjs <outline> /tmp/slides-png\` and, for en and ur, \`uv run --with python-pptx python scripts/studio/slides-pptx.py <outline> <lang> /tmp/slides-png static/studio/slides/${j.course.toLowerCase()}/unit-${pad(j.unit)}.<lang>.pptx\`. Commit the outline and both .pptx files. Do not edit topic MDX or any file under specs/content/.`,
   flashcards: (j) => `Author the flashcard deck for ${j.course} Unit ${j.unit} (Feature 032 phase C; owner, 2026-11-23: "Terms + server marking"). Read every English topic file of the unit and its Urdu mirror. For each topic, pick 6 to 10 key terms a learner must know from that topic, each one used in the topic's own text; prefer the topic's bold or defined terms. Write a plain definition of each in one or two sentences (at most 300 characters), saying only what the topic says (no new facts, no examples the text does not give), and its Urdu card: the Urdu term from \`specs/content/terminology.csv\` when a pair exists, otherwise the term as the Urdu topic writes it, and an academic-plain Urdu definition matching the English one. Write \`specs/studio/flashcards/${j.course.toLowerCase()}/unit-${pad(j.unit)}.json\` as { "course": "${j.course}", "unit": ${j.unit}, "topics": { "1": { "en": [{ "term": "...", "definition": "..." }], "ur": [ ...same order... ] }, ... } }. No long dashes. Run \`node scripts/build-studio-index.mjs --coverage\` (it must not print "skipped" for this unit, and the unit leaves flashcards-needed.json) and commit both files. Do not edit glossary.json, terminology.csv, topic MDX or any file under specs/content/: decks stay outside the review evidence.`,
-  refresh_figures: (j) => `Redraw the placed SVG schematics of ${j.course} Unit ${j.unit} to the improved standard (Feature 032 phase D, D-2026-0097/0098; owner, 2026-11-23: "we can rewrite existing figures and diagrams to improved versions"). Read \`.claude/skills/generate-figures/references/svg-authoring.md\` (structure layers and ids, connectors, grid, flowchart shapes, the self-check) and \`references/bilingual-figures.md\`. For every \`static/img/figures/${j.course.toLowerCase()}/unit-${pad(j.unit)}/fig-*.svg\` without \`id="layer-nodes"\`: redraw it as the same figure, keeping its file name, figure id, alt text, manifest row and meaning (a visual redraw, never a content change: no new facts, labels or arrows the text does not support). A complex picture (people, rooms, objects, dense pictograms) is not redrawn as SVG: leave it and say so in your handoff, since D-2026-0098 makes it a raster for the owner to schedule. Rebuild each Urdu twin from the new English drawing with the Urdu labels of the old \`.ur.svg\`, then \`node scripts/mirror-figure-rtl.mjs <file.ur.svg>\` (never a whole-drawing transform); number lines, charts and curves keep their left-to-right axes. Run \`npm run figures:variants\`, \`node scripts/measure-figure-text.mjs <every changed svg>\` until it exits 0, and \`npm run check:svg-style\`. Render every changed figure, English beside Urdu, with \`scripts/heavy.sh\` and read the images: every label visible (no text on a dark shape drawn ink on ink, nothing painted over by a later shape), nothing clipped, Urdu right to left. Commit, then \`scripts/heavy.sh node scripts/prepare-gate-evidence.mjs ${j.course} ${j.unit}\` (repoint the G2 row) and \`npm run check:content\`. If the unit's latest G3 row is ⏳ or carries an agent report, append a ▢ G3 row: "figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run". Do not edit topic MDX, assessments or any other unit.`,
-  illustrate: (j) => `Produce the raster illustrations for ${j.course} Unit ${j.unit} per ADR-0029. Run \`scripts/heavy.sh node scripts/generate-illustration.mjs ${j.course} ${j.unit}\` for the topic scenes and again with \`--banner\` for the unit banner (unit-NN.banner.md); it picks the image producer itself (agy, then gflow while the owner's PC is reachable, then Codex; each image's producer is printed on its ✓ line), optimises to WebP and moves each row to generated. Never call an image tool (generate_image, image_gen) yourself: every image goes through that script. Then read every image, including any row already at generated: reject one with text, wrong dress or setting, any depiction of a prophet, companion, angel or other sacred person, any scripture or calligraphy, a scene that does not teach the row's point, or one that contradicts its alt text (set its Status back to prompt-only and rerun with \`--id <fig>\`). Never edit an approved prompt or alt text to fit an image. Place each accepted image as a <Figure> in the English topic file and its Urdu mirror (generate-figures skill), set the row to placed, and run npm run check:content. Do not draw SVGs in this job. If generate-illustration.mjs exits 3 (every image producer is out of quota), stop at once: commit nothing, not even a PHR, print one CREW-HANDOFF line with the reset time, and exit; the crew holds this job until the quota resets.`,
+  refresh_figures: (j) => `Redraw the placed SVG schematics of ${j.course} Unit ${j.unit} to the improved standard (Feature 032 phase D, D-2026-0097/0098; owner, 2026-11-23: "we can rewrite existing figures and diagrams to improved versions"). Read \`.claude/skills/generate-figures/references/svg-authoring.md\` (structure layers and ids, connectors, grid, flowchart shapes, the self-check) and \`references/bilingual-figures.md\`. For every \`static/img/figures/${j.course.toLowerCase()}/unit-${pad(j.unit)}/fig-*.svg\` without \`id="layer-nodes"\`: redraw it as the same figure, keeping its file name, figure id, alt text, manifest row and meaning (a visual redraw, never a content change: no new facts, labels or arrows the text does not support). A complex picture (people, rooms, objects, dense pictograms) is not redrawn as SVG: leave it and say so in your handoff, since D-2026-0098 makes it a raster for the owner to schedule. Rebuild each Urdu twin from the new English drawing with the Urdu labels of the old \`.ur.svg\`, then \`node scripts/mirror-figure-rtl.mjs <file.ur.svg>\` (never a whole-drawing transform); number lines, charts and curves keep their left-to-right axes. Run \`npm run figures:variants\`, \`node scripts/measure-figure-text.mjs <every changed svg>\` and again with \`--ci-fonts\` until both exit 0, and \`npm run check:svg-style\`. Render every changed figure, English beside Urdu, with \`scripts/heavy.sh\` and read the images: every label visible (no text on a dark shape drawn ink on ink, nothing painted over by a later shape), nothing clipped, Urdu right to left. Commit, then \`scripts/heavy.sh node scripts/prepare-gate-evidence.mjs ${j.course} ${j.unit}\` (repoint the G2 row) and \`npm run check:content\`. If the unit's latest G3 row is ⏳ or carries an agent report, append a ▢ G3 row: "figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run". Do not edit topic MDX, assessments or any other unit.`,
+  illustrate: (j) => `Produce the raster illustrations for ${j.course} Unit ${j.unit} per ADR-0029. Run \`scripts/heavy.sh node scripts/generate-illustration.mjs ${j.course} ${j.unit}${j.producer ? ` --producer ${j.producer}` : ''}\` for the topic scenes and again with \`--banner\` (same flags) for the unit banner (unit-NN.banner.md); ${j.producer ? `this job holds the crew's ${j.producer} image lane, so use only that producer (other units' jobs use the other producers at the same time; each image's producer is printed on its ✓ line). If it exits 3 (${j.producer} is out of quota), stop as described below and the crew moves the job to a free producer` : 'it picks the image producer itself (agy, then gflow while the owner\'s PC is reachable, then Codex; each image\'s producer is printed on its ✓ line)'}, optimises to WebP and moves each row to generated. Never call an image tool (generate_image, image_gen) yourself: every image goes through that script. Then read every image, including any row already at generated: reject one with text, wrong dress or setting, any depiction of a prophet, companion, angel or other sacred person, any scripture or calligraphy, a scene that does not teach the row's point, or one that contradicts its alt text (set its Status back to prompt-only and rerun with \`--id <fig>\`). Never edit an approved prompt or alt text to fit an image. Place each accepted image as a <Figure> in the English topic file and its Urdu mirror (generate-figures skill), set the row to placed, and run npm run check:content. Do not draw SVGs in this job. If generate-illustration.mjs exits 3 (every image producer is out of quota), stop at once: commit nothing, not even a PHR, print one CREW-HANDOFF line with the reset time, and exit; the crew holds this job until the quota resets.`,
   review_en: (j) => `Act as the INDEPENDENT G3 English reviewer of ${j.course} Unit ${j.unit} (review-unit skill, .claude/agents/g3-reviewer.md). You did not write this unit. Produce the evidence report the skill specifies and the advisory tracker row; write the report JSON directly under specs/content/${j.course.toLowerCase()}/reviews/unit-${pad(j.unit)}/G3/ (supporting evidence may sit in a subfolder). Never tick G3, never add reviewer initials, never self-sign.${renderStep(j, false)}${latestReport(j.course, j.unit, 'G3') ? ' This is the second and last review cycle (ADR-0019): repairs were applied for the latest report under the unit\'s reviews/.../G3/ folder. Verify each of its findings against the current files, carry any that remain unresolved, and give a new name to your report.' : ''}`,
   translate: (j) => `Translate ${j.course} Unit ${j.unit} into its complete Urdu mirror at G4 (translate-unit skill), bound to specs/content/terminology.csv. Record the G4 tracker row as the skill says; translation_status stays draft. Topic titles read "موضوع N.M - ...", matching the English numbering.`,
   review_ur: (j) => `Act as the INDEPENDENT G5 Urdu reviewer of ${j.course} Unit ${j.unit} (review-unit skill, .claude/agents/g5-reviewer.md). You did not translate this unit. Produce the evidence report and advisory tracker row; write the report JSON directly under specs/content/${j.course.toLowerCase()}/reviews/unit-${pad(j.unit)}/G5/ (supporting evidence may sit in a subfolder). Never tick G5, never self-sign.${renderStep(j, true)}`,
@@ -493,14 +638,20 @@ export const STAGE_TASK = {
   media_assemble: mediaTask,
   media_publish: mediaTask,
   audio_overview: mediaTask,
+  studio_media: mediaTask,
+  studio_publish: mediaTask,
+  pack_prep: mediaTask,
+  pack_make: mediaTask,
+  pack_finish: mediaTask,
   social_roundup: socialTask,
+  pr_review: (j) => `Act as the INDEPENDENT reviewer of PR #${j.pr} (branch \`${j.prBranch}\`, head ${String(j.headSha).slice(0, 7)}). Another model family wrote it and its CI is green. Read AGENTS.md, the PR description below and \`git diff origin/main...HEAD\`. Judge correctness (bugs, broken behaviour, missing or wrong tests), AGENTS.md rules (no em dash, PHR present, no secrets, smallest viable diff) and whether it does what its description says. Pass only what you would approve as a careful maintainer; small style preferences are not a reason to revise. Change nothing.\n\n${j.task}`,
   maint_review: (j) => `Act as the INDEPENDENT reviewer of maintenance PR #${j.pr} (weekly-maintenance skill, "Review"). Another model family wrote it. Read the task it answers and \`git diff origin/main...HEAD\`, check every acceptance item and the rules, and change nothing.\n\n${j.task}`,
 };
 
 /** The rules line every brief opens with; self-maintenance may touch what content jobs must not. */
 /** How a job proves it is finished. */
 function doneWhen(j, self) {
-  if (j.stage === 'maint_review') return `1. You changed nothing and committed nothing.
+  if (REVIEW_STAGES.has(j.stage)) return `1. You changed nothing and committed nothing.
 2. Your final output ends with one line: \`CREW-VERDICT: pass\` or \`CREW-VERDICT: revise - <what must change, specifically>\`.
 3. Just before it, one line \`CREW-SUMMARY: <your verdict in one sentence>\`.`;
   const handoff = `4. Optional, just before it: up to 3 lines \`CREW-HANDOFF: <note>\` for facts the next job needs
@@ -629,7 +780,7 @@ function launch(board, j, worker) {
   const briefText = brief(j, board);
   writeFileSync(join(j.worktree, '.crew', 'brief.md'), briefText);
   const prompt = `Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.`;
-  const [bin, binArgs] = WORKERS[worker].cmd(prompt);
+  const [bin, binArgs] = WORKERS[worker].cmd(prompt, j.stage);
   j.log = join(LOG_DIR, `${j.id}.${(j.attempts || 0) + 1}.log`);
   const exitFile = `${j.log}.exit`;
   // A requeued job reuses its log name (retry and a quota requeue both lower the attempt count),
@@ -703,33 +854,56 @@ function launchQueued(board, health, control, events) {
   const queue = queueOrder(board, control);
   if (resourceHold(control, events, queue.length)) return 0;
   let launched = 0;
-  // An illustrate job needs one image producer (agy, gflow while the tunnel is up, or Codex) that is
-  // not out of quota; with none, every illustrate job would fail, so they wait. Probed only when needed.
-  const noImageProducer = queue.some((j) => j.stage === 'illustrate') && !availableProducers().length;
-  // Stages that call Flow, Gemini, NotebookLM, YouTube or Meta launch only in media hours
-  // (D-2026-0100); text and local work is untouched. The producers enforce the same window.
-  const mediaClosed = !withinHours(Date.now(), paceLimits().hours);
+  // Text and local stages share the CREW_MAX_PARALLEL slots. Media stages run on producer lanes
+  // instead (resources.mjs; owner, 2026-11-25): one job per producer, lanes in parallel, only in
+  // media hours (D-2026-0100) and only while the lane's paced channel has room today.
+  const textRunning = () => running.filter((r) => !isLaneStage(r.stage)).length;
+  const busyLanes = new Set(running.filter((r) => isLaneStage(r.stage)).map(laneOf));
+  const busyLedgers = new Set(running.map(ledgerOf).filter(Boolean));
+  const lim = paceLimits();
+  const open = withinHours(Date.now(), lim.hours);
+  const evs = {};
+  const room = (ch) => dailyRoom(ch, (evs[ch] ??= paceEvents(ch)), lim);
+  let producers = null; // image producers not out of quota (and gflow reachable), probed once when needed
+  const imageOk = (lane) => (producers ??= availableProducers()).includes(LANE_PRODUCER[lane]);
+  const waits = {};
+  // In media hours a lane job picks its worker before text jobs do: the window is short and a text
+  // job can run at any hour, so a free worker goes to the media job first (stable otherwise).
+  // The day's social roundup goes first among them: it is due once a day and finishes quickly.
+  const rank = (j) => (j.stage === SOCIAL_STAGE ? 0 : isLaneStage(j.stage) ? 1 : 2);
+  if (open) queue.sort((a, b) => rank(a) - rank(b));
   for (const j of queue) {
-    if (running.length >= MAX_PARALLEL) break;
-    if (mediaClosed && OUTSIDE_SERVICE_STAGES.includes(j.stage)) continue;
-    if (j.stage === 'illustrate' && noImageProducer) continue;
-    // Media jobs: the owner's gates are checked again against main right before launch (FR-012/013).
+    const onLane = isLaneStage(j.stage);
+    if (!onLane && textRunning() >= MAX_PARALLEL) continue;
+    if (OUTSIDE_SERVICE_STAGES.includes(j.stage) && !open) continue;
     if (j.stage === SOCIAL_STAGE && load('control').social !== 'on') continue; // switched off after queueing: wait
+    let pick = null;
+    if (onLane) {
+      // A notebook lane whose NotebookLM login failed today's check (scripts/media/nlm-health.mjs) stays idle.
+      pick = pickLane(j, { open, busy: busyLanes, room, producerOk: (lane) => (j.stage === 'illustrate' ? imageOk(lane) : laneHealthy(lane)) });
+      if (pick.wait) { waits[j.id] = pick.wait; continue; }
+      const ledger = ledgerOf(j);
+      if (ledger && busyLedgers.has(ledger)) { waits[j.id] = 'another job is writing its ledger'; continue; }
+    }
+    // Media jobs: the owner's gates are checked again against main right before launch (FR-012/013).
     const mediaWhy = mediaHoldReason(j);
     if (mediaWhy) {
       if (!mediaWhy.startsWith('hold') && !mediaWhy.startsWith('media stages')) { j.status = 'closed'; log(board, j, `not launched: ${mediaWhy}`); events.push(`⏹ ${j.id} not launched: ${mediaWhy}`); }
+      else waits[j.id] = mediaWhy;
       continue;
     }
     // Each launch uses memory and disk, so the floors are checked again before the next one.
     if (memAvailableMb() < MIN_FREE_MB) { console.log(`memory below ${MIN_FREE_MB} MB; not launching`); break; }
     if (diskFreeMb() < MIN_FREE_DISK_MB) { console.log(`disk below ${MIN_FREE_DISK_MB} MB; not launching`); break; }
     // A fix or review works on its parent's open PR, so the parent's unit being busy is the point.
-    if (busyUnits.has(unitKey(j)) && j.stage !== 'fix' && !j.parent) continue;
+    if (busyUnits.has(unitKey(j)) && j.stage !== 'fix' && !j.parent) { if (onLane) waits[j.id] = 'its unit is busy with another job'; continue; }
     // Children of one parent (a review and a fix) share its worktree: one at a time.
     if (j.parent && running.some((r) => r.parent === j.parent)) continue;
     const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [] });
-    if (!worker) continue; // waits; other stages keep flowing
-    if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}`); running.push({ worker }); continue; }
+    if (!worker) { if (onLane) waits[j.id] = `no worker free (${STAGES[j.stage].chain.join(', ')} busy or cooling)`; continue; } // waits; other stages keep flowing
+    const where = pick ? ` on lane ${pick.lane}${pick.producer ? ` (producer ${pick.producer})` : ''}` : '';
+    if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}${where}`); running.push({ worker, stage: j.stage, lane: pick?.lane }); if (pick) busyLanes.add(pick.lane); continue; }
+    if (pick) { j.lane = pick.lane; if (pick.producer) j.producer = pick.producer; else delete j.producer; }
     try {
       launch(board, j, worker);
     } catch (e) {
@@ -740,11 +914,16 @@ function launchQueued(board, health, control, events) {
       if (j.launchErrors >= 3) { j.status = 'gate_red'; events.push(`🔴 ${j.id} could not be launched 3 times: ${e.message.slice(-160)}`); }
       continue;
     }
+    if (where) log(board, j, `media${where}`);
     save('board', board);
     running.push(j);
     busyUnits.add(unitKey(j));
+    if (pick) busyLanes.add(pick.lane);
+    if (ledgerOf(j)) busyLedgers.add(ledgerOf(j));
     launched++;
   }
+  board.lanes = { at: now(), open, waits };
+  if (DRY) for (const [id, why] of Object.entries(waits)) console.log(`[dry-run] ${id} waits: ${why}`);
   return launched;
 }
 
@@ -797,7 +976,7 @@ tests:
 
 ## Prompt
 
-${readFileSync(join(j.worktree, '.crew', 'brief.md'), 'utf8')}
+${readBrief(join(j.worktree, '.crew', 'brief.md'), j)}
 
 ## Response snapshot
 
@@ -907,7 +1086,7 @@ function finishReview(j, logText) {
 }
 
 function finishSuccess(board, j, logText) {
-  if (j.stage === 'maint_review') return finishReview(j, logText);
+  if (REVIEW_STAGES.has(j.stage)) return finishReview(j, logText);
   const wt = j.worktree;
   if (sh('git', ['status', '--porcelain'], wt).out.replace(/^.. (\.crew|node_modules).*$/gm, '').trim()) {
     excludeCrewFiles(wt);
@@ -919,7 +1098,15 @@ function finishSuccess(board, j, logText) {
   const since = workMade({ ahead, made, startHead: j.startHead, parent: j.parent, base: j.base });
   if (!since) return { ok: false, why: 'the worker exited without committing any change' };
   const produced = sh('git', ['diff', '--name-only', since], wt, { allowFail: true }).out.split('\n');
-  if (!workFiles(produced).length) return { ok: false, why: 'the worker committed only a PHR (history/prompts/); a job must produce its stage\'s work, and the crew writes the PHR itself' };
+  const mainInHead = sh('git', ['merge-base', '--is-ancestor', 'origin/main', 'HEAD'], wt, { allowFail: true }).ok;
+  const mainInStart = j.startHead
+    ? sh('git', ['merge-base', '--is-ancestor', 'origin/main', j.startHead], wt, { allowFail: true }).ok
+    : mainInHead;
+  // A merge fix that only lands main (the branch already carried main's values) is a finished fix,
+  // not a PHR-only job; the content, registry and self-maintenance checks below still run. 2026-W48 M3.
+  if (!workFiles(produced).length && !mergedMainWithoutWork({ stage: j.stage, mainInHead, mainInStart })) {
+    return { ok: false, why: 'the worker committed only a PHR (history/prompts/); a job must produce its stage\'s work, and the crew writes the PHR itself' };
+  }
   if (selfJob(board, j)) {
     const changed = sh('git', ['diff', '--name-only', 'origin/main...HEAD'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
     const content = contentFiles(changed);
@@ -1000,6 +1187,8 @@ function imageQuotaRequeue(board, events, j, tail) {
   j.status = 'queued';
   j.attempts = Math.max(0, (j.attempts || 1) - 1);
   delete j.feedback;
+  // Free the image lane: the next launch picks a producer that still has quota.
+  delete j.lane; delete j.producer;
   log(board, j, `image quota hit (${status}); nothing made, PHR dropped; requeued`);
   return true;
 }
@@ -1034,6 +1223,7 @@ function reapOne(board, health, events, j) {
   if (result.ok) {
     health[j.worker] = { state: 'ok', strikes: 0 };
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
+    if (j.stage === 'pr_review') { recordPrReview(board, j, result.verdict, result.summary, events); return; }
     if (j.parent) {
       // A fix job only updated its parent's branch; the parent PR goes back to waiting on CI.
       j.status = 'merged';
@@ -1163,9 +1353,11 @@ function queueCiFixes(board, red, events) {
 /**
  * Files every unit touches, so concurrent branches conflict in them on almost every batch:
  * glossary.json (terms appended at the end), the course tracker specs/content/<course>/tasks.md
- * (each unit job appends and rewrites its own rows; 125 of 129 exclusions in W45 F2) and, on
- * older branches, static/content-status.json. When a batch merge conflicts in these alone,
- * resolve it here instead of spending a merge-fix job: glossary by mergeGlossary, content-status
+ * (each unit job appends and rewrites its own rows; 125 of 129 exclusions in W45 F2), the generated
+ * specs/studio/flashcards-needed.json (every flashcards job regenerates it; 2026-W48 M4, digest
+ * 2026-11-28 C4) and, on older branches, static/content-status.json. When a batch merge conflicts in
+ * these alone, resolve it here instead of spending a merge-fix job: glossary by mergeGlossary,
+ * flashcards-needed.json by regenerating it with build-studio-index.mjs --coverage, content-status
  * by regenerating it, and a tracker by mergeTrackerRows, which keys table rows by Unit, Stage and
  * occurrence number (summary rows use Unit and occurrence): a row changed or removed on one
  * side takes that side, new rows from both sides are kept (ours first) after their table's last
@@ -1177,8 +1369,8 @@ function queueCiFixes(board, red, events) {
  */
 function resolveSharedConflicts(wt) {
   const files = sh('git', ['diff', '--name-only', '--diff-filter=U'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
+  if (!resolvableConflictFiles(files)) return false;
   const trackers = files.filter((f) => /^specs\/content\/[^/]+\/tasks\.md$/.test(f));
-  if (!files.length || !files.every((f) => f === 'glossary.json' || f === 'static/content-status.json' || trackers.includes(f))) return false;
   for (const f of trackers) {
     // Read stages untrimmed: sh() trims, which would drop the tracker's final newline.
     const stage = (n) => { const r = spawnSync('git', ['show', `:${n}:${f}`], { cwd: wt, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }); return r.status === 0 ? r.stdout : null; };
@@ -1198,6 +1390,17 @@ function resolveSharedConflicts(wt) {
     // conflict by removing its index entries, then rebuild the ignored working copy.
     sh('git', ['rm', '-f', '--cached', '--', 'static/content-status.json'], wt);
     if (!sh('node', ['scripts/report-content-status.mjs'], wt, { allowFail: true }).ok) return false;
+  }
+  if (files.includes(FLASHCARDS_NEEDED)) {
+    // 2026-W48 M4: the coverage report is generated, so the merged tree's own regeneration is its
+    // correct value (digest 2026-11-28 C4). The generator also rewrites the tracked decks under
+    // static/studio/flashcards/ (gitignored but 61 are tracked); restore every other tracked file
+    // it touched so the merge commit carries only the coverage resolution.
+    if (!sh('node', ['scripts/build-studio-index.mjs', '--coverage'], wt, { allowFail: true }).ok) return false;
+    // Skip the conflicted paths themselves: they are unmerged, and the coverage file is staged below.
+    const rewritten = sh('git', ['diff', '--name-only'], wt, { allowFail: true }).out.split('\n').filter((f) => f && !files.includes(f));
+    for (const f of rewritten) sh('git', ['checkout', '--', f], wt, { allowFail: true });
+    sh('git', ['add', '--', FLASHCARDS_NEEDED], wt);
   }
   if (files.includes('glossary.json')) sh('git', ['add', '--', 'glossary.json'], wt);
   return sh('git', ['commit', '-q', '--no-edit'], wt, { allowFail: true }).ok;
@@ -1313,10 +1516,45 @@ function landed(board, j, how) {
   }
 }
 
+/**
+ * A finished independent review of a non-crew PR (stage pr_review): the reviewer account approves a
+ * pass on the head that was reviewed, or posts the requested changes as a review comment. The owner
+ * (or their session) still merges; the ruleset then sees a real approval and green CI.
+ */
+function recordPrReview(board, j, verdict, summary, events) {
+  j.status = 'merged';
+  log(board, j, `verdict ${verdict.verdict} on ${j.worker}`);
+  if (j.worktree && existsSync(j.worktree)) sh('git', ['worktree', 'remove', '--force', j.worktree], ROOT, { allowFail: true });
+  sh('git', ['branch', '-D', j.branch], ROOT, { allowFail: true });
+  const token = readReviewerToken(STATE_DIR);
+  if (!token) { log(board, j, 'no reviewer account configured; verdict kept on the board only'); return; }
+  const v = sh('gh', ['pr', 'view', String(j.pr), '--json', 'state,headRefOid'], ROOT, { allowFail: true });
+  const pr = v.ok ? JSON.parse(v.out) : null;
+  const action = prReviewAction(verdict, pr, j.headSha);
+  if (action === 'skip' || action === 'stale') { log(board, j, `not posted: PR ${action === 'stale' ? 'has a newer head' : 'is not open'}`); return; }
+  const body = prReviewBody(j, verdict, summary);
+  const args = action === 'approve' ? approveArgs(j.pr, body, j.headSha) : commentArgs(j.pr, body);
+  const r = sh('gh', args, ROOT, { allowFail: true, env: reviewerEnv(token) });
+  if (!r.ok) { events.push(`⚠️ reviewer account could not post its review on PR #${j.pr}: ${r.err.slice(0, 160)}`); return; }
+  events.push(action === 'approve' ? `👍 PR #${j.pr} approved by the reviewer account (${j.worker})` : `✋ PR #${j.pr}: the reviewer account asked for changes (${j.worker}): ${summary.slice(0, 160)}`);
+}
+
+/** Queue an independent review for each green, non-crew, non-draft PR head (reviewer account only). */
+function prReviewPhase(board, events) {
+  if (!readReviewerToken(STATE_DIR)) return;
+  const r = sh('gh', ['pr', 'list', '--state', 'open', '--limit', '50', '--json', 'number,title,body,headRefName,headRefOid,isDraft,statusCheckRollup'], ROOT, { allowFail: true });
+  if (!r.ok) return;
+  for (const pr of prsToReview(JSON.parse(r.out || '[]'), board, latestChecks)) {
+    if (DRY) { console.log(`[dry-run] would queue an independent review of PR #${pr.number}`); continue; }
+    board.jobs.push(prReviewJob(pr, now()));
+    events.push(`🔎 PR #${pr.number} is green: independent review queued`);
+  }
+}
+
 function managePrs(board, decisions, events) {
   const red = [];
   for (const j of board.jobs.filter((x) => x.status === 'pr_open' && x.prNumber)) {
-    const v = sh('gh', ['pr', 'view', String(j.prNumber), '--json', 'state,mergeable,statusCheckRollup,isDraft'], ROOT, { allowFail: true });
+    const v = sh('gh', ['pr', 'view', String(j.prNumber), '--json', 'state,mergeable,statusCheckRollup,isDraft,headRefOid'], ROOT, { allowFail: true });
     if (!v.ok) continue;
     const pr = JSON.parse(v.out);
     if (DRY && pr.state !== 'OPEN') { console.log(`[dry-run] PR #${j.prNumber} is ${pr.state.toLowerCase()}`); continue; }
@@ -1376,9 +1614,17 @@ function managePrs(board, decisions, events) {
       }
       continue;
     }
-    if (DRY) { console.log(`[dry-run] would merge PR #${j.prNumber}`); continue; }
+    // With the reviewer account (scripts/crew/reviewer.mjs) the PR is approved by it and merged
+    // without the admin bypass, pinned to the approved head; without it, the old --admin merge.
+    const token = readReviewerToken(STATE_DIR);
+    if (DRY) { console.log(`[dry-run] would ${token ? 'approve as the reviewer and ' : ''}merge PR #${j.prNumber}: gh ${mergeArgs(j.prNumber, { reviewer: !!token, headSha: pr.headRefOid }).join(' ')}`); continue; }
     if (pr.isDraft) sh('gh', ['pr', 'ready', String(j.prNumber)], ROOT, { allowFail: true });
-    const m = sh('gh', ['pr', 'merge', String(j.prNumber), '--merge', '--admin'], ROOT, { allowFail: true });
+    if (token) {
+      const a = sh('gh', approveArgs(j.prNumber, crewApprovalBody(j), pr.headRefOid), ROOT, { allowFail: true, env: reviewerEnv(token) });
+      if (!a.ok) { log(board, j, `reviewer approval failed: ${a.err.slice(0, 200)}`); events.push(`⚠️ reviewer account could not approve PR #${j.prNumber}: ${a.err.slice(0, 160)}`); continue; }
+    }
+    const m = sh('gh', mergeArgs(j.prNumber, { reviewer: !!token, headSha: pr.headRefOid }), ROOT, { allowFail: true });
+    if (!m.ok && token) log(board, j, `merge after approval failed: ${m.err.slice(0, 200)}`);
     if (m.ok) {
       noteClosedDecisions(closePrDecisions(decisions, j.prNumber, 'auto-merged (CI green)', now()), events);
       landed(board, j, 'auto-merged (CI green)');
@@ -1438,7 +1684,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1446,6 +1692,7 @@ const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise
  * in seconds instead of at the next tick.
  */
 function handleCommand(text, { board, decisions, control, health }, via = 'cli') {
+  refused = false;
   text = text.trim();
   const c = text.match(/^\/?crew\b[\s:,.]*([\w-]+)?\s*([\s\S]*)$/i);
   if (c) {
@@ -1486,6 +1733,13 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       return intelStatus(board);
     }
     if (['media', 'approve-script', 'publish', 'reject'].includes(v)) return mediaCommand(v, arg, control, via);
+    if (['studio', 'approve-studio', 'reject-studio'].includes(v)) return studioCommand(v, arg, control, via);
+    if (v === 'packs') {
+      const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();
+      if (sub === 'on' || sub === 'off') { control.packs = sub; return `Content packs ${sub}${sub === 'on' ? ': the crew works each pack in specs/studio/packs up to the next owner gate (script, cut points, Shorts, publication), in media hours on the notebook lanes' : ''}`; }
+      const b = load('board');
+      return `Content packs ${control.packs === 'on' ? 'on' : 'off'}${b.packs ? `: ${b.packs.count} pack(s); waiting for you: ${b.packs.owner?.join('; ') || 'nothing'}` : ''}.`;
+    }
     if (['social', 'post', 'reject-post'].includes(v)) return socialCommand(v, arg, control, via);
     if (v === 'refresh') return refreshCommand(arg, control);
     if (v === 'flashcards') return flashcardsCommand(arg, control);
@@ -1496,16 +1750,16 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       appendFileSync(join(STATE_DIR, 'OWNER-NOTES.md'), `\n## ${now()} (${via})\n${arg}\n`);
       return 'noted. The crew lead reads owner notes before planning; anything that needs a decision comes back to you as a C-### question.';
     }
-    return `unknown crew command "${v}". ${HELP}`;
+    return refuse(`unknown crew command "${v}". ${HELP}`);
   }
   const d = text.match(/^\/?(C-\d{3})\b\s*[:,-]?\s*(\S+)?\s*([\s\S]*)/i);
   if (!d) return null; // ordinary chat is openclaw's business, not the crew's
   const item = decisions.items.find((x) => x.id.toUpperCase() === d[1].toUpperCase());
-  if (!item) return `no decision ${d[1].toUpperCase()}.`;
-  if (item.status === 'closed') return `${item.id} was closed: ${item.note}`;
-  if (item.status !== 'open') return `${item.id} was already answered: ${item.answer}.`;
+  if (!item) return refuse(`no decision ${d[1].toUpperCase()}.`);
+  if (item.status === 'closed') return refuse(`${item.id} was closed: ${item.note}`);
+  if (item.status !== 'open') return refuse(`${item.id} was already answered: ${item.answer}.`);
   const answer = (d[2] || '').toLowerCase();
-  if (!item.options.includes(answer)) return `${item.id} options are: ${item.options.join(' / ')}. Reply e.g. "${item.id} ${item.options[0]}".`;
+  if (!item.options.includes(answer)) return refuse(`${item.id} options are: ${item.options.join(' / ')}. Reply e.g. "${item.id} ${item.options[0]}".`);
   item.status = 'answered'; item.answer = answer; item.note = d[3]?.trim(); item.answeredAt = now(); item.via = via;
   let extra = '';
   if (item.pr && answer === 'merge') {
@@ -1518,6 +1772,11 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
   if (item.job && answer === 'hold') { const j = board.jobs.find((x) => x.id === item.job); if (j) j.status = 'blocked'; }
   return `noted ${item.id}: ${answer}${extra}`;
 }
+
+// Set when the last handled command was refused (bad key, wrong state, missing note): `cmd --json`
+// reports it as { ok: false } so the Decisions page sync (decisions-sync.mjs) never guesses from the text.
+let refused = false;
+const refuse = (msg) => { refused = true; return msg; };
 
 const norm = (t) => t.trim().toLowerCase().replace(/^\//, '').replace(/\s+/g, ' ');
 
@@ -1600,8 +1859,12 @@ ${decisions.items.filter((d) => d.status === 'open').map((d) => `- **${d.id}** $
 Agent review is done; only a person's G3 sign-off (ADR-0019) lets these units move on to the Urdu review.
 ${(board.awaitingG3?.units || []).map((x) => `- ${x.course} Unit ${x.unit}: advisory ${x.disposition}, \`${x.report}\``).join('\n') || 'none'}
 
+## Today's media plan
+${mediaPlanSection(board)}
+
 ## Media Studio (Feature 030)
-Crew media stages ${board.media?.on ? 'on' : 'off (\`crew media on\`)'}.
+Decide on the web: https://textbook.com.pk/app/admin/decisions
+Crew media stages ${board.media?.on ? 'on' : 'off (\`crew media on\`)'}. Study Studio ${board.studio?.on ? 'on' : 'off (\`crew studio on\`)'}${board.studio ? `: ${board.studio.ledgers} unit ledger(s), ${board.studio.candidates} certified unit(s) eligible${board.studio.watch?.length ? `; waiting for your watch: ${board.studio.watch.join(', ')} (\`crew approve-studio <course> <unit>\`)` : ''}` : ''}. Content packs ${board.packs?.on ? 'on' : 'off (\`crew packs on\`)'}${board.packs?.count ? `: ${board.packs.count} pack(s)${board.packs.owner?.length ? `; waiting for you: ${board.packs.owner.join('; ')}` : ''}` : ''}.
 ${mediaOwnerSection()}
 
 ## Social updates (Feature 031)
@@ -1824,6 +2087,7 @@ function tick() {
     // A cooling worker becomes eligible again when its time passes; the next real job is the probe.
     for (const [w, h] of Object.entries(health)) if (h.state === 'cooling' && Date.parse(h.until) <= Date.now()) health[w] = { ...h, state: 'ok' };
     phase('prs', () => managePrs(board, decisions, events));
+    phase('pr-review', () => prReviewPhase(board, events));
     phase('retire', () => retireSuperseded(board, events));
     if (!control.paused) phase('launch', () => launchQueued(board, health, control, events));
     const eligible = Object.keys(WORKERS).filter((w) => !['down', 'cooling'].includes(health[w]?.state));
@@ -1856,7 +2120,9 @@ else if (cmd === 'cmd') {
   }
   const state = { board: load('board'), decisions: load('decisions'), control: load('control'), health: load('health') };
   const r = handleCommand(text, state, opt('via') || 'openclaw');
-  console.log(r ?? `not a crew command. ${HELP}`);
+  // --json (decisions-sync.mjs): one line { ok, reply }; a refused command changes nothing worth saving.
+  if (flag('json')) console.log(JSON.stringify({ ok: r != null && !refused, reply: r ?? `not a crew command. ${HELP}` }));
+  else console.log(r ?? `not a crew command. ${HELP}`);
   if (r && !DRY) {
     if (flag('locked')) { save('board', state.board); save('decisions', state.decisions); save('control', state.control); }
     const handled = load('handled');

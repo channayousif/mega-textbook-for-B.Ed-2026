@@ -8,7 +8,7 @@ import { produce, activeQuota, fromThrowing, REGISTRY } from '../../scripts/medi
 import { QuotaError, UnavailableError } from '../../scripts/media/producers/image.mjs';
 import { gflowVideo, clearSubmission } from '../../scripts/media/producers/gflow-video.mjs';
 import { manualFlow, splitPoints, manualName } from '../../scripts/media/producers/manual-flow.mjs';
-import { nlmProducer, classify } from '../../scripts/media/producers/nlm.mjs';
+import { nlmProducer, classify, createArgs } from '../../scripts/media/producers/nlm.mjs';
 import { matchScore, suggestVerdict, skeleton, sameWord } from '../../scripts/media/qg2.mjs';
 import { loadRecipe } from '../../scripts/media/recipes.mjs';
 import { promptPage } from '../../scripts/media/prompt-page.mjs';
@@ -20,24 +20,26 @@ const recipe = loadRecipe('teaser', 2, ROOT);
 
 describe('producer registry and fallback', () => {
   it('lists producers per medium in fallback order', () => {
-    expect(REGISTRY.clip).toEqual(['gflow.video', 'manual.flow']);
-    expect(REGISTRY.image).toEqual(['agy', 'gflow', 'codex']);
+    expect(REGISTRY.clip).toEqual(['gflow.video', 'gflow2.video', 'manual.flow']);
+    expect(REGISTRY.image).toEqual(['gemini', 'gemini2', 'agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta']);
   });
   it('records a quota, falls back, and skips the producer while its quota holds', async () => {
     const quotaFile = join(tmp(), 'q.json');
     const calls = [];
     const impls = {
       agy: async () => { calls.push('agy'); return { status: 'quota', resetAt: '2099-01-01T00:00:00Z', reason: 'QUOTA_EXHAUSTED' }; },
+      agy2: async () => { calls.push('agy2'); return { status: 'unavailable', reason: 'not signed in' }; },
       gflow: async () => { calls.push('gflow'); return { status: 'unavailable', reason: 'tunnel down' }; },
+      gflow2: async () => { calls.push('gflow2'); return { status: 'unavailable', reason: 'tunnel down' }; },
       codex: async () => { calls.push('codex'); return { status: 'ok', file: '/x.png', reason: 'made' }; },
     };
     const r1 = await produce('image', {}, 1, { impls, quotaFile });
     expect(r1).toMatchObject({ status: 'ok', producer: 'codex' });
-    expect(r1.tried.map((t) => t.status)).toEqual(['quota', 'unavailable', 'ok']);
+    expect(r1.tried.map((t) => t.status)).toEqual(['unavailable', 'unavailable', 'quota', 'unavailable', 'unavailable', 'unavailable', 'ok']); // gemini, gemini2 not configured here
     expect(activeQuota('agy', quotaFile).resetAt).toBe('2099-01-01T00:00:00.000Z');
     calls.length = 0;
     await produce('image', {}, 1, { impls, quotaFile });
-    expect(calls).toEqual(['gflow', 'codex']);
+    expect(calls).toEqual(['agy2', 'gflow', 'gflow2', 'codex']);
   });
   it('stops at failed or held without trying the next producer', async () => {
     const quotaFile = join(tmp(), 'q.json');
@@ -239,6 +241,27 @@ describe('nlm producer', () => {
     };
     expect(await nlmProducer({ ...noPace, run: run2 })(j)).toMatchObject({ status: 'ok', mediaId: 'a1' });
     expect(calls).not.toContain('audio create');
+  });
+  it('makes a mind map without polling and a Urdu study guide with Create Your Own (#908)', async () => {
+    const calls = [];
+    const run = (args) => {
+      calls.push(args);
+      if (args[1] === 'create') return { status: 0, stdout: JSON.stringify({ artifact_id: 'm1' }), stderr: '' };
+      if (args[0] === 'studio') return { status: 0, stdout: JSON.stringify([{ status: 'completed' }]), stderr: '' };
+      if (args[0] === 'download') { writeFileSync(args[args.indexOf('--output') + 1], '{}'); return { status: 0, stdout: '', stderr: '' }; }
+      return { status: 1, stdout: '', stderr: '' };
+    };
+    const r = await nlmProducer({ ...noPace, run })(job({ key: 't1-en-mindmap', kind: 'doc.mindmap', title: 'Topic 1' }));
+    expect(r).toMatchObject({ status: 'ok', mediaId: 'm1' });
+    expect(r.file).toMatch(/t1-en-mindmap\.json$/);
+    expect(calls.map((a) => a.slice(0, 2).join(' '))).toEqual(['mindmap create', 'download mind-map']);
+    expect(calls[0]).toEqual(expect.arrayContaining(['--title', 'Topic 1']));
+    calls.length = 0;
+    const g = await nlmProducer({ ...noPace, run })(job({ key: 't1-ur-studyguide', kind: 'doc.studyguide', prompt: 'Urdu study guide', language: 'ur' }));
+    expect(g.file).toMatch(/\.md$/);
+    expect(calls[0]).toEqual(expect.arrayContaining(['report', 'create', '--format', 'Create Your Own', '--prompt', 'Urdu study guide', '--language', 'ur']));
+    expect(calls.map((a) => a.slice(0, 2).join(' '))).toContain('download report');
+    expect(createArgs('report', { notebook_id: 'nb' })).toEqual(expect.arrayContaining(['--format', 'Study Guide']));
   });
 });
 

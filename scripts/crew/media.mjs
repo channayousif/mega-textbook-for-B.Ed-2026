@@ -6,19 +6,28 @@
  *   teaser_clips    only after the owner's `crew approve-script` on the current script hash
  *   media_assemble  assemble, QG1, upload PRIVATE, QG3, stop at `qa3-pass`
  *   media_publish   only after the owner's `crew publish`; the one stage that may set a video public
- *   audio_overview  NotebookLM audio for a planned Notebook Studio ledger item
+ *   studio_media    Study Studio (NotebookLM audio and video) for one unit: plan, generate, check,
+ *                   upload PRIVATE, stop at `qa3-pass` for the owner's spot-check (`crew studio on`)
+ *   studio_publish  only after the owner's `crew approve-studio`: set public, place the links
+ *   audio_overview  the old name of studio_media, kept so old board rows still launch
  *
- * Every stage writes the shared teaser or media ledger, so at most one media job is in flight
- * (FR-016, and two PRs appending to one JSON ledger conflict). The stages are off until the owner
- * turns them on (`crew media on`).
+ * Jobs that write one ledger never overlap (FR-016, and two PRs appending to one JSON ledger
+ * conflict): one teaser-ledger job at a time, one job per unit's Study Studio ledger
+ * (resources.mjs ledgerOf). Each runs on its producer lane (resources.mjs). Teasers are off until
+ * the owner turns them on (`crew media on`); Study Studio has its own switch (`crew studio on`).
  */
+import { ledgerOf } from './resources.mjs';
 
-export const MEDIA_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish', 'audio_overview'];
+export const MEDIA_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish', 'audio_overview', 'studio_media', 'studio_publish', 'pack_prep', 'pack_make', 'pack_finish'];
+/** Content Pack v2 phases (Feature 038, ADR-0040): one job runs every agent step of its phase up to an owner gate. */
+export const PACK_STAGES = ['pack_prep', 'pack_make', 'pack_finish'];
+export const PACK_PHASE = { intake: 'pack_prep', angle: 'pack_prep', script: 'pack_prep', notebooklm: 'pack_make', flow: 'pack_make', longform: 'pack_make', shorts: 'pack_make', static: 'pack_finish', metadata: 'pack_finish', qa: 'pack_finish', publish: 'pack_finish', learn: 'pack_finish' };
+export const STUDIO_STAGES = ['studio_media', 'studio_publish', 'audio_overview'];
 export const isMediaStage = (stage) => MEDIA_STAGES.includes(stage);
 /** Scripts waiting for the owner, at most: drafting more only piles up review work. */
 export const MAX_AWAITING_SCRIPTS = 6;
 /** Finish what was started first: publish, then assemble, then clips, then new scripts. */
-const PRIORITY = ['media_publish', 'media_assemble', 'teaser_clips', 'audio_overview', 'teaser_script'];
+const PRIORITY = ['media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script'];
 
 export const teaserKey = (code) => `${code.toLowerCase()}-ur`;
 const newer = (a, b) => Date.parse(a ?? 0) > Date.parse(b ?? 0);
@@ -106,16 +115,68 @@ export function audioNeeds(units) {
     .map((u) => ({ course: u.course, unit: u.unit, stage: 'audio_overview' }));
 }
 
-/** One media job in flight; new scripts only while fewer than MAX_AWAITING_SCRIPTS wait for the owner. */
+/** Study Studio ledger states, in order (scripts/notebook-studio/media-ledger.mjs STATES). */
+export const STUDIO_STATES = ['planned', 'generated', 'downloaded', 'qa1-pass', 'encoded', 'qa2-pass',
+  'uploaded-private', 'qa3-pass', 'approved', 'public', 'placed'];
+const before = (state, edge) => STUDIO_STATES.indexOf(state) < STUDIO_STATES.indexOf(edge);
+export const studioKey = (course, unit) => `${course.toUpperCase()}#${Number(unit)}`;
+/** Units whose private items may wait for the owner's spot-check before no new unit is planned. */
+export const MAX_AWAITING_WATCH = 2;
+/** Units in progress at once: one per NotebookLM account (notebook, notebook2; Feature 036). */
+export const STUDIO_IN_PROGRESS = 2;
+
+/**
+ * What the Study Studio needs next (owner, 2026-11-25: the crew plans, schedules and manages it).
+ * Per unit ledger: items before `qa3-pass` -> `studio_media` (resume from any state); items at
+ * `qa3-pass` wait for the owner's `crew approve-studio` and then -> `studio_publish`, as do
+ * approved or public items not yet placed. When no unit has work left before the owner, the next
+ * candidate (certified units without a ledger, in the order given) is planned: one unit in progress
+ * at a time, and none while MAX_AWAITING_WATCH units wait for the owner.
+ * @param {{course: string, unit: number, items: object[]}[]} units   existing ledgers
+ * @param {{ candidates?: {course: string, unit: number}[], approvals?: object }} opts
+ */
+export function studioNeeds(units, { candidates = [], approvals = {} } = {}) {
+  const jobs = [];
+  const owner = { watch: [] };
+  const studio = approvals.studio ?? {};
+  for (const u of units) {
+    const live = u.items.filter((i) => !i.blocked);
+    const key = studioKey(u.course, u.unit);
+    const ok = new Set(studio[key]?.keys ?? []);
+    const kept = new Set(studio[key]?.except ?? []);
+    if (live.some((i) => before(i.state, 'qa3-pass'))) jobs.push({ course: u.course, unit: u.unit, stage: 'studio_media' });
+    else if (live.some((i) => i.state === 'qa3-pass' && !ok.has(i.key) && !kept.has(i.key))) owner.watch.push(key);
+    if (live.some((i) => ['approved', 'public'].includes(i.state) || (i.state === 'qa3-pass' && ok.has(i.key)))) {
+      jobs.push({ course: u.course, unit: u.unit, stage: 'studio_publish' });
+    }
+  }
+  // Plan a new unit only while fewer units are mid-way than there are NotebookLM accounts (one per
+  // notebook lane, Feature 036) and few wait for the owner, so budgets finish units instead of
+  // starting many, and the owner's watch list stays short.
+  const working = jobs.filter((j) => j.stage === 'studio_media').length;
+  if (working < STUDIO_IN_PROGRESS && owner.watch.length < MAX_AWAITING_WATCH) {
+    const have = new Set(units.map((u) => studioKey(u.course, u.unit)));
+    const next = candidates.find((c) => !have.has(studioKey(c.course, c.unit)));
+    if (next) jobs.push({ course: next.course, unit: next.unit, stage: 'studio_media', plan: true });
+  }
+  return { jobs, owner };
+}
+
+/**
+ * Jobs writing one ledger never overlap: one teaser-ledger job, and one job per unit's Study Studio
+ * ledger, in flight at a time (finish first: publish, then assemble, then clips, then studio, then
+ * new scripts). New scripts only while fewer than MAX_AWAITING_SCRIPTS wait for the owner.
+ */
 export function limitMedia(added, inFlight, { awaitingScripts = 0 } = {}) {
   const media = added.filter((j) => isMediaStage(j.stage)).sort((a, b) => PRIORITY.indexOf(a.stage) - PRIORITY.indexOf(b.stage));
-  let slot = !inFlight.some((j) => isMediaStage(j.stage));
+  const busy = new Set(inFlight.filter((j) => isMediaStage(j.stage)).map(ledgerOf));
   const keep = new Set();
   for (const j of media) {
-    if (!slot) break;
+    const ledger = ledgerOf(j);
+    if (busy.has(ledger)) continue;
     if (j.stage === 'teaser_script' && awaitingScripts >= MAX_AWAITING_SCRIPTS) continue;
     keep.add(j);
-    slot = false;
+    busy.add(ledger);
   }
   return added.filter((j) => !isMediaStage(j.stage) || keep.has(j));
 }
@@ -126,6 +187,7 @@ export function limitMedia(added, inFlight, { awaitingScripts = 0 } = {}) {
  */
 export function mediaLaunchProblem(j, { item, approval, currentSha }) {
   if (j.stage === 'teaser_clips') { const c = clipsAllowed(item, approval, currentSha); return c.ok ? null : c.why; }
+  if (j.stage === 'studio_publish') return approval ? null : 'no owner approve-studio';
   if (j.stage === 'media_publish') {
     if (!approval?.publish) return 'no owner publish approval';
     if (!['qa3-pass', 'approved'].includes(item?.state)) return `state ${item?.state ?? 'missing'}`;
@@ -177,6 +239,30 @@ export function approvePublish(approvals, key, { item, via, at }) {
   return `publishing ${key} (https://youtube.com/shorts/${item.youtube_id}) at the next tick`;
 }
 
+/**
+ * `crew approve-studio <course> <unit> [except <key>...]`: the owner watched the private Study Studio
+ * items of a unit (the spot-check, studio-media step 9). Items named after `except` stay private
+ * and are blocked for a redo with `crew reject-studio`.
+ */
+export function approveStudio(approvals, course, unit, { items, except = [], via, at }) {
+  const ready = (items ?? []).filter((i) => i.state === 'qa3-pass' && !i.blocked);
+  if (!ready.length) throw new Error(`${course} Unit ${unit} has no checked private item (qa3-pass) to approve`);
+  const unknown = except.filter((k) => !ready.some((i) => i.key === k));
+  if (unknown.length) throw new Error(`not a qa3-pass item of ${course} Unit ${unit}: ${unknown.join(', ')}`);
+  const st = (approvals.studio ??= {});
+  st[studioKey(course, unit)] = { at, via, except, keys: ready.filter((i) => !except.includes(i.key)).map((i) => i.key) };
+  return `approved ${st[studioKey(course, unit)].keys.length} item(s) of ${course} Unit ${unit}${except.length ? ` (kept private: ${except.join(', ')})` : ''}; they go public and onto the unit page at the next media hours`;
+}
+
+/** `crew reject-studio <course> <unit> <key> <note>`: the item is blocked and remade with the note. */
+export function rejectStudio(approvals, course, unit, key, note, { items, via, at }) {
+  if (!key || !note) throw new Error('usage: crew reject-studio <course> <unit> <item key> <what must change>');
+  if (!(items ?? []).some((i) => i.key === key)) throw new Error(`no item ${key} in ${course} Unit ${unit}`);
+  const st = (approvals.studioRejects ??= {});
+  (st[studioKey(course, unit)] ??= {})[key] = { note, at, via };
+  return `${key} of ${course} Unit ${unit} will be blocked and remade with your note; it stays private`;
+}
+
 /** One line for the owner: what waits on them. */
 export function ownerLine(owner) {
   const parts = [];
@@ -185,6 +271,7 @@ export function ownerLine(owner) {
   if (owner.held?.length) parts.push(`held private by you: ${owner.held.join(', ')}`);
   if (owner.scheduled?.length) parts.push(`scheduled to go public: ${owner.scheduled.join(', ')}`);
   if (owner.voided.length) parts.push(`approval void (script changed): ${owner.voided.join(', ')}`);
+  if (owner.watch?.length) parts.push(`Study Studio units to watch (private): ${owner.watch.join(', ')} - reply \`crew approve-studio <course> <unit>\``);
   return parts.join(' · ') || 'nothing';
 }
 
@@ -204,24 +291,97 @@ export function mediaTask(j) {
   switch (j.stage) {
     case 'teaser_script':
       return `${j.note ? `The owner rejected the current ${key} script: "${j.note}". Revise \`specs/studio/teasers/${id}.json\` to answer that note (keep what was not criticised), run \`${T} check ${id}\` until it passes, then \`${T} rehash ${key}\`.`
-        : `Draft the Urdu course teaser script for ${j.course} (studio-teaser skill, steps 1-3) at \`specs/studio/teasers/${id}.json\`, following recipe teaser@3 (\`specs/studio/recipes/teaser@3.json\`, \`"recipe": { "name": "teaser", "version": 3 }\`): an on-screen presenter speaks to the camera in shots 1 and 5, an unseen woman narrator speaks over action in shots 2-4, each with a named camera move (push-in, crane, dolly, tracking, whip-pan...), at most 18 Urdu words a line, no maps, flags, emblems or readable text, Pakistani school settings and modest dress. Take every fact from the course overview and \`catalog/courses.json\` only, and model the structure on an existing script in \`specs/studio/teasers/\`. Run \`${T} check ${id}\` until it passes, then \`${T} plan ${id} ur\` (unless the item exists) and \`${T} advance ${key} scripted --json '{"script_sha256":"<sha256sum of the file>","gates":{"qg0":{"verdict":"pass","by":"teaser.mjs"}}}'\`.`} Stop at \`scripted\`: the owner approves with \`crew approve-script ${key}\`. ${NO_CREDITS} ${NEVER_PUBLIC}`;
+        : `Draft the Urdu course teaser script for ${j.course} (studio-teaser skill, steps 1-3) at \`specs/studio/teasers/${id}.json\`, following recipe teaser@4 (\`specs/studio/recipes/teaser@4.json\`, \`"recipe": { "name": "teaser", "version": 4 }\`): beats hook → value → value → ... (one hook, then one value line per shot), so about 90% of the Short teaches and about 10% brands (D-2026-0107). Pick the depth the unit earns: 5, 6 or 7 shots (reviewer, 2026-12-02: the Short may run 30 to 60 s, not a hard 30), and each shot is one paid Veo clip, so a dense unit that genuinely has six classroom-usable ideas gets six value lines and a thin one stays at four. Shot 1 poses the question the course answers; every shot after it teaches one thing a teacher can use in class tomorrow - a rule, a distinction, a number, a misconception - never a list of units and never the site, the price or a subscription, which QG0 rejects in a spoken line. An on-screen presenter speaks to the camera in shot 1 and the last shot, an unseen woman narrator speaks over action in between, each with a named camera move (push-in, crane, dolly, tracking, whip-pan...), at most 18 Urdu words a line, no maps, flags, emblems or readable text, Pakistani school settings and modest dress. Take every fact from the course overview, \`catalog/courses.json\` and the unit topic pages you list in \`sources\`, and model the shape on an existing script in \`specs/studio/teasers/\` (ignore their older advert beats). Run \`${T} check ${id}\` until it passes, then \`${T} plan ${id} ur\` (unless the item exists) and \`${T} advance ${key} scripted --json '{"script_sha256":"<sha256sum of the file>","gates":{"qg0":{"verdict":"pass","by":"teaser.mjs"}}}'\`.`} Stop at \`scripted\`: the owner approves with \`crew approve-script ${key}\`. ${NO_CREDITS} ${NEVER_PUBLIC}`;
     case 'teaser_clips':
       return `The owner approved the ${key} script with \`crew approve-script\`${j.approval ? ` (via ${j.approval.via} at ${j.approval.at}, script sha256 ${j.approval.sha256})` : ''}. If the ledger item is still \`scripted\`, record it first: \`${T} advance ${key} script-approved --json '{"gates":{"script":{"verdict":"approve","by":"owner","date":"${(j.approval?.at ?? '').slice(0, 10)}","note":"crew approve-script via ${j.approval?.via ?? 'owner'}"}}}'\` (it refuses if the script changed). Then run \`node scripts/media/teaser-clips.mjs ${id}\`: it makes every missing shot through gflow (recovering a clip Flow finished but did not report, never paying twice), records each take, and prints the QG1 result and the QG2 transcript match with a 3-frame strip. Read every strip image and transcript: fail a take with a drawn camera interface, readable text, a map or flag, wrong dress, or speech that misses the line; record each verdict with \`${T} clipqa ${key} <shot> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"claude","notes":"..."}'\`. Retake a failed shot once with \`node scripts/media/teaser-clips.mjs ${id} --shots <n>\` (at most two retakes per shot; never retake a shot because gflow timed out, the script recovers it). When every shot has a passing take, advance to \`clips-generated\` and then \`clips-qa\` with \`{"gates":{"clips":{"verdict":"pass","by":"claude"}}}\`. If teaser-clips.mjs exits 3, 4 or 5 (MEDIA-HOLD: quota, no producer, or held for the owner), stop: commit any takes it recorded, print its MEDIA-HOLD line as a CREW-HANDOFF line, and exit. ${NEVER_PUBLIC}`;
     case 'media_assemble':
-      return `Assemble and upload the ${key} Short PRIVATE (studio-teaser skill, steps 8-10). From the ledger's chosen takes, run \`scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs ${id} ur ~/studio-media/teasers/${id}/ur/teaser.mp4 <shot1> ... <shot5>\` (its speed and length limit come from the script's recipe; a teaser@2 or teaser@3 Short over 30 s fails), then \`scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs <out> --kind short --stage encoded\`, look at the end card and thumbnail, and advance to \`assembled\` and \`qa-pass\`. Upload with youtube-uploader \`upload_video\` using \`${T} meta ${key}\` (privacy_status private, the AI-content disclosure on), then \`update_video\` with the playlist and thumbnail, and advance to \`uploaded-private\`. ${PACE_UPLOAD} QG3: \`list_videos\` shows it private and processed, title and description intact; advance to \`qa3-pass\`. Continue from whatever state the item is in. The owner watches it and replies \`crew publish ${key}\` or \`crew reject ${key} <note>\`. ${NEVER_PUBLIC}`;
+      return `Assemble and upload the ${key} Short PRIVATE (studio-teaser skill, steps 8-10). From the ledger's chosen takes, run \`scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs ${id} ur ~/studio-media/teasers/${id}/ur/teaser.mp4 <shot1> ... <shotN>\` (one path per shot of the script, so 5 to 7 for teaser@4; its speed and length band come from the script's recipe: teaser@2 and teaser@3 fail over 30 s, teaser@4 runs 30 to 60 s), then \`scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs <out> --kind short --stage encoded\`, look at the end card and thumbnail, and advance to \`assembled\` and \`qa-pass\`. Upload with youtube-uploader \`upload_video\` using \`${T} meta ${key}\` (privacy_status private, the AI-content disclosure on), then \`update_video\` with the playlist and thumbnail, and advance to \`uploaded-private\`. ${PACE_UPLOAD} QG3: \`list_videos\` shows it private and processed, title and description intact; advance to \`qa3-pass\`. Continue from whatever state the item is in. The owner watches it and replies \`crew publish ${key}\` or \`crew reject ${key} <note>\`. ${NEVER_PUBLIC}`;
     case 'media_publish':
       if (!j.publish?.at) throw new Error(`${j.id}: media_publish needs the owner's crew publish approval`);
       return `The owner approved publishing ${key} (\`crew publish\` via ${j.publish.via} at ${j.publish.at}, video ${j.publish.youtube_id}). If the item is \`qa3-pass\`, advance it: \`${T} advance ${key} approved --json '{"gates":{"owner":{"verdict":"approve","by":"owner","date":"${j.publish.at.slice(0, 10)}","note":"crew publish via ${j.publish.via}"}}}'\`. Then set exactly that video (${j.publish.youtube_id}) public with youtube-uploader \`update_video\` (privacy_status public), confirm with \`list_videos\`, and advance to \`public\` with \`{"published_at":"<now ISO>"}\`. Then run \`node scripts/notebook-studio/teaser-stats.mjs\` and commit \`specs/studio/teaser-stats.json\` (the home page ranks teasers by it). Change no other video.`;
     case 'audio_overview':
-      return `Make the planned NotebookLM audio briefs of ${j.course} Unit ${j.unit} (studio-media skill: generate, download, QG1, QG2, encode, upload PRIVATE, QG3), recording every step in its media ledger. ${PACE_UPLOAD} If \`nlm\` reports expired cookies, stop and print one CREW-HANDOFF line asking the owner to run \`nlm login\`; commit nothing else. ${NEVER_PUBLIC}`;
+    case 'studio_media':
+      return studioTask(j);
+    case 'studio_publish':
+      return studioPublishTask(j);
+    case 'pack_prep':
+    case 'pack_make':
+    case 'pack_finish':
+      return packTask(j);
     default:
       throw new Error(`not a media stage: ${j.stage}`);
   }
 }
 
+const L = 'node scripts/notebook-studio/media-ledger.mjs';
+/** NotebookLM artifact creation goes through MCP too, so the agent paces it like uploads. */
+export const paceNlm = (channel = 'nlm.studio') => `Before every NotebookLM \`studio_create\` run \`node scripts/media/pacing.mjs check ${channel}\`: on \`hold\`, create nothing more, print one CREW-HANDOFF line with the next allowed time and stop. Right after each successful creation run \`node scripts/media/pacing.mjs record ${channel}\`.`;
+export const PACE_NLM = paceNlm();
+
+/**
+ * The NotebookLM account a studio job uses, from its lane (Feature 036): `notebook` is the first
+ * Google account (nlm profile `default`), `notebook2` the second (profile `second`, channel nlm2.studio).
+ */
+export function nlmAccount(lane) {
+  if (lane !== 'notebook2') return { profile: 'default', channel: 'nlm.studio', note: '' };
+  return {
+    profile: 'second', channel: 'nlm2.studio',
+    note: 'This job holds the SECOND NotebookLM account (lane notebook2): pass `--profile second` to every `nlm` command, and if you use the NotebookLM MCP tools, first call `profile` with action `switch` and name `second` (never `make_default`). Create the notebook in that account; never use the default profile in this job. ',
+  };
+}
+
+function studioTask(j) {
+  const c = j.course, u = j.unit, pad = String(u).padStart(2, '0');
+  const acct = nlmAccount(j.lane);
+  const plan = j.plan
+    ? `This unit has no Study Studio ledger yet: plan it first (studio-media skill, step 1) with the owner-approved LEAN recipe (\`specs/029-notebook-studio/rollout.md\`, 2026-11-27). For every topic of the unit, plan one audio brief (part 1) in English with \`${L} plan ${c} ${u} --json '...'\` (prompt \`specs/studio/prompts/audio.md\`, a title and alt text from the topic itself), and the same in Urdu when the topic's Urdu mirror exists. Plan ONE video per language for the whole unit, recorded on topic 1 (prompt \`specs/studio/prompts/video-unit.md\`, titled as the unit overview, with the whole unit as its source pack); Urdu only when every topic of the unit has its Urdu mirror. Plan no per-topic videos and no "go deeper" parts unless the owner names this unit for the full recipe. For every topic also plan one English mind map (kind \`mindmap\`, prompt \`specs/studio/prompts/mindmap.md\`), and plan ONE study guide per language for the whole unit on topic 1 (kind \`studyguide\`, prompt \`specs/studio/prompts/study-guide.md\`; Urdu only when every topic has its Urdu mirror). Build the source pack and the notebook as the skill says. `
+    : '';
+  const rejects = Object.entries(j.rejects ?? {}).map(([k, r]) => `${k}: "${r.note}"`);
+  const redo = rejects.length ? `The owner asked for these items to be remade: ${rejects.join('; ')}. Block each with \`${L} block ${c} ${u} <key> "<the owner's words>"\`, regenerate it with a prompt that answers the note, then unblock it and carry it through the steps again. ` : '';
+  return `Run the Study Studio of ${c} Unit ${u} (studio-media skill): audio, video, mind maps and study guides. ${acct.note}${plan}${redo}Read \`${L} status ${c} ${u}\` and carry every audio and video item that is not blocked from its current state up to \`qa3-pass\`: generate, download, QG1, encode, QG2 (your own transcript check against the topic text; get the transcript with \`node scripts/media/transcribe.mjs <file> --lang ur|en --out <file>.txt\`), upload PRIVATE, QG3. Mind maps and study guides take the short path \`planned\` -> \`generated\` -> \`downloaded\` -> \`qa2-pass\` -> \`placed\` and are never uploaded: create them with NotebookLM (\`nlm mindmap create <notebook> --title "<topic title>"\`; \`nlm report create <notebook> --format 'Study Guide'\` in English, \`--format 'Create Your Own' --prompt "<study-guide prompt + Urdu register suffix>"\` in Urdu), download them under ~/studio-media/${c.toLowerCase()}/unit-${pad}/, and for QG2 check every node or section against the topic text. For a mind map write \`specs/studio/${c.toLowerCase()}/unit-${pad}-topic-NN-mindmap-labels.json\` (\`en_fix\` for corrected labels, \`ur\` with an Urdu label for every node, \`ur_title\`). At \`qa2-pass\` run \`node scripts/notebook-studio/place-media.mjs ${c.toLowerCase()} ${u}\`, which cleans each study guide of answer and rubric sections, writes the files under \`static/studio/\`, adds the manifest rows and advances them to \`placed\`; then run \`node scripts/check-studio-manifest.mjs\`. Never edit the ledger by hand; every change goes through \`${L} advance\`. ${paceNlm(acct.channel)} ${PACE_UPLOAD} A hold is normal: commit what you advanced and stop with the CREW-HANDOFF line; the crew resumes in the next media hours. When every audio and video item is at \`qa3-pass\` (and every mind map and study guide \`placed\`), run \`${L} sheet ${c} ${u}\` and print one CREW-HANDOFF line with the private links the owner should watch and "reply \`crew approve-studio ${c} ${u}\`". If \`nlm\` reports expired cookies, stop and print one CREW-HANDOFF line asking the owner to run \`nlm login${acct.profile === 'second' ? ' --profile second' : ''}\`; commit nothing else. Commit \`specs/studio/${c.toLowerCase()}/media-unit-${pad}.json\`, any placed mind map and study guide files, their labels files and manifest rows, with your PHR. ${NEVER_PUBLIC}`;
+}
+
+function studioPublishTask(j) {
+  if (!j.studioApproval?.at) throw new Error(`${j.id}: studio_publish needs the owner's crew approve-studio`);
+  const a = j.studioApproval, c = j.course, u = j.unit;
+  return `The owner watched the private Study Studio items of ${c} Unit ${u} and approved them with \`crew approve-studio\` (via ${a.via} at ${a.at}). Approved keys: ${a.keys.join(', ')}${a.except?.length ? `; kept private: ${a.except.join(', ')} (change nothing about them)` : ''}. For each approved key still at \`qa3-pass\`: \`${L} advance ${c} ${u} <key> approved --json '{"gates":{"owner":{"verdict":"approve","by":"owner","date":"${a.at.slice(0, 10)}","note":"crew approve-studio via ${a.via}"}}}'\`. Then for each approved item (and any already \`approved\` from an earlier run) set exactly that video public with youtube-uploader \`update_video\` (privacy_status public), confirm with \`list_videos\`, and \`${L} advance ${c} ${u} <key> public --json '{"published_at":"<now ISO>"}'\`. Then run \`node scripts/notebook-studio/place-media.mjs ${c} ${u}\`, \`node scripts/check-studio-manifest.mjs\` and \`node scripts/build-studio-index.mjs\`, and commit the ledger, the unit's Studio manifest and your PHR. Change no other video.`;
+}
+
+/**
+ * Pack jobs from each pack's derived stages (scripts/media/pack/pack.mjs derive). A pack whose first open
+ * stage waits for the owner gets no job and is listed for the owner; QA, publish and learn are the owner's.
+ * At most one pack job per pack; the caller limits how many run.
+ */
+export function packNeeds(packs) {
+  const jobs = []; const owner = [];
+  for (const p of packs) {
+    const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
+    if (!open) continue;
+    if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
+      owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);
+      continue;
+    }
+    jobs.push({ course: p.course.toUpperCase(), unit: p.unit, topic: p.topic, stage: PACK_PHASE[open.stage], step: open.stage });
+  }
+  return { jobs, owner };
+}
+
+function packTask(j) {
+  const ref = `${j.course.toLowerCase()} ${j.unit} ${j.topic}`;
+  const phase = { pack_prep: 'intake, angle and the script draft', pack_make: 'the NotebookLM pack, the long-form lesson and the Shorts', pack_finish: 'static assets, metadata and the site embed' }[j.stage];
+  return `Work the content pack for ${j.course} Unit ${j.unit} Topic ${j.topic} (studio-pack skill), phase ${j.stage}: ${phase}. Start with \`node scripts/media/pack/pack.mjs status ${ref}\` and do each next step it names, in order, until a stage waits for the owner, the phase ends, or a producer holds. Follow the skill for each step: prompts in \`specs/studio/prompts/pack/\`, the Gemini skills in \`specs/studio/gemini/skills/\` through \`scripts/media/pack/gemini-task.mjs\` (always Neon), images through \`scripts/generate-illustration.mjs\`, voices and sound effects through \`scripts/media/pack/elevenlabs.mjs\` (free plan: short lines only, credit line in descriptions). Never approve the script, cut points, Shorts or publication yourself: those are the owner's (\`pack.mjs approve-script\`, \`debrand.mjs confirm\`, highlights approval, the private spot-check). Every claim must trace to the topic page. Upload only PRIVATE. ${PACE_UPLOAD} ${paceNlm()} A hold is normal: stop with one CREW-HANDOFF line naming the next allowed time. Finish with \`node scripts/media/pack/pack.mjs sync ${ref}\` and print one CREW-HANDOFF line with what now waits for the owner. Commit the pack's text files and your PHR. ${NEVER_PUBLIC}`;
+}
+
 /** Files a media job may touch. */
 export function mediaScope(j) {
-  if (j.stage === 'audio_overview') return `${j.course} Unit ${j.unit} Study Studio only: \`specs/studio/${j.course.toLowerCase()}/media-unit-${String(j.unit).padStart(2, '0')}.json\` and its manifest row, plus your PHR. Media files live under ~/studio-media and never enter git.`;
+  if (PACK_STAGES.includes(j.stage)) {
+    const c = j.course.toLowerCase(), pad = String(j.unit).padStart(2, '0'), tp = String(j.topic).padStart(2, '0');
+    return `${j.course} Unit ${j.unit} Topic ${j.topic} content pack only: \`specs/studio/packs/${c}/unit-${pad}/topic-${tp}/\`, its static assets under \`static/studio/${c}/unit-${pad}/topic-${tp}/\`, its rows in \`specs/studio/${c}/unit-${pad}.json\`, plus your PHR. Video, audio and images in progress live under ~/studio-media/packs and never enter git.`;
+  }
+  if (STUDIO_STAGES.includes(j.stage)) {
+    const c = j.course.toLowerCase(), pad = String(j.unit).padStart(2, '0');
+    return `${j.course} Unit ${j.unit} Study Studio only: \`specs/studio/${c}/media-unit-${pad}.json\`, the unit's manifest \`specs/studio/${c}/unit-${pad}.json\`, its mind map labels files \`specs/studio/${c}/unit-${pad}-topic-NN-mindmap-labels.json\` and the placed mind map and study guide files under \`static/studio/${c}/unit-${pad}/\`, plus your PHR. Audio and video files live under ~/studio-media and never enter git.`;
+  }
   return `The ${j.course} teaser only: \`specs/studio/teasers/${j.course.toLowerCase()}.json\` and its own item in \`specs/studio/teasers/media-teasers.json\` (no other item), plus your PHR. Media files live under ~/studio-media and never enter git.`;
 }
 

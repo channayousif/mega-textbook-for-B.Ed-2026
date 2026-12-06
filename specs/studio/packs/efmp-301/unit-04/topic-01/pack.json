@@ -1,0 +1,7 @@
+{
+  "flow": "skip",
+  "flow_reason": "Gemini assembly makes the scenes from the cast references (D-2026-0105)",
+  "uses_elevenlabs": true,
+  "narration": "notebooklm",
+  "cast": ["noor", "sami", "lena"]
+}

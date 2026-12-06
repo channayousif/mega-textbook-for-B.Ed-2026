@@ -1,0 +1,170 @@
+{
+ "course": "EFMP-406",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Critical literacy",
+     "definition": "Examining how texts represent people and interests, whose voices they include and whose they leave out. It adds questions about the choices behind the words and their effects on readers."
+    },
+    {
+     "term": "Purpose",
+     "definition": "What the maker wants a text to achieve. In the app advertisement, the likely purpose is to encourage families to use or buy the app."
+    },
+    {
+     "term": "Audience",
+     "definition": "The people a text is aimed at. The audience for the app advertisement may include parents who worry about school success."
+    },
+    {
+     "term": "Representation",
+     "definition": "How a text shows a person, group or place. The picture of a successful child may leave out pupils who learn well through books, conversation or shared materials."
+    },
+    {
+     "term": "Power",
+     "definition": "In a text, the ability to shape what people see as normal or acceptable. A school notice can influence how pupils describe their families."
+    },
+    {
+     "term": "Digital literacy",
+     "definition": "Using digital tools to find, judge, create and communicate meaning purposefully and responsibly. It joins practical operations with judgement, so it is not the same as knowing how to use a computer."
+    },
+    {
+     "term": "Digital identity",
+     "definition": "The picture of a person that their digital actions and information create. It may include a profile, public comments, shared work and information posted by others."
+    },
+    {
+     "term": "Observation",
+     "definition": "What the text itself shows, such as a poster that pictures only boys carrying tools, provided those figures are visible. Keep it apart from a claim about what the maker believes."
+    },
+    {
+     "term": "Inference",
+     "definition": "A conclusion drawn beyond what is visible, such as what the maker of a text believes. A picture can invite that interpretation but does not let us read the maker’s mind."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تنقیدی خواندگی",
+     "definition": "یہ جانچنا کہ متون لوگوں اور مفادات کی نمائندگی کیسے کرتے ہیں، کن کی آواز شامل کرتے ہیں اور کن کی آواز چھوڑ دیتے ہیں۔ اس میں الفاظ کے پیچھے انتخاب اور قارئین پر ان کے اثرات کے سوالات بھی شامل ہیں۔"
+    },
+    {
+     "term": "مقصد",
+     "definition": "وہ جو متن بنانے والا حاصل کرنا چاہتا ہے۔ ایپ کے اشتہار کا ممکنہ مقصد خاندانوں کو ایپ استعمال کرنے یا خریدنے پر آمادہ کرنا ہے۔"
+    },
+    {
+     "term": "مخاطبین",
+     "definition": "وہ لوگ جن کے لیے متن ہے۔ ایپ کے اشتہار کے مخاطبین میں اسکولی کامیابی کی فکر کرنے والے والدین ہو سکتے ہیں۔"
+    },
+    {
+     "term": "نمائندگی",
+     "definition": "وہ انداز جس میں متن کسی شخص، گروہ یا جگہ کو دکھاتا ہے۔ کامیاب بچے کی تصویر ان بچوں کو نظرانداز کر سکتی ہے جو کتابوں، گفتگو یا مشترک مواد سے اچھا سیکھتے ہیں۔"
+    },
+    {
+     "term": "طاقت",
+     "definition": "متن میں لوگوں کے اس تصور کو شکل دینے کی صلاحیت کہ کیا معمول کے مطابق یا قابل قبول ہے۔ اسکولی نوٹس بچوں کے اپنے خاندان بیان کرنے کے انداز پر اثر ڈال سکتا ہے۔"
+    },
+    {
+     "term": "ڈیجیٹل خواندگی",
+     "definition": "ڈیجیٹل آلات کے ذریعے بامقصد اور ذمہ دارانہ انداز میں معنی تلاش کرنا، پرکھنا، بنانا اور پہنچانا۔ اس میں عملی افعال بھی ہیں اور فیصلے بھی، اس لیے یہ صرف کمپیوٹر استعمال کرنا جاننے کا نام نہیں۔"
+    },
+    {
+     "term": "ڈیجیٹل شناخت",
+     "definition": "وہ تصویر جو کسی شخص کے ڈیجیٹل افعال اور معلومات سے بنتی ہے۔ اس میں پروفائل، عوامی تبصرے، مشترک کیا ہوا کام اور دوسروں کی پوسٹ کردہ معلومات شامل ہو سکتی ہیں۔"
+    },
+    {
+     "term": "مشاہدہ",
+     "definition": "جو متن میں خود دکھائی دیتا ہے، مثلاً پوسٹر میں صرف لڑکے اوزار اٹھائے ہیں بشرطیکہ وہ کردار نظر آ رہے ہوں۔ اسے بنانے والے کے عقیدے کے بارے میں استنباط سے الگ رکھنا چاہیے۔"
+    },
+    {
+     "term": "استنباط",
+     "definition": "وہ نتیجہ جو نظر آنے والے سے آگے نکالا جائے، مثلاً بنانے والے کے عقیدے کے بارے میں۔ تصویر یہ تعبیر پیدا کر سکتی ہے مگر بنانے والے کا ذہن پڑھنے نہیں دیتی۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Media",
+     "definition": "The forms and channels through which messages reach people, such as newspapers, radio, television, posters and online services."
+    },
+    {
+     "term": "Media literacy",
+     "definition": "Understanding and judging how messages are made and circulated, and taking part through thoughtful creation and communication. It is wider than spotting fake news."
+    },
+    {
+     "term": "Information literacy",
+     "definition": "Recognizing what you need to know, then finding relevant information, judging it and using it responsibly."
+    },
+    {
+     "term": "Media and information literacy",
+     "definition": "The two forms together, often shortened to MIL. They connect the message, the information need, the provider and the reader’s response."
+    },
+    {
+     "term": "Claim",
+     "definition": "A statement presented for acceptance. That the exchange starts at nine is a claim; a current and confirmed organizer’s schedule could support it."
+    },
+    {
+     "term": "Evidence",
+     "definition": "Information offered to support a claim. Keep it separate from the claim itself and from the source the claim or evidence came from."
+    },
+    {
+     "term": "Source",
+     "definition": "Where a claim or evidence comes from. The school office can be the source of a notice, while a family messaging group is the channel that carried it."
+    },
+    {
+     "term": "Visual literacy",
+     "definition": "Interpreting and creating meaning through images and visual arrangement. Colour, size and position are visual choices that can influence what we notice."
+    },
+    {
+     "term": "Multimodal literacy",
+     "definition": "Interpreting and creating texts that combine more than one way of making meaning. Naming the parts is only the beginning; the reader asks how they work together."
+    },
+    {
+     "term": "Mode",
+     "definition": "One way of making meaning in a text, for example written words, images, sound, movement or gesture. Modes can agree, add different information or conflict."
+    }
+   ],
+   "ur": [
+    {
+     "term": "میڈیا",
+     "definition": "وہ صورتیں اور ذرائع جن سے پیغامات لوگوں تک پہنچتے ہیں، جیسے اخبارات، ریڈیو، ٹیلی وژن، پوسٹر اور آن لائن خدمات۔"
+    },
+    {
+     "term": "میڈیا خواندگی",
+     "definition": "سمجھنا اور پرکھنا کہ پیغامات کیسے بنتے اور پھیلتے ہیں، نیز سوچ سمجھ کر تخلیق اور ابلاغ کے ذریعے حصہ لینا۔ یہ صرف جھوٹی خبریں پہچاننے تک محدود نہیں۔"
+    },
+    {
+     "term": "معلوماتی خواندگی",
+     "definition": "یہ پہچاننا کہ کیا جاننا ہے، پھر متعلقہ معلومات تلاش کرنا، انہیں پرکھنا اور ذمہ داری سے استعمال کرنا۔"
+    },
+    {
+     "term": "میڈیا اور معلوماتی خواندگی",
+     "definition": "دونوں صورتیں مل کر، جنہیں اکثر MIL کہا جاتا ہے۔ یہ پیغام، معلومات کی ضرورت، فراہم کنندہ اور قاری کے ردعمل کو جوڑتی ہیں۔"
+    },
+    {
+     "term": "دعویٰ",
+     "definition": "قبول کرنے کے لیے پیش کیا گیا بیان۔ مثلاً یہ کہ تبادلہ نو بجے شروع ہوتا ہے ایک دعویٰ ہے؛ منتظم کا موجودہ اور تصدیق شدہ شیڈول اس کی تائید کر سکتا ہے۔"
+    },
+    {
+     "term": "ثبوت",
+     "definition": "کسی دعوے کی تائید میں دی گئی معلومات۔ دعویٰ، ثبوت اور ماخذ تینوں کو الگ رکھنا چاہیے۔"
+    },
+    {
+     "term": "ماخذ",
+     "definition": "وہ جگہ جہاں سے دعویٰ یا ثبوت آتا ہے۔ اسکول کا دفتر نوٹس کا ماخذ ہو سکتا ہے، جبکہ خاندانی پیغام رسانی کا گروپ وہ ذریعہ ہے جس نے پیغام پہنچایا۔"
+    },
+    {
+     "term": "بصری خواندگی",
+     "definition": "تصاویر اور بصری ترتیب کے ذریعے معنی سمجھنا اور بنانا۔ رنگ، جسامت اور مقام بصری انتخاب ہیں جو قاری کی توجہ پر اثر ڈال سکتے ہیں۔"
+    },
+    {
+     "term": "کثیر طرز خواندگی",
+     "definition": "ایسے متون سمجھنا اور بنانا جن میں معنی بنانے کے ایک سے زیادہ طریقے ملیں۔ نام گنوانا اس کا صرف آغاز ہے؛ قاری پوچھے کہ حصے مل کر کیسے کام کرتے ہیں۔"
+    },
+    {
+     "term": "طرز",
+     "definition": "معنی بنانے کا ایک طریقہ، مثلاً تحریری الفاظ، تصاویر، آواز، حرکت یا اشارہ۔ طرز متفق ہو سکتے ہیں، الگ معلومات بڑھا سکتے ہیں یا متصادم ہو سکتے ہیں۔"
+    }
+   ]
+  }
+ }
+}

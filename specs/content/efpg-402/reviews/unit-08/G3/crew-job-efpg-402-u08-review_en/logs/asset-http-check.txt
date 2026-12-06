@@ -1,0 +1,10 @@
+# Direct HTTP verification of production assets (curl -s -o /dev/null -w '%{http_code} %{content_type} %{size_download}')
+# base: https://textbook.com.pk/img/figures/efpg-402/unit-08/  checked: 2026-11-29T23:02:44Z
+fig-U8-10.svg -> 200 image/svg+xml 4359
+fig-U8-10.dark.svg -> 200 image/svg+xml 4359
+fig-U8-11.webp -> 200 image/webp 112174
+fig-U8-12.webp -> 200 image/webp 107422
+fig-U8-13.webp -> 200 image/webp 136548
+fig-U8-14.webp -> 200 image/webp 92636
+fig-U8-15.webp -> 200 image/webp 93100
+fig-U8-16.webp -> 200 image/webp 115632

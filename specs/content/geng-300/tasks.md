@@ -21,7 +21,7 @@ G1 unit-spec affirmed at intake (D-2026-0019). G2 en-draft cleared by determinis
 | Unit 1 | G6 assets | ▢ | | |
 | Unit 1 | G7 publish | ▢ | | |
 | Unit 2 | G1 unit-spec | ✅ | auto:gates | intake D-2026-0019; content-spec status: approved |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-02/G2/20261115T024417317Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-02/G2/20261201T055747873Z-gates.json |
 | Unit 2 | G3 en-review | ▣ | | Advisory independent agy G3 **revise** (thread 24f6f754-39a8-4a44-9598-84808a1e86be): missing blueprint comparison item, RRQ 3 arithmetic discrepancy, and leaf subtopic U2-05 (making predictions) omitted. Report: `specs/content/geng-300/reviews/unit-02/G3/agent-g3-geng-300-u2-run24f6f754.json`. G3 stays open, unsigned (ADR-0019). |
 | Unit 2 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/geng-300/reviews/unit-02/G3/agent-g3-geng-300-u2-run24f6f754.json |
 | Unit 2 | G3 en-review | ▣ | agent:codex-g3-reviewer | advisory: escalate; final cycle: earlier substantive repairs verified; topic assessment minima, ERQ 3 stimulus, authority/provenance and current renders unresolved. advisory:specs/content/geng-300/reviews/unit-02/G3/20261028-codex-r1.json; unsigned, G3 open; owner escalation required (ADR-0019). |
@@ -30,7 +30,7 @@ G1 unit-spec affirmed at intake (D-2026-0019). G2 en-draft cleared by determinis
 | Unit 2 | G6 assets | ▢ | | |
 | Unit 2 | G7 publish | ▢ | | |
 | Unit 3 | G1 unit-spec | ✅ | auto:gates | intake D-2026-0019; content-spec status: approved |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-03/G2/20261123T155534537Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/geng-300/reviews/unit-03/G2/20261201T073206871Z-gates.json |
 | Unit 3 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory preflight: escalate; provenance, authority and render handoff pending. advisory:specs/content/geng-300/reviews/unit-03/G3/20261017-crew-preflight.json; not certification; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 3 | G4 ur-translation | ▢ | | English-only course |
 | Unit 3 | G5 ur-review | ▢ | | English-only course |
@@ -62,3 +62,5 @@ G1 unit-spec affirmed at intake (D-2026-0019). G2 en-draft cleared by determinis
 | Unit 4 | G3 en-review | ▢ | | advisory: revise; repairs applied; report specs/content/geng-300/reviews/unit-04/G3/20261108T203238Z-g3-desk-d45ca89b.json (fig-U4-1 geometry already repaired in 69e32dca7 and ab85b5815 and verified: measure-figure-text.mjs exits 0 for all unit-04 SVGs; source limitations already disclosed in topics 4.1-4.3 and the sources ledger; render-review not author-repairable under this job's build/server prohibition, needs a browser-capable host); G3 remains open and unsigned |
 | Unit 3 | G3 en-review | ⏳ | CMY | review:specs/content/geng-300/reviews/unit-03/G3/20261122T175629Z-g3-desk-0b752678.json |
 | Unit 3 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): fig-U3-3 did not render (malformed XML: bare ampersand); fixed, and "Q&A" now "Q and A" in its alt; the review above predates it; needs a fresh G3 run |
+| Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |

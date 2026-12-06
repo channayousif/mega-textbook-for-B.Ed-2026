@@ -173,6 +173,41 @@ Protected-path PRs keep this gate where it matters.
 **F. openclaw as a fifth worker** (LongCat via `openclaw agent --local`). Rejected by the owner:
 openclaw is needed as the communication channel, and LongCat is already covered by opencode.
 
+## Amendment 2026-11-30 (eighth worker: qwen)
+
+- **Eight workers, five families.** Adds `qwen` (`qwen -p --yolo --model <model>`, family `qwen`,
+  one slot) to the fleet. The model was pinned to `qwen4-max` when this amendment was written and is
+  routed per stage by [0039](0039-crew-model-routing-and-second-antigravity-account.md)'s amendment of
+  2026-11-30. Sections 2 and 3 name the 2026-10-17 fleet (four workers, opencode for
+  LongCat); as of this amendment `scripts/crew/workers.mjs` holds `claude`, `codex`, `agy`,
+  `agy_claude`, `agy2`, `agy2_claude`, `claude_crew` (Claude Code against api.longcat.chat on
+  LongCat-2.5, two slots) and `qwen`, over five families. `qwen` is the sixth separately-billed account.
+- **Fallback only, no re-ranking.** `qwen` is appended last in every chain that carries it, so it never
+  outranks a worker section 3 ranked. It takes a job only when every worker ahead of it is cooling or
+  down. That state was live when this amendment was ordered: 0 running, 26 queued, every worker cooling,
+  and agy not recoverable before 2026-12-03.
+- **Scope in two steps.** 21 of the 29 stages carried it when this was ordered: every stage whose chain
+  contains `claude`, except the MCP-bound media work. The second step landed the same day. `gflow`,
+  `youtube-uploader` and `gemini-notebook-studio` were copied from the claude config into
+  `~/.qwen/settings.json` (host-local, never committed) and verified with `qwen mcp list` and a headless
+  tool listing from a crew worktree, so the six media stages (`teaser_clips`, `media_assemble`,
+  `media_publish`, `studio_media`, `studio_publish`, and the legacy `audio_overview`) are now
+  `claude, claude_crew, qwen` and 27 of the 29 stages carry it. `illustrate` stays
+  `agy, codex`: ADR-0036 makes an image producer of a worker only when it can produce images, and qwen's
+  image models on the same plan are a separate call. `pr_review` stays `agy, agy2, codex`, which is the
+  reviewer account's non-anthropic rule, not a qwen limitation.
+- **Independence holds.** ADR-0019 is unchanged and this widens it rather than testing it:
+  `excludedFamilies` (`scripts/crew/crew.mjs`) drops only the producing family, so a qwen-authored unit
+  is reviewable by all four original families and qwen may review any of theirs. `tests/crew/worker-chains.test.mjs`
+  now pins that qwen is never index 0 of a chain, and that a review of Claude-authored work whose other
+  reviewers are down falls to qwen instead of stalling.
+- **Two operational caveats, both already foreshadowed in Consequences.** Quota detection is a text
+  regex written from Claude, Codex and agy wording, and qwen's limit message has not been observed yet,
+  so its first refusal may burn an attempt before `QUOTA_RE` classifies it. And the CLI prints a
+  yolo-without-sandbox warning at the head of every job log; it is informational, but the crew runs
+  jobs as this user, so a HOME-isolated qwen profile (as agy2 has) or a sandboxed worker profile is a
+  reasonable follow-up.
+
 ## References
 
 - Feature Spec: none (operations change)

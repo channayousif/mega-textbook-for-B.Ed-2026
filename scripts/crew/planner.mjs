@@ -40,6 +40,14 @@
  * author jobs stopped on "missing required input" and then collided on that file (GICP-400 Units
  * 1, 2 and 4, 2026-11-07 C6; EFMP-406 Units 2 to 5, 2026-11-03 C6). The first job writes the
  * overview, modelled on an existing course's, before its siblings are queued.
+ *
+ * On 2026-W48 M1 (dailies 2026-11-24 C5, 2026-11-25 C2, 2026-11-26 C2, 2026-11-27 C1 and
+ * 2026-11-28 C2): a review queued as soon as a unit reached main inspected a production deploy
+ * hours behind it, so `render-review` came back unavailable and an unresolved `uncertain` finding
+ * escalated. 18 review reports in five days across nine courses. `f.deployPending` asks the same
+ * question renderStep gives reviewers (the deployed SHA against HEAD on the unit's English dir,
+ * Urdu mirror and figure folder), so `review_en` and `review_ur` wait until the deploy includes
+ * the unit. Repair, translate and figure work are not bound to the render input and still run.
  */
 
 /** ADR-0019: at most two repair/review cycles per stage per submission. */
@@ -47,11 +55,13 @@ export const MAX_REVIEW_CYCLES = 2;
 
 /**
  * @param {object} u  content-status unit: { authored, gates: { G3, G5 }, figures }
- * @param {object} f  { bilingual, g3Report, g3Repaired, g3Cycles, g5Report, mirrorComplete }
+ * @param {object} f  { bilingual, g3Report, g3Repaired, g3Cycles, g5Report, mirrorComplete, deployPending }
  */
 export function stagesFor(u, f) {
   if (!u.authored) return ['author'];
   const need = [];
+  // A review needs the deployed render of the very commit it reviews (2026-W48 M1, see above).
+  const reviewHold = f.deployPending === true;
   // Kind decides the producer (ADR-0024/0029): schematics go to `figures` (SVG), illustrations to
   // `illustrate` (raster). The content status counts prompt-only rows without Kind, so until
   // 2026-11-03 an illustration queued no-op `figures` jobs and `illustrate` never ran at all.
@@ -63,14 +73,14 @@ export function stagesFor(u, f) {
   const unrepairedRevise = u.gates.G3 !== 'done' && f.g3Report?.disposition === 'revise' && !f.g3Repaired;
   const unrepairedEscalate = u.gates.G3 !== 'done' && f.g3Report?.disposition === 'escalate' && !f.g3Repaired;
   if (u.gates.G3 !== 'done') {
-    if (!f.g3Report) { if (!hold) need.push('review_en'); }
+    if (!f.g3Report) { if (!hold && !reviewHold) need.push('review_en'); }
     else if (unrepairedRevise) need.push('repair_en');
-    else if (!hold && (reReviewDue(f) || passStale(f))) need.push('review_en');
+    else if (!hold && !reviewHold && (reReviewDue(f) || passStale(f))) need.push('review_en');
   }
   if (f.bilingual) {
     if (!f.mirrorComplete) {
       if (!unrepairedRevise && !unrepairedEscalate) need.push('translate');
-    } else if (u.gates.G3 === 'done' && u.gates.G5 !== 'done' && !f.g5Report) need.push('review_ur');
+    } else if (u.gates.G3 === 'done' && u.gates.G5 !== 'done' && !f.g5Report && !reviewHold) need.push('review_ur');
   }
   return need;
 }
@@ -91,15 +101,15 @@ export function figureBacklog(rows) {
   return out;
 }
 
-/** Raster generation is serial (one lock, one image quota): keep one illustrate job in flight. */
+/**
+ * One illustrate job per image producer lane (agy, agy2, gflow, gflow2, codex, meta; resources.mjs IMAGE_LANES):
+ * each job is pinned to one producer at launch, so up to six units' images are made at once (owner,
+ * 2026-11-25: "different media producers in parallel, each producer max one slot").
+ */
+export const MAX_ILLUSTRATE = 6;
 export function limitIllustrate(added, inFlight) {
-  let slot = !inFlight.some((j) => j.stage === 'illustrate');
-  return added.filter((j) => {
-    if (j.stage !== 'illustrate') return true;
-    if (!slot) return false;
-    slot = false;
-    return true;
-  });
+  let slots = MAX_ILLUSTRATE - inFlight.filter((j) => j.stage === 'illustrate').length;
+  return added.filter((j) => j.stage !== 'illustrate' || slots-- > 0);
 }
 
 /**
@@ -229,7 +239,7 @@ export function authorQueue(unitsInSpec, onDisk, hasOverview) {
 /** Job states that are crew work in flight. `gate_red` and `blocked` wait on a person, so they never hold the crew. */
 export const IN_FLIGHT = ['queued', 'running', 'pr_open', 'ready', 'batched'];
 /** Media stages (scripts/crew/media.mjs) are course-level side work: they never start or focus a course. */
-export const isCorpusStage = (stage) => !/^(maint|intel|teaser|media|audio|social)_/.test(stage);
+export const isCorpusStage = (stage) => !/^(maint|intel|teaser|media|audio|studio|social|pack)_/.test(stage);
 
 /**
  * Figure and image work (SVG schematics, raster illustrations and their planning) is media

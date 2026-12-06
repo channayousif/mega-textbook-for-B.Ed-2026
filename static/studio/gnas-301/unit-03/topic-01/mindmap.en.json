@@ -1,0 +1,270 @@
+{
+ "label": "Air Pollution",
+ "children": [
+  {
+   "label": "Major Pollutants",
+   "children": [
+    {
+     "label": "Particulate Matter (PM10 & PM2.5)",
+     "children": [
+      {
+       "label": "Soot, dust, and droplets",
+       "children": []
+      },
+      {
+       "label": "Reaches deep into lungs",
+       "children": []
+      },
+      {
+       "label": "PM2.5 is invisible particle by particle",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Nitrogen Dioxide (NO2)",
+     "children": [
+      {
+       "label": "Fuel burning at high temperature",
+       "children": []
+      },
+      {
+       "label": "Engines and furnaces",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Sulfur Dioxide (SO2)",
+     "children": [
+      {
+       "label": "Fuel burning at high temperature",
+       "children": []
+      },
+      {
+       "label": "Engines and furnaces",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Carbon Monoxide (CO)",
+     "children": [
+      {
+       "label": "Colourless and odourless",
+       "children": []
+      },
+      {
+       "label": "Replaces oxygen in blood",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Ground-level Ozone (O3)",
+     "children": [
+      {
+       "label": "Not emitted directly",
+       "children": []
+      },
+      {
+       "label": "Formed by sunlight",
+       "children": []
+      },
+      {
+       "label": "Peaks on hot afternoons",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Lead (Pb)",
+     "children": [
+      {
+       "label": "From fuels and paints",
+       "children": []
+      },
+      {
+       "label": "Damages developing brain",
+       "children": []
+      },
+      {
+       "label": "No safe level",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Global Impact & Guidelines",
+   "children": [
+    {
+     "label": "4.2 million premature deaths annually (WHO 2019)",
+     "children": []
+    },
+    {
+     "label": "99% of population breathes unsafe air",
+     "children": []
+    },
+    {
+     "label": "WHO 2021 Global Air Quality Guidelines",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Case Study: Lahore Winter Smog",
+   "children": [
+    {
+     "label": "Causes",
+     "children": [
+      {
+       "label": "Vehicle exhaust",
+       "children": []
+      },
+      {
+       "label": "Brick kilns and industry",
+       "children": []
+      },
+      {
+       "label": "Waste burning",
+       "children": []
+      },
+      {
+       "label": "Regional crop-residue burning",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Weather Factors",
+     "children": [
+      {
+       "label": "Temperature inversion",
+       "children": []
+      },
+      {
+       "label": "Cold air trapped under warm air",
+       "children": []
+      },
+      {
+       "label": "Holds city's emissions",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Vulnerable Groups",
+     "children": [
+      {
+       "label": "Outdoor labourers",
+       "children": []
+      },
+      {
+       "label": "Street vendors",
+       "children": []
+      },
+      {
+       "label": "Traffic police",
+       "children": []
+      },
+      {
+       "label": "Pupils kept home on hazardous days",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Control Strategies Chain",
+   "children": [
+    {
+     "label": "At Source",
+     "children": [
+      {
+       "label": "Cleaner fuels",
+       "children": []
+      },
+      {
+       "label": "Upgraded kilns",
+       "children": []
+      },
+      {
+       "label": "Engine standards",
+       "children": []
+      },
+      {
+       "label": "Ending open burning",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "In Pathway",
+     "children": [
+      {
+       "label": "Dispersion helps minimally",
+       "children": []
+      },
+      {
+       "label": "Requires reducing emissions",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "At Receptor (School Level)",
+     "children": [
+      {
+       "label": "Monitoring Air Quality Index (AQI)",
+       "children": []
+      },
+      {
+       "label": "Properly fitted masks",
+       "children": []
+      },
+      {
+       "label": "Indoor air filtration",
+       "children": []
+      },
+      {
+       "label": "School closures on hazardous days",
+       "children": []
+      },
+      {
+       "label": "Adjusting sports timings",
+       "children": []
+      },
+      {
+       "label": "Asthma plans",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Common Misconceptions",
+   "children": [
+    {
+     "label": "Clean air means air you cannot see",
+     "children": []
+    },
+    {
+     "label": "Smog is only a winter problem",
+     "children": []
+    },
+    {
+     "label": "Smog is isolated to one city",
+     "children": []
+    },
+    {
+     "label": "The eye and the calendar measure air quality",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+$ npm run validate:content   (repo HEAD 12af7dee6, 2026-11-30T18:35:25.438Z)
+✓ Content validation passed.
+exit_code=0

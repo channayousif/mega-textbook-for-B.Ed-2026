@@ -1,0 +1,3 @@
+$ npm run check:figures   (repo HEAD 8ae96aeb8, 2026-12-01T00:54:23.963Z)
+✓ Figure gate passed (≥ 2 RENDERED figures per topic, a placed schematic per unit, well-formed, unique; manifest consistent; placed assets exist).
+exit_code=0

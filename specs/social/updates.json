@@ -331,7 +331,7 @@
    "id": "2026-11-23-feature-2",
    "kind": "feature",
    "date": "2026-11-23",
-   "state": "drafted",
+   "state": "posted",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -373,7 +373,820 @@
    "collected_at": "2026-11-23T15:34:15.242Z",
    "since": "2026-11-22T21:17:03.766Z",
    "card": "~/studio-media/social/2026-11-23-feature-2.jpg",
-   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-23-feature-2.jpg"
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-23-feature-2.jpg",
+   "approved": {
+    "by": "owner",
+    "at": "2026-11-26T04:59:17.682Z",
+    "via": "discord"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122111798259545614",
+     "url": "https://www.facebook.com/1404300426106517_122111798259545614",
+     "at": "2026-11-26T10:04:10.903Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18094764800222119",
+     "url": "https://www.instagram.com/p/DgM2OcpDqTZ/",
+     "at": "2026-11-26T10:04:10.903Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7531659055858262017",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7531659055858262017/",
+     "at": "2026-11-26T10:04:10.903Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-25-content",
+   "kind": "content",
+   "date": "2026-11-25",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "course",
+     "ids": [
+      "course:EFMP-409"
+     ],
+     "card_en": "New course: EFMP-409 Foundations of Education",
+     "card_ur": "نیا کورس: EFMP-409 تعلیم کی بنیادیں",
+     "en": "New course: EFMP-409 Foundations of Education. It is free to read on textbook.com.pk, unit by unit, for anyone training to teach.",
+     "ur": "نیا کورس: EFMP-409 تعلیم کی بنیادیں۔ یہ textbook.com.pk پر یونٹ وار مفت پڑھا جا سکتا ہے، ہر اس شخص کے لیے جو تدریس کی تربیت لے رہا ہے۔",
+     "link": "/semester-4/efmp-409/",
+     "date": "2026-11-25T07:20:35+05:00"
+    },
+    {
+     "type": "course",
+     "ids": [
+      "course:EFMP-408"
+     ],
+     "card_en": "New course: EFMP-408 Educational Assessment and Evaluation",
+     "card_ur": "نیا کورس: EFMP-408 تعلیمی جانچ اور تشخیص",
+     "en": "New course: EFMP-408 Educational Assessment and Evaluation. It is free to read on textbook.com.pk, unit by unit, for anyone training to teach.",
+     "ur": "نیا کورس: EFMP-408 تعلیمی جانچ اور تشخیص۔ یہ textbook.com.pk پر یونٹ وار مفت پڑھا جا سکتا ہے، ہر اس شخص کے لیے جو تدریس کی تربیت لے رہا ہے۔",
+     "link": "/semester-4/efmp-408/",
+     "date": "2026-11-24T21:22:57+05:00"
+    },
+    {
+     "type": "course",
+     "ids": [
+      "course:GENT-401"
+     ],
+     "card_en": "New course: GENT-401 Entrepreneurship",
+     "card_ur": "نیا کورس: GENT-401 کاروباری صلاحیت",
+     "en": "New course: GENT-401 Entrepreneurship. It is free to read on textbook.com.pk, unit by unit, for anyone training to teach.",
+     "ur": "نیا کورس: GENT-401 کاروباری صلاحیت۔ یہ textbook.com.pk پر یونٹ وار مفت پڑھا جا سکتا ہے، ہر اس شخص کے لیے جو تدریس کی تربیت لے رہا ہے۔",
+     "link": "/semester-4/gent-401/",
+     "date": "2026-11-24T07:36:03+05:00"
+    },
+    {
+     "type": "unit",
+     "ids": [
+      "unit:EFMP-409:4",
+      "unit:EFMP-409:3",
+      "unit:EFMP-409:2",
+      "unit:EFMP-409:1"
+     ],
+     "card_en": "EFMP-409 Foundations of Education: 4 new units",
+     "card_ur": "EFMP-409 تعلیم کی بنیادیں: 4 نئے یونٹ",
+     "en": "EFMP-409 Foundations of Education: 4 new units to read for free, on Philosophy of Education, The Foundations of Education, The History of Education and Islamic Perspectives on Education.",
+     "ur": "EFMP-409 تعلیم کی بنیادیں: 4 نئے یونٹ مفت پڑھنے کے لیے، ان موضوعات پر: تعلیم کا فلسفہ، تعلیم کی بنیادی بنیادیں، تعلیم کی تاریخ اور Islamic Perspectives on Education۔",
+     "link": "/semester-4/efmp-409/",
+     "date": "2026-11-25T12:24:22+05:00"
+    },
+    {
+     "type": "unit",
+     "ids": [
+      "unit:EFMP-408:5",
+      "unit:EFMP-408:6",
+      "unit:EFMP-408:3",
+      "unit:EFMP-408:2",
+      "unit:EFMP-408:1"
+     ],
+     "card_en": "EFMP-408 Educational Assessment and Evaluation: 5 new units",
+     "card_ur": "EFMP-408 تعلیمی جانچ اور تشخیص: 5 نئے یونٹ",
+     "en": "EFMP-408 Educational Assessment and Evaluation: 5 new units to read for free, on Unit 1: Understanding Assessment and Evaluation; Unit 2: Objectives, Alignment and the Principles of Good Assessment; Unit 3: Constructing Tests; Unit 5: Grading, Reporting and Interpreting Scores, and 1 more.",
+     "ur": "EFMP-408 تعلیمی جانچ اور تشخیص: 5 نئے یونٹ مفت پڑھنے کے لیے، ان موضوعات پر: یونٹ 1: تشخیص اور جائزے کی تفہیم؛ یونٹ 2: مقاصد، ہم آہنگی اور اچھی تشخیص کے اصول؛ یونٹ 3: آزمائش کی تیاری؛ یونٹ 5: گریڈنگ، رپورٹنگ اور نمبروں کی تشریح، اور 1 مزید۔",
+     "link": "/semester-4/efmp-408/",
+     "date": "2026-11-25T01:16:09+05:00"
+    }
+   ],
+   "more": 8,
+   "items": [
+    "course:EFMP-409",
+    "course:EFMP-408",
+    "course:GENT-401",
+    "unit:EFMP-409:4",
+    "unit:EFMP-409:3",
+    "unit:EFMP-409:2",
+    "unit:EFMP-409:1",
+    "unit:EFMP-408:5",
+    "unit:EFMP-408:6",
+    "unit:EFMP-408:3",
+    "unit:EFMP-408:2",
+    "unit:EFMP-408:1",
+    "unit:GENT-401:7",
+    "unit:GENT-401:5",
+    "unit:GENT-401:6",
+    "unit:GENT-401:3",
+    "unit:GENT-401:4",
+    "unit:GENT-401:2",
+    "unit:GENT-401:1",
+    "urdu:EFMP-409:3",
+    "urdu:EFMP-409:2",
+    "urdu:EFMP-409:1",
+    "urdu:EFMP-408:2",
+    "urdu:EFMP-408:5",
+    "urdu:EFMP-408:3",
+    "urdu:EFMP-408:6",
+    "urdu:EFMP-408:1",
+    "urdu:GENT-401:7",
+    "urdu:GENT-401:5",
+    "urdu:GENT-401:6",
+    "urdu:GENT-401:4",
+    "urdu:GENT-401:2",
+    "urdu:GENT-401:3",
+    "urdu:GENT-401:1",
+    "urdu:GCCE-400:7",
+    "figures:EFMP-304:6",
+    "figures:EFMP-304:5",
+    "figures:EFMP-303:6",
+    "figures:EFMP-301:7",
+    "figures:EFMP-301:4"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-25T13:47:37.714Z",
+   "since": "2026-11-23T15:34:15.242Z",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-25T14:04:32.640Z"
+   },
+   "card": "~/studio-media/social/2026-11-25-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-25-content.jpg",
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122111433993545614",
+     "url": "https://www.facebook.com/1404300426106517_122111433993545614",
+     "at": "2026-11-25T14:09:06.992Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18042592847652694",
+     "url": "https://www.instagram.com/p/DgKtdXuFDQB/",
+     "at": "2026-11-25T14:09:06.992Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7531358307014500352",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7531358307014500352/",
+     "at": "2026-11-25T14:09:06.992Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-25-feature",
+   "kind": "feature",
+   "date": "2026-11-25",
+   "state": "posted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:752"
+     ],
+     "en": "Study Studio: quiz questions imported for the first time are now drafts that a teacher can publish.",
+     "ur": "اسٹڈیو اسٹوڈیو: پہلی بار درج ہونے والے کوئز سوالات اب مسودات کے طور پر آتے ہیں جنہیں استاد شائع کر سکتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 752,
+     "card_en": "Study Studio: quiz drafts for teachers",
+     "card_ur": "اسٹوڈیو: استاد کے لیے کوئز مسودات"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:747"
+     ],
+     "en": "Home page: a small sign-up banner now invites signed-out visitors to make a free account, and can be dismissed.",
+     "ur": "ہوم پیج: ایک چھوٹا سائن اپ بینر غیر اندراج شدہ زائرین کو مفت اکاؤنٹ بنانے کی دعوت دیتا ہے، اور اسے ہٹایا جا سکتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 747,
+     "card_en": "Home page: dismissible sign-up banner",
+     "card_ur": "ہوم پیج: ہٹانے کے قابل سائن اپ بینر"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:743"
+     ],
+     "en": "Study Studio: each unit now has a presentation tab with a web slide deck and a PowerPoint download.",
+     "ur": "اسٹڈیو اسٹوڈیو: ہر یونٹ میں اب ایک پیشکش ٹیب ہے جس میں ویب سلائیڈ ڈیک اور پاورپوائنٹ ڈاؤن لوڈ شامل ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 743,
+     "card_en": "Study Studio: slide deck and PowerPoint",
+     "card_ur": "اسٹوڈیو: سلائیڈ ڈیک اور پاورپوائنٹ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:741"
+     ],
+     "en": "Study Studio: a flashcards tab now turns the reviewed glossary terms of each unit into cards to flip and shuffle.",
+     "ur": "اسٹڈیو اسٹوڈیو: فلیش کارڈز ٹیب اب ہر یونٹ کے نظرثانی شدہ لغت کے الفاظ کو پلٹنے اور ملانے کے قابل کارڈز میں بدل دیتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 741,
+     "card_en": "Study Studio: flashcards from the glossary",
+     "card_ur": "اسٹوڈیو: لغت سے فلیش کارڈز"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:752",
+    "pr:747",
+    "pr:743",
+    "pr:741"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-25T13:47:37.714Z",
+   "since": "2026-11-23T15:34:15.242Z",
+   "card": "~/studio-media/social/2026-11-25-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-25-feature.jpg",
+   "approved": {
+    "by": "owner",
+    "at": "2026-11-26T05:00:26.464Z",
+    "via": "discord_channel"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122111841033545614",
+     "url": "https://www.facebook.com/1404300426106517_122111841033545614",
+     "at": "2026-11-26T12:16:15.615Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "17969591046236119",
+     "url": "https://www.instagram.com/p/DgNFVvtjRT0/",
+     "at": "2026-11-26T12:16:15.615Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7531692293188403202",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7531692293188403202/",
+     "at": "2026-11-26T12:16:15.615Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-26-content",
+   "kind": "content",
+   "date": "2026-11-26",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "unit",
+     "ids": [
+      "unit:EFMP-409:5"
+     ],
+     "card_en": "EFMP-409 Unit 5: Education Reports and Policies",
+     "card_ur": "EFMP-409 یونٹ 5: تعلیمی رپورٹیں اور پالیسیاں",
+     "en": "EFMP-409 Foundations of Education, Unit 5: Education Reports and Policies, is now free to read.",
+     "ur": "EFMP-409 تعلیم کی بنیادیں، یونٹ 5: تعلیمی رپورٹیں اور پالیسیاں، اب مفت پڑھا جا سکتا ہے۔",
+     "link": "/semester-4/efmp-409/unit-05/",
+     "date": "2026-11-25T13:55:19+05:00"
+    },
+    {
+     "type": "urdu",
+     "ids": [
+      "urdu:EFMP-409:5",
+      "urdu:EFMP-409:4"
+     ],
+     "card_en": "EFMP-409 Foundations of Education: 2 units now in Urdu",
+     "card_ur": "EFMP-409 تعلیم کی بنیادیں: 2 یونٹ اب اردو میں",
+     "en": "2 units of EFMP-409 Foundations of Education can now be read in Urdu as well as English.",
+     "ur": "EFMP-409 تعلیم کی بنیادیں کے 2 یونٹ اب انگریزی کے ساتھ اردو میں بھی پڑھے جا سکتے ہیں۔",
+     "link": "/semester-4/efmp-409/",
+     "date": "2026-11-25T18:40:22+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "unit:EFMP-409:5",
+    "urdu:EFMP-409:5",
+    "urdu:EFMP-409:4"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-26T12:34:45.959Z",
+   "since": "2026-11-25T13:47:37.714Z",
+   "card": "~/studio-media/social/2026-11-26-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-26-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-26T12:35:12.350Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122111891757545614",
+     "url": "https://www.facebook.com/1404300426106517_122111891757545614",
+     "at": "2026-11-26T14:35:17.334Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18122780855084835",
+     "url": "https://www.instagram.com/p/DgNVPzvCQdN/",
+     "at": "2026-11-26T14:35:17.334Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7531727283217133569",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7531727283217133569/",
+     "at": "2026-11-26T14:35:17.334Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-28-content",
+   "kind": "content",
+   "date": "2026-11-28",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "course",
+     "ids": [
+      "course:EFPG-402"
+     ],
+     "card_en": "New course: EFPG-402 Teaching of Science",
+     "card_ur": "نیا کورس: EFPG-402 سائنس کی تدریس",
+     "en": "New course: EFPG-402 Teaching of Science. It is free to read on textbook.com.pk, unit by unit, for anyone training to teach.",
+     "ur": "نیا کورس: EFPG-402 سائنس کی تدریس۔ یہ textbook.com.pk پر یونٹ وار مفت پڑھا جا سکتا ہے، ہر اس شخص کے لیے جو تدریس کی تربیت لے رہا ہے۔",
+     "link": "/semester-4/efpg-402/",
+     "date": "2026-11-27T11:25:31+05:00"
+    },
+    {
+     "type": "unit",
+     "ids": [
+      "unit:EFPG-402:8",
+      "unit:EFPG-402:6",
+      "unit:EFPG-402:7",
+      "unit:EFPG-402:5",
+      "unit:EFPG-402:4",
+      "unit:EFPG-402:3",
+      "unit:EFPG-402:2",
+      "unit:EFPG-402:1"
+     ],
+     "card_en": "EFPG-402 Teaching of Science: 8 new units",
+     "card_ur": "EFPG-402 سائنس کی تدریس: 8 نئے یونٹ",
+     "en": "EFPG-402 Teaching of Science: 8 new units to read for free, on Unit 1: Nature and Importance of Science; Unit 2: Science Curriculum and Textbook; Unit 3: Methods and Approaches of Teaching Science; Unit 4: Teaching-Learning Resources, and 4 more.",
+     "ur": "EFPG-402 سائنس کی تدریس: 8 نئے یونٹ مفت پڑھنے کے لیے، ان موضوعات پر: یونٹ 1: سائنس کی نوعیت اور اہمیت؛ یونٹ 2: سائنس کا نصاب اور درسی کتاب؛ یونٹ 3: سائنس پڑھانے کے طریقے اور انداز؛ یونٹ 4: تدریسی اور تعلیمی وسائل، اور 4 مزید۔",
+     "link": "/semester-4/efpg-402/",
+     "date": "2026-11-27T19:06:48+05:00"
+    },
+    {
+     "type": "unit",
+     "ids": [
+      "unit:EFPC-411:3",
+      "unit:EFPC-411:2"
+     ],
+     "card_en": "EFPC-411 School Observation: 2 new units",
+     "card_ur": "EFPC-411 اسکول کا مشاہدہ: 2 نئے یونٹ",
+     "en": "EFPC-411 School Observation: 2 new units to read for free, on Unit 2: School Placement Observation Tasks and Unit 3: The Observation Portfolio and Reflective Practice.",
+     "ur": "EFPC-411 اسکول کا مشاہدہ: 2 نئے یونٹ مفت پڑھنے کے لیے، ان موضوعات پر: یونٹ 2: اسکول پلیسمنٹ کے مشاہداتی کام اور یونٹ 3: مشاہداتی پورٹ فولیو اور تاملی مشق۔",
+     "link": "/semester-4/efpc-411/",
+     "date": "2026-11-27T08:19:28+05:00"
+    },
+    {
+     "type": "urdu",
+     "ids": [
+      "urdu:EFPG-402:8",
+      "urdu:EFPG-402:7",
+      "urdu:EFPG-402:6",
+      "urdu:EFPG-402:5",
+      "urdu:EFPG-402:3",
+      "urdu:EFPG-402:4",
+      "urdu:EFPG-402:2",
+      "urdu:EFPG-402:1"
+     ],
+     "card_en": "EFPG-402 Teaching of Science: 8 units now in Urdu",
+     "card_ur": "EFPG-402 سائنس کی تدریس: 8 یونٹ اب اردو میں",
+     "en": "8 units of EFPG-402 Teaching of Science can now be read in Urdu as well as English.",
+     "ur": "EFPG-402 سائنس کی تدریس کے 8 یونٹ اب انگریزی کے ساتھ اردو میں بھی پڑھے جا سکتے ہیں۔",
+     "link": "/semester-4/efpg-402/",
+     "date": "2026-11-27T23:52:19+05:00"
+    },
+    {
+     "type": "urdu",
+     "ids": [
+      "urdu:EFPC-411:3",
+      "urdu:EFPC-411:2",
+      "urdu:EFPC-411:1"
+     ],
+     "card_en": "EFPC-411 School Observation: 3 units now in Urdu",
+     "card_ur": "EFPC-411 اسکول کا مشاہدہ: 3 یونٹ اب اردو میں",
+     "en": "3 units of EFPC-411 School Observation can now be read in Urdu as well as English.",
+     "ur": "EFPC-411 اسکول کا مشاہدہ کے 3 یونٹ اب انگریزی کے ساتھ اردو میں بھی پڑھے جا سکتے ہیں۔",
+     "link": "/semester-4/efpc-411/",
+     "date": "2026-11-27T10:17:04+05:00"
+    }
+   ],
+   "more": 7,
+   "items": [
+    "course:EFPG-402",
+    "unit:EFPG-402:8",
+    "unit:EFPG-402:6",
+    "unit:EFPG-402:7",
+    "unit:EFPG-402:5",
+    "unit:EFPG-402:4",
+    "unit:EFPG-402:3",
+    "unit:EFPG-402:2",
+    "unit:EFPG-402:1",
+    "unit:EFPC-411:3",
+    "unit:EFPC-411:2",
+    "urdu:EFPG-402:8",
+    "urdu:EFPG-402:7",
+    "urdu:EFPG-402:6",
+    "urdu:EFPG-402:5",
+    "urdu:EFPG-402:3",
+    "urdu:EFPG-402:4",
+    "urdu:EFPG-402:2",
+    "urdu:EFPG-402:1",
+    "urdu:EFPC-411:3",
+    "urdu:EFPC-411:2",
+    "urdu:EFPC-411:1",
+    "teaser:efmp-407-ur",
+    "teaser:efmp-406-ur",
+    "figures:GSOS-301:4",
+    "figures:GSOS-301:3",
+    "figures:GSOS-301:2",
+    "figures:GSOS-301:1",
+    "figures:GQUR-301:15",
+    "figures:GQUR-301:16",
+    "figures:GQUR-301:14",
+    "figures:GQUR-301:13",
+    "figures:GQUR-301:12",
+    "figures:GQUR-301:11",
+    "figures:GQUR-301:10",
+    "figures:GQUR-301:8",
+    "figures:GQUR-301:7",
+    "figures:GQUR-301:6",
+    "figures:GICT-300:1",
+    "figures:GENG-301:4",
+    "updated:GENG-301:4",
+    "review:EFPC-411:2:G3"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-28T10:02:14.177Z",
+   "since": "2026-11-26T12:34:45.959Z",
+   "card": "~/studio-media/social/2026-11-28-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-28-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-28T10:04:07.112Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122112600873545614",
+     "url": "https://www.facebook.com/1404300426106517_122112600873545614",
+     "at": "2026-11-28T10:04:42.655Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18360602017171613",
+     "url": "https://www.instagram.com/p/DgR_319nYHj/",
+     "at": "2026-11-28T10:04:42.655Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7532383965165547520",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7532383965165547520/",
+     "at": "2026-11-28T10:04:42.655Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-28-feature",
+   "kind": "feature",
+   "date": "2026-11-28",
+   "state": "posted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:935"
+     ],
+     "en": "Decisions page: see what the crew is waiting on and approve it in one place.",
+     "ur": "فیصلوں کا صفحہ: طاقم کو جو آپ کی ضرورت ہے وہ ایک جگہ دیکھیں اور منظور کریں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 935,
+     "card_en": "Decisions page: approve crew work in one place",
+     "card_ur": "فیصلوں کا صفحہ: طاقم کا کام ایک جگہ منظور کریں"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:900"
+     ],
+     "en": "Study page: GQUR-301 Topic 10.2 now shows a bar chart drawn from its own data.",
+     "ur": "مطالعہ صفحہ: GQUR-301 موضوع 10.2 اب اپنے ڈیٹا سے بنا بار چارٹ دکھاتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 900,
+     "card_en": "GQUR-301 Topic 10.2: data-driven chart",
+     "card_ur": "GQUR-301 موضوع 10.2: ڈیٹا سے بنا چارٹ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:898"
+     ],
+     "en": "Figures on phones: tap View full size to open a wide diagram full width and zoom in.",
+     "ur": "فون پر خاکے: چوڑا خاکہ پوری جسامت میں کھول کر بڑا کر کے دیکھا جا سکتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 898,
+     "card_en": "Phones: wide figures open full size",
+     "card_ur": "فون پر: چوڑے خاکے پوری جسامت میں"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:896"
+     ],
+     "en": "Unit assessments: questions appear as cards with one MCQ set, not two repeats.",
+     "ur": "یونٹ امتحان: سوالات اب کارڈ کی شکل میں ہیں اور MCQ ایک ہی سیٹ دکھاتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 896,
+     "card_en": "Assessments: question cards, one MCQ set",
+     "card_ur": "امتحان: سوال کارڈ، ایک MCQ سیٹ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:894"
+     ],
+     "en": "Untranslated pages: the Urdu toggle is greyed out and explains itself in a callout.",
+     "ur": "غیر ترجمہ شدہ صفحات: اردو ٹوگل اب بے رنگ ہے اور وضاحتی پیغام دکھاتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 894,
+     "card_en": "Urdu toggle greyed on untranslated pages",
+     "card_ur": "غیر ترجمہ صفحات: اردو ٹوگل بے رنگ"
+    }
+   ],
+   "more": 1,
+   "items": [
+    "pr:935",
+    "pr:900",
+    "pr:898",
+    "pr:896",
+    "pr:894",
+    "pr:893"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-28T10:02:14.177Z",
+   "since": "2026-11-26T12:34:45.959Z",
+   "card": "~/studio-media/social/2026-11-28-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-28-feature.jpg",
+   "approved": {
+    "by": "owner",
+    "at": "2026-12-01T07:48:30.701Z",
+    "via": "web"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122116016601545614",
+     "url": "https://www.facebook.com/1404300426106517_122116016601545614",
+     "at": "2026-12-06T17:32:21.698Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18117401525618906",
+     "url": "https://www.instagram.com/p/DgnZdocjPQw/",
+     "at": "2026-12-06T17:32:21.698Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7535395723794595840",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7535395723794595840/",
+     "at": "2026-12-06T17:32:21.698Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-30-content",
+   "kind": "content",
+   "date": "2026-11-30",
+   "state": "rejected",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:gicp-400-ur",
+      "teaser:efpg-401-ur"
+     ],
+     "card_en": "2 new 30-second course videos in Urdu",
+     "card_ur": "2 نئی 30 سیکنڈ کی کورس ویڈیوز اردو میں",
+     "en": "2 new 30-second videos on YouTube, in Urdu, introduce GICP-400 Ideology and Constitution of Pakistan and EFPG-401 Teaching of English.",
+     "ur": "یوٹیوب پر اردو میں 2 نئے 30 سیکنڈ کے تعارفی ویڈیو: GICP-400 نظریہ اور آئینِ پاکستان اور EFPG-401 انگریزی کی تدریس۔",
+     "link": "https://youtube.com/shorts/moAasL2nNZs",
+     "date": "2026-11-28T11:03:21Z"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GSOS-301:6",
+      "figures:GSOS-301:5"
+     ],
+     "card_en": "GSOS-301 Social Science (Sociology): 6 new diagrams",
+     "card_ur": "GSOS-301 سماجی علوم (عمرانیات): 6 نئے خاکے",
+     "en": "6 new pictures and diagrams in GSOS-301 Social Science (Sociology) make the ideas easier to see and understand.",
+     "ur": "GSOS-301 سماجی علوم (عمرانیات) میں 6 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-2/gsos-301/",
+     "date": "2026-11-28T15:44:06+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:gicp-400-ur",
+    "teaser:efpg-401-ur",
+    "figures:GSOS-301:6",
+    "figures:GSOS-301:5"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-29T22:32:30.382Z",
+   "since": "2026-11-28T10:02:14.177Z",
+   "rejected": {
+    "note": "regenerate: teaser highlight linked to YouTube, which check refuses; fixed highlight() to fall back to the site home (posted teasers used /)",
+    "at": "2026-11-29T22:36:09.062Z"
+   }
+  },
+  {
+   "id": "2026-11-30-content-2",
+   "kind": "content",
+   "date": "2026-11-30",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:gicp-400-ur",
+      "teaser:efpg-401-ur"
+     ],
+     "card_en": "2 new 30-second course videos in Urdu",
+     "card_ur": "2 نئی 30 سیکنڈ کی کورس ویڈیوز اردو میں",
+     "en": "2 new 30-second videos on YouTube, in Urdu, introduce GICP-400 Ideology and Constitution of Pakistan and EFPG-401 Teaching of English.",
+     "ur": "یوٹیوب پر اردو میں 2 نئے 30 سیکنڈ کے تعارفی ویڈیو: GICP-400 نظریہ اور آئینِ پاکستان اور EFPG-401 انگریزی کی تدریس۔",
+     "link": "/",
+     "date": "2026-11-28T11:03:21Z"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GSOS-301:6",
+      "figures:GSOS-301:5"
+     ],
+     "card_en": "GSOS-301 Social Science (Sociology): 6 new diagrams",
+     "card_ur": "GSOS-301 سماجی علوم (عمرانیات): 6 نئے خاکے",
+     "en": "6 new pictures and diagrams in GSOS-301 Social Science (Sociology) make the ideas easier to see and understand.",
+     "ur": "GSOS-301 سماجی علوم (عمرانیات) میں 6 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-2/gsos-301/",
+     "date": "2026-11-28T15:44:06+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:gicp-400-ur",
+    "teaser:efpg-401-ur",
+    "figures:GSOS-301:6",
+    "figures:GSOS-301:5"
+   ],
+   "link": "/",
+   "collected_at": "2026-11-29T22:36:22.600Z",
+   "since": "2026-11-28T10:02:14.177Z",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-29T22:36:32.589Z"
+   },
+   "card": "~/studio-media/social/2026-11-30-content-2.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-30-content-2.jpg",
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122113234941545614",
+     "url": "https://www.facebook.com/1404300426106517_122113234941545614",
+     "at": "2026-11-29T22:38:00.159Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18033522416693128",
+     "url": "https://www.instagram.com/p/DgV63_Zj6xy/",
+     "at": "2026-11-29T22:38:00.159Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7532935925132107776",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7532935925132107776/",
+     "at": "2026-11-29T22:38:00.159Z"
+    }
+   }
+  },
+  {
+   "id": "2026-11-30-content-3",
+   "kind": "content",
+   "date": "2026-11-30",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "updated",
+     "ids": [
+      "updated:GUHQ-301:3",
+      "updated:GUHQ-301:2"
+     ],
+     "card_en": "GUHQ-301 Fehm-e-Quran - I: 2 units improved",
+     "card_ur": "GUHQ-301 فہمِ قرآن - I: 2 یونٹ بہتر",
+     "en": "2 units of GUHQ-301 Fehm-e-Quran - I were revised and improved.",
+     "ur": "GUHQ-301 فہمِ قرآن - I کے 2 یونٹوں میں نظرثانی کر کے انہیں بہتر بنایا گیا۔",
+     "link": "/semester-3/guhq-301/",
+     "date": "2026-11-30T12:30:56+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "updated:GUHQ-301:3",
+    "updated:GUHQ-301:2"
+   ],
+   "link": "/semester-3/guhq-301/",
+   "collected_at": "2026-11-30T10:19:44.597Z",
+   "since": "2026-11-29T22:36:22.600Z",
+   "card": "~/studio-media/social/2026-11-30-content-3.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-11-30-content-3.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-11-30T10:21:57.102Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122113423401545614",
+     "url": "https://www.facebook.com/1404300426106517_122113423401545614",
+     "at": "2026-11-30T10:22:25.486Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18510836974098318",
+     "url": "https://www.instagram.com/p/DgXLfhWjOKT/",
+     "at": "2026-11-30T10:22:25.486Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7533113198682513409",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7533113198682513409/",
+     "at": "2026-11-30T10:22:25.486Z"
+    }
+   }
   }
  ]
 }

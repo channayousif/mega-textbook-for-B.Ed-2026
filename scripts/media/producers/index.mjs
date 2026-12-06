@@ -21,8 +21,8 @@ import { save } from '../ledger.mjs';
 
 /** Producers per medium, in fallback order. */
 export const REGISTRY = {
-  image: ['agy', 'gflow', 'codex'],
-  clip: ['gflow.video', 'manual.flow'],
+  image: ['gemini', 'gemini2', 'agy', 'agy2', 'gflow', 'gflow2', 'codex', 'meta'],
+  clip: ['gflow.video', 'gflow2.video', 'manual.flow'],
   overview: ['nlm'],
   schematic: ['codex', 'claude'],
 };

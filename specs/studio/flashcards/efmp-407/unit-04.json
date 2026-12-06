@@ -1,0 +1,264 @@
+{
+ "course": "EFMP-407",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Project-based learning",
+     "definition": "Organises learning around an extended question and a purposeful product or action: pupils investigate, make choices, produce something for an audience and reflect on what they learned. Making a model or poster can be part of a project but is not enough by itself."
+    },
+    {
+     "term": "Inquiry-based learning",
+     "definition": "Begins with a question that learners investigate using evidence, and its immediate aim is a justified explanation, though it may lead to a project or action. A useful question is limited enough to investigate and open enough that evidence matters."
+    },
+    {
+     "term": "Driving question",
+     "definition": "The question a project is built around. In the worked Hyderabad project it asks how the class could reduce disposable snack wrapping without making lunch harder for anyone."
+    },
+    {
+     "term": "Guided inquiry",
+     "definition": "Inquiry that includes teacher support: the teacher can supply the question, choose safe materials and model a method while leaving pupils to interpret the evidence. Freedom without a usable question or method can produce confusion rather than independence."
+    },
+    {
+     "term": "Practice data",
+     "definition": "Counts a teacher prepares for a task instead of measuring results. The worked data gives 18 wrappers on Monday, 20 on Tuesday and 16 on Wednesday after the same break, with a total of 54 and a mean of 18 per break."
+    },
+    {
+     "term": "Claim, evidence and reasoning",
+     "definition": "The three-part account the teacher models after an inquiry. The claim states the limited conclusion, the evidence names the counts and observation period, and the reasoning explains why comparable counts support the comparison."
+    },
+    {
+     "term": "Limitation",
+     "definition": "What the evidence cannot settle, such as who dropped the wrappers or why. Stating a limitation marks the boundary of what that evidence can support and is not a reason to abandon the evidence."
+    },
+    {
+     "term": "Individual explanation",
+     "definition": "A short explanation collected from each pupil alongside the group product. It shows whether the quieter pupil understands the evidence even when another pupil delivered the presentation, because a polished display can hide uneven participation."
+    },
+    {
+     "term": "Pluralistic teaching",
+     "definition": "Teaching that takes more than one perspective seriously. Examined with holistic content by Boeve-de Pauw and colleagues (2015), whose Swedish school study gives reasons to examine how teaching works rather than assume a sustainability label guarantees learning."
+    },
+    {
+     "term": "Evidence-based learning",
+     "definition": "Learning that rests on investigated evidence. It can be participatory without exposing children to risk or shame, so an investigation should not turn into blame or require children to disclose family spending."
+    }
+   ],
+   "ur": [
+    {
+     "term": "منصوبے پر مبنی سیکھنا",
+     "definition": "سیکھنے کو ایسے سوال کے گرد ترتیب دیتا ہے جس پر کچھ عرصہ کام کیا جائے اور جو کسی بامقصد حاصلِ کار یا عمل سے جڑا ہو۔ بچے تحقیق کرتے ہیں، انتخاب کرتے ہیں، کسی سامع کے لیے کچھ تیار کرتے ہیں اور سیکھے پر غور کرتے ہیں۔ ماڈل یا پوسٹر بنانا منصوبے کا حصہ ہو سکتا ہے، مگر اکیلا کافی نہیں۔"
+    },
+    {
+     "term": "تحقیق پر مبنی سیکھنا",
+     "definition": "ایک سوال سے شروع ہوتا ہے جس کی تحقیق سیکھنے والے شواہد کے ذریعے کرتے ہیں، اور اس کا فوری مقصد ایک مدلل وضاحت ہے، اگرچہ یہ کسی منصوبے یا عمل تک بھی لے جا سکتا ہے۔ مفید سوال اتنا محدود ہو کہ اس کی تحقیق ہو سکے اور اتنا کھلا کہ شواہد کی اہمیت برقرار رہے۔"
+    },
+    {
+     "term": "رہنما سوال",
+     "definition": "وہ سوال جس کے گرد منصوبہ ترتیب پایا۔ حیدرآباد کے حل شدہ منصوبے میں یہ پوچھتا ہے کہ جماعت ایک بار استعمال ہونے والی اسنیکس کی پیکنگ کیسے کم کر سکتی ہے، اس طرح کہ کسی کے لیے دوپہر کا کھانا مشکل نہ ہو۔"
+    },
+    {
+     "term": "رہنمائی میں تحقیق",
+     "definition": "ایسی تحقیق جس میں استاد کی مدد شامل ہو۔ استاد سوال دے سکتا ہے، محفوظ سامان منتخب کر سکتا ہے اور طریقے کا نمونہ دکھا سکتا ہے، جبکہ شواہد کی تشریح بچوں پر چھوڑ دیتا ہے۔ قابلِ استعمال سوال یا طریقے کے بغیر آزادی خود مختاری کے بجائے الجھن پیدا کرتی ہے۔"
+    },
+    {
+     "term": "مشقی اعداد و شمار",
+     "definition": "وہ گنتیاں جو استاد کسی کام کے لیے خود تیار کرتی ہے، ناپے ہوئے نتائج نہیں۔ حل شدہ مشقی اعداد و شمار میں پیر کو 18، منگل کو 20 اور بدھ کو 16 ریپر ہیں، جن کا کل 54 اور اوسط فی وقفہ 18 ہے۔"
+    },
+    {
+     "term": "دعویٰ، شواہد اور استدلال",
+     "definition": "تین حصوں کا وہ بیان جس کا نمونہ استاد تحقیق کے بعد دکھاتے ہیں۔ دعویٰ محدود نتیجہ بیان کرتا ہے، شواہد گنتیوں اور مشاہدے کی مدت کا ذکر کرتے ہیں، اور استدلال سمجھاتا ہے کہ ملتی جلتی گنتیاں موازنے کی حمایت کیوں کرتی ہیں۔"
+    },
+    {
+     "term": "سرحد",
+     "definition": "وہ بات جو شواہد طے نہیں کر پاتے، جیسے ریپر کس نے گرائے یا کیوں۔ حد بیان کرنا اُس سرحد کی نشاندہی ہے جہاں تک شواہد کسی بات کی حمایت کر سکتے ہیں، اور یہ شواہد چھوڑ دینے کی وجہ نہیں بنتی۔"
+    },
+    {
+     "term": "انفرادی وضاحت",
+     "definition": "ہر بچے سے گروہ کے حاصلِ کار کے ساتھ جمع کی گئی مختصر وضاحت۔ یہ دکھاتی ہے کہ خاموش رہنے والا بچہ شواہد سمجھتا ہے یا نہیں، چاہے پیشکش کسی اور بچے نے دی ہو، کیونکہ چمکدار نمائش غیر مساوی شرکت کو چھپا سکتی ہے۔"
+    },
+    {
+     "term": "کثیر نقطۂ نظر تدریس",
+     "definition": "ایسی تدریس جو ایک سے زیادہ نقطۂ نظر کو سنجیدگی سے لے۔ Boeve-de Pauw اور ساتھی (2015) اسے جامع مواد کے ساتھ پرکھتے ہیں، اور سویڈن کے اسکولوں پر ان کا مطالعہ یہ جانچنے کی وجہ دیتا ہے کہ تدریس کیسے کام کرتی ہے، نہ یہ کہ پائیداری کا لیبل سیکھنے کی ضمانت ہے۔"
+    },
+    {
+     "term": "شواہد پر مبنی سیکھنا",
+     "definition": "سیکھنا جو جانچے گئے شواہد پر ٹکا ہو۔ یہ بچوں کو خطرے یا شرمندگی میں ڈالے بغیر شراکتی ہو سکتا ہے، اس لیے تحقیق کو الزام تراشی میں نہ بدلیں اور بچوں سے خاندانی اخراجات بتانے کا تقاضا نہ کریں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Systems thinking",
+     "definition": "Studying how parts interact to produce a pattern. A system is a set of connected parts considered together for a purpose, and thinking in systems adds how one part affects another, what feeds back and what lies outside the class’s current view."
+    },
+    {
+     "term": "Boundary",
+     "definition": "The limit of what the class includes in its model, such as the gate area during school breaks rather than the whole city’s waste system. A boundary makes work manageable; it does not mean that outside influences disappear."
+    },
+    {
+     "term": "Causal link",
+     "definition": "States how a change in one factor could change another. A positive link means the two quantities move in the same direction, other things being equal, and a negative link means they move in opposite directions."
+    },
+    {
+     "term": "Feedback loop",
+     "definition": "A cycle whose effects return to the first factor: more uncollected plastic raises clean-up work, less time for bin checks follows, and less timely collection increases uncollected plastic again. A circular drawing alone does not establish that such a loop exists."
+    },
+    {
+     "term": "Reinforcing loop",
+     "definition": "A cycle whose effects strengthen the starting change. Trace every arrow before naming one: more uncollected plastic leads to more workload, then less time for checks, then more uncollected plastic, so the final direction matches the start."
+    },
+    {
+     "term": "Delay",
+     "definition": "A gap between an action and a visible effect. A new reporting routine may take time to become familiar, so one unchanged observation does not prove failure and one unusually clean day does not prove success."
+    },
+    {
+     "term": "Futures thinking",
+     "definition": "Exploring different ways a situation could develop and what present choices might contribute to them; it deals with uncertainty explicitly. It is not fortune-telling: a classroom scenario is a reasoned account of what could happen under stated conditions."
+    },
+    {
+     "term": "Probable future",
+     "definition": "What seems likely if stated current conditions continue. In the worked example recurring litter near the gate is probable, because the record shows repeated overflow and no change in collection."
+    },
+    {
+     "term": "Possible future",
+     "definition": "An alternative that could happen under different conditions, such as a regular adult collection arrangement that reduces overflow, assuming the school can secure it."
+    },
+    {
+     "term": "Preferable future",
+     "definition": "A future people judge worth working toward, with reasons. The worked scenario combines less disposable wrapping, reliable collection and fair access to food because it considers cleanliness, affordability and workload together."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نظامی سوچ",
+     "definition": "یہ مطالعہ کہ حصے آپس میں کیسے عمل کر کے کوئی نمونہ پیدا کرتے ہیں۔ نظام آپس میں جڑے حصوں کا مجموعہ ہے جسے کسی مقصد کے لیے ساتھ دیکھا جائے؛ نظامی سوچ یہ بھی دیکھتی ہے کہ ایک حصہ دوسرے پر کیسے اثر ڈالتا ہے، کیا چیز لوٹ کر اثر ڈالتی ہے، اور کیا جماعت کے دائرۂ نظر سے باہر ہے۔"
+    },
+    {
+     "term": "حد",
+     "definition": "وہ دائرہ جس تک جماعت اپنے ماڈل میں چیزیں شامل کرتی ہے، جیسے پورے شہر کے کچرے کے نظام کے بجائے اسکول کے وقفوں کے دوران گیٹ کا علاقہ۔ حد کام کو قابلِ انتظام بناتی ہے؛ اس کا مطلب یہ نہیں کہ باہر کے اثرات ختم ہو جاتے ہیں۔"
+    },
+    {
+     "term": "سببی ربط",
+     "definition": "بیان کرتا ہے کہ ایک عامل میں تبدیلی دوسرے عامل کو کیسے بدل سکتی ہے۔ مثبت ربط کا مطلب ہے کہ دونوں مقداریں، باقی سب کچھ یکساں رہے تو، ایک ہی سمت میں بدلتی ہیں، اور منفی ربط کا مطلب ہے کہ وہ مخالف سمتوں میں بدلتی ہیں۔"
+    },
+    {
+     "term": "بازگشتی چکر",
+     "definition": "وہ چکر جس کے اثرات پہلے عامل تک لوٹ آتے ہیں: نہ اٹھایا گیا زیادہ پلاسٹک صفائی کا کام بڑھاتا ہے، پھر کوڑے دان جانچنے کے لیے کم وقت بچتا ہے، اور کم بروقت اٹھانا پلاسٹک مزید بڑھا دیتا ہے۔ گول خاکہ اکیلا اس چکر کے موجود ہونے کا ثبوت نہیں۔"
+    },
+    {
+     "term": "تبدیلی کو تقویت دینے والا چکر",
+     "definition": "ایسا چکر جس کے اثرات ابتدائی تبدیلی کو مضبوط کریں۔ نام دینے سے پہلے ہر تیر کا سراغ لگائیں: زیادہ پلاسٹک سے زیادہ کام، پھر جانچ کے لیے کم وقت، پھر زیادہ پلاسٹک، یعنی آخری سمت آغاز سے مل جاتی ہے۔"
+    },
+    {
+     "term": "تاخیر",
+     "definition": "کسی عمل اور اس کے نظر آنے والے اثر کے درمیان وقفہ۔ اطلاع دینے کے نئے معمول سے مانوس ہونے میں وقت لگ سکتا ہے، اس لیے ایک غیر تبدیل شدہ مشاہدہ ناکامی ثابت نہیں کرتا اور ایک غیر معمولی صاف دن کامیابی ثابت نہیں کرتا۔"
+    },
+    {
+     "term": "مستقبل کے بارے میں سوچ",
+     "definition": "یہ جائزہ کہ کوئی صورتِ حال کن مختلف طریقوں سے آگے بڑھ سکتی ہے اور موجودہ انتخاب ان میں کیا کردار دے سکتے ہیں؛ یہ غیر یقینی صورتِ حال سے کھل کر نمٹتی ہے۔ یہ قسمت کا حال بتانا نہیں: جماعت کا منظرنامہ بیان کردہ شرائط کے تحت ممکنہ واقعات کا مدلل بیان ہے۔"
+    },
+    {
+     "term": "متوقع مستقبل",
+     "definition": "وہ جو بیان کردہ موجودہ حالات جاری رہنے کی صورت میں زیادہ امکانی لگے۔ حل شدہ مثال میں گیٹ کے قریب بار بار پھیلنے والا کچرا اسی لیے متوقع ہے کہ مشقی ریکارڈ بار بار چھلکنا اور کچرا اٹھانے میں کوئی تبدیلی نہ ہونے کو دکھاتا ہے۔"
+    },
+    {
+     "term": "ممکن مستقبل",
+     "definition": "کوئی متبادل جو مختلف حالات میں ہو سکتا ہے، جیسے بڑوں کے ذریعے کچرا اٹھانے کا باقاعدہ انتظام جو چھلکنا کم کر دے، بشرطیکہ اسکول یہ انتظام کر سکے۔"
+    },
+    {
+     "term": "پسندیدہ مستقبل",
+     "definition": "وہ مستقبل جسے لوگ وجوہ کے ساتھ اس قابل سمجھیں کہ اس کے لیے کام کیا جائے۔ حل شدہ منظرنامہ کم ایک بار استعمال ہونے والی پیکنگ، قابلِ بھروسا کچرا اٹھانے اور کھانے تک منصفانہ رسائی کو یکجا کرتا ہے، کیونکہ یہ صفائی، استطاعت اور کام کے بوجھ کو ایک ساتھ دیکھتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Lesson plan",
+     "definition": "States the intended learning and how the teacher will help pupils achieve and demonstrate it within a particular time. Its three central parts are the intended learning, the learning activity and the evidence."
+    },
+    {
+     "term": "Observable learning outcome",
+     "definition": "An outcome that tells the teacher what to observe, such as using two numbers from two short records to justify a feasible paper-saving choice and name one limitation of the comparison. “Pupils will understand sustainability” gives nothing to observe."
+    },
+    {
+     "term": "Exit response",
+     "definition": "The short individual task each pupil completes at the end: a suggestion, the two records that support it, and what still needs checking. A pupil may write it, dictate it or point to the numbers and explain it orally, with the same reasoning in each format."
+    },
+    {
+     "term": "Individual check",
+     "definition": "Evidence of what each pupil learned, kept short enough to read or hear under actual classroom conditions. One group response must not stand for everyone, so if time is lost the group reports are shortened and this check is retained."
+    },
+    {
+     "term": "Assessment criterion",
+     "definition": "Describes what counts as success. For the exit response the topic uses three: a feasible proposal, an accurate interpretation using two numbers, and a sensible limitation."
+    },
+    {
+     "term": "Measure",
+     "definition": "What a number counts. The two weekly records give different measures, so 15 fewer new sheets and 15 fewer discarded sheets with a usable blank side must not be added together and claimed as a saving of 30 sheets."
+    },
+    {
+     "term": "Double counting",
+     "definition": "Counting the same sheet in both records. Choosing the measure carefully prevents it, which is why adding the two differences would mislead even though each subtraction in the worked example is correct."
+    },
+    {
+     "term": "Barrier to participation",
+     "definition": "Something that keeps a pupil from taking part, such as needing help reading English or finding it hard to move between groups. Providing another way to respond changes the barrier to participation, not the intended learning."
+    },
+    {
+     "term": "Fallback",
+     "definition": "The plan for a lesson that goes short: read the small data set aloud twice if the board is hard to see, shorten group reports if time is lost, or model with tally marks if subtraction is not yet secure. It is adaptation guided by the outcome, not improvised extra work."
+    },
+    {
+     "term": "Reflection",
+     "definition": "The step that closes the planning cycle. After teaching, compare the intended outcome with the responses, record what pupils showed and which support helped, and make one justified revision instead of deciding that pupils are careless or group work failed."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سبقی منصوبہ",
+     "definition": "بتاتا ہے کہ مطلوبہ سیکھنا کیا ہے اور استاد ایک خاص وقت میں بچوں کو اسے حاصل کرنے اور ظاہر کرنے میں کیسے مدد دے گا۔ اس کے تین مرکزی حصے مطلوبہ سیکھنا، سیکھنے کی سرگرمی اور ثبوت ہیں۔"
+    },
+    {
+     "term": "قابلِ مشاہدہ نتیجہ ہائے تعلم",
+     "definition": "ایسا نتیجہ جس سے استاد کو پتا چلے کہ کیا دیکھنا ہے، جیسے کاغذ کے استعمال کے دو مختصر ریکارڈ دیے جانے پر ہر بچہ دو اعداد سے کاغذ بچانے کے قابلِ عمل انتخاب کا جواز دے اور موازنے کی ایک حد بتائے۔ ”بچے پائیداری کو سمجھیں گے“ میں دیکھنے کو کچھ نہیں۔"
+    },
+    {
+     "term": "اختتامی جواب",
+     "definition": "وہ مختصر انفرادی کام جو سبق کے آخر میں ہر بچہ پورا کرتا ہے: اپنی تجویز، وہ دو ریکارڈ جو اس کی حمایت کرتے ہیں، اور وہ بات جو ابھی جانچنی ہے۔ بچہ لکھ سکتا ہے، بول کر لکھوا سکتا ہے یا اعداد کی طرف اشارہ کر کے زبانی سمجھا سکتا ہے؛ ہر صورت میں وہی استدلال چاہیے۔"
+    },
+    {
+     "term": "انفرادی جانچ",
+     "definition": "ہر بچے کے سیکھنے کا ثبوت، جو جماعت کے اصل حالات میں پڑھا یا سنا جا سکے۔ ایک گروہی جواب کو سب کا جواب نہ مانیں؛ وقت کم پڑ جائے تو گروہی رپورٹیں مختصر کریں مگر یہ جانچ برقرار رکھیں۔"
+    },
+    {
+     "term": "تشخیص کا معیار",
+     "definition": "بتاتا ہے کہ کامیابی کسے مانا جائے گا۔ اختتامی جواب کے لیے تین معیار استعمال کریں: ایک قابلِ عمل تجویز، دو اعداد کے ساتھ درست تشریح، اور ایک معقول حد۔"
+    },
+    {
+     "term": "پیمانہ",
+     "definition": "یہ کہ کوئی عدد کیا گنتا ہے۔ دو ہفتہ وار ریکارڈ مختلف پیمانے دیتے ہیں، اس لیے 15 کم نئے ورق اور 15 کم وہ پھینکے گئے ورق جن کا خالی رخ قابلِ استعمال تھا، جمع کر کے 30 ورق بچانے کا دعویٰ نہیں بن سکتے۔"
+    },
+    {
+     "term": "دہری گنتی",
+     "definition": "ایک ہی ورق کو دونوں ریکارڈوں میں گننا۔ پیمانہ احتیاط سے منتخب کرنا دہری گنتی سے بچاتا ہے، اس لیے دونوں فرق جمع کرنا گمراہ کن ہوگا، حالانکہ حل شدہ مثال کی ہر تفریق درست ہے۔"
+    },
+    {
+     "term": "شرکت کی رکاوٹ",
+     "definition": "وہ چیز جو بچے کو شرکت سے روکے، جیسے انگریزی پڑھنے میں مدد چاہیے یا گروہوں کے درمیان آنے جانے میں مشکل ہوتی ہے۔ جواب دینے کا دوسرا طریقہ دینا شرکت کی رکاوٹ کو بدلتا ہے، مطلوبہ سیکھنے کو نہیں۔"
+    },
+    {
+     "term": "متبادل انتظام",
+     "definition": "وہ تدبیر جو بگڑتی ہوئی صورت میں کام آئے: تختہ دیکھنا مشکل ہو تو اعداد و شمار دو بار بلند آواز سے پڑھیں، وقت ضائع ہو تو گروہی رپورٹیں مختصر کریں، تفریق کی مہارت نہ ہو تو گنتی کے نشانات سے نمونہ دکھائیں۔ یہ نتیجے کی رہنمائی میں تطبیق ہے، فی البدیہہ اضافی کام نہیں۔"
+    },
+    {
+     "term": "غور و فکر",
+     "definition": "وہ قدم جو منصوبہ بندی کے چکر کو مکمل کرتا ہے۔ پڑھانے کے بعد مطلوبہ نتیجے کا جوابات سے موازنہ کریں، درج کریں کہ بچوں نے کیا دکھایا اور کس مدد سے فائدہ ہوا، اور ایک مدلل ترمیم طے کریں؛ ایک کام کی بنیاد پر بچوں کو لاپروا یا گروہی کام کو ناکام نہ کہیں۔"
+    }
+   ]
+  }
+ }
+}

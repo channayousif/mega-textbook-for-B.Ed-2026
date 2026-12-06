@@ -1,0 +1,68 @@
+# Corpus documentation excerpts, retrieved 2026-11-30T05:04:23Z
+# Source: https://corpus.quran.com/documentation/condition.jsp and /documentation/verb.jsp (HTML stripped to text)
+
+## condition.jsp (temporal conditional, idhā)
+ Quranic Grammar - Conditional Expressions ( شرط ) 
+ Word by Word Quran Dictionary English Translation Syntactic Treebank Ontology of Concepts Documentation Quranic Grammar Nominals Gender Adjectives Possessives Apposition Specification Numbers Verbs Verb forms Subjects and objects The verb k&#257;na (كان) Verb moods Imperative verbs Phrases and Clauses Preposition phrases Conjunction Subordinate clauses Conditions Adverbial Expressions Circumstance Cognate accusatives Accusatives of purpose Comitative objects Particles The particle alif (أ) The particle inna (ان) The particle fa (ف) Vocatives Exceptives Message Board Resources Feedback Java API 
+ __ 
+ Conditional sentences are composed of two clauses,
+ the condition and the result , also known as the protasis
+ and the apodosis respectively. The pseudo-syntax for a conditional
+ sentence is: 
+ if &lt;condition&gt; then &lt;result&gt; 
+ In formal logic the condition corresponds to the consequent and
+ the result to the antecedent. In traditional Arabic grammar these two
+ clauses are known as sharṭ ( شرط ) and jawāb sharṭ 
+ ( جواب شرط ). 
+ Temporal Conditions 
+ In the Quran, the word idhā 
+ ( إذا ) is frequently used as a
+ conditional particle and is usually translated as "when". The
+ pseudo-syntax for this type of temporal conditional sentence is: 
+ when &lt;condition&gt; then &lt;result&gt; 
+ An example may be found in verse ( 83:30 )
+ shown below. The word idhā ( إذا ) is tagged as a time adverb ẓarf zamān ( ظرف زمان )
+ since it is a conditional particle used in a temporal sense: 
+ (83:30:4) yataghāmazūna they winked at one another. (83:30:3) bihim by them, (83:30:2) marrū they passed (83:30:1) wa-idhā And when Token Token Token Token 
+ Fig 1. A temporal conditional sentence in verse (83:30). 
+ See Also 
+ Imperative Verbs – the
+ imperative result clause ( جواب أمر ) 
+
+## verb.jsp (subjects, passive, nā'ib fā'il)
+ Quranic Grammar - Verbs, Subjects and Objects 
+ Word by Word Quran Dictionary English Translation Syntactic Treebank Ontology of Concepts Documentation Quranic Grammar Nominals Gender Adjectives Possessives Apposition Specification Numbers Verbs Verb forms Subjects and objects The verb k&#257;na (كان) Verb moods Imperative verbs Phrases and Clauses Preposition phrases Conjunction Subordinate clauses Conditions Adverbial Expressions Circumstance Cognate accusatives Accusatives of purpose Comitative objects Particles The particle alif (أ) The particle inna (ان) The particle fa (ف) Vocatives Exceptives Message Board Resources Feedback Java API 
+ __ 
+ According to traditional Arabic grammar, every verb which is in the active voice must have a subject
+ fāʿil ( فاعل ).
+ If the subject of a verb is implicit through inflection, then an explicit subject is added to the dependency graph
+ as a hidden subject pronoun. Similarly every verb in the passive voice must be linked to another node through
+ a dependency relation called
+ nāib fāʿil ( نائب فاعل ).
+ This represents the subject of a passive verb, and if not already a word in the verse, must also always be present
+ by adding a hidden subject pronoun. 
+ A verb can optionally take an object
+ mafʿūl bihi ( مفعول به )
+ and ditransitive verbs take a subject and two objects.
+ The subject and objects of a verb can be other words, or they can be pronoun suffixes fused to the same verb.
+ Regardless of which morphological segments take the role of subject and object, the subject must always be
+ in the nominative case marfūʿ ( مرفوع ),
+ and any objects must always be in the
+ accusative case manṣūb ( منصوب ).
+ Fig 1. below lists hidden subject pronouns by verb inflection:
+ Verb Inflection 
+ Hidden Subject Pronoun 
+ First person singular أَنَا 
+ First person plural نَحْنُ 
+ Second person masculine singular أَنتَ 
+ Second person masculine plural أَنتُم 
+ Third person masculine singular هُوَ 
+ Third person feminine singlar هِىَ 
+ Third person masculine plural هُم 
+ Fig 1. Hidden subject pronouns.
+ The following dependency graph shows a syntactic analysis for verse ( 99:1 ). The passive verb has a dependency relation for
+ nāib fāʿil ( نائب فاعل ):
+ (99:1:4) zil'zālahā (with) its earthquake, (99:1:3) l-arḍu the earth (99:1:2) zul'zilati is shaken (99:1:1) idhā When Token Token Token Token 
+ Fig 2. Passive verb subject representative (99:1).
+ The next verse ( 99:2 ) has an active verb with a fāʿil ( فاعل )
+ dependency relation: 

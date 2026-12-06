@@ -8,12 +8,91 @@
  * (notify.mjs), not a worker.
  */
 
+/**
+ * Feature 034 (quota efficiency): the `claude` worker's model and effort per stage, so the weekly
+ * Max quota goes further. Opus where judgement dominates (authoring, reviewing, planning,
+ * surveying); Sonnet where the worker follows a written brief (repairs, translation, figures,
+ * decks, media and maintenance chores). A stage not listed uses `default`. Override one stage
+ * without a code change: CREW_CLAUDE_MODEL_<STAGE>=opus, CREW_CLAUDE_EFFORT_<STAGE>=high
+ * (stage name upper-cased). Measure the effect with scripts/ops/claude-usage.mjs.
+ */
+export const CLAUDE_ROUTING = {
+  default: { model: 'sonnet', effort: 'medium' },
+  author: { model: 'opus', effort: 'high' },
+  review_en: { model: 'opus', effort: 'high' },
+  review_ur: { model: 'opus', effort: 'high' },
+  plan_illustrations: { model: 'opus', effort: 'medium' },
+  teaser_script: { model: 'opus', effort: 'medium' },
+  pack_prep: { model: 'opus', effort: 'medium' }, // writes the pack's angle and script (Feature 038)
+  intel_distill: { model: 'opus', effort: 'medium' },
+  maint_survey: { model: 'opus', effort: 'high' },
+  maint_adr: { model: 'opus', effort: 'medium' },
+  maint_review: { model: 'opus', effort: 'high' },
+};
+
+export function claudeRouting(stage, env = process.env) {
+  const base = { ...CLAUDE_ROUTING.default, ...(CLAUDE_ROUTING[stage] || {}) };
+  const key = String(stage || '').toUpperCase();
+  return {
+    model: env[`CREW_CLAUDE_MODEL_${key}`] || base.model,
+    effort: env[`CREW_CLAUDE_EFFORT_${key}`] || base.effort,
+  };
+}
+
+/**
+ * The `qwen` worker's model per stage (owner, 2026-11-30, ADR-0039 amendment): qwen4-max where
+ * judgement dominates or a gate is easy to fail (authoring, reviews, planning, surveying, Urdu
+ * translation, SVG geometry, salvage, code refactoring, and the media stages that review generated
+ * clips and audio); qwen3.8-flash for the brief-following chores, which is most of what a
+ * last-ranked fallback worker is asked to do. The tiers mirror CLAUDE_ROUTING's Opus set and add the
+ * Urdu, SVG, code and media-QA stages, so both workers agree on what counts as judgement work.
+ * `teaser_clips` and `studio_media` generate and then visually review media, including cultural and
+ * religious accuracy, so they stay on max (owner, 2026-11-30, after the first qwen clips job rejected
+ * a drawn viewfinder overlay and a bindi-like mark); `audio_overview` is `studio_media`'s legacy alias
+ * and follows it. Assembly and publish steps stay on flash. This CLI has `--model` but no `--effort`
+ * flag, so the table holds model names only. Override one stage without a code change:
+ * CREW_QWEN_MODEL_<STAGE>=qwen4-max (stage name upper-cased). CREW_QWEN_MODEL overrides every stage;
+ * a per-stage value overrides it.
+ */
+export const QWEN_ROUTING = {
+  default: 'qwen3.8-flash',
+  author: 'qwen4-max',
+  salvage: 'qwen4-max',
+  review_en: 'qwen4-max',
+  review_ur: 'qwen4-max',
+  translate: 'qwen4-max',
+  figures: 'qwen4-max',
+  refresh_figures: 'qwen4-max',
+  plan_illustrations: 'qwen4-max',
+  teaser_script: 'qwen4-max',
+  teaser_clips: 'qwen4-max',
+  studio_media: 'qwen4-max',
+  audio_overview: 'qwen4-max',
+  // Content packs (Feature 038): the script and the media make/review steps need judgement; pack_finish
+  // (metadata, placement) stays on the default flash model like studio_publish.
+  pack_prep: 'qwen4-max',
+  pack_make: 'qwen4-max',
+  intel_distill: 'qwen4-max',
+  maint_survey: 'qwen4-max',
+  maint_refactor: 'qwen4-max',
+  maint_adr: 'qwen4-max',
+  maint_review: 'qwen4-max',
+};
+
+export function qwenRouting(stage, env = process.env) {
+  const key = String(stage || '').toUpperCase();
+  return env[`CREW_QWEN_MODEL_${key}`] || env.CREW_QWEN_MODEL || QWEN_ROUTING[stage] || QWEN_ROUTING.default;
+}
+
 /** `family` is the model family; review stages never use the author's family. */
 export const WORKERS = {
   claude: {
     family: 'anthropic',
     maxConcurrent: 1,
-    cmd: (prompt) => ['claude', ['-p', prompt, '--dangerously-skip-permissions']],
+    cmd: (prompt, stage) => {
+      const { model, effort } = claudeRouting(stage);
+      return ['claude', ['-p', prompt, '--dangerously-skip-permissions', '--model', model, '--effort', effort]];
+    },
   },
   codex: {
     family: 'openai',
@@ -32,10 +111,35 @@ export const WORKERS = {
     maxConcurrent: 1,
     cmd: (prompt) => ['agy', ['-p', prompt, '--model', process.env.CREW_AGY_CLAUDE_MODEL || 'claude-opus-4-6-thinking', '--dangerously-skip-permissions', '--print-timeout', '0s']],
   },
+  // Feature 034: a second Antigravity account, isolated by HOME (ops/crew/bin/agy2 runs agy with
+  // HOME=~/.agy2, which keeps its own ~/.gemini). Its Gemini and Claude quotas are separate from
+  // agy's, so each follows its sibling in every chain and cools down on its own. Not in illustrate:
+  // the image lane calls agy through scripts/generate-illustration.mjs, not this table.
+  agy2: {
+    family: 'google',
+    maxConcurrent: 1,
+    cmd: (prompt) => ['agy2', ['-p', prompt, '--dangerously-skip-permissions', '--print-timeout', '0s']],
+  },
+  agy2_claude: {
+    family: 'anthropic',
+    maxConcurrent: 1,
+    cmd: (prompt) => ['agy2', ['-p', prompt, '--model', process.env.CREW_AGY2_CLAUDE_MODEL || process.env.CREW_AGY_CLAUDE_MODEL || 'claude-opus-4-6-thinking', '--dangerously-skip-permissions', '--print-timeout', '0s']],
+  },
   claude_crew: {
     family: 'longcat',
     maxConcurrent: 2,
     cmd: (prompt) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions']],
+  },
+  // Qwen Code on the owner's Alibaba ModelStudio token plan (ADR-0030 amendment 2026-11-30). `--yolo`
+  // is required, not a shortcut: a headless text run under auto or ask-permissions drops the shell,
+  // monitor, edit and write_file tools, so the worker could not commit. The model is pinned per stage
+  // by QWEN_ROUTING so the family recorded on the job matches the model that wrote the diff: the token
+  // plan may route `auto` to deepseek or glm. It runs on the owner's ~/.qwen config; HOME isolation,
+  // the way agy2 does it, is a follow-up if crew runs crowd the interactive history.
+  qwen: {
+    family: 'qwen',
+    maxConcurrent: 1,
+    cmd: (prompt, stage) => ['qwen', ['-p', prompt, '--yolo', '--model', qwenRouting(stage)]],
   },
 };
 
@@ -43,43 +147,61 @@ export const WORKERS = {
  * Stage -> ranked worker chain. `skill` is the repo skill the brief names
  * (.claude/skills/<skill>/SKILL.md); every worker can read it as a file.
  * `reviewOf` names the stage (or stages) whose producer family a review must exclude.
+ * `qwen` is appended last wherever it appears: it is added capacity for when every ranked
+ * worker is cooling, never a re-ranking of who authors a stage's work (ADR-0030, 2026-11-30).
  */
 export const STAGES = {
-  salvage:    { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew'], skill: null },
-  author:     { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew'], skill: 'author-unit' },
-  repair_en:  { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew'], skill: 'revise-topic' },
-  figures:    { chain: ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew'], skill: 'generate-figures' },
+  salvage:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: null },
+  author:     { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'author-unit' },
+  repair_en:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'revise-topic' },
+  figures:    { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Claude owns raster prompts and alt text (ADR-0024); the skill reference is named in the task.
-  plan_illustrations: { chain: ['claude', 'agy_claude'], skill: null },
+  plan_illustrations: { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
   illustrate: { chain: ['agy', 'codex'], skill: 'generate-figures' },
   // Feature 032 phase D: redraw a unit's placed schematics to the improved SVG standard (owner switch `crew refresh on`).
-  refresh_figures: { chain: ['claude', 'agy_claude', 'codex'], skill: 'generate-figures' },
+  refresh_figures: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: 'generate-figures' },
   // Feature 032 phase C: author a unit's flashcard deck in specs/studio/flashcards/ (owner switch `crew flashcards on`).
-  flashcards: { chain: ['claude', 'agy_claude', 'codex'], skill: null },
-  review_en:  { chain: ['agy', 'codex', 'claude_crew', 'claude', 'agy_claude'], skill: 'review-unit', reviewOf: ['author', 'repair_en'] },
-  translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew'], skill: 'translate-unit' },
-  review_ur:  { chain: ['claude', 'agy_claude', 'agy', 'claude_crew', 'codex'], skill: 'review-unit', reviewOf: 'translate' },
-  fix:        { chain: ['claude_crew', 'codex', 'agy', 'claude', 'agy_claude'], skill: null },
+  flashcards: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: null },
+  review_en:  { chain: ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'review-unit', reviewOf: ['author', 'repair_en'] },
+  translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'translate-unit' },
+  review_ur:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'], skill: 'review-unit', reviewOf: 'translate' },
+  fix:        { chain: ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
   // Feature 032 phase B: a unit's slide outline, web deck and PowerPoint (owner switch `crew slides on`).
-  slides: { chain: ['claude', 'agy_claude', 'codex'], skill: null },
-  // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow
-  // and youtube-uploader MCP servers, which only the claude worker has; a script draft needs neither.
-  teaser_script:  { chain: ['claude', 'agy_claude'], skill: 'studio-teaser' },
-  teaser_clips:   { chain: ['claude'], skill: 'studio-teaser' },
-  media_assemble: { chain: ['claude'], skill: 'studio-teaser' },
-  media_publish:  { chain: ['claude'], skill: 'studio-teaser' },
-  social_roundup: { chain: ['claude'], skill: 'social-updates' },
-  audio_overview: { chain: ['claude'], skill: 'studio-media' },
+  slides: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: null },
+  // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow,
+  // youtube-uploader and gemini-notebook-studio MCP servers, which the claude, claude_crew and qwen
+  // workers have (~/.claude-crew/.claude.json and ~/.qwen/settings.json carry the same servers, and the
+  // uploader's sign-in is one shared working_dir, which the youtube lane's one-job limit keeps safe); a
+  // script draft needs none. claude_crew stands in when claude is cooling, so one cooling worker no
+  // longer stalls media (2026-11-25), and qwen takes the job when both are (2026-11-30).
+  teaser_script:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'studio-teaser' },
+  teaser_clips:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  media_assemble: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  media_publish:  { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  // The roundup runs scripts and gh only (no MCP), so any worker can carry it.
+  social_roundup: { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'], skill: 'social-updates' },
+  studio_media:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
+  studio_publish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
+  // Content packs (Feature 038): MCP-bound (NotebookLM, youtube-uploader) and CDP-bound (Gemini, ElevenLabs on davinci),
+  // so they follow the Study Studio chain, qwen last.
+  pack_prep: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
+  pack_make: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
+  pack_finish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-pack' },
+  // The old name of studio_media, kept so board rows queued before the rename still launch.
+  audio_overview: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Self-maintenance (scripts/crew/maintenance.mjs, intel.mjs). The distill job leads with agy and
   // codex so the daily model call does not spend the Claude quota the weekly survey needs.
-  intel_distill:  { chain: ['agy', 'codex', 'claude', 'agy_claude'], skill: 'intel-distill' },
-  maint_survey:   { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew'], skill: 'weekly-maintenance' },
-  maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'claude_crew', 'agy'], skill: 'weekly-maintenance' },
-  maint_docs:     { chain: ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew'], skill: 'weekly-maintenance' },
-  maint_adr:      { chain: ['claude', 'agy_claude', 'codex', 'agy'], skill: 'weekly-maintenance' },
-  maint_skill:    { chain: ['claude', 'agy_claude', 'codex'], skill: 'weekly-maintenance' },
+  intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'intel-distill' },
+  maint_survey:   { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
+  maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'], skill: 'weekly-maintenance' },
+  maint_docs:     { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
+  maint_adr:      { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen'], skill: 'weekly-maintenance' },
+  maint_skill:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: 'weekly-maintenance' },
   // `reviewOf: 'parent'`: never the family of the job whose PR is under review.
-  maint_review:   { chain: ['agy', 'codex', 'claude', 'agy_claude', 'claude_crew'], skill: 'weekly-maintenance', reviewOf: 'parent' },
+  maint_review:   { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'], skill: 'weekly-maintenance', reviewOf: 'parent' },
+  // Independent review of a non-crew PR for the reviewer account (scripts/crew/reviewer.mjs). Those
+  // PRs come from the owner's Claude sessions, so only other model families may judge them.
+  pr_review:      { chain: ['agy', 'agy2', 'codex'], skill: null },
 };
 
 /**
@@ -91,11 +213,11 @@ export const STAGES = {
  */
 /** Stages whose workers call outside media services (Flow, Gemini, NotebookLM, YouTube, Meta);
  * crew.mjs launches them only in media hours (scripts/media/pacing.mjs, D-2026-0100). */
-export const OUTSIDE_SERVICE_STAGES = ['illustrate', 'teaser_clips', 'audio_overview', 'media_assemble', 'media_publish', 'social_roundup'];
+export const OUTSIDE_SERVICE_STAGES = ['illustrate', 'teaser_clips', 'audio_overview', 'studio_media', 'studio_publish', 'media_assemble', 'media_publish', 'social_roundup'];
 
-export const STAGE_ORDER = ['salvage', 'fix', 'maint_review', 'maint_survey', 'maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill', 'intel_distill',
+export const STAGE_ORDER = ['salvage', 'fix', 'maint_review', 'pr_review', 'maint_survey', 'maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill', 'intel_distill',
   'repair_en', 'review_en', 'review_ur', 'translate', 'figures', 'plan_illustrations', 'illustrate', 'author',
-  'media_publish', 'media_assemble', 'teaser_clips', 'audio_overview', 'teaser_script', 'social_roundup',
+  'media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script', 'social_roundup',
   'refresh_figures', 'flashcards', 'slides'];
 
 /** Text in a worker's log that means "out of quota", not "bad work". */
@@ -133,8 +255,11 @@ export function imageQuotaReset(text) {
  */
 export function imageQuotaProducer(text) {
   const t = String(text);
+  if (/\bgflow2\b/i.test(t)) return 'gflow2';
   if (/\bgflow\b|nano.?banana|RateLimitError|model quota reached/i.test(t)) return 'gflow';
   if (/\bcodex\b[^\n]{0,40}(image|limit)|image_gen/i.test(t)) return 'codex';
+  if (/\bmeta(\.ai)?\b[^\n]{0,40}(image|limit|quota)/i.test(t)) return 'meta';
+  if (/\bagy2\b/i.test(t)) return 'agy2';
   return 'agy';
 }
 

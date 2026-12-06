@@ -1,0 +1,224 @@
+{
+ "course": "EFMP-408",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Educational assessment",
+     "definition": "The systematic, ongoing process of gathering, analysing and interpreting evidence about student learning. Its primary purpose is to make learner thinking visible so that teachers can make informed instructional decisions."
+    },
+    {
+     "term": "Educational evaluation",
+     "definition": "The qualitative process of making value judgments about the desirability, quality, worth or adequacy of student performance, instructional programs or educational systems, based on assessment evidence."
+    },
+    {
+     "term": "Test",
+     "definition": "A specific instrument, tool or systematic procedure designed to measure a sample of student behaviour, knowledge or cognitive capability under standardised conditions. A test is an instrument, not the totality of assessment."
+    },
+    {
+     "term": "Measurement",
+     "definition": "The process of assigning numerals to characteristics or performance according to explicit, consistent rules. It gives quantitative data on how much of an attribute a learner possesses, with no value judgment until the score is interpreted."
+    },
+    {
+     "term": "Appraisal",
+     "definition": "A broader process that integrates multiple forms of evidence, both quantitative and qualitative, rather than relying on a single score. Where measurement reports one number, appraisal forms an overall picture of a learner."
+    },
+    {
+     "term": "Value judgment",
+     "definition": "A decision on what has been accomplished, reached by judging evidence against established standards. A score such as 37 out of 50 contains no inherent value judgment until it is read against an educational criterion or a peer norm."
+    },
+    {
+     "term": "Instructional cycle",
+     "definition": "The cycle of teaching that assessment is embedded in rather than appended to: before instruction, during instruction and after instruction. The relationship among teaching, learning and assessment is reciprocal and continuous."
+    },
+    {
+     "term": "Test-centric environment",
+     "definition": "A classroom produced when assessment is separated from instruction: learners memorise isolated facts for examinations and quickly forget them, instead of gaining deep understanding and active participation."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تعلیمی تشخیص",
+     "definition": "طلبہ کے سیکھنے سے متعلق شواہد اکٹھا کرنے، ان کا تجزیہ کرنے اور ان کی تشریح کا باقاعدہ اور مسلسل عمل۔ اس کا بنیادی مقصد سیکھنے والوں کی سوچ اور فہم کو عیاں کرنا ہے تاکہ اساتذہ باخبر تدریسی فیصلے کر سکیں۔"
+    },
+    {
+     "term": "تعلیمی جائزہ",
+     "definition": "تشخیصی شواہد کی بنیاد پر طلبہ کی کارکردگی، تدریسی پروگراموں یا تعلیمی نظام کے معیار، افادیت، موزونیت یا قدر و قیمت کے بارے میں معیاری فیصلے صادر کرنے کا عمل۔"
+    },
+    {
+     "term": "آزمائش",
+     "definition": "ایک مخصوص آلہ، ذریعہ یا منظم طریقہ کار جو معیاری حالات میں طلبہ کے طرزِ عمل، علم یا ادراکی صلاحیت کے نمونے کی پیمائش کے لیے تیار کیا جاتا ہے۔ ٹیسٹ ایک آلہ ہے؛ یہ مکمل تشخیص کا متبادل نہیں۔"
+    },
+    {
+     "term": "پیمائش",
+     "definition": "واضح اور مستقل اصولوں کے مطابق کسی خصوصیت یا کارکردگی کو ہندسے تفویض کرنے کا عمل، جو بتاتی ہے کہ سیکھنے والے کے پاس کوئی صفت کتنی موجود ہے۔ جب تک اسکور کی تشریح نہ کی جائے، اس میں کوئی قدری فیصلہ نہیں ہوتا۔"
+    },
+    {
+     "term": "قدر پیمائی",
+     "definition": "ایک وسیع عمل جو کسی ایک اسکور پر انحصار کرنے کے بجائے مقداری اور معیاری، دونوں طرح کے متعدد شواہد کو یکجا کرتا ہے۔ جہاں پیمائش صرف ایک عدد بتاتی ہے، وہاں قدر پیمائی شواہد ملا کر سیکھنے والے کی مجموعی تصویر بناتی ہے۔"
+    },
+    {
+     "term": "قدری فیصلہ",
+     "definition": "طے شدہ معیارات پر شواہد کو پرکھ کر یہ فیصلہ کہ کیا حاصل کیا جا چکا ہے۔ 50 میں سے 37 نمبر اپنے اندر کوئی قدری فیصلہ نہیں رکھتا جب تک اس کی تشریح کسی تعلیمی معیار یا ہم جماعتوں کے گروپ کے مقابلے میں نہ کی جائے۔"
+    },
+    {
+     "term": "تدریسی چکر",
+     "definition": "تدریس کا وہ عمل جس کے ہر مرحلے میں تشخیص گہرائی سے سموئی ہوئی ہے، نہ کہ یہ اختتام پر جوڑی جانے والی الگ سرگرمی ہے: تدریس سے پہلے، تدریس کے دوران اور تدریس کے بعد۔ تدریس، سیکھنے اور تشخیص کا تعلق دوطرفہ اور مسلسل ہے۔"
+    },
+    {
+     "term": "ٹیسٹ پر مرکوز ماحول",
+     "definition": "وہ کلاس روم جو تشخیص کو تدریس سے الگ کرنے پر بنتا ہے؛ یہاں سیکھنے والے صرف امتحان کے لیے الگ تھلگ حقائق رٹ لیتے ہیں اور بعد میں جلد بھول جاتے ہیں، نہ کہ گہری تفہیم اور فعال شرکت حاصل کرتے ہیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Formative assessment",
+     "definition": "An ongoing process conducted by teachers and students during instruction to provide feedback that modifies teaching and learning while they are happening. It is defined by how the evidence is used, not by whether marks are awarded."
+    },
+    {
+     "term": "Assessment for learning",
+     "definition": "The label (AfL) this topic gives formative assessment. A check works formatively only when its information is used to adapt instructional moves and guide learner practice while teaching is still going on."
+    },
+    {
+     "term": "Summative assessment",
+     "definition": "Assessment that occurs at the conclusion of an instructional period to judge and report cumulative achievement against curricular standards, certify competence, assign formal marks or grades and hold schools accountable."
+    },
+    {
+     "term": "Assessment of learning",
+     "definition": "The label (AoL) this topic gives summative assessment. It sums up what a pupil knows and can do after an extended period of instruction and reports that outcome to external audiences."
+    },
+    {
+     "term": "Descriptive feedforward",
+     "definition": "Feedback that tells the learner three things instead of only awarding marks or praising ability: what the learning target is, what the current work shows, and exactly what action will close the gap."
+    },
+    {
+     "term": "All-pupil response systems",
+     "definition": "A formative technique using slate boards, hand signals or index cards so that every pupil responds simultaneously, preventing a few vocal students from masking widespread confusion."
+    },
+    {
+     "term": "Exit tickets",
+     "definition": "A single conceptual question given in the final five minutes of a period and submitted as pupils leave, which the teacher reviews to plan the starting point of the next lesson."
+    },
+    {
+     "term": "Constructive peer feedback",
+     "definition": "A formative practice in which pupils review a classmate's draft essay against a clear checklist before final submission."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تشکیلی تشخیص",
+     "definition": "تدریس کے دوران اساتذہ اور طلبہ کا انجام دینے والا جاری عمل جس کا مقصد ایسے تاثرات فراہم کرنا ہے جو تدریس اور سیکھنے کی سرگرمیوں کو اسی وقت بہتر بنائیں۔ اس کا تعین پرچے کی ساخت یا نمبروں سے نہیں، بلکہ شواہد کے استعمال سے ہوتا ہے۔"
+    },
+    {
+     "term": "سیکھنے کے لیے تشخیص",
+     "definition": "اس موضوع میں تشکیلی تشخیص کے لیے استعمال ہونے والا مختصر نام (AfL)۔ کوئی جانچ اسی وقت تشکیلی کردار ادا کرتی ہے جب اس کی معلومات تدریسی اقدامات بدلنے اور سیکھنے والوں کی مشق کی رہنمائی کے لیے استعمال ہوں۔"
+    },
+    {
+     "term": "مجموعی جائزہ",
+     "definition": "تدریسی مدت کے اختتام پر واقع ہونے والی تشخیص، جس کا بنیادی مقصد نصابی معیارات کے مقابلے میں مجموعی کامیابی کا فیصلہ اور رپورٹنگ کرنا، قابلیت کی سند دینا، باقاعدہ نمبر یا گریڈ دینا اور اسکولوں کا احتساب کرنا ہے۔"
+    },
+    {
+     "term": "سیکھنے کی تشخیص",
+     "definition": "اس موضوع میں مجموعی جائزے کے لیے استعمال ہونے والا مختصر نام (AoL)۔ یہ طویل تدریس کے بعد یہ خلاصہ پیش کرتا ہے کہ طالب علم کیا جانتا ہے اور کیا کر سکتا ہے، اور یہ نتیجہ بیرونی حلقوں تک پہنچاتا ہے۔"
+    },
+    {
+     "term": "وضاحتی تاثرات",
+     "definition": "وہ تاثرات جو محض نمبر دینے یا ذہانت کی تعریف کرنے کے بجائے سیکھنے والے کو تین بنیادی باتیں بتاتے ہیں: تعلیمی ہدف کیا ہے، موجودہ کام کیا ظاہر کرتا ہے، اور خلا دور کرنے کے لیے کون سا عملی قدم اٹھانا ہوگا۔"
+    },
+    {
+     "term": "تمام طلبہ کے یکساں جواب کا نظام",
+     "definition": "تشکیلی تشخیص کی وہ شکل جس میں سلیٹ بورڈز، ہاتھ کے اشاروں یا انڈیکس کارڈز کے ذریعے ہر طالب علم بیک وقت جواب دیتا ہے، تاکہ چند بولنے والے طلبہ کی وجہ سے پوری کلاس کی الجھن چھپ نہ جائے۔"
+    },
+    {
+     "term": "خروجی پرچیاں",
+     "definition": "پیریڈ کے آخری پانچ منٹ میں ایک تصوراتی سوال پر مشتمل پرچی جو طلبہ باہر جاتے ہوئے جمع کرواتے ہیں؛ استاد کل کے سبق کا آغاز طے کرنے کے لیے ان پرچیوں کا جائزہ لیتا ہے۔"
+    },
+    {
+     "term": "ہم جماعتوں کے تعمیری تاثرات",
+     "definition": "تشکیلی تشخیص کی وہ شکل جس میں طلبہ حتمی طور پر کام جمع کرانے سے پہلے واضح چیک لسٹ کے مطابق اپنے ہم جماعت کے مضمون کے مسودے پر نظر ثانی کرتے ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Placement assessment",
+     "definition": "Assessment conducted prior to instruction to determine a learner's entry level, prerequisite knowledge and appropriate educational placement. Its central question is where this student should begin."
+    },
+    {
+     "term": "Diagnostic assessment",
+     "definition": "Assessment that identifies the specific learning difficulties, persistent errors and conceptual misunderstandings impeding progress. Like a medical investigation it goes beneath surface errors to root causes so remedial teaching can be designed."
+    },
+    {
+     "term": "Norm group",
+     "definition": "The reference group of peers whose performance a score is compared against in a norm-referenced interpretation."
+    },
+    {
+     "term": "Norm-referenced interpretation",
+     "definition": "Reading a score by comparing it with the performance of a peer norm group. It answers how well the student did compared with others, reporting ranks and percentiles rather than the competencies actually mastered."
+    },
+    {
+     "term": "Criterion-referenced interpretation",
+     "definition": "Reading a score by comparing performance directly with predetermined learning standards, behavioural objectives or benchmarks, independent of how other students did. It answers what specific knowledge and skills the student has mastered."
+    },
+    {
+     "term": "Relative standing",
+     "definition": "The feature of norm-referenced assessment that expresses performance through comparative metrics such as class ranks, percentiles, stanines or standard scores."
+    },
+    {
+     "term": "Cut score",
+     "definition": "The explicit standard a learner must reach for success in criterion-referenced assessment, such as answering 75% of items correctly or meeting all indicators on an analytic rubric."
+    },
+    {
+     "term": "Mastery orientation",
+     "definition": "The feature of criterion-referenced assessment in which every pupil can succeed: if all 40 students demonstrate the skill, all 40 receive passing marks, and performance is not graded on a curve."
+    },
+    {
+     "term": "Curricular transparency",
+     "definition": "The quality of criterion-referenced scores that makes them transparent, actionable diagnostic data, so a report card can state what a learner can already do and what still needs additional practice."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تقرری جانچ",
+     "definition": "تدریس شروع ہونے سے پہلے کی جانے والی تشخیص، تاکہ سیکھنے والے کی ابتدائی سطح، پیشگی معلومات اور مناسب تعلیمی تقرری کا تعین کیا جا سکے۔ اس کا بنیادی سوال یہ ہے کہ اس طالب علم کو کہاں سے شروع کرنا چاہیے۔"
+    },
+    {
+     "term": "تشخیصی جانچ",
+     "definition": "وہ تشخیص جو ان مخصوص تعلیمی دشواریوں، مستقل غلطیوں اور فکری غلط فہمیوں کی نشاندہی کرتی ہیں جو طالب علم کی ترقی میں رکاوٹ بنتی ہیں۔ یہ طبی معائنے کی طرح ظاہری غلطیوں کی تہہ میں اتر کر بنیادی وجہ تک پہنچتی ہے تاکہ اصلاحی تدریس بنائی جا سکے۔"
+    },
+    {
+     "term": "معیارِ گروہ",
+     "definition": "وہ مخصوص گروہ جس کی کارکردگی سے معیارِ گروہی تشریح میں طالب علم کے اسکور کا تقابل کیا جاتا ہے۔"
+    },
+    {
+     "term": "معیارِ گروہی تشریح",
+     "definition": "اسکور کو ہم جماعتوں کے گروہ کی کارکردگی سے دیکھ کر اس کا تقابل کرنے کا فریم ورک۔ اس کا بنیادی سوال یہ ہے کہ طالب علم دوسروں کے مقابلے میں کیسی کارکردگی دکھاتا ہے؛ یہ کن مہارتوں پر عبور ہوا یہ نہیں بتاتا۔"
+    },
+    {
+     "term": "معیارِ کسوٹی تشریح",
+     "definition": "کارکردگی کا براہِ راست تقابل پہلے سے طے شدہ تعلیمی معیارات، رویاتی مقاصد یا کارکردگی کے بینچ مارکس سے کرنے کا فریم ورک، قطع نظر اس کے کہ دوسرے طلبہ نے کیسا کیا۔ اس کا سوال یہ ہے کہ طالب علم نے کن مخصوص معلومات اور مہارتوں پر عبور حاصل کیا۔"
+    },
+    {
+     "term": "اضافی حیثیت",
+     "definition": "معیارِ گروہی تشخیص کی وہ خصوصیت جس میں کارکردگی کا اظہار تقابلی پیمانوں سے ہوتا ہے، جیسے کلاس پوزیشن (مثلاً 40 طلبہ میں پانچویں پوزیشن)، پرسنٹائل رینک، اسٹینائنز یا معیاری اسکور۔"
+    },
+    {
+     "term": "کٹ آف اسکور",
+     "definition": "معیارِ کسوٹی تشخیص میں کامیابی کے لیے درکار واضح حد، جس پر طالب علم کے پورا اترنے سے فیصلہ ہوتا ہے، مثلاً 75 فیصد سوالات درست حل کرنا یا معیارِ جانچ کے تمام اشاریوں پر پورا اترنا۔"
+    },
+    {
+     "term": "مہارت کا رجحان",
+     "definition": "معیارِ کسوٹی تشخیص کی وہ خصوصیت جس میں کلاس کے ہر طالب علم کے پاس کامیاب ہونے کا برابر موقع ہوتا ہے۔ اگر تمام 40 طلبہ دو ہندسوں کی ضرب پر عبور ظاہر کریں تو سبھی پاس ہو جاتے ہیں، اور کارکردگی کسی کریو پر نہیں پرکھی جاتی۔"
+    },
+    {
+     "term": "نصابی شفافیت",
+     "definition": "معیارِ کسوٹی کے اسکورز کی وہ خصوصیت جس سے شفاف اور قابلِ عمل تشخیصی اعداد و شمار ملتے ہیں؛ رپورٹ کارڈ بتاتا ہے کہ طالب علم کیا کر سکتا ہے اور کہاں اسے مزید مشق درکار ہے۔"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+# Direct HTTP status for every placed Unit 5 figure asset (production)
+# date: 2026-11-30T09:25:34Z
+200  fig-U5-1.svg
+200  fig-U5-1.dark.svg
+200  fig-U5-2.svg
+200  fig-U5-2.dark.svg
+200  fig-U5-3.svg
+200  fig-U5-3.dark.svg
+200  fig-U5-4.svg
+200  fig-U5-4.dark.svg
+200  fig-U5-5.webp
+200  fig-U5-6.webp
+200  fig-U5-7.webp

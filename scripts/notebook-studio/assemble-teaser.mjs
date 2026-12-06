@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-// Feature 029 studio-teaser stage 6: five Veo shots + per-shot captions + an end card -> one Short.
+// Feature 029 studio-teaser stage 6: the script's Veo shots (5 to 7 under teaser@4) + per-shot
+// captions + an end card -> one Short.
 //
-//   node scripts/notebook-studio/assemble-teaser.mjs <id> <locale> <out.mp4> <shot1.mp4> ... <shot5.mp4> [--platform youtube|tiktok|instagram|facebook|linkedin] [--speed 1.25]
+//   node scripts/notebook-studio/assemble-teaser.mjs <id> <locale> <out.mp4> <shot1.mp4> ... <shotN.mp4> [--platform youtube|tiktok|instagram|facebook|linkedin] [--speed 1.25]
 //
 // Each shot is scaled/cropped to 1080x1920 at 30 fps and gets its narration line as a burned-in
 // caption (Veo speaks the line; the caption makes it readable with sound off, and keeps Urdu
@@ -19,10 +20,10 @@ import sharp from 'sharp';
 import { wrap, bidiUr } from './text-layout.mjs';
 import { buildThumbnail } from './thumbnail.mjs';
 import { loadScript, teaserRoute } from './teaser.mjs';
-import { recipeFor } from '../media/recipes.mjs';
+import { recipeFor, brandingOf, shotRange } from '../media/recipes.mjs';
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
-import { BRAND } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
+import { BRAND, HOST, brandMark } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
 export const END_SECONDS = 3;
 export const PACE = { speed: 1.12, gap: 0.45, keep: 0.12, punch: 1.1, push: 0.0025, bpm: 124 };
 const FPS = 30;
@@ -119,6 +120,24 @@ export function ctaWindows(contentSeconds, { at = [0.15, 0.5, 0.8], show = 2.2 }
   });
 }
 
+/** Small brand shoutout pill for teaser@4: the kit mark and the address, no ask (D-2026-0107). */
+export const SHOUTOUT_BOX = { w: 640, h: 104, y: 232 };
+export function shoutoutPillSvg({ locale = 'ur', text = HOST } = {}) {
+  const { w, h } = SHOUTOUT_BOX;
+  const r = h / 2;
+  const mark = brandMark();
+  const size = h - 26;
+  const scale = size / mark.size;
+  // Mark on the reading-start side: right for Urdu, left for English.
+  const mx = locale === 'ur' ? w - 13 - size : 13;
+  const textX = locale === 'ur' ? (w - size) / 2 : (w + size) / 2;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+<rect x="3" y="3" width="${w - 6}" height="${h - 6}" rx="${r - 3}" fill="${BRAND.paper}" fill-opacity="0.94" stroke="${BRAND.amber}" stroke-width="5"/>
+<g transform="translate(${mx} ${(h - size) / 2}) scale(${scale.toFixed(4)})"><g ${mark.attrs}>${mark.inner}</g></g>
+<text x="${textX}" y="${r + 15}" font-size="44" font-weight="800" fill="${BRAND.teal}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(text)}</text>
+</svg>`;
+}
+
 /**
  * Speech spans of one shot from ffmpeg silencedetect output: pauses shorter than `gap` stay, longer
  * ones split the shot, and each span keeps `keep` seconds of air on both sides.
@@ -185,7 +204,11 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
   cuts.push(total);
   total += endSeconds;
   const content = total - endSeconds;
-  const windows = cta ? ctaWindows(content) : [];
+  // `cta` is true for the teaser@1-@3 follow reminder, or the recipe's own pill options: teaser@4
+  // shows a small logo shoutout in the top band instead of a spoken or on-screen ask (D-2026-0107).
+  const pill = typeof cta === 'object' && cta ? cta : {};
+  const windows = cta ? ctaWindows(content, pill) : [];
+  const pillY = pill.y ?? CTA_BOX.y;
   const p = [];
   if (windows.length) {
     // Input 1 is the reminder PNG: each window fades in while sliding down 40 px, then fades out.
@@ -194,7 +217,7 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
     windows.forEach(([a, b], i) => {
       p.push(`[c${i}]fade=t=in:st=${a}:d=0.25:alpha=1,fade=t=out:st=${(b - 0.25).toFixed(2)}:d=0.25:alpha=1[cf${i}]`);
       const outL = i === windows.length - 1 ? 'vout' : `vc${i}`;
-      p.push(`[${prev}][cf${i}]overlay=x=(W-w)/2:y='${CTA_BOX.y}-40*max(0,1-(t-${a})/0.25)':enable='between(t,${a},${b})'[${outL}]`);
+      p.push(`[${prev}][cf${i}]overlay=x=(W-w)/2:y='${pillY}-40*max(0,1-(t-${a})/0.25)':enable='between(t,${a},${b})'[${outL}]`);
       prev = outL;
     });
   } else p.push('[0:v]null[vout]');
@@ -252,38 +275,61 @@ const detectSilence = (f) => {
 const probeDuration = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], { encoding: 'utf8' }).trim());
 
 /**
- * QG1 length rule of the script's recipe (Feature 030, T019): over `max_seconds` fails when the recipe
- * enforces it (teaser@2), and only warns for teaser@1. Returns the warning, or null.
+ * QG1 length rule of the script's recipe (Feature 030, T019; the 30-60 s band is the reviewer's
+ * direction of 2026-12-02). Over `max_seconds` it fails when the recipe enforces it (teaser@2 onward)
+ * and only warns for teaser@1. Under `min_seconds` it warns whatever the recipe enforces: the clips
+ * are already paid for and one short shot cannot be recovered without spending again. Returns the
+ * warning, or null.
  */
 export function lengthCheck(recipe, seconds) {
-  if (!(seconds > recipe.max_seconds)) return null;
-  const msg = `${seconds.toFixed(1)} s is over the ${recipe.max_seconds} s limit of ${recipe.name}@${recipe.version}`;
-  if (recipe.enforce_max_seconds) throw new Error(`QG1: ${msg}; shorten the lines or raise the pace in a new recipe version`);
-  return msg;
+  const label = `${recipe.name}@${recipe.version}`;
+  if (seconds > recipe.max_seconds) {
+    const msg = `${seconds.toFixed(1)} s is over the ${recipe.max_seconds} s limit of ${label}`;
+    if (recipe.enforce_max_seconds) throw new Error(`QG1: ${msg}; shorten the lines or raise the pace in a new recipe version`);
+    return msg;
+  }
+  if (recipe.min_seconds != null && seconds < recipe.min_seconds) {
+    return `${seconds.toFixed(1)} s is under the ${recipe.min_seconds} s floor of ${label}; the viewer gets less of the unit than the recipe aims for`;
+  }
+  return null;
 }
 
 export async function assemble({ id, locale, out, shots, platform = 'youtube', speed }) {
   if (!PLATFORM_CTA[platform]) throw new Error(`unknown platform ${platform}`);
-  if (shots.length !== 5) throw new Error('a teaser has exactly five shots');
   const script = loadScript(id);
   const recipe = recipeFor(script);
+  const [lo, hi] = shotRange(recipe);
+  const n = script.shots.length;
+  if (shots.length !== n) throw new Error(`${id}: the script has ${n} shots, got ${shots.length} clip file(s)`);
+  if (n < lo || n > hi) throw new Error(`${id}: ${n} shots is outside the ${lo}-${hi} of ${recipe.name}@${recipe.version}`);
   speed ??= recipe.speed;
   const L = script.locales[locale];
   if (!L) throw new Error(`${id} has no ${locale} locale`);
   const url = `https://textbook.com.pk${locale === 'ur' ? '/ur' : ''}${teaserRoute(script)}`;
   const caps = [];
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < n; i++) {
     const p = `${out}.cap${i + 1}.png`;
     await sharp(Buffer.from(captionSvg(L.narration[i], locale))).png().toFile(p);
     caps.push(p);
   }
   const end = `${out}.end.png`;
   await sharp(Buffer.from(endCardSvg({ title: L.end_card.headline, cta: L.end_card.cta, url, locale, bio: PLATFORM_CTA[platform].bio }))).png().toFile(end);
+  // The recipe decides what the mid-roll layer is: the platform ask (teaser@1-@3) or a small brand
+  // shoutout pill with the kit mark (teaser@4, D-2026-0107).
+  const brand = brandingOf(recipe);
+  const logoPill = brand.pill.style === 'logo';
   const ctaPng = `${out}.cta.png`;
-  await sharp(Buffer.from(ctaSvg(platform, locale))).png().toFile(ctaPng);
+  await sharp(Buffer.from(logoPill
+    ? shoutoutPillSvg({ locale, text: brand.pill.text?.[locale] ?? HOST })
+    : ctaSvg(platform, locale))).png().toFile(ctaPng);
   const crops = shots.map(detectCrop);
   const segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s) => ({ shot, ...s })));
-  const built = buildFilter(segments, { crops, cta: true, pace: { ...PACE, speed } });
+  const built = buildFilter(segments, {
+    crops,
+    cta: { at: brand.pill.windows, show: brand.pill.show_seconds, ...(logoPill ? { y: SHOUTOUT_BOX.y } : {}) },
+    endSeconds: brand.end_card_seconds,
+    pace: { ...PACE, speed },
+  });
   const { parts, endPart, graph, video, audio, duration } = built;
   // Pass 1: each segment and the end card to a near-lossless intermediate, one ffmpeg at a time.
   const work = mkdtempSync(join(tmpdir(), 'teaser-'));
@@ -313,14 +359,15 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   }
   const warning = lengthCheck(recipe, probeDuration(out));
   if (warning) console.warn(`warning: ${warning}`);
-  // Thumbnail (thumbnail.mjs): best frame across the raw shots 1-4 (no captions), the title's question
-  // as the hook, the course badge, the "free course" ribbon and a watch pill. Shot 5 is the shared
-  // closing shot, the same in every teaser, so it is left out to keep each thumbnail distinct.
+  // Thumbnail (thumbnail.mjs): best frame across the raw shots except the last one (no captions), the
+  // title's question as the hook, the course badge, the "free course" ribbon and a watch pill. The
+  // last shot is the shared closing shot, the same in every teaser, so it is left out to keep each
+  // thumbnail distinct however many shots this script picked.
   const hook = L.youtube_title.split(' | ')[0];
   const thumb = out.replace(/\.mp4$/, '') + '.thumb.jpg';
   await buildThumbnail({
     out: thumb, hook, badge: `${script.course_code ?? 'Licence'} · ${script.title[locale].replace(/\s*\([^)]*\)\s*/g, ' ').trim()}`,
-    kind: 'short', locale, aspect: 'portrait', frameFrom: [shots.slice(0, 4).map((f) => ({ file: f, samples: 5 }))],
+    kind: 'short', locale, aspect: 'portrait', frameFrom: [shots.slice(0, -1).map((f) => ({ file: f, samples: 5 }))],
   });
   return { encoded_file: out, thumbnail_file: thumb, recipe: { name: recipe.name, version: recipe.version }, speed, length_warning: warning, platform, end_card: end, captions: caps, expected_duration_s: duration, url, crops, segments, cta_windows: built.windows };
 }
@@ -333,8 +380,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const si = argv.indexOf('--speed');
   const speed = si >= 0 ? Number(argv.splice(si, 2)[1]) : undefined;
   const [id, locale, out, ...shots] = argv;
-  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length !== 5 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
-    console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shot5> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
+  // assemble() compares the count with the script and its recipe; here only the outer bound, so a
+  // wrong number of paths fails with the usage line rather than a stack trace.
+  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length < 5 || shots.length > 7 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
+    console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shotN> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
     process.exit(2);
   }
   assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed })
