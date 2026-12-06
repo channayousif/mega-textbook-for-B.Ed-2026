@@ -1,10 +1,10 @@
 ---
 id: crew-efpg-402-u02-repair_en-r1
-title: crew repair_en EFPG-402 unit 2 (run 1)
+title: crew repair_en EFPG-402 unit 2
 stage: misc
-date: 2026-12-07
+date: 2026-12-06
 surface: agent
-model: claude
+model: claude_crew
 feature: efpg-402
 branch: crew/efpg-402-u02-repair_en-r1
 user: crew
@@ -13,7 +13,7 @@ labels: ["crew", "claude_crew", "repair_en"]
 links:
   spec: specs/content/efpg-402/content-spec.md
   ticket: null
-  adr: specs/014-agent-review-governance/contracts/review-evidence.md
+  adr: null
   pr: null
 files:
  - docs/semester-4/efpg-402/unit-02/topic-03.mdx
@@ -35,7 +35,6 @@ files:
  - specs/content/efpg-402/tasks.md
 tests:
  - npm run check:content
- - node scripts/prepare-gate-evidence.mjs efpg-402 2
 ---
 
 ## Prompt
@@ -81,32 +80,32 @@ From `specs/content/efpg-402/reviews/unit-02/G3/20261202T210304Z-g3-desk-2a37d1d
 - (efpg-402-u02-review_en-r1, review_en, claude_crew) ADR-0019's two-cycle limit for this submission is reached; the two blocking repairs are precise and actionable, but any further repair-and-review cycle needs owner authorization in `specs/decisions/log.md`.
 - (efpg-402-u02-review_en-r1, review_en, claude_crew) G5 must check `i18n/ur/.../efpg-402/unit-02/topic-03.mdx:54`, which still cites `S-08-A-14` for the Grade 7 transport-system outcome.
 
+
 ## Response snapshot
 
-Repaired both blocking findings, the Bruner misquotation and the Urdu mirror, and corrected the sources declaration. Re-verified every claim against a fresh download of the published NCP Science progression grid (74 pages, 19606893 bytes; rendered pages 13 and 15), because `pdftotext -layout` interleaves the grade columns and a text-only read mis-assigns SLO codes. Refreshed G2 gate evidence, repointed the G2 row, appended the Unit 2 G3 row with G3 left unticked, and `npm run check:content` passes 14/14.
+Repaired EFPG-402 Unit 2's two blocking G3 citation defects (NCP SLO code/grade, invented fair-test quotation), the Bruner misquotation and its Urdu mirror, corrected the sources declaration, refreshed G2 evidence, and appended the G3 repair row with G3 left unticked.
 
 ## Outcome
 
-- Impact: repair_en for EFPG-402 Unit 2 by claude_crew (run 1).
-- Tests: `npm run check:content` passed 14/14 in the job worktree; `node scripts/prepare-gate-evidence.mjs efpg-402 2` wrote clean gate evidence.
+- Impact: repair_en for EFPG-402 Unit 2 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 17 file(s), listed above.
-- Next prompts: the crew planner derives the unit's next stage from main after merge; a fresh independent G3 on the repaired bytes needs owner authorization first (ADR-0019 cycle limit).
-- Reflection: the desk report's line numbers were right but its `pdftotext` evidence could not settle the grade, because the layout extraction interleaves the columns. Rendering the pages was what made the S-07-A-15 / S-08-A-14 assignment checkable.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: both blocking findings repaired (topic-03.mdx now cites S-07-A-15 at Grade 7; topic-04.mdx no longer quotes the invented fair-test wording), the Bruner quotation restored to the canonical wording, sources/unit-02.md corrected, all four repairs mirrored in the Urdu draft, G2 evidence refreshed (20261206T224115629Z) and the G2 row repointed, and a new Unit 2 G3 row appended with G3 left unticked. `npm run check:content` passes 14/14.
-- Decisions the team must respect: G3/G5 stay advisory; nothing is certified, no initials, no signature. ADR-0019's two-cycle limit for this submission is reached, so a further repair-and-review cycle needs owner authorization in `specs/decisions/log.md`.
-- Pending / next owner: crew lead (merge when CI is green). A fresh independent G3 on the repaired bytes, then G5 (which no longer needs the advisory F5 stale-mirror check, since the Urdu line is repaired).
-- Paperclip issues affected: none.
+- Shipped / changed: Repaired EFPG-402 Unit 2's two blocking G3 citation defects (NCP SLO code/grade, invented fair-test quotation), the Bruner misquotation and its Urdu mirror, corrected the sources declaration, refreshed G2 evidence, and appended the G3 repair row with G3 left unticked.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Render and print inspection was not performed and accessibility stays unverified. The crew brief prohibits a local build, dev server or Playwright run, and the deployed SHA is not these bytes, so a production render would not certify this input.
-  - Verification evidence for the SLO repair is in the worktree scratch file `.crew/r1/ncp-verification-20261207.md` (git-ignored); it records the download, the byte count and the rendered page numbers.
-  - `specs/content/efpg-402/sources/unit-02.md` names S-08-A-14 once, deliberately, to record the collision. Do not "clean up" that mention.
+  - G5 no longer needs the advisory F5 stale-mirror check (`i18n/.../topic-03.mdx:54` is repaired); ADR-0019's two-cycle limit is reached, so a further repair-and-review cycle needs owner authorization in `specs/decisions/log.md`.
+  - `sources/unit-02.md` deliberately names S-08-A-14 once to record the collision; do not clean it up. Verification evidence is in the git-ignored `.crew/r1/ncp-verification-20261207.md`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14); `node scripts/prepare-gate-evidence.mjs efpg-402 2` PASS.
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
