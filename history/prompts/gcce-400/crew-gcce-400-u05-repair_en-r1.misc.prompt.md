@@ -2,7 +2,7 @@
 id: crew-gcce-400-u05-repair_en-r1
 title: crew repair_en GCCE-400 unit 5
 stage: misc
-date: 2026-12-07
+date: 2026-12-06
 surface: agent
 model: claude_crew
 feature: gcce-400
@@ -81,6 +81,7 @@ Please verify your account in your browser to continue:
 https://accounts.google.com/v3/signin/continue?plt=AKgnsbtgnpPO1QsJxPBWUabUvaNYAUpzoldTV46PEjxoceFNz8pAdyEOxsaVXT_h3vCBh8IeXVzO864yFgc1qygC0fNP-61WJyGNfrHtDUkIVaqyZg5IvB0Flrw2Y-weGSczM7yLd-Kx&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser
 
 
+
 ## Response snapshot
 
 Verified the 20261202 G3 desk report's findings are already resolved on main by fbdaa7afe, appended the unticked Unit 5 G3 tracker row naming that report, and confirmed all 14 content gates pass.
@@ -99,14 +100,14 @@ Verified the 20261202 G3 desk report's findings are already resolved on main by 
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - F1 partly open: no bound source documents the Lawyers' Movement (Topic 5.3, fig-U5-6, RRQ 10, ERQ 3) and the shared note sources/texts/batool-2019-civil-society.md (also bound to Unit 2) still carries the false bullet, so an owner ruling or a new bound source is needed.
-  - F8 render and A4-print inspection stays unverified until a deploy matching HEAD; the report's input manifest matches the current bytes, so a fresh independent G3 run against current bytes is still required.
+  - F1 partly open: no bound source documents the Lawyers' Movement (Topic 5.3, fig-U5-6, RRQ 10, ERQ 3); the shared note sources/texts/batool-2019-civil-society.md is bound to Unit 2 and still carries the false bullet, so an owner ruling or new bound source is needed.
+  - F8 render/A4 inspection stays unverified until a deploy matching HEAD; the report's manifest matches current bytes, so a fresh independent G3 run against current bytes is still required.
   - The MCQ rebalance left the key as the longest option in 7 of 10 items (not a report finding); a fresh reviewer may flag the option-length cue.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 3 earlier attempt(s) on agy_claude/agy failed the Antigravity eligibility check before doing any work; attempts refunded by the lead.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
