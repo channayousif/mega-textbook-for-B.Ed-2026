@@ -20,7 +20,7 @@ test('every chain names only known workers', () => {
   for (const [stage, { chain }] of Object.entries(STAGES)) for (const w of chain) assert.ok(WORKERS[w], `${stage}: ${w}`);
 });
 
-test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
+test('2026-W49 M1: the distill and owner-gated maintenance chains end with claude_crew', () => {
   const expected = {
     'salvage': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'author': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
@@ -35,7 +35,7 @@ test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
     'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
     'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
     'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
-    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
+    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
     // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
     'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
@@ -53,13 +53,24 @@ test('2026-W45 M1 removes only claude_crew from intel_distill', () => {
     'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'],
     'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'],
-    'maint_adr': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen'],
-    'maint_skill': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'maint_adr': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen', 'claude_crew'],
+    'maint_skill': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen', 'claude_crew'],
     'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
     // Independent review of non-crew PRs for the reviewer account: never the anthropic family.
     'pr_review': ['agy', 'agy2', 'codex'],
   };
   assert.deepEqual(Object.fromEntries(Object.entries(STAGES).map(([stage, { chain }]) => [stage, chain])), expected);
+});
+
+// 2026-W49 M1: the distill stalled six days because its chain had no claude_crew and agy, codex and
+// qwen were all cooling (2026-12-01 C2). claude_crew is now the final fallback, after qwen.
+test('2026-W49 M1: intel_distill falls back to claude_crew when every earlier worker is unavailable', () => {
+  const until = new Date(Date.now() + 36e5).toISOString();
+  const health = Object.fromEntries(
+    ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude'].map((w) => [w, { state: 'down' }]),
+  );
+  health.qwen = { state: 'cooling', until };
+  assert.equal(pickWorker('intel_distill', { health, running: [] }), 'claude_crew');
 });
 
 test('Feature 034: agy2 follows agy and agy2_claude follows agy_claude, never in illustrate', () => {
@@ -83,7 +94,12 @@ test('agy2 stands in for agy when agy is cooling', () => {
 test('qwen is a fallback: it never ranks first in any chain', () => {
   for (const [stage, { chain }] of Object.entries(STAGES)) {
     assert.notEqual(chain[0], 'qwen', stage);
-    if (chain.includes('qwen')) assert.equal(chain.indexOf('qwen'), chain.length - 1, `${stage}: qwen must be last`);
+    if (chain.includes('qwen')) {
+      // 2026-W49 M1: claude_crew is the final fallback on intel_distill, maint_adr and maint_skill,
+      // so only claude_crew may follow qwen; everywhere else qwen is still the last entry.
+      const after = chain.slice(chain.indexOf('qwen') + 1);
+      assert.ok(after.every((w) => w === 'claude_crew'), `${stage}: only claude_crew may follow qwen`);
+    }
   }
 });
 

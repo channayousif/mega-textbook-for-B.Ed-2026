@@ -16,7 +16,7 @@ on it.
 | claude_crew | `claude-crew -p` (Claude Code with `CLAUDE_CONFIG_DIR=~/.claude-crew`, `ANTHROPIC_BASE_URL=https://api.longcat.chat/anthropic`, model `LongCat-2.5`) | longcat | fix (mechanical gate repairs); two slots |
 | agy2 | `agy2 -p` (agy with `HOME=~/.agy2`, `ops/crew/bin/agy2`) | google | none: right after agy in every chain except illustrate (a second Antigravity account, Feature 034) |
 | agy2_claude | `agy2 -p --model claude-opus-4-6-thinking` | anthropic | none: right after agy_claude in every chain |
-| qwen | `qwen -p --yolo --model <per stage>` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30) |
+| qwen | `qwen -p --yolo --model <per stage>` | qwen | none: last in every chain that carries claude, the MCP-bound media stages included (ADR-0030 amendment 2026-11-30); 2026-W49 M1 puts claude_crew after qwen on `intel_distill`, `maint_adr` and `maint_skill` |
 
 **Second Antigravity account (Feature 034).** `agy2` runs agy with `HOME=~/.agy2`, a profile with its
 own `.gemini` login that links `.gitconfig`, `.ssh`, `.nvm`, `.local` and `~/.config/{gh,git}` back to the
