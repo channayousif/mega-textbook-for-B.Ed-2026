@@ -2,14 +2,14 @@
 id: crew-gqur-301-u15-repair_en-r1
 title: crew repair_en GQUR-301 unit 15
 stage: misc
-date: 2026-12-07
+date: 2026-12-06
 surface: agent
-model: claude
+model: claude_crew
 feature: gqur-301
 branch: crew/gqur-301-u15-repair_en-r1
 user: crew
 command: crew repair_en
-labels: ["crew", "claude", "repair_en"]
+labels: ["crew", "claude_crew", "repair_en"]
 links:
   spec: specs/content/gqur-301/content-spec.md
   ticket: null
@@ -83,27 +83,29 @@ Alternatively, try signing in with another personal Google account.
 Please verify your account in your browser to continue:
 https://accounts.google.com/v3/signin/continue?plt=AKgnsbvBVho4paWsa34zISIMj0bI9LoNhEn0hFwGwjQyMNWwcrjx_rJMZ7UrIDA553bvZpLNpA-Hx4_pSfhEKVyEc9M6eRLbWFSP-vw_E46xZebN2UvNProWIxsHe0D--02FZ1nhpMox&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser
 
+
+
 ## Response snapshot
 
-Verified the latest G3 report's blocking and advisory findings are already resolved in the current bytes (figures commit 0f879048f placed fig-U15-2 to fig-U15-6 with corrected prompts and alt text; repair commit d0c5071bb rewrote the ERQ 2 key and RRQ 10 working, replaced the six broken citation links and bound the source passages, fixed the garbled class size, grammar and teacher-notes wording, stated the rounding routes, made RRQ 7 scenario-based and added the multiple-testing and effect-size passage, in English and Urdu), appended the unticked Unit 15 G3 repairs-applied tracker row naming specs/content/gqur-301/reviews/unit-15/G3/20261202T210304Z-g3-desk-5e3e2d33.json, and committed it with its PHR after all 14 content gates passed. Also ran `node scripts/measure-figure-text.mjs` on all 24 unit-15 SVGs (EN, UR and dark variants) with local fonts and again with `--ci-fonts`; both runs exited 0, so the F12 glyph-overflow sub-item is clear.
+Verified the latest G3 report's findings are already resolved in the current bytes, appended the unticked Unit 15 G3 tracker row naming `20261202T210304Z-g3-desk-5e3e2d33.json`, added the retry PHR, and confirmed all 14 content gates plus figure-text measurement pass.
 
 ## Outcome
 
-- Impact: repair_en for GQUR-301 Unit 15 by claude (attempt 1, retry of gqur-301-u15-repair_en).
-- Tests: npm run check:content passed (14/14 content gates).
+- Impact: repair_en for GQUR-301 Unit 15 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified the latest G3 findings are already resolved in the current bytes, appended the unticked Unit 15 G3 repairs-applied tracker row naming specs/content/gqur-301/reviews/unit-15/G3/20261202T210304Z-g3-desk-5e3e2d33.json, and committed it with its PHR after all 14 content gates passed.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Verified the latest G3 report's findings are already resolved in the current bytes, appended the unticked Unit 15 G3 tracker row naming `20261202T210304Z-g3-desk-5e3e2d33.json`, added the retry PHR, and confirmed all 14 content gates plus figure-text measurement pass.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - G3 stays unticked; F12 rendered accessibility, F13 source bundle and F14 G1 authority remain for the evaluator/review host. All 24 unit-15 SVGs pass `measure-figure-text` with local and `--ci-fonts`, so the F12 glyph-overflow sub-item is clear; the full narrow-viewport and A4 render inspection still needs an authorised render session.
-  - The latest report 20261202T210304Z-g3-desk-5e3e2d33.json repeats the 2026-11-02 findings verbatim; its input manifest mixes current spec files with pre-repair docs files, so a fresh G3 run against current bytes is still required.
-  - static/content-status.json is gitignored; regenerate it with `npm run build:content-status` after any content edit or `check:content-status` fails.
+  - The latest report's input manifest mixes current spec files with pre-repair docs files, so a fresh G3 run against current bytes is still required.
+  - F12 narrow/A4 rendered inspection, F13 source bundle and F14 G1 authority remain for the review host; all 24 unit-15 SVGs pass measure-figure-text in both font modes.
+  - G3 stays unticked; G2 evidence `20261128T024317601Z-gates.json` (reviewed_commit f63cb6684) is still current because no content file changed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
