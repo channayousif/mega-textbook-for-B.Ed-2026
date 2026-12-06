@@ -277,14 +277,60 @@ export function workFiles(files) {
 /** Backoff ladder for a worker that keeps hitting its limit, in minutes. */
 export const COOLDOWN_MIN = [30, 120, 360];
 
-/** Relative provider reset duration in minutes, rounded up and capped at one week.
- * Clock times have no reliable date/timezone here, so retain strike backoff for those.
+/** Month name (first three letters) to month index, for the dated reset forms below. */
+const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+
+/** Codex's dated reset: "try again at Dec 18th, 2026 8:11 PM" (no zone, read as host local time). */
+const DATED_TRY_AGAIN_RE = /\btry\s+again\s+at\s+([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\s+(\d{1,2})(?::(\d{2}))?\s*([ap]m)\b/i;
+/** Claude's dated reset: "resets Dec 3, 11pm (Etc/GMT-5)" (a fixed-offset Etc zone). */
+const DATED_ZONE_RE = /\bresets?\s+([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{1,2})(?::(\d{2}))?\s*([ap]m)\s*\(\s*etc\/gmt([+-]\d{1,2})\s*\)/i;
+
+/** Minutes from `now` until a future instant, rounded up and capped at one week; null when past. */
+function minutesUntil(t, now) {
+  if (!(t > now)) return null;
+  return Math.min(10080, Math.ceil((t - now) / 60000));
+}
+
+/** The dated reset forms, or null when the text carries no dated reset we understand. */
+function datedResetMinutes(text, now) {
+  const tryAgain = DATED_TRY_AGAIN_RE.exec(text);
+  if (tryAgain) {
+    const month = MONTHS[tryAgain[1].slice(0, 3).toLowerCase()];
+    const hour = Number(tryAgain[4]);
+    const minute = Number(tryAgain[5] || 0);
+    if (month === undefined || hour < 1 || hour > 12 || minute > 59) return null;
+    const hour24 = (hour % 12) + (tryAgain[6].toLowerCase() === 'pm' ? 12 : 0);
+    return minutesUntil(new Date(Number(tryAgain[3]), month, Number(tryAgain[2]), hour24, minute).getTime(), now);
+  }
+  const zone = DATED_ZONE_RE.exec(text);
+  if (zone) {
+    const month = MONTHS[zone[1].slice(0, 3).toLowerCase()];
+    const hour = Number(zone[3]);
+    const minute = Number(zone[4] || 0);
+    if (month === undefined || hour < 1 || hour > 12 || minute > 59) return null;
+    const hour24 = (hour % 12) + (zone[5].toLowerCase() === 'pm' ? 12 : 0);
+    const year = new Date(now).getFullYear();
+    const wall = Date.UTC(year, month, Number(zone[2]), hour24, minute);
+    // Etc/GMT-5 is UTC+5: the Etc zones invert the POSIX sign.
+    return minutesUntil(wall + Number(zone[6]) * 3600000, now);
+  }
+  return null;
+}
+
+/** Provider reset duration in minutes, rounded up and capped at one week.
+ * 2026-W49 M4: besides the relative "resets in NhNm", parse the dated forms codex and claude
+ * print, so a worker whose quota is days away cools for that long instead of being re-dispatched
+ * every wake-up (2026-11-27 C2, 2026-11-29 C6, 2026-12-01 C3; extends I-0013). A dated reset at or
+ * past `now` returns null, so strike backoff applies. Undated clock times ("resets 11pm") carry
+ * no date, so they still return null. `now` is injectable for tests.
  */
-export function resetMinutes(text) {
+export function resetMinutes(text, now = Date.now()) {
   const match = /\bresets?\s+in\s+(?:(\d+)h\s*)?(?:(\d+)m\s*)?(?:(\d+)s)?(?!\w)/i.exec(text);
-  if (!match || !match.slice(1).some((part) => part !== undefined)) return null;
-  const [, hours = '0', minutes = '0', seconds = '0'] = match;
-  return Math.min(10080, Math.ceil(Number(hours) * 60 + Number(minutes) + Number(seconds) / 60));
+  if (match && match.slice(1).some((part) => part !== undefined)) {
+    const [, hours = '0', minutes = '0', seconds = '0'] = match;
+    return Math.min(10080, Math.ceil(Number(hours) * 60 + Number(minutes) + Number(seconds) / 60));
+  }
+  return datedResetMinutes(text, now);
 }
 
 /**
