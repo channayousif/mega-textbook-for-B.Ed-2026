@@ -58,7 +58,7 @@ text { font-size: 14px; fill: var(--ink); }
 <text class="cell" x="308" y="287">سلفر، کوئلہ، اور سالوینٹس</text>
 
 <text class="sh" x="744" y="334">پانی سے متاثرہ مادے</text>
-<text class="small" x="744" y="352">سوڈیم، کیلشیم</text>
+<text class="small" x="744" y="352">سوڈیم، پوٹاشیم</text>
 <text class="cell" x="588" y="329">خشک شیلفوں پر بند کین کے اندر</text>
 <text class="cell" x="588" y="347">خشک منرل آئل میں سیل شدہ</text>
 <text class="cell" x="308" y="329">پانی، آبی محلول، سنک،</text>
