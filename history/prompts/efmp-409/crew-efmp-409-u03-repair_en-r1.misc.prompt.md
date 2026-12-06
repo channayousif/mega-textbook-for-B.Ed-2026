@@ -1,8 +1,8 @@
 ---
 id: crew-efmp-409-u03-repair_en-r1
-title: crew repair_en EFMP-409 unit 3 round 1
+title: crew repair_en EFMP-409 unit 3
 stage: misc
-date: 2026-12-07
+date: 2026-12-06
 surface: agent
 model: claude_crew
 feature: efmp-409
@@ -16,8 +16,8 @@ links:
   adr: null
   pr: null
 files:
- - specs/content/efmp-409/tasks.md
  - history/prompts/efmp-409/crew-efmp-409-u03-repair_en-r1.misc.prompt.md
+ - specs/content/efmp-409/tasks.md
 tests:
  - npm run check:content
 ---
@@ -83,26 +83,27 @@ Please verify your account in your browser to continue:
 https://accounts.google.com/v3/signin/continue?plt=AKgnsbtw8PXWj_HmYAiKx8L6lGb0wP8OhHtKmywW33i6Gy9yc6qgHVLcoWPh1jTwKpdQe-M9af6baLJ0RJh3M_CGjGeyrd2cCyiyUqgH7fpBIq9IoHpJ6RoaSmI-DwvOg1NA1izIW3gO&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser
 
 
+
 ## Response snapshot
 
-Verified that the 20261202T210304Z G3 desk report re-states the 20261127 findings against already-repaired bytes: every blocking and advisory finding is resolved on main by commit d2e026cde and re-verified in the current worktree, so no content edit was needed. Appended the advisory Unit 3 G3 tracker row for the new report and left G3 unticked, with `npm run check:content` green.
+Verified the 20261202 G3 desk report's findings are already resolved on main by d2e026cde and appended the advisory Unit 3 G3 tracker row naming that report, with `npm run check:content` green.
 
 ## Outcome
 
-- Impact: repair_en round 1 for EFMP-409 Unit 3 by claude_crew (verification pass; the repairs themselves shipped in d2e026cde).
-- Tests: `npm run check:content` passed in the job worktree (14 of 14 gates).
+- Impact: repair_en for EFMP-409 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: fresh independent G3 recheck after this commit is deployed; a permitted render/print inspection still needs an owner-run build or deployment.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: appended the Unit 3 G3 advisory tracker row naming `specs/content/efmp-409/reviews/unit-03/G3/20261202T210304Z-g3-desk-6ad8dc98.json`; verified the report's findings were already repaired on main by d2e026cde (MCQ keys C,A,D,B,C,A,D,B,B,D with no key-longest option; MCQ-07->U3-11, MCQ-08/09->U3-12, MCQ-10->U3-14, MCQ-06->U3-18; topic-06 Bloom tags; at-tadrij/malaka; Iqbal paraphrase; sources declaration and SEP note; fig-U3-5 alt; teacher-notes attribution; topic-06 citation years; specialised terms).
-- Decisions the team must respect: G3 stays open and unsigned; this row is advisory and does not certify the unit.
+- Shipped / changed: Verified the 20261202 G3 desk report's findings are already resolved on main by d2e026cde and appended the advisory Unit 3 G3 tracker row naming that report, with `npm run check:content` green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
   - Render and print inspection stays unverified; it needs this commit deployed (or an owner-run build) and a permitted render job.
-  - The SEP bound notes under `specs/content/efmp-409/sources/texts/` still describe the curriculum and habituation detail as SEP-supported; `sources/unit-03.md` attributes that detail to the primary works, so a fresh reviewer may reconcile the two.
+  - The SEP bound notes under `specs/content/efmp-409/sources/texts/` still describe the curriculum and habituation detail as SEP-supported while `sources/unit-03.md` attributes it to the primary works; a fresh reviewer may reconcile the two.
   - MCQ-06 is traced to U3-18; if a fresh reviewer prefers U3-17 for the comparative item, it is a one-line trace change.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
