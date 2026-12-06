@@ -49,26 +49,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Collected the 2026-12-06 roundup. Two drafts came out of the live news feed and the deploy log: a content post (GUHQ-301 Fehm-e-Quran - I Units 4 and 5 revised) and a feature post for PR #1041 (Content Pack v2 stages landed). Wrote the English and Urdu feature lines from the PR, passed `check`, rendered and read both 4:5 cards, auto-approved the content draft (the ledger pilot is off) and published it to Facebook, Instagram and LinkedIn once the two-hour social pacing window opened. The feature card is rendered and left for the owner.
+Collected, drafted, rendered and committed the 2026-12-06 social roundup: published the approved content post (GUHQ-301 units 4-5 revised) to Facebook, Instagram and LinkedIn, and left the PR #1041 feature card rendered and waiting for the owner.
 
 ## Outcome
 
 - Impact: social_roundup for SOCIAL Unit 12060 by claude_crew (attempt 1).
-- Tests: `npm run build:content-status` then `npm run check:content` - all 14 content gates PASS.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: collected 2026-12-06-content and 2026-12-06-feature; wrote the feature copy for PR #1041; rendered both cards to `~/studio-media/social/` and the public `social-cards` bucket; auto-approved the content post and published it to all three platforms at 19:47Z (Facebook `1404300426106517_122116050261545614`, Instagram `Dpno6ExjXAv`, LinkedIn `urn:li:share:7535429684201963520`); snapshotted `specs/social/updates.json`.
-- Decisions the team must respect: the ledger pilot is off, so content auto-approves; the feature post stays `drafted` because only the owner approves feature posts.
-- Pending / next owner: `crew post 2026-12-06-feature` (card `https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-feature.jpg`).
+- Shipped / changed: Collected, drafted, rendered and committed the 2026-12-06 social roundup: published the approved content post (GUHQ-301 units 4-5 revised) to Facebook, Instagram and LinkedIn, and left the PR #1041 feature card rendered and waiting for the owner.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The social channels were paced until about 19:42Z because a teaser cross-post took the 17:32Z slot, so the publish waited about 90 minutes; `social.facebook`, `.instagram` and `.linkedin` are now 2/3 for the PKT day.
-  - PR #1041 is a landing PR for the Feature 038 pack system (crew stages, admin console, StudioPanel pack kinds). The copy describes the reader-facing outcome (content packs on topic pages); the owner may reject it with `crew reject-post` if a landing PR should not be announced.
+  - The owner must run `crew post 2026-12-06-feature` to publish the feature card (https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-feature.jpg); PR #1041 is a landing PR for the Feature 038 pack system, so the owner may prefer `crew reject-post` if landing PRs should not be announced.
+  - The three social channels are now 2/3 for the PKT day; the next roundup should expect the 19:47 UTC slot as the day's last.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
