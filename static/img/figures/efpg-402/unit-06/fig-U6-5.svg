@@ -58,7 +58,7 @@ text { font-size: 14px; fill: var(--ink); }
 <text class="cell" x="472" y="287">sulfur, charcoal, and flammables</text>
 
 <text class="sh" x="36" y="334">Water-Reactives</text>
-<text class="small" x="36" y="352">Sodium, calcium</text>
+<text class="small" x="36" y="352">Sodium, potassium</text>
 <text class="cell" x="192" y="329">Sealed in dry mineral oil inside</text>
 <text class="cell" x="192" y="347">airtight cans on dry shelves</text>
 <text class="cell" x="472" y="329">Water, aqueous solutions, sinks,</text>
