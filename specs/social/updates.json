@@ -1187,6 +1187,99 @@
      "at": "2026-11-30T10:22:25.486Z"
     }
    }
+  },
+  {
+   "id": "2026-12-06-content",
+   "kind": "content",
+   "date": "2026-12-06",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "updated",
+     "ids": [
+      "updated:GUHQ-301:5",
+      "updated:GUHQ-301:4"
+     ],
+     "card_en": "GUHQ-301 Fehm-e-Quran - I: 2 units improved",
+     "card_ur": "GUHQ-301 فہمِ قرآن - I: 2 یونٹ بہتر",
+     "en": "2 units of GUHQ-301 Fehm-e-Quran - I were revised and improved.",
+     "ur": "GUHQ-301 فہمِ قرآن - I کے 2 یونٹوں میں نظرثانی کر کے انہیں بہتر بنایا گیا۔",
+     "link": "/semester-3/guhq-301/",
+     "date": "2026-11-30T16:18:58+05:00"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "updated:GUHQ-301:5",
+    "updated:GUHQ-301:4"
+   ],
+   "link": "/semester-3/guhq-301/",
+   "collected_at": "2026-12-06T18:03:27.989Z",
+   "since": "2026-11-30T10:19:44.597Z",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-06T18:05:14.970Z"
+   },
+   "card": "~/studio-media/social/2026-12-06-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-content.jpg",
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122116050261545614",
+     "url": "https://www.facebook.com/1404300426106517_122116050261545614",
+     "at": "2026-12-06T19:47:18.446Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18133016344845700",
+     "url": "https://www.instagram.com/p/Dgno6ExjXAv/",
+     "at": "2026-12-06T19:47:18.446Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7535429684201963520",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7535429684201963520/",
+     "at": "2026-12-06T19:47:18.446Z"
+    }
+   }
+  },
+  {
+   "id": "2026-12-06-feature",
+   "kind": "feature",
+   "date": "2026-12-06",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1041"
+     ],
+     "en": "Study Studio: each topic page can now show a content pack - a lesson video, its Shorts, an infographic and a slides PDF.",
+     "ur": "اسٹڈی اسٹوڈیو: ہر موضوع کے صفحے پر اب کانٹینٹ پیک دکھایا جا سکتا ہے - سبق کی ویڈیو، اس کے شارٹس، انفوگرافک اور سلائیڈز PDF۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1041,
+     "card_en": "Study Studio: lesson video, Shorts, slides and infographic",
+     "card_ur": "اسٹڈی اسٹوڈیو: سبق کی ویڈیو، شارٹس، سلائیڈز اور انفوگرافک"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1041"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-06T18:03:27.989Z",
+   "since": "2026-11-30T10:19:44.597Z",
+   "card": "~/studio-media/social/2026-12-06-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-feature.jpg"
   }
  ]
 }
