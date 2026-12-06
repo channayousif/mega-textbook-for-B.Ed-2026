@@ -231,9 +231,11 @@ export const QUOTA_RE = /rate.?limit|quota|usage limit|session limit|weekly limi
  * QUOTA_RE: the worker cools and the attempt is refunded, so the job moves to the next worker.
  * 2026-W47 M3, from digests 2026-11-14 C1 (Claude "Failed to authenticate. API Error: 403" behind
  * Cloudflare) and 2026-11-19 C1 (Codex "model is not supported when using Codex with a ChatGPT
- * account" and agy "UNAUTHENTICATED (code 401)" spent all attempts of 3 jobs).
+ * account" and agy "UNAUTHENTICATED (code 401)" spent all attempts of 3 jobs). 2026-12-04: agy's
+ * "Eligibility check failed ... not eligible for Antigravity" and its headless sign-in prompt
+ * ("authentication timed out") spent all three attempts of 14 jobs in one night.
  */
-export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)/i;
+export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out/i;
 
 /**
  * An exhausted IMAGE quota (agy's Gemini image model), reported by scripts/generate-illustration.mjs
