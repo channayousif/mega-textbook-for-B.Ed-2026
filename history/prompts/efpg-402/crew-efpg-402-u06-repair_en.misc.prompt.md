@@ -2,14 +2,14 @@
 id: crew-efpg-402-u06-repair_en
 title: crew repair_en EFPG-402 unit 6
 stage: misc
-date: 2026-12-07
+date: 2026-12-06
 surface: agent
-model: claude
+model: claude_crew
 feature: efpg-402
 branch: crew/efpg-402-u06-repair_en
 user: crew
 command: crew repair_en
-labels: ["crew", "claude", "repair_en"]
+labels: ["crew", "claude_crew", "repair_en"]
 links:
   spec: specs/content/efpg-402/content-spec.md
   ticket: null
@@ -51,7 +51,6 @@ files:
  - static/img/figures/efpg-402/unit-06/fig-U6-5.ur.svg
 tests:
  - npm run check:content
- - node scripts/measure-figure-text.mjs (normal and --ci-fonts, fig-U6-5 variants)
 ---
 
 ## Prompt
@@ -97,32 +96,33 @@ From `specs/content/efpg-402/reviews/unit-06/G3/20261202T210304Z-g3-desk-6a62c8a
 - (efpg-402-u06-review_en, review_en, claude_crew) Blocking `sources` finding - `sources/unit-06.md:3,7,14` and `coverage/unit-06.md:7-25` ground U6-01..U6-09 in `ncp-science-2022`, but its bound excerpt and full 74-page PDF contain no laboratory layout, storage, GHS labelling, inventory, disposal, eyewash or PPE content, and the approved content-spec maps that source to Units 1,2,3,4,5,7,8 only (not 6).
 - (efpg-402-u06-review_en, review_en, claude_crew) `cpsc-niosh-2006` is a public-domain PDF confirmed HTTP 200, so a bound excerpt can likely be committed to corroborate the storage/labelling/first-aid claims; `minhas-2025-lab` and `kochhar-science` stay unretrievable under D-2026-0001.
 
+
 ## Response snapshot
 
-Applied every finding of the 20261202T210304Z Unit 6 G3 report in EN and UR: removed the false ncp-science-2022 grounding from sources/coverage, the four prose attributions and the six Further reading lists; committed bound excerpts for cpsc-niosh-2006 and minhas-2025-lab; declared kochhar-science unread under D-2026-0001 with retrieval attempts and owner authorisation; rebalanced the MCQ keys to A2/B3/C3/D2; corrected the fig-U6-5 Water-Reactives row to sodium and potassium; and softened the stock-register statutory claims to administrative or official. Refreshed the G2 evidence, repointed the tracker row and appended the advisory G3 row.
+Applied the Unit 6 G3 findings in EN and UR (removed the false NCP grounding, bound cpsc-niosh-2006 and minhas-2025-lab, rebalanced MCQ keys, fixed fig-U6-5, softened statutory claims), refreshed G2 evidence and left G3 open.
 
 ## Outcome
 
-- Impact: repair_en for EFPG-402 Unit 6 by claude (attempt 1).
-- Tests: npm run check:content passed (14/14 gates); measure-figure-text exits 0 on the four fig-U6-5 variants with normal and --ci-fonts.
+- Impact: repair_en for EFPG-402 Unit 6 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 33 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Unit 6 G3 repairs in EN and UR (sources grounding, MCQ key balance, fig-U6-5 chemical names, statutory wording), bound excerpts for cpsc-niosh-2006 and minhas-2025-lab, refreshed G2 evidence and the advisory G3 tracker row.
-- Decisions the team must respect: G3 stays open and unticked; no certification, no human initials, no signature. The report is advisory.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). A fresh independent G3 review is needed.
+- Shipped / changed: Applied the Unit 6 G3 findings in EN and UR (removed the false NCP grounding, bound cpsc-niosh-2006 and minhas-2025-lab, rebalanced MCQ keys, fixed fig-U6-5, softened statutory claims), refreshed G2 evidence and left G3 open.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - render-review remains unavailable: deployed SHA fb0d38996a8231c160e8d1104c7c5a6935022911 differs from this branch's HEAD, so the production build is not this review input. Re-run render-inspect only after a deploy carries these bytes.
-  - The bound excerpt for cpsc-niosh-2006 covers storage, labelling, tracking, disposal, safety rules, symbols, first-aid equipment and teacher duties. It treats laboratory layout (U6-02) only in passing (exits, aisle ways, ventilation, utility cut-offs), so U6-02 still leans on kochhar-science, which is unread.
-  - minhas-2025-lab was retrievable after all (diamond OA, CARC 4(4) 11-14); the earlier note that it was unretrievable is superseded.
+  - render-review stays unavailable because deployed SHA fb0d3899 differs from this branch; re-run render-inspect only after a deploy carries these bytes.
+  - the cpsc-niosh-2006 bound excerpt treats U6-02 layout only in passing (exits, aisle ways, ventilation, cut-offs), so U6-02 still leans on the unread kochhar-science.
+  - minhas-2025-lab turned out to be retrievable (diamond OA, CARC 4(4) 11-14), superseding the earlier "unretrievable" note.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (normal and --ci-fonts)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
