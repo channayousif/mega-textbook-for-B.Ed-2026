@@ -1,8 +1,8 @@
 ---
 id: crew-efpc-411-u03-repair_en-r1
-title: crew repair_en EFPC-411 unit 3 (r1)
+title: crew repair_en EFPC-411 unit 3
 stage: misc
-date: 2026-12-04
+date: 2026-12-06
 surface: agent
 model: claude_crew
 feature: efpc-411
@@ -75,28 +75,31 @@ error: Eligibility check failed: Your current account is not eligible for Antigr
 Alternatively, try signing in with another personal Google account.
 
 Please verify your account in your browser to continue:
-https://accounts.google.com/v3/signin/continue?plt=AKgnsbuLyajLj1BHlBRxd0bsaEYHF4sUqZHlFJck2rNpnCtQriusa71kDZzN3PW-KR_vZswEoskYgFy-TJDum7SMLzXEz1o4wXnSgrYJTM9DxXN0p5IyCeD6MGTx6kXnLTZnjg&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser
+https://accounts.google.com/v3/signin/continue?plt=AKgnsbuLyajLj1BHlBRxd0bsaEYHF4sUqZHleFJck2rNpkCtQriusa7Vb9kPc3PW-KR_vZswEoskYgFy-TJDum7SMLzXEz1o43Uwop9wXnSgrYJTM9DxXN0p5IyCeD6MGTg6XkLTZnjg&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser
+
+
 
 ## Response snapshot
 
-Verified that all eight findings of the latest G3 report are already resolved on main by the earlier repair job, recorded the new advisory tracker row for the report, and confirmed the full content gate suite is green.
+Verified all eight findings of the latest Unit 3 G3 report are already resolved on main by the earlier repair job, appended the advisory Unit 3 G3 tracker row naming the report, and committed the row plus PHR with all content gates green.
 
 ## Outcome
 
-- Impact: repair_en for EFPC-411 Unit 3 by claude_crew (attempt 2, r1).
-- Tests: npm run check:content passed (14/14 gates) on the branch before commit.
+- Impact: repair_en for EFPC-411 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified all eight findings of `20261202T210304Z-g3-desk-d49a6858.json` are already resolved on main by `dc7f3f203` (crew efpc-411-u03-repair_en, 2026-11-28) in both English and Urdu, and appended the advisory Unit 3 G3 row naming the report.
-- Decisions the team must respect: no content edits were needed because the repairs are already on main; G3 stays unticked and advisory; render/print inspection remains unavailable under the crew brief; do not re-converge the EMIS codes (boys school 418010207, GGES Qasimabad 418010204); fig-U3-6 manifest row deliberately stays two-style because the activity now uses the taught three-style typology.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). A fresh independent G3 review of the repaired input is still required.
+- Shipped / changed: Verified all eight findings of the latest Unit 3 G3 report are already resolved on main by the earlier repair job, appended the advisory Unit 3 G3 tracker row naming the report, and committed the row plus PHR with all content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The latest report's `input_manifest` hashes match pre-repair HEAD `0cbed86b`, so it is a re-review of the same stale input and its findings are identical to the 2026-11-27 report; a future review should re-check `git diff` before trusting `render-inspect` against textbook.com.pk.
-  - Render and print inspection (360px, table scrolling, A4 print, figure clipping) stays open and unverifiable under the crew brief.
+  - The latest report is stale (input hashes match pre-repair HEAD 0cbed86b), so a fresh independent G3 review of the repaired content is still required before G3 can close.
+  - Render/print inspection (360px, table scrolling, A4 print, figure clipping) stays open and unverifiable under the crew brief; deployed SHA also differs from reviewed HEAD.
+  - Do not re-converge the EMIS codes (boys school 418010207, GGES Qasimabad 418010204); fig-U3-6 deliberately stays two-style because the activity now uses the taught three-style typology.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
