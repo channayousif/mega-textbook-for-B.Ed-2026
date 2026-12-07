@@ -74,27 +74,27 @@ From `specs/content/gent-401/reviews/unit-05/G3/20261202T210304Z-g3-desk-809d956
 - (gent-401-u05-repair_en, repair_en, claude) The next G3 run needs render and A4/360px inspection against https://textbook.com.pk after this and the fig-U5-5 banner are deployed.
 - (gent-401-u05-repair_en, repair_en, claude) G5 should check the changed Urdu (topics 5.1 and 5.2, MCQ options and keys, fig-U5-1 and fig-U5-3 labels and alt text); punctuation placement in the fig-U5-3.ur.svg box titles looked odd in a local sharp render and needs a browser check.
 
+
 ## Response snapshot
 
-Verified the 20261202 G3 desk report's findings are already resolved on main by b2847e757, appended the unticked Unit 5 G3 tracker row naming that report, and confirmed all 14 content gates pass.
+Verified the Dec 2 Unit 5 G3 report duplicates the Nov 27 findings already resolved on main by b2847e757, appended the unticked Unit 5 G3 tracker row naming that report plus its PHR, and confirmed all 14 content gates pass.
 
 ## Outcome
 
 - Impact: repair_en for GENT-401 Unit 5 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified the 20261202 G3 desk report's findings are already resolved on main by b2847e757, appended the unticked Unit 5 G3 tracker row naming that report, and confirmed all 14 content gates pass.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit certifies nothing and ticks no gate.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the commit touches a protected path).
+- Shipped / changed: Verified the Dec 2 Unit 5 G3 report duplicates the Nov 27 findings already resolved on main by b2847e757, appended the unticked Unit 5 G3 tracker row naming that report plus its PHR, and confirmed all 14 content gates pass.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The 20261202 report re-issues the 20261127 findings verbatim; its 93-key input manifest matches current HEAD byte for byte, so the repairs already on main (b2847e757) resolve every finding and no new content edit was needed.
   - Rendered-page and A4/360px print inspection stays unverified until a deploy matching HEAD; a fresh independent G3 run against current bytes is still required.
-  - G5 should check the changed Urdu (topics 5.1/5.2, MCQ options and keys, fig-U5-1 and fig-U5-3 labels and alt text); the fig-U5-3.ur.svg box-title punctuation needs a browser check.
+  - G5 should check the changed Urdu (topics 5.1/5.2, MCQ options and keys, fig-U5-1 and fig-U5-3 labels and alt text); fig-U5-3.ur.svg box-title punctuation needs a browser check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
