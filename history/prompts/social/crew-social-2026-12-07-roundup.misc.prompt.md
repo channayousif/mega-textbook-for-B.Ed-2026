@@ -1,6 +1,6 @@
 ---
 id: crew-social-2026-12-07-roundup
-title: crew social_roundup SOCIAL unit 12071
+title: crew social_roundup SOCIAL unit 12070
 stage: misc
 date: 2026-12-07
 surface: agent
@@ -52,30 +52,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Collected today's roundup (one content draft, no feature draft), checked it, rendered and read the card, auto-approved it (pilot is off) and published it to Facebook, Instagram and LinkedIn, then snapshotted the host ledger to `specs/social/updates.json`. All 14 content gates pass.
+Published the 2026-12-07 content roundup (EFMP-408 Unit 4 in Urdu plus new diagrams in EFMP-408/409, EFPC-411 and EFPG-402) to Facebook, Instagram and LinkedIn, and committed the ledger snapshot with its PHR.
 
 ## Outcome
 
-- Impact: social_roundup for SOCIAL Unit 12071 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Impact: social_roundup for SOCIAL Unit 12070 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Published `2026-12-07-content` (EFMP-408 Educational Assessment and Evaluation Unit 4 now in Urdu, plus new diagrams in EFMP-408, EFMP-409, EFPC-411 and EFPG-402; 7 further items rolled into "and 7 more") to Facebook, Instagram and LinkedIn, and committed the ledger snapshot.
-  - Facebook: https://www.facebook.com/1404300426106517_122116230747545614
-  - Instagram: https://www.instagram.com/p/DgpLJzCDed-/
-  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7535645727335587842/
-  - Card: https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-07-content.jpg
-- Decisions the team must respect: content roundups auto-approve only because `config.pilot` is `false`; feature posts still wait for the owner. G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Shipped / changed: Published the 2026-12-07 content roundup (EFMP-408 Unit 4 in Urdu plus new diagrams in EFMP-408/409, EFPC-411 and EFPG-402) to Facebook, Instagram and LinkedIn, and committed the ledger snapshot with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - No feature draft today. `2026-12-06-feature` is `rejected` in the host ledger, so no feature card waits on the owner.
-  - Social channels are 2/3 for PKT 2026-12-07 and held until about 12:05:46Z (17:05 PKT); a second post today needs that gap.
-  - Generator quirk worth a future fix (out of scope here): a single-unit `urdu` caption repeats the unit label ("EFMP-408 ..., Unit 4: Unit 4: Performance-Based ...") because the live feed's `title_en` for urdu events already starts with "Unit N:". The card line is clean; only the caption sentence is affected.
-  - The ledger `since` pointer is now `2026-12-07T10:01:37.108Z`.
+  - No feature draft today; `2026-12-06-feature` is `rejected` on the host ledger (owner note), so nothing waits on the owner.
+  - Social channels are 2/3 for PKT 2026-12-07 and held until about 17:05 PKT; the next roundup needs that gap.
+  - Generator quirk for a future job: a single-unit `urdu` caption repeats the unit label ("Unit 4: Unit 4:") because the live feed's `title_en` already starts with "Unit N:"; the card line is clean, so only `scripts/social/updates.mjs` needs the fix.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
