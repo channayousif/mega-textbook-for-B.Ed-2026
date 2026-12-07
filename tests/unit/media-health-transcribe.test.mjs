@@ -66,6 +66,67 @@ describe('nlm health', () => {
     expect(notes.length).toBe(2);
     expect(JSON.parse(readFileSync(file, 'utf8')).profiles.second.ok).toBe(false);
   });
+  it('reuses the persistent media tunnel when 18803 is already bound, and still logs in (2026-W49 M3)', () => {
+    const file = join(tmp(), 'h.json');
+    const calls = [];
+    let secondFixed = false;
+    const run = (cmd, args) => {
+      calls.push([cmd, ...args].join(' '));
+      if (cmd === 'nlm' && args[0] === 'notebook') {
+        const p = args[3];
+        return { status: 0, stdout: p === 'default' || (p === 'second' && secondFixed) ? '[{"id":"n"}]' : EXPIRED, stderr: '' };
+      }
+      if (cmd === 'nlm' && args[0] === 'login') { secondFixed = true; return { status: 0, stdout: '✓', stderr: '' }; }
+      if (cmd === 'ssh') return { status: 1, stdout: '', stderr: 'bind [127.0.0.1]:18803: Address already in use\n' };
+      if (cmd === 'bash') return { status: 0, stdout: '', stderr: '' }; // something already listens on 18803
+      return { status: 0, stdout: '', stderr: '' };
+    };
+    const s = checkAll({ run, file, nowMs: at('2026-11-28T10:00:00Z'), notify: () => {} });
+    expect(s.profiles.second).toMatchObject({ ok: true, refreshed: 'refreshed' });
+    expect(calls.some((c) => c.startsWith('nlm login --profile second'))).toBe(true);
+    expect(calls.some((c) => c.startsWith('kill'))).toBe(false);
+  });
+  it('treats ssh "Address already in use" as the persistent forward even when the port probe is inconclusive', () => {
+    const file = join(tmp(), 'h.json');
+    const calls = [];
+    let secondFixed = false;
+    const run = (cmd, args) => {
+      calls.push([cmd, ...args].join(' '));
+      if (cmd === 'nlm' && args[0] === 'notebook') {
+        const p = args[3];
+        return { status: 0, stdout: p === 'default' || (p === 'second' && secondFixed) ? '[{"id":"n"}]' : EXPIRED, stderr: '' };
+      }
+      if (cmd === 'nlm' && args[0] === 'login') { secondFixed = true; return { status: 0, stdout: '✓', stderr: '' }; }
+      if (cmd === 'ssh') return { status: 1, stdout: '', stderr: 'bind [127.0.0.1]:18803: Address already in use\n' };
+      if (cmd === 'bash') return { status: 1, stdout: '', stderr: '' }; // probe unavailable
+      return { status: 0, stdout: '', stderr: '' };
+    };
+    const s = checkAll({ run, file, nowMs: at('2026-11-28T10:00:00Z'), notify: () => {} });
+    expect(s.profiles.second).toMatchObject({ ok: true, refreshed: 'refreshed' });
+    expect(calls.some((c) => c.startsWith('nlm login --profile second'))).toBe(true);
+    expect(calls.some((c) => c.startsWith('kill'))).toBe(false);
+  });
+  it('still reports a genuine tunnel failure, skips login, and never kills a tunnel it did not open', () => {
+    const file = join(tmp(), 'h.json');
+    const calls = [];
+    const run = (cmd, args) => {
+      calls.push([cmd, ...args].join(' '));
+      if (cmd === 'nlm' && args[0] === 'notebook') {
+        return { status: 0, stdout: args[3] === 'default' ? '[{"id":"n"}]' : EXPIRED, stderr: '' };
+      }
+      if (cmd === 'ssh') return { status: 1, stdout: '', stderr: 'ssh: connect to host davinci port 22: Connection refused\n' };
+      if (cmd === 'bash') return { status: 1, stdout: '', stderr: '' };
+      return { status: 0, stdout: '', stderr: '' };
+    };
+    const notes = [];
+    const s = checkAll({ run, file, nowMs: at('2026-11-28T10:00:00Z'), notify: (m) => notes.push(m) });
+    expect(s.profiles.second.ok).toBe(false);
+    expect(s.profiles.second.refreshed).toContain('tunnel failed');
+    expect(s.profiles.second.refreshed).toContain('Connection refused');
+    expect(calls.some((c) => c.startsWith('nlm login --profile second'))).toBe(false);
+    expect(calls.some((c) => c.startsWith('kill'))).toBe(false);
+    expect(notes).toHaveLength(1);
+  });
 });
 
 describe('transcribe', () => {

@@ -8,8 +8,10 @@
 //
 // - Check: `nlm notebook list --profile <p>` (read-only).
 // - Refresh: `nlm login --profile <p> --provider openclaw --cdp-url <url>` from the profile's Chrome:
-//   default through the media tunnel (127.0.0.1:18802 -> davinci workspace-chrome:9222); second through a
-//   one-off tunnel (127.0.0.1:18803 -> davinci workspace-chrome-2:9223), closed afterwards.
+//   default through the media tunnel (127.0.0.1:18802 -> davinci workspace-chrome:9222); second through
+//   127.0.0.1:18803 -> davinci workspace-chrome-2:9223. Since 2026-W49 M3 (2026-12-01 C2 digest) the second
+//   forward is reused from the persistent media tunnel when it is already bound, and only a one-off tunnel
+//   this script opened is closed afterwards; a tunnel it did not open is never killed.
 // - A profile whose refresh fails tells the owner once a day (crew notify; never from --no-refresh), and
 //   the crew keeps that profile's notebook lane idle (laneHealthy below) until it passes again.
 // State: ~/.cache/mega-book/nlm-health.json. `--if-due` runs when two hours have passed since the last
@@ -54,13 +56,36 @@ export function probe(profile, run = spawnSync) {
   return { ok: r.status === 0 && !authError, detail: authError ? 'login expired' : r.status === 0 ? 'ok' : out.trim().split('\n').slice(-1)[0]?.slice(0, 200) || `exit ${r.status}` };
 }
 
+/** Local bind of an ssh -L spec (`[bind_address:]port:host:hostport`), e.g. `127.0.0.1:18803`. */
+function localBind(spec) {
+  const parts = String(spec).split(':');
+  return parts.length >= 4 ? `${parts[0]}:${parts[1]}` : null;
+}
+
+/**
+ * Whether the persistent media tunnel already holds this profile's local forward (2026-W49 M3, 2026-12-01
+ * C2 digest). True when something already listens on the local port, or when ssh itself reports the same
+ * bind as "Address already in use". A genuine failure (port closed, ssh unreachable) stays false, so the
+ * caller still reports it and never reuses a forward it cannot verify.
+ */
+function forwardPresent(p, sshResult, run) {
+  const bind = localBind(p.tunnel);
+  if (!bind) return false;
+  const [host, port] = bind.split(':');
+  const probe = run('bash', ['-c', `exec 3<>/dev/tcp/${host}/${port}`], { timeout: 5000, stdio: 'ignore' });
+  if (probe.status === 0) return true;
+  const err = sshResult?.stderr || '';
+  return /address already in use/i.test(err) && err.includes(port);
+}
+
 function refresh(p, run = spawnSync) {
   let opened = false;
   try {
     if (p.tunnel) {
       const t = run('ssh', ['-o', 'BatchMode=yes', '-o', 'ExitOnForwardFailure=yes', '-f', '-N', '-L', p.tunnel, 'davinci'], { encoding: 'utf8', timeout: 30000 });
       opened = t.status === 0;
-      if (!opened) return `tunnel failed: ${(t.stderr || '').trim().slice(0, 150)}`;
+      // Reused (not opened here): opened stays false, so the finally block never kills the shared tunnel.
+      if (!opened && !forwardPresent(p, t, run)) return `tunnel failed: ${(t.stderr || '').trim().slice(0, 150)}`;
     }
     const r = run('nlm', ['login', '--profile', p.name, '--provider', 'openclaw', '--cdp-url', p.cdp], { encoding: 'utf8', timeout: 240000 });
     return r.status === 0 ? null : `nlm login exit ${r.status}: ${`${r.stdout}${r.stderr}`.trim().split('\n').slice(-1)[0]?.slice(0, 150)}`;
