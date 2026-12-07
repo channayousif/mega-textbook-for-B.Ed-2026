@@ -1251,7 +1251,7 @@
    "id": "2026-12-06-feature",
    "kind": "feature",
    "date": "2026-12-06",
-   "state": "drafted",
+   "state": "rejected",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -1279,7 +1279,176 @@
    "collected_at": "2026-12-06T18:03:27.989Z",
    "since": "2026-11-30T10:19:44.597Z",
    "card": "~/studio-media/social/2026-12-06-feature.jpg",
-   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-feature.jpg"
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-06-feature.jpg",
+   "rejected": {
+    "note": "add atleast one link to a topic with such study pack.",
+    "at": "2026-12-06T20:32:26.238Z"
+   }
+  },
+  {
+   "id": "2026-12-07-content",
+   "kind": "content",
+   "date": "2026-12-07",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "urdu",
+     "ids": [
+      "urdu:EFMP-408:4"
+     ],
+     "card_en": "EFMP-408 Unit 4 now in Urdu",
+     "card_ur": "EFMP-408 یونٹ 4 اب اردو میں",
+     "en": "EFMP-408 Educational Assessment and Evaluation, Unit 4: Unit 4: Performance-Based and Classroom Assessment, can now be read in Urdu as well as English.",
+     "ur": "EFMP-408 تعلیمی جانچ اور تشخیص، یونٹ 4: یونٹ 4: کارکردگی پر مبنی اور جماعتی تشخیص، اب انگریزی کے ساتھ اردو میں بھی پڑھا جا سکتا ہے۔",
+     "link": "/semester-4/efmp-408/unit-04/",
+     "date": "2026-12-07T05:56:13+05:00"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:EFMP-408:1",
+      "figures:EFMP-408:2",
+      "figures:EFMP-408:3",
+      "figures:EFMP-408:5",
+      "figures:EFMP-408:6"
+     ],
+     "card_en": "EFMP-408 Educational Assessment and Evaluation: 11 new diagrams",
+     "card_ur": "EFMP-408 تعلیمی جانچ اور تشخیص: 11 نئے خاکے",
+     "en": "11 new pictures and diagrams in EFMP-408 Educational Assessment and Evaluation make the ideas easier to see and understand.",
+     "ur": "EFMP-408 تعلیمی جانچ اور تشخیص میں 11 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-4/efmp-408/",
+     "date": "2026-12-06T23:10:16+05:00"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:EFMP-409:1",
+      "figures:EFMP-409:2",
+      "figures:EFMP-409:3",
+      "figures:EFMP-409:4",
+      "figures:EFMP-409:5"
+     ],
+     "card_en": "EFMP-409 Foundations of Education: 37 new diagrams",
+     "card_ur": "EFMP-409 تعلیم کی بنیادیں: 37 نئے خاکے",
+     "en": "37 new pictures and diagrams in EFMP-409 Foundations of Education make the ideas easier to see and understand.",
+     "ur": "EFMP-409 تعلیم کی بنیادیں میں 37 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-4/efmp-409/",
+     "date": "2026-12-06T23:10:16+05:00"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:EFPC-411:1",
+      "figures:EFPC-411:2",
+      "figures:EFPC-411:3"
+     ],
+     "card_en": "EFPC-411 School Observation: 31 new diagrams",
+     "card_ur": "EFPC-411 اسکول کا مشاہدہ: 31 نئے خاکے",
+     "en": "31 new pictures and diagrams in EFPC-411 School Observation make the ideas easier to see and understand.",
+     "ur": "EFPC-411 اسکول کا مشاہدہ میں 31 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-4/efpc-411/",
+     "date": "2026-12-06T23:10:16+05:00"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:EFPG-402:1",
+      "figures:EFPG-402:2",
+      "figures:EFPG-402:3",
+      "figures:EFPG-402:4",
+      "figures:EFPG-402:5",
+      "figures:EFPG-402:6",
+      "figures:EFPG-402:7",
+      "figures:EFPG-402:8"
+     ],
+     "card_en": "EFPG-402 Teaching of Science: 120 new diagrams",
+     "card_ur": "EFPG-402 سائنس کی تدریس: 120 نئے خاکے",
+     "en": "120 new pictures and diagrams in EFPG-402 Teaching of Science make the ideas easier to see and understand.",
+     "ur": "EFPG-402 سائنس کی تدریس میں 120 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-4/efpg-402/",
+     "date": "2026-12-06T23:10:16+05:00"
+    }
+   ],
+   "more": 7,
+   "items": [
+    "urdu:EFMP-408:4",
+    "figures:EFMP-408:1",
+    "figures:EFMP-408:2",
+    "figures:EFMP-408:3",
+    "figures:EFMP-408:5",
+    "figures:EFMP-408:6",
+    "figures:EFMP-409:1",
+    "figures:EFMP-409:2",
+    "figures:EFMP-409:3",
+    "figures:EFMP-409:4",
+    "figures:EFMP-409:5",
+    "figures:EFPC-411:1",
+    "figures:EFPC-411:2",
+    "figures:EFPC-411:3",
+    "figures:EFPG-402:1",
+    "figures:EFPG-402:2",
+    "figures:EFPG-402:3",
+    "figures:EFPG-402:4",
+    "figures:EFPG-402:5",
+    "figures:EFPG-402:6",
+    "figures:EFPG-402:7",
+    "figures:EFPG-402:8",
+    "figures:GCCE-400:5",
+    "figures:GENT-401:1",
+    "figures:GENT-401:2",
+    "figures:GENT-401:3",
+    "figures:GENT-401:4",
+    "figures:GENT-401:5",
+    "figures:GENT-401:6",
+    "figures:GENT-401:7",
+    "figures:GUHQ-301:1",
+    "figures:GUHQ-301:2",
+    "figures:GUHQ-301:3",
+    "figures:GUHQ-301:4",
+    "figures:GUHQ-301:5",
+    "figures:GUHQ-301:6",
+    "updated:EFPG-402:7",
+    "updated:EFPG-402:6",
+    "updated:EFMP-408:3",
+    "updated:EFMP-408:6",
+    "updated:GCCE-400:5",
+    "updated:GENT-401:1",
+    "updated:GENT-401:5",
+    "updated:GENT-401:7"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-07T10:01:37.108Z",
+   "since": "2026-12-06T18:03:27.989Z",
+   "card": "~/studio-media/social/2026-12-07-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-07-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-07T10:03:53.697Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122116230747545614",
+     "url": "https://www.facebook.com/1404300426106517_122116230747545614",
+     "at": "2026-12-07T10:05:47.374Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18105369194537873",
+     "url": "https://www.instagram.com/p/DgpLJzCDed-/",
+     "at": "2026-12-07T10:05:47.375Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7535645727335587842",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7535645727335587842/",
+     "at": "2026-12-07T10:05:47.375Z"
+    }
+   }
   }
  ]
 }
