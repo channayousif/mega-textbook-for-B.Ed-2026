@@ -2,7 +2,7 @@
 // unit, wait for the owner's spot-check, publish only what the owner approved.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { studioNeeds, limitMedia, approveStudio, rejectStudio, mediaTask, mediaLaunchProblem, studioKey, MAX_AWAITING_WATCH, ownerLine } from '../../scripts/crew/media.mjs';
+import { studioNeeds, studioProgress, limitMedia, approveStudio, rejectStudio, mediaTask, mediaLaunchProblem, studioKey, MAX_AWAITING_WATCH, ownerLine } from '../../scripts/crew/media.mjs';
 import { isCorpusStage } from '../../scripts/crew/planner.mjs';
 
 const it = (key, state, over = {}) => ({ key, state, ...over });
@@ -11,7 +11,7 @@ const unit = (course, n, items) => ({ course, unit: n, items });
 test('items stuck before qa3-pass are resumed by one studio_media job per unit (EFMP-301 U4, 2026-11-09)', () => {
   const u4 = unit('EFMP-301', 4, [it('t1-en-audio-p1', 'placed'), it('t3-en-video', 'qa2-pass'), it('t3-ur-audio-p1', 'qa2-pass'), it('t2-ur-video', 'planned')]);
   const r = studioNeeds([u4]);
-  assert.deepEqual(r.jobs, [{ course: 'EFMP-301', unit: 4, stage: 'studio_media' }]);
+  assert.deepEqual(r.jobs, [{ course: 'EFMP-301', unit: 4, stage: 'studio_media', progress: studioProgress(u4.items) }]);
   assert.deepEqual(r.owner.watch, []);
   // a blocked item waits for its fix, it is not resumed
   assert.deepEqual(studioNeeds([unit('A', 1, [it('k', 'qa2-pass', { blocked: 'redo' })])]).jobs, []);
@@ -33,15 +33,16 @@ test('checked private items wait for the owner; approved ones are published, kep
   assert.deepEqual(studioNeeds([unit('A', 2, [it('x', 'public')])]).jobs.map((j) => j.stage), ['studio_publish']);
 });
 
-test('the next certified unit is planned while fewer units are mid-way than NotebookLM accounts and few wait for the owner', () => {
+test('one unit at a time: the next certified unit is planned only when none is mid-way and few wait for the owner', () => {
   const candidates = [{ course: 'EFMP-301', unit: 4 }, { course: 'EFMP-301', unit: 5 }, { course: 'GENG-300', unit: 1 }];
   const done = unit('EFMP-301', 4, [it('a', 'placed')]);
   assert.deepEqual(studioNeeds([done], { candidates }).jobs, [{ course: 'EFMP-301', unit: 5, stage: 'studio_media', plan: true }]);
   const busy = unit('EFMP-301', 4, [it('a', 'encoded')]);
-  // one unit mid-way: the second account starts the next one (Feature 036)
-  assert.deepEqual(studioNeeds([busy], { candidates }).jobs.map((j) => `${j.unit} ${j.stage}${j.plan ? ' plan' : ''}`), ['4 studio_media', '5 studio_media plan']);
-  const busy2 = unit('EFMP-301', 5, [it('a', 'generated')]);
-  assert.deepEqual(studioNeeds([busy, busy2], { candidates }).jobs.map((j) => `${j.unit} ${j.stage}`), ['4 studio_media', '5 studio_media']);
+  // one unit mid-way: nothing new starts until it is finished (owner, 2026-12-08)
+  assert.deepEqual(studioNeeds([busy], { candidates }).jobs.map((j) => `${j.unit} ${j.stage}${j.plan ? ' plan' : ''}`), ['4 studio_media']);
+  // several mid-way: only the one closest to done gets a job
+  const busy2 = unit('EFMP-301', 5, [it('a', 'generated'), it('b', 'planned')]);
+  assert.deepEqual(studioNeeds([busy2, busy], { candidates }).jobs.map((j) => `${j.unit} ${j.stage}`), ['4 studio_media']);
   const watching = Array.from({ length: MAX_AWAITING_WATCH }, (_, i) => unit('X', i + 1, [it('a', 'qa3-pass')]));
   assert.deepEqual(studioNeeds(watching, { candidates }).jobs, []);
   assert.equal(studioNeeds(watching.slice(1), { candidates }).jobs[0].plan, true);
@@ -97,9 +98,17 @@ test('placed mind maps and study guides do not hold a unit back from the owner w
   assert.deepEqual(studioNeeds([u]).owner.watch, ['GENG-300#2']);
   // a checked doc not yet placed is placed by the next studio_media run
   const v = unit('GENG-300', 2, [it('t1-en-audio-p1', 'qa3-pass'), it('t1-en-mindmap', 'qa2-pass', { kind: 'mindmap' })]);
-  assert.deepEqual(studioNeeds([v]).jobs, [{ course: 'GENG-300', unit: 2, stage: 'studio_media' }]);
+  assert.deepEqual(studioNeeds([v]).jobs, [{ course: 'GENG-300', unit: 2, stage: 'studio_media', progress: studioProgress(v.items) }]);
   const brief = mediaTask({ id: 'x', stage: 'studio_media', course: 'GENG-300', unit: 2, plan: true });
   assert.match(brief, /one English mind map/);
   assert.match(brief, /ONE study guide per language/);
   assert.match(brief, /place-media\.mjs geng-300 2/);
+});
+
+test('a round is progress when any item state moved (GENG-300 U1, cut short by the upload cap)', () => {
+  const a = [it('t2-en-video', 'qa2-pass'), it('t3-en-video', 'qa2-pass')];
+  const b = [it('t2-en-video', 'qa3-pass'), it('t3-en-video', 'qa2-pass')];
+  assert.notEqual(studioProgress(a), studioProgress(b));
+  assert.equal(studioProgress(a), studioProgress([...a].reverse()));
+  assert.notEqual(studioProgress(a), studioProgress([it('t2-en-video', 'qa2-pass', { blocked: 'redo' }), a[1]]));
 });

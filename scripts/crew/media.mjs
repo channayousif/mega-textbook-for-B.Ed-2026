@@ -122,16 +122,21 @@ const before = (state, edge) => STUDIO_STATES.indexOf(state) < STUDIO_STATES.ind
 export const studioKey = (course, unit) => `${course.toUpperCase()}#${Number(unit)}`;
 /** Units whose private items may wait for the owner's spot-check before no new unit is planned. */
 export const MAX_AWAITING_WATCH = 2;
-/** Units in progress at once: one per NotebookLM account (notebook, notebook2; Feature 036). */
-export const STUDIO_IN_PROGRESS = 2;
+/** Units in progress at once. Owner, 2026-12-08: one unit at a time, so units finish instead of
+ * stalling side by side (Feature 036 had one per NotebookLM account). */
+export const STUDIO_IN_PROGRESS = 1;
+/** The unit's item states as one string: a round that changed none of them made no progress. */
+export const studioProgress = (items) => items.map((i) => `${i.key}:${i.state}${i.blocked ? '!' : ''}`).sort().join(',');
 
 /**
  * What the Study Studio needs next (owner, 2026-11-25: the crew plans, schedules and manages it).
  * Per unit ledger: items before `qa3-pass` -> `studio_media` (resume from any state); items at
  * `qa3-pass` wait for the owner's `crew approve-studio` and then -> `studio_publish`, as do
- * approved or public items not yet placed. When no unit has work left before the owner, the next
- * candidate (certified units without a ledger, in the order given) is planned: one unit in progress
- * at a time, and none while MAX_AWAITING_WATCH units wait for the owner.
+ * approved or public items not yet placed. Only one unit gets `studio_media` at a time: the one with
+ * the fewest items left before `qa3-pass` (owner, 2026-12-08). Each job carries `progress`, so the
+ * planner can tell a round cut short by pacing (states moved) from one that changed nothing. When no
+ * unit has work left before the owner, the next candidate (certified units without a ledger, in the
+ * order given) is planned, and none while MAX_AWAITING_WATCH units wait for the owner.
  * @param {{course: string, unit: number, items: object[]}[]} units   existing ledgers
  * @param {{ candidates?: {course: string, unit: number}[], approvals?: object }} opts
  */
@@ -139,12 +144,14 @@ export function studioNeeds(units, { candidates = [], approvals = {} } = {}) {
   const jobs = [];
   const owner = { watch: [] };
   const studio = approvals.studio ?? {};
+  const mid = [];
   for (const u of units) {
     const live = u.items.filter((i) => !i.blocked);
     const key = studioKey(u.course, u.unit);
     const ok = new Set(studio[key]?.keys ?? []);
     const kept = new Set(studio[key]?.except ?? []);
-    if (live.some((i) => before(i.state, 'qa3-pass'))) jobs.push({ course: u.course, unit: u.unit, stage: 'studio_media' });
+    const left = live.filter((i) => before(i.state, 'qa3-pass')).length;
+    if (left) mid.push({ course: u.course, unit: u.unit, left, progress: studioProgress(u.items) });
     else if (live.some((i) => i.state === 'qa3-pass' && !ok.has(i.key) && !kept.has(i.key))) owner.watch.push(key);
     if (live.some((i) => ['approved', 'public'].includes(i.state) || (i.state === 'qa3-pass' && ok.has(i.key)))) {
       jobs.push({ course: u.course, unit: u.unit, stage: 'studio_publish' });
@@ -153,8 +160,10 @@ export function studioNeeds(units, { candidates = [], approvals = {} } = {}) {
   // Plan a new unit only while fewer units are mid-way than there are NotebookLM accounts (one per
   // notebook lane, Feature 036) and few wait for the owner, so budgets finish units instead of
   // starting many, and the owner's watch list stays short.
-  const working = jobs.filter((j) => j.stage === 'studio_media').length;
-  if (working < STUDIO_IN_PROGRESS && owner.watch.length < MAX_AWAITING_WATCH) {
+  // Closest to done first; the others wait their turn.
+  mid.sort((a, b) => a.left - b.left);
+  for (const m of mid.slice(0, STUDIO_IN_PROGRESS)) jobs.push({ course: m.course, unit: m.unit, stage: 'studio_media', progress: m.progress });
+  if (mid.length < STUDIO_IN_PROGRESS && owner.watch.length < MAX_AWAITING_WATCH) {
     const have = new Set(units.map((u) => studioKey(u.course, u.unit)));
     const next = candidates.find((c) => !have.has(studioKey(c.course, c.unit)));
     if (next) jobs.push({ course: next.course, unit: next.unit, stage: 'studio_media', plan: true });

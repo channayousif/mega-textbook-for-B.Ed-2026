@@ -205,7 +205,10 @@ function plan() {
     const prior = board.jobs.filter((j) => j.id === base || j.id.startsWith(`${base}-r`));
     if (prior.some((j) => ACTIVE.includes(j.status) || j.status === 'blocked')) return;
     // A merged job whose need persists means its output did not change main's state; do not loop on it.
-    if (prior.filter((j) => j.status === 'merged').length >= 2) return;
+    // A media round that moved its ledger (`progress` differs from the last merged round) is not a
+    // loop: Study Studio rounds stop at the pacing caps by design (owner, 2026-12-08).
+    const merged = prior.filter((j) => j.status === 'merged');
+    if (merged.length >= 2 && !(extra.progress && merged.at(-1).progress !== extra.progress)) return;
     const id = prior.length ? `${base}-r${prior.length}` : base;
     added.push({ id, course, unit, stage, status: 'queued', attempts: 0, tried: [], createdAt: now(), ...extra });
   };
@@ -359,7 +362,7 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   board.studio = { on: control.studio === 'on', watch: studio.owner.watch, candidates: studioCandidates.length, ledgers: units.length, at: now() };
   const before = added.length;
   if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
-  if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, j.plan ? { plan: true } : {});
+  if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, { ...(j.plan ? { plan: true } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
   const packs = packLedgers();
   const pk = packNeeds(packs);
