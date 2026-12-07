@@ -51,11 +51,24 @@ export function feedbackHead(feedback) {
   return lines.find((l) => /^[✗-]\s|error|exited|conflict|without committing|fails|invalid|missing|stale/i.test(l) && !/finding\(s\) that main does not have:$/.test(l)) || lines[0] || '';
 }
 
+/**
+ * A board history entry as a string, or `''` when it is not one. History is written by workers and
+ * has held numbers, `Error` objects and plain objects, and every `.slice` on an entry then threw
+ * `h.slice is not a function`, stopping the 12-hourly harvest and the owner digest (2026-W49 M2;
+ * cron.log: `intel: TypeError: h.slice is not a function` at scripts/crew/intel.mjs:59, and
+ * `TypeError: ((intermediate value) || "").slice is not a function` at scripts/crew/crew.mjs:1880
+ * and :1891). Harvest the entries that are strings and skip the rest.
+ */
+export function historyEntry(entry) {
+  return typeof entry === 'string' ? entry : '';
+}
+
 /** Failure events and handoff notes recorded on board jobs after `since` (ISO). */
 export function boardSignals(jobs, since) {
   const out = [];
   for (const j of jobs) {
-    for (const h of j.history || []) {
+    for (const raw of j.history || []) {
+      const h = historyEntry(raw);
       const at = h.slice(0, 24);
       if (at <= since || !FAILURE_EVENT.test(h)) continue;
       const head = feedbackHead(j.feedback);

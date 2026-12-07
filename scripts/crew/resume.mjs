@@ -7,9 +7,10 @@
  * Pure functions only, so tests/crew/ can exercise them without running the dispatcher.
  */
 import { stallLine } from './stall.mjs';
+import { historyEntry } from './intel.mjs';
 
 const ago = (t, nowMs) => { const m = Math.round((nowMs - Date.parse(t)) / 6e4); return m < 90 ? `${m}m` : `${Math.round(m / 60)}h`; };
-const lastEvent = (j) => (j.history?.at(-1) || '').slice(25);
+const lastEvent = (j) => historyEntry(j.history?.at(-1)).slice(25);
 
 /**
  * @param {object} s

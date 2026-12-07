@@ -149,6 +149,9 @@ export const WORKERS = {
  * `reviewOf` names the stage (or stages) whose producer family a review must exclude.
  * `qwen` is appended last wherever it appears: it is added capacity for when every ranked
  * worker is cooling, never a re-ranking of who authors a stage's work (ADR-0030, 2026-11-30).
+ * 2026-W49 M1 is the one exception: on `intel_distill`, `maint_adr` and `maint_skill`,
+ * `claude_crew` is the final fallback after qwen, so those stages still launch when qwen is
+ * cooling too.
  */
 export const STAGES = {
   salvage:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: null },
@@ -191,12 +194,17 @@ export const STAGES = {
   audio_overview: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Self-maintenance (scripts/crew/maintenance.mjs, intel.mjs). The distill job leads with agy and
   // codex so the daily model call does not spend the Claude quota the weekly survey needs.
-  intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'intel-distill' },
+  // 2026-W49 M1: claude_crew is the final fallback on intel_distill, maint_adr and maint_skill,
+  // after qwen, so the daily distill and the owner-gated maintenance stages still launch when
+  // agy, codex and qwen are all cooling. Evidence: the 2026-12-01 C2 digest and the six-day
+  // distill stall (intel-2026-12-02-distill queued 2026-12-01T22:00Z; pickWorker returned null
+  // for all three stages on 2026-12-07). This revisits W45 M1's exclusion of claude_crew.
+  intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'], skill: 'intel-distill' },
   maint_survey:   { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
   maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'], skill: 'weekly-maintenance' },
   maint_docs:     { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
-  maint_adr:      { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen'], skill: 'weekly-maintenance' },
-  maint_skill:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: 'weekly-maintenance' },
+  maint_adr:      { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
+  maint_skill:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
   // `reviewOf: 'parent'`: never the family of the job whose PR is under review.
   maint_review:   { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'], skill: 'weekly-maintenance', reviewOf: 'parent' },
   // Independent review of a non-crew PR for the reviewer account (scripts/crew/reviewer.mjs). Those
