@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalise, feedbackHead, boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, findingClause, foldSignals, newlyHot, distillDigest, effect, parseRegistry } from '../../scripts/crew/intel.mjs';
+import { normalise, feedbackHead, boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, findingClause, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from '../../scripts/crew/intel.mjs';
 
 const MISSING = 'npm run check:content has 1 finding(s) that main does not have:\n✗ static/content-status.json is missing. Run: npm run build:content-status';
 
@@ -88,6 +88,25 @@ test('boardSignals drops the handoff notes of intel_distill jobs but keeps their
   ];
   assert.deepEqual(boardSignals(jobs, '2026-11-14T00:00:00Z').map((s) => [s.kind, s.source]),
     [['failure', 'job:intel-2026-11-14'], ['handoff', 'job:u1-author']]);
+});
+
+test('historyEntry keeps a string entry and blanks every non-string one (2026-W49 M2)', () => {
+  const entry = '2026-12-05T03:00:00.000Z attempt 1 failed; retrying with feedback';
+  assert.equal(historyEntry(entry), entry);
+  assert.equal(historyEntry(''), '');
+  for (const bad of [42, 0, null, undefined, new Error('boom'), { text: 'x' }, ['x'], true]) assert.equal(historyEntry(bad), '', String(bad));
+});
+
+test('boardSignals skips non-string history entries but still harvests the string ones (2026-W49 M2)', () => {
+  const since = '2026-12-04T00:00:00.000Z';
+  const job = { id: 'u1-author', feedback: 'the worker exited without committing any change',
+    history: [42, new Error('boom'), { text: 'x' }, '2026-12-05T03:00:00.000Z attempt 1 failed; retrying with feedback'] };
+  const sigs = boardSignals([job], since);
+  assert.equal(sigs.length, 1);
+  assert.equal(sigs[0].kind, 'failure');
+  assert.equal(sigs[0].at, '2026-12-05T03:00:00.000Z');
+  // A history of nothing but non-strings yields nothing and does not throw.
+  assert.deepEqual(boardSignals([{ id: 'x', history: [42, new Error('boom'), { text: 'x' }] }], since), []);
 });
 
 test('foldSignals keeps the five newest distinct sources, dropping the oldest', () => {

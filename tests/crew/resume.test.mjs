@@ -31,6 +31,17 @@ test('resumeHere: a held crew says why, for how long, and what needs whom', () =
   assert.match(md, /Starts next: `a`, `b`, `c`, `d`, `e` and 2 more/);
 });
 
+test('resumeHere: non-string history entries fall back instead of throwing (2026-W49 M2)', () => {
+  const bad = [42, new Error('boom'), { text: 'x' }];
+  const md = resumeHere({
+    board: { jobs: [job('gqur-301-u07-translate', 'blocked', { history: bad }), job('batch-1', 'gate_red', { history: bad })] },
+    decisions: { items: [] }, control: {}, nextUp: [], nowMs,
+  });
+  assert.match(md, /`gqur-301-u07-translate` is held \(blocked\)/);
+  assert.match(md, /`batch-1`: gate red/);
+  assert.doesNotMatch(md, /TypeError/);
+});
+
 test('resumeHere: an idle healthy crew reads as flowing with nothing pending', () => {
   const md = resumeHere({ board: { jobs: [] }, decisions: { items: [] }, control: {}, nextUp: [], nowMs });
   assert.match(md, /Launches: flowing/);

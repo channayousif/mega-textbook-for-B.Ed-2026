@@ -35,7 +35,7 @@ import { walkUnits, walkCourses } from '../lib/content-roots.mjs';
 import { REGISTRIES, registryProblems, mergeGlossary } from './registries.mjs';
 import { weekId, local, harvestSlot, slotsBetween, harvestDue, distillDue, maintenanceDue, contentFiles, maintenanceVerdict, parseVerdict } from './maintenance.mjs';
 import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
-import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry } from './intel.mjs';
+import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES } from './media.mjs';
@@ -1836,7 +1836,7 @@ function status() {
   const health = load('health');
   const decisions = load('decisions');
   const control = load('control');
-  const rows = board.jobs.filter((j) => !TERMINAL.includes(j.status) || Date.now() - Date.parse(j.history?.at(-1)?.slice(0, 24) || j.createdAt) < 7 * 864e5)
+  const rows = board.jobs.filter((j) => !TERMINAL.includes(j.status) || Date.now() - Date.parse(historyEntry(j.history?.at(-1)).slice(0, 24) || j.createdAt) < 7 * 864e5)
     .sort((a, b) => a.course.localeCompare(b.course) || a.unit - b.unit);
   const md = `# Crew board
 
@@ -1877,7 +1877,7 @@ ${intelStatus(board).split('\n').map((l) => (l.startsWith('- ') ? `  ${l}` : `- 
 ## Jobs
 | Job | Stage | Status | Worker | Tries | PR | Last event |
 |---|---|---|---|---|---|---|
-${rows.map((j) => `| ${j.id} | ${j.stage} | ${j.status} | ${j.worker || ''} | ${j.attempts} | ${j.prNumber || j.batchPr ? `#${j.prNumber || j.batchPr}` : ''} | ${(j.history?.at(-1) || '').slice(25).replace(/\|/g, '/')} |`).join('\n')}
+${rows.map((j) => `| ${j.id} | ${j.stage} | ${j.status} | ${j.worker || ''} | ${j.attempts} | ${j.prNumber || j.batchPr ? `#${j.prNumber || j.batchPr}` : ''} | ${historyEntry(j.history?.at(-1)).slice(25).replace(/\|/g, '/')} |`).join('\n')}
 `;
   writeFileSync(join(STATE_DIR, 'BOARD.md'), md);
   console.log(md);
@@ -1888,7 +1888,7 @@ function digest() {
   const board = load('board');
   const health = load('health');
   const since = Date.now() - 864e5;
-  const recent = board.jobs.filter((j) => (j.history || []).some((h) => Date.parse(h.slice(0, 24)) > since && /merged|done on/.test(h)));
+  const recent = board.jobs.filter((j) => (j.history || []).map(historyEntry).some((h) => Date.parse(h.slice(0, 24)) > since && /merged|done on/.test(h)));
   const stall = load('control').launchStall;
   const text = `📘 Crew daily digest ${now().slice(0, 10)}
 ${summaryLine(board, health)}${stall ? `\n⚠️ ${stallLine(stall)}` : ''}
