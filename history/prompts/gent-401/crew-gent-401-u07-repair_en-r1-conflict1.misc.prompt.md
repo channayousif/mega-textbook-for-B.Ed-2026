@@ -18,6 +18,7 @@ links:
 files:
  - docs/semester-4/gent-401/unit-07/topic-02.mdx
  - docs/semester-4/gent-401/unit-07/unit-assessment.mdx
+ - history/prompts/gent-401/crew-gent-401-u07-repair_en-r1-conflict1.merge.prompt.md
  - history/prompts/gent-401/crew-gent-401-u07-repair_en-r1-conflict1.misc.prompt.md
  - history/prompts/gent-401/crew-gent-401-u07-repair_en-r1.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/gent-401/unit-07/topic-02.mdx
@@ -72,33 +73,35 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gent-401-u07-repair_en, repair_en, agy) G3 remains open and unticked pending a fresh independent qualified review.
 - (gent-401-u07-repair_en, repair_en, agy) Render-review inspection was recorded unavailable in G3 evidence as production deployment differs from reviewed HEAD; can be run once deployed.
 
+## Feedback from the previous attempt
+the worker committed only a PHR (history/prompts/); a job must produce its stage's work, and the crew writes the PHR itself
+
+
 ## Response snapshot
 
-Merged origin/main (b7db295a5) into `crew/gent-401-u07-repair_en-r1`; the branch already contained main as an ancestor, so the merge was a no-op and raised no conflicts. Verified the shared registries and the Unit 7 tracker keep both sides' entries, committed the merge verification plus its PHR, and all 14 content gates pass.
+Merged origin/main into `crew/gent-401-u07-repair_en-r1`, resolving the sole conflict in `specs/content/gent-401/tasks.md` by keeping both sides' advisory rows, and confirmed `npm run check:content` passes all 14 gates.
 
 ## Outcome
 
-- Impact: fix for GENT-401 Unit 7 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree.
-- Files: 19 file(s), listed above.
+- Impact: fix for GENT-401 Unit 7 by claude_crew (attempt 2).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 20 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Merged origin/main (b7db295a5) into `crew/gent-401-u07-repair_en-r1`; the merge was a no-op because main was already an ancestor, so there were no conflicts and no scope-file edits were needed. Verified the shared registries and Unit 7 tracker keep both sides' entries, committed the merge verification plus its PHR, and all 14 content gates pass.
+- Shipped / changed: Merged origin/main into `crew/gent-401-u07-repair_en-r1`, resolving the sole conflict in `specs/content/gent-401/tasks.md` by keeping both sides' advisory rows, and confirmed `npm run check:content` passes all 14 gates.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The merge was clean: origin/main (b7db295a5) was already an ancestor of the branch, so no conflict resolution or scope-file edits were required.
-  - The 2026-12-02 G3 report reviewed pre-repair HEAD 01fde1b30, so F1-F8 and A1-A3/A5/A6/A8 were already resolved on main by 71d1df3d0; a fresh independent G3 run on the post-repair bytes is still needed.
-  - Render-review and A4 print inspection remain unverified until production is rebuilt from a commit that includes the Unit 7 banner (currently 366019f8a).
-  - ERQ 3 was reframed as an investor-presentation item to satisfy the blueprint's 2-per-topic plus 1 integrative split; a fresh reviewer may recount the ERQ distribution.
+  - Unit 7 G3 stays open and unticked; the 2026-12-02 G3 report reviewed pre-repair HEAD 01fde1b30, so a fresh independent qualified G3 run on the post-repair bytes is still owed before any tick.
+  - render-review and A4 print inspection remain unverified until production is rebuilt from a commit that includes the Unit 7 banner (currently 366019f8a).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none
+- Failure modes observed: 1 earlier attempt(s); see the board history
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
