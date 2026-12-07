@@ -4,7 +4,7 @@ title: crew repair_en EFPG-402 unit 7
 stage: misc
 date: 2026-12-07
 surface: agent
-model: LongCat-2.5
+model: claude_crew
 feature: efpg-402
 branch: crew/efpg-402-u07-repair_en
 user: crew
@@ -52,8 +52,6 @@ files:
  - static/img/figures/efpg-402/unit-07/fig-U7-3.ur.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs <edited SVGs>
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <edited SVGs>
 ---
 
 ## Prompt
@@ -101,32 +99,33 @@ From `specs/content/efpg-402/reviews/unit-07/G3/20261202T210304Z-g3-desk-3fe5a22
 - (efpg-402-u07-review_en, review_en, claude_crew) `sources` fails, so the unit cannot be certified until the NCP assessment attribution is repaired (bind a supporting assessment source, or correct the attribution and disclose the unretrievable reliance), then a fresh bundle and reviewer.
 - (efpg-402-u07-review_en, review_en, claude_crew) `render-review` is unavailable because deployed `9d45720686522bf6f9cb5678852f14e29eb5b08f` differs from HEAD `8a962478456e763a24f6cccfbc7961d0651300ae` on `index.mdx` and `fig-U7-11.webp`; visual accessibility stays unverified.
 
+
 ## Response snapshot
 
-Applied every finding of the latest G3 report for EFPG-402 Unit 7 in English and Urdu: removed the unsupported National Curriculum attribution for the assessment content and disclosed the unretrievable Aggarwal and Sindh DCAR reliance, fixed the duplicated word in topic-01, rebalanced the MCQ keys to A2/B3/C2/D3, aligned fig-U7-3 and fig-U7-8 prompts and fig-U7-3 alt text to the rendered SVGs, corrected fig-U7-10 from five rows to four across all variants, and corrected the BSCS ERIC record to ED502570. Refreshed the G2 gate evidence, appended the G3 repair row with G3 left unticked, and check:content passes 14/14.
+Applied all seven EFPG-402 Unit 7 G3 findings in English and Urdu (corrected the NCP assessment attribution with the unretrievable Aggarwal/DCAR reliance disclosed, fixed the topic-01 duplicate word, rebalanced MCQ keys to A2/B3/C2/D3, aligned fig-U7-3/fig-U7-8 prompts and fig-U7-3 alt text to the rendered SVGs, corrected fig-U7-10 from five rows to four, and fixed the BSCS ERIC record to ED502570), refreshed the G2 evidence, and appended the G3 repair row with G3 left unticked.
 
 ## Outcome
 
 - Impact: repair_en for EFPG-402 Unit 7 by claude_crew (attempt 1).
-- Tests: npm run check:content passed 14/14; measure-figure-text exited 0 on all eight edited SVGs with the default and --ci-fonts faces.
-- Files: 32 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 34 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Resolved all seven G3 findings for EFPG-402 Unit 7 (blocking sources attribution, duplicate word, MCQ key balance, fig-U7-10 count, fig-U7-3 and fig-U7-8 prompt alignment, BSCS ERIC number) in English and Urdu, refreshed G2 evidence at 2e9b6638a, and appended the G3 repair row. G3 stays open and unticked.
-- Decisions the team must respect: the assessment theory now rests on Aggarwal (declared unretrievable, D-2026-0001) and the bound BSCS 5E excerpt; ncp-science-2022 is credited only with the SLO and curriculum context for U7-01 and U7-04. G3/G5 remain advisory; this job certifies nothing.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path). A fresh independent G3 review of the repaired bytes is still required.
+- Shipped / changed: Applied all seven EFPG-402 Unit 7 G3 findings in English and Urdu (corrected the NCP assessment attribution with the unretrievable Aggarwal/DCAR reliance disclosed, fixed the topic-01 duplicate word, rebalanced MCQ keys to A2/B3/C2/D3, aligned fig-U7-3/fig-U7-8 prompts and fig-U7-3 alt text to the rendered SVGs, corrected fig-U7-10 from five rows to four, and fixed the BSCS ERIC record to ED502570), refreshed the G2 evidence, and appended the G3 repair row with G3 left unticked.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - render-review remains unavailable because the deployed SHA differs from the reviewed HEAD on docs/semester-4/efpg-402/unit-07/index.mdx and static/img/figures/efpg-402/unit-07/fig-U7-11.webp; visual accessibility is still unverified. This is a tooling and deploy-identity limitation, not a content defect.
-  - The G3 report's assessment-solutions.md still records the old MCQ key A1/B8/C1/D0; the repaired key is D,A,B,C,D,A,B,C,D,B (A2/B3/C2/D3). A fresh reviewer should re-solve rather than reuse the old derivation.
-  - sources/unit-07.md now claims ncp-science-2022 only for U7-01 and U7-04; coverage/unit-07.md and the unverifiable-sources bullets were aligned to exactly those IDs to satisfy the depth gate's scope agreement.
+  - render-review stays unavailable (deployed SHA differs from the reviewed HEAD on `index.mdx` and `fig-U7-11.webp`), so visual accessibility remains unverified; this is a deploy-identity/tooling limitation, not a content defect.
+  - the G3 report's `assessment-solutions.md` still records the old MCQ key A1/B8/C1/D0; the repaired key is A2/B3/C2/D3 (D,A,B,C,D,A,B,C,D,B), so a fresh reviewer must re-solve rather than reuse that derivation.
+  - `sources/unit-07.md` and `coverage/unit-07.md` now credit `ncp-science-2022` only with the SLO/curriculum context for U7-01 and U7-04; the depth gate's scope-agreement check depends on that exact ID set, so keep the two files in sync.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (default and --ci-fonts)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
