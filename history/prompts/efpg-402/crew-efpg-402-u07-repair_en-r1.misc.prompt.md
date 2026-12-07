@@ -16,8 +16,8 @@ links:
   adr: null
   pr: null
 files:
- - specs/content/efpg-402/tasks.md
  - history/prompts/efpg-402/crew-efpg-402-u07-repair_en-r1.misc.prompt.md
+ - specs/content/efpg-402/tasks.md
 tests:
  - npm run check:content
 ---
@@ -67,28 +67,28 @@ From `specs/content/efpg-402/reviews/unit-07/G3/20261202T210304Z-g3-desk-3fe5a22
 - (efpg-402-u07-slides, slides, qwen) Unit 7 topics are all still `translation_status: draft` with G3 en / G5 ur open in tasks.md, and the blocking `sources` finding (NCP assessment attribution) is untouched, being out of a slides job's scope.
 - (efpg-402-u07-slides, slides, qwen) If any review changes a Summary or Explanation, edit `unit-07.json`, re-export BOTH `.pptx`, then re-run `build-studio-index.mjs` last, or the download url drops out of the index.
 
+
 ## Response snapshot
 
-Verified all six content findings of the 20261202T210304Z G3 desk report are already resolved on main by 2e9b6638a, appended an unticked "advisory: revise; repairs applied" Unit 7 G3 tracker row naming the report, and left G3 open with check:content green.
+Verified the EFPG-402 Unit 7 G3 report's six content findings are already resolved on main and appended the required unticked "advisory: revise; repairs applied" tracker row plus PHR.
 
 ## Outcome
 
-- Impact: repair_en for EFPG-402 Unit 7 by claude_crew (r1 verification pass).
-- Tests: npm run check:content passed (14/14 content gates).
+- Impact: repair_en for EFPG-402 Unit 7 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified the six content findings of report 20261202T210304Z-g3-desk-3fe5a223.json are already resolved on main by 2e9b6638a (NCP assessment attribution removed with the unretrievable Aggarwal/DCAR reliance disclosed; topic-01 duplicate word fixed; MCQ key A2/B3/C2/D3 in EN and UR; fig-U7-3 four rows, fig-U7-8 three sub-topics and three cognitive levels, fig-U7-10 four rows across EN/UR light and dark; BSCS ERIC ED502570), and appended an unticked Unit 7 G3 tracker row naming the report.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit certifies nothing.
+- Shipped / changed: Verified the EFPG-402 Unit 7 G3 report's six content findings are already resolved on main and appended the required unticked "advisory: revise; repairs applied" tracker row plus PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - render-review stays unavailable (deployed SHA 9d4572068 differs from the reviewed HEAD on `index.mdx` and `fig-U7-11.webp`), so visual accessibility remains unverified; this is a deploy-identity/tooling limitation, not a content defect.
-  - The G3 report's `assessment-solutions.md` still records the old MCQ key A1/B8/C1/D0; the repaired key is A2/B3/C2/D3 (D,A,B,C,D,A,B,C,D,B), so a fresh reviewer must re-solve rather than reuse that derivation.
-  - `sources/unit-07.md` and `coverage/unit-07.md` credit `ncp-science-2022` only with the SLO/curriculum context for U7-01 and U7-04; the depth gate's scope-agreement check depends on that exact ID set, so keep the two files in sync.
-  - G2 evidence `20261206T235624505Z-gates.json` is current (`acceptGateEvidence` passes); no refresh was needed for this tasks.md-only change.
+  - All six content findings were already resolved on main by 2e9b6638a; this branch only appends the unticked Unit 7 G3 tracker row (`specs/content/efpg-402/tasks.md:91`) plus the PHR, and G2 evidence `20261206T235624505Z` is current.
+  - render-review stays unavailable (deployed SHA `9d4572068` differs from the reviewed HEAD on `index.mdx` and `fig-U7-11.webp`); visual accessibility is unverified, a deploy-identity/tooling limitation.
+  - The G3 report's `assessment-solutions.md` still records the old MCQ key A1/B8/C1/D0; the repaired key is A2/B3/C2/D3, so a fresh reviewer must re-solve.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
