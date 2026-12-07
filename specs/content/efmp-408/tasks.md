@@ -11,7 +11,7 @@ English-only authoring from the approved content-spec subsections for Units 1, 2
 | 1 | Understanding Assessment and Evaluation | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-24; complete Urdu mirror (6 files) and six localized SVG pairs (with derived dark twins) drafted; translation_status stays draft pending G5 |
 | 2 | Objectives, Alignment and the Principles of Good Assessment | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-24; complete Urdu mirror (6 files) and six localized SVG pairs (with derived dark twins) drafted 2026-11-25; banner fig-U2-7 placed; translation_status stays draft pending G3 and G5 |
 | 3 | Constructing Tests | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-24; complete Urdu mirror (7 files) and eight localized SVG pairs (with derived dark twins) drafted 2026-11-25; banner prompt-only; translation_status stays draft pending G3 and G5 |
-| 4 | Performance and Classroom Assessment Techniques | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-11-24; six schematic SVGs placed with derived dark variants; banner prompt-only; G3 and Urdu remain open |
+| 4 | Performance and Classroom Assessment Techniques | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-24; complete Urdu mirror (6 files) and six localized SVG pairs (with derived dark twins) drafted 2026-12-07; banner prompt-only; translation_status stays draft pending G3 and G5 |
 | 5 | Grading, Reporting and Interpreting Scores | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-24; complete Urdu mirror (6 files) and six localized SVG pairs (with derived dark twins) drafted 2026-11-25; banner prompt-only; translation_status stays draft pending G3 and G5 |
 | 6 | Standardized Testing, Ethics and Modern Trends | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-11-25; complete Urdu mirror (7 files) and eight localized SVG pairs (with derived dark twins) drafted; banner fig-U6-9 placed; translation_status stays draft pending G5 |
 
@@ -48,9 +48,9 @@ English-only authoring from the approved content-spec subsections for Units 1, 2
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-408/reviews/unit-04/G2/20261124T205255782Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
-| Unit 4 | G4 ur-translation | ▢ | | Separate Urdu job; English-only draft with untranslated notice |
+| Unit 4 | G4 ur-translation | ▢ | | Complete six-page draft Urdu mirror and six localized SVG pairs (with derived dark variants) prepared from English 5c29a31db; see reviews/unit-04/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 4 | G5 ur-review | ▢ | | Pending independent English review and Urdu translation |
-| Unit 4 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; banner fig-U4-4 prompt-only |
+| Unit 4 | G6 assets | ▣ | | Six English schematic SVGs (fig-U4-1 to fig-U4-3, fig-U4-5 to fig-U4-7) and six Urdu schematic SVGs placed with derived dark variants; measure-figure-text verified clean; banner fig-U4-4 prompt-only |
 | Unit 4 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-408/reviews/unit-06/G2/20261206T181118640Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
