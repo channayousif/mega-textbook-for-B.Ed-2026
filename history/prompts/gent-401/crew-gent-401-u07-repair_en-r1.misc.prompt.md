@@ -1,6 +1,6 @@
 ---
 id: crew-gent-401-u07-repair_en-r1
-title: crew repair_en GENT-401 unit 7 (r1)
+title: crew repair_en GENT-401 unit 7
 stage: misc
 date: 2026-12-07
 surface: agent
@@ -18,12 +18,10 @@ links:
 files:
  - docs/semester-4/gent-401/unit-07/topic-02.mdx
  - docs/semester-4/gent-401/unit-07/unit-assessment.mdx
+ - history/prompts/gent-401/crew-gent-401-u07-repair_en-r1.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/gent-401/unit-07/topic-02.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/gent-401/unit-07/unit-assessment.mdx
  - specs/content/gent-401/concepts/unit-07.md
- - specs/content/gent-401/sources/texts/openstax-entrepreneurship.md
- - specs/content/gent-401/sources/texts/pitch-competition.md
- - specs/content/gent-401/tasks.md
  - specs/content/gent-401/reviews/unit-07/G2/20261207T012509323Z-gates.json
  - specs/content/gent-401/reviews/unit-07/G2/logs-20261207T012509323Z/check-bloom-bands.txt
  - specs/content/gent-401/reviews/unit-07/G2/logs-20261207T012509323Z/check-concept-graph.txt
@@ -33,7 +31,9 @@ files:
  - specs/content/gent-401/reviews/unit-07/G2/logs-20261207T012509323Z/check-no-answer-keys.txt
  - specs/content/gent-401/reviews/unit-07/G2/logs-20261207T012509323Z/check-no-em-dash.txt
  - specs/content/gent-401/reviews/unit-07/G2/logs-20261207T012509323Z/validate-content.txt
- - history/prompts/gent-401/crew-gent-401-u07-repair_en-r1.misc.prompt.md
+ - specs/content/gent-401/sources/texts/openstax-entrepreneurship.md
+ - specs/content/gent-401/sources/texts/pitch-competition.md
+ - specs/content/gent-401/tasks.md
 tests:
  - npm run check:content
 ---
@@ -92,28 +92,33 @@ From `specs/content/gent-401/reviews/unit-07/G3/20261202T210304Z-g3-desk-b20848c
 - (gent-401-u07-review_en, review_en, claude) Fixing F6 also means correcting bound note 12 in `sources/texts/openstax-entrepreneurship.md:61`; any English edit then needs `prepare-gate-evidence` and a new G2 row before a fresh G3 run.
 - (gent-401-u07-review_en, review_en, claude) The next G3 run can do the render check only once production is rebuilt from a commit that includes the Unit 7 banner (it is currently built from 366019f8a).
 
+
 ## Response snapshot
 
-Verified the 2026-12-02 G3 report against the current bytes: it re-issues the 2026-11-27 findings against pre-repair HEAD 01fde1b30, and F1-F8 plus A1-A3, A5, A6 and A8 were already resolved on main by 71d1df3d0. Fixed the two remaining leftovers, A4 and A7, in English and Urdu, refreshed the G2 gate evidence, and recorded the Unit 7 G3 repair row.
+Applied the Dec 2 G3 report's two remaining findings (A4 bound-note provenance and OpenStax 7.3 risk wording; A7 ERQ distribution rebalanced with ERQ 3 recast as an investor-presentation task), mirrored the edits into Urdu, refreshed the Unit 7 G2 gate evidence, added the unticked Unit 7 G3 repair tracker row, and committed everything with a PHR.
 
 ## Outcome
 
-- ✅ Impact: GENT-401 Unit 7 G3 repair pass (r1): A4 bound-note provenance and OpenStax 7.3 risk-mitigation wording aligned; A7 ERQ distribution rebalanced to 2 per topic plus ERQ 5 integrative by reframing ERQ 3 as an investor-presentation item.
-- 🧪 Tests: npm run check:content passed (14/14 gates) after the edits and the refreshed G2 evidence.
-- 📁 Files: 18 file(s), listed above.
-- 🔁 Next prompts: a fresh independent G3 run on the post-repair bytes; render and A4 print inspection once production is rebuilt from a commit containing the Unit 7 banner.
-- 🧠 Reflection: the Dec 2 report reviewed a pre-repair HEAD, so most findings were already resolved; the value of this pass was catching the two leftovers the first repair missed.
+- Impact: repair_en for GENT-401 Unit 7 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 18 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: A4 (openstax note 16 now records the Figure 7.6 management/funding/risk list; topic-02 EN+UR say "OpenStax pitch guidance covers how risks will be mitigated"; pitch-competition.md now calls the seven-part structure the author's teaching device) and A7 (ERQ 3 is now "What an investor needs to hear", an investor-presentation task with a risk matrix; rubric criterion "Presentation outline (Analyze)" replaces the old judgement row; concepts/unit-07.md maps ERQ-03 to CON-7-5; Urdu mirror updated). G2 evidence refreshed to 20261207T012509323Z and the G2 row repointed.
-- Decisions the team must respect: G3 stays open and unticked; no certification is claimed. The ERQ 3 reframing is an author judgement call on the blueprint's "2 per topic plus 1 integrative item"; a fresh reviewer may recount it.
-- Pending / next owner: crew lead. A fresh independent G3 run is needed on the post-repair bytes; the render-review and A4 print inspection remain unverified until production is rebuilt (currently 366019f8a).
-- Paperclip issues affected: none.
+- Shipped / changed: Applied the Dec 2 G3 report's two remaining findings (A4 bound-note provenance and OpenStax 7.3 risk wording; A7 ERQ distribution rebalanced with ERQ 3 recast as an investor-presentation task), mirrored the edits into Urdu, refreshed the Unit 7 G2 gate evidence, added the unticked Unit 7 G3 repair tracker row, and committed everything with a PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The 2026-12-02 G3 report reviewed pre-repair HEAD 01fde1b30, so F1-F8 and A1-A3/A5/A6/A8 were already resolved on main by 71d1df3d0; a fresh independent G3 run on the post-repair bytes is still needed.
+  - Render-review and A4 print inspection remain unverified until production is rebuilt from a commit that includes the Unit 7 banner (currently 366019f8a).
+  - ERQ 3 was reframed as an investor-presentation item to satisfy the blueprint's 2-per-topic plus 1 integrative split; a fresh reviewer may recount the ERQ distribution.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the latest G3 report was generated against a stale pre-repair HEAD, so its findings were largely already resolved; a repair job must hash-check the report manifest against HEAD before editing.
-- Graders run and results (PASS/FAIL): npm run check:content PASS (14/14).
-- Prompt variant (if applicable): crew brief v1, r1 re-run.
-- Next experiment (smallest change to try): have the review dispatcher pin the report's reviewed HEAD and refuse a report whose manifest does not match the branch HEAD.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
