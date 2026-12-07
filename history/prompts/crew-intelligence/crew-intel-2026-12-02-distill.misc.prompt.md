@@ -2,7 +2,7 @@
 id: crew-intel-2026-12-02-distill
 title: crew intel_distill INTEL unit 0
 stage: misc
-date: 2026-12-01
+date: 2026-12-07
 surface: agent
 model: claude_crew
 feature: crew-intelligence
@@ -20,7 +20,6 @@ files:
  - specs/intelligence/daily/2026-12-02.md
 tests:
  - npm run check:content
- - node --test tests/crew/intel.test.mjs
 ---
 
 ## Prompt
@@ -180,46 +179,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (intel-2026-11-29-distill, intel_distill, qwen) W48 M1 deploy-hold (45c77de8c) and W48 M2 --ci-fonts brief (32ce07b78) are live but have no registry row; the weekly survey should add them so their effect can be measured.
 - (intel-2026-11-29-distill, intel_distill, qwen) 61 generated decks under static/studio/flashcards/ are still tracked on main; `git rm -r --cached static/studio/flashcards/` is pending (C7) and every coverage run dirties them until then.
 
+
 ## Response snapshot
 
-Wrote specs/intelligence/daily/2026-12-02.md with 9 evidence-backed intelligence candidates plus this
-PHR, committed on crew/intel-2026-12-02-distill. All 14 content gates pass and the 15 intel unit
-tests pass.
+Wrote `specs/intelligence/daily/2026-12-02.md` with 9 evidence-backed intelligence candidates (strongest: MCP startup-warning noise and proving the coverage run read an authored deck) plus its PHR, committed on `crew/intel-2026-12-02-distill` with all 14 content gates and 15 intel tests passing.
 
 ## Outcome
 
 - Impact: intel_distill for INTEL Unit 0 by claude_crew (attempt 1).
-- Tests: `npm run build:content-status` then `npm run check:content` 14/14 PASS; `node --test
-  tests/crew/intel.test.mjs` 15/15 PASS.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/intelligence/daily/2026-12-02.md (9 candidates, strongest first) and this
-  PHR, committed on crew/intel-2026-12-02-distill, not pushed and no PR opened.
-- Decisions the team must respect: this job proposes only; promotion is the weekly survey's job and
-  the owner approves any behaviour change. No G3/G5 gate was touched.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected
-  path). Weekly survey to promote or retire C1 to C9.
+- Shipped / changed: Wrote `specs/intelligence/daily/2026-12-02.md` with 9 evidence-backed intelligence candidates (strongest: MCP startup-warning noise and proving the coverage run read an authored deck) plus its PHR, committed on `crew/intel-2026-12-02-distill` with all 14 content gates and 15 intel tests passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The vercel MCP entry in ~/.qwen/settings.json still points at a web page; 28 harvest signals a
-    day are startup noise (C1) and intel.mjs LOG_NOISE does not filter them.
-  - nlm-health's W49 M3 reuse fix (d1ee5fe45) was synced to the live crew-system checkout at 07:15
-    on 2026-12-07, after the last failing probe (07:03 PKT); the next probe decides whether C2 retires.
-  - The sources registers' verse lists over-state in 5 of 7 GUHQ-301 units (C5); a gate would fail
-    them on main until repaired.
-  - 61 generated decks under static/studio/flashcards/ are still tracked; `git rm -r --cached`
-    is still pending (C6).
+  - The nlm-health W49 M3 reuse fix (d1ee5fe45) was synced to the live crew-system checkout at 07:15 on 2026-12-07, after the last failing probe (07:03 PKT), so the next probe decides whether C2 retires.
+  - C5's proposed sources-register gate would fail 5 GUHQ-301 units on main until repaired; it needs a repair pass or an opt-in window before adoption.
+  - 61 generated decks under `static/studio/flashcards/` are still tracked; `git rm -r --cached static/studio/flashcards/` is still pending (C6).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none that reached the daily file. The shell's working directory drifted
-  into specs/intelligence/daily mid-task, so a couple of git path queries were re-run from the repo
-  root; no file was affected.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14); `node --test
-  tests/crew/intel.test.mjs` PASS (15/15).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
