@@ -74,28 +74,27 @@ From `specs/content/gent-401/reviews/unit-01/G3/20261202T210304Z-g3-desk-fdda354
 - (gent-401-u01-review_en, review_en, claude_crew) A repair job must fix F1 (rebalance MCQ key and option lengths) and F2 (reword the "both sources" sentence); a fresh G3 attempt is only meaningful after the repaired commit is deployed, since the production build is the required render input.
 - (gent-401-u01-review_en, review_en, claude_crew) Advisory A-1 remains: the `butler-iea` edition year 2020 needs IEA confirmation (`sources/unit-01.md:17-19`).
 
+
 ## Response snapshot
 
-Verified the latest G3 desk report's two blocking findings against the current bytes and found them already resolved on main by 66a7389c5: the report's own input manifest matches the post-repair files, its MCQ key is A3/B2/C2/D3 with no key-longest cue in EN and UR, and topic-01.mdx:91 now reads "drawn from the two sources". Refreshed the Unit 1 G2 gate evidence, appended the advisory Unit 1 G3 tracker row naming report fdda3548, and left G3 unticked.
+Verified the fdda3548 G3 findings are already resolved on main by the post-repair bytes, recorded the advisory Unit 1 G3 repair row, refreshed the G2 evidence, and left G3 open with check:content green.
 
 ## Outcome
 
 - Impact: repair_en for GENT-401 Unit 1 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 11 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified the fdda3548 desk report's blocking findings are already resolved on main by 66a7389c5 (the report's input manifest matches the post-repair bytes), refreshed the Unit 1 G2 gate evidence to 20261206T235142322Z-gates.json, and appended the advisory Unit 1 G3 tracker row naming report fdda3548 with G3 left unticked.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this branch does not certify anything.
+- Shipped / changed: Verified the fdda3548 G3 findings are already resolved on main by the post-repair bytes, recorded the advisory Unit 1 G3 repair row, refreshed the G2 evidence, and left G3 open with check:content green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The fdda3548 desk report re-issues the 20261127 findings verbatim; its input manifest matches the post-repair bytes, so a fresh G3 must re-measure the current files rather than re-issue the stale text.
-  - `butler-iea` edition year 2020 still needs IEA confirmation (`specs/content/gent-401/sources/unit-01.md:17-19`).
-  - Render and print inspection remains unverified until this commit is deployed (or an owner-run build).
-  - GENT-401 is still absent from `catalog/courses.json`; an owner ruling is pending, outside Unit 1 content.
+  - The fdda3548 desk report re-issues the 20261127 findings verbatim; its manifest matches the post-repair bytes, so a fresh G3 must re-measure the current files rather than re-issue the stale text.
+  - butler-iea 2020 edition year still needs IEA confirmation (specs/content/gent-401/sources/unit-01.md:17-19); render and print inspection stays unverified until this commit is deployed.
   - Urdu MCQ item 3 keys to د, its shortest option; the item-writing rule names the longest-option giveaway, but G5 should check the Urdu option register and lengths.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
