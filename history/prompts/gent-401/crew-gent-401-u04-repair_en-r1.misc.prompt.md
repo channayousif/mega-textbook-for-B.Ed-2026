@@ -1,10 +1,10 @@
 ---
 id: crew-gent-401-u04-repair_en-r1
-title: crew repair_en GENT-401 unit 4 (r1)
+title: crew repair_en GENT-401 unit 4
 stage: misc
 date: 2026-12-07
 surface: agent
-model: claude-longcat-2-5
+model: claude_crew
 feature: gent-401
 branch: crew/gent-401-u04-repair_en-r1
 user: crew
@@ -71,27 +71,28 @@ From `specs/content/gent-401/reviews/unit-04/G3/20261202T210304Z-g3-desk-8fbe629
 - (gent-401-u04-review_en, review_en, claude_crew) F3 (formative Analyze tag) and F6 (concept-graph mapping) pass every deterministic gate, so a gates-only recheck will not catch them; F1, F2, F4, F5, F7, F8 and F9 are the other author repairs.
 - (gent-401-u04-review_en, review_en, claude_crew) G3 stays open and unsigned; do not tick it, add human initials, sign it, or reference it with `review:`/`provisional:`.
 
+
 ## Response snapshot
 
-Verified the latest G3 report's findings against HEAD: the report repeats the 20261127 findings verbatim and its input manifest matches HEAD, where the earlier repair (b8bc5dcb3) already resolved all nine actionable items in EN and UR. Made no content edits (smallest viable diff) and appended the required unticked Unit 4 G3 advisory-repair tracker row naming the report.
+Verified the Dec 2 G3 report's findings are already repaired on main (`b8bc5dcb3`) in EN+UR, appended the required unticked Unit 4 G3 advisory-repair tracker row naming the report, and committed it with a PHR; `check:content` passes.
 
 ## Outcome
 
-- Impact: repair_en for GENT-401 Unit 4 (round 1) by claude_crew (attempt 1).
-- Tests: npm run build:content-status then npm run check:content passed (14 content gates) in the job worktree.
+- Impact: repair_en for GENT-401 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: none recorded.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: appended an unticked Unit 4 G3 advisory-repair tracker row naming report 20261202T210304Z-g3-desk-8fbe629c and verified the nine actionable findings were already repaired on main (b8bc5dcb3) in EN and UR; no content edit was needed.
+- Shipped / changed: Verified the Dec 2 G3 report's findings are already repaired on main (`b8bc5dcb3`) in EN+UR, appended the required unticked Unit 4 G3 advisory-repair tracker row naming the report, and committed it with a PHR; `check:content` passes.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The 20261202T210304Z report repeats the 20261127 findings verbatim and its input manifest matches HEAD; a fresh G3 run should re-read the current files rather than re-apply the quoted passages, which no longer exist.
-  - Rendered-page and A4 print inspection remains unverified; it needs a deploy whose SHA matches HEAD for docs/semester-4/gent-401/unit-04/ and static/img/figures/gent-401/unit-04/.
-  - Reviewer provenance (author_run_id, reviewer deployment version) is still unverified.
+  - The 20261202T210304Z report repeats the 20261127 findings verbatim and its manifest matches HEAD; a fresh G3 run must re-read the current files rather than re-apply the quoted passages, which no longer exist.
+  - Rendered-page and A4 print inspection is still unverified; it needs a deploy whose SHA matches HEAD for `docs/semester-4/gent-401/unit-04/` and `static/img/figures/gent-401/unit-04/`.
+  - Reviewer provenance (author_run_id, reviewer deployment version) remains unverified; G3 stays open and unticked.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
