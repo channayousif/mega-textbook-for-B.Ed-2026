@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "course_code": "EFPG-402",
+  "unit_no": 8,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-4/efpg-402/unit-08",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "topic-04",
+    "topic-05",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U8-1",
+    "fig-U8-2",
+    "fig-U8-3",
+    "fig-U8-4",
+    "fig-U8-5",
+    "fig-U8-6",
+    "fig-U8-7",
+    "fig-U8-8",
+    "fig-U8-9",
+    "fig-U8-10",
+    "fig-U8-12",
+    "fig-U8-13",
+    "fig-U8-14",
+    "fig-U8-15",
+    "fig-U8-16"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-05: visible image did not load: /img/figures/efpg-402/unit-08/fig-U8-10.svg",
+    "fig-U8-12: variant light not served",
+    "fig-U8-12: variant .dark not served",
+    "fig-U8-13: variant light not served",
+    "fig-U8-13: variant .dark not served",
+    "fig-U8-14: variant light not served",
+    "fig-U8-14: variant .dark not served",
+    "fig-U8-15: variant light not served",
+    "fig-U8-15: variant .dark not served",
+    "fig-U8-16: variant light not served",
+    "fig-U8-16: variant .dark not served"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-07T01:45:28.383Z"
+}
