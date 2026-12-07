@@ -79,6 +79,27 @@ test('resetMinutes leaves clock times and missing durations to strike backoff', 
   }
 });
 
+test('resetMinutes parses dated provider resets and returns null for a past date', () => {
+  // 2026-W49 M4: codex "try again at Dec 18th, 2026 8:11 PM" (2026-11-27 C2, 2026-11-29 C6,
+  // 2026-12-01 C3) and claude "resets Dec 3, 11pm (Etc/GMT-5)" were missed by the relative-only parse.
+  const now = new Date(2026, 11, 7, 12, 0, 0).getTime(); // 2026-12-07 12:00 host local
+  const local = (y, mo, d, h, mi) => new Date(y, mo, d, h, mi).getTime();
+  const utc = (y, mo, d, h, mi) => Date.UTC(y, mo, d, h, mi);
+
+  // Codex form, read as host local time and rounded up to the minute.
+  assert.equal(resetMinutes('usage limit. try again at Dec 8th, 2026 8:11 AM', now),
+    Math.ceil((local(2026, 11, 8, 8, 11) - now) / 60000));
+  // Claude form, a fixed-offset zone (Etc/GMT-5 is UTC+5).
+  assert.equal(resetMinutes("You've hit your 5-hour limit · resets Dec 8, 8:11am (Etc/GMT-5)", now),
+    Math.ceil((utc(2026, 11, 8, 8, 11) - 5 * 3600000 - now) / 60000));
+  // Both dated forms cap at the existing one-week maximum.
+  assert.equal(resetMinutes('try again at Dec 18th, 2026 8:11 PM', now), 10080);
+  assert.equal(resetMinutes('resets Dec 18, 11pm (Etc/GMT+5)', now), 10080);
+  // A past date returns null so strike backoff applies.
+  assert.equal(resetMinutes('try again at Dec 1st, 2026 8:11 PM', now), null);
+  assert.equal(resetMinutes('resets Dec 1, 11pm (Etc/GMT-5)', now), null);
+});
+
 test('cool honors reset durations, strike backoff and fallback worker selection', () => {
   // crew.mjs runs its CLI on import. Evaluate only cool to avoid dispatcher side effects.
   const source = readFileSync(new URL('../../scripts/crew/crew.mjs', import.meta.url), 'utf8');
