@@ -1,6 +1,6 @@
 ---
 id: crew-efpg-402-u08-review_en-r1
-title: crew review_en EFPG-402 unit 8 cycle 2
+title: crew review_en EFPG-402 unit 8
 stage: misc
 date: 2026-12-07
 surface: agent
@@ -19,8 +19,6 @@ files:
  - history/prompts/efpg-402/crew-efpg-402-u08-review_en-r1.misc.prompt.md
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1.json
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/assessment-solutions.md
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/manifest.json
- - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/summary.md
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/asset-http-check.txt
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/build-content-status.txt
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/check-bloom-bands.txt
@@ -36,6 +34,7 @@ files:
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/measure-figure-text.txt
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/render-review.txt
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/logs/validate-content.txt
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/manifest.json
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/desktop-index.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/desktop-topic-01.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/desktop-topic-02.png
@@ -52,6 +51,7 @@ files:
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/narrow360-unit-assessment.png
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/render-inspect.json
  - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/renders/render-inspect.log
+ - specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1/summary.md
  - specs/content/efpg-402/tasks.md
 tests:
  - npm run check:content
@@ -85,32 +85,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Added the validated cycle-2 independent G3 English review of EFPG-402 Unit 8 (disposition revise; all seven criteria pass, every cycle-1 content finding verified resolved) with its manifest, command logs, production render PNGs, assessment solutions, summary, PHR and an unticked advisory tracker row, committed on `crew/efpg-402-u08-review_en-r1`.
+Added the validated cycle-2 advisory G3 English review of EFPG-402 Unit 8 (all seven criteria pass, all cycle-1 content findings verified resolved, disposition revise only because the render-inspect WebP tool limitation blocks a clean pass), with full evidence, an unticked tracker row and a PHR, committed on `crew/efpg-402-u08-review_en-r1`.
 
 ## Outcome
 
-- Impact: review_en for EFPG-402 Unit 8 by claude_crew (cycle 2, final).
-- Tests: npm run check:content passed (14 of 14 content gates) in the job worktree; the report validates under `node scripts/review-evidence.mjs validate`.
+- Impact: review_en for EFPG-402 Unit 8 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 37 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the validated cycle-2 independent G3 English review of EFPG-402 Unit 8 (disposition revise; all seven criteria pass, every cycle-1 blocking and advisory finding verified resolved against the current bytes) with its manifest, 15 command logs, 14 production render PNGs, assessment solutions, summary, PHR and an unticked advisory tracker row, committed on `crew/efpg-402-u08-review_en-r1`.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything and does not tick G3.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Added the validated cycle-2 advisory G3 English review of EFPG-402 Unit 8 (all seven criteria pass, all cycle-1 content findings verified resolved, disposition revise only because the render-inspect WebP tool limitation blocks a clean pass), with full evidence, an unticked tracker row and a PHR, committed on `crew/efpg-402-u08-review_en-r1`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The only blocker to a `pass` is the render tool: `scripts/render-inspect.mjs` section D should derive its geometry URL from the manifest row's real extension instead of hardcoding `.svg`. That is a repo tooling change, outside this unit's content scope.
-  - The ten render defects are all `fig-U8-12..16`; do not repair content for them. The eleventh (`topic-05: visible image did not load fig-U8-10.svg`) is a lazy-load capture artifact, confirmed by a scroll-and-wait check (`logs/fig-u8-10-load-check.txt`).
-  - The content-spec figure plan asks for fig-U8-10 "from a bound source"; the unit now presents the four-era periodization as its own synthesis and records the deviation in `specs/content/efpg-402/sources/unit-08.md`. A future job that can bind a periodization source may close that deviation.
+  - The only blocker to a `pass` is `scripts/render-inspect.mjs` section D hardcoding `.svg` for the five WebP illustrations; that is a repo tooling fix outside this unit's content scope, so do not repair content for those 10 defects.
+  - `content-spec.md:535` asks for fig-U8-10 "from a bound source"; the unit now discloses the four-era periodization as its own synthesis and records the deviation in `sources/unit-08.md`. A future job that can bind a periodization source may close it.
+  - The Urdu mirror is G5 scope and stays `translation_status: draft`; the English repairs were mirrored into it, but no G5 review has run.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; review-evidence validate PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
