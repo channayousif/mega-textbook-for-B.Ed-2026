@@ -52,7 +52,7 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Open findings from the latest G3 report
 From `specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1.json` (disposition: revise). Resolve each one:
-- [uncertain] render-review tooling limitation (carried from cycle 1, not a content defect): scripts/render-inspect.mjs exited 1 with 11 defects. 10 are "fig-U8-12..16: variant light/.dark not served" because section D builds geometry URLs as <id>.svg/<id>.dark.svg while those figures are .webp (HTTP 404 by construction). 1 is "topic-05: visible image did not load fig-U8-10.svg" (desktop natural=0x0), a lazy-load capture artifact: a targeted scroll-and-wait check (logs/fig-u8-10-load-check.txt) loads it (natural 266x150, complete=true), it serves HTTP 200 and its SVG geometry is clean. All 7 pages are clean at desktop 1280x900, narrow 360x780 and A4 print; all 20 schematic SVG variants are geometry-clean. Same WebP tool limitation recorded for Units 2 and 5. This is why the disposition is revise rather than pass: the contract requires render-review at exit 0 for a pass, and the tool cannot exit 0 on this unit's figure mix until section D uses the figure's actual extension or skips raster illustrations.
+- [uncertain] render-review tooling limitation (carried from cycle 1, not a content defect): scripts/render-inspect.mjs exited 1 with 11 defects. 10 are "fig-U8-12..16: variant light/.dark not served" because section D builds geometry URLs as <id>.svg/<id>.dark.svg while those figures are .webp (HTTP 404 by construction). 1 is "topic-05: visible image did not load fig-U8-10.svg" (desktop natural=0x0), a lazy-load capture artifact: a targeted scroll-and-wait check (logs/fig-u8-10-load-check.txt) loads it (natural 266x150, complete=true), it serves HTTP 200 and its SVG geometry is clean. All 7 pages are cl...
 
 ## Notes from earlier jobs on this unit
 - (efpg-402-u08-review_en-r1, review_en, claude_crew) The only blocker to a `pass` is `scripts/render-inspect.mjs` section D hardcoding `.svg` for the five WebP illustrations; that is a repo tooling fix outside this unit's content scope, so do not repair content for those 10 defects.
@@ -61,27 +61,28 @@ From `specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-
 - (efpg-402-u08-repair_en, repair_en, qwen) render-review still exits 1 on the WebP-as-SVG geometry URLs (fig-U8-12..16) plus a fig-U8-10 lazy-load artifact; assets serve HTTP 200 and pages are clean. This is a render-inspect.mjs tool limitation, not a content defect; do not "repair" the WebPs.
 - (efpg-402-u08-repair_en, repair_en, qwen) The frozen review assessment-solutions.md still records the old MCQ key B,C,B,B,C,B,B,C,B,B; the repaired key is A,C,D,B,D,A,D,C,B,B (A2/B3/C2/D3). A fresh independent G3 (and G5 Urdu) review on the repaired bytes is still open.
 
+
 ## Response snapshot
 
-Verified the cycle-2 G3 report's findings against the current bytes, found every content finding already resolved and no new content defect, recorded the tool limitation and the main fix that closes its ten WebP defects, appended the required unticked Unit 8 G3 tracker row, and passed check:content 14/14.
+Verified the cycle-2 G3 report for EFPG-402 Unit 8 (all content findings already resolved, no new defect), appended the required unticked "advisory: revise; repairs applied" tracker row naming the report, and committed it with a PHR.
 
 ## Outcome
 
 - Impact: repair_en for EFPG-402 Unit 8 by claude_crew (attempt 1).
-- Tests: npm run check:content passed 14/14 in the job worktree.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Verified the cycle-2 G3 report `specs/content/efpg-402/reviews/unit-08/G3/crew-job-efpg-402-u08-review_en-r1.json` against the current bytes (all seven criteria pass; every cycle-1 content finding resolved; no new content defect), then appended the required Unit 8 G3 row beginning "advisory: revise; repairs applied" and naming the report, with G3 left unticked. No content edit was needed, so none was made.
-- Decisions the team must respect: the report's only unresolved finding is a render-inspect.mjs tool limitation, not a content defect. Its ten WebP-as-SVG defects (fig-U8-12..16) are already fixed on main by 24514f93b (`probeFigures` drops `Kind: illustration`), so a fresh render-review on current bytes should no longer report them. The remaining fig-U8-10 below-fold lazy-load capture artifact is a separate tool suggestion (scroll before measuring) outside this unit's content scope. G3/G5 stay advisory; nothing is certified.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). A fresh G3 review is expected next; the r1 review called itself the second and last cycle under ADR-0019, so the owner may need to authorize any further cycle in `specs/decisions/log.md`.
+- Shipped / changed: Verified the cycle-2 G3 report for EFPG-402 Unit 8 (all content findings already resolved, no new defect), appended the required unticked "advisory: revise; repairs applied" tracker row naming the report, and committed it with a PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The r1 review ran its render check before the M5 tool fix merged, so its ten WebP defects are stale; `probeFigures` in `scripts/render-inspect.mjs` now skips `Kind: illustration` and a re-run probes only fig-U8-1..10.
-  - `content-spec.md:535` asks for fig-U8-10 "from a bound source"; the unit discloses the four-era periodization as its own synthesis and records the deviation in `sources/unit-08.md`. A future job that can bind a periodization source may close it.
-  - The Urdu mirror is G5 scope and stays `translation_status: draft`; the English repairs were mirrored into it, but no G5 review has run.
+  - The r1 report's only unresolved finding is the render-inspect tool limitation; its ten WebP-as-SVG defects are already fixed on main by 24514f93b, so a fresh render-review should no longer report them.
+  - The remaining fig-U8-10 below-fold lazy-load capture artifact is a separate render-inspect suggestion (scroll before measuring), outside this unit's content scope; a fresh G3 review may still flag it.
+  - content-spec.md:535 asks for fig-U8-10 "from a bound source"; the unit discloses the four-era periodization as its own synthesis in sources/unit-08.md, and the Urdu mirror stays translation_status: draft with no G5 review.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
