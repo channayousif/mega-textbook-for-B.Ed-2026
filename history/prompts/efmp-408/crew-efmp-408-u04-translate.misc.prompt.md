@@ -4,7 +4,7 @@ title: crew translate EFMP-408 unit 4
 stage: misc
 date: 2026-12-07
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-408
 branch: crew/efmp-408-u04-translate
 user: crew
@@ -25,23 +25,20 @@ files:
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/efmp-408/unit-04/unit-teacher-notes.mdx
  - specs/content/efmp-408/reviews/unit-04/G4/translation-handoff.md
  - specs/content/efmp-408/tasks.md
- - static/img/figures/efmp-408/unit-04/fig-U4-1.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-1.ur.dark.svg
- - static/img/figures/efmp-408/unit-04/fig-U4-2.ur.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-1.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-2.ur.dark.svg
- - static/img/figures/efmp-408/unit-04/fig-U4-3.ur.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-2.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-3.ur.dark.svg
- - static/img/figures/efmp-408/unit-04/fig-U4-5.ur.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-3.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-5.ur.dark.svg
- - static/img/figures/efmp-408/unit-04/fig-U4-6.ur.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-5.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-6.ur.dark.svg
- - static/img/figures/efmp-408/unit-04/fig-U4-7.ur.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-6.ur.svg
  - static/img/figures/efmp-408/unit-04/fig-U4-7.ur.dark.svg
+ - static/img/figures/efmp-408/unit-04/fig-U4-7.ur.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs static/img/figures/efmp-408/unit-04/*.ur.svg
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/efmp-408/unit-04/*.ur.svg
- - npm run figures:variants:check
 ---
 
 ## Prompt
@@ -79,32 +76,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-408-u04-author-conflict4, fix, claude_crew) Any further edit to `specs/content/efmp-408/sources/texts/seifert-sutton-2009.md` re-invalidates the G2 evidence of Units 1, 3, 4, 5 and 6; run `node scripts/prepare-gate-evidence.mjs --refresh-stale` afterwards.
 - (efmp-408-u04-author-conflict4, fix, claude_crew) Unit 4 is still English-only at `translation_status: draft` with G3/G5 open, and banner `fig-U4-4` remains `prompt-only` for the illustrate job.
 
+
 ## Response snapshot
 
-Translated EFMP-408 Unit 4 into its complete six-page Urdu mirror at G4 with six localized RTL schematic SVGs and derived dark variants, verified clean against all content gates.
+Translated EFMP-408 Unit 4 into its complete six-page Urdu mirror with six localized RTL SVG pairs (plus dark twins), updated the G4 handoff and tracker, and left all content gates green with translation_status draft.
 
 ## Outcome
 
-- ✅ Impact: translate for EFMP-408 Unit 4 by claude_crew (attempt 1).
-- 🧪 Tests: `npm run check:content` passed all 14 gates; `measure-figure-text.mjs` passed with local and `--ci-fonts`; `figures:variants:check` passed; the temporary `reviewed` flip reported only the two expected open G4/G5 rows.
-- 📁 Files: 22 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: translate for EFMP-408 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 21 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Translated EFMP-408 Unit 4 into its complete six-page Urdu mirror at G4 with six localized RTL schematic SVGs and derived dark variants, verified clean against all content gates.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything and `translation_status` stays `draft`.
+- Shipped / changed: Translated EFMP-408 Unit 4 into its complete six-page Urdu mirror with six localized RTL SVG pairs (plus dark twins), updated the G4 handoff and tracker, and left all content gates green with translation_status draft.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 4 translation_status remains draft pending independent G5 review; translation handoff recorded at `specs/content/efmp-408/reviews/unit-04/G4/translation-handoff.md`.
-  - Banner figure `fig-U4-4` remains `prompt-only` in `specs/content/efmp-408/figures/unit-04.banner.md` for the illustrate job.
-  - Rendered-page inspection was not run (the brief forbids a local build or dev server); G5 should inspect the rendered Urdu.
-- Paperclip issues affected: none.
+  - Rendered-page inspection was not run (the brief forbids a local build/dev server, and production does not carry these changes); G5 should inspect the rendered Urdu at 1280x900, 360x780 and A4 print.
+  - Banner `fig-U4-4` stays `prompt-only` in `specs/content/efmp-408/figures/unit-04.banner.md` for the illustrate job.
+  - G3 is still open and `translation_status` stays `draft`; the G4 tracker row carries the draft note, not a done mark.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (local and --ci-fonts); figures:variants:check PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
