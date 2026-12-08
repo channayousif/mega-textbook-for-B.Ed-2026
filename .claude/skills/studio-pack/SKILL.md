@@ -27,7 +27,7 @@ and ADR-0040 once; this skill is the runbook. Media rules shared with every medi
 | Owner console | `/app/admin/content-packs` (table `content_packs`, migration 0060) |
 
 Always start with `node scripts/media/pack/pack.mjs status <course> <unit> <topic>`: it derives every
-stage from the files and names the next command. End with `pack.mjs sync` so the console shows it.
+stage from the files and names the next command. End with `pack.mjs sync` so the console shows it: sync also uploads the files and preview stills each stage made, so the owner can read the script and check the cut points on the page.
 
 ## Stages
 

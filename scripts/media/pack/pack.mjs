@@ -2,7 +2,7 @@
 // One content pack, end to end: where it stands and what to run next (Feature 038, ADR-0040).
 //
 //   node scripts/media/pack/pack.mjs status <course> <unit> <topic>      # the twelve stages and the next step
-//   node scripts/media/pack/pack.mjs sync <course> <unit> <topic>        # copy stage statuses to content_packs
+//   node scripts/media/pack/pack.mjs sync <course> <unit> <topic>        # copy stage statuses to content_packs and upload the files behind them for the console
 //   node scripts/media/pack/pack.mjs approve-script <course> <unit> <topic> --by "<role>"   # owner gate
 //
 // Status is derived from files, so it never drifts from what exists: text artefacts in
@@ -15,6 +15,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, mediaDir, specDir, parseTopic, pad2 } from './paths.mjs';
 import { checkMetadata } from './metadata.mjs';
+import { reviewPlan, fsView, uploadReview } from './review.mjs';
 
 export const STAGES = ['intake', 'angle', 'script', 'notebooklm', 'flow', 'longform', 'shorts', 'static', 'metadata', 'qa', 'publish', 'learn'];
 
@@ -91,8 +92,17 @@ async function sync(course, unit, topic, stages) {
   const row = { course, unit, topic, track: t.track ?? 'bed', title: t.title ?? `${course} ${unit}.${topic}`,
     stages: Object.fromEntries(stages.map((x) => [x.stage, { status: x.status, at: now, note: x.note || undefined }])) };
   const res = await fetch(`${url}/rest/v1/content_packs?on_conflict=course,unit,topic`, { method: 'POST',
-    headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify(row) });
+    headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=representation' }, body: JSON.stringify(row) });
   if (!res.ok) throw new Error(`sync failed: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
+  const [saved] = await res.json();
+  if (!saved?.id) throw new Error('sync: the content_packs row came back without an id');
+  // The files behind each stage, so the console can show them (review.mjs).
+  const put = async (path, body, type) => {
+    const r = await fetch(`${url}/storage/v1/object/content-pack-uploads/${path.split('/').map(encodeURIComponent).join('/')}`, { method: 'POST',
+      headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': type, 'x-upsert': 'true' }, body });
+    if (!r.ok) throw new Error(`upload ${path}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
+  };
+  return uploadReview(saved.id, reviewPlan(fsView(specDir(course, unit, topic), mediaDir(course, unit, topic))), put);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -106,7 +116,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       for (const x of stages) console.log(`${x.status.padEnd(13)} ${x.stage.padEnd(10)} ${x.note}`);
       const n = nextStep(stages);
       console.log(n ? `\nnext: ${n.stage}: ${n.next || n.note}` : '\npack complete');
-      if (cmd === 'sync') { await sync(course, unit, topic, stages); console.log('synced to content_packs'); }
+      if (cmd === 'sync') { const r = await sync(course, unit, topic, stages); console.log(`synced to content_packs; ${r.uploaded} review file(s) for the console${r.skipped.length ? `; skipped ${r.skipped.map((x) => `${x.name} (${x.why})`).join(', ')}` : ''}`); }
     } else if (cmd === 'approve-script') {
       const by = opt('--by');
       if (!by || /^[A-Z]{2,3}$/.test(by)) throw new Error('--by "<role>" is required (a role, never initials)');

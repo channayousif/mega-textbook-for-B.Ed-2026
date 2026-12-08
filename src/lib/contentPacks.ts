@@ -76,3 +76,34 @@ export function uploadPath(packId: string, stage: StageKey, name: string, now = 
 }
 
 export const parseShorts = (text: string): string[] => text.split(/[\s,]+/).map((s) => s.trim()).filter(Boolean);
+
+/** Files that `pack.mjs sync` uploads for review are named `review-<name>` and replaced on every sync. */
+export const REVIEW_PREFIX = 'review-';
+export const fileName = (path: string): string => path.split('/').slice(2).join('/');
+export const displayName = (path: string): string => fileName(path).replace(/^\d{10,}-/, '').replace(REVIEW_PREFIX, '');
+export type FileKind = 'image' | 'text' | 'json' | 'pdf' | 'other';
+export function fileKind(path: string): FileKind {
+  const ext = path.toLowerCase().split('.').pop() ?? '';
+  if (['png', 'jpg', 'jpeg', 'webp', 'svg'].includes(ext)) return 'image';
+  if (['md', 'txt', 'srt', 'vtt', 'csv'].includes(ext)) return 'text';
+  if (ext === 'json') return 'json';
+  if (ext === 'pdf') return 'pdf';
+  return 'other';
+}
+
+const sec = (n: unknown) => (typeof n === 'number' && Number.isFinite(n) ? `${Math.floor(n / 60)}:${(n % 60).toFixed(1).padStart(4, '0')}` : '?');
+
+/** One plain sentence per fact in a cuts.json, for the owner to check against the stills. */
+export function cutsSummary(c: Record<string, unknown>): string[] {
+  const out: string[] = [];
+  const intro = Number(c.intro_end ?? 0);
+  out.push(intro > 0 ? `Cut from the start: the logo intro, 0:00 to ${sec(intro)}.` : 'Nothing is cut from the start (no logo intro was found).');
+  if (c.title_card_end) out.push(`Kept but covered by our opener: the NotebookLM title slide until ${sec(c.title_card_end)}. The narrator already speaks there, so it is never cut.`);
+  out.push(`Cut from the end: the NotebookLM end card, ${sec(c.outro_start)} to ${sec(c.duration)} (${(Number(c.duration) - Number(c.outro_start)).toFixed(1)} s).`);
+  out.push(`The lesson keeps ${sec(intro)} to ${sec(c.outro_start)}.`);
+  out.push(c.confirmed_by ? `Confirmed by ${String(c.confirmed_by)} on ${String(c.confirmed_at ?? '').slice(0, 10)}.` : 'Not confirmed yet: nothing is trimmed until you confirm.');
+  return out;
+}
+
+export type Candidate = { id: string; approved?: boolean; hook?: string; start: number; end: number; duration?: number; score?: number; reasons?: string[]; text?: string };
+export const clock = sec;
