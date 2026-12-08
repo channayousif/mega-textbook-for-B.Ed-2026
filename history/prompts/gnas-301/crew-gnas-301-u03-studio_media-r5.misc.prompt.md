@@ -20,7 +20,6 @@ files:
  - specs/studio/gnas-301/media-unit-03.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -60,33 +59,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Uploaded the topic-3.3 Urdu audio brief private, set its playlist and thumbnail, confirmed it with
-`list_videos`, and advanced the ledger item to `qa3-pass`; the remaining two audio items wait on the
-`youtube.upload` hourly pacing cap (next slot 2026-12-08T21:03:54Z). Every mind map and study guide
-is already `placed` and `check:content` plus `check-studio-manifest` pass.
+Uploaded the GNAS-301 Unit 3 topic-3.3 Urdu audio brief private, advanced it to qa3-pass with its playlist and thumbnail, and committed the ledger plus PHR; the two topic-3.4 audio uploads wait on the hourly YouTube pacing hold (next slot 2026-12-08T21:03:54Z).
 
 ## Outcome
 
-- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 5): one private upload, one ledger advance.
-- Tests: `npm run check:content` passed (14 gates) and `node scripts/check-studio-manifest.mjs` reported 3 manifests OK.
+- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: the next media hours upload `t4-en-audio-p1` and `t4-ur-audio-p1` (one per hour), then run the owner sheet.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t3-ur-audio-p1` is uploaded private (https://youtu.be/-u5JuJNx7gk), in the UR audio podcast playlist with its custom thumbnail, and advanced to `qa3-pass`; the ledger commit is `507e34775`.
-- Decisions the team must respect: every upload stays `privacy_status: private` with `contains_synthetic_media: true`; only the owner's `crew publish` / `crew approve-studio` may change that.
-- Pending / next owner: watch the private items and reply `crew approve-studio GNAS-301 3`.
+- Shipped / changed: Uploaded the GNAS-301 Unit 3 topic-3.3 Urdu audio brief private, advanced it to qa3-pass with its playlist and thumbnail, and committed the ledger plus PHR; the two topic-3.4 audio uploads wait on the hourly YouTube pacing hold (next slot 2026-12-08T21:03:54Z).
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `t4-en-audio-p1` and `t4-ur-audio-p1` stay at `qa2-pass`; `youtube.upload` is 1/4 for the Pacific day, held until 2026-12-08T21:03:54Z and one upload per hour, so they need two separate hours. Encoded mp4 and thumbnail are ready under `~/studio-media/gnas-301/unit-03/topic-04`.
-  - Both metadata payloads are pre-generated and validated: `youtube-meta.mjs` needs a built `static/content-index.json` (git-ignored; run `npm run build:content-index` first). EN playlist `PLLdTwYdZvUFc`, UR playlist `PLH7WvExVOw8U`.
-  - All 16 ledger items are now `qa3-pass` or `placed`; `node scripts/notebook-studio/place-media.mjs gnas-301 3` is a no-op (audio/video place only at `public`).
-- Paperclip issues affected: none.
+  - `t4-en-audio-p1` and `t4-ur-audio-p1` stay at `qa2-pass`; `youtube.upload` is held until 2026-12-08T21:03:54Z and allows one upload per hour, so they need two separate hours (encoded mp4 and thumbnail ready under `~/studio-media/gnas-301/unit-03/topic-04`).
+  - metadata for both is pre-generated in `.crew/t4-en-meta.json` and `.crew/t4-ur-meta.json` (playlists `PLLdTwYdZvUFc` / `PLH7WvExVOw8U`); `youtube-meta.mjs` needs a built `static/content-index.json`, which is git-ignored, so run `npm run build:content-index` first.
+  - once both reach `qa3-pass`, run `node scripts/notebook-studio/media-ledger.mjs sheet gnas-301 3`; the owner sheet's must-hear list is 6 items (t1-en-video, t1-ur-video, t1-en-audio, t1-ur-audio, t2-ur-audio, t3-ur-audio) and the owner should reply `crew approve-studio GNAS-301 3`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS, check-studio-manifest PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
