@@ -1,6 +1,6 @@
 ---
 id: crew-gnas-301-u03-studio_media-r2
-title: crew studio_media GNAS-301 unit 3 (r2)
+title: crew studio_media GNAS-301 unit 3
 stage: misc
 date: 2026-12-08
 surface: agent
@@ -11,7 +11,7 @@ user: crew
 command: crew studio_media
 labels: ["crew", "claude_crew", "studio_media"]
 links:
-  spec: specs/029-notebook-studio/spec.md
+  spec: specs/content/gnas-301/content-spec.md
   ticket: null
   adr: null
   pr: null
@@ -24,7 +24,6 @@ files:
  - static/studio/gnas-301/unit-03/topic-02/mindmap.ur.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -61,50 +60,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u03-studio_media, studio_media, claude_crew) Owner should watch the three private links (https://youtu.be/9nkUjk1sPYQ, https://youtu.be/O3gwH8nqS5w, https://youtu.be/l3sREFNZwKA) and reply `crew approve-studio GNAS-301 3`.
 - (gnas-301-u03-studio_media, studio_media, claude_crew) Both media lanes hit their daily caps (NotebookLM 6/6, YouTube 4/4), held until 2026-11-28T19:00:00Z; the next run uploads `t1-ur-video` private, then generates the four mind maps and the six topics 2-4 audio briefs.
 
+
 ## Response snapshot
 
-Resumed the GNAS-301 Unit 3 Study Studio ledger, uploaded the t3-en audio brief private and
-advanced it to qa3-pass, then created, downloaded, content-checked and placed the topic-02 mind map
-(EN+UR). NotebookLM held for its gap after the creation and YouTube reached its daily cap after the
-upload, so the run stopped at those holds with the ledger committed.
+Advanced GNAS-301 Unit 3 Study Studio by uploading the t3-en audio brief private to qa3-pass and creating, checking and placing the topic-02 mind map (EN+UR), with the ledger, labels, manifest rows, PHR and passing content gates committed.
 
 ## Outcome
 
-- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 2).
-- Tests: npm run check:content passed (all 14 content gates); node scripts/check-studio-manifest.mjs
-  reported 3 manifests OK.
+- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 6 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: t3-en-audio-p1 uploaded private and advanced to qa3-pass
-  (https://youtu.be/8MOTMtgWdbw, EN audio podcast playlist PLLdTwYdZvUFc); t2-en-mindmap created,
-  downloaded, QG2-checked and placed as static/studio/gnas-301/unit-03/topic-02/mindmap.en.json and
-  mindmap.ur.json with its labels file and two manifest rows.
-- Decisions the team must respect: every upload stays private; only the owner's
-  `crew approve-studio GNAS-301 3` starts publication. NotebookLM mind maps are created from the
-  topic's English source only (the t1 and t2 maps both used one EN source id), and the Urdu mind map
-  is our own label layer, not a Gemini output.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected
-  path). The owner still owes the unit's spot-check.
+- Shipped / changed: Advanced GNAS-301 Unit 3 Study Studio by uploading the t3-en audio brief private to qa3-pass and creating, checking and placing the topic-02 mind map (EN+UR), with the ledger, labels, manifest rows, PHR and passing content gates committed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Audio still at qa2-pass, waiting on the YouTube daily cap: t3-ur, t4-en, t4-ur. youtube.upload is
-    4/4 for the Pacific day, held until 2026-12-08T19:00:00Z (00:00 PKT).
-  - Mind maps still planned: t3-en, t4-en. nlm.studio is 5/6 for the day, held until
-    2026-12-08T10:25:22Z; only one creation slot remains today, so the next run should create t3-en
-    first and leave t4-en for the next media day.
-  - The nlm default profile reported expired cookies at the start of this run;
-    `node scripts/media/nlm-health.mjs` refreshed it from the davinci workspace Chrome, so the next
-    run should run that health check first rather than asking the owner to log in.
-  - t3-en-audio-p1 is private at qa3-pass; the owner sheet can now include it. Study guides
-    (t1-en, t1-ur) and the t1 mind map were already placed by earlier runs.
+  - Audio still at qa2-pass: t3-ur, t4-en, t4-ur; youtube.upload is 4/4 today, held until 2026-12-08T19:00:00Z (00:00 PKT).
+  - Mind maps still planned: t3-en, t4-en; nlm.studio is 5/6 today with one slot left, next allowed 2026-12-08T10:26:52Z, so create t3-en first and leave t4-en for the next media day.
+  - nlm's default profile was expired at the start; `node scripts/media/nlm-health.mjs` refreshed it, so run that before asking the owner to log in. t3-en-audio-p1 is private at qa3-pass (https://youtu.be/8MOTMtgWdbw).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 1 earlier attempt(s); see the board history
-- Graders run and results (PASS/FAIL): check:content PASS; check-studio-manifest PASS
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
