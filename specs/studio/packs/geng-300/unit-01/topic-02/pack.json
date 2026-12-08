@@ -1,0 +1,8 @@
+{
+  "flow": "skip",
+  "flow_reason": "Gemini assembly makes the scenes from the cast references (D-2026-0105)",
+  "uses_elevenlabs": true,
+  "narration": "notebooklm",
+  "cast": ["noor", "sami", "lena", "zara"],
+  "replaces": "Feature 029 Study Studio audio briefs and videos of GENG-300 Unit 1 (owner 2026-12-08: remake to Content Pack v2 with debranding and the four-character cast)"
+}
