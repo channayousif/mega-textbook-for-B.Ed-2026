@@ -60,28 +60,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u03-studio_media-r1, studio_media, qwen) Remaining audio uploads at qa2-pass: t3-en, t3-ur, t4-en, t4-ur (youtube.upload next slot 2026-11-30T01:23:59Z, 1/4 used today); remaining mind maps planned: t2-en, t3-en, t4-en (nlm.studio next slot 2026-11-30T00:35:57Z, 1/6 used today).
 - (gnas-301-u03-studio_media-r1, studio_media, qwen) t1-en-mindmap is placed (EN+UR) and t2-ur-audio-p1 is private at qa3-pass (https://youtu.be/lcMoSPPj95E); once all audio/video reach qa3-pass and all mind maps/study guides are placed, run the sheet and ask the owner to reply `crew approve-studio GNAS-301 3`.
 
+
 ## Response snapshot
 
-Created, content-checked and placed the topic-03 mind map (EN+UR) from NotebookLM, with its labels file and manifest rows; the three remaining audio uploads and the topic-04 mind map stop at the daily pacing holds.
+Created, QG2-checked and placed the GNAS-301 Unit 3 topic-03 mind map (EN+UR) with its labels, manifest rows and ledger advance, while the three remaining audio uploads and the topic-04 mind map wait on daily pacing holds.
 
 ## Outcome
 
-- ✅ Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 3).
-- 🧪 Tests: npm run check:content passed (14/14 content gates).
-- 📁 Files: 6 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 6 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Created the topic-03 mind map with NotebookLM (artifact 53d76d3e-ad92-4ad3-a7ee-98bcd227e4cb), checked every node against topic-03, corrected three labels in en_fix, wrote Urdu labels for all 46 nodes, placed mindmap.en.json and mindmap.ur.json under static/studio/gnas-301/unit-03/topic-03/, added the EN+UR manifest rows, and advanced the ledger t3-en-mindmap planned -> placed.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. Every upload stays private; only the owner's crew publish may make a video public.
+- Shipped / changed: Created, QG2-checked and placed the GNAS-301 Unit 3 topic-03 mind map (EN+UR) with its labels, manifest rows and ledger advance, while the three remaining audio uploads and the topic-04 mind map wait on daily pacing holds.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Audio still at qa2-pass: t3-ur, t4-en, t4-ur; youtube.upload is 4/4 today, held until 2026-12-08T19:00:00Z (00:00 PKT). Their encoded files and thumbnails are ready under ~/studio-media/gnas-301/unit-03/topic-03 and topic-04.
-  - Mind map still planned: t4-en; nlm.studio is 6/6 today, held until 2026-12-08T19:00:00Z. Create it with `nlm mindmap create a32ca676-5cc0-4c60-a9b9-73410aa8ec0d --title "Risk assessment and management" --source-ids b6289b28-b256-416e-87d0-e1b3b6fa03af --confirm --json`, then download, QG2, labels, place.
-  - The mind map prompt is source-scoped: pass `--source-ids <the topic's English source id>` (topic-03 used 1cfa6e43-8a63-414e-993c-5a648fb634c2; topic-04 is b6289b28-b256-416e-87d0-e1b3b6fa03af). The brief's `nlm mindmap create <notebook> --title ...` omits it, but without it NotebookLM maps the whole unit.
-  - nlm cookies were healthy (`node scripts/media/nlm-health.mjs` refreshed both profiles); no owner login needed.
+  - Audio `t3-ur`, `t4-en`, `t4-ur` stay at `qa2-pass`; `youtube.upload` is 4/4 today, held until 2026-12-08T19:00:00Z, encoded files and thumbnails ready under `~/studio-media/gnas-301/unit-03/topic-03` and `topic-04`.
+  - `t4-en-mindmap` stays `planned`; `nlm.studio` is 6/6 today, held until 2026-12-08T19:00:00Z; create it with `nlm mindmap create a32ca676-5cc0-4c60-a9b9-73410aa8ec0d --title "Risk assessment and management" --source-ids b6289b28-b256-416e-87d0-e1b3b6fa03af --confirm --json`, then download, QG2, labels, place.
+  - Mind maps are source-scoped: pass `--source-ids <the topic's English source id>`; without it NotebookLM maps the whole unit (the brief's command omits it).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
