@@ -1,0 +1,200 @@
+{
+ "label": "HSE Hazards",
+ "children": [
+  {
+   "label": "Foundational Concepts",
+   "children": [
+    {
+     "label": "HSE Definition",
+     "children": [
+      {
+       "label": "Interconnected Fields",
+       "children": [
+        {
+         "label": "Health",
+         "children": []
+        },
+        {
+         "label": "Safety",
+         "children": []
+        },
+        {
+         "label": "Environment",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "WHO Wellbeing Scope",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Hazard vs Incident",
+     "children": [
+      {
+       "label": "Hazard: Condition with potential for harm",
+       "children": []
+      },
+      {
+       "label": "Incident: The harm-causing event",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Environmental Safety",
+     "children": [
+      {
+       "label": "Environment as exposure source",
+       "children": []
+      },
+      {
+       "label": "Health as exposure destination",
+       "children": []
+      },
+      {
+       "label": "Managing surrounding conditions",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Five Hazard Classes",
+   "children": [
+    {
+     "label": "Physical",
+     "children": [
+      {
+       "label": "Energy and conditions",
+       "children": []
+      },
+      {
+       "label": "Examples: Heat, noise, vibration, electricity",
+       "children": []
+      },
+      {
+       "label": "Context: Extreme summer heat, generator exhaust",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Mechanical",
+     "children": [
+      {
+       "label": "Moving parts and falls",
+       "children": []
+      },
+      {
+       "label": "Examples: Machinery, vehicles, collapsing walls",
+       "children": []
+      },
+      {
+       "label": "Context: Construction sites, broken windows",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Biological",
+     "children": [
+      {
+       "label": "Living organisms and products",
+       "children": []
+      },
+      {
+       "label": "Examples: Bacteria, mould, insects, hepatitis",
+       "children": []
+      },
+      {
+       "label": "Context: Flood waters, damp, clinics",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Chemical",
+     "children": [
+      {
+       "label": "Harmful substances",
+       "children": []
+      },
+      {
+       "label": "Examples: Acids, pesticides, fumes, dust",
+       "children": []
+      },
+      {
+       "label": "Context: Spraying season, gas cylinders near fire",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Psychological",
+     "children": [
+      {
+       "label": "Mental health harms",
+       "children": []
+      },
+      {
+       "label": "Examples: Workload, fear, harassment, stress",
+       "children": []
+      },
+      {
+       "label": "Context: Disaster relief stress, insomnia",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Real-World Application & Profiles",
+   "children": [
+    {
+     "label": "Mixed Hazard Profiles",
+     "children": [
+      {
+       "label": "Combination of mechanical, human and organizational factors",
+       "children": []
+      },
+      {
+       "label": "Impact of unsafe practices and missing protective gear",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Quiet vs Dramatic Exposures",
+     "children": [
+      {
+       "label": "Dramatic: Falls and fires",
+       "children": []
+      },
+      {
+       "label": "Quiet: Heat, dust, noise, chronic stress",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Practical Tools",
+     "children": [
+      {
+       "label": "Hazard Register",
+       "children": []
+      },
+      {
+       "label": "Hazard-Spotting Walk",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
