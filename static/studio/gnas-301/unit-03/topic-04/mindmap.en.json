@@ -1,0 +1,184 @@
+{
+ "label": "Risk Assessment and Management",
+ "children": [
+  {
+   "label": "Core Concepts",
+   "children": [
+    {
+     "label": "Hazard",
+     "children": [
+      {
+       "label": "Potential for harm",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Risk",
+     "children": [
+      {
+       "label": "Chance and seriousness of harm",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Axes of Risk",
+     "children": [
+      {
+       "label": "Likelihood",
+       "children": []
+      },
+      {
+       "label": "Severity",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Common Misconception",
+     "children": [
+      {
+       "label": "Paperwork after danger is controlled",
+       "children": []
+      },
+      {
+       "label": "Reality: Done before injury occurs",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Risk Management Cycle",
+   "children": [
+    {
+     "label": "1. Identify Hazards",
+     "children": [
+      {
+       "label": "Walk-around inspection",
+       "children": []
+      },
+      {
+       "label": "Checklists",
+       "children": []
+      },
+      {
+       "label": "Incident registers",
+       "children": []
+      },
+      {
+       "label": "Asking workers/community",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "2. Assess Risks",
+     "children": [
+      {
+       "label": "Likelihood-Severity Grid",
+       "children": []
+      },
+      {
+       "label": "Scoring (Low, Medium, High)",
+       "children": []
+      },
+      {
+       "label": "Ranking hazards for action",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "3. Control Risks",
+     "children": [
+      {
+       "label": "Hierarchy of Controls",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "4. Monitor and Review",
+     "children": [
+      {
+       "label": "Prevent controls from failing",
+       "children": []
+      },
+      {
+       "label": "Continuous loop process",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Hierarchy of Controls",
+   "children": [
+    {
+     "label": "1. Removal (Best)",
+     "children": []
+    },
+    {
+     "label": "2. Replacement",
+     "children": []
+    },
+    {
+     "label": "3. Barriers / Guards",
+     "children": []
+    },
+    {
+     "label": "4. Procedures and Training",
+     "children": []
+    },
+    {
+     "label": "5. Personal Protective Equipment (Worst)",
+     "children": [
+      {
+       "label": "Protects only one person",
+       "children": []
+      },
+      {
+       "label": "Only works while worn correctly",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Worked Examples",
+   "children": [
+    {
+     "label": "Broken Window",
+     "children": [
+      {
+       "label": "High likelihood, medium severity",
+       "children": []
+      },
+      {
+       "label": "Control: Board up (Removal)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Uncovered Water Tank",
+     "children": [
+      {
+       "label": "Lower likelihood, highest severity",
+       "children": []
+      },
+      {
+       "label": "Control: Lockable cover (Barrier)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
