@@ -23,6 +23,7 @@ export const ACTIONS = {
   short: ['publish', 'reject'],
   studio_unit: ['approve', 'remake'],
   social_post: ['post', 'reject'],
+  pack_gate: ['approve', 'reject'],
   crew_question: ['answer'],
   studio_progress: [],
   g3: [],
@@ -147,6 +148,21 @@ function questionItem(d) {
   };
 }
 
+const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make' };
+function packGateItem(g) {
+  const ref = `${g.course.toUpperCase()} ${g.unit}.${g.topic}`;
+  return {
+    item_key: `pack-${g.gate}:${g.course}-${g.unit}-${g.topic}`, kind: 'pack_gate',
+    title: `${GATE_TITLE[g.gate]}: ${ref}${g.title ? ` ${g.title}` : ''}`,
+    summary: { script: 'Read the script on the Content packs page, then approve it or reject it with what must change.',
+      cuts: 'Check the stills of what is kept and what is trimmed, then approve the cut points or reject them.',
+      shorts: 'Pick the Short candidates worth making, or reject them all with a note.' }[g.gate],
+    details: { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, note: g.note ?? '', ...(g.gate === 'shorts' ? { candidates: g.candidates ?? [] } : {}) },
+    links: [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
+    actions: ACTIONS.pack_gate, digest: g.sha, waiting_since: null,
+  };
+}
+
 function g3Item(units) {
   return {
     item_key: 'g3', kind: 'g3',
@@ -180,6 +196,7 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
     ...studioProgressItems(studioLedgers, watch),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
     ...(decisions?.items ?? []).filter((d) => d.status === 'open').map(questionItem),
+    ...(board?.packs?.gates ?? []).filter((g) => g.sha).map(packGateItem),
   ];
   const g3 = board?.awaitingG3?.units ?? [];
   if (g3.length) items.push(g3Item(g3));
@@ -224,6 +241,18 @@ export function commandFor(decision, item) {
     case 'social_post':
       if (!/^[\w-]+$/.test(d.id)) throw new Error(`bad post id ${d.id}`);
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
+    case 'pack_gate': {
+      if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts'].includes(d.gate)) throw new Error('bad pack reference');
+      const ref = `${d.course} ${d.unit} ${d.topic} ${d.gate}`;
+      if (action === 'reject') return `crew reject-pack ${ref} ${note}`;
+      if (d.gate !== 'shorts') return `crew approve-pack ${ref}`;
+      const known = new Set((d.candidates ?? []).map((c) => c.id));
+      const ids = [...new Set((payload.approve ?? []).map(String))];
+      if (!ids.length) throw new Error('tick at least one Short to approve');
+      const bad = ids.filter((i) => !known.has(i) || !/^[a-z0-9-]+$/.test(i));
+      if (bad.length) throw new Error(`not a candidate: ${bad.join(', ')}`);
+      return `crew approve-pack ${ref} ${ids.join(' ')}`;
+    }
     case 'crew_question': {
       const answer = String(payload.answer ?? '').toLowerCase();
       if (!d.options.includes(answer)) throw new Error(`answer one of: ${d.options.join(', ')}`);

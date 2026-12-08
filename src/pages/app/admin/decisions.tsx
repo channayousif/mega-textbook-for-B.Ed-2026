@@ -65,6 +65,7 @@ function Details({ item, form, setForm }: { item: QueueItem; form: Form; setForm
       </label>)}
     </fieldset>
   </>;
+  if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`}>Content packs page</a>, next to the files it is about.</p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
   return null;
 }
@@ -93,7 +94,7 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
       {decision.result && <><br /><span>Crew: {decision.result}</span></>}
       {decision.status === 'queued' && <><br /><button className="button button--sm button--secondary margin-top--sm" disabled={busy} onClick={() => void onWithdraw(decision.id)}>Withdraw</button></>}
     </div>}
-    {canDecide && <div className="work-form">
+    {canDecide && item.kind !== 'pack_gate' && <div className="work-form">
       {needsNote && <label htmlFor={`note-${item.item_key}`}>Note (needed to reject or remake: what must change)
         <textarea className="input" id={`note-${item.item_key}`} rows={2} maxLength={1000} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>}
       {item.kind === 'crew_question' && <label htmlFor={`note-${item.item_key}`}>Note (optional)

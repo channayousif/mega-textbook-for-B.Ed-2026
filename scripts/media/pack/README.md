@@ -13,6 +13,7 @@ to `specs/studio/packs/<course>/unit-NN/topic-NN/`. None of these files is impor
 | 7 Shorts | `highlights.mjs <words.json> [--script script.md]` | ranks 20-60 s Short candidates, all unapproved until the owner approves |
 | 7 Shorts | `reframe.mjs <long.mp4> --start --end --out` | 9:16 base clip: stacked slide layout, or a centred crop for one-speaker shots |
 | 9 Metadata | `metadata.mjs draft / check / youtube` | metadata.json from topic and script; checks titles, chapters, sources, disclosure, captions; private upload payloads |
+| Console | `review.mjs` (run by `pack.mjs sync`) | uploads each stage's files to the private console bucket as `review-<name>`: script and angle text, cuts.json with stills of the title slide, last kept frame and removed end card, Short candidates with opening stills, NotebookLM images and deck; video only as stills |
 | 11 Publish | `embed.mjs <course> <unit> <topic> --links links.json` | manifest rows for the topic page (StudioPanel renders them; no MDX edits) |
 
 Example on EFMP-301 Unit 4 Topic 1:
