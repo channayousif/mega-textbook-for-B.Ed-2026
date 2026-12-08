@@ -1,0 +1,73 @@
+{
+  "course": "geng-300",
+  "unit": 1,
+  "topic": 2,
+  "track": "bed",
+  "label": "1.2",
+  "title": "Building words and sentences",
+  "description": "Word-formation processes: affixation, compounding, clipping, back formation; sentence structures: simple, compound, complex, compound-complex.",
+  "blooms_summary": "Understand the main word-formation processes; distinguish the four sentence structures; apply word-formation and sentence analysis to unfamiliar texts.",
+  "clo_refs": [
+    "SLO:GENG-300-1-1"
+  ],
+  "unit_outcomes": [
+    "Explain how vocabulary functions in context, including register, collocation, and connotation.",
+    "Identify and correct common grammatical errors in written and spoken English.",
+    "Describe the main word-formation processes (affixation, compounding, clipping, back formation) and apply them to unfamiliar words.",
+    "Distinguish the four main sentence structures (simple, compound, complex, compound-complex) and explain how structure affects meaning.",
+    "Identify the key features of the English sound system that differ from Urdu and apply strategies to improve pronunciation."
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "text": "A real classroom situation"
+    },
+    {
+      "level": 2,
+      "text": "Explanation"
+    },
+    {
+      "level": 3,
+      "text": "Word-formation processes"
+    },
+    {
+      "level": 3,
+      "text": "Sentence structures"
+    },
+    {
+      "level": 2,
+      "text": "Activity: Analyse word formation and sentence structure"
+    },
+    {
+      "level": 2,
+      "text": "Check your understanding"
+    },
+    {
+      "level": 2,
+      "text": "Summary"
+    },
+    {
+      "level": 2,
+      "text": "Self-assessment checklist"
+    },
+    {
+      "level": 2,
+      "text": "Try this at your practicum school"
+    },
+    {
+      "level": 2,
+      "text": "Summative task"
+    },
+    {
+      "level": 2,
+      "text": "Further reading"
+    }
+  ],
+  "sources": [
+    "Swan, M. *Practical English Usage.* (guide recommended)",
+    "Azar, B. S. *Understanding and Using English Grammar.* (guide recommended)"
+  ],
+  "source_file": "docs/semester-1/geng-300/unit-01/topic-02.mdx",
+  "translation_status": "draft",
+  "read_at": "2026-12-08T12:14:08.378Z"
+}

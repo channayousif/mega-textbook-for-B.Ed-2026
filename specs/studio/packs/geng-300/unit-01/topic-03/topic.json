@@ -1,0 +1,73 @@
+{
+  "course": "geng-300",
+  "unit": 1,
+  "topic": 3,
+  "track": "bed",
+  "label": "1.3",
+  "title": "Sounds of English",
+  "description": "The English sound system: phonemes, stress, intonation; common pronunciation challenges for Urdu speakers; strategies for improving pronunciation.",
+  "blooms_summary": "Understand the English sound system; identify common pronunciation challenges for Urdu speakers; apply strategies to improve pronunciation.",
+  "clo_refs": [
+    "SLO:GENG-300-1-1"
+  ],
+  "unit_outcomes": [
+    "Explain how vocabulary functions in context, including register, collocation, and connotation.",
+    "Identify and correct common grammatical errors in written and spoken English.",
+    "Describe the main word-formation processes (affixation, compounding, clipping, back formation) and apply them to unfamiliar words.",
+    "Distinguish the four main sentence structures (simple, compound, complex, compound-complex) and explain how structure affects meaning.",
+    "Identify the key features of the English sound system that differ from Urdu and apply strategies to improve pronunciation."
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "text": "A real classroom situation"
+    },
+    {
+      "level": 2,
+      "text": "Explanation"
+    },
+    {
+      "level": 3,
+      "text": "The English sound system"
+    },
+    {
+      "level": 3,
+      "text": "Common challenges for Urdu speakers"
+    },
+    {
+      "level": 2,
+      "text": "Activity: Minimal pairs practice"
+    },
+    {
+      "level": 2,
+      "text": "Check your understanding"
+    },
+    {
+      "level": 2,
+      "text": "Summary"
+    },
+    {
+      "level": 2,
+      "text": "Self-assessment checklist"
+    },
+    {
+      "level": 2,
+      "text": "Try this at your practicum school"
+    },
+    {
+      "level": 2,
+      "text": "Summative task"
+    },
+    {
+      "level": 2,
+      "text": "Further reading"
+    }
+  ],
+  "sources": [
+    "Swan, M. *Practical English Usage.* (guide recommended)",
+    "Azar, B. S. *Understanding and Using English Grammar.* (guide recommended)"
+  ],
+  "source_file": "docs/semester-1/geng-300/unit-01/topic-03.mdx",
+  "translation_status": "draft",
+  "read_at": "2026-12-08T12:14:08.493Z"
+}
