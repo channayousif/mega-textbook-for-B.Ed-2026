@@ -154,6 +154,44 @@
     "verdict": "pass-with-notes",
     "notes": "Every node matches topic-03: the HSE field and the hazard-versus-incident distinction, the WHO occupational-health scope, environmental safety as the management of the environment-health connection, the five hazard classes with the topic examples and contexts, the Karachi study mixed profile, the quiet-versus-dramatic misconception, and the hazard register and spotting walk. Three labels corrected in en_fix to the topic wording: the biological examples now read hepatitis rather than viruses, the biological context now reads clinics rather than clinic waste, and the mixed-profile node now reads mechanical rather than physical factors. No self-check, assessment or summative answer, and no invented statistics."
    }
+  },
+  {
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 3.4 mind map",
+   "artifact_id": "343aef1b-3021-4809-8b1f-f338b20d4551",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-04/mindmap.en.json",
+   "alt": "Mind map of risk: the two axes, the management cycle and the hierarchy of controls.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-04: hazard as potential and risk as the chance and seriousness of harm, the two axes (likelihood, severity), the identify-assess-control-monitor cycle with its four identification tools and the low/medium/high grid, the five-level hierarchy with PPE last and why, the broken-window and uncovered-tank worked examples with their grid scores and controls, and the paperwork misconception with its correction. No self-check, assessment or summative answer, and no invented statistics. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 3.4 - خطرے کا اندازہ اور انتظام",
+   "artifact_id": "343aef1b-3021-4809-8b1f-f338b20d4551",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-04/mindmap.ur.json",
+   "alt": "Mind map of risk: the two axes, the management cycle and the hierarchy of controls.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-04: hazard as potential and risk as the chance and seriousness of harm, the two axes (likelihood, severity), the identify-assess-control-monitor cycle with its four identification tools and the low/medium/high grid, the five-level hierarchy with PPE last and why, the broken-window and uncovered-tank worked examples with their grid scores and controls, and the paperwork misconception with its correction. No self-check, assessment or summative answer, and no invented statistics. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+   }
   }
  ]
 }
