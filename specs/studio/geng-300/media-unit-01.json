@@ -310,7 +310,7 @@
    "uploaded_at": "2026-11-26T19:22:47Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -356,6 +356,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-26",
      "notes": "Covers all four word-formation processes and all four sentence structures with the source examples, and closes on the practicum task. Transcript renders Mr Tariq as Mr Tar, Multan as Molton, Urdu as udu and Sindhi as Cindy: check the pronunciation."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact; no GENG-300 video playlist exists on the channel yet, so it was uploaded without one (add it with update_video when the owner creates it); tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -382,6 +388,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-26T13:46:13.149Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-07T23:43:03.663Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-07T23:43:13.152Z"
     }
    ],
    "topic": 2,
@@ -396,10 +410,12 @@
    "file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.mp4",
    "sha256": "5dd098d96271454df121004fd62b9c0f7d305274930c98ade6adddabc6599dbd",
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.yt.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.yt.mp4.thumb.jpg",
+   "youtube_id": "7ifK57fXOBM",
+   "uploaded_at": "2026-12-07T23:43:03Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -440,6 +456,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-26",
      "notes": "Covers the 44 phonemes against 26 letters, the th/v/w sounds Urdu lacks, and stress and intonation, and closes on the minimal-pairs activity. Transcript renders Urdu as erdo: check the pronunciation."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -466,6 +488,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-26T14:18:10.110Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-07T22:41:09.260Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-07T22:41:31.098Z"
     }
    ],
    "topic": 3,
@@ -481,10 +511,12 @@
    "file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.m4a",
    "sha256": "d030b7eb356ad5e75f1b6a7e284e18f43bf9bb156970ad914b0e249cf684307f",
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "U2IwWi49Y7g",
+   "uploaded_at": "2026-12-07T22:41:09Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -530,6 +562,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-26",
      "notes": "Covers the 44 phonemes, the missing th/v/w sounds, final clusters, vowel length, stress and intonation, and closes on the minimal-pairs activity. Transcript artifacts to check: the pupils dis for this comes through as this, full/fool as fool and fool, sink as sync, deskes as deskas, and Urdu as erdo/Ordo."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact; no GENG-300 video playlist exists on the channel yet, so it was uploaded without one (add it with update_video when the owner creates it); tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -556,6 +594,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-26T14:44:30.036Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-08T00:44:26.288Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-08T00:44:33.957Z"
     }
    ],
    "topic": 3,
@@ -570,7 +616,189 @@
    "file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.mp4",
    "sha256": "a6fddbee6e65a141bee2bbdec2d6a25db268a8a7e481b24c70fd8302ccb12ec3",
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4.thumb.jpg",
+   "youtube_id": "XEeyIya0_1I",
+   "uploaded_at": "2026-12-08T00:44:26Z"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-01: contextual meaning, register, collocation (make a decision, take a photo), connotation and denotation, synonyms, antonyms, idioms, and the communicative grammar areas (subject-verb agreement, twelve tenses, fragments, run-ons, modifiers, articles, eight word classes). No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-07T22:39:40.291Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-07T22:42:26.800Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-07T22:42:26.860Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-07T22:43:25.916Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T00:03:26.403Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.1 mind map",
+   "alt": "Mind map of vocabulary in context and communicative grammar: register, collocation, connotation, and the common error areas.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "539d6543-43ee-48e8-bbda-9bb782473af8",
+   "key": "t1-en-mindmap",
+   "artifact_id": "dfe7cddd-a47e-46a9-bad4-77a566fff1b1",
+   "file": "~/studio-media/geng-300/unit-01/topic-01/t1-en-mindmap.json",
+   "sha256": "fe242326d3adc3b0e330bb5ce61e2ce1bb0e144a8b6595328b7e7700b2c8bd26",
+   "asset_path": "/studio/geng-300/unit-01/topic-01/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-02: the four word-formation processes (affixation, compounding, clipping, back formation) with their examples, the four sentence structures (simple, compound, complex, compound-complex) with their clause patterns, and the misconception that longer sentences are not always better. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-07T22:39:40.334Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-07T23:00:31.754Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-07T23:00:31.861Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-07T23:01:10.135Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T00:03:26.403Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.2 mind map",
+   "alt": "Mind map of the word-formation processes and the four sentence structures.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "539d6543-43ee-48e8-bbda-9bb782473af8",
+   "key": "t2-en-mindmap",
+   "artifact_id": "f9dac497-554e-4fa0-ba42-764a77a809c2",
+   "file": "~/studio-media/geng-300/unit-01/topic-02/t2-en-mindmap.json",
+   "sha256": "3f96b5fc6fb8d2e51150b771a797a0ab97aaa0b0647e08d4b0e3850daea27f77",
+   "asset_path": "/studio/geng-300/unit-01/topic-02/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-03: the 44 phonemes and 26 letters, 12 monophthongs and 8 diphthongs, 24 consonants with the non-Urdu th/v/w/zh sounds, stress and intonation, the Urdu-speaker challenges (th substitution, v/w confusion, p/f merging, final clusters, vowel length) and the clarity-over-accent goal. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-07T22:39:40.388Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-07T23:43:32.102Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-07T23:43:32.160Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-07T23:43:57.502Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T00:03:26.403Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.3 mind map",
+   "alt": "Mind map of the English sound system: phonemes, stress, intonation and the challenges for Urdu speakers.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "539d6543-43ee-48e8-bbda-9bb782473af8",
+   "key": "t3-en-mindmap",
+   "artifact_id": "1336451b-910a-4e11-afb2-33f65cfadea4",
+   "file": "~/studio-media/geng-300/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "3f1de9cf47f4ef24d27a838c2c40f546e4da66c16ab261c9e5edbb86a278893b",
+   "asset_path": "/studio/geng-300/unit-01/topic-03/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every section matches the three topic texts: vocabulary in context, communicative grammar, the four word-formation processes, the four sentence structures, and the sound system with the Urdu-speaker challenges and the clarity-over-accent goal. The built-in short-answer questions, answer key and essay prompts are removed by the post-processor. One note for the owner: the guide repeats the topic's collocation line that commit a mistake is preferred to make a mistake, which the earlier QG2 note flagged as reading backwards at topic-01.mdx:52. No quiz answer or rubric section survives cleaning."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-07T22:39:40.431Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-08T00:02:59.271Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-08T00:02:59.326Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-08T00:03:21.126Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T00:03:26.403Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "title": "GENG-300 Unit 1 Study Guide",
+   "alt": "Student study guide for the whole unit: vocabulary in context, word formation, sentence structures, and pronunciation.",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "539d6543-43ee-48e8-bbda-9bb782473af8",
+   "key": "t1-en-studyguide",
+   "artifact_id": "5c701d85-1703-4727-afe3-fc19dcabd97e",
+   "file": "~/studio-media/geng-300/unit-01/topic-01/t1-en-studyguide.md",
+   "sha256": "b5428acab93d466512df0a6785149235660bb76ef54dd06336e64415427db0aa",
+   "asset_path": "/studio/geng-300/unit-01/topic-01/studyguide.en.md"
   }
  ]
 }

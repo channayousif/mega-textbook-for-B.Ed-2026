@@ -65,6 +65,139 @@
    "title": "Why Urdu Speakers Miss English Sounds",
    "prompt_ref": "specs/studio/prompts/video.md v1",
    "alt": "Video explainer on the English sound system and the pronunciation challenges Urdu speakers face."
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.1 mind map",
+   "artifact_id": "dfe7cddd-a47e-46a9-bad4-77a566fff1b1",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-01/mindmap.en.json",
+   "alt": "Mind map of vocabulary in context and communicative grammar: register, collocation, connotation, and the common error areas.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-01: contextual meaning, register, collocation (make a decision, take a photo), connotation and denotation, synonyms, antonyms, idioms, and the communicative grammar areas (subject-verb agreement, twelve tenses, fragments, run-ons, modifiers, articles, eight word classes). No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.1 - الفاظ کا سياق",
+   "artifact_id": "dfe7cddd-a47e-46a9-bad4-77a566fff1b1",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-01/mindmap.ur.json",
+   "alt": "Mind map of vocabulary in context and communicative grammar: register, collocation, connotation, and the common error areas.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-01: contextual meaning, register, collocation (make a decision, take a photo), connotation and denotation, synonyms, antonyms, idioms, and the communicative grammar areas (subject-verb agreement, twelve tenses, fragments, run-ons, modifiers, articles, eight word classes). No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.2 mind map",
+   "artifact_id": "f9dac497-554e-4fa0-ba42-764a77a809c2",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-02/mindmap.en.json",
+   "alt": "Mind map of the word-formation processes and the four sentence structures.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the four word-formation processes (affixation, compounding, clipping, back formation) with their examples, the four sentence structures (simple, compound, complex, compound-complex) with their clause patterns, and the misconception that longer sentences are not always better. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.2 - الفاظ اور جملوں کی تعمیر",
+   "artifact_id": "f9dac497-554e-4fa0-ba42-764a77a809c2",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-02/mindmap.ur.json",
+   "alt": "Mind map of the word-formation processes and the four sentence structures.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the four word-formation processes (affixation, compounding, clipping, back formation) with their examples, the four sentence structures (simple, compound, complex, compound-complex) with their clause patterns, and the misconception that longer sentences are not always better. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.3 mind map",
+   "artifact_id": "1336451b-910a-4e11-afb2-33f65cfadea4",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-03/mindmap.en.json",
+   "alt": "Mind map of the English sound system: phonemes, stress, intonation and the challenges for Urdu speakers.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: the 44 phonemes and 26 letters, 12 monophthongs and 8 diphthongs, 24 consonants with the non-Urdu th/v/w/zh sounds, stress and intonation, the Urdu-speaker challenges (th substitution, v/w confusion, p/f merging, final clusters, vowel length) and the clarity-over-accent goal. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.3 - انگریزی کی آوازیں",
+   "artifact_id": "1336451b-910a-4e11-afb2-33f65cfadea4",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-03/mindmap.ur.json",
+   "alt": "Mind map of the English sound system: phonemes, stress, intonation and the challenges for Urdu speakers.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: the 44 phonemes and 26 letters, 12 monophthongs and 8 diphthongs, 24 consonants with the non-Urdu th/v/w/zh sounds, stress and intonation, the Urdu-speaker challenges (th substitution, v/w confusion, p/f merging, final clusters, vowel length) and the clarity-over-accent goal. No label corrections needed; Urdu labels written for every node. No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "status": "placed",
+   "audience": "all",
+   "title": "GENG-300 Unit 1 Study Guide",
+   "artifact_id": "5c701d85-1703-4727-afe3-fc19dcabd97e",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "asset_path": "/studio/geng-300/unit-01/topic-01/studyguide.en.md",
+   "alt": "Student study guide for the whole unit: vocabulary in context, word formation, sentence structures, and pronunciation.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass-with-notes",
+    "notes": "Every section matches the three topic texts: vocabulary in context, communicative grammar, the four word-formation processes, the four sentence structures, and the sound system with the Urdu-speaker challenges and the clarity-over-accent goal. The built-in short-answer questions, answer key and essay prompts are removed by the post-processor. One note for the owner: the guide repeats the topic's collocation line that commit a mistake is preferred to make a mistake, which the earlier QG2 note flagged as reading backwards at topic-01.mdx:52. No quiz answer or rubric section survives cleaning."
+   }
   }
  ]
 }
