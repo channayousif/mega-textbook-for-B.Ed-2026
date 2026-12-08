@@ -1,0 +1,168 @@
+{
+ "label": "Building Words and Sentences",
+ "children": [
+  {
+   "label": "Word-Formation Processes",
+   "children": [
+    {
+     "label": "Affixation",
+     "children": [
+      {
+       "label": "Prefixes (at beginning)",
+       "children": []
+      },
+      {
+       "label": "Suffixes (at end)",
+       "children": []
+      },
+      {
+       "label": "Examples: un-, -ness, -ment, -tion",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compounding",
+     "children": [
+      {
+       "label": "Joining two or more words",
+       "children": []
+      },
+      {
+       "label": "Formats: single word, two words, hyphenated",
+       "children": []
+      },
+      {
+       "label": "Examples: blackboard, textbook, notebook",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Clipping",
+     "children": [
+      {
+       "label": "Shortening of a word",
+       "children": []
+      },
+      {
+       "label": "Common in informal English",
+       "children": []
+      },
+      {
+       "label": "Examples: exam, lab, phone, maths",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Back Formation",
+     "children": [
+      {
+       "label": "Removing apparent affix",
+       "children": []
+      },
+      {
+       "label": "Creates new word from existing noun",
+       "children": []
+      },
+      {
+       "label": "Examples: edit (from editor), televise (from television)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sentence Structures",
+   "children": [
+    {
+     "label": "Simple Sentence",
+     "children": [
+      {
+       "label": "One independent clause",
+       "children": []
+      },
+      {
+       "label": "Expresses a complete thought",
+       "children": []
+      },
+      {
+       "label": "Example: The pupils read their books.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compound Sentence",
+     "children": [
+      {
+       "label": "Two or more independent clauses",
+       "children": []
+      },
+      {
+       "label": "Joined by coordinating conjunctions",
+       "children": []
+      },
+      {
+       "label": "Example: The pupils read and the teacher wrote.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Complex Sentence",
+     "children": [
+      {
+       "label": "One independent clause",
+       "children": []
+      },
+      {
+       "label": "One or more dependent clauses",
+       "children": []
+      },
+      {
+       "label": "Example: When the bell rang, pupils packed bags.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compound-Complex Sentence",
+     "children": [
+      {
+       "label": "At least two independent clauses",
+       "children": []
+      },
+      {
+       "label": "At least one dependent clause",
+       "children": []
+      },
+      {
+       "label": "Common in academic writing",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Key Concepts & Misconceptions",
+   "children": [
+    {
+     "label": "Purpose: Decoding vocabulary & writing clarity",
+     "children": []
+    },
+    {
+     "label": "Misconception: Longer sentences are not always better",
+     "children": []
+    },
+    {
+     "label": "Goal: Mix sentence types for readability",
+     "children": []
+    }
+   ]
+  }
+ ]
+}
