@@ -2,7 +2,7 @@
 id: crew-gnas-301-u03-studio_media-r6
 title: crew studio_media GNAS-301 unit 3
 stage: misc
-date: 2026-12-09
+date: 2026-12-08
 surface: agent
 model: claude_crew
 feature: gnas-301
@@ -20,7 +20,6 @@ files:
  - specs/studio/gnas-301/media-unit-03.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -57,76 +56,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u03-studio_media-r4, studio_media, claude_crew) `youtube.upload` is 4/4 for the Pacific day, held until 2026-12-08T19:00:00Z, and allows one upload per hour, so `t3-ur-audio-p1`, `t4-en-audio-p1` and `t4-ur-audio-p1` (all `qa2-pass`, encoded mp4 and thumbnail ready under `~/studio-media/gnas-301/unit-03/topic-03` and `topic-04`) need three separate hours: check pacing, upload private, record, then QG3 and advance.
 - (gnas-301-u03-studio_media-r4, studio_media, claude_crew) the second account’s GNAS-301 U3 notebook is `fe6bceb5-97f1-472f-9e4b-f4a5786e3287` (all eight sources; topic-3.4 EN source `60d94088-a345-480b-b75b-266384066d66`); the original `a32ca676-…` stays on the first account and the ledger item’s `notebook_id` now points at the second.
 
+
 ## Response snapshot
 
-Resumed the unit from the ledger rather than restarting. State found: 8 audio briefs, 2 videos, 4 mind
-maps and 2 study guides; only `t4-en-audio-p1` and `t4-ur-audio-p1` were short of `qa3-pass` (both at
-`qa2-pass` with encoded mp4 and thumbnail already on disk), and all six mind maps and study guides were
-already `placed` with a clean `check-studio-manifest`.
-
-- Ran `npm run build:content-index`, then generated both items' metadata with
-  `youtube-meta.mjs` (EN playlist `PLLdTwYdZvUFc`, UR playlist `PLH7WvExVOw8U`) and read both
-  thumbnails plus their phone-size previews before spending any upload.
-- `youtube.upload` was held to 2026-12-08T21:03:54Z, so waited for the window instead of uploading.
-- Uploaded `t4-en-audio-p1` private (`REFtui04ojg`), recorded pacing, then `update_video` with the
-  EN audio podcast playlist, custom thumbnail and `contains_synthetic_media`. QG3 passed: private on
-  `UC7cQfkGkdNABCiyjmV5ZaFQ`, title and 3744-byte description intact, custom thumbnail live, playlist
-  add success. The MCP's known array/string tag mismatch reappeared, so the tags were repaired in place
-  with `yt-describe.mjs` (50 quota units, no re-upload).
-- Waited out the one-upload-per-hour cap to 2026-12-08T22:04:41Z, then uploaded `t4-ur-audio-p1`
-  private (`b3wpFeBUOuk`), recorded pacing, and `update_video` with the UR audio podcast playlist,
-  custom thumbnail and `contains_synthetic_media`. QG3 passed on the same checks; tags repaired in
-  place the same way.
-- Advanced both items `uploaded-private -> qa3-pass` through `media-ledger.mjs advance` only.
-- `media-ledger.mjs sheet gnas-301 3` now reports `total_ready: 10`, `others: 3`, and a 7-item
-  `must_hear` list (the previous 6 plus `t4-ur-audio-p1`, which carries a `pass-with-notes` verdict
-  and an Urdu flag).
-- `npm run check:content` passes all 14 content gates; `node scripts/check-studio-manifest.mjs`
-  reports 3 manifests OK.
+Uploaded the two remaining topic 3.4 audio briefs private with thumbnails, playlists and tag repairs, passed QG3 and advanced them to `qa3-pass`, leaving all 10 GNAS-301 Unit 3 audio/video items ready for the owner's `crew approve-studio` spot-check.
 
 ## Outcome
 
-- ✅ Impact: GNAS-301 Unit 3 now has all 10 audio/video items at `qa3-pass` (private on the
-  textbook.com.pk channel, AI disclosure set, custom thumbnails, in the right podcast playlists) and
-  all 4 mind maps and 2 study guides `placed` on the site. The unit is ready for the owner's
-  `crew approve-studio GNAS-301 3` spot-check; nothing was made public.
-- 🧪 Tests: `npm run check:content` 14/14 PASS; `check-studio-manifest` 3 manifests OK; QG3
-  `list_videos` + `update_video` confirmed private, processed, correct channel and playlist for both
-  new uploads.
-- 📁 Files: `specs/studio/gnas-301/media-unit-03.json` (two items advanced, QG3 evidence recorded),
-  this PHR. No media entered git; the encoded files stayed under `~/studio-media/`.
-- 🔁 Next prompts: the owner watches the private links and replies
-  `crew approve-studio GNAS-301 3`; `studio_publish` then sets the approved items public and places
-  them.
-- 🧠 Reflection: the only real cost in this run was the upload pacing clock. Both items were already
-  encoded and checked, so the job was two one-hour-apart windows plus the QG3 work; a worker that
-  arrives in media hours should expect to wait rather than to redo anything.
+- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t4-en-audio-p1` (youtube `REFtui04ojg`) and `t4-ur-audio-p1`
-  (youtube `b3wpFeBUOuk`) uploaded private, thumbnailed, playlisted, tag-repaired and advanced to
-  `qa3-pass`; the GNAS-301 Unit 3 ledger is now 10/10 audio-video ready and 6/6 text assets placed.
-- Decisions the team must respect: both uploads are `private` with `contains_synthetic_media: true`;
-  no crew job may publish them. The owner's `crew approve-studio GNAS-301 3` is the only gate that
-  opens `studio_publish` (FR-013). `t4-ur-audio-p1` carries a QG2 `pass-with-notes` with an Urdu
-  transliteration flag, so the owner should hear it before approving.
-- Pending / next owner: watch the private links and reply `crew approve-studio GNAS-301 3`
-  (must-hear: t1-en-video, t1-ur-video, t1-en-audio, t1-ur-audio, t2-ur-audio, t3-ur-audio,
-  t4-ur-audio). The 390 px EN/UR embed check is still deferred to the placement build, as in the
-  earlier items' QG3 notes.
-- Paperclip issues affected: none.
+- Shipped / changed: Uploaded the two remaining topic 3.4 audio briefs private with thumbnails, playlists and tag repairs, passed QG3 and advanced them to `qa3-pass`, leaving all 10 GNAS-301 Unit 3 audio/video items ready for the owner's `crew approve-studio` spot-check.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Owner spot-check list (7 must-hear): https://youtu.be/l3sREFNZwKA · https://youtu.be/fP-E-FjaIOc · https://youtu.be/9nkUjk1sPYQ · https://youtu.be/O3gwH8nqS5w · https://youtu.be/lcMoSPPj95E · https://youtu.be/-u5JuJNx7gk · https://youtu.be/b3wpFeBUOuk - reply `crew approve-studio GNAS-301 3`
+  - All 10 uploads are private; only the owner's approval opens `studio_publish`. The 390 px EN/UR embed check is still deferred to the placement build, as on the earlier items.
+  - The youtube-uploader MCP still mangles the `tags` array, so each new upload needs the 50-quota `yt-describe.mjs` in-place repair (done for both new items).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the youtube-uploader MCP still serialises the `tags` array as a list of
-  JSON fragments, so every upload needs the `yt-describe.mjs` in-place repair (as in r3-r5).
-  Background waits are stopped at the 10-minute default, so a pacing hold longer than that needs a
-  raised background timeout or a foreground poll.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14);
-  `node scripts/check-studio-manifest.mjs` PASS (3 manifests OK); QG3 `list_videos` PASS for both
-  uploads.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): have `youtube-meta.mjs` emit tags as a comma string the
-  MCP accepts, or have the upload step call `yt-describe.mjs` automatically, so the 50-quota tag
-  repair is not a manual follow-up.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
