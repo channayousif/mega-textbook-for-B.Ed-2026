@@ -1,0 +1,172 @@
+{
+ "label": "Noise Pollution",
+ "children": [
+  {
+   "label": "Definition and Measurement",
+   "children": [
+    {
+     "label": "Definition: Harmful or persistent loud sound",
+     "children": []
+    },
+    {
+     "label": "Unit: Decibels (dB / dBA)",
+     "children": []
+    },
+    {
+     "label": "Logarithmic Scale: Every +10 dB is 10x sound energy",
+     "children": []
+    },
+    {
+     "label": "Damage Threshold: Long/repeated exposure at or above 85 dB",
+     "children": []
+    },
+    {
+     "label": "Decibel Ladder Examples",
+     "children": [
+      {
+       "label": "Whisper: ~30 dB",
+       "children": []
+      },
+      {
+       "label": "Conversation: ~60 dB",
+       "children": []
+      },
+      {
+       "label": "Busy Road: 85–95 dB",
+       "children": []
+      },
+      {
+       "label": "Pressure Horn: >110 dB",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Common Sources",
+   "children": [
+    {
+     "label": "Road Traffic & Pressure Horns",
+     "children": []
+    },
+    {
+     "label": "Construction & Generators",
+     "children": []
+    },
+    {
+     "label": "Loudspeakers",
+     "children": []
+    },
+    {
+     "label": "Workshops & Industrial Machinery",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Human Health Impacts",
+   "children": [
+    {
+     "label": "Auditory Damage",
+     "children": [
+      {
+       "label": "Gradual, painless, permanent hearing loss",
+       "children": []
+      },
+      {
+       "label": "Immediate harm from sudden loud bursts",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Non-Auditory Harms",
+     "children": [
+      {
+       "label": "Cardiovascular effects & blood pressure",
+       "children": []
+      },
+      {
+       "label": "Sleep disturbance",
+       "children": []
+      },
+      {
+       "label": "Cognitive harm & lost learning time in children",
+       "children": []
+      },
+      {
+       "label": "Stress hormone elevation & annoyance",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Control Measures",
+   "children": [
+    {
+     "label": "At the Source",
+     "children": [
+      {
+       "label": "Silencers & maintenance",
+       "children": []
+      },
+      {
+       "label": "Enforced horn bans",
+       "children": []
+      },
+      {
+       "label": "Quieter machinery",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "In the Pathway",
+     "children": [
+      {
+       "label": "Distance & strategic siting (cheapest control)",
+       "children": []
+      },
+      {
+       "label": "Noise barriers & green belts (hedges)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "At the Receptor",
+     "children": [
+      {
+       "label": "Ear protection for workers",
+       "children": []
+      },
+      {
+       "label": "Quiet rooms & double glazing",
+       "children": []
+      },
+      {
+       "label": "Classroom scheduling around peak traffic",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Key Misconceptions",
+   "children": [
+    {
+     "label": "Myth: Noise is just annoying, not a health hazard",
+     "children": []
+    },
+    {
+     "label": "Fact: Noise is a physical pollutant causing documented physiological harm",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

@@ -78,6 +78,44 @@
     "verdict": "pass-with-notes",
     "notes": "Every node matches topic-01: the six pollutants with sources and effects, the WHO 4.2 million / 99% figures and 2021 guidelines, the Lahore smog causes and inversion, and the source-pathway-receptor controls. Three labels corrected in en_fix: the misconception node had the claim reversed (now the topic wording Clean air means air you cannot see); the AQI node was the correction not a misconception, reframed to the misconception the topic refutes (The eye and the calendar measure air quality); School children was not among the surveyed vulnerable groups, replaced with the topic-grounded Pupils kept home on hazardous days. Urdu labels for every node follow owner register v2 (English technical terms), matching the placed Urdu study guide. No quiz answer or rubric content."
    }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 3.2 mind map",
+   "artifact_id": "d523b4c4-c709-43b8-8544-3df9c535f67b",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-02/mindmap.en.json",
+   "alt": "Mind map of noise pollution: the decibel ladder, sources, health impacts and the three control links.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the definition and logarithmic decibel ladder with the 30/60/85-95/110+ reference values, the 85 dB damage threshold, the five source groups, hearing loss plus the non-auditory harms (cardiovascular, sleep, cognitive and learning time, stress hormones), the three control links with siting as the cheapest, and the annoyance misconception. No self-check, assessment or summative answer, and no invented statistics; the WHO 430 million figure is not asserted anywhere. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 3.2 - شور کی آلودگی",
+   "artifact_id": "d523b4c4-c709-43b8-8544-3df9c535f67b",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-02/mindmap.ur.json",
+   "alt": "Mind map of noise pollution: the decibel ladder, sources, health impacts and the three control links.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the definition and logarithmic decibel ladder with the 30/60/85-95/110+ reference values, the 85 dB damage threshold, the five source groups, hearing loss plus the non-auditory harms (cardiovascular, sleep, cognitive and learning time, stress hormones), the three control links with siting as the cheapest, and the annoyance misconception. No self-check, assessment or summative answer, and no invented statistics; the WHO 430 million figure is not asserted anywhere. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+   }
   }
  ]
 }
