@@ -1,0 +1,144 @@
+{
+ "label": "انگریزی کی آوازیں",
+ "children": [
+  {
+   "label": "English Sound System (آوازوں کا نظام)",
+   "children": [
+    {
+     "label": "جائزہ",
+     "children": [
+      {
+       "label": "44 فونیمز (آوازیں)",
+       "children": []
+      },
+      {
+       "label": "26 حروف",
+       "children": []
+      },
+      {
+       "label": "حروف اور آواز کا ہم آہنگ نہ ہونا",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Vowels (مصوت)",
+     "children": [
+      {
+       "label": "12 Monophthongs (واحد مصوت)",
+       "children": []
+      },
+      {
+       "label": "8 Diphthongs (مرکب مصوت)",
+       "children": []
+      },
+      {
+       "label": "مصوت کی طول کا فرق",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Consonants (حروف صحیح)",
+     "children": [
+      {
+       "label": "24 consonant آوازیں",
+       "children": []
+      },
+      {
+       "label": "غیر اردو آوازیں (th، v، w، zh)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Prosody (آواز کا لہجہ)",
+     "children": [
+      {
+       "label": "Stress (توجہ)",
+       "children": [
+        {
+         "label": "اونچی، لمبی، زیادہ پچ آواز",
+         "children": []
+        },
+        {
+         "label": "لفظ کے معنی کو بدلتی ہے",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "Intonation (لہجہ)",
+       "children": [
+        {
+         "label": "آواز کی پچ کی حرکت",
+         "children": []
+        },
+        {
+         "label": "معنی اور رجحان بتاتی ہے",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اردو بولنے والوں کے لیے مشکلات",
+   "children": [
+    {
+     "label": "مخصوص آوازیں",
+     "children": [
+      {
+       "label": "th کی جگہ t/d یا s/z کا استعمال",
+       "children": []
+      },
+      {
+       "label": "v اور w کا التباس",
+       "children": []
+      },
+      {
+       "label": "p اور f کا بولی میں مل جانا",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "ساختی فرق",
+     "children": [
+      {
+       "label": "آخری consonant clusters میں مصوت کا ملاپ",
+       "children": []
+      },
+      {
+       "label": "مصوت کی طول کا التباس (ship/sheep)",
+       "children": []
+      },
+      {
+       "label": "stress کے فرق سے سست تقریر",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بہتری کے طریقے",
+   "children": [
+    {
+     "label": "Minimal pairs کی مشق",
+     "children": []
+    },
+    {
+     "label": "accent کے بجائے وضاحت پر توجہ",
+     "children": []
+    },
+    {
+     "label": "غیر اردو فونیمز پر توجہ",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

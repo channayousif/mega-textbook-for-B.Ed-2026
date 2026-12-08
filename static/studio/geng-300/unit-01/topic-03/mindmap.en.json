@@ -1,0 +1,144 @@
+{
+ "label": "Sounds of English",
+ "children": [
+  {
+   "label": "English Sound System",
+   "children": [
+    {
+     "label": "Overview",
+     "children": [
+      {
+       "label": "44 Phonemes",
+       "children": []
+      },
+      {
+       "label": "26 Letters",
+       "children": []
+      },
+      {
+       "label": "Spelling and sound disconnect",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Vowels",
+     "children": [
+      {
+       "label": "12 Monophthongs",
+       "children": []
+      },
+      {
+       "label": "8 Diphthongs",
+       "children": []
+      },
+      {
+       "label": "Vowel length distinctions",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Consonants",
+     "children": [
+      {
+       "label": "24 Consonant sounds",
+       "children": []
+      },
+      {
+       "label": "Non-Urdu sounds (th, v, w, zh)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Prosody",
+     "children": [
+      {
+       "label": "Stress",
+       "children": [
+        {
+         "label": "Louder, longer, higher pitch",
+         "children": []
+        },
+        {
+         "label": "Distinguishes word meaning",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "Intonation",
+       "children": [
+        {
+         "label": "Voice pitch movement",
+         "children": []
+        },
+        {
+         "label": "Signals meaning and attitude",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Challenges for Urdu Speakers",
+   "children": [
+    {
+     "label": "Specific Sounds",
+     "children": [
+      {
+       "label": "th sounds substituted with t/d or s/z",
+       "children": []
+      },
+      {
+       "label": "v and w confusion",
+       "children": []
+      },
+      {
+       "label": "p and f dialectal merging",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Structural Differences",
+     "children": [
+      {
+       "label": "Final consonant clusters insertion",
+       "children": []
+      },
+      {
+       "label": "Vowel length confusion (ship/sheep)",
+       "children": []
+      },
+      {
+       "label": "Flat speech from stress differences",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Improvement Strategies",
+   "children": [
+    {
+     "label": "Minimal pairs practice",
+     "children": []
+    },
+    {
+     "label": "Focusing on clarity over accent",
+     "children": []
+    },
+    {
+     "label": "Targeting non-Urdu phonemes",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

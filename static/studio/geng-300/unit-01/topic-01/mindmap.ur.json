@@ -1,0 +1,167 @@
+{
+ "label": "الفاظ کا سياق: لغت اور گرائمر",
+ "children": [
+  {
+   "label": "سياق کے ساتھ لغت",
+   "children": [
+    {
+     "label": "سياقی معنیٰ",
+     "children": [
+      {
+       "label": "سياق کے مطابق کئی معانی",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Register (رسمی یا غیر رسمی سطح)",
+     "children": [
+      {
+       "label": "رسمی یا غیر رسمی سطح",
+       "children": []
+      },
+      {
+       "label": "رسمی بمقابلہ غیر رسمی",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Collocation (الفاظ کا فطری ساتھ)",
+     "children": [
+      {
+       "label": "فطری طور پر ساتھ آنے والے الفاظ",
+       "children": []
+      },
+      {
+       "label": "مثالیں: make a decision، take a photo",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Connotation اور Denotation",
+     "children": [
+      {
+       "label": "Denotation: لفظی معنیٰ",
+       "children": []
+      },
+      {
+       "label": "Connotation: جذباتی تاثر",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "الفاظ کے تعلق اور عبارات",
+     "children": [
+      {
+       "label": "Synonyms: ملتی جلتی معانی",
+       "children": []
+      },
+      {
+       "label": "Antonyms: متضاد معانی",
+       "children": []
+      },
+      {
+       "label": "Idiomatic Expressions: غیر لفظی جملے",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Communicative Grammar (مواصلاتی گرائمر)",
+   "children": [
+    {
+     "label": "بنیادی اصول",
+     "children": [
+      {
+       "label": "حقیقی بات چیت میں معنی بنانا",
+       "children": []
+      },
+      {
+       "label": "مقررہ قواعد کے بجائے وضاحت اور موزونیت",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Subject-Verb Agreement",
+     "children": [
+      {
+       "label": "فاعل اور فعل کی تعداد کی مطابقت",
+       "children": []
+      },
+      {
+       "label": "مشکلات: collective nouns، indefinite pronouns، جدا شدہ فاعل",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Verb Tenses (زمانے)",
+     "children": [
+      {
+       "label": "انگریزی کے 12 زمانے",
+       "children": []
+      },
+      {
+       "label": "عام غلطیوں کے حصے: Present perfect، past continuous، conditionals",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "جملے کی ساخت کے مسائل",
+     "children": [
+      {
+       "label": "Fragments: نامکمل جملے",
+       "children": []
+      },
+      {
+       "label": "Run-ons: درست وقفت کے بغیر ملے ہوئے مکمل جملے",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Modifiers (توصیفی الفاظ)",
+     "children": [
+      {
+       "label": "Misplaced Modifiers: الجھن پیدا کرتے ہیں",
+       "children": []
+      },
+      {
+       "label": "Dangling Modifiers: واضح مقصد کا نہ ہونا",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Articles (A، An، The)",
+     "children": [
+      {
+       "label": "اقسام: A، An، The",
+       "children": []
+      },
+      {
+       "label": "غلطیاں: غیر ضروری استعمال یا حذف",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Word Classes (الفاظ کی اقسام)",
+     "children": [
+      {
+       "label": "8 بنیادی اکائیاں: Noun، Pronoun، Verb، Adverb، Adjective، Preposition، Conjunction، Interjection",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

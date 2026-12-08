@@ -1,0 +1,168 @@
+{
+ "label": "الفاظ اور جملوں کی تعمیر",
+ "children": [
+  {
+   "label": "Word-Formation Processes (الفاظ بنانے کے طریقے)",
+   "children": [
+    {
+     "label": "Affixation (سابق اور لاحقے)",
+     "children": [
+      {
+       "label": "Prefixes (لفظ کے شروع میں)",
+       "children": []
+      },
+      {
+       "label": "Suffixes (لفظ کے آخر میں)",
+       "children": []
+      },
+      {
+       "label": "مثالیں: un-، -ness، -ment، -tion",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compounding (دو الفاظ کا ملانا)",
+     "children": [
+      {
+       "label": "دو یا زیادہ الفاظ کو ملانا",
+       "children": []
+      },
+      {
+       "label": "شکلیں: ایک لفظ، دو الفاظ، ہائفن والا",
+       "children": []
+      },
+      {
+       "label": "مثالیں: blackboard، textbook، notebook",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Clipping (لفظ کا چھوٹا ہونا)",
+     "children": [
+      {
+       "label": "لفظ کو چھوٹا کرنا",
+       "children": []
+      },
+      {
+       "label": "غیر رسمی انگریزی میں عام",
+       "children": []
+      },
+      {
+       "label": "مثالیں: exam، lab، phone، maths",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Back Formation (الٹا بننا)",
+     "children": [
+      {
+       "label": "ظاہری سابق یا لاحقے کو ہٹانا",
+       "children": []
+      },
+      {
+       "label": "موجودہ اسم سے نیا لفظ بنانا",
+       "children": []
+      },
+      {
+       "label": "مثالیں: edit (editor سے)، televise (television سے)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Sentence Structures (جملوں کی ساختیں)",
+   "children": [
+    {
+     "label": "Simple Sentence (سادہ جملہ)",
+     "children": [
+      {
+       "label": "ایک آزاد clause",
+       "children": []
+      },
+      {
+       "label": "مکمل خیال بیان کرتا ہے",
+       "children": []
+      },
+      {
+       "label": "مثال: The pupils read their books.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compound Sentence (مرکب جملہ)",
+     "children": [
+      {
+       "label": "دو یا زیادہ آزاد clauses",
+       "children": []
+      },
+      {
+       "label": "coordinating conjunctions سے ملے ہوئے",
+       "children": []
+      },
+      {
+       "label": "مثال: The pupils read and the teacher wrote.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Complex Sentence (مشکل جملہ)",
+     "children": [
+      {
+       "label": "ایک آزاد clause",
+       "children": []
+      },
+      {
+       "label": "ایک یا زیادہ وابستہ clauses",
+       "children": []
+      },
+      {
+       "label": "مثال: When the bell rang, pupils packed bags.",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Compound-Complex Sentence (مرکب مشکل جملہ)",
+     "children": [
+      {
+       "label": "کم از کم دو آزاد clauses",
+       "children": []
+      },
+      {
+       "label": "کم از کم ایک وابستہ clause",
+       "children": []
+      },
+      {
+       "label": "تعلیمی تحریر میں عام",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اہم تصورات اور غلط فہمیاں",
+   "children": [
+    {
+     "label": "مقصد: لغت سمجھنا اور تحریر کی وضاحت",
+     "children": []
+    },
+    {
+     "label": "غلط فہمی: لمبے جملے ہمیشہ بہتر نہیں ہوتے",
+     "children": []
+    },
+    {
+     "label": "ہدف: پڑھنے کے لیے جملوں کی اقسام ملانا",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

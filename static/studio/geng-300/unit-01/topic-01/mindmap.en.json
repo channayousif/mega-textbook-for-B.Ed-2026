@@ -1,0 +1,167 @@
+{
+ "label": "Words in Context: Vocabulary and Grammar",
+ "children": [
+  {
+   "label": "Vocabulary in Context",
+   "children": [
+    {
+     "label": "Contextual Meaning",
+     "children": [
+      {
+       "label": "Multiple meanings based on context",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Register",
+     "children": [
+      {
+       "label": "Level of formality",
+       "children": []
+      },
+      {
+       "label": "Formal vs. Informal",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Collocation",
+     "children": [
+      {
+       "label": "Words appearing together naturally",
+       "children": []
+      },
+      {
+       "label": "Examples: make a decision, take a photo",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Connotation and Denotation",
+     "children": [
+      {
+       "label": "Denotation: Literal meaning",
+       "children": []
+      },
+      {
+       "label": "Connotation: Emotional association/feeling",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Word Relationships & Expressions",
+     "children": [
+      {
+       "label": "Synonyms: Similar meanings",
+       "children": []
+      },
+      {
+       "label": "Antonyms: Opposite meanings",
+       "children": []
+      },
+      {
+       "label": "Idiomatic Expressions: Non-literal phrases",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Communicative Grammar",
+   "children": [
+    {
+     "label": "Core Principle",
+     "children": [
+      {
+       "label": "Creating meaning in real communication",
+       "children": []
+      },
+      {
+       "label": "Focus on clarity and appropriateness over fixed rules",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Subject-Verb Agreement",
+     "children": [
+      {
+       "label": "Number agreement between subject and verb",
+       "children": []
+      },
+      {
+       "label": "Challenges: Collective nouns, indefinite pronouns, separated subjects",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Verb Tenses",
+     "children": [
+      {
+       "label": "12 English tenses",
+       "children": []
+      },
+      {
+       "label": "Common error areas: Present perfect, past continuous, conditionals",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Sentence Structure Issues",
+     "children": [
+      {
+       "label": "Fragments: Incomplete sentences",
+       "children": []
+      },
+      {
+       "label": "Run-ons: Improperly joined complete sentences",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Modifiers",
+     "children": [
+      {
+       "label": "Misplaced Modifiers: Creates confusion",
+       "children": []
+      },
+      {
+       "label": "Dangling Modifiers: Missing clear target word",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Articles",
+     "children": [
+      {
+       "label": "Types: A, An, The",
+       "children": []
+      },
+      {
+       "label": "Errors: Unnecessary inclusion or omission",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Word Classes",
+     "children": [
+      {
+       "label": "8 Building blocks: Noun, Pronoun, Verb, Adverb, Adjective, Preposition, Conjunction, Interjection",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
