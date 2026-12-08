@@ -17,13 +17,18 @@ links:
   pr: null
 files:
  - history/prompts/gnas-301/crew-gnas-301-u03-studio_media-r4.misc.prompt.md
+ - specs/studio/gnas-301/media-unit-03.json
+ - specs/studio/gnas-301/unit-03.json
+ - specs/studio/gnas-301/unit-03-topic-04-mindmap-labels.json
+ - static/studio/gnas-301/unit-03/topic-04/mindmap.en.json
+ - static/studio/gnas-301/unit-03/topic-04/mindmap.ur.json
 tests:
  - npm run check:content
  - node scripts/check-studio-manifest.mjs
- - node scripts/notebook-studio/media-ledger.mjs status GNAS-301 3
+ - node scripts/notebook-studio/media-ledger.mjs status gnas-301 3
  - node scripts/media/pacing.mjs check youtube.upload
  - node scripts/media/pacing.mjs check nlm2.studio
- - node scripts/media/nlm-health.mjs --no-refresh --json
+ - node scripts/media/nlm-health.mjs
 ---
 
 ## Prompt
@@ -62,31 +67,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Verified the unit's Study Studio state and every remaining step's gate, then stopped at the pacing holds and recorded the handoff; the only commit is this PHR.
+Refreshed the expired second NotebookLM login from davinci, rebuilt the GNAS-301 Unit 3 notebook on the second account with all eight topic sources, created the source-scoped topic-3.4 mind map there, downloaded it, checked every node against `topic-04.mdx`, wrote its labels file, placed the EN and UR trees, and stopped at the `youtube.upload` hold with the three remaining audio items still at `qa2-pass`.
 
 ## Outcome
 
-- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 4). No media artifact was advanced this run.
-- Tests: `npm run check:content` PASS (14/14 gates, same as origin/main); `node scripts/check-studio-manifest.mjs` PASS (3 manifests); `media-ledger status` shows 10 audio/video items, 7 at `qa3-pass`; `pacing check youtube.upload` returns `hold` (4/4, next 2026-12-08T19:00:00.000Z); `pacing check nlm2.studio` returns `go` (0/6 today); `nlm-health --no-refresh` reports both profiles `ok`.
-- Files: 1 file, this PHR. The ledger, the manifest and the placed studio assets are unchanged from origin/main.
+- Impact: studio_media for GNAS-301 Unit 3 by claude_crew (attempt 4). `t4-en-mindmap` moved `planned -> generated -> downloaded -> qa2-pass -> placed`; the unit now has all four mind maps and both study guides placed.
+- Tests: `npm run check:content` PASS (14/14 gates, same set as origin/main); `node scripts/check-studio-manifest.mjs` PASS (3 manifests); `media-ledger status gnas-301 3` shows the four mind maps and two study guides `placed`, seven audio/video items at `qa3-pass` and three at `qa2-pass`; `pacing check nlm2.studio` returned `go` before the creation and the creation was recorded; `pacing check youtube.upload` returns `hold` (4/4, next 2026-12-08T19:00:00.000Z); `nlm-health.mjs` refreshed both profiles to `ok`.
+- Files: 6 files, listed above. The ledger carries the new `artifact_id`, `file`, `sha256`, `asset_path`, QG2 gate and `notebook_id` for `t4-en-mindmap`; the manifest gains its EN and UR rows.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: nothing but this PHR. All 14 content gates pass; the Study Studio ledger, manifest and placed files are untouched from `origin/main`.
-- Decisions the team must respect: this PR certifies nothing and uploads nothing. G3/G5 stay advisory until a qualified sign-off (ADR-0019). Every YouTube item stays private until the owner replies `crew approve-studio GNAS-301 3`.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). No owner action is required for this PHR itself.
+- Shipped / changed: the topic-3.4 mind map (EN and UR) is generated, checked and placed, with `specs/studio/gnas-301/unit-03-topic-04-mindmap-labels.json` (empty `en_fix`, an Urdu label for every node, `ur_title`). The ledger and the unit manifest are updated. All 14 content gates pass.
+- Decisions the team must respect: the lane-2 conflict is resolved by rebuilding the notebook on the second account, `fe6bceb5-97f1-472f-9e4b-f4a5786e3287`, holding all eight topic sources (topic-3.4 EN source `60d94088-a345-480b-b75b-266384066d66`), and updating the item's `notebook_id` through `advance ... generated`. The original notebook `a32ca676-5cc0-4c60-a9b9-73410aa8ec0d` stays on the first account and is `PERMISSION_DENIED` for the second. G3/G5 stay advisory (ADR-0019); nothing here certifies or uploads.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). The three remaining audio uploads wait on the `youtube.upload` pace hold; the owner's `crew approve-studio GNAS-301 3` should wait until they reach `qa3-pass`.
 - Notes for the next job on this unit:
-  - The three remaining audio uploads (`t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`) are all at `qa2-pass` with encoded mp4 and thumbnail ready under `~/studio-media/gnas-301/unit-03/topic-03` and `topic-04`. The only blocker is `youtube.upload`, 4/4 today, next allowed 2026-12-08T19:00:00.000Z. Upload private, then QG3, then `advance … uploaded-private` and `… qa3-pass`.
-  - `t4-en-mindmap` is `planned` and `nlm2.studio` is free (0/6 today), but the brief's instruction to "create the notebook in that account" cannot be followed as written: the item's `notebook_id` is `a32ca676-5cc0-4c60-a9b9-73410aa8ec0d`, which belongs to the `default` (first) Google account (`a2ahs.alpha@gmail.com`), and the `second` account (`annayousif208@gmail.com`) gets `PERMISSION_DENIED` on it. The GNAS-301 notebook also has no second-account collaborator, and `t4-en-mindmap` already exists in the ledger so `plan` would refuse a duplicate. The next job must either create the notebook in the second account and `advance … generated` with a new `notebook_id` (the ledger's `advance` does not carry `notebook_id`, so it needs a direct fix or an owner ruling), or run this item on the first account with `nlm.studio` (held until 2026-12-08T19:00:00Z, 6/6 today). Ask the owner before inventing a route.
-  - `nlm` cookies were live for both profiles at 2026-12-08T17:57Z, so no `nlm login` is needed.
-  - `place-media.mjs` places mind maps/study guides only at `qa2-pass`; the three placed mind maps and two placed study guides are already in the manifest, so only `t4-en-mindmap` remains.
+  - `t3-ur-audio-p1`, `t4-en-audio-p1` and `t4-ur-audio-p1` are at `qa2-pass` with encoded mp4 and thumbnail ready under `~/studio-media/gnas-301/unit-03/topic-03` and `topic-04`. `youtube.upload` is 4/4 for the Pacific day, next allowed 2026-12-08T19:00:00.000Z, and the channel allows one upload per hour, so the three need three separate hours: check pacing, upload private, `record youtube.upload`, then QG3 and `advance ... uploaded-private` and `... qa3-pass`.
+  - `nlm` cookies for both profiles were expired at 2026-12-08T18:07Z; `node scripts/media/nlm-health.mjs` refreshed both from davinci and they are `ok` again. Re-run it before the next NotebookLM batch.
   - The `t3-ur` and `t4-ur` audio items carry `urdu_flag` notes from their QG2 (transliteration slips). They stay in the owner's spot-check sheet once uploaded.
+  - `node scripts/build-studio-index.mjs` rewrites tracked `static/studio/flashcards/*.json` for other courses; this job did not run it, and any future run should restore that directory before committing.
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: a pacing hold on `youtube.upload` (expected, normal) and an impossible brief instruction for `t4-en-mindmap` (the ledger's notebook belongs to the first account, so the second account cannot reach it; the brief says to create the notebook in the second account and never use the default profile, which would orphan the existing item). Also: running `node scripts/build-studio-index.mjs` regenerates `static/studio/flashcards/*.json` with a different glossary term ranking and dirties 30 unrelated files; restore them with `git checkout -- static/studio/flashcards/` before committing.
-- Graders run and results (PASS/FAIL): check:content PASS; check-studio-manifest PASS; pacing checks as recorded above.
+- Failure modes observed: the lane-2 notebook conflict (the ledger's notebook belongs to the first account and the second account is denied; resolved by rebuilding the notebook on the second account and carrying the new id through `advance`), and both `nlm` profiles reporting expired cookies at 18:07Z (resolved by the documented davinci refresh, not by stopping). The `youtube.upload` hold is expected and normal.
+- Graders run and results (PASS/FAIL): check:content PASS (14/14); check-studio-manifest PASS; pacing checks as recorded above.
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): give the crew `studio_media` brief an explicit `notebook_id` for the lane's account (or a `--notebook` flag) so a lane-2 job never has to reuse a lane-1 notebook id.
+- Next experiment (smallest change to try): the `studio_media` lane note should carry the lane account's own `notebook_id` (or a `--notebook` flag), so a lane-2 job never meets a lane-1 notebook id and has to rebuild it.

@@ -1113,12 +1113,35 @@
    "asset_path": "/studio/gnas-301/unit-03/topic-03/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-04: hazard as potential and risk as the chance and seriousness of harm, the two axes (likelihood, severity), the identify-assess-control-monitor cycle with its four identification tools and the low/medium/high grid, the five-level hierarchy with PPE last and why, the broken-window and uncovered-tank worked examples with their grid scores and controls, and the paperwork misconception with its correction. No self-check, assessment or summative answer, and no invented statistics. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:04.216Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-08T18:16:05.907Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-08T18:17:06.179Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-08T18:19:28.592Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T18:19:35.449Z"
     }
    ],
    "topic": 4,
@@ -1127,8 +1150,12 @@
    "title": "Topic 3.4 mind map",
    "alt": "Mind map of risk: the two axes, the management cycle and the hierarchy of controls.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
-   "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t4-en-mindmap"
+   "notebook_id": "fe6bceb5-97f1-472f-9e4b-f4a5786e3287",
+   "key": "t4-en-mindmap",
+   "artifact_id": "343aef1b-3021-4809-8b1f-f338b20d4551",
+   "file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-mindmap.json",
+   "sha256": "9cf6f162c64e7e2124607c4e6393e218d61b0e9637fd3bd661c72dadc7e1c6a5",
+   "asset_path": "/studio/gnas-301/unit-03/topic-04/mindmap.en.json"
   },
   {
    "state": "placed",
