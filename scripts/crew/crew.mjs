@@ -19,6 +19,7 @@
  * runners, which keeps this production host's RAM for the live site.
  */
 import { spawn, spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
@@ -38,7 +39,7 @@ import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES } from './media.mjs';
+import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy } from '../media/nlm-health.mjs';
@@ -201,7 +202,8 @@ function plan() {
   const slidesCandidates = [];
   const studioCandidates = [];
   const queue = (course, unit, stage, extra = {}) => {
-    const base = jobId(course, unit, stage);
+    // Pack jobs are per topic: several topics of one unit must not share an id or a loop guard.
+    const base = extra.topic ? `${jobId(course, unit, stage)}-t${String(extra.topic).padStart(2, '0')}` : jobId(course, unit, stage);
     const prior = board.jobs.filter((j) => j.id === base || j.id.startsWith(`${base}-r`));
     if (prior.some((j) => ACTIVE.includes(j.status) || j.status === 'blocked')) return;
     // A merged job whose need persists means its output did not change main's state; do not loop on it.
@@ -362,9 +364,9 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, j.plan ? { plan: true } : {});
   // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
   const packs = packLedgers();
-  const pk = packNeeds(packs);
-  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, at: now() };
-  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step });
+  const pk = packNeeds(packs, load('media').approvals ?? {});
+  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, at: now() };
+  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
   added.push(...limitMedia(media, inFlight, { awaitingScripts }));
@@ -380,10 +382,21 @@ function packLedgers() {
       const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
       if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
       const unit = Number(m[1]); const topic = Number(n[1]);
-      out.push({ course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+      out.push({ ...packFacts(join(base, c, u, t)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
     }
   } catch { /* a malformed pack folder never breaks planning */ }
   return out;
+}
+
+/** A pack folder's title, the sha256 of each owner-gate file, and its Short candidates (for the console buttons). */
+function packFacts(dir) {
+  const read = (f) => { try { return readFileSync(join(dir, f)); } catch { return null; } };
+  const gateSha = {};
+  for (const [gate, f] of Object.entries(PACK_GATE_FILE)) { const b = read(f); if (b) gateSha[gate] = createHash('sha256').update(b).digest('hex'); }
+  let title = ''; let candidates = [];
+  try { title = JSON.parse(read('topic.json')).title ?? ''; } catch { /* untitled */ }
+  try { candidates = (JSON.parse(read('highlights.json')).candidates ?? []).map((c) => ({ id: c.id, hook: c.hook ?? '', start: c.start, end: c.end, approved: Boolean(c.approved) })); } catch { /* none yet */ }
+  return { title, gateSha, candidates };
 }
 
 /** Every Study Studio ledger on main: specs/studio/<course>/media-unit-NN.json. */
@@ -501,6 +514,32 @@ function mediaCommand(v, arg, control, via) {
     msg = v === 'approve-script' ? approveScript(media.approvals, key, ctx)
       : v === 'publish' ? approvePublish(media.approvals, key, ctx)
         : rejectMedia(media.approvals, key, rest.join(' ').trim(), ctx);
+  } catch (e) { return refuse(e.message); }
+  save('media', media);
+  return msg;
+}
+
+/**
+ * Owner gates of a content pack: approve-pack <course> <unit> <topic> script|cuts|shorts [short ids...],
+ * reject-pack <course> <unit> <topic> <gate> <what must change>. Checked against main's files now.
+ */
+function packCommand(v, arg, via) {
+  const [course, u, t, gate, ...rest] = arg.split(/\s+/).filter(Boolean);
+  const unit = Number(u); const topic = Number(t);
+  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
+  const c = course.toLowerCase();
+  const dir = join(ROOT, 'specs/studio/packs', c, `unit-${String(unit).padStart(2, '0')}`, `topic-${String(topic).padStart(2, '0')}`);
+  if (!existsSync(join(dir, 'topic.json'))) return refuse(`no content pack ${c} ${unit}.${topic}`);
+  const open = packDerive(packView(c, unit, topic)).find((x) => !['done', 'skipped'].includes(x.status));
+  const waiting = open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+  const facts = packFacts(dir);
+  const media = load('media');
+  media.approvals = media.approvals ?? {};
+  let msg;
+  try {
+    msg = decidePack(media.approvals, { course: c, unit, topic, gate: gate.toLowerCase(), verdict: v === 'approve-pack' ? 'approve' : 'reject',
+      sha: facts.gateSha[gate.toLowerCase()], ids: v === 'approve-pack' ? rest.map((x) => x.toLowerCase()) : [], candidates: facts.candidates,
+      note: v === 'reject-pack' ? rest.join(' ') : '', waiting, via, at: now() });
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
@@ -1684,7 +1723,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1734,6 +1773,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     }
     if (['media', 'approve-script', 'publish', 'reject'].includes(v)) return mediaCommand(v, arg, control, via);
     if (['studio', 'approve-studio', 'reject-studio'].includes(v)) return studioCommand(v, arg, control, via);
+    if (['approve-pack', 'reject-pack'].includes(v)) return packCommand(v, arg, via);
     if (v === 'packs') {
       const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();
       if (sub === 'on' || sub === 'off') { control.packs = sub; return `Content packs ${sub}${sub === 'on' ? ': the crew works each pack in specs/studio/packs up to the next owner gate (script, cut points, Shorts, publication), in media hours on the notebook lanes' : ''}`; }

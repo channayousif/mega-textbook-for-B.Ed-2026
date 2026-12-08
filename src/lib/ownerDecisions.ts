@@ -9,7 +9,7 @@
  * only mirrors it for the "Copy crew command" fallback.
  */
 
-export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crew_question' | 'g3';
+export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crew_question' | 'pack_gate' | 'g3';
 export type Action = 'approve' | 'reject' | 'publish' | 'remake' | 'post' | 'answer';
 export type Link = { label: string; url: string };
 
@@ -50,6 +50,7 @@ export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
   { kind: 'crew_question', title: 'Crew questions', lead: 'The crew stopped and asked you.' },
+  { kind: 'pack_gate', title: 'Content packs', lead: 'Scripts, cut points and Shorts, decided on the Content packs page next to their files.' },
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
 ];
 

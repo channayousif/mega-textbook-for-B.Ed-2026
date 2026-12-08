@@ -29,6 +29,15 @@ and ADR-0040 once; this skill is the runbook. Media rules shared with every medi
 Always start with `node scripts/media/pack/pack.mjs status <course> <unit> <topic>`: it derives every
 stage from the files and names the next command. End with `pack.mjs sync` so the console shows it: sync also uploads the files and preview stills each stage made, so the owner can read the script and check the cut points on the page.
 
+## Owner gates from the console
+
+The owner decides the script, the cut points and the Shorts on `/app/admin/content-packs`, next to the
+files `pack.mjs sync` uploaded (or over chat: `crew approve-pack <course> <unit> <topic> script|cuts|shorts
+[short ids]`, `crew reject-pack ... <gate> <what must change>`). The decision is tied to the sha256 of
+the file decided on. When a brief opens with "The owner APPROVED ..." or "The owner REJECTED ...", check
+that sha first, then record the approval exactly as the brief says (it is the owner's, not yours) or
+revise to the note. Never record an approval no brief names.
+
 ## Stages
 
 1. **Intake.** `node scripts/media/pack/intake.mjs <course> <unit> <topic>`. Prefer topics that passed

@@ -347,29 +347,85 @@ function studioPublishTask(j) {
   return `The owner watched the private Study Studio items of ${c} Unit ${u} and approved them with \`crew approve-studio\` (via ${a.via} at ${a.at}). Approved keys: ${a.keys.join(', ')}${a.except?.length ? `; kept private: ${a.except.join(', ')} (change nothing about them)` : ''}. For each approved key still at \`qa3-pass\`: \`${L} advance ${c} ${u} <key> approved --json '{"gates":{"owner":{"verdict":"approve","by":"owner","date":"${a.at.slice(0, 10)}","note":"crew approve-studio via ${a.via}"}}}'\`. Then for each approved item (and any already \`approved\` from an earlier run) set exactly that video public with youtube-uploader \`update_video\` (privacy_status public), confirm with \`list_videos\`, and \`${L} advance ${c} ${u} <key> public --json '{"published_at":"<now ISO>"}'\`. Then run \`node scripts/notebook-studio/place-media.mjs ${c} ${u}\`, \`node scripts/check-studio-manifest.mjs\` and \`node scripts/build-studio-index.mjs\`, and commit the ledger, the unit's Studio manifest and your PHR. Change no other video.`;
 }
 
+/** The owner gates of a pack and the file each one approves (its sha256 is the decision's digest). */
+export const PACK_GATE_OF = { script: 'script', longform: 'cuts', shorts: 'shorts' };
+export const PACK_GATE_FILE = { script: 'script.md', cuts: 'cuts.json', shorts: 'highlights.json' };
+export const packKey = (course, unit, topic) => `${String(course).toLowerCase()}-${Number(unit)}-${Number(topic)}`;
+
 /**
  * Pack jobs from each pack's derived stages (scripts/media/pack/pack.mjs derive). A pack whose first open
- * stage waits for the owner gets no job and is listed for the owner; QA, publish and learn are the owner's.
+ * stage waits for the owner gets no job and is listed for the owner (and in `gates`, for the console
+ * buttons), unless the owner already decided that gate on the current file (`approvals.packs`, same
+ * sha256): then a job records the decision in git and carries on. QA, publish and learn are the owner's.
  * At most one pack job per pack; the caller limits how many run.
  */
-export function packNeeds(packs) {
-  const jobs = []; const owner = [];
+export function packNeeds(packs, approvals = {}) {
+  const jobs = []; const owner = []; const gates = [];
   for (const p of packs) {
     const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
     if (!open) continue;
+    const base = { course: p.course.toUpperCase(), unit: p.unit, topic: p.topic };
     if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
+      const gate = open.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+      const sha = gate ? p.gateSha?.[gate] : null;
+      const d = gate ? approvals.packs?.[packKey(p.course, p.unit, p.topic)] : null;
+      if (d && d.gate === gate && sha && d.sha === sha) {
+        jobs.push({ ...base, stage: d.verdict === 'reject' && gate === 'script' ? 'pack_prep' : 'pack_make', step: open.stage, ownerGate: d });
+        continue;
+      }
       owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);
+      if (gate && sha) gates.push({ ...base, course: p.course.toLowerCase(), title: p.title ?? '', gate, sha, note: open.note ?? '', ...(gate === 'shorts' ? { candidates: p.candidates ?? [] } : {}) });
       continue;
     }
-    jobs.push({ course: p.course.toUpperCase(), unit: p.unit, topic: p.topic, stage: PACK_PHASE[open.stage], step: open.stage });
+    jobs.push({ ...base, stage: PACK_PHASE[open.stage], step: open.stage });
   }
-  return { jobs, owner };
+  return { jobs, owner, gates };
+}
+
+/**
+ * Record the owner's decision on a pack gate (crew approve-pack / reject-pack, also from the console).
+ * Checked against the current file: `sha` is the gate file's sha256 now. Returns the reply line.
+ */
+export function decidePack(approvals, { course, unit, topic, gate, verdict, sha, ids = [], candidates = [], note = '', waiting, via, at }) {
+  const key = packKey(course, unit, topic);
+  if (!Object.values(PACK_GATE_OF).includes(gate)) throw new Error(`gate must be one of: ${Object.values(PACK_GATE_OF).join(', ')}`);
+  if (waiting !== gate) throw new Error(`${key} is not waiting for your ${gate} decision${waiting ? ` (it waits for: ${waiting})` : ''}`);
+  if (!sha) throw new Error(`${key}: no ${PACK_GATE_FILE[gate]} to decide on`);
+  const rec = { gate, verdict, sha, at, via };
+  if (verdict === 'reject') {
+    if (String(note).trim().length < 3) throw new Error('say what must change');
+    rec.note = String(note).trim().slice(0, 1000);
+  } else if (gate === 'shorts') {
+    const known = new Set(candidates.map((c) => c.id));
+    const bad = ids.filter((i) => !known.has(i));
+    if (bad.length) throw new Error(`not a candidate: ${bad.join(', ')}`);
+    if (!ids.length) throw new Error('name at least one Short to approve (or reject with a note)');
+    rec.ids = [...new Set(ids)];
+  }
+  approvals.packs = { ...(approvals.packs ?? {}), [key]: rec };
+  const what = { script: 'script', cuts: 'cut points', shorts: `Shorts ${rec.ids?.join(', ') ?? ''}`.trim() }[gate];
+  return verdict === 'reject'
+    ? `rejected the ${key} ${what}: the next pack job revises it with your note`
+    : `approved the ${key} ${what} (sha ${sha.slice(0, 12)}); the next pack job records it and carries on`;
+}
+
+/** The first lines of a pack brief when the owner decided a gate on the console or over chat. */
+function ownerGateLines(j, ref) {
+  const d = j.ownerGate; if (!d) return '';
+  const by = `"curriculum owner (${d.via} ${String(d.at).slice(0, 10)})"`;
+  const spec = `specs/studio/packs/${j.course.toLowerCase()}/unit-${String(j.unit).padStart(2, '0')}/topic-${String(j.topic).padStart(2, '0')}`;
+  const check = `First check that the sha256 of \`${spec}/${PACK_GATE_FILE[d.gate]}\` is ${d.sha}; if it is not, the file changed after the owner decided: change nothing for this gate, stop and print one CREW-HANDOFF line saying so.`;
+  if (d.verdict === 'reject') return `The owner REJECTED the ${d.gate === 'cuts' ? 'cut points' : d.gate} of this pack (${d.via}, ${d.at}) with this note: "${d.note}". ${check} Then revise it to meet the note (the script with specs/studio/prompts/pack/script.md; cut points with \`debrand.mjs detect\` or \`confirm\` options only after the owner says which; Shorts by re-ranking with \`highlights.mjs\`), leave it waiting for the owner again, and stop. `;
+  const record = d.gate === 'script' ? `\`node scripts/media/pack/pack.mjs approve-script ${ref} --by ${by}\``
+    : d.gate === 'cuts' ? `\`node scripts/media/pack/debrand.mjs confirm ${spec}/cuts.json --by ${by}\``
+      : `set \`"approved": true\` on exactly ${d.ids.join(', ')} in \`${spec}/highlights.json\` and nothing else`;
+  return `The owner APPROVED the ${d.gate === 'cuts' ? 'cut points' : d.gate === 'shorts' ? `Shorts ${d.ids.join(', ')}` : 'script'} of this pack (${d.via}, ${d.at}). ${check} Then record that approval, which is the owner's and not yours: ${record}. Then continue as below. `;
 }
 
 function packTask(j) {
   const ref = `${j.course.toLowerCase()} ${j.unit} ${j.topic}`;
   const phase = { pack_prep: 'intake, angle and the script draft', pack_make: 'the NotebookLM pack, the long-form lesson and the Shorts', pack_finish: 'static assets, metadata and the site embed' }[j.stage];
-  return `Work the content pack for ${j.course} Unit ${j.unit} Topic ${j.topic} (studio-pack skill), phase ${j.stage}: ${phase}. Start with \`node scripts/media/pack/pack.mjs status ${ref}\` and do each next step it names, in order, until a stage waits for the owner, the phase ends, or a producer holds. Follow the skill for each step: prompts in \`specs/studio/prompts/pack/\`, the Gemini skills in \`specs/studio/gemini/skills/\` through \`scripts/media/pack/gemini-task.mjs\` (always Neon), images through \`scripts/generate-illustration.mjs\`, voices and sound effects through \`scripts/media/pack/elevenlabs.mjs\` (free plan: short lines only, credit line in descriptions). Never approve the script, cut points, Shorts or publication yourself: those are the owner's (\`pack.mjs approve-script\`, \`debrand.mjs confirm\`, highlights approval, the private spot-check). Every claim must trace to the topic page. Upload only PRIVATE. ${PACE_UPLOAD} ${paceNlm()} A hold is normal: stop with one CREW-HANDOFF line naming the next allowed time. Finish with \`node scripts/media/pack/pack.mjs sync ${ref}\` and print one CREW-HANDOFF line with what now waits for the owner. Commit the pack's text files and your PHR. ${NEVER_PUBLIC}`;
+  return `${ownerGateLines(j, ref)}Work the content pack for ${j.course} Unit ${j.unit} Topic ${j.topic} (studio-pack skill), phase ${j.stage}: ${phase}. Start with \`node scripts/media/pack/pack.mjs status ${ref}\` and do each next step it names, in order, until a stage waits for the owner, the phase ends, or a producer holds. Follow the skill for each step: prompts in \`specs/studio/prompts/pack/\`, the Gemini skills in \`specs/studio/gemini/skills/\` through \`scripts/media/pack/gemini-task.mjs\` (always Neon), images through \`scripts/generate-illustration.mjs\`, voices and sound effects through \`scripts/media/pack/elevenlabs.mjs\` (free plan: short lines only, credit line in descriptions). Never approve the script, cut points, Shorts or publication on your own judgement: those are the owner's, and you only record a decision this brief names as the owner's (\`pack.mjs approve-script\`, \`debrand.mjs confirm\`, highlights approval, the private spot-check). Every claim must trace to the topic page. Upload only PRIVATE. ${PACE_UPLOAD} ${paceNlm()} A hold is normal: stop with one CREW-HANDOFF line naming the next allowed time. Finish with \`node scripts/media/pack/pack.mjs sync ${ref}\` and print one CREW-HANDOFF line with what now waits for the owner. Commit the pack's text files and your PHR. ${NEVER_PUBLIC}`;
 }
 
 /** Files a media job may touch. */

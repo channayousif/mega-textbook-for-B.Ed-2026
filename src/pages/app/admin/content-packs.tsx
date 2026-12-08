@@ -98,8 +98,47 @@ function StageFiles({ files, viewer, waiting }: { files: string[]; viewer: Viewe
   </div>;
 }
 
-function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload }: {
+type GateItem = { item_key: string; digest: string; details: { course: string; unit: number; topic: number; gate: 'script' | 'cuts' | 'shorts'; candidates?: Candidate[] } };
+type GateDecisionRow = { id: string; item_key: string; action: string; note: string | null; status: string; result: string | null; digest: string; decided_at: string };
+const GATE_OF_STAGE: Partial<Record<string, 'script' | 'cuts' | 'shorts'>> = { script: 'script', longform: 'cuts', shorts: 'shorts' };
+const GATE_WORDS = { script: 'the script', cuts: 'the cut points', shorts: 'the Shorts you tick' };
+
+/** The owner's decision on a waiting gate: recorded through the Decisions route, applied by the crew. */
+function GateDecision({ item, decision, busy, onDecide }: {
+  item: GateItem; decision: GateDecisionRow | undefined; busy: boolean;
+  onDecide: (item: GateItem, action: 'approve' | 'reject', note: string, ids: string[]) => Promise<void>;
+}): React.ReactElement {
+  const g = item.details.gate;
+  const [note, setNote] = useState('');
+  const [ids, setIds] = useState<string[]>([]);
+  const current = decision && decision.digest === item.digest ? decision : undefined;
+  return <div className="alert alert--secondary margin-vert--md">
+    <h4>Your decision</h4>
+    {current && <p role="status"><strong>{current.action === 'approve' ? 'Approved' : 'Rejected'}</strong>{current.note ? `: ${current.note}` : ''}.{' '}
+      {current.status === 'queued' ? 'The crew applies it at its next tick (about 15 minutes).' : current.status === 'applied' ? 'Applied: the next pack job records it in git and carries on.' : current.status === 'refused' ? 'Refused by the crew.' : 'Withdrawn.'}
+      {current.result && <><br /><small>Crew: {current.result}</small></>}</p>}
+    {g === 'shorts' && <fieldset><legend>Shorts worth making</legend>
+      {(item.details.candidates ?? []).map((c) => <label key={c.id} style={{ display: 'block' }}>
+        <input type="checkbox" checked={ids.includes(c.id)} onChange={(e) => setIds(e.target.checked ? [...ids, c.id] : ids.filter((x) => x !== c.id))} />{' '}
+        <strong>{c.id}</strong> ({clock(c.start)} to {clock(c.end)}) {c.hook}</label>)}
+    </fieldset>}
+    <div className="work-form">
+      <label htmlFor={`gate-note-${item.item_key}`}>Note (needed to reject: what must change)
+        <textarea id={`gate-note-${item.item_key}`} className="input" rows={2} maxLength={1000} value={note} onChange={(e) => setNote(e.target.value)} /></label>
+      <button type="button" className="button button--primary button--sm margin-right--sm" disabled={busy || (g === 'shorts' && ids.length === 0)}
+        onClick={() => void onDecide(item, 'approve', note, ids)}>Approve {GATE_WORDS[g]}</button>
+      <button type="button" className="button button--secondary button--sm" disabled={busy || note.trim().length < 3}
+        title={note.trim().length < 3 ? 'Write what must change first' : undefined}
+        onClick={() => void onDecide(item, 'reject', note, [])}>Reject with this note</button>
+    </div>
+    <p><small>You decide on the version shown above. If the file changes before the crew applies your decision, the crew refuses it and asks again.</small></p>
+  </div>;
+}
+
+function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload, gate, gateDecision, onDecide }: {
   pack: Pack; stage: StageDef; busy: boolean; files: string[]; viewer: Viewer;
+  gate?: GateItem; gateDecision?: GateDecisionRow;
+  onDecide: (item: GateItem, action: 'approve' | 'reject', note: string, ids: string[]) => Promise<void>;
   onStatus: (s: StageDef, status: StageStatus, note: string) => Promise<void>;
   onUpload: (s: StageDef, file: File) => Promise<void>;
 }): React.ReactElement {
@@ -115,6 +154,7 @@ function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload }: {
       {state?.note && <span className="margin-left--sm">{state.note}</span>}</summary>
     <p>{stage.what} <em>Tool: {stage.tool}.</em></p>
     <StageFiles files={files} viewer={viewer} waiting={status === 'waiting-owner'} />
+    {gate && <GateDecision item={gate} decision={gateDecision} busy={busy} onDecide={onDecide} />}
     <p><code>{drive}</code> <button type="button" className="button button--sm button--link" onClick={() => void copy()}>{copied ? 'Copied' : 'Copy'}</button></p>
     <fieldset><legend>Checklist</legend>
       {stage.checklist.map((c, i) => <label key={c} className="margin-right--md" style={{ display: 'block' }}>
@@ -136,8 +176,10 @@ function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload }: {
   </details>;
 }
 
-function PackView({ pack, events, files, viewer, busy, onStatus, onLink, onWatermark, onUpload }: {
+function PackView({ pack, events, files, viewer, busy, onStatus, onLink, onWatermark, onUpload, gates, gateDecisions, onDecide }: {
   pack: Pack; events: PackEvent[]; files: string[]; viewer: Viewer; busy: boolean;
+  gates: GateItem[]; gateDecisions: GateDecisionRow[];
+  onDecide: (item: GateItem, action: 'approve' | 'reject', note: string, ids: string[]) => Promise<void>;
   onStatus: (s: StageDef, status: StageStatus, note: string) => Promise<void>;
   onLink: (key: string, value: unknown) => Promise<void>;
   onWatermark: (v: string) => Promise<void>;
@@ -147,14 +189,16 @@ function PackView({ pack, events, files, viewer, busy, onStatus, onLink, onWater
   const [links, setLinks] = useState<Record<string, string>>(() => Object.fromEntries(LINK_KEYS.map((k) => {
     const v = pack.links?.[k]; return [k, Array.isArray(v) ? v.join('\n') : typeof v === 'string' ? v : ''];
   })));
-  return <section aria-labelledby="pack-title">
+  const gateFor = (key: string) => gates.find((g) => g.details.course === pack.course && g.details.unit === pack.unit && g.details.topic === pack.topic && g.details.gate === GATE_OF_STAGE[key]);
+  const decisionFor = (g?: GateItem) => (g ? gateDecisions.find((d) => d.item_key === g.item_key) : undefined);
+  return <section aria-labelledby="pack-title" id={`pack-${pack.course}-${pack.unit}-${pack.topic}`}>
     <h2 id="pack-title">{pack.course.toUpperCase()} {pack.unit}.{pack.topic} · {pack.title}</h2>
     <p><strong>{pr.done} of 12</strong> stages done or skipped{pr.next ? <>; next: <a href={`#stage-${pr.next.key}`}>{pr.next.title}</a></> : '; pack complete'}.
       {pr.waiting > 0 && <> <strong>{pr.waiting}</strong> waiting for you.</>}</p>
     {STAGES.filter((s) => statusOf(pack, s.key) === 'waiting-owner').map((s) => <div key={s.key} className="alert alert--warning margin-bottom--md" role="status">
-      <strong>Waiting for you: {s.title}.</strong> {pack.stages?.[s.key]?.note} <a href={`#stage-${s.key}`}>Check the files</a>, then: <code>{driveFor(s, pack)}</code>
+      <strong>Waiting for you: {s.title}.</strong> {pack.stages?.[s.key]?.note} {gateFor(s.key) ? <><a href={`#stage-${s.key}`}>Check the files and decide</a> in the stage below.</> : <><a href={`#stage-${s.key}`}>Check the files</a>, then: <code>{driveFor(s, pack)}</code></>}
     </div>)}
-    {STAGES.map((s) => <StagePanel key={s.key} pack={pack} stage={s} busy={busy} onStatus={onStatus} onUpload={onUpload} viewer={viewer}
+    {STAGES.map((s) => <StagePanel key={s.key} pack={pack} stage={s} busy={busy} onStatus={onStatus} onUpload={onUpload} viewer={viewer} gate={gateFor(s.key)} gateDecision={decisionFor(gateFor(s.key))} onDecide={onDecide}
       files={files.filter((f) => f.split('/')[1] === s.key)} />)}
     <div className="work-panel"><h3>Links</h3>
       <div className="work-form">
@@ -188,6 +232,8 @@ function ContentPacks(): React.ReactElement {
   const [events, setEvents] = useState<PackEvent[]>([]);
   const [files, setFiles] = useState<string[]>([]);
   const [viewer, setViewer] = useState<Viewer>({ urls: {}, captions: {} });
+  const [gates, setGates] = useState<GateItem[]>([]);
+  const [gateDecisions, setGateDecisions] = useState<GateDecisionRow[]>([]);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
@@ -198,6 +244,15 @@ function ContentPacks(): React.ReactElement {
     const { data, error: e } = await db.from('content_packs').select('*').order('updated_at', { ascending: false });
     if (e) { setError(e.message); return; }
     setPacks((data ?? []) as Pack[]); setLoaded(true);
+    const [q, dec] = await Promise.all([
+      db.from('owner_queue').select('item_key,digest,details').eq('kind', 'pack_gate'),
+      db.from('owner_decisions').select('id,item_key,action,note,status,result,digest,decided_at').eq('kind', 'pack_gate').order('decided_at', { ascending: false }).limit(100),
+    ]);
+    setGates((q.data ?? []) as GateItem[]); setGateDecisions((dec.data ?? []) as GateDecisionRow[]);
+    // Open the pack a Decisions link points at (#pack-<course>-<unit>-<topic>).
+    const m = /^#pack-([a-z]{2,6}-\d{3})-(\d+)-(\d+)$/.exec(window.location.hash);
+    const hit = m && (data ?? []).find((p: Pack) => p.course === m[1] && p.unit === Number(m[2]) && p.topic === Number(m[3]));
+    if (hit) setSelected((cur) => cur ?? hit.id);
   }, []);
   const loadPack = useCallback(async (id: string) => {
     const db = await getSupabase(); if (!db) return;
@@ -245,7 +300,9 @@ function ContentPacks(): React.ReactElement {
           <td><button type="button" className="button button--sm button--secondary" onClick={() => setSelected(p.id)} aria-pressed={selected === p.id}>Open</button></td>
         </tr>; })}</tbody>
     </table></div>}
-    {pack && <PackView key={pack.id} pack={pack} events={events} files={files} viewer={viewer} busy={busy}
+    {pack && <PackView key={pack.id} pack={pack} events={events} files={files} viewer={viewer} busy={busy} gates={gates} gateDecisions={gateDecisions}
+      onDecide={async (item, action, note, ids) => { await run(action === 'approve' ? 'Approval recorded: the crew applies it at its next tick' : 'Rejection recorded: the crew revises it with your note',
+        async () => (await getSupabase())!.rpc('record_owner_decision', { p_item_key: item.item_key, p_action: action, p_note: note.trim() || null, p_payload: item.details.gate === 'shorts' && action === 'approve' ? { approve: ids } : {} })); }}
       onStatus={async (s, status, note) => { await run(`${s.title}: ${STATUS_LABEL[status]}`, async () => (await getSupabase())!.rpc('set_content_pack_stage', { p_pack: pack.id, p_stage: s.key, p_status: status, p_note: note.trim() || null })); }}
       onLink={async (key, value) => { await run(`Saved ${key}`, async () => (await getSupabase())!.rpc('set_content_pack_link', { p_pack: pack.id, p_key: key, p_value: value })); }}
       onWatermark={async (v) => { await run('Watermark status recorded', async () => (await getSupabase())!.rpc('set_content_pack_watermark', { p_pack: pack.id, p_value: v })); }}
