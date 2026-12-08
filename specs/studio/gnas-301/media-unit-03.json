@@ -510,7 +510,7 @@
    "uploaded_at": "2026-12-08T10:07:30Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -552,6 +552,12 @@
      "date": "2026-11-29",
      "notes": "Urdu script, clean start to finish. Covers the Dadu flood camp, the five hazard classes and that each is controlled differently, psychological hazards as real exposure, hazard the thing versus incident the event with the wet floor and the slip, environment the source and health the arrival, environmental safety as the management of that connection, the quiet hazards (heat, noise, dirty water), and the closing walk plus asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics.",
      "urdu_flag": "Several Urdu words came out wrong or transliterated: \"قوک خلاصہ\" for the brief, \"خدرات\" for hazards, \"بارتا ہے\" for the sorting, \"پوٹینشل\" for potential, \"ہیلتھ سہت\" for health, \"محول\" for environment and \"کنیکشن\" for connection. Meaning still lands, but an Urdu-reader check is recommended before wider rollout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -578,6 +584,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T20:34:26.118Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-08T20:04:05.702Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-08T20:04:10.581Z"
     }
    ],
    "topic": 3,
@@ -593,7 +607,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.m4a",
    "sha256": "51135f49f4caacfe14de4ecd3d247466a8133d6369427aa7c509afd2c1f23fca",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "-u5JuJNx7gk",
+   "uploaded_at": "2026-12-08T20:03:49Z"
   },
   {
    "state": "qa2-pass",
