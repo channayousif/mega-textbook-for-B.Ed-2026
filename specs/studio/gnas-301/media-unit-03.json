@@ -612,7 +612,7 @@
    "uploaded_at": "2026-12-08T20:03:49Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -653,6 +653,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-29",
      "notes": "Covers risk on the two axes of likelihood and severity, the risk grid ranking so the loudest hazard is not fixed first, the identify-assess-control-monitor cycle drawn as a loop because an unchecked control stops existing, the hierarchy of controls from remove to PPE, why PPE is last, and the closing action of scoring five hazards and handing the ranked list to the cooperating teacher. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated a few sentences after the closing line; a tail-only re-transcription of 68 s to 89 s came back clean and ends on the intended sentence."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact (3744 bytes), custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -679,6 +685,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T21:18:52.265Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-08T21:04:54.558Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-08T21:05:57.922Z"
     }
    ],
    "topic": 4,
@@ -694,7 +708,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.m4a",
    "sha256": "9906dfbc489538e95948ee976bba8881cbb1df89166bbd28f9223963401b0a61",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "REFtui04ojg",
+   "uploaded_at": "2026-12-09T05:05:30+05:00"
   },
   {
    "state": "qa2-pass",
