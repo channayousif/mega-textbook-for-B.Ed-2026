@@ -116,6 +116,44 @@
     "verdict": "pass",
     "notes": "Every node matches topic-02: the definition and logarithmic decibel ladder with the 30/60/85-95/110+ reference values, the 85 dB damage threshold, the five source groups, hearing loss plus the non-auditory harms (cardiovascular, sleep, cognitive and learning time, stress hormones), the three control links with siting as the cheapest, and the annoyance misconception. No self-check, assessment or summative answer, and no invented statistics; the WHO 430 million figure is not asserted anywhere. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
    }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 3.3 mind map",
+   "artifact_id": "53d76d3e-ad92-4ad3-a7ee-98bcd227e4cb",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-03/mindmap.en.json",
+   "alt": "Mind map of HSE hazards: the hazard idea, the five classes and the health-environment link.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-03: the HSE field and the hazard-versus-incident distinction, the WHO occupational-health scope, environmental safety as the management of the environment-health connection, the five hazard classes with the topic examples and contexts, the Karachi study mixed profile, the quiet-versus-dramatic misconception, and the hazard register and spotting walk. Three labels corrected in en_fix to the topic wording: the biological examples now read hepatitis rather than viruses, the biological context now reads clinics rather than clinic waste, and the mixed-profile node now reads mechanical rather than physical factors. No self-check, assessment or summative answer, and no invented statistics."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 3.3 - صحت، حفاظت اور ماحول میں خطرات",
+   "artifact_id": "53d76d3e-ad92-4ad3-a7ee-98bcd227e4cb",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-03/topic-03/mindmap.ur.json",
+   "alt": "Mind map of HSE hazards: the hazard idea, the five classes and the health-environment link.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-03: the HSE field and the hazard-versus-incident distinction, the WHO occupational-health scope, environmental safety as the management of the environment-health connection, the five hazard classes with the topic examples and contexts, the Karachi study mixed profile, the quiet-versus-dramatic misconception, and the hazard register and spotting walk. Three labels corrected in en_fix to the topic wording: the biological examples now read hepatitis rather than viruses, the biological context now reads clinics rather than clinic waste, and the mixed-profile node now reads mechanical rather than physical factors. No self-check, assessment or summative answer, and no invented statistics."
+   }
   }
  ]
 }

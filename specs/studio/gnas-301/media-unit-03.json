@@ -1068,12 +1068,35 @@
    "asset_path": "/studio/gnas-301/unit-03/topic-02/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-03: the HSE field and the hazard-versus-incident distinction, the WHO occupational-health scope, environmental safety as the management of the environment-health connection, the five hazard classes with the topic examples and contexts, the Karachi study mixed profile, the quiet-versus-dramatic misconception, and the hazard register and spotting walk. Three labels corrected in en_fix to the topic wording: the biological examples now read hepatitis rather than viruses, the biological context now reads clinics rather than clinic waste, and the mixed-profile node now reads mechanical rather than physical factors. No self-check, assessment or summative answer, and no invented statistics."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:04.110Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-08T15:47:19.520Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-08T15:47:19.573Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-08T15:50:02.266Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T15:50:07.595Z"
     }
    ],
    "topic": 3,
@@ -1083,7 +1106,11 @@
    "alt": "Mind map of HSE hazards: the hazard idea, the five classes and the health-environment link.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t3-en-mindmap"
+   "key": "t3-en-mindmap",
+   "artifact_id": "53d76d3e-ad92-4ad3-a7ee-98bcd227e4cb",
+   "file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-mindmap.json",
+   "sha256": "ae914fb2e875bd2d752461f3a47b9521c775a04ff34d2a4fd9a7557f68082546",
+   "asset_path": "/studio/gnas-301/unit-03/topic-03/mindmap.en.json"
   },
   {
    "state": "planned",
