@@ -409,7 +409,7 @@
    "uploaded_at": "2026-11-30T00:24:12Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -450,6 +450,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-29",
      "notes": "Covers hazard versus incident, the five hazard classes with the psychological class included, environment as source and health as arrival, environmental safety, and the closing action of the hazard-spotting walk and asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated about 35 words of nonsense after the closing sentence; a tail-only re-transcription of 82 s to 108 s came back clean and ends on the topic summary line, so the audio itself is clean."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the EN audio podcast playlist PLLdTwYdZvUFc; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -476,6 +482,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T20:30:52.402Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-08T10:07:30.716Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-08T10:08:05.133Z"
     }
    ],
    "topic": 3,
@@ -491,7 +505,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.m4a",
    "sha256": "cd608a57042fa270ca9424dad06388cffdf0a0399c33dcb41b2ef7726bf82a19",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "8MOTMtgWdbw",
+   "uploaded_at": "2026-12-08T10:07:30Z"
   },
   {
    "state": "qa2-pass",
@@ -1007,12 +1023,35 @@
    "asset_path": "/studio/gnas-301/unit-03/topic-01/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 content check against the topic text",
+     "date": "2026-12-08",
+     "notes": "Every node matches topic-02: the definition and logarithmic decibel ladder with the 30/60/85-95/110+ reference values, the 85 dB damage threshold, the five source groups, hearing loss plus the non-auditory harms (cardiovascular, sleep, cognitive and learning time, stress hormones), the three control links with siting as the cheapest, and the annoyance misconception. No self-check, assessment or summative answer, and no invented statistics; the WHO 430 million figure is not asserted anywhere. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-27T23:02:04.009Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-08T10:10:22.225Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-08T10:11:18.715Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-08T10:12:51.697Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-08T10:12:56.128Z"
     }
    ],
    "topic": 2,
@@ -1022,7 +1061,11 @@
    "alt": "Mind map of noise pollution: the decibel ladder, sources, health impacts and the three control links.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
-   "key": "t2-en-mindmap"
+   "key": "t2-en-mindmap",
+   "artifact_id": "d523b4c4-c709-43b8-8544-3df9c535f67b",
+   "file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-mindmap.json",
+   "sha256": "26bea3f38fafd219b023e6f4357dba6b82c4951fa626cfb4b1d69064b3e010c0",
+   "asset_path": "/studio/gnas-301/unit-03/topic-02/mindmap.en.json"
   },
   {
    "state": "planned",
