@@ -713,7 +713,7 @@
    "uploaded_at": "2026-12-09T05:05:30+05:00"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -755,6 +755,12 @@
      "date": "2026-11-29",
      "notes": "Urdu script, clean start to finish. Covers risk on the two axes with the broken window and the open tank, the risk grid ranking on evidence rather than noise, the identify, assess, control, monitor cycle drawn as a loop because an unchecked control stops working, the hierarchy remove, replace, guard, procedures, PPE with PPE last because it protects one person only while worn and only if correct, the closing mini risk assessment for the cooperating teacher, and the misconception that the paperwork comes after the danger. Technical terms (risk, control, loop, hierarchy of controls, personal protective equipment) stay in English as ruled. No self-check or summative answer, no invented statistics.",
      "urdu_flag": "Several Urdu words came out as loose transliterations: \"لائکلیہوڈ\" and \"سیورٹی\" for likelihood and severity, \"شددت\" for severity, \"چہل کا ادمی\" for the hazard walk and \"ٹھو سبوت\" for the evidence. Meaning still lands, but an Urdu-reader check is recommended before wider rollout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-08",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact (4580 bytes), custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
     }
    },
    "history": [
@@ -781,6 +787,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T21:36:06.775Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-08T22:05:52.999Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-08T22:06:19.087Z"
     }
    ],
    "topic": 4,
@@ -796,7 +810,9 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.m4a",
    "sha256": "794f2645eb3f74d6a3708d229506947c2ca5d6f7e7c6fe37f99ceeb708e7c93d",
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "b3wpFeBUOuk",
+   "uploaded_at": "2026-12-08T22:05:30Z"
   },
   {
    "state": "qa3-pass",
