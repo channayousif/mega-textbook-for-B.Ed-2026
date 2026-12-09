@@ -1,0 +1,128 @@
+{
+ "label": "Teaching as a Profession",
+ "children": [
+  {
+   "label": "Definition of a Profession",
+   "children": [
+    {
+     "label": "Built on specialised knowledge",
+     "children": []
+    },
+    {
+     "label": "Requires extended training",
+     "children": []
+    },
+    {
+     "label": "Governed by a code of conduct",
+     "children": []
+    },
+    {
+     "label": "Accountable to a professional community",
+     "children": []
+    },
+    {
+     "label": "Misconception: Not defined by high pay or prestige",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Four Distinguishing Features",
+   "children": [
+    {
+     "label": "Specialised Knowledge",
+     "children": []
+    },
+    {
+     "label": "Extended Training & Qualification",
+     "children": []
+    },
+    {
+     "label": "Code of Conduct",
+     "children": []
+    },
+    {
+     "label": "Accountability to Peers/Regulators",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Professionalism vs. Professionalisation",
+   "children": [
+    {
+     "label": "Professionalism in Teaching",
+     "children": [
+      {
+       "label": "Individual daily conduct",
+       "children": []
+      },
+      {
+       "label": "Skill, ethics, and judgement",
+       "children": []
+      },
+      {
+       "label": "Commitment to continuous learning",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Professionalisation of Teaching",
+     "children": [
+      {
+       "label": "Collective process over time",
+       "children": []
+      },
+      {
+       "label": "Establishing training routes & licensing",
+       "children": []
+      },
+      {
+       "label": "Creating national standards (National Professional Standards for Teachers)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Teaching as a 'Semi-Profession'",
+   "children": [
+    {
+     "label": "Historical context of shorter training",
+     "children": []
+    },
+    {
+     "label": "Supervision in public institutions",
+     "children": []
+    },
+    {
+     "label": "Work in progress towards fuller status",
+     "children": []
+    },
+    {
+     "label": "Building stronger bodies and autonomy",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Comparative Job Analysis",
+   "children": [
+    {
+     "label": "Shopkeeper: Occupation (meets 0 features)",
+     "children": []
+    },
+    {
+     "label": "Doctor: Profession (meets all 4 features)",
+     "children": []
+    },
+    {
+     "label": "Teacher: Profession (meets all 4 features)",
+     "children": []
+    }
+   ]
+  }
+ ]
+}
