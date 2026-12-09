@@ -78,6 +78,44 @@
     "verdict": "pass",
     "notes": "Every node matches topic-02: the industrial model factory analogy, its values and real gains, what it leaves out, inquiry-based professionalism as noticing and adjusting on evidence, the group-work misconception, Hargreaves four ages, and the next-week change and observation lens. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
    }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.3 - The four dimensions of teacher professionalism",
+   "artifact_id": "cbd216d0-ae2a-4ad8-9137-f1adace7c891",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-03/mindmap.en.json",
+   "alt": "Mind map of specialised knowledge, the ethical code, the accountability, autonomy and collegiality balance, and professional bodies.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: specialised knowledge and training (subject, learner development, pedagogical content knowledge, built through study and reading), the code of conduct and ethical behaviour, accountability/autonomy/collegiality and the need for balance, professional associations and accreditation bodies (NACTE in Pakistan), and the dress-and-punctuality misconception. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.3 - تدریسی پیشہ واریت کے چار پہلو",
+   "artifact_id": "cbd216d0-ae2a-4ad8-9137-f1adace7c891",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-03/mindmap.ur.json",
+   "alt": "Mind map of specialised knowledge, the ethical code, the accountability, autonomy and collegiality balance, and professional bodies.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: specialised knowledge and training (subject, learner development, pedagogical content knowledge, built through study and reading), the code of conduct and ethical behaviour, accountability/autonomy/collegiality and the need for balance, professional associations and accreditation bodies (NACTE in Pakistan), and the dress-and-punctuality misconception. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
   }
  ]
 }
