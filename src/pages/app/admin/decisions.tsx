@@ -65,7 +65,7 @@ function Details({ item, form, setForm }: { item: QueueItem; form: Form; setForm
       </label>)}
     </fieldset>
   </>;
-  if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`}>Content packs page</a>, next to the files it is about.</p>;
+  if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`} style={{ textDecoration: 'underline' }}>Content packs page</a>, next to the files it is about.</p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
   return null;
 }
