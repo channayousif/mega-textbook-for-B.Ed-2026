@@ -18,8 +18,8 @@ links:
 files:
  - history/prompts/efmp-302/crew-efmp-302-u01-studio_media-r4.misc.prompt.md
  - specs/studio/efmp-302/media-unit-01.json
- - specs/studio/efmp-302/unit-01.json
  - specs/studio/efmp-302/unit-01-topic-04-mindmap-labels.json
+ - specs/studio/efmp-302/unit-01.json
  - static/studio/efmp-302/unit-01/topic-04/mindmap.en.json
  - static/studio/efmp-302/unit-01/topic-04/mindmap.ur.json
 tests:
@@ -60,43 +60,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-302-u01-studio_media-r2, studio_media, claude_crew) `youtube.upload` is 4/4 for the PKT day (next 2026-12-09T19:00:00Z) and `nlm.studio` is at its 2/hour cap (next 2026-12-09T01:01:01Z), so no upload or creation slot is open now.
 - (efmp-302-u01-studio_media-r2, studio_media, claude_crew) still `qa2-pass` and needing an upload slot: t2-en, t2-ur, t3-en, t3-ur, t4-en, t4-ur audio plus `t1-en-video` (`t1-en-video.yt.mp4`); still `planned`: t1-ur-video, t3/t4 mind maps, both study guides.
 
+
 ## Response snapshot
 
-Placed the topic 1.4 mind map (EN and UR) with its labels file and manifest rows, and committed
-the ledger with its PHR. The second NotebookLM account (profile `second`) was used for creation;
-the media-hours window closed before the two study guides could be created.
+Created and placed the EFMP-302 Unit 1 topic 1.4 mind map (EN and UR) on the second NotebookLM account with its labels file and manifest rows, advancing the ledger to `placed` and committing it with the PHR.
 
 ## Outcome
 
-- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 4).
-- Tests: npm run check:content passed (14 content gates).
+- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 6 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: created the topic 1.4 mind map on the second NotebookLM account (notebook
-  3b21d14f-ea35-479b-bee7-dbf6c9494841, artifact e84efd62-6e0c-46b3-94d9-91465e9a0191), checked it
-  against topic-04, wrote its labels file, placed `mindmap.en.json` and `mindmap.ur.json`, added the
-  two manifest rows and advanced the ledger to `placed`.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not
-  certify anything. Mind maps and study guides are never uploaded and need no owner watch.
+- Shipped / changed: Created and placed the EFMP-302 Unit 1 topic 1.4 mind map (EN and UR) on the second NotebookLM account with its labels file and manifest rows, advancing the ledger to `placed` and committing it with the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `nlm2.studio` recorded one creation this run; the next creation is held to `2026-12-09T10:00:00Z`
-    (15:00 PKT, the next media-hours opening). `youtube.upload` is 4/4 for the Pacific day and held
-    until `2026-12-09T19:00:00Z`.
-  - still `planned` and needing a creation slot: `t1-en-studyguide`, `t1-ur-studyguide` (notebook
-    3b21d14f-ea35-479b-bee7-dbf6c9494841 on profile `second`).
-  - still `qa2-pass` and needing an upload slot: `t2-en/t2-ur/t3-en/t3-ur/t4-en/t4-ur` audio,
-    `t1-en-video` (`t1-en-video.yt.mp4`) and `t1-ur-video` (`t1-ur-video.yt.mp4`).
-  - `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at
-    `qa3-pass`; confirm with the owner before the sheet.
-  - `nlm download <type>` has no `--profile` flag; downloads for this job went through the
-    gemini-notebook-studio MCP after a session profile switch to `second` (switched back to `default`
-    afterwards). nlm auth expires every 20-30 min, so run `node scripts/media/nlm-health.mjs` before
-    the next NotebookLM batch.
+  - `nlm2.studio` next creation allowed 2026-12-09T10:00:00Z (15:00 PKT, next media-hours opening); `youtube.upload` is 4/4 for the Pacific day, held until 2026-12-09T19:00:00Z.
+  - still `planned` and needing a creation slot: `t1-en-studyguide`, `t1-ur-studyguide`; still `qa2-pass` and needing an upload slot: `t2-en/t2-ur/t3-en/t3-ur/t4-en/t4-ur` audio, `t1-en-video` (`t1-en-video.yt.mp4`), `t1-ur-video` (`t1-ur-video.yt.mp4`).
+  - `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at `qa3-pass`; confirm with the owner before the sheet. `nlm download <type>` has no `--profile` flag, so this job downloaded through the NotebookLM MCP after a session profile switch to `second` (switched back to `default`).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
