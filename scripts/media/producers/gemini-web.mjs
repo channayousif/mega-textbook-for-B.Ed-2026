@@ -35,6 +35,17 @@ export function pageState({ text = '', hasComposer = false }) {
   return hasComposer ? 'ok' : 'signed-out';
 }
 
+/**
+ * Whether the Chat/Task switch is where we want it. `m` is the wanted button ({ pressed }) or null when
+ * it is not on the page. Returns `ok`, `pending` (click and look again) or, once `final`, `no-task-mode`.
+ * A page with no switch is fine for Chat (accounts without Tasks), never for a Task. Pure, for tests.
+ */
+export function modeState(m, task, { final = false } = {}) {
+  if (m?.pressed === 'true') return 'ok';
+  if (!m && !task) return 'ok';
+  return final ? (task ? 'no-task-mode' : 'ok') : 'pending';
+}
+
 /** The image prompt: one image, the aspect, the brief unchanged. */
 export function imagePrompt(brief, aspect = '16:9 landscape') {
   return `Create one image, ${aspect}. ${brief.replace(/\s*\n\s*/g, ' ')}`;
@@ -104,9 +115,20 @@ async function newChat(s, { task = false } = {}) {
   const state = pageState(st);
   if (state !== 'ok') return state;
   const want = task ? 'Task' : 'Chat';
-  const tab = await s.evaluate(BY_TEXT(want));
-  if (tab) { await s.click(tab); await sleep(1200); }
-  return 'ok';
+  // The Chat/Task switch is a segmented control that reports aria-pressed (checked on profile 1,
+  // 2026-12-10). Click until the wanted mode is pressed. A Task run that stays in Chat mode has no
+  // shell or Computer tool and only times out (EFMP-301 4.1 pack_make, 2026-12-08), so it fails fast.
+  const MODE_JS = `(() => { const b = [...document.querySelectorAll('button')].find((x) => x.innerText.trim() === ${JSON.stringify(want)} && x.offsetParent); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, pressed: b.getAttribute('aria-pressed') }; })()`;
+  let mode = 'pending';
+  for (let w = 0; w < 20000; w += 1500) {
+    const m = await s.evaluate(MODE_JS);
+    mode = modeState(m, task);
+    if (mode !== 'pending') break;
+    if (m) await s.click(m);
+    await sleep(1500);
+  }
+  if (mode === 'pending') mode = modeState(await s.evaluate(MODE_JS), task, { final: true });
+  return mode;
 }
 
 async function dropFiles(s, remote) {
@@ -184,7 +206,7 @@ export async function geminiTask({ files = [], prompt, outDir, name = 'gemini', 
   try {
     s = await session(cdpUrl);
     const state = await newChat(s, { task: true });
-    if (state !== 'ok') throw new Error(`Gemini ${name}: ${state}`);
+    if (state !== 'ok') throw new Error(`Gemini ${name}: ${state === 'no-task-mode' ? 'Task mode would not switch on (no Chat/Task switch pressed after 20 s)' : state}`);
     await pickModel(s, model);
     await dropFiles(s, stageOnDavinci(files));
     await typeAndSend(s, prompt);

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, writeFileSync } from 'node:fs';
-import { pageState, imagePrompt, taskDone, GEMINI_CDP } from '../../scripts/media/producers/gemini-web.mjs';
+import { pageState, imagePrompt, taskDone, modeState, GEMINI_CDP } from '../../scripts/media/producers/gemini-web.mjs';
 import { chromeLock } from '../../scripts/media/producers/cdp-lock.mjs';
 import { IMAGE_CHANNEL, CHANNELS } from '../../scripts/media/pacing.mjs';
 
@@ -35,4 +35,19 @@ test('the Chrome lock is exclusive and a dead holder is taken over', () => {
   writeFileSync(file, '999999999'); // no such process
   const again = chromeLock(url, { waitMs: 0 });
   again();
+});
+
+test('modeState: a Task run goes on only once the Task switch is pressed', () => {
+  assert.equal(modeState({ pressed: 'true' }, true), 'ok');
+  assert.equal(modeState({ pressed: 'false' }, true), 'pending');
+  assert.equal(modeState(null, true), 'pending');
+  assert.equal(modeState({ pressed: 'false' }, true, { final: true }), 'no-task-mode');
+  assert.equal(modeState(null, true, { final: true }), 'no-task-mode');
+});
+
+test('modeState: Chat runs work with or without a switch on the page', () => {
+  assert.equal(modeState({ pressed: 'true' }, false), 'ok');
+  assert.equal(modeState(null, false), 'ok');
+  assert.equal(modeState({ pressed: 'false' }, false), 'pending');
+  assert.equal(modeState({ pressed: 'false' }, false, { final: true }), 'ok');
 });
