@@ -149,12 +149,35 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-09",
+     "notes": "Every section matches the four unit topics: the definition and four marks of a profession, the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation, the semi-profession as work in progress, the industrial model and its real gains and omissions, inquiry-based professionalism as noticing and adjusting, Hargreaves four ages, specialised knowledge and PCK, the code of conduct, the accountability-autonomy-collegiality balance, professional associations and accreditation bodies, teacher identity, context and prior beliefs, Brookfield four lenses and the reflective cycle. Citations match the topic further-reading lists. The built-in Short-Answer Practice Questions, Answer Key and Essay Prompts sections are stripped by place-media before publication. No invented facts found."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-28T00:54:18.407Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-09T10:17:11.775Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-09T10:17:11.857Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-09T10:17:11.956Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-09T10:31:11.390Z"
     }
    ],
    "topic": 1,
@@ -164,7 +187,11 @@
    "alt": "Study guide for the whole unit: the profession, the industrial-to-inquiry shift, the four dimensions and teacher identity.",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
    "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
-   "key": "t1-en-studyguide"
+   "key": "t1-en-studyguide",
+   "artifact_id": "b66da001-0a15-41ce-b05c-11a224d2af3a",
+   "file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-studyguide.md",
+   "sha256": "16803ff73b695b9c75fd19fb1cf4a0da5337aee6b92eb23a2ddc206d6a0bfd98",
+   "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.en.md"
   },
   {
    "state": "qa2-pass",
@@ -358,12 +385,35 @@
    "uploaded_at": "2026-12-08T23:08:50Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-09",
+     "notes": "Every section matches the four Urdu topic mirrors: the definition and four marks of a profession, the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation, the semi-profession as work in progress, the industrial model and its real gains and omissions, inquiry-based professionalism as noticing and adjusting, Hargreaves four ages, specialised knowledge and PCK, the code of conduct, the accountability-autonomy-collegiality balance, professional associations and NACTE, teacher identity, context and prior beliefs, Brookfield four lenses and the reflective cycle. Technical terms stay in English per register v2 and the glossary maps each to its terminology-bank Urdu (profession=پیشہ, professionalism=پیشہ واریت, professionalisation=پیشہ ورانہ بنانے کا عمل, teacher identity=استاد کی شناخت). No quiz answers, answer key or rubric content."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-28T00:54:18.536Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-09T10:31:03.114Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-09T10:31:03.171Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-09T10:31:03.225Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-09T10:31:11.390Z"
     }
    ],
    "topic": 1,
@@ -373,7 +423,11 @@
    "alt": "پورے یونٹ کی اردو اسٹڈی گائیڈ: پیشہ، صنعتی سے تحقیقی تدریس کی طرف تبدیلی، پیشہ واریت کے چار پہلو اور استاد کی شناخت۔",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
    "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
-   "key": "t1-ur-studyguide"
+   "key": "t1-ur-studyguide",
+   "artifact_id": "5033ff45-55b1-4359-89a7-6086e093bb5a",
+   "file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-studyguide.md",
+   "sha256": "5b9c39af787f6bce57bf8fb338c907a2b58a7a4d1e24fb4085cb9fd3dcfa1c0f",
+   "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.ur.md"
   },
   {
    "state": "qa2-pass",
