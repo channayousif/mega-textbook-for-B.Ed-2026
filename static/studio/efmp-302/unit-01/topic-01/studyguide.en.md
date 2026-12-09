@@ -128,6 +128,12 @@ Suarez and McGrath (2022), writing for the OECD, emphasize that teacher identity
 #### The Continuous Reflective Cycle
 To turn daily classroom experience into professional development, teachers engage in a continuous five-step cycle:
 
+1. **Teach the lesson.** Run the plan as intended.
+2. **Notice what actually happened.** Look for the gap between what you intended and what the pupils did.
+3. **Ask why it happened.** Treat that gap as evidence about your assumptions.
+4. **Read or talk it over with a colleague.** Consult peers or the research literature before deciding what to change.
+5. **Adjust the plan.** Change the next lesson on that evidence, then return to step 1.
+
 By regularly posing the core inquiry - *"Who am I becoming as a teacher?"* - practitioners prevent daily routine from taking over and ensure continuous development throughout their careers.
 
 ---
