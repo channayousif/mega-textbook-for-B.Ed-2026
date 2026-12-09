@@ -1449,6 +1449,40 @@
      "at": "2026-12-07T10:05:47.375Z"
     }
    }
+  },
+  {
+   "id": "2026-12-09-feature",
+   "kind": "feature",
+   "date": "2026-12-09",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1065"
+     ],
+     "en": "Content pack console: the pack review page now shows each stage's files - script, images, deck, transcript and Short candidates - with Approve and Reject buttons, so the owner can check the work and decide in one place.",
+     "ur": "کانٹینٹ پیک کنسول: پیک کی نظرثانی والا صفحہ اب ہر مرحلے کی فائلیں دکھاتا ہے - اسکرپٹ، تصاویر، ڈیک، ٹرانسکرپٹ اور شارٹ امیدوار - اور ہر گیٹ کے لیے منظور اور مسترد بٹن، تاکہ مالک ایک ہی جگہ جانچ کر فیصلہ کر سکے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1065,
+     "card_en": "Content pack console: each stage's files and approve buttons",
+     "card_ur": "کانٹینٹ پیک کنسول: ہر مرحلے کی فائلیں اور منظور بٹن"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1065"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-09T10:02:00.218Z",
+   "since": "2026-12-07T10:01:37.108Z",
+   "card": "~/studio-media/social/2026-12-09-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-09-feature.jpg"
   }
  ]
 }
