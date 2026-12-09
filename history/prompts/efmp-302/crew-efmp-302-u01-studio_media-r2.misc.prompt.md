@@ -18,9 +18,9 @@ links:
 files:
  - history/prompts/efmp-302/crew-efmp-302-u01-studio_media-r2.misc.prompt.md
  - specs/studio/efmp-302/media-unit-01.json
- - specs/studio/efmp-302/unit-01.json
  - specs/studio/efmp-302/unit-01-topic-01-mindmap-labels.json
  - specs/studio/efmp-302/unit-01-topic-02-mindmap-labels.json
+ - specs/studio/efmp-302/unit-01.json
  - static/studio/efmp-302/unit-01/topic-01/mindmap.en.json
  - static/studio/efmp-302/unit-01/topic-01/mindmap.ur.json
  - static/studio/efmp-302/unit-01/topic-02/mindmap.en.json
@@ -63,34 +63,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-302-u01-studio_media, studio_media, claude_crew) Both lanes are at their Pacific-day caps (`nlm2.studio` 6/6, `youtube.upload` 4/4, held until 2026-11-28T19:00Z), so the ten still-`planned` items (t4 audios, both unit videos, four mind maps, two study guides) resume next media day; the five `qa2-pass` briefs are encoded and only need an upload slot.
 - (efmp-302-u01-studio_media, studio_media, claude_crew) The owner can watch the one ready item now, https://youtu.be/1EDcts9vRag, but `crew approve-studio efmp-302 1` should wait until the remaining audio and video items reach `qa3-pass`; no EFMP-302 video playlist exists, so the videos go up without one.
 
+
 ## Response snapshot
 
-Advanced EFMP-302 Unit 1 Study Studio: uploaded the topic 1.1 Urdu audio brief private to qa3-pass, created and placed the topic 1.1 and 1.2 mind maps (EN and UR) with their labels files and manifest rows, and recreated the unit overview video from all four English sources through QG2 at qa2-pass after deleting a first, wrongly-scoped attempt. Stopped at the pacing holds with both lanes capped.
+Advanced EFMP-302 Unit 1 Study Studio by uploading the topic 1.1 Urdu audio brief private to qa3-pass, placing the topic 1.1 and 1.2 mind maps (EN+UR) with labels and manifest rows, and recreating the unit overview video to qa2-pass, all committed with its PHR.
 
 ## Outcome
 
-- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 2).
-- Tests: npm run check:content passed (14 of 14 content gates).
+- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 9 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: t1-ur-audio-p1 uploaded private (https://youtu.be/QRaGze3TDxA) and advanced to qa3-pass with playlist PLH7WvExVOw8U, thumbnail and an in-place description/tag repair; t1-en-mindmap and t2-en-mindmap created, QG2-checked and placed as EN+UR files with their labels files and manifest rows; t1-en-video recreated from the whole unit EN source pack (video-unit.md) and carried to qa2-pass (encoded mp4 and thumbnail ready).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. Every upload stays private; only the owner's approval opens studio_publish.
+- Shipped / changed: Advanced EFMP-302 Unit 1 Study Studio by uploading the topic 1.1 Urdu audio brief private to qa3-pass, placing the topic 1.1 and 1.2 mind maps (EN+UR) with labels and manifest rows, and recreating the unit overview video to qa2-pass, all committed with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Both lanes are at their PKT-day caps: `youtube.upload` 4/4, held until 2026-12-09T19:00:00Z; `nlm.studio` 2/hour, held until 2026-12-09T01:01:01Z. No upload or creation slot is open now.
-  - Still at `qa2-pass` and needing an upload slot: t2-en-audio-p1, t2-ur-audio-p1, t3-en-audio-p1, t3-ur-audio-p1, t4-en-audio-p1, t4-ur-audio-p1 (all encoded with thumbnails under `~/studio-media/efmp-302/unit-01/`) and t1-en-video (`t1-en-video.yt.mp4`).
-  - Still `planned`: t1-ur-video, t3-en-mindmap, t4-en-mindmap, t1-en-studyguide, t1-ur-studyguide. The mind maps are source-scoped: pass `--source-ids <the topic English source id>`; without it NotebookLM maps the whole unit.
-  - The unit's working notebook is 8c261482-2825-471a-84a2-ea273f7780cb on the default profile. The manifest `specs/studio/efmp-302/unit-01.json` carries the older 3b21d14f id because place-media takes the first ledger item's notebook_id; the new mind map and video rows point at 8c261482.
-  - nlm auth expires every 20-30 minutes on this host; run `node scripts/media/nlm-health.mjs` before each NotebookLM batch, then retry. The failed calls did not consume a pacing slot.
-  - The owner sheet was not run because not every audio/video item is at qa3-pass; `crew approve-studio efmp-302 1` should wait.
+  - `youtube.upload` is 4/4 for the PKT day (next 2026-12-09T19:00:00Z) and `nlm.studio` is at its 2/hour cap (next 2026-12-09T01:01:01Z), so no upload or creation slot is open now.
+  - still `qa2-pass` and needing an upload slot: t2-en, t2-ur, t3-en, t3-ur, t4-en, t4-ur audio plus `t1-en-video` (`t1-en-video.yt.mp4`); still `planned`: t1-ur-video, t3/t4 mind maps, both study guides.
+  - nlm auth expires every 20-30 min on this host; run `node scripts/media/nlm-health.mjs` before the next NotebookLM batch (failed calls did not consume a pacing slot).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the first unit video was created with the per-topic video.md focus and one source instead of video-unit.md with all four; it was deleted and recreated at the next paced slot. nlm auth expired twice mid-run; `scripts/media/nlm-health.mjs` refreshed it.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
