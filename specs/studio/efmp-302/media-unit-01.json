@@ -983,12 +983,35 @@
    "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-04/t4-en-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-09",
+     "notes": "Every node matches topic-04: the definition of teacher identity (evolving sense of self, purposes, values, relationships), external context influences (status and trust, pay, pupils language and culture, national policies, school resources), internal beliefs acting as filters, reflection and the critically reflective teacher, the who-am-I-becoming question, the five-step reflective cycle, and the unit activities. One paraphrase noted: the node Pay and working conditions renders the topic wording how they are paid and trusted. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-28T00:54:18.967Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-09T03:56:50.108Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-09T03:56:50.177Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-09T03:58:19.449Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-09T03:58:24.463Z"
     }
    ],
    "topic": 4,
@@ -998,7 +1021,11 @@
    "alt": "Mind map of context and beliefs, reflection, and the who-am-I-becoming question.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
-   "key": "t4-en-mindmap"
+   "key": "t4-en-mindmap",
+   "artifact_id": "e84efd62-6e0c-46b3-94d9-91465e9a0191",
+   "file": "~/studio-media/efmp-302/unit-01/topic-04/t4-en-mindmap.json",
+   "sha256": "6f11fb3b2fee087f11372c16d739974bceb634771f3e61aa40779ae6196a4724",
+   "asset_path": "/studio/efmp-302/unit-01/topic-04/mindmap.en.json"
   },
   {
    "state": "qa2-pass",

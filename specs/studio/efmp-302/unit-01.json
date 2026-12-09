@@ -116,6 +116,44 @@
     "verdict": "pass",
     "notes": "Every node matches topic-03: specialised knowledge and training (subject, learner development, pedagogical content knowledge, built through study and reading), the code of conduct and ethical behaviour, accountability/autonomy/collegiality and the need for balance, professional associations and accreditation bodies (NACTE in Pakistan), and the dress-and-punctuality misconception. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
    }
+  },
+  {
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.4 - Becoming a teacher: developing your identity",
+   "artifact_id": "e84efd62-6e0c-46b3-94d9-91465e9a0191",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-04/mindmap.en.json",
+   "alt": "Mind map of context and beliefs, reflection, and the who-am-I-becoming question.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-04: the definition of teacher identity (evolving sense of self, purposes, values, relationships), external context influences (status and trust, pay, pupils language and culture, national policies, school resources), internal beliefs acting as filters, reflection and the critically reflective teacher, the who-am-I-becoming question, the five-step reflective cycle, and the unit activities. One paraphrase noted: the node Pay and working conditions renders the topic wording how they are paid and trusted. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.4 - استاد بننا: اپنی شناخت کی تشکیل",
+   "artifact_id": "e84efd62-6e0c-46b3-94d9-91465e9a0191",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-04/mindmap.ur.json",
+   "alt": "Mind map of context and beliefs, reflection, and the who-am-I-becoming question.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-04: the definition of teacher identity (evolving sense of self, purposes, values, relationships), external context influences (status and trust, pay, pupils language and culture, national policies, school resources), internal beliefs acting as filters, reflection and the critically reflective teacher, the who-am-I-becoming question, the five-step reflective cycle, and the unit activities. One paraphrase noted: the node Pay and working conditions renders the topic wording how they are paid and trusted. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
   }
  ]
 }
