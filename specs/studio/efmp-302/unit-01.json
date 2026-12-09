@@ -1,0 +1,83 @@
+{
+ "course": "efmp-302",
+ "unit": 1,
+ "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
+ "artifacts": [
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.1 - What makes teaching a profession",
+   "artifact_id": "6c1fde51-bc04-4b0e-8533-64961b291f12",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-01/mindmap.en.json",
+   "alt": "Mind map of the four marks of a profession, professionalism versus professionalisation, and teaching alongside other professions.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-01: the definition and four marks of a profession, the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation, the semi-profession as work in progress, and the comparative view. Two labels corrected in en_fix: the first node now uses the topic spelling specialised, and the national-standards node names the National Professional Standards for Teachers instead of the NPST abbreviation. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.1 - تدریس کو پیشہ کیا بناتا ہے",
+   "artifact_id": "6c1fde51-bc04-4b0e-8533-64961b291f12",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-01/mindmap.ur.json",
+   "alt": "Mind map of the four marks of a profession, professionalism versus professionalisation, and teaching alongside other professions.",
+   "generated_at": "2026-12-08",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-08",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-01: the definition and four marks of a profession, the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation, the semi-profession as work in progress, and the comparative view. Two labels corrected in en_fix: the first node now uses the topic spelling specialised, and the national-standards node names the National Professional Standards for Teachers instead of the NPST abbreviation. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.2 - From an industrial model to inquiry-based teaching",
+   "artifact_id": "bc8c5dfc-63a8-4beb-9a33-00bcb304c00a",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-02/mindmap.en.json",
+   "alt": "Mind map of the industrial model, the shift to inquiry-based professionalism and Hargreaves’ four ages.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the industrial model factory analogy, its values and real gains, what it leaves out, inquiry-based professionalism as noticing and adjusting on evidence, the group-work misconception, Hargreaves four ages, and the next-week change and observation lens. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.2 - صنعتی ماڈل سے تحقیق پر مبنی تدریس تک",
+   "artifact_id": "bc8c5dfc-63a8-4beb-9a33-00bcb304c00a",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-302/unit-01/topic-02/mindmap.ur.json",
+   "alt": "Mind map of the industrial model, the shift to inquiry-based professionalism and Hargreaves’ four ages.",
+   "generated_at": "2026-12-09",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-09",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the industrial model factory analogy, its values and real gains, what it leaves out, inquiry-based professionalism as noticing and adjusting on evidence, the group-work misconception, Hargreaves four ages, and the next-week change and observation lens. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+   }
+  }
+ ]
+}
