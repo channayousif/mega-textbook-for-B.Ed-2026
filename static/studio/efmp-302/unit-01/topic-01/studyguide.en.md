@@ -56,7 +56,7 @@ Originating in early twentieth-century views of schooling that drew heavily from
 
 While the industrial model brought historical advancements - such as universal mass schooling, predictable content coverage, and structured routines - it possesses severe limitations. It treats every group of learners as uniform and interchangeable. Consequently, it provides little incentive for a teacher to investigate *why* specific pupils are or are not grasping the material. 
 
-*Example of the Industrial Model:* A teacher marks an end-of-unit examination using the exact same answer key year after year, adhering strictly to schedule without examining why students consistently miss specific conceptual questions. The process is orderly and efficient, yet nothing in the routine translates diagnostic evidence into pedagogical adjustments.
+*Example of the Industrial Model:* A teacher marks an end-of-unit examination against the exact same expected responses year after year, adhering strictly to schedule without examining why students consistently miss specific conceptual questions. The process is orderly and efficient, yet nothing in the routine translates diagnostic evidence into pedagogical adjustments.
 
 #### Inquiry-Based Professionalism
 Decades of educational research have driven a paradigm shift toward **inquiry-based professionalism**. In this model:
