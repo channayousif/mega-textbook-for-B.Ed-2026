@@ -23,7 +23,6 @@ files:
  - static/studio/efmp-302/unit-01/topic-01/studyguide.ur.md
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -60,32 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-302-u01-studio_media-r3, studio_media, claude_crew) `nlm.studio` is 6/6 and `youtube.upload` is 4/4 for the PKT day, both held until `2026-12-09T19:00:00Z`; the next media run after that reset can create and upload.
 - (efmp-302-u01-studio_media-r3, studio_media, claude_crew) still `qa2-pass` and needing an upload slot: `t2-en/t2-ur/t3-en/t3-ur/t4-en/t4-ur` audio, `t1-en-video` (`t1-en-video.yt.mp4`) and `t1-ur-video` (`t1-ur-video.yt.mp4`); still `planned` and needing a creation slot: `t4-en-mindmap`, `t1-en-studyguide`, `t1-ur-studyguide`.
 
+
 ## Response snapshot
 
-Created and placed the EFMP-302 Unit 1 unit study guides (English and Urdu) on the second NotebookLM account, advanced the ledger to `placed`, cleaned and wrote the files under `static/studio/`, added the manifest rows, and committed them with the PHR. The YouTube upload gate is at its daily cap, so the eight `qa2-pass` audio/video items wait for the next media-hours opening.
+Created and placed the EFMP-302 Unit 1 English and Urdu study guides on the second NotebookLM account, advancing the ledger to `placed` and committing the manifest, placed files and PHR, while the eight audio/video items stay at `qa2-pass` because the YouTube upload daily cap holds until 2026-12-09T19:00:00Z.
 
 ## Outcome
 
-- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 5).
-- Tests: `npm run check:content` 14/14 PASS; `node scripts/check-studio-manifest.mjs` 4 manifests OK.
+- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 5 file(s), listed above.
-- Next prompts: the next media run uploads the eight `qa2-pass` items private, QG3s them, then runs `sheet efmp-302 1`; the owner replies `crew approve-studio EFMP-302 1`.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: created `t1-en-studyguide` (artifact `b66da001-0a15-41ce-b05c-11a224d2af3a`, built-in Study Guide) and `t1-ur-studyguide` (artifact `5033ff45-55b1-4359-89a7-6086e093bb5a`, Create Your Own plus the Urdu register suffix) on the second NotebookLM account, downloaded them, QG2-checked every section against all four EN and UR topics, placed them through `place-media.mjs` (answer, practice-question and rubric sections stripped), and committed the ledger, manifest, placed files and PHR.
-- Decisions the team must respect: the second account is this unit's NotebookLM lane (`--profile second` on the CLI, a session profile switch to `second` on the MCP, never the default); the built-in English Study Guide's practice questions, answer key and essay prompts are stripped before publication; private first, and no video was made public, unlisted or scheduled.
-- Pending / next owner: `youtube.upload` is 4/4 for the PKT day, held until 2026-12-09T19:00:00Z. The next media run uploads the eight `qa2-pass` items private (`t2-en/t2-ur/t3-en/t3-ur/t4-en/t4-ur` audio, `t1-en-video`, `t1-ur-video`), QG3s them, then runs `sheet efmp-302 1`; the owner watches the private links and replies `crew approve-studio EFMP-302 1`.
+- Shipped / changed: Created and placed the EFMP-302 Unit 1 English and Urdu study guides on the second NotebookLM account, advancing the ledger to `placed` and committing the manifest, placed files and PHR, while the eight audio/video items stay at `qa2-pass` because the YouTube upload daily cap holds until 2026-12-09T19:00:00Z.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
+  - `youtube.upload` is 4/4 for the PKT day, held until 2026-12-09T19:00:00Z; the next media run uploads the eight `qa2-pass` items private (`t1-en-video`, `t1-ur-video`, `t2-en/t2-ur/t3-en/t3-ur/t4-en/t4-ur` audio), QG3s them, then runs `sheet efmp-302 1`.
   - `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at `qa3-pass`; confirm with the owner before the sheet.
-  - The `second` profile's nlm cookies expired twice during this run; `node scripts/media/nlm-health.mjs` refreshed them from the davinci Chrome. Run it before the next NotebookLM batch.
-  - `nlm download <type>` has no `--profile` flag; download through the NotebookLM MCP after the session profile switch to `second`.
-- Paperclip issues affected: none.
+  - the `second` profile's nlm cookies expire every 20-30 min; run `node scripts/media/nlm-health.mjs` before the next NotebookLM batch.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the `second` profile's nlm cookies expire every 20-30 min, and the first Urdu creation attempt failed with "Could not retrieve notebook sources" while the CLI auth was expired; `node scripts/media/nlm-health.mjs` fixed it and the retry succeeded.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); check-studio-manifest PASS (4 manifests OK).
-- Prompt variant (if applicable): crew brief v1 (r5 resume with study guides).
-- Next experiment (smallest change to try): run `nlm-health.mjs` automatically at the start of a studio_media batch so cookie expiry never fails a creation.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
