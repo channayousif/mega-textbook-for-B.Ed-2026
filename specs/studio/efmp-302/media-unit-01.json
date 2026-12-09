@@ -376,12 +376,79 @@
    "key": "t1-ur-studyguide"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-09",
+     "metrics": {
+      "duration_s": 423.717732,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 423.666667
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.593605,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-09",
+     "metrics": {
+      "duration_s": 423.8,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 423.666667
+      },
+      "loudness": {
+       "integrated_lufs": -16.5,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 1,
+      "longest_silence_s": 3.580062,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-09",
+     "notes": "Covers all four topics in unit order and returns to the Sindh village gate at the end: the mothers two-year training question, the four marks and the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation (1.1); the two fractions lessons, the industrial models efficiency/control/compliance, inquiry-based noticing and adjusting, and the furniture misconception (1.2); the Hyderabad science teacher, the four dimensions, and the accountability-autonomy-collegiality balance (1.3); teacher identity, context and beliefs, the five-step reflection cycle and who-am-I-becoming (1.4). Technical terms stay in English per register v2. No quiz answers or answer keys. Transcript came back in Urdu script.",
+     "urdu_flag": "Whisper artifacts to listen for: the transcript reads kasur ke ek school where the source has one school and two teachers teaching fractions, wustay baradari for the wide professional community, and har teacher for head teacher. Likely transcription, not speech, errors."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-28T00:54:18.583Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-09T02:32:03.062Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-09T02:33:02.851Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-09T02:34:03.891Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-09T02:36:13.598Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-09T02:42:47.869Z"
     }
    ],
    "topic": 1,
@@ -390,8 +457,13 @@
    "title": "تدریس کو سمجھنا: یونٹ 1 کا جائزہ",
    "alt": "پورے یونٹ کا اردو ویڈیو جائزہ: تدریس کو پیشہ کیا بناتا ہے، تحقیق پر مبنی تدریس کی طرف تبدیلی، پیشہ واریت کے چار پہلو اور استاد کی شناخت۔",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
-   "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
-   "key": "t1-ur-video"
+   "notebook_id": "8c261482-2825-471a-84a2-ea273f7780cb",
+   "key": "t1-ur-video",
+   "artifact_id": "580574d7-b0fe-4ee1-b987-966f77e2d2f4",
+   "file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.mp4",
+   "sha256": "3246c6ff6c394e3b39d3dc1d6e95fe3810feba9f959dcfd72bb6ddb7599b35b7",
+   "encoded_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
   },
   {
    "state": "qa2-pass",
@@ -695,12 +767,35 @@
    "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-09",
+     "notes": "Every node matches topic-03: specialised knowledge and training (subject, learner development, pedagogical content knowledge, built through study and reading), the code of conduct and ethical behaviour, accountability/autonomy/collegiality and the need for balance, professional associations and accreditation bodies (NACTE in Pakistan), and the dress-and-punctuality misconception. No label corrections needed. Urdu labels for every node follow owner register v2 (technical terms kept in English). No quiz answer or rubric content."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-11-28T00:54:18.810Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-09T02:43:49.490Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-09T02:44:08.183Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-09T02:45:07.602Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-09T02:45:15.862Z"
     }
    ],
    "topic": 3,
@@ -709,8 +804,12 @@
    "title": "Topic 1.3 - The four dimensions of teacher professionalism",
    "alt": "Mind map of specialised knowledge, the ethical code, the accountability, autonomy and collegiality balance, and professional bodies.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
-   "notebook_id": "3b21d14f-ea35-479b-bee7-dbf6c9494841",
-   "key": "t3-en-mindmap"
+   "notebook_id": "8c261482-2825-471a-84a2-ea273f7780cb",
+   "key": "t3-en-mindmap",
+   "artifact_id": "cbd216d0-ae2a-4ad8-9137-f1adace7c891",
+   "file": "~/studio-media/efmp-302/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "1241a0cac5339a020def774212543c127bd00cd2aa46ef39b9051c9105f8be6d",
+   "asset_path": "/studio/efmp-302/unit-01/topic-03/mindmap.en.json"
   },
   {
    "state": "qa2-pass",
