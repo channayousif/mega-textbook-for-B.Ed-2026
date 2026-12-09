@@ -1,25 +1,25 @@
 ---
 id: crew-geng-300-u01-pack_make-t01-r1
-title: GENG-300 U1 T1 pack_make r1: mind map, downloads and debrand cuts
+title: crew pack_make GENG-300 unit 1
 stage: misc
-date: 2026-12-10
+date: 2026-12-09
 surface: agent
 model: claude_crew
-feature: 038-content-pack-v2
+feature: geng-300
 branch: crew/geng-300-u01-pack_make-t01-r1
 user: crew
-command: crew job geng-300-u01-pack_make-t01-r1
-labels: [claude_crew, studio-pack, pack_make]
+command: crew pack_make
+labels: ["crew", "claude_crew", "pack_make"]
 links:
-  spec: specs/038-content-pack-v2/spec.md
+  spec: specs/content/geng-300/content-spec.md
   ticket: null
-  adr: history/adr/0040-content-pack-v2-supersedes-the-teaser-model.md
+  adr: null
   pr: null
 files:
-  - specs/studio/packs/geng-300/unit-01/topic-01/cuts.json
-  - history/prompts/geng-300/crew-geng-300-u01-pack_make-t01-r1.misc.prompt.md
+ - history/prompts/geng-300/crew-geng-300-u01-pack_make-t01-r1.misc.prompt.md
+ - specs/studio/packs/geng-300/unit-01/topic-01/cuts.json
 tests:
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -56,33 +56,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-300-u01-pack_prep-t02, pack_prep, claude_crew) the owner must approve the script (`pack.mjs approve-script geng-300 1 2 --by "curriculum owner"` or `/app/admin/content-packs`) before any NotebookLM work; the sha is not yet recorded, so any edit to `script.md` re-opens the gate.
 - (geng-300-u01-pack_prep-t02, pack_prep, claude_crew) the four `[SHORT-CANDIDATE]` hooks sit on the word-parts, four-processes, four-structures and misconception blocks; the four-structures and misconception blocks are the strongest Shorts.
 
+
 ## Response snapshot
 
-Refreshed the expired NotebookLM logins, created the missing mind map and infographic, downloaded all four artifacts, rendered the mind-map PNG, ran the debrand cut detection, synced the pack to the owner console and committed the cut points with this PHR. The NotebookLM stage is 4/4 and the long-form stage now waits for the owner's cut-point confirmation.
+Completed the NotebookLM stage of the GENG-300 Unit 1 Topic 1 content pack (created the mind map and infographic, downloaded all four artifacts, rendered the mind-map PNG, recorded the debrand cut points) and committed `cuts.json` with the PHR; the long-form now waits for the owner's cut-point confirmation.
 
 ## Outcome
 
-- ✅ Impact: pack_make for GENG-300 Unit 1 Topic 1 by claude_crew (attempt r1): the NotebookLM stage reached 4/4 artifacts and the long-form stage reached the owner's cut-point gate.
-- 🧪 Tests: `npm run build:content-status` then `npm run check:content`: all 14 content gates passed.
-- 📁 Files: 2 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: the `nlm` CLI mind-map download and the MCP `download_artifact` both failed until `scripts/media/nlm-health.mjs` refreshed the logins; the mind-map PNG still needs a scratch renderer because the CLI downloads only JSON.
+- Impact: pack_make for GENG-300 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: created the NotebookLM mind map (artifact `cca5f041-38fa-421a-bf2d-468d86a33f02`, title "Words in Context: Vocabulary and Grammar") and the infographic (artifact `6dc59888-9971-4af7-b3a8-69b88821f27c`, title "Vocabulary and Communicative Grammar Guide"), downloaded all four artifacts into `~/studio-media/packs/geng-300/unit-01/topic-01/notebooklm/`, rendered `mindmap.png` from the JSON with a scratch script (`.crew/render-mindmap.py`, not committed), and wrote `cuts.json` (duration 470.715 s, intro_end 0, title_card_end 26, outro_start 467.715, unconfirmed). `pack.mjs sync` uploaded 14 review files to the console.
-- Decisions the team must respect: the cut points are the owner's gate, so `cuts.json` stays unconfirmed; no video was uploaded and nothing was made public.
-- Pending / next owner: the owner confirms the cut points on `/app/admin/content-packs` (or `debrand.mjs confirm cuts.json --by "curriculum owner"`); then `debrand.mjs render`, Gemini Task (Neon, pack-lesson skill) and `frame.mjs` can run for the long-form.
+- Shipped / changed: Completed the NotebookLM stage of the GENG-300 Unit 1 Topic 1 content pack (created the mind map and infographic, downloaded all four artifacts, rendered the mind-map PNG, recorded the debrand cut points) and committed `cuts.json` with the PHR; the long-form now waits for the owner's cut-point confirmation.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All four NotebookLM artifacts are generated and downloaded in `~/studio-media/packs/geng-300/unit-01/topic-01/notebooklm/`: overview `ed3893d5`, deck `d0b49747`, mind map `cca5f041`, infographic `6dc59888`. Notebook `6865aeef-be8a-486b-958c-0148c84683cd`, source `93508ff5-2c54-478f-bec7-958b920c1a52`.
-  - The infographic came back clean on the first try with `detail_level: concise`, `orientation: portrait`, `infographic_style: instructional` and a label-only `focus_prompt` (the EFMP-301 first attempt garbled at the dense setting).
-  - The deck was created without the house style, so a future regeneration could restore the teal and amber look.
-  - The scratch mind-map renderer is at `.crew/render-mindmap.py` in this worktree; a repository helper was proposed in the EFMP-301 PHR and is still worth doing.
+  - the owner's cut-point gate is next: confirm `specs/studio/packs/geng-300/unit-01/topic-01/cuts.json` (duration 470.715 s, title card kept to 26 s, outro trimmed from 467.715 s) on `/app/admin/content-packs`, then `debrand.mjs render`, Gemini Task (Neon, pack-lesson skill) and `frame.mjs` can run.
+  - all four NotebookLM artifacts are generated and downloaded in `~/studio-media/packs/geng-300/unit-01/topic-01/notebooklm/` (overview `ed3893d5`, deck `d0b49747`, mind map `cca5f041`, infographic `6dc59888`); nlm logins expire after about five hours, so run `scripts/media/nlm-health.mjs` before the next create.
+  - `notebooklm/mindmap.png` came from a scratch renderer (`.crew/render-mindmap.py`) because the `nlm` CLI downloads a mind map only as JSON; the repo still has no helper for it.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the `nlm` CLI and MCP mind-map downloads failed with "Download failed for mind_map" until `scripts/media/nlm-health.mjs` refreshed both profiles; a mind map downloads only as JSON, so `notebooklm/mindmap.png` needs a renderer the repo does not have. The `nlm.studio` hourly cap held the second create until 22:33:34Z; the gap wait cleared and the infographic generated clean on the first attempt.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14).
-- Prompt variant (if applicable): crew brief v1 (pack_make r1).
-- Next experiment (smallest change to try): add a repository helper that renders a NotebookLM mind-map JSON to PNG, as the EFMP-301 PHR proposed.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
