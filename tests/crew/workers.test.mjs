@@ -42,8 +42,7 @@ test('reapOne cools and refunds on a provider failure the same way as on a quota
   const source = readFileSync(new URL('../../scripts/crew/crew.mjs', import.meta.url), 'utf8');
   const body = source.match(/^function reapOne\(board, health, events, j\) \{[\s\S]*?^\}/m)?.[0];
   assert.ok(body);
-  assert.match(body, /const provider = PROVIDER_RE\.test\(end\)[^\n]*\(code !== 0 \|\| !ahead\)/);
-  assert.match(body, /const quota = QUOTA_RE\.test\(end\) && \(code !== 0 \|\| !ahead\)/);
+  assert.match(body, /const \{ quota, provider \} = limitHit\(end, code, ahead\)/);
   const branch = body.slice(body.indexOf('if (quota || provider ||'));
   assert.ok(branch.length < body.length, 'provider joins the quota branch');
   const head = branch.slice(0, branch.indexOf('return;'));
@@ -124,4 +123,16 @@ test('cool honors reset durations, strike backoff and fallback worker selection'
     assert.equal(health.claude.last_error, reason.slice(-300));
     assert.equal(pickWorker('author', { health, running: [] }), 'agy_claude');
   }
+});
+
+test('limitHit: a finished run that only talks about limits is not a limit (2026-12-10)', async () => {
+  const { limitHit } = await import('../../scripts/crew/workers.mjs');
+  const review = '- **Claude form** ("resets Dec 8, 8am (Etc/GMT-5)"): the usage limit reset is parsed.\n\nCREW-SUMMARY: PR #1050 meets every item.\nCREW-VERDICT: pass\n';
+  assert.deepEqual(limitHit(review, 0, 0), { quota: false, provider: false });
+  // The same words without a summary line, or with a failing exit, still count as a limit.
+  assert.equal(limitHit("You've hit your usage limit · resets Dec 8, 8am (Etc/GMT-5)", 0, 0).quota, true);
+  assert.equal(limitHit('API Error: 429 rate limit\nCREW-SUMMARY: partial', 1, 0).quota, true);
+  assert.equal(limitHit('Failed to authenticate. API Error: 401', 1, 0).provider, true);
+  // A run that committed work and exited 0 was never treated as a limit.
+  assert.equal(limitHit('quota mentioned in a commit message', 0, 2).quota, false);
 });

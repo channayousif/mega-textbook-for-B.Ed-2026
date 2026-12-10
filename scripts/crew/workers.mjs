@@ -250,6 +250,21 @@ export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTH
  * or retold by the worker. It is not the worker's text quota: the worker stays healthy for other
  * stages and only `illustrate` waits (scripts/lib/image-quota.mjs).
  */
+/**
+ * Whether a finished worker run hit a limit (quota) or was refused by its provider, from the last
+ * 1,500 characters of its log. A run that exited 0 and printed its own CREW-SUMMARY or CREW-VERDICT
+ * line finished its work, so limit words in it are content, not a limit: on 2026-12-10 a passing
+ * review of PR #1050 (reset-time parsing) quoted "resets Dec 8, 8am", which cooled claude for a
+ * week and threw the verdict away.
+ */
+export function limitHit(end, code, ahead) {
+  const finished = code === 0 && /^CREW-(SUMMARY|VERDICT):/m.test(end);
+  if (finished) return { quota: false, provider: false };
+  const quota = QUOTA_RE.test(end) && (code !== 0 || !ahead);
+  const provider = PROVIDER_RE.test(end) && !QUOTA_RE.test(end) && (code !== 0 || !ahead);
+  return { quota, provider };
+}
+
 export const IMAGE_QUOTA_RE = /QUOTA_EXHAUSTED|image[- ](generation )?quota[^\n]{0,80}(exhausted|reached|used up)/i;
 
 /** The reset time an image-quota message names ("until 2026-11-17T11:00:06Z"), or null. */
