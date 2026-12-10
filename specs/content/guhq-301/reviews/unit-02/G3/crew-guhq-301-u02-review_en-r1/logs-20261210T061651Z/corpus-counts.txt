@@ -1,0 +1,16 @@
+Independent count over the Quranic Arabic Corpus morphology, community export mustafa0x/quran-morphology (GitHub raw, fetched 2026-12-10)
+sha256 742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f
+words 77429 segments 130030
+conjunction/prefix wa segments 9594 (unit says over 20,000)
+letter waw anywhere in the text 24970 (the likely source of the 20,000 figure)
+verb lemma عَلِمَ 382 (unit says over 850)
+verb lemma آمَنَ 537 (unit says over 800)
+verb lemma قالَ 1618 (unit says over 1,600)
+verb lemma كانَ 1358 (unit says over 1,350)
+verb lemma جاءَ 278 (unit says over 270)
+root علم 854
+root أمن 879
+2:255 preposition lemmas ['ب', 'فِي', 'ل', 'مِن']
+2:286 word عَلَى segments 4
+verbs 2:285 [('2:285:1:1', 'ءَامَنَ', 'PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MS'), ('2:285:4:1', 'أُنزِلَ', 'PERF|VF:4|PASS|ROOT:نزل|LEM:أَنزَلَ|3MS'), ('2:285:10:1', 'ءَامَنَ', 'PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MS'), ('2:285:16:1', 'نُفَرِّقُ', 'IMPF|VF:2|ROOT:فرق|LEM:فَرَّقُ|1P|MOOD:IND'), ('2:285:21:2', 'قَالُ', 'PERF|VF:1|ROOT:قول|LEM:قالَ|3MP'), ('2:285:22:1', 'سَمِعْ', 'PERF|VF:1|ROOT:سمع|LEM:سَمِعَ|1P'), ('2:285:23:2', 'أَطَعْ', 'PERF|VF:4|ROOT:طوع|LEM:أَطاعَ|1P')]
+verbs 96:1-5 [('96:1:1:1', 'ٱقْرَأْ', 'IMPV|VF:1|ROOT:قرأ|LEM:قَرَأَ|2MS'), ('96:1:5:1', 'خَلَقَ', 'PERF|VF:1|ROOT:خلق|LEM:خَلَقَ|3MS'), ('96:2:1:1', 'خَلَقَ', 'PERF|VF:1|ROOT:خلق|LEM:خَلَقَ|3MS'), ('96:3:1:1', 'ٱقْرَأْ', 'IMPV|VF:1|ROOT:قرأ|LEM:قَرَأَ|2MS'), ('96:4:2:1', 'عَلَّمَ', 'PERF|VF:2|ROOT:علم|LEM:عَلَّمَ|3MS'), ('96:5:1:1', 'عَلَّمَ', 'PERF|VF:2|ROOT:علم|LEM:عَلَّمَ|3MS'), ('96:5:5:1', 'يَعْلَمْ', 'IMPF|VF:1|ROOT:علم|LEM:عَلِمَ|3MS|MOOD:JUS')]

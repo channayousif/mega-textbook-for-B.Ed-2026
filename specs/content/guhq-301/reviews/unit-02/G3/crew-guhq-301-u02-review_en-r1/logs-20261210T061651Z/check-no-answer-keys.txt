@@ -1,0 +1,5 @@
+$ npm run -s check:no-answer-keys
+started: 2026-12-10T06:21:13Z
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
+finished: 2026-12-10T06:21:15Z
+exit: 0

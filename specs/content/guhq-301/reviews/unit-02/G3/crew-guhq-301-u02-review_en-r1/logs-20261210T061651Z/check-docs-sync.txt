@@ -1,0 +1,5 @@
+$ npm run -s check:docs-sync
+started: 2026-12-10T06:21:15Z
+✓ docs are in sync with the code constants
+finished: 2026-12-10T06:21:15Z
+exit: 0
