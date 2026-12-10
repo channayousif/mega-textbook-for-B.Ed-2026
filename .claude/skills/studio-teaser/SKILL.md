@@ -124,8 +124,10 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    −16 LUFS, peak ≤ −1 dBTP. Extract about nine frames across the cut and look at them: the caption is fully visible, Urdu reads RTL, and the end card shows the
    exact address. Then `T advance <key> qa-pass` with `gates.qa1`.
 8. **Upload private.** Get the metadata with `T meta <key>`.
-   - Run `node scripts/media/pacing.mjs check youtube.upload` first (a `hold` means stop and hand off with the time; media-studio "Pacing"), then call `upload_video` (YouTube MCP) with its `upload_video` fields.
-     After a successful upload run `node scripts/media/pacing.mjs record youtube.upload`.
+   - Run `node scripts/media/youtube.mjs upload-intent <key> --title "<title>"` first (media-studio
+     "Governed door"): `go` means upload now, `done <id>` means it is already on YouTube (use that
+     ID), `hold` means stop and hand off with the time. Then call `upload_video` (YouTube MCP)
+     with its `upload_video` fields, and right after it run `node scripts/media/youtube.mjs upload-done <key> <youtube_id>`.
    - Call `update_video` with the teaser playlist "Course teasers (اردو)". The owner creates it;
      record its ID below.
    - Then run `T advance <key> uploaded-private --json '{"youtube_id":"…","uploaded_at":"<ISO>"}'`.
@@ -133,9 +135,9 @@ States: `planned → scripted → script-approved → clips-generated → clips-
 9. **QG3 + owner.** Check with `list_videos` (private, on the channel), then `T advance <key>
     qa3-pass`. Run `T sheet` and send the owner the must-watch list. On "approve", record
     `gates.owner` (`by: owner`) and advance to `approved`.
-10. **Publish.** Run `node scripts/media/pacing.mjs check youtube.publish` (a `hold` means stop and
-    hand off with the time; D-2026-0108), call `update_video privacy_status public`, run
-    `node scripts/media/pacing.mjs record youtube.publish`, then
+10. **Publish.** Run `node scripts/media/youtube.mjs publish <youtube_id> --teaser <key>` (never
+    `update_video` for this): it checks the owner's `crew publish`, the stop switch and the pacing,
+    and records the action; a `hold` means stop and hand off with the time (D-2026-0108). Then
     `T advance <key> public --json '{"published_at":"<ISO>"}'`. Give the owner the
     `pinned_comment` line from `T meta` to pin in YouTube Studio; the MCP has no comment tool. The
     owner can also set the Short's "Related video" there. Then refresh the view counts with

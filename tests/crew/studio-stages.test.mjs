@@ -84,7 +84,7 @@ test('the studio brief plans a new unit, paces NotebookLM and YouTube, and stops
   assert.match(t, /ONE video per language for the whole unit/);
   assert.match(t, /video-unit\.md/);
   assert.match(t, /pacing\.mjs check nlm\.studio/);
-  assert.match(t, /pacing\.mjs check youtube\.upload/);
+  assert.match(t, /youtube\.mjs upload-intent/);
   assert.match(t, /crew approve-studio EFMP-301 5/);
   assert.doesNotMatch(mediaTask({ stage: 'studio_media', course: 'EFMP-301', unit: 4 }), /plan it first/);
   assert.equal(mediaTask({ stage: 'audio_overview', course: 'EFMP-301', unit: 4 }), mediaTask({ stage: 'studio_media', course: 'EFMP-301', unit: 4 }));
