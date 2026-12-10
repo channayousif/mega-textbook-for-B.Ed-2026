@@ -107,3 +107,40 @@ export function cutsSummary(c: Record<string, unknown>): string[] {
 
 export type Candidate = { id: string; approved?: boolean; hook?: string; start: number; end: number; duration?: number; score?: number; reasons?: string[]; text?: string };
 export const clock = sec;
+
+// ---------------------------------------------------------------- owner decisions on pack gates
+
+/** The three owner gates and the stage each one belongs to (scripts/crew/media.mjs PACK_GATE_OF). */
+export type Gate = 'script' | 'cuts' | 'shorts';
+export const GATE_OF_STAGE: Partial<Record<StageKey, Gate>> = { script: 'script', longform: 'cuts', shorts: 'shorts' };
+/** owner_queue / owner_decisions key of a pack gate (scripts/crew/owner-queue.mjs packGateItem). */
+export const gateKey = (gate: Gate, p: Pick<Pack, 'course' | 'unit' | 'topic'>): string => `pack-${gate}:${p.course}-${p.unit}-${p.topic}`;
+export type DecisionLite = { item_key: string; action: string; status: string; decided_at: string; note?: string | null; result?: string | null };
+
+/**
+ * The owner's standing decision on a waiting stage: the newest decision for its gate that is queued or
+ * applied and was made after the crew last synced the stage. A newer sync (a revised script, new cut
+ * points) means the crew asks again, so an older decision no longer counts.
+ */
+export function standingDecision<D extends DecisionLite>(p: Pack, key: StageKey, decisions: D[]): D | undefined {
+  const gate = GATE_OF_STAGE[key];
+  if (!gate || statusOf(p, key) !== 'waiting-owner') return undefined;
+  const since = Date.parse(p.stages?.[key]?.at ?? p.updated_at) || 0;
+  return decisions
+    .filter((d) => d.item_key === gateKey(gate, p) && ['queued', 'applied'].includes(d.status) && Date.parse(d.decided_at) > since)
+    .sort((a, b) => b.decided_at.localeCompare(a.decided_at))[0];
+}
+
+/** Stages that still need the owner: waiting, with no standing decision. */
+export function ownerWaiting(p: Pack, decisions: DecisionLite[]): StageDef[] {
+  return STAGES.filter((s) => statusOf(p, s.key) === 'waiting-owner' && !standingDecision(p, s.key, decisions));
+}
+
+/** One line for a decision the owner already made, by its crew status. */
+export function decisionLine(d: DecisionLite): string {
+  const what = d.action === 'approve' ? 'You approved this' : 'You asked for changes';
+  const when = new Date(d.decided_at).toLocaleString();
+  return d.status === 'queued'
+    ? `${what} on ${when}. The crew picks it up within a few minutes.`
+    : `${what} on ${when}. The crew has it: the next pack job ${d.action === 'approve' ? 'records it and carries on' : 'revises it with your note'}; this page updates when that job finishes.`;
+}

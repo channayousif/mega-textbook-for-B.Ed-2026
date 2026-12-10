@@ -119,6 +119,10 @@ export function pickLane(j, { open, busy, room, producerOk = () => true }) {
 export function ledgerOf(j) {
   if (['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish'].includes(j.stage)) return 'teasers';
   if (['studio_media', 'audio_overview', 'studio_publish'].includes(j.stage)) return `studio:${j.course}#${j.unit}`;
+  // Content packs: script drafts (text only) run one per topic, side by side; the video phases share
+  // one ledger so only one Gemini assembly and render runs at a time (owner, 2026-12-10).
+  if (j.stage === 'pack_prep') return `pack:${j.course}#${j.unit}#${j.topic}`;
+  if (['pack_make', 'pack_finish'].includes(j.stage)) return 'packs';
   return null;
 }
 
