@@ -22,7 +22,7 @@ files:
   - specs/040-process-automation/tasks.md
 tests:
   - node --test tests/crew/*.test.mjs (295 pass, 4 new)
-  - replay over every crew job merged since 2026-11-01 (913 jobs)
+  - replay over every crew job merged since 2026-11-01 (874 jobs on checked stages)
 ---
 
 ## Prompt
@@ -43,7 +43,7 @@ brief's "Scope" section was prose only. New `scripts/crew/envelope.mjs`, checked
 - **unchecked:** fix, salvage, maintenance tasks and reviews. Their tasks name what they touch,
   and maintenance PRs are reviewed by another model family.
 
-The case for enforcing is a replay over all 913 crew jobs merged since 11-01: 155 jobs on the
+The case for enforcing is a replay over the 874 crew jobs on checked stages merged since 11-01: 155 jobs on the
 enforced stages, with 0 files outside their scope. The observed stages flagged only the expected
 shared files (`glossary.json` twice, `flashcards-needed.json` 16 times, one
 `svg-style-baseline.json`).
