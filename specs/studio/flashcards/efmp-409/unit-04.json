@@ -1,0 +1,224 @@
+{
+ "course": "EFMP-409",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Surah Al-Alaq",
+     "definition": "The 96th chapter of the Qur'an, with five short verses. It is also called Surah Iqra after its first word, and Muslims hold that it is the first passage revealed to the Prophet Muhammad."
+    },
+    {
+     "term": "Iqra",
+     "definition": "The first word of the first revelation, meaning read. It is a command, not a suggestion, and it shows that knowledge is not an extra added to faith."
+    },
+    {
+     "term": "Ilm",
+     "definition": "The Qur'anic word for knowledge. The Qur'an speaks of it, and its forms, many hundreds of times, and links it to faith, humility and action."
+    },
+    {
+     "term": "Reflecting",
+     "definition": "Thinking about and looking closely at the world, which the Qur'an asks of people again and again. It asks for observation, not only memorising."
+    },
+    {
+     "term": "Wisdom",
+     "definition": "In Surah Al-Baqarah 2:269, what God gives to whom He wills. Here it means knowledge that is used well, not knowledge that is only stored."
+    },
+    {
+     "term": "Hadith",
+     "definition": "The recorded sayings and actions of the Prophet Muhammad. They are the second source of guidance after the Qur'an, where its call to knowledge becomes daily practice."
+    },
+    {
+     "term": "Literacy",
+     "definition": "The ability to read and write. The early Muslim community treated it as a skill worth gaining, as when prisoners after Badr taught Muslims to read and write."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سورۃ العلق",
+     "definition": "قرآنِ مجید کی 96ویں سورت، جو پانچ مختصر آیات پر مشتمل ہے۔ اپنے پہلے لفظ کی مناسبت سے اسے سورۃ اقرا بھی کہتے ہیں، اور مسلمانوں کا عقیدہ ہے کہ یہ نبی اکرم ﷺ پر نازل ہونے والا پہلا حصہ ہے۔"
+    },
+    {
+     "term": "اقرا",
+     "definition": "وحی کا پہلا لفظ، جس کا مطلب ہے پڑھیں۔ یہ حکم ہے، مشورہ نہیں، اور یہ ظاہر کرتا ہے کہ علم ایمان کے ساتھ کوئی اضافی چیز نہیں۔"
+    },
+    {
+     "term": "علم",
+     "definition": "علم کے لیے قرآنی لفظ۔ قرآن اس کا اور اس کے مشتقات کا سینکڑوں بار ذکر کرتا ہے اور اسے ایمان، عاجزی اور عمل سے جوڑتا ہے۔"
+    },
+    {
+     "term": "تفکر",
+     "definition": "دنیا پر غور کرنا اور اسے غور سے دیکھنا، جس کی قرآن بار بار دعوت دیتا ہے۔ اس میں صرف حفظ نہیں بلکہ مشاہدہ بھی شامل ہے۔"
+    },
+    {
+     "term": "حکمت",
+     "definition": "سورۃ البقرہ 2:269 کے مطابق وہ چیز جو اللہ جسے چاہتا ہے عطا کرتا ہے۔ یہاں اس سے مراد وہ علم ہے جسے اچھی طرح برتا جائے، نہ کہ صرف جمع کیا جائے۔"
+    },
+    {
+     "term": "حدیث",
+     "definition": "نبی اکرم ﷺ کے ارشادات اور افعال کا ریکارڈ۔ یہ قرآن کے بعد رہنمائی کا دوسرا ماخذ ہیں، جن میں علم کی قرآنی دعوت روزمرہ عمل بنتی ہے۔"
+    },
+    {
+     "term": "خواندگی",
+     "definition": "پڑھنے اور لکھنے کی صلاحیت۔ ابتدائی مسلم معاشرے نے اسے حاصل کرنے کے قابل ہنر سمجھا، جیسے بدر کے بعد قیدیوں نے مسلمانوں کو پڑھنا لکھنا سکھایا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Charter of Medina",
+     "definition": "A written agreement drawn up after the Hijrah in 622 CE. It brought together the Muhajirun, the Ansar, the Jewish tribes and other groups of Medina."
+    },
+    {
+     "term": "Hijrah",
+     "definition": "The migration of the Prophet Muhammad from Makkah to Medina in 622 CE."
+    },
+    {
+     "term": "Muhajirun",
+     "definition": "The Muslims who had migrated from Makkah to Medina."
+    },
+    {
+     "term": "Ansar",
+     "definition": "The helpers of Medina, the Muslims of the city who took part in the Charter."
+    },
+    {
+     "term": "Last Sermon",
+     "definition": "The address the Prophet Muhammad gave at Arafat on 9 Dhu al-Hijjah, 10 AH (632 CE), during the Farewell Pilgrimage. It is recorded in parts in the major hadith collections."
+    },
+    {
+     "term": "Equality",
+     "definition": "The Last Sermon says an Arab has no merit over a non-Arab, nor a non-Arab over an Arab, except by piety. In a classroom, no pupil is favoured for family or punished for neighbourhood."
+    },
+    {
+     "term": "Freedom of conscience",
+     "definition": "The value in the Charter clause that each group keeps its own religion. In a classroom, no pupil is insulted or excluded for their background."
+    },
+    {
+     "term": "Trust",
+     "definition": "In the Last Sermon, anything given into someone's care, which must be returned to its owner. The principle it carries is accountability."
+    },
+    {
+     "term": "Accountability",
+     "definition": "The principle that a person who looks after something, such as the key, the register or library books, is answerable for it."
+    }
+   ],
+   "ur": [
+    {
+     "term": "میثاقِ مدینہ",
+     "definition": "622ء میں ہجرت کے بعد طے پانے والا تحریری معاہدہ۔ اس نے مہاجرین، انصار، یہودی قبائل اور مدینہ کے دیگر گروہوں کو ایک معاہدے میں اکٹھا کیا۔"
+    },
+    {
+     "term": "ہجرت",
+     "definition": "622ء میں نبی اکرم ﷺ کا مکہ مکرمہ سے مدینہ منورہ کی طرف سفر۔"
+    },
+    {
+     "term": "مہاجرین",
+     "definition": "مکہ مکرمہ سے مدینہ منورہ ہجرت کرنے والے مسلمان۔"
+    },
+    {
+     "term": "انصار",
+     "definition": "مدینہ کے مددگار مسلمان، جو میثاق میں شریک تھے۔"
+    },
+    {
+     "term": "خطبۂ وداع",
+     "definition": "وہ خطاب جو نبی اکرم ﷺ نے حجۃ الوداع کے موقع پر 9 ذوالحجہ 10 ہجری (632ء) کو عرفات میں دیا۔ یہ بڑی کتبِ احادیث میں ٹکڑوں کی صورت میں محفوظ ہے۔"
+    },
+    {
+     "term": "مساوات",
+     "definition": "خطبۂ وداع کے مطابق کسی عربی کو عجمی پر اور کسی عجمی کو عربی پر تقویٰ کے سوا کوئی فضیلت نہیں۔ کمرۂ جماعت میں کسی بچے کو خاندان کی وجہ سے رعایت یا محلے کی وجہ سے سزا نہیں ملتی۔"
+    },
+    {
+     "term": "ضمیر کی آزادی",
+     "definition": "میثاق کی اس شق کی قدر کہ ہر گروہ اپنے دین پر رہے۔ کمرۂ جماعت میں کسی بچے کو اس کے پس منظر کی وجہ سے ذلیل یا الگ نہیں کیا جاتا۔"
+    },
+    {
+     "term": "امانت",
+     "definition": "خطبۂ وداع میں ہر وہ چیز جو کسی کی نگہداشت میں دی جائے اور مالک کو لوٹانی ہو۔ اس میں جوابدہی کا اصول پوشیدہ ہے۔"
+    },
+    {
+     "term": "جوابدہی",
+     "definition": "یہ اصول کہ جو شخص کسی چیز کی نگہداشت کرے، جیسے چابی، حاضری رجسٹر یا لائبریری کی کتابیں، وہ اس کا جواب دہ ہوتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "As-Suffa",
+     "definition": "A raised, roofed platform at the back of the Prophet's Mosque in Medina. It became the home of companions who had left Makkah and had no family or house in Medina."
+    },
+    {
+     "term": "Ashab al-Suffa",
+     "definition": "The people of the platform: mostly poor, unmarried companions who gave up their homes in Makkah for their faith and spent their days learning."
+    },
+    {
+     "term": "Halaqah",
+     "definition": "A teaching sitting in which the teacher sits with the learners around him. Everyone can see everyone, and the teacher can see who is following and who is lost."
+    },
+    {
+     "term": "Residential learning",
+     "definition": "Learning in which the learners live with the teacher, so teaching happens all day and not only in a period."
+    },
+    {
+     "term": "Learning by example",
+     "definition": "A feature of the As-Suffa method in which the teacher's own conduct is part of the lesson, such as how he ate, greeted people and treated a visitor."
+    },
+    {
+     "term": "Learning by practice",
+     "definition": "A feature of the As-Suffa method in which the learner acts on what is learned."
+    },
+    {
+     "term": "Outreach",
+     "definition": "Learning with a purpose beyond itself: the learners were trained to go out and teach others."
+    },
+    {
+     "term": "Peer teaching",
+     "definition": "A principle that transfers to a present-day class: a fast learner helps a slow learner, and both learn more."
+    },
+    {
+     "term": "Curriculum",
+     "definition": "The core of the As-Suffa curriculum was the Qur'an and the Sunnah. Alongside it came reading and writing, Arabic, and the duties of daily and public life."
+    }
+   ],
+   "ur": [
+    {
+     "term": "صفہ",
+     "definition": "مدینہ منورہ میں مسجدِ نبوی کے پچھلے حصے میں ایک بلند اور چھت دار چبوترہ۔ یہ ان صحابہ کا مسکن بنا جو مکہ سے آئے تھے اور مدینہ میں ان کا کوئی گھر یا خاندان نہ تھا۔"
+    },
+    {
+     "term": "اصحابِ صفہ",
+     "definition": "چبوترے والے، یعنی زیادہ تر غریب اور غیر شادی شدہ صحابہ جنہوں نے ایمان کی خاطر مکہ میں گھر چھوڑے اور اپنے دن حصولِ علم میں گزارے۔"
+    },
+    {
+     "term": "حلقہ",
+     "definition": "تدریسی نشست جس میں معلم طلبہ کے ساتھ بیٹھتے اور طلبہ ان کے گرد بیٹھتے ہیں۔ ہر شخص دوسرے کو دیکھ سکتا ہے اور استاد جان لیتا ہے کہ کون متوجہ ہے اور کون الجھن میں ہے۔"
+    },
+    {
+     "term": "رہائشی تعلیم",
+     "definition": "ایسی تعلیم جس میں طلبہ اپنے استاد کے ساتھ رہتے ہیں، اس لیے تدریس صرف ایک پیریڈ میں نہیں بلکہ سارا دن ہوتی ہے۔"
+    },
+    {
+     "term": "عملی نمونے سے سیکھنا",
+     "definition": "صفہ کے طریقے کی ایک خصوصیت جس میں معلم کا اپنا طرزِ عمل سبق کا حصہ ہوتا ہے، جیسے کھانے، سلام کرنے اور مہمان سے سلوک کا انداز۔"
+    },
+    {
+     "term": "عملی مشق سے سیکھنا",
+     "definition": "صفہ کے طریقے کی ایک خصوصیت جس میں متعلم سیکھے ہوئے علم پر عمل کرتا ہے۔"
+    },
+    {
+     "term": "اشاعت",
+     "definition": "ایسی تعلیم جس کا مقصد خود سے آگے ہو: طلبہ کو دوسروں کو سکھانے کے لیے تیار کیا جاتا تھا۔"
+    },
+    {
+     "term": "ساتھیوں کو پڑھانا",
+     "definition": "موجودہ کمرۂ جماعت میں منتقل ہونے والا اصول: تیز سیکھنے والا سست سیکھنے والے کی مدد کرتا ہے اور دونوں زیادہ سیکھتے ہیں۔"
+    },
+    {
+     "term": "نصاب",
+     "definition": "صفہ کے نصاب کا بنیادی محور قرآن اور سنت تھا۔ اس کے ساتھ پڑھنا لکھنا، عربی زبان اور روزمرہ و عوامی زندگی کے فرائض شامل تھے۔"
+    }
+   ]
+  }
+ }
+}
