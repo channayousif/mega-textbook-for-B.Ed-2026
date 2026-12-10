@@ -10,7 +10,7 @@
 - [x] T005 Stall alert for queued-but-idle (FR-004) (#1091)
 - [x] T006 Long-cooling and queued-forever digest lines (FR-005) (#1092)
 - [x] T007 `crew doctor` preflight, tick at 14:45 PKT (FR-006) (#1093)
-- [ ] T008 Per-channel stops in control.json, enforced in `pace()` and auto-merge (FR-007) (#1094)
+- [x] T008 Per-channel stops in control.json, enforced in `pace()` and auto-merge (FR-007) (#1094)
 - [ ] T009 Metrics digest (FR-008) (#1095)
 
 ## Phase 2: governed door and least privilege

@@ -39,6 +39,7 @@ import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { noteIdle, exceptionLines } from './idle.mjs';
+import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
@@ -597,6 +598,8 @@ function socialPhase(board, events) {
   board.social = { ...(board.social || {}), on, at: now(),
     owner: { awaitingOwner: p.awaitingOwner.map((x) => ({ id: x.id, card: x.card, card_url: x.card_url })), toPublish: p.toPublish.map((x) => ({ id: x.id })) } };
   if (!on) return;
+  // A pause or an owner stop holds new social runs too (Feature 040, #1094), not only launches.
+  if (control.paused || groupStopped('social', control.stops)) return;
   const inFlight = board.jobs.some((j) => j.stage === SOCIAL_STAGE && ['queued', 'running'].includes(j.status));
   const { day, hour } = pkt();
   let fresh = false;
@@ -908,7 +911,7 @@ function launchQueued(board, health, control, events) {
   const evs = {};
   // youtube.publish (D-2026-0108) waits 40 min to an hour between videos, longer than a worker may
   // sleep, so a publish job launches only once the next switch to public is allowed.
-  const room = (ch) => dailyRoom(ch, (evs[ch] ??= paceEvents(ch)), lim)
+  const room = (ch) => !stoppedBy(ch, control.stops) && dailyRoom(ch, (evs[ch] ??= paceEvents(ch)), lim)
     && (ch !== 'youtube.publish' || paceDecide(ch, { events: evs[ch], lim, random: () => 0 }).ok);
   let producers = null; // image producers not out of quota (and gflow reachable), probed once when needed
   const imageOk = (lane) => (producers ??= availableProducers()).includes(LANE_PRODUCER[lane]);
@@ -1661,6 +1664,10 @@ function managePrs(board, decisions, events) {
     }
     // With the reviewer account (scripts/crew/reviewer.mjs) the PR is approved by it and merged
     // without the admin bypass, pinned to the approved head; without it, the old --admin merge.
+    // A pause or "crew stop merge" holds the crew's auto-merge (Feature 040, #1094); CI and review still run.
+    const ctl = load('control');
+    if (ctl.paused || groupStopped('merge', ctl.stops)) { if (!j.mergeHeld) { j.mergeHeld = true; log(board, j, `green; merge held (${ctl.paused ? 'crew paused' : 'merge stopped by the owner'})`); } continue; }
+    delete j.mergeHeld;
     const token = readReviewerToken(STATE_DIR);
     if (DRY) { console.log(`[dry-run] would ${token ? 'approve as the reviewer and ' : ''}merge PR #${j.prNumber}: gh ${mergeArgs(j.prNumber, { reviewer: !!token, headSha: pr.headRefOid }).join(' ')}`); continue; }
     if (pr.isDraft) sh('gh', ['pr', 'ready', String(j.prNumber)], ROOT, { allowFail: true });
@@ -1729,7 +1736,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1754,6 +1761,8 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       control.priority = [course, ...(control.priority || []).filter((x) => x !== course)];
       return `priority: ${control.priority.join(' > ')}`;
     }
+    if ((v === 'stop' || v === 'start') && STOP_NAMES.includes(arg.toLowerCase())) return applyStop(control, v, arg.toLowerCase(), { via });
+    if ((v === 'stop' || v === 'start') && !arg) return `usage: crew stop|start ${STOP_NAMES.join('|')} (or crew stop <job>). ${stopLine(control.stops) || 'Nothing is stopped.'}`;
     if (v === 'stop' || v === 'retry') {
       const j = board.jobs.find((x) => x.id === arg.split(/\s+/)[0]);
       if (!j) return `no job "${arg}". "crew status" lists job ids.`;
@@ -1864,6 +1873,7 @@ function statusText(board, health, decisions, control = load('control')) {
   const open = decisions.items.filter((d) => d.status === 'open').map((d) => `${d.id} ${d.question}`);
   return [`Crew status ${now().slice(0, 16).replace('T', ' ')} UTC${control.paused ? ' (PAUSED)' : ''}`,
     summaryLine(board, health),
+    ...(stopLine(control.stops) ? [`⛔ ${stopLine(control.stops)}`] : []),
     ...(control.launchStall ? [`⚠️ ${stallLine(control.launchStall)}`] : []),
     ...(control.idle ? [`⚠️ nothing running since ${control.idle.since.slice(0, 16)}Z with ${control.idle.queued} job(s) queued`] : []),
     ...Object.values(exceptionLines(health, board, (stage) => STAGES[stage]?.chain)).filter(Boolean).map((l) => `⚠️ ${l}`),
