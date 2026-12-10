@@ -192,6 +192,194 @@
     "verdict": "pass",
     "notes": "Every node matches topic-04: hazard as potential and risk as the chance and seriousness of harm, the two axes (likelihood, severity), the identify-assess-control-monitor cycle with its four identification tools and the low/medium/high grid, the five-level hierarchy with PPE last and why, the broken-window and uncovered-tank worked examples with their grid scores and controls, and the paperwork misconception with its correction. No self-check, assessment or summative answer, and no invented statistics. Urdu labels for every node follow owner register v2 (technical terms kept in English)."
    }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "Air Pollution: Sources, Effects and Controls",
+   "artifact_id": "0e0c34ee-f6f7-4379-9d15-a8ce18138ae1",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=9nkUjk1sPYQ",
+   "alt": "Two-minute audio brief on the air pollution chain, the six pollutants and the three control links.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Covers the air pollution chain, the six pollutants, PM2.5 and the receptor-end teacher actions; stays with the topic and answers no self-check or summative question. TTS mispronunciations: Lahore rendered Lor, headteachers headteers, brick kilns brick kils; conversational filler throughout."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "ہوا کی آلودگی: اسباب، اثرات اور قابو",
+   "artifact_id": "f2b8470e-2a9d-4d0f-8777-f934b8e47868",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=O3gwH8nqS5w",
+   "alt": "ہوا کی آلودگی کی زنجیر، چھ آلودگیوں اور تین قابو کے روابط پر دو منٹ کا بریف۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Meaning matches the topic: the air pollution chain, PM2.5, the six pollutants, source-pathway-receptor and the receptor-end teacher actions; answers no self-check or summative question. Hooks kept in English as ruled."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "Noise Pollution: Sources, Health Impacts and Controls",
+   "artifact_id": "4b075666-f92c-455f-ae57-dc0b4dced9cb",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=PCdbqQHvww8",
+   "alt": "Two-minute audio brief on the decibel ladder, the health impacts beyond hearing and the three control links.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass",
+    "notes": "Covers the 85 dB damage zone, the logarithmic decibel ladder (72 to 88 dB about forty times), the health impacts beyond hearing (cardiovascular, sleep, learning, stress) and the morning-timing control from the worked example. No self-check or summative answer, no invented statistics. Conversational filler throughout."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "شور کی آلودگی: ذرائع، صحت کے اثرات اور قابو",
+   "artifact_id": "4088d49b-bea5-46d4-802d-9b8eb12df423",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=lcMoSPPj95E",
+   "alt": "ڈیسیبل سیڑھی، سماعت سے بڑھ کر صحت کے اثرات اور تین قابو کے روابط پر دو منٹ کا بریف۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Urdu script throughout (no Devanagari). Covers the 85 dB damage zone, the logarithmic decibel ladder (72 to 88 dB about forty times), the health impacts beyond hearing (cardiovascular, sleep, school performance, stress hormone) and the closing action of measuring with a free app and teaching sensitive hours when traffic is low. No self-check or summative answer, no invented statistics."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "Hazards in Health, Safety and Environment",
+   "artifact_id": "ddcbd833-73a5-4b79-b449-e748c07e3fec",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=8MOTMtgWdbw",
+   "alt": "Two-minute audio brief on the HSE idea of a hazard, the five hazard classes and environmental safety.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass",
+    "notes": "Covers hazard versus incident, the five hazard classes with the psychological class included, environment as source and health as arrival, environmental safety, and the closing action of the hazard-spotting walk and asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated about 35 words of nonsense after the closing sentence; a tail-only re-transcription of 82 s to 108 s came back clean and ends on the topic summary line, so the audio itself is clean."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "صحت، حفاظت اور ماحول میں خطرات",
+   "artifact_id": "27c88335-e0e6-4924-bd95-027c0257bfc7",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=-u5JuJNx7gk",
+   "alt": "ایچ ایس ای کے خطرے کا تصور، پانچ خطرے کی اقسام اور ماحولیاتی حفاظت پر دو منٹ کا بریف۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Urdu script, clean start to finish. Covers the Dadu flood camp, the five hazard classes and that each is controlled differently, psychological hazards as real exposure, hazard the thing versus incident the event with the wet floor and the slip, environment the source and health the arrival, environmental safety as the management of that connection, the quiet hazards (heat, noise, dirty water), and the closing walk plus asking the caretaker what they would fix first. No self-check or summative answer, no invented statistics."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "Risk Assessment and Management",
+   "artifact_id": "52ccee52-fe54-4157-bdbc-cd2b2a149a6b",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=REFtui04ojg",
+   "alt": "Two-minute audio brief on the likelihood-severity grid, the risk management cycle and the hierarchy of controls.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass",
+    "notes": "Covers risk on the two axes of likelihood and severity, the risk grid ranking so the loudest hazard is not fixed first, the identify-assess-control-monitor cycle drawn as a loop because an unchecked control stops existing, the hierarchy of controls from remove to PPE, why PPE is last, and the closing action of scoring five hazards and handing the ranked list to the cooperating teacher. No self-check or summative answer, no invented statistics. Note: the first full-file Workers AI transcript hallucinated a few sentences after the closing line; a tail-only re-transcription of 68 s to 89 s came back clean and ends on the intended sentence."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "status": "placed",
+   "audience": "all",
+   "title": "خطرے کا اندازہ اور انتظام",
+   "artifact_id": "55d38153-7f2c-48af-a66c-1b3cc34766bd",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "host_url": "https://www.youtube.com/watch?v=b3wpFeBUOuk",
+   "alt": "امکان و شدت کا گرڈ، خطرے کے انتظام کا چکر اور قابو کی درجہ بندی پر دو منٹ کا بریف۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Urdu script, clean start to finish. Covers risk on the two axes with the broken window and the open tank, the risk grid ranking on evidence rather than noise, the identify, assess, control, monitor cycle drawn as a loop because an unchecked control stops working, the hierarchy remove, replace, guard, procedures, PPE with PPE last because it protects one person only while worn and only if correct, the closing mini risk assessment for the cooperating teacher, and the misconception that the paperwork comes after the danger. Technical terms (risk, control, loop, hierarchy of controls, personal protective equipment) stay in English as ruled. No self-check or summative answer, no invented statistics."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "video",
+   "status": "placed",
+   "audience": "all",
+   "title": "Air, Noise and Environmental Hazards: Unit Overview",
+   "artifact_id": "3c4216a0-ef20-4080-8e24-1336921ae190",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "host_url": "https://www.youtube.com/watch?v=l3sREFNZwKA",
+   "alt": "Unit overview video: how air pollution, noise pollution, hazards and risk management connect.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Covers all four topics in unit order (air, noise, five hazard classes, risk management) and returns to the Lahore AQI classroom frame; stays with the sources and answers no self-check or summative question. TTS mispronunciations: Lahore rendered Lore and L-ore, Karachi as Karach, kilns as kilms and kils, decibels as decb, headteacher as headteer, HSE as HSC and HSSE."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "status": "placed",
+   "audience": "all",
+   "title": "ہوا، شور اور ماحولیاتی خطرات: یونٹ کا جائزہ",
+   "artifact_id": "b26f5861-db10-413c-af80-2a8f33a8fda7",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "host_url": "https://www.youtube.com/watch?v=fP-E-FjaIOc",
+   "alt": "یونٹ کا جائزہ: ہوا کی آلودگی، شور کی آلودگی، خطرات اور خطرے کا انتظام ایک دوسرے سے کیسے جڑتے ہیں۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-10",
+    "verdict": "pass-with-notes",
+    "notes": "Meaning matches the unit: the Lahore smog frame, the air pollution chain, noise and the 85 dB zone, the five hazard classes, the risk grid and cycle, the hierarchy of controls and the closing loop; answers no self-check or summative question."
+   }
   }
  ]
 }
