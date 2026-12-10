@@ -107,7 +107,8 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
    `node scripts/notebook-studio/thumbnail.mjs preview <jpg>`: the hook must read at feed size.
    For items published before this thumbnail existed,
    `node scripts/notebook-studio/thumbnail.mjs backfill <course> <unit>` rebuilds them and prints
-   each `youtube_id` with its new `thumbnail_path` for `update_video`. To refresh the description
+   each `youtube_id` with its new `thumbnail_path` for `update_video` (paced: `node scripts/media/pacing.mjs check youtube.update`
+   before each, `record youtube.update` after). To refresh the description
    of a published video in place (same ID, 50 quota units, no re-upload), run
    `node scripts/notebook-studio/yt-describe.mjs unit <course> <unit> <key>` (add `--dry-run` first).
    It reuses the youtube-uploader MCP's saved sign-in and prints no secret.
@@ -158,8 +159,10 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
    advance each item to `approved` with
    `{"gates":{"owner":{"verdict":"approve","by":"owner","date":"…"}}}`. Items the owner names
    for fixes are blocked with their words.
-10. **Publish and place.** For each approved item, call `update_video` with
-    `privacy_status: "public"`, then `L advance … public --json '{"published_at":"<ISO now>"}'`.
+10. **Publish and place.** One approved item at a time: run `node scripts/media/pacing.mjs check
+    youtube.publish` (a `hold` means stop, leave the rest `approved` and hand off with the time;
+    D-2026-0108), call `update_video` with `privacy_status: "public"`, run `node
+    scripts/media/pacing.mjs record youtube.publish`, then `L advance … public --json '{"published_at":"<ISO now>"}'`.
     Then:
     - `node scripts/notebook-studio/place-media.mjs <course> <unit>` (writes placed rows with
       `host_url` into `specs/studio/<course>/unit-NN.json`, and moves items to `placed`)

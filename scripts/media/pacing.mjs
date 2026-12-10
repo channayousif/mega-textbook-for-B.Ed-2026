@@ -10,6 +10,10 @@
  * person's rhythm: media hours only, a gap with random jitter between calls, and hourly and daily
  * caps. Veo spend also follows the owner's monthly budget.
  *
+ * The owner's reason, restated 2026-12-10 (D-2026-0108): media hours and these gaps exist because
+ * uploading videos in bulk, or generating in Flow without enough time between requests, gets the
+ * accounts flagged as a bot. Loosen nothing here to clear a queue; slower is the point.
+ *
  * Media hours are 15:00-09:00 PKT: every hour EXCEPT 09:00-15:00, the owner's office hours (owner,
  * 2026-11-25: "I asked to set all the hours except 9am to 3pm"; the first build, 2026-11-24, read
  * "9 to 3 office hours" the other way round). A window whose start is after its end runs across
@@ -52,11 +56,12 @@ export const DEFAULTS = {
   hours: { start: 15, end: 9 },
   cycleDay: 1,
   channels: {
-    'gflow.video': { gapMs: 3 * MIN, jitterMs: 90e3, perHourCount: 8, perDayUnits: 200, monthlyPool: 1000, afterPoolPerDay: 50 },
-    'gflow.image': { gapMs: 90e3, jitterMs: 60e3, perHourCount: 12, perDayCount: 40 },
+    // Flow (D-2026-0108): generations back to back read as a bot, so the gaps are a person's pace.
+    'gflow.video': { gapMs: 6 * MIN, jitterMs: 3 * MIN, perHourCount: 5, perDayUnits: 200, monthlyPool: 1000, afterPoolPerDay: 50 },
+    'gflow.image': { gapMs: 4 * MIN, jitterMs: 2 * MIN, perHourCount: 8, perDayCount: 30 },
     // Second Google account (Feature 036): its own Flow credits and NotebookLM quota, same rhythm.
-    'gflow2.video': { gapMs: 3 * MIN, jitterMs: 90e3, perHourCount: 8, perDayUnits: 200, monthlyPool: 1000, afterPoolPerDay: 50 },
-    'gflow2.image': { gapMs: 90e3, jitterMs: 60e3, perHourCount: 12, perDayCount: 40 },
+    'gflow2.video': { gapMs: 6 * MIN, jitterMs: 3 * MIN, perHourCount: 5, perDayUnits: 200, monthlyPool: 1000, afterPoolPerDay: 50 },
+    'gflow2.image': { gapMs: 4 * MIN, jitterMs: 2 * MIN, perHourCount: 8, perDayCount: 30 },
     'nlm2.studio': { gapMs: 15 * MIN, jitterMs: 3 * MIN, perHourCount: 2, perDayCount: 6 },
     // Meta AI on the owner's Meta account (D-2026-0102): a person's rhythm, kept modest.
     'meta.image': { gapMs: 2 * MIN, jitterMs: 60e3, perHourCount: 10, perDayCount: 30 },
@@ -71,7 +76,12 @@ export const DEFAULTS = {
     'agy2.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
     'codex.image': { gapMs: 2 * MIN, jitterMs: 30e3, perHourCount: 6, perDayCount: 15 },
     'nlm.studio': { gapMs: 15 * MIN, jitterMs: 3 * MIN, perHourCount: 2, perDayCount: 6 },
-    'youtube.upload': { gapMs: 45 * MIN, jitterMs: 5 * MIN, perHourCount: 1, perDayCount: 4 },
+    // YouTube (D-2026-0108): bulk uploads or bulk visibility changes read as a bot. Every upload, every
+    // switch to public and every later metadata or thumbnail edit is spaced out; the playlist and
+    // thumbnail set right after an upload belong to that upload.
+    'youtube.upload': { gapMs: 60 * MIN, jitterMs: 15 * MIN, perHourCount: 1, perDayCount: 4 },
+    'youtube.publish': { gapMs: 40 * MIN, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 6 },
+    'youtube.update': { gapMs: 3 * MIN, jitterMs: 2 * MIN, perHourCount: 10, perDayCount: 30 },
     'social.facebook': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
     'social.instagram': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
     'social.linkedin': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },

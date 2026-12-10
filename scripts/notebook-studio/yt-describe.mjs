@@ -52,9 +52,13 @@ export async function updateDescription(videoId, { description, tags }, { dryRun
   if (!cur) throw new Error(`video ${videoId} not found on this channel (${got.error?.message ?? 'no item'})`);
   const snippet = mergedSnippet(cur, { description, tags });
   if (dryRun) return { videoId, title: cur.title, before_bytes: Buffer.byteLength(cur.description ?? ''), after_bytes: Buffer.byteLength(description) };
+  // Edits to published videos are paced too (D-2026-0108): a burst of edits reads as a bot. A hold throws.
+  const { pace, paceRecord } = await import('../media/pacing.mjs');
+  await pace('youtube.update');
   const r = await fetch(`${API}/videos?part=snippet`, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({ id: videoId, snippet }) });
   const body = await r.json();
   if (!r.ok) throw new Error(`videos.update ${videoId} -> ${r.status} ${body.error?.message ?? ''}`);
+  paceRecord('youtube.update');
   return { videoId, title: body.snippet.title, description_bytes: Buffer.byteLength(body.snippet.description) };
 }
 

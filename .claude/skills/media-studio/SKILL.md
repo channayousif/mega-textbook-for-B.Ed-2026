@@ -113,10 +113,13 @@ stops and asks the owner, never falling back (the next route could spend credits
 - **nlm** (`producers/nlm.mjs`): resumable by artifact id, so a slow generation is downloaded later
   instead of created twice.
 
-## Pacing (D-2026-0100)
+## Pacing (D-2026-0100, D-2026-0108)
 
 Every automated media call is paced so the owner's Google and Meta accounts look like one person's
-working day, not a bot (`scripts/media/pacing.mjs`). The producers enforce it themselves; a short
+working day, not a bot (`scripts/media/pacing.mjs`). The owner's reason (2026-12-10): uploading
+or publishing videos in bulk, or generating in Flow without enough time between requests, gets the
+accounts flagged as a bot. Media hours and these gaps are that guard, so never loosen or bypass
+them to clear a queue; a slower pack is the intended trade. The producers enforce it themselves; a short
 gap is slept, anything longer becomes a `quota` hold with `paced: true` and its reset time (the job
 waits; clips never fall back to `manual.flow` for a pacing hold).
 
@@ -130,12 +133,14 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
 
 | Channel | Gap (+ random jitter) | Per hour | Per day |
 |---|---|---|---|
-| `gflow.video` (Veo) | 3 min (+0-90 s) | 8 clips | 200 credits; after 1,000 credits in the billing cycle, 50 a day until the cycle day (`cycleDay`, default 1) |
-| `gflow.image` (Nano Banana) | 90 s (+0-60 s) | 12 | 40 |
+| `gflow.video`, `gflow2.video` (Veo) | 6 min (+0-3 min) | 5 clips | 200 credits; after 1,000 credits in the billing cycle, 50 a day until the cycle day (`cycleDay`, default 1) |
+| `gflow.image`, `gflow2.image` (Nano Banana) | 4 min (+0-2 min) | 8 | 30 |
 | `agy.image` (Gemini) | 60 s (+0-45 s) | 15 | 50 |
 | `codex.image` | 2 min (+0-30 s) | 6 | 15 |
 | `nlm.studio` (artifact creation) | 15 min (+0-3 min) | 2 | 6 |
-| `youtube.upload` | 45 min (+0-5 min) | 1 | 4 |
+| `youtube.upload` | 60 min (+0-15 min) | 1 | 4 |
+| `youtube.publish` (private to public) | 40 min (+0-10 min) | 1 | 6 |
+| `youtube.update` (later thumbnail, description or playlist edits) | 3 min (+0-2 min) | 10 | 30 |
 | `social.facebook`, `.instagram`, `.linkedin`, `.tiktok` | 2 h (+0-10 min) | 1 | 3 each |
 
 - Veo is counted in credits at submission (Flow charges then); everything else counts requests,
@@ -143,6 +148,13 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
 - **YouTube uploads go through MCP**, so the agent paces them: `node scripts/media/pacing.mjs check
   youtube.upload` before each `upload_video` (exit 4 and `hold:` means stop and hand off with the
   time), `node scripts/media/pacing.mjs record youtube.upload` right after a successful upload.
+  The playlist and thumbnail `update_video` right after an upload belong to that upload.
+- **Publishing is one video at a time** (D-2026-0108): `check youtube.publish` before each
+  `update_video privacy_status public`, `record youtube.publish` after it. A hold leaves the rest
+  at `approved`; the crew launches `studio_publish` or `media_publish` again only when the next
+  switch is allowed, so a unit's videos go public over several hours, never together.
+- **Later edits** to videos already up (thumbnail backfill, `yt-describe.mjs`, playlist changes):
+  `check youtube.update` before each, `record youtube.update` after.
 - `node scripts/media/pacing.mjs status` shows each channel's use and next allowed time. The
   ledger is `~/.cache/mega-book/media-pacing.json` (35 days kept).
 - Manual work over the davinci VNC desktop (Meta AI, Business Suite, hand-made Flow clips) is

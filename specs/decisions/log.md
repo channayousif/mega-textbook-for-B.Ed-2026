@@ -5191,7 +5191,7 @@ content-improvement loop with no further cycle.
   media stages still run only under the owner's existing gates (`crew media on`, script approval).
 
 ## D-2026-0100 - Media creation is paced: office hours, gaps, hourly and daily caps
-- **Status:** confirmed; point 1 amended by D-2026-0101 (2026-11-25): media hours are every hour except 09:00-15:00 PKT
+- **Status:** confirmed; point 1 amended by D-2026-0101 (2026-11-25): media hours are every hour except 09:00-15:00 PKT; point 3 amended by D-2026-0108 (2026-12-10): wider Flow gaps, publishing and later edits paced
 - **Gate:** none (Feature 029/030/031 media; not video-studio)
 - **Scope:** every automated call to Google Flow (Veo, Nano Banana), Gemini (agy), Codex images,
   NotebookLM, YouTube uploads and Meta, TikTok and LinkedIn posts, by the crew or by scripts
@@ -5376,3 +5376,27 @@ content-improvement loop with no further cycle.
 - **Limits:** Certifies no content and spends no credits. Each rewritten script needs the owner's fresh
   script approval against its new sha256 before any Veo shot is generated. ADR-0040 (Content Pack v2)
   still retires new teaser work in favour of packs; this ruling governs the teaser lane in the meantime.
+
+## D-2026-0108 - Media pacing guards against bot flags: Flow gaps widened, publishing paced one video at a time
+
+- **Status:** confirmed
+- **Gate:** none (Feature 029/030/038 media; not video-studio)
+- **Scope:** `scripts/media/pacing.mjs` defaults, the crew's publish lanes (`scripts/crew/resources.mjs`,
+  `scripts/crew/crew.mjs`, `scripts/crew/media.mjs` briefs), `scripts/notebook-studio/yt-describe.mjs`,
+  and the media-studio, studio-media and studio-teaser skills; amends D-2026-0100 point 3
+- **Decided by:** curriculum owner, 2026-12-10 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. **The reason is on record.** "The media hours were set for a purpose: uploading bulk videos would
+     flag us as bot, also generating Flow without sufficient time gap would also do that." Media hours
+     (D-2026-0101) and the pacing gaps stay, and no agent loosens or bypasses them to clear a queue.
+  2. **Flow is slower.** Veo (`gflow.video`, `gflow2.video`): 6 min gap (+0-3 min), 5 clips an hour, the
+     credit budget unchanged. Nano Banana (`gflow.image`, `gflow2.image`): 4 min gap (+0-2 min), 8 an
+     hour, 30 a day.
+  3. **Uploads are further apart.** `youtube.upload`: 60 min gap (+0-15 min), 1 an hour, 4 a day.
+  4. **Publishing is paced.** New channel `youtube.publish`: one switch from private to public at a
+     time, 40 min gap (+0-10 min), 1 an hour, 6 a day. A unit's approved videos go public over several
+     hours. The crew launches a publish job only when the next switch is allowed.
+  5. **Later edits are paced.** New channel `youtube.update` for thumbnail, description and playlist
+     changes to videos already up: 3 min gap (+0-2 min), 10 an hour, 30 a day. The playlist and
+     thumbnail set right after an upload belong to that upload.
+  6. The owner may still tighten or loosen any value in `~/.config/mega-book/media-limits.json`.

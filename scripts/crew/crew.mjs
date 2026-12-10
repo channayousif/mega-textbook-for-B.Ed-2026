@@ -45,7 +45,7 @@ import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUs
 import { laneHealthy } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
-import { withinHours, nextOpen, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
+import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
@@ -905,7 +905,10 @@ function launchQueued(board, health, control, events) {
   const lim = paceLimits();
   const open = withinHours(Date.now(), lim.hours);
   const evs = {};
-  const room = (ch) => dailyRoom(ch, (evs[ch] ??= paceEvents(ch)), lim);
+  // youtube.publish (D-2026-0108) waits 40 min to an hour between videos, longer than a worker may
+  // sleep, so a publish job launches only once the next switch to public is allowed.
+  const room = (ch) => dailyRoom(ch, (evs[ch] ??= paceEvents(ch)), lim)
+    && (ch !== 'youtube.publish' || paceDecide(ch, { events: evs[ch], lim, random: () => 0 }).ok);
   let producers = null; // image producers not out of quota (and gflow reachable), probed once when needed
   const imageOk = (lane) => (producers ??= availableProducers()).includes(LANE_PRODUCER[lane]);
   const waits = {};
