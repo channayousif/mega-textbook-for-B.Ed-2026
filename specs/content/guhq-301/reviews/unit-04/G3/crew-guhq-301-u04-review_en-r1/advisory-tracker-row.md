@@ -1,0 +1,5 @@
+# Advisory tracker row
+
+Appended to `specs/content/guhq-301/tasks.md`. Status stays open; no initials, not certified.
+
+| Unit 4 | G3 en-review | ▢ | | advisory: escalate (second and last ADR-0019 cycle); report specs/content/guhq-301/reviews/unit-04/G3/crew-guhq-301-u04-review_en-r1.json; cycle 1 rechecked: verse numbering, ruku' marker and inna fixed, the Unit 1 roots claim only partly; 16 blocking findings remain - the waw of oath in 103:1 taught as "and"; word-by-word and meaning-based renderings contradict each other (MCQs 3 and 9, RRQ 1); Al-Hilali's spectrum misapplied; Topic 4.1 marks for a word-order change that never happens; 113:2 does not begin wa-min sharri; 102:5-6 misquoted as one condition; ERQ 2 stops at 107:4, "woe to those who pray"; ruku' numbers learners cannot find; the silent waw in 2:153; an unanswerable check question; two failing alt texts; misspelt Quranic key words; fig-U4-3 drops a repeated verb; RRQ 7 marks; the live quiz still serves the old bank (needs a re-import by ops); 2 points need the owner or a qualified reader; owner decides on a third cycle; no initials, not certified |

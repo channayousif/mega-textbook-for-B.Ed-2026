@@ -1,0 +1,26 @@
+Bound source checks, 2026-12-10 (read live by this run)
+
+Quranic Arabic Corpus (corpus.quran.com/wordmorphology.jsp)
+- (103:1:1) wal-asri, "By the time": "The prefixed preposition wa is usually translated as 'by' and is used to form an oath." Tag: P, prefixed preposition wa (oath).
+- (113:2:1) min, "From": "The first word of verse (113:2) is a preposition." No conjunction.
+- (113:3:1) wamin, "And from": "divided into 2 morphological segments. A conjunction and preposition."
+- (2:153:6) wal-salati, "and the prayer": the waw at the start is the conjunction; the waw inside the word is a written shape, not a w sound.
+- (103:3:6) watawasaw, "and enjoin (each other)": form VI perfect verb.
+
+Rafei Majoomerd, Zarezardini & Mirhoseini (2024), full HTML text at https://iqs.sbu.ac.ir/article_106209.html (HTTP 200)
+- Section 3.1: "the symbol ayn, indicating ruku, was inscribed at the end of each section ... placed above the last word of the final verse". Supports the repaired marker.
+- Same section: "As for the number of rukuat, scholarly opinions vary. The prevalent view cites 540 units ... Others, however, have proposed 556 units, corresponding to Indian printed Qur'anic editions ... For the purposes of this study, the working basis is the division into 555 ruku units." Contradicts teaching one absolute number (547, 552, 556, 557) as the ruku' number of a surah.
+- Section 6: verses 16:71-76 "considered, from the perspective of a semantic unit, as an integrated whole and counted as an independent ruku". Supports U4-07.
+- The abstract critiques three exegetes' approaches. The unit says "many commentaries".
+- Pages 119-139 (citation_firstpage/lastpage metadata); the unit's reference gives none.
+
+Al-Hilali (2026), publisher PDF (lark.uowasit.edu.iq/.../5636/3395, HTTP 200, 10 pages)
+- Section 3, The Spectrum of Approaches: highly literal at one end (word order preserved "even if an ungrammatical or unintelligible English will ensue"), paraphrastic at the other. Supports U4-02 and U4-04.
+- Same section: "Conservative literal translation: Remains close to the Arabic syntax and lexicon but employs natural English where possible." The unit's meaning-based column is Saheeh International wording, which fits this band, not the interpretive end. The paper does not name Saheeh International.
+- Section 2.2: formal and dynamic equivalence as the unit states them. Section 11: "no single translation can be thoroughly literal or thoroughly interpretive". Supported.
+
+Abdelfattah, Khalil & Abbas (2025), arXiv abstract v2: "rigorous recitation rules (Tajweed) ... making highly effective assessment possible". Supported.
+
+Quran.com reading pages https://quran.com/108 and /113: the visible page shows Page, Juz and Hizb, and no ruku' number (browser text check). The number is only in the page's data and the API.
+
+Unit 1, topic-01.mdx line 73 says the waw in the 2:153 word for prayer is "a waw shape that is not pronounced".
