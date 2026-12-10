@@ -38,6 +38,7 @@ import { weekId, local, harvestSlot, slotsBetween, harvestDue, distillDue, maint
 import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
+import { noteIdle, exceptionLines } from './idle.mjs';
 import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
@@ -1863,6 +1864,8 @@ function statusText(board, health, decisions, control = load('control')) {
   return [`Crew status ${now().slice(0, 16).replace('T', ' ')} UTC${control.paused ? ' (PAUSED)' : ''}`,
     summaryLine(board, health),
     ...(control.launchStall ? [`⚠️ ${stallLine(control.launchStall)}`] : []),
+    ...(control.idle ? [`⚠️ nothing running since ${control.idle.since.slice(0, 16)}Z with ${control.idle.queued} job(s) queued`] : []),
+    ...Object.values(exceptionLines(health, board, (stage) => STAGES[stage]?.chain)).filter(Boolean).map((l) => `⚠️ ${l}`),
     `Running: ${running.join(', ') || 'none'}`,
     `PRs waiting on CI or merge: ${prs.join(', ') || 'none'}`,
     `Ready for the next hourly batch: ${board.jobs.filter((j) => j.status === 'ready').length}`,
@@ -1942,7 +1945,8 @@ Needs you: ${load('decisions').items.filter((d) => d.status === 'open').map((d) 
 Awaiting your G3 sign-off: ${g3Line(board)}
 Weekly maintenance: ${maintenanceLine(board)}
 Intelligence: ${intelLine(board)}`;
-  send(text, { dryRun: DRY });
+  const ex = exceptionLines(health, board, (stage) => STAGES[stage]?.chain);
+  send([text, ex.cooling, ex.stuck].filter(Boolean).join('\n'), { dryRun: DRY });
 }
 
 // ---------------------------------------------------------------- self-maintenance and intelligence
@@ -2137,6 +2141,12 @@ function tick() {
     if (!control.paused) phase('launch', () => launchQueued(board, health, control, events));
     const eligible = Object.keys(WORKERS).filter((w) => !['down', 'cooling'].includes(health[w]?.state));
     if (!eligible.length) events.push('⚠️ every worker is cooling or down; nothing can run until one recovers');
+    // Feature 040: queued work that nothing explains (no pause, floor or lane wait) is a silent stall.
+    phase('idle', () => {
+      const { alert, resumed } = noteIdle(control, { board, waits: board.lanes?.waits ?? {} });
+      if (alert) events.push(alert);
+      if (resumed) events.push(`✅ jobs are running again after an idle spell since ${resumed.since.slice(0, 16)}Z`);
+    });
     const red = events.filter((e) => /^(🔴|⚠️)/.test(e));
     if (events.length && !DRY) phase('notify', () => send(events.join('\n'), { urgent: red.length > 0 }));
   } finally {
