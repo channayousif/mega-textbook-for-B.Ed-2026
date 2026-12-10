@@ -1,0 +1,4 @@
+# command: npm run -s validate:content
+# started: 2026-12-10T10:26:24Z  cwd HEAD: 857b7a5ad26048dcae06d5328d7ce3c7247031c0
+✓ Content validation passed.
+# exit: 0

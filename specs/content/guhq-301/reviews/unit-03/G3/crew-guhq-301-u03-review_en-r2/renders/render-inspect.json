@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "course_code": "GUHQ-301",
+  "unit_no": 3,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/guhq-301/unit-03",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U3-1",
+    "fig-U3-2",
+    "fig-U3-3",
+    "fig-U3-4"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-10T10:23:39.182Z"
+}

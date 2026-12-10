@@ -1,0 +1,4 @@
+# command: npm run -s check:depth-gate
+# started: 2026-12-10T10:26:31Z  cwd HEAD: 857b7a5ad26048dcae06d5328d7ce3c7247031c0
+✓ Depth gate passed (concept coverage, required blocks, formative floor, reading-minutes band, coverage↔sources consistency).
+# exit: 0
