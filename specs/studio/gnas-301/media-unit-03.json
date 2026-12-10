@@ -3,7 +3,7 @@
  "unit": 3,
  "items": [
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -50,6 +50,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-28",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -84,6 +90,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-27T23:10:36.861Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.133Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.465Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.813Z"
     }
    ],
    "topic": 1,
@@ -101,10 +119,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-en-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "9nkUjk1sPYQ",
-   "uploaded_at": "2026-11-27T23:20:00Z"
+   "uploaded_at": "2026-11-27T23:20:00Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -152,6 +171,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-28",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U; tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -186,6 +211,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T00:11:37.276Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.183Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.517Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 1,
@@ -203,10 +240,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-audio-p1.mp4.thumb.jpg",
    "youtube_id": "O3gwH8nqS5w",
-   "uploaded_at": "2026-11-28T00:11:00Z"
+   "uploaded_at": "2026-11-28T00:11:00Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -253,6 +291,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-29",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -287,6 +331,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T21:10:43.433Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.234Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.565Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 2,
@@ -304,10 +360,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "PCdbqQHvww8",
-   "uploaded_at": "2026-11-28T21:10:09Z"
+   "uploaded_at": "2026-11-28T21:10:09Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -355,6 +412,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-30",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U, contains_synthetic_media set; tags accepted as a comma string (no array/string mismatch this run); embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -389,6 +452,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-30T00:24:22.042Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.288Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.615Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 2,
@@ -406,10 +481,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-02/t2-ur-audio-p1.mp4.thumb.jpg",
    "youtube_id": "lcMoSPPj95E",
-   "uploaded_at": "2026-11-30T00:24:12Z"
+   "uploaded_at": "2026-11-30T00:24:12Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -456,6 +532,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the EN audio podcast playlist PLLdTwYdZvUFc; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -490,6 +572,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T10:08:05.133Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.343Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.665Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 3,
@@ -507,10 +601,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "8MOTMtgWdbw",
-   "uploaded_at": "2026-12-08T10:07:30Z"
+   "uploaded_at": "2026-12-08T10:07:30Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -558,6 +653,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -592,6 +693,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T20:04:10.581Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.393Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.715Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 3,
@@ -609,10 +722,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-03/t3-ur-audio-p1.mp4.thumb.jpg",
    "youtube_id": "-u5JuJNx7gk",
-   "uploaded_at": "2026-12-08T20:03:49Z"
+   "uploaded_at": "2026-12-08T20:03:49Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -659,6 +773,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact (3744 bytes), custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -693,6 +813,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T21:05:57.922Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.444Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.763Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 4,
@@ -710,10 +842,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "REFtui04ojg",
-   "uploaded_at": "2026-12-09T05:05:30+05:00"
+   "uploaded_at": "2026-12-09T05:05:30+05:00",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -761,6 +894,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact (4580 bytes), custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -795,6 +934,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T22:06:19.087Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.498Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.815Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 4,
@@ -812,10 +963,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-04/t4-ur-audio-p1.mp4.thumb.jpg",
    "youtube_id": "b3wpFeBUOuk",
-   "uploaded_at": "2026-12-08T22:05:30Z"
+   "uploaded_at": "2026-12-08T22:05:30Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -867,6 +1019,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-28",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success; no GNAS-301 video playlist exists, so it was uploaded without one (add with update_video when the owner creates it); tags repaired via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -901,6 +1059,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T01:12:38.166Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.552Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.865Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 1,
@@ -917,10 +1087,11 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-en-video.yt.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "l3sREFNZwKA",
-   "uploaded_at": "2026-11-28T01:12:00Z"
+   "uploaded_at": "2026-11-28T01:12:00Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -973,6 +1144,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-29",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, tags repaired in place via yt-describe.mjs; no GNAS-301 video playlist exists, so it is unattached; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1007,6 +1184,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T20:10:36.209Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:32:16.603Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:33:18.914Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:33:24.814Z"
     }
    ],
    "topic": 1,
@@ -1023,7 +1212,8 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
    "youtube_id": "fP-E-FjaIOc",
-   "uploaded_at": "2026-11-28T20:09:39Z"
+   "uploaded_at": "2026-11-28T20:09:39Z",
+   "published_at": "2026-12-10T01:33:18Z"
   },
   {
    "state": "placed",
