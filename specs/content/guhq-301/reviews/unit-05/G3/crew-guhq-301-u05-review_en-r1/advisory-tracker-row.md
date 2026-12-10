@@ -1,0 +1,5 @@
+# Advisory tracker row - GUHQ-301 Unit 5 G3, cycle 2
+
+The same row is in specs/content/guhq-301/tasks.md with status not done.
+
+| Unit 5 | G3 en-review | ▢ | | advisory: escalate (second and last ADR-0019 cycle); report specs/content/guhq-301/reviews/unit-05/G3/crew-guhq-301-u05-review_en-r1.json; all ten cycle 1 findings verified fixed in the files; seven new blocking findings - the al-Duha example and RRQ 5 trace the duty to 93:6-8 when 93:9-10 carry it; the Kadir rule on occasions loses its limit to the period of revelation; 92:17-18 omits the general reading of Shihab and Ibn Kathir and ERQ 2 marks grammar that is not taught; two of three principles are credited to Kadir, which does not contain them; the consult-tafsir step names no commentary; fig-U5-4 content is not available to screen readers; the live quiz still serves the old bank with the wrong MCQ 9 stem (needs a re-import by ops); two uncertain points need a qualified scholar (spec drafting note 7); owner decides on a third cycle; no initials, not certified |
