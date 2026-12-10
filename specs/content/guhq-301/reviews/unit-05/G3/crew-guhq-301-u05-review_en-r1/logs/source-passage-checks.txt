@@ -1,0 +1,31 @@
+# Kadir et al. 2022, publisher PDF sha256 6324c39373c85e660b735bf17b1591234141113a25768d42c573241d5496b89c, pdftotext line locators
+72:depth collection of information was done on the two rules that were related to asbab al-nuzul
+338:Shihab’s exegesis that applied this rule on Chapter al-Baqarah 2: 44 & 114, al-Nisa’ 4: 75 &
+377:Abu Bakr, but a more accurate opinion is putting generalisation in meaning, including all of
+381:tafsir in his Tafsir al-Qur’an al-‘Azim that fortified Shihab’s exegesis of Chapter al-Layl, verses
+386:generality. The alif-lam conveys generality only when it precedes a relative pronoun (ism al-
+389:Furthermore, the alif-lam in al-atqa (the righteous) is not a relative pronoun, because as was
+390:universally agreed, a relative clause cannot be introduced by an elative. Al-atqa is also not a
+392:knowledge. Considering the fact that the relative paradigm af‘al always conveys distinctness
+399:his view based on analysis of Arabic grammar. Therefore, the word, al-atqa, which is a
+401:should be understood to refer to Abu Bakr, although a general lesson can be learned from his
+418:      verse either before or after, as long as it is in the period of Qur’anic revelation.
+446:period of Qur’anic revelation. (See also Shihab’s exegesis that applied this rule in Chapter al-
+478:        This study found two rules that were related to asbab al-nuzul used by Shihab to
+# interpreting the Qur'an by the Qur'an / Sunnah or Companions as a source: search
+53:    Research Centre for Quran and Sunnah Faculty of Islamic Studies Universiti Kebangsaan
+319:particular occasion, no one ever said that the general provisions of the Qur’an and Sunna were
+# Al-Hilali 2026 sha256 b62d0efe7010f7fdfe142455e34d191b53d52b331b09a71fc3704f75c93b0e65
+26: improbable to find a fully literal or fully interpretive translation. Rather, a spectrum of Translation and each translation
+374:connecting between these two extreme ends, and no translation is without interpretation.
+# named commentaries in the English unit:
+docs/semester-3/guhq-301/unit-05/unit-assessment.mdx:7:blooms_summary: "MCQs Remember to Apply; RRQs Understand to Analyze; ERQs Analyze to Evaluate and Create, including weighing two commentaries on one verse and explaining which principles of interpretation each follows."
+docs/semester-3/guhq-301/unit-05/unit-assessment.mdx:96:1. Two short commentaries are offered on 22:4. Commentary A says the verse applies only to al-Nadar ibn al-Harith. Commentary B says it warns every stubborn opponent of the truth, in every time. In about 250 words, weigh the two commentaries, explain which principle of interpretation each follows, and say which is stronger and why. *(Evaluate)*
+docs/semester-3/guhq-301/unit-05/unit-assessment.mdx:132:1. Analytic rubric (10 marks) - *Use of 22:4* (0-3): the verse is read correctly and its wording is quoted · *Principles identified* (0-3): Commentary A follows the particularity of the occasion, Commentary B follows the generality of the wording · *Evaluation* (0-4, **Evaluate**: credits what is right in A, that the occasion is real, and shows what it leaves out, that the wording is general, reaching a reasoned judgement).
+docs/semester-3/guhq-301/unit-05/topic-02.mdx:41:4. **Consult tafsir.** See how the trusted commentaries read it, and notice which principle of interpretation they follow.
+docs/semester-3/guhq-301/unit-05/topic-02.mdx:51:| Consult tafsir | See how the commentaries read it | The verses turn comfort into a lesson about the orphan and the poor |
+# 93:9, 93:10, 93:11 in the English unit:
+none
+# Companions, Sunnah in topics:
+docs/semester-3/guhq-301/unit-05/topic-01.mdx:28:the sources of tafsir in order: the Qur'an itself, then the Sunnah, then the Companions, then language and context, joined by 
+docs/semester-3/guhq-301/unit-05/topic-01.mdx:89: to understand the Qur'an, grounded in the text itself, the Sunnah, the Companions' usage and the Arabic language. Its princip

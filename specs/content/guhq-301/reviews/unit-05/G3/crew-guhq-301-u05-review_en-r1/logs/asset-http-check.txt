@@ -1,0 +1,12 @@
+# live asset bytes vs committed file, 2026-12-10T12:21:50Z
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-1.dark.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-1.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-2.dark.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-2.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-3.dark.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-3.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-4.dark.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-4.svg
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-5.webp
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-6.webp
+200 same https://textbook.com.pk/img/figures/guhq-301/unit-05/fig-U5-7.webp
