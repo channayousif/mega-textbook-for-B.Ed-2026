@@ -23,7 +23,7 @@ import { createHash } from 'node:crypto';
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
-import { WORKERS, STAGES, STAGE_ORDER, OUTSIDE_SERVICE_STAGES, QUOTA_RE, PROVIDER_RE, IMAGE_QUOTA_RE, COOLDOWN_MIN, resetMinutes, pickWorker, imageQuotaReset, imageQuotaProducer, workFiles } from './workers.mjs';
+import { WORKERS, STAGES, STAGE_ORDER, OUTSIDE_SERVICE_STAGES, IMAGE_QUOTA_RE, COOLDOWN_MIN, resetMinutes, limitHit, pickWorker, imageQuotaReset, imageQuotaProducer, workFiles } from './workers.mjs';
 import { activeImageQuota, recordImageQuota, availableProducers, producerStatus } from '../lib/image-quota.mjs';
 import { STATE_DIR, WT_DIR, LOG_DIR, load, save, ACTIVE, TERMINAL, jobId, now } from './state.mjs';
 import { send, reply, readInbox } from './notify.mjs';
@@ -1250,8 +1250,7 @@ function reapOne(board, health, events, j) {
   // A provider config or auth failure (PROVIDER_RE, 2026-W47 M3; digests 2026-11-14 C1 and
   // 2026-11-19 C1) is handled like a quota: the worker is at fault, not the job's work.
   const end = tail.slice(-1500);
-  const provider = PROVIDER_RE.test(end) && !QUOTA_RE.test(end) && (code !== 0 || !ahead);
-  const quota = QUOTA_RE.test(end) && (code !== 0 || !ahead);
+  const { quota, provider } = limitHit(end, code, ahead);
   if (quota || provider || (code === 124 && !tail.trim())) {
     const mins = cool(health, j.worker, tail || `exit ${code}`);
     j.status = 'queued';
