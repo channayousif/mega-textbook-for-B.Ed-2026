@@ -1,0 +1,5 @@
+# Advisory tracker row - GUHQ-301 Unit 3 G3, cycle 2
+
+The same row is appended to specs/content/guhq-301/tasks.md with status not done.
+
+| Unit 3 | G3 en-review | ▢ | | advisory: escalate (second and last ADR-0019 cycle); report specs/content/guhq-301/reviews/unit-03/G3/crew-guhq-301-u03-review_en-r2.json; all twelve cycle 1 findings verified fixed; ten new blocking findings - the Corpus treebank labels al-kitābu in 2:2 badal, not khabar, against the unit's main example; the first-word rule fails on 1:5, 2:148 and 2:91; 2:282 does not open with idhā; translations labelled Saheeh International are not; the passive is said to change word order; 99:1 is a condition whose result is outside the task passage; the approved three-verse item is missing; ERQ 2 asks for an untaught comparison its rubric does not score; the live quiz still serves the old bank with the misquoted 2:284 (needs a re-import by ops); MCQ 10 options are detached by indentation; three uncertain points, two needing a qualified reader; owner decides on a third cycle; no initials, not certified |
