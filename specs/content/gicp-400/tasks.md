@@ -9,7 +9,7 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 | Unit 1 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-01/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▢ | | Four inherited EN schematic SVGs placed with derived dark variants; banner remains prompt-only. Browser geometry and visual inspection pending under the crew brief's browser prohibition |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-05/G2/20261123T045132472Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-05/G2/20261210T140347376Z-gates.json |
 | Unit 5 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
 | Unit 5 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and six localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-05/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |
 | Unit 5 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
@@ -76,5 +76,6 @@ Unit 6 owner flag: the reading-list note for pak-constitution-1973 names only th
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gicp-400/reviews/unit-07/G3/20261122T175629Z-g3-desk-2fc6dff0.json |
 | Unit 7 | G3 en-review | ▢ | | advisory: revise; repairs applied for report specs/content/gicp-400/reviews/unit-07/G3/20261122T175629Z-g3-desk-2fc6dff0.json; restated Dean (2005) formulation and removed invented dimension list; Kennedy (2012) marked as unit inference on schools; bound Berry (1997) for assimilation/integration and excised 1971 causal claim; Article 251(3) taught as permissive and Article 28 added for language rights; Article 4 and 10A cited for due process; ERQ 2 and ERQ 3 stems and rubrics aligned; anchor scenario coherent with Zainab as pupil; constitutional values defined with supporting articles; fig-U7-1 label clear of path; Urdu mirror updated in parallel; G3 remains open and unticked |
 | Unit 5 | G3 en-review | ⏳ | CMY | review:specs/content/gicp-400/reviews/unit-05/G3/20261127T192818Z-g3-desk-fdf4a0fd.json |
+| Unit 5 | G3 en-review | ▢ | agent:claude | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gicp-400/reviews/unit-07/G3/20261127T192818Z-g3-desk-8c240516.json |
 
