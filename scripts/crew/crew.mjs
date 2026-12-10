@@ -1729,7 +1729,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1745,6 +1745,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     const arg = c[2].trim();
     if (v === 'status') return statusText(board, health, decisions, control);
     if (v === 'help') return HELP;
+    if (v === 'doctor') { const r = spawnSync(process.execPath, [join(ROOT, 'scripts/crew/doctor.mjs')], { encoding: 'utf8', timeout: 180000 }); return (r.stdout || r.stderr || 'crew doctor gave no output').trim(); }
     if (v === 'pause') { control.paused = true; return 'paused: running jobs finish, no new jobs start. "crew resume" restarts.'; }
     if (v === 'resume') { control.paused = false; return 'resumed: queued jobs start at the next tick (within 15 min).'; }
     if (v.startsWith('priorit')) {
@@ -2168,7 +2169,7 @@ else if (cmd === 'cmd') {
   const text = rest.join(' ');
   // A state-changing command waits for a running tick (tick.sh holds this lock), otherwise the
   // tick's final save would overwrite it. Status is read-only and answers at once.
-  if (!flag('locked') && !/^\/?crew\s*(status|help)?\s*$/i.test(text.trim())) {
+  if (!flag('locked') && !/^\/?crew\s*(status|help|doctor)?\s*$/i.test(text.trim())) {
     const r = spawnSync('flock', ['-w', '100', join(STATE_DIR, 'tick.lock'), process.execPath, new URL(import.meta.url).pathname, ...args, '--locked'], { stdio: 'inherit' });
     if (r.status !== 0) console.log('the crew is busy with a tick; send it again in a few minutes.');
     process.exit(0);
