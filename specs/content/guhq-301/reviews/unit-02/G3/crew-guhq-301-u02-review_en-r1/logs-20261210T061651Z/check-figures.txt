@@ -1,0 +1,5 @@
+$ npm run -s check:figures
+started: 2026-12-10T06:21:06Z
+✓ Figure gate passed (≥ 2 RENDERED figures per topic, a placed schematic per unit, well-formed, unique; manifest consistent; placed assets exist).
+finished: 2026-12-10T06:21:12Z
+exit: 0
