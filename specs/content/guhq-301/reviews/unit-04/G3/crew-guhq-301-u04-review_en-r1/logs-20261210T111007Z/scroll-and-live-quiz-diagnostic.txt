@@ -1,0 +1,129 @@
+started 2026-12-10T11:07:23.990Z chromium 149.0.7827.0
+== index https://textbook.com.pk/semester-3/guhq-301/unit-04/
+[{"src":"/img/figures/guhq-301/unit-04/fig-U4-7.webp","nw":1376}]
+[]
+== topic-01 https://textbook.com.pk/semester-3/guhq-301/unit-04/topic-01/
+[{"src":"/img/figures/guhq-301/unit-04/fig-U4-8.webp","nw":1376},{"src":"/img/figures/guhq-301/unit-04/fig-U4-1.svg","nw":225},{"src":"/img/figures/guhq-301/unit-04/fig-U4-2.svg","nw":279}]
+[{"last":"What the verse does","right":344,"inView":true,"tabindex":-1,"role":null,"aria":null},{"last":"Missing (0)","right":326,"inView":true,"tabindex":0,"role":"region","aria":"Scrollable table, scroll sideways to see all columns"}]
+== topic-02 https://textbook.com.pk/semester-3/guhq-301/unit-04/topic-02/
+[{"src":"/img/figures/guhq-301/unit-04/fig-U4-9.webp","nw":1376},{"src":"/img/figures/guhq-301/unit-04/fig-U4-3.svg","nw":300},{"src":"/img/figures/guhq-301/unit-04/fig-U4-4.svg","nw":217}]
+[{"last":"Missing (0)","right":326,"inView":true,"tabindex":0,"role":"region","aria":"Scrollable table, scroll sideways to see all columns"}]
+== topic-03 https://textbook.com.pk/semester-3/guhq-301/unit-04/topic-03/
+[{"src":"/img/figures/guhq-301/unit-04/fig-U4-10.webp","nw":1376},{"src":"/img/figures/guhq-301/unit-04/fig-U4-5.svg","nw":300},{"src":"/img/figures/guhq-301/unit-04/fig-U4-6.svg","nw":234}]
+[{"last":"The job it does in the ruku'","right":343,"inView":true,"tabindex":0,"role":"region","aria":"Scrollable table, scroll sideways to see all columns"},{"last":"Missing (0)","right":326,"inView":true,"tabindex":0,"role":"region","aria":"Scrollable table, scroll sideways to see all columns"}]
+== unit-assessment https://textbook.com.pk/semester-3/guhq-301/unit-04/unit-assessment/
+[]
+[]
+live assessment article text saved, 14006 chars
+Multiple-choice questions (MCQs)​
+
+Answer the ten multiple-choice questions, then check them. You will see how many are right and which ones to revisit; the right options stay hidden so the check stays useful.
+
+What best describes a ruku'?
+a
+A single verse of the Qur'an
+b
+A paragraph-like semantic unit of the text, marked by ۝
+c
+A chapter of the Qur'an
+d
+A pause mark within a verse
+In 103:1, the word إِنَّ (*innā*) is:
+a
+A preposition meaning "in"
+b
+A noun meaning "mankind"
+c
+An emphasis particle that governs the noun after it
+d
+A verb meaning "to lose"
+Which rendering is a meaning-based translation of 103:2?
+a
+"Indeed, the mankind is in loss"
+b
+"Indeed, mankind is in loss"
+c
+"By the time, indeed"
+d
+"Except those who believed"
+Al-Hilali (2026) describes English translations of the Qur'an as:
+a
+All fully literal
+b
+All fully interpretive
+c
+A spectrum between literal and interpretive, with no translation at either extreme
+d
+Either word-by-word or tafsir
+Which word repeats in 103:3 and signals the verse's paired structure?
+a
+*Al-ʿaṣr*
+b
+*Al-insān*
+c
+*Tawāṣaw*
+d
+*Khusr*
+A pupil reads 113:2-5 without verse 1. What does the pupil miss?
+a
+The list of evils
+b
+The refuge in the Lord of daybreak that the list depends on
+c
+The word *wa-min sharri*
+d
+The name of the surah
+A pupil merges the ع in *ʿaṣr* with alif. What is the best correction?
+a
+Tell the pupil to read faster
+b
+Show the pupil the makhraj of ع and practise the sound slowly
+c
+Ask the pupil to skip the letter
+d
+Tell the pupil that ع and alif are the same letter
+According to Rafei and colleagues (2024), neglecting ruku' divisions can lead to:
+a
+Faster reading
+b
+Semantic discontinuity and reader confusion
+c
+Better memorisation
+d
+More accurate tafsir
+Which pair best shows a meaning-based choice in 103:3?
+a
+*Alladhīna āmanū* rendered as "those who believed"
+b
+*Bi-l-ḥaqqi* rendered as "to truth" after "advised each other"
+c
+*ʿAmilū* rendered as "did"
+d
+*Ṣ-ṣāliḥāt* rendered as "righteous deeds"
+A teacher wants pupils to find the theme of a short surah. Which task best helps?
+a
+Memorise the surah's first verse
+b
+Underline the key words and state the theme in one sentence
+c
+Translate each verse word by word only
+d
+Count the number of verses
+
+Sign in to check your answers
+
+Restricted-response questions (RRQs)​
+In two sentences, explain the difference between a word-by-word and a meaning-based translation, using 103:1-2 as an example. Understand
+Explain, in two or three sentences, why a reader who stops after "Indeed, mankind" in 103:2 has not understood the verse. Understand
+In three sentences, explain why giving each letter its makhraj matters, using one pair of letters that Urdu speakers tend to merge. Understand
+Analyse, in three or four sentences, how the repeated word tawāṣaw in 103:3 shapes the meaning of the verse. Analyze
+Analyse, in three or four sentences, how the shared phrase wa-min sharri connects the verses of 113:1-5. Analyze
+In three sentences, explain Al-Hilali's (2026) spectrum of translation and why no translation is fully literal. Understand
+Name three key words of 103:1-3 and, in two or three sentences, say what theme they carry. Understand
+In three sentences, explain what a ruku' is and why Rafei and colleagues (2024) call it a semantic unit. Understand
+Analyse, in three or four sentences, how two verses of Surah al-Kawthar (108) support its theme. Analyze
+Analyse, in three or four sentences, how the verses of 102:1-8 move from warning to accountability. Analyze
+Extended-resp
+== https://quran.com/108 visible text mentions ruku: false; Sign in | Surah | Verse | Juz | Page |  | Tip: try navigating withctrlK |  | 108. Al-Kawthar |  | Page 602 |  | Juz 30 / Hizb 60 |  | Verse by Verse | Reading | 108. Surah Al-Kawthar | The Abundance |  | Read and listen to the full Surah Al-Kawthar (Chapter 108), consisting of 3 verses. Revealed in Mecca (Juz 30), it includes complete Arabic text with diacritics, translations, tafsirs, word-by-word meaning, and audio by Maher Al-Muaiq
+== https://quran.com/113 visible text mentions ruku: false; Sign in | Surah | Verse | Juz | Page |  | Tip: try navigating withctrlK |  | 113. Al-Falaq |  | Page 604 |  | Juz 30 / Hizb 60 |  | Verse by Verse | Reading | 113. Surah Al-Falaq | The Daybreak |  | Read and listen to the full Surah Al-Falaq (Chapter 113), consisting of 5 verses. Revealed in Mecca (Juz 30), it includes complete Arabic text with diacritics, translations, tafsirs, word-by-word meaning, and audio by Maher Al-Muaiqly, Abd
+finished 2026-12-10T11:09:47.678Z

@@ -1,0 +1,30 @@
+Qur'an API check (api.quran.com v4, translation 20 = Saheeh International), retrieved 2026-12-10. All requests returned HTTP 200 data.
+
+102:1 ruku_number=546 |  أَلْهَىٰكُمُ ٱلتَّكَاثُرُ | Competition in [worldly] increase diverts you
+102:2 ruku_number=546 | حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ | Until you visit the graveyards.
+102:3 ruku_number=546 | كَلَّا سَوْفَ تَعْلَمُونَ | No! You are going to know.
+102:4 ruku_number=546 | ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ | Then, no! You are going to know.
+102:5 ruku_number=546 | كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ | No! If you only knew with knowledge of certainty...
+102:6 ruku_number=546 | لَتَرَوُنَّ ٱلْجَحِيمَ | You will surely see the Hellfire.
+102:7 ruku_number=546 | ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ | Then you will surely see it with the eye of certainty.
+102:8 ruku_number=546 | ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ | Then you will surely be asked that Day about pleasure.
+103:1 ruku_number=547 |  وَٱلْعَصْرِ | By time,
+103:2 ruku_number=547 | إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ | Indeed, mankind is in loss,
+103:3 ruku_number=547 | إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ | Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.
+107:1 ruku_number=551 |  أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ | Have you seen the one who denies the Recompense?
+107:2 ruku_number=551 | فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ | For that is the one who drives away the orphan
+107:3 ruku_number=551 | وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ | And does not encourage the feeding of the poor.
+107:4 ruku_number=551 | فَوَيْلٌ لِّلْمُصَلِّينَ | So woe to those who pray
+107:5 ruku_number=551 | ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ | [But] who are heedless of their prayer -
+107:6 ruku_number=551 | ٱلَّذِينَ هُمْ يُرَآءُونَ | Those who make show [of their deeds]
+107:7 ruku_number=551 | وَيَمْنَعُونَ ٱلْمَاعُونَ | And withhold [simple] assistance.
+108:1 ruku_number=552 |  إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ | Indeed, We have granted you, [O Muḥammad], al-Kawthar.
+108:2 ruku_number=552 | فَصَلِّ لِرَبِّكَ وَٱنْحَرْ | So pray to your Lord and offer sacrifice [to Him alone].
+108:3 ruku_number=552 | إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ | Indeed, your enemy is the one cut off.
+113:1 ruku_number=557 |  قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ | Say, "I seek refuge in the Lord of daybreak
+113:2 ruku_number=557 | مِن شَرِّ مَا خَلَقَ | From the evil of that which He created
+113:3 ruku_number=557 | وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ | And from the evil of darkness when it settles
+113:4 ruku_number=557 | وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ | And from the evil of the blowers in knots
+113:5 ruku_number=557 | وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ | And from the evil of an envier when he envies."
+
+ruku_number for the single-ruku surahs the unit names: 103=547 108=552 112=556 113=557; 105-114 = 549-558, one per surah. 16:71-76 all ruku 233.
