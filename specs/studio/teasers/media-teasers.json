@@ -4796,9 +4796,14 @@
      "state": "scripted",
      "at": "2026-12-02T10:44:16.691Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-10T19:32:23.088Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "b5ebef712df39ed44a66a73db16c195c46cd5eda0820f621a62d4a982004d73c"
+   "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061"
   },
   {
    "key": "gcce-400-ur",
