@@ -11,7 +11,7 @@
 - [x] T006 Long-cooling and queued-forever digest lines (FR-005) (#1092)
 - [x] T007 `crew doctor` preflight, tick at 14:45 PKT (FR-006) (#1093)
 - [x] T008 Per-channel stops in control.json, enforced in `pace()` and auto-merge (FR-007) (#1094)
-- [ ] T009 Metrics digest (FR-008) (#1095)
+- [x] T009 Metrics digest (FR-008) (#1095)
 
 ## Phase 2: governed door and least privilege
 - [ ] T010 Outward action ledger and `scripts/media/youtube.mjs` wrapper (FR-009) (#1096)
