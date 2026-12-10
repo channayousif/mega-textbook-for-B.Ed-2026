@@ -1,0 +1,270 @@
+{
+ "course": "EFPC-411",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "School environment",
+     "definition": "The physical and material setting in which teaching and learning happen. It is the first thing an observer can record, because it is visible, factual and hard to argue with."
+    },
+    {
+     "term": "Routine",
+     "definition": "A repeated, predictable sequence of actions that the school or the class follows without having to decide it each time, such as taking the register or lining up for assembly."
+    },
+    {
+     "term": "Low-inference record",
+     "definition": "An entry that states only what is there, how many and what happens, so a reader can act on it. For example, 58 pupils and 12 textbooks, rather than good resources."
+    },
+    {
+     "term": "Observation sheet",
+     "definition": "A sheet on which an observer records the areas of the school environment, what to note in each and an example entry. Its entries should be factual and low-inference."
+    },
+    {
+     "term": "Classroom climate",
+     "definition": "The felt quality of life in the room: whether pupils seem safe, willing to try and willing to be wrong."
+    },
+    {
+     "term": "Teacher-pupil interaction",
+     "definition": "The pattern of who speaks to whom in the classroom, how often, and about what."
+    },
+    {
+     "term": "Seating arrangement",
+     "definition": "How desks and pupils are placed. It shapes who can see the board, who can talk to whom, and who the teacher can reach."
+    },
+    {
+     "term": "Seating map",
+     "definition": "A drawing of the room from above, with the teacher's position and each pupil's desk marked. The observer adds interaction codes (T-P, P-P, P-T) as they watch."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسکول کا ماحول",
+     "definition": "وہ مادی اور خارجی فضا جس میں تدریس اور سیکھنے کا عمل واقع ہوتا ہے۔ یہ پہلی چیز ہے جسے مشاہدہ کار ریکارڈ کر سکتا ہے، کیونکہ یہ سامنے اور حقیقت پر مبنی ہوتی ہے۔"
+    },
+    {
+     "term": "معمول",
+     "definition": "ایک بار بار دہرایا جانے والا اور پیش قیاسی عمل جس پر اسکول یا کلاس بغیر ہر بار فیصلہ کیے عمل کرتی ہے، جیسے حاضری لگانا یا اسمبلی کے لیے قطار بنانا۔"
+    },
+    {
+     "term": "کم استنتاجی اندراج",
+     "definition": "ایسا اندراج جو صرف یہ بتائے کہ کیا موجود ہے، کتنا ہے اور کیا ہوتا ہے، تاکہ قاری اس پر رائے قائم کر سکے۔ مثلاً 58 طلبہ اور 12 کتب، نہ کہ اچھے وسائل۔"
+    },
+    {
+     "term": "مشاہداتی شیٹ",
+     "definition": "وہ شیٹ جس پر مشاہدہ کار اسکول کے ماحول کے شعبے، ہر شعبے میں نوٹ کرنے کی چیزیں اور ایک نمونہ اندراج درج کرتا ہے۔ اندراجات حقیقت پر مبنی اور کم استنتاجی ہونے چاہئیں۔"
+    },
+    {
+     "term": "کلاس روم کا ماحول",
+     "definition": "کمرے میں زندگی کے احساس کا نام: آیا طلبہ محفوظ محسوس کرتے ہیں، کوشش کرنے پر آمادہ ہیں اور غلطی ہونے سے خوفزدہ نہیں ہوتے۔"
+    },
+    {
+     "term": "استاد اور شاگرد کا تعامل",
+     "definition": "اس نمونے کا نام کہ کلاس روم میں کون کس سے، کتنی بار اور کس بارے میں گفتگو کرتا ہے۔"
+    },
+    {
+     "term": "بٹھک کا انتظام",
+     "definition": "میزیں اور طلبہ کس طرح بیٹھے ہیں۔ یہ طے کرتا ہے کہ کون تختہ دیکھ سکتا ہے، کون کس سے بات کر سکتا ہے، اور استاد کس تک آسانی سے پہنچ سکتا ہے۔"
+    },
+    {
+     "term": "بٹھک کا نقشہ",
+     "definition": "کمرے کا اوپر سے بنایا گیا خاکہ جس میں استاد اور ہر طالب علم کی نشست نشان زد ہوتی ہے۔ مشاہدے کے دوران مشاہدہ کار اس پر تعاملی کوڈز (T-P، P-P، P-T) درج کرتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Lesson objective",
+     "definition": "A statement of what pupils will be able to do by the end of the lesson, not what the teacher will cover. 'Adding two-digit numbers' is a topic, not an objective."
+    },
+    {
+     "term": "Teaching method and strategy",
+     "definition": "The actual way the teacher teaches, recorded as what was done rather than as a label. 'Good teaching' is not a record."
+    },
+    {
+     "term": "Teaching aid",
+     "definition": "A material used in the lesson, such as the textbook, the chalkboard, concrete objects, charts and low-cost materials made from local resources. An aid that stays in the teacher's bag is not used."
+    },
+    {
+     "term": "Pupil participation",
+     "definition": "What pupils actually do in the lesson. An observer counts how many answer, who they are, how long they think before answering and how many are off task."
+    },
+    {
+     "term": "Wait time",
+     "definition": "The time pupils are given to think after the teacher asks a question and before an answer is taken."
+    },
+    {
+     "term": "Teacher-centred and student-centred strategies",
+     "definition": "Two kinds of teaching strategy that the HEC guide on general methods of teaching names as part of the vocabulary for what an observer will see."
+    },
+    {
+     "term": "Proforma",
+     "definition": "A prepared recording form used to document the observation of three to four lessons, with the same focus areas noted every time."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سبقی مقصد",
+     "definition": "یہ واضح کرتا ہے کہ اختتام پر طلبہ کیا کرنے کے قابل ہوں گے، نہ کہ یہ کہ استاد کیا پڑھائے گا۔ 'دو ہندسوں کا جمع' ایک موضوع ہے، مقصد نہیں۔"
+    },
+    {
+     "term": "تدریسی طریقہ اور حکمتِ عملی",
+     "definition": "وہ اصل طریقہ جس سے استاد پڑھاتا ہے، جسے کوئی عام لیبل لگائے بغیر یہ لکھ کر ریکارڈ کیا جائے کہ کیا کیا گیا۔ 'اچھی تدریس' کوئی ریکارڈ نہیں۔"
+    },
+    {
+     "term": "تدریسی معاون",
+     "definition": "سبق میں استعمال ہونے والا مواد، جیسے درسی کتاب، تختہ، ٹھوس اشیاء، چارٹس اور مقامی وسائل سے بنایا گیا کم لاگت مواد۔ جو آلہ استاد کے بستے میں رہے وہ استعمال شدہ نہیں۔"
+    },
+    {
+     "term": "طلبہ کی شرکت",
+     "definition": "وہ اعمال جو طلبہ سبق میں حقیقتاً کرتے ہیں۔ مشاہدہ کار شمار کرتا ہے کہ کتنے جواب دیتے ہیں، وہ کون ہیں، جواب سے پہلے کتنا سوچتے ہیں اور کتنے کام سے لاتعلق ہیں۔"
+    },
+    {
+     "term": "وقفہ تامل",
+     "definition": "استاد کے سوال پوچھنے کے بعد اور جواب لینے سے پہلے طلبہ کو سوچنے کے لیے دیا جانے والا وقت۔"
+    },
+    {
+     "term": "استاد محور اور طالب علم محور حکمتِ عملیاں",
+     "definition": "تدریسی حکمتِ عملی کی دو اقسام جنہیں تدریس کے عمومی طریقوں پر ایچ ای سی کی گائیڈ مشاہدہ کار کے دیکھنے کی چیزوں کی اصطلاحات میں شمار کرتی ہے۔"
+    },
+    {
+     "term": "پروفارما",
+     "definition": "پہلے سے تیار کردہ ریکارڈنگ فارم جس پر تین سے چار اسباق کے مشاہدات قلمبند کیے جاتے ہیں اور ہر بار توجہ کے یکساں پہلو نوٹ کیے جاتے ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Classroom management",
+     "definition": "Everything a teacher does to make learning possible: setting expectations, running routines, moving between activities and responding to behaviour. Discipline is only one part of it."
+    },
+    {
+     "term": "Time on task",
+     "definition": "The share of the lesson in which pupils are actually doing the learning activity. A tally across the lesson gives a fairer picture than one snapshot."
+    },
+    {
+     "term": "Engagement",
+     "definition": "Signs that pupils are thinking: answering, asking, arguing, writing, making mistakes and correcting them. Quiet behaviour alone is not engagement."
+    },
+    {
+     "term": "Assessment",
+     "definition": "Any way a teacher finds out what pupils have learned and then acts on it."
+    },
+    {
+     "term": "Formative assessment",
+     "definition": "Assessment that happens during teaching and changes it."
+    },
+    {
+     "term": "Summative assessment",
+     "definition": "Assessment that reviews learning at the end of a unit or term."
+    },
+    {
+     "term": "Feedback",
+     "definition": "What turns assessment into learning: specific comments that clarify misunderstandings or identify successes. A quiz marked and returned with a comment differs from one never looked at again."
+    },
+    {
+     "term": "Homework check",
+     "definition": "Collecting, marking and returning written work, one of the methods of assessment an observer is likely to see."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جماعتی انتظام",
+     "definition": "ان تمام اقدامات کا مجموعہ جو استاد سیکھنے کو ممکن بنانے کے لیے کرتا ہے: توقعات قائم کرنا، معمولات چلانا، سرگرمیوں کے درمیان منتقلی اور رویوں پر ردعمل۔ نظم و ضبط اس کا صرف ایک حصہ ہے۔"
+    },
+    {
+     "term": "کام پر صرف ہونے والا وقت",
+     "definition": "سبق کا وہ تناسب جس میں طلبہ درحقیقت تعلیمی سرگرمی میں مصروف ہوتے ہیں۔ پورے سبق پر شمار ایک جھلک سے زیادہ منصفانہ تصویر دیتا ہے۔"
+    },
+    {
+     "term": "مشغولیت",
+     "definition": "اس بات کے اشارے کہ طلبہ سوچ رہے ہیں: جواب دینا، سوال پوچھنا، بحث کرنا، لکھنا، غلطیاں کرنا اور ان کی اصلاح کرنا۔ صرف خاموش رویہ مشغولیت نہیں۔"
+    },
+    {
+     "term": "تشخیص",
+     "definition": "وہ ہر طریقہ جس کے ذریعے استاد یہ جانتا ہے کہ طلبہ نے کیا سیکھا ہے اور پھر اس کے مطابق اقدامات کرتا ہے۔"
+    },
+    {
+     "term": "تشکیلی تشخیص",
+     "definition": "وہ تشخیص جو تدریس کے دوران ہوتی ہے اور اسے بدلتی ہے۔"
+    },
+    {
+     "term": "مجموعی تشخیص",
+     "definition": "وہ تشخیص جو یونٹ یا مدت کے اختتام پر سیکھنے کا جائزہ لیتی ہے۔"
+    },
+    {
+     "term": "تاثرات",
+     "definition": "وہ چیز جو جانچ کو سیکھنے کے عمل میں بدلتی ہے: مخصوص تبصرے جو غلط فہمیاں دور کریں یا کامیابیوں کی نشاندہی کریں۔ تبصرے کے ساتھ واپس کیا گیا کوئز اس کوئز سے مختلف ہے جسے دوبارہ نہ دیکھا جائے۔"
+    },
+    {
+     "term": "ہوم ورک کی جانچ",
+     "definition": "تحریری کام جمع کرنا، جانچنا اور واپس کرنا، جو تشخیص کے ان طریقوں میں سے ہے جنہیں مشاہدہ کار دیکھنے کا امکان رکھتا ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Professional conduct",
+     "definition": "The behaviour a teacher shows as a member of a profession: towards pupils, colleagues, parents and the school. It is visible long before a lesson begins and long after it ends."
+    },
+    {
+     "term": "Fairness",
+     "definition": "Whether a teacher calls on the same pupils or lets opportunity move around the room, and whether mistakes may be corrected."
+    },
+    {
+     "term": "Collegiality",
+     "definition": "How the teacher speaks to colleagues, especially about a class or a pupil. Confidentiality is an ethical duty, not a preference."
+    },
+    {
+     "term": "Inclusive practice",
+     "definition": "Teaching that makes sure every pupil can take part and learn. It is wider than disability."
+    },
+    {
+     "term": "Individual differences",
+     "definition": "Differences between pupils that are normal and have many causes. A teacher's task is to respond to them rather than to label them."
+    },
+    {
+     "term": "Complete lesson record",
+     "definition": "A timeline of one lesson from start to end, with the period divided into minutes and each event marked by the focus area it belongs to."
+    },
+    {
+     "term": "Time-on-task tally",
+     "definition": "A count of how many pupils are on task, added to the lesson timeline alongside an interaction count and an inclusion note."
+    }
+   ],
+   "ur": [
+    {
+     "term": "پیشہ ورانہ رویہ",
+     "definition": "وہ طرزِ عمل جو استاد بطور پیشے کے رکن کے طلبہ، رفقائے کار، والدین اور اسکول کے لیے ظاہر کرتا ہے۔ یہ سبق شروع ہونے سے بہت پہلے اور ختم ہونے کے بہت بعد تک عیاں رہتا ہے۔"
+    },
+    {
+     "term": "انصاف پسندی",
+     "definition": "کیا استاد بار بار انہی چند طلبہ کو پکارتا ہے یا مواقع پورے کمرے میں گھومتے ہیں، اور کیا غلطیوں کی اصلاح کا موقع دیا جاتا ہے۔"
+    },
+    {
+     "term": "رفاقت اور ہم کاری",
+     "definition": "استاد رفقائے کار سے کیسی گفتگو کرتا ہے، خاص طور پر کسی کلاس یا طالب علم کے بارے میں۔ راز داری ایک اخلاقی فریضہ ہے، محض ذاتی ترجیح نہیں۔"
+    },
+    {
+     "term": "شمولیتی طریقہ تدریس",
+     "definition": "وہ طرزِ تدریس جو یقینی بناتا ہے کہ ہر طالب علم شرکت کر سکے اور سیکھ سکے۔ اس کا دائرہ معذوری سے کہیں وسیع ہے۔"
+    },
+    {
+     "term": "انفرادی اختلافات",
+     "definition": "طلبہ کے درمیان وہ فرق جو معمول کی بات ہیں اور ان کے کئی اسباب ہوتے ہیں۔ استاد کا کام انہیں نام دینا نہیں بلکہ ان کا جواب دینا ہے۔"
+    },
+    {
+     "term": "مکمل سبق کا ریکارڈ",
+     "definition": "ایک سبق کی آغاز سے اختتام تک ٹائم لائن، جس میں پیریڈ کو منٹوں میں تقسیم کیا جاتا ہے اور ہر واقعہ کو اس کے شعبے کے ساتھ نشان زد کیا جاتا ہے۔"
+    },
+    {
+     "term": "ٹائم آن ٹاسک کی شماری",
+     "definition": "کام میں مصروف طلبہ کی گنتی، جو سبق کی ٹائم لائن میں تعامل کے شمار اور شمولیت کے مشاہداتی نوٹ کے ساتھ شامل کی جاتی ہے۔"
+    }
+   ]
+  }
+ }
+}
