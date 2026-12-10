@@ -133,7 +133,9 @@ States: `planned → scripted → script-approved → clips-generated → clips-
 9. **QG3 + owner.** Check with `list_videos` (private, on the channel), then `T advance <key>
     qa3-pass`. Run `T sheet` and send the owner the must-watch list. On "approve", record
     `gates.owner` (`by: owner`) and advance to `approved`.
-10. **Publish.** Call `update_video privacy_status public`, then
+10. **Publish.** Run `node scripts/media/pacing.mjs check youtube.publish` (a `hold` means stop and
+    hand off with the time; D-2026-0108), call `update_video privacy_status public`, run
+    `node scripts/media/pacing.mjs record youtube.publish`, then
     `T advance <key> public --json '{"published_at":"<ISO>"}'`. Give the owner the
     `pinned_comment` line from `T meta` to pin in YouTube Studio; the MCP has no comment tool. The
     owner can also set the Short's "Related video" there. Then refresh the view counts with

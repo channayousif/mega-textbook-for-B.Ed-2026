@@ -45,12 +45,14 @@ test('outside media hours no lane takes a job', () => {
   for (const stage of OUTSIDE_SERVICE_STAGES) assert.deepEqual(pickLane({ stage }, { ...open, open: false }), { wait: 'media hours closed' }, stage);
 });
 
-test('a lane waits when its paced channel has no room today; publishing spends nothing paced', () => {
+test('a lane waits when its paced channel has no room; publishing is paced (D-2026-0108)', () => {
   const full = { ...open, room: () => false };
   assert.match(pickLane({ stage: 'studio_media' }, full).wait, /notebook daily cap reached, notebook2 daily cap reached/);
   assert.match(pickLane({ stage: 'social_roundup' }, full).wait, /social daily cap reached/);
-  assert.deepEqual(pickLane({ stage: 'studio_publish' }, full), { lane: 'youtube' });
-  assert.deepEqual(pickLane({ stage: 'media_publish' }, full), { lane: 'youtube' });
+  assert.match(pickLane({ stage: 'studio_publish' }, full).wait, /youtube daily cap reached/);
+  assert.match(pickLane({ stage: 'media_publish' }, full).wait, /youtube daily cap reached/);
+  assert.deepEqual(laneChannels('studio_publish', 'youtube'), ['youtube.publish']);
+  assert.deepEqual(pickLane({ stage: 'studio_publish' }, { ...open, room: (ch) => ch === 'youtube.publish' }), { lane: 'youtube' });
   // a studio job can still upload finished items when NotebookLM is spent, and the reverse
   assert.deepEqual(laneChannels('studio_media', 'notebook'), ['nlm.studio', 'youtube.upload']);
   assert.deepEqual(pickLane({ stage: 'studio_media' }, { ...open, room: (ch) => ch === 'youtube.upload' }), { lane: 'notebook' });

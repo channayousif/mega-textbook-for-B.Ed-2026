@@ -17,7 +17,9 @@ import { socialDue, ROUNDUP_HOUR_PKT } from '../../scripts/crew/social.mjs';
 // use a same-day 09:00-15:00 window (`lim`) so they also cover windows that do not wrap.
 
 const pkt = (iso) => Date.parse(`${iso}+05:00`); // a PKT wall-clock time as epoch ms
-const lim = { hours: { start: 9, end: 15 }, cycleDay: 1, channels: { ...DEFAULTS.channels } };
+// The gap and cap mechanics are tested on a fixed fixture channel (the 2026-11-24 gflow.image values),
+// so a change to the defaults (D-2026-0108) does not rewrite these tests; the defaults have their own.
+const lim = { hours: { start: 9, end: 15 }, cycleDay: 1, channels: { ...DEFAULTS.channels, 'gflow.image': { gapMs: 90e3, jitterMs: 60e3, perHourCount: 12, perDayCount: 40 } } };
 const dlim = { ...lim, hours: { ...DEFAULTS.hours } };
 const ev = (...items) => items.map(([iso, units = 1]) => ({ at: pkt(iso), units }));
 const noJitter = () => 0;
@@ -161,4 +163,19 @@ test('every outside-service stage exists, and the roundup runs inside media hour
   assert.equal(socialDue({ on: true, now: new Date(pkt('2026-11-24T10:00:00')), toPublish: 1, hours }), null);
   assert.equal(socialDue({ on: true, now: new Date(pkt('2026-11-24T20:00:00')), toPublish: 1, hours }), 'publish');
   assert.equal(socialDue({ on: true, now: new Date(pkt('2026-11-25T07:00:00')), toPublish: 1, hours }), 'publish');
+});
+
+test('D-2026-0108: Flow and YouTube defaults keep a person\'s pace; publishing is paced one at a time', () => {
+  const c = DEFAULTS.channels;
+  for (const ch of ['gflow.video', 'gflow2.video']) assert.ok(c[ch].gapMs >= 6 * 60e3 && c[ch].perHourCount <= 5, ch);
+  for (const ch of ['gflow.image', 'gflow2.image']) assert.ok(c[ch].gapMs >= 4 * 60e3 && c[ch].perDayCount <= 30, ch);
+  assert.ok(c['youtube.upload'].gapMs >= 60 * 60e3 && c['youtube.upload'].perDayCount <= 4);
+  assert.ok(CHANNELS.includes('youtube.publish') && CHANNELS.includes('youtube.update'));
+  const dl = { hours: { ...DEFAULTS.hours }, cycleDay: 1, channels: { ...c } };
+  // A unit's six approved videos do not go public together: the second is a hold, not a sleep, and
+  // the one-an-hour cap is the later limit, so it waits until 21:00.
+  const p = decide('youtube.publish', { events: ev(['2026-11-24T20:00:00']), nowMs: pkt('2026-11-24T20:01:00'), lim: dl, random: noJitter });
+  assert.equal(p.ok, false);
+  assert.equal(p.resetAt, new Date(pkt('2026-11-24T21:00:00')).toISOString());
+  assert.equal(decide('youtube.publish', { events: ev(['2026-11-24T20:00:00']), nowMs: pkt('2026-11-24T21:00:01'), lim: dl, random: noJitter }).ok, true);
 });

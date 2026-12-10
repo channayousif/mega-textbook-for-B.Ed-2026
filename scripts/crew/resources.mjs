@@ -43,10 +43,11 @@ export const laneOf = (j) => j.lane ?? stageLanes(j.stage)?.[0] ?? null;
 
 /**
  * Paced channels a job on this lane spends; it may launch when ANY of them has room today.
- * An empty list means the job spends nothing paced (setting a video public, placing links).
+ * An empty list means the job spends nothing paced.
  */
 export function laneChannels(stage, lane) {
-  if (stage === 'media_publish' || stage === 'studio_publish') return [];
+  // Setting a video public is paced one at a time (D-2026-0108).
+  if (stage === 'media_publish' || stage === 'studio_publish') return ['youtube.publish'];
   // Clips try the first account, then the second (producers/index.mjs REGISTRY.clip): either has room.
   if (lane === 'flow') return stage === 'teaser_clips' ? ['gflow.video', 'gflow2.video'] : ['gflow.image'];
   if (lane === 'flow2') return ['gflow2.image'];
