@@ -11,4 +11,6 @@ exec 9>"$STATE/tick.lock"
 flock -n 9 || exit 0
 export PATH="$HOME/.local/bin:$HOME/.nvm/versions/node/v22.22.1/bin:$PATH"
 # Same key-only subshell as tick.sh: crew workers never inherit the service key.
-( set -a; . "$STATE/signoff.env"; set +a; node scripts/crew/decisions-sync.mjs --in-tick 2>&1 | grep -vE 'MODULE_TYPELESS|eliminate this warning|Reparsing as ES module|trace-warnings' | grep -v 'item(s) waiting on the owner$' ) || echo "decisions-fast failed"
+# Only the sync's exit status counts; the filter below finds nothing on a quiet run, which is fine.
+out=$( set -a; . "$STATE/signoff.env"; set +a; node scripts/crew/decisions-sync.mjs --in-tick 2>&1 ) || echo "decisions-fast failed"
+printf '%s\n' "$out" | grep -vE 'MODULE_TYPELESS|eliminate this warning|Reparsing as ES module|trace-warnings|item\(s\) waiting on the owner$|^\(Use `node' || true
