@@ -1,0 +1,85 @@
+---
+id: crew-efmp-301-u04-pack_make-t01
+title: crew pack_make EFMP-301 unit 4
+stage: misc
+date: 2026-12-10
+surface: agent
+model: claude_crew
+feature: efmp-301
+branch: crew/efmp-301-u04-pack_make-t01
+user: crew
+command: crew pack_make
+labels: ["crew", "claude_crew", "pack_make"]
+links:
+  spec: specs/content/efmp-301/content-spec.md
+  ticket: null
+  adr: null
+  pr: null
+files:
+ - specs/studio/packs/efmp-301/unit-04/topic-01/cuts.json
+tests:
+ - npm run check:content
+---
+
+## Prompt
+
+# Crew job efmp-301-u04-pack_make-t01
+
+You are the claude_crew worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/efmp-301-u04-pack_make-t01`.
+Read AGENTS.md first and obey it (CLAUDE.md only imports it): no em dash (U+2014) anywhere, heavy commands only through `scripts/heavy.sh`, never run `npm run build`, a dev server or the Playwright e2e suite (a review job may run `scripts/render-inspect.mjs` only with `--base https://textbook.com.pk`, never against a local server), keep all scratch files inside your worktree (for example `.crew/`), never use `/tmp`. Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` and again with `--ci-fonts` (the CI fallback face) on every added or edited SVG until both exit 0. `static/content-status.json` is git-ignored: run `npm run build:content-status` right before `npm run check:content` and never look it up through git, never mark G3/G5 done, never self-sign or use
+human initials, never edit the style guide, constitution, ADRs, gate scripts, catalog or an approved content-spec. After changing any English unit file, or any file under `specs/content/<course>/` that names the unit (its figures manifest, sources, coverage, concepts and `translations/unit-NN/`; `reviews/` and `intake/` do not count), the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.
+
+## Task
+The owner APPROVED the cut points of this pack (web, 2026-12-08T18:07:34.960Z). First check that the sha256 of `specs/studio/packs/efmp-301/unit-04/topic-01/cuts.json` is f226d3ba8c7e2a0a9e868a4509944997082bb8b0ad6c818af30e6ef4256eb07f; if it is not, the file changed after the owner decided: change nothing for this gate, stop and print one CREW-HANDOFF line saying so. Then record that approval, which is the owner's and not yours: `node scripts/media/pack/debrand.mjs confirm specs/studio/packs/efmp-301/unit-04/topic-01/cuts.json --by "curriculum owner (web 2026-12-08)"`. Then continue as below. Work the content pack for EFMP-301 Unit 4 Topic 1 (studio-pack skill), phase pack_make: the NotebookLM pack, the long-form lesson and the Shorts. Start with `node scripts/media/pack/pack.mjs status efmp-301 4 1` and do each next step it names, in order, until a stage waits for the owner, the phase ends, or a producer holds. Follow the skill for each step: prompts in `specs/studio/prompts/pack/`, the Gemini skills in `specs/studio/gemini/skills/` through `scripts/media/pack/gemini-task.mjs` (always Neon), images through `scripts/generate-illustration.mjs`, voices and sound effects through `scripts/media/pack/elevenlabs.mjs` (free plan: short lines only, credit line in descriptions). Never approve the script, cut points, Shorts or publication on your own judgement: those are the owner's, and you only record a decision this brief names as the owner's (`pack.mjs approve-script`, `debrand.mjs confirm`, highlights approval, the private spot-check). Every claim must trace to the topic page. Upload only PRIVATE. Before every YouTube upload run `node scripts/media/pacing.mjs check youtube.upload`: if it prints `hold`, upload nothing more, keep the ledger at the state reached, print one CREW-HANDOFF line with the next allowed time and stop. Right after each successful upload run `node scripts/media/pacing.mjs record youtube.upload`. Before every NotebookLM `studio_create` run `node scripts/media/pacing.mjs check nlm.studio`: on `hold`, create nothing more, print one CREW-HANDOFF line with the next allowed time and stop. Right after each successful creation run `node scripts/media/pacing.mjs record nlm.studio`. A hold is normal: stop with one CREW-HANDOFF line naming the next allowed time. Run every long step (Gemini task, render, `scripts/heavy.sh` jobs) in the foreground and wait for it in this turn: you cannot receive background notifications, and ending your turn while a step runs kills the job (EFMP-301 4.1, 2026-12-09). If a step outlasts one command timeout, rerun its status check until it ends. Reuse renders an earlier attempt left in ~/studio-media/packs/ for this topic instead of making them again. Finish with `node scripts/media/pack/pack.mjs sync efmp-301 4 1` and print one CREW-HANDOFF line with what now waits for the owner. Commit the pack's text files and your PHR. Never make a video public, unlisted or scheduled: every upload is `privacy_status: private` and only the owner's `crew publish` starts the one job that may publish (FR-013).
+
+Follow `.claude/skills/studio-pack/SKILL.md` exactly; read it and every file it references before starting.
+
+## Scope
+EFMP-301 Unit 4 Topic 1 content pack only: `specs/studio/packs/efmp-301/unit-04/topic-01/`, its static assets under `static/studio/efmp-301/unit-04/topic-01/`, its rows in `specs/studio/efmp-301/unit-04.json`, plus your PHR. Video, audio and images in progress live under ~/studio-media/packs and never enter git.
+
+## Continue, do not restart
+Earlier attempts may have left work on this branch. Check `git log origin/main..HEAD` and `git status` and build on it.
+
+## Done when
+1. `npm run check:content` reports no finding that origin/main does not also report (run it, read every
+   failure, fix those in your scope, rerun). Findings that already exist on main belong to other jobs.
+2. All work is committed on this branch with a conventional commit message. Do not push and do not open a PR.
+3. Your final output ends with one line: `CREW-SUMMARY: <what you changed, in one sentence>`.
+4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
+   (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
+
+## Notes from earlier jobs on this unit
+- (efmp-301-u04-pack_make, pack_make, claude_crew) Owner gate next: confirm the cut points in `specs/studio/packs/efmp-301/unit-04/topic-01/cuts.json` (unconfirmed), then `debrand.mjs render`, Gemini Task (Neon, pack-lesson skill) and `frame.mjs` can run for the long-form.
+- (efmp-301-u04-pack_make, pack_make, claude_crew) Pack notebook `1e96e7a1-5349-45aa-aeeb-dfba0387a4de` (alias `efmp301-u4-t1-pack`, default nlm profile); artifacts in `~/studio-media/packs/efmp-301/unit-04/topic-01/notebooklm/`. NotebookLM logins expired three times, refresh with `scripts/media/nlm-health.mjs`.
+- (efmp-301-u04-pack_make, pack_make, claude_crew) Watch-outs: the mind map adds a fourth audit step ("Implement structural change") beyond the page's three passes; the overview used the default video style because `studio_create`'s `custom_prompt` only reaches reports (use `focus_prompt`/`video_style_prompt` next time).
+- (efmp-301-u04-studio_publish, studio_publish, claude_crew) The QG3 playlist/embed check for the five items stays deferred to the placement build, as the earlier job recorded; no playlist helper exists in `scripts/`, so a `list_videos` query per title only confirms status, not playlist membership.
+- (efmp-301-u04-studio_publish, studio_publish, claude_crew) The `t3-en-audio-p1` QG2 note about the zero-money line is stale (`docs/semester-1/efmp-301/unit-04/topic-03.mdx:131` does say it); left as recorded rather than rewriting review evidence.
+
+
+## Response snapshot
+
+Stopped at the owner-gate sha256 check for EFMP-301 Unit 4 Topic 1 because cuts.json changed after approval; no files were changed and nothing was committed.
+
+## Outcome
+
+- Impact: pack_make for EFMP-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 1 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
+
+## Handoff (for CEO and agents)
+
+- Shipped / changed: Stopped at the owner-gate sha256 check for EFMP-301 Unit 4 Topic 1 because cuts.json changed after approval; no files were changed and nothing was committed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - cuts.json on disk (sha256 6d5d9b39d6d6afdf130af4debe1024d4388a16e511e7bf2c94d21bd5e1fedda1) no longer matches the owner-approved sha f226d3ba8c7e2a0a9e868a4509944997082bb8b0ad6c818af30e6ef4256eb07f because an earlier attempt left an uncommitted debrand confirm (confirmed_by/confirmed_at only, cut points identical to HEAD); I changed nothing and stopped at the gate, so a human must reconcile that leftover before pack_make can resume.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
