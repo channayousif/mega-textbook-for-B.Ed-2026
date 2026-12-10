@@ -4334,7 +4334,7 @@
    "id": "efmp-408",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4363,6 +4363,12 @@
      "by": "Qwen QG3",
      "date": "2026-12-02",
      "notes": "list_videos: MeJmFE1Bo4A is on the channel private, title and description match the ledger meta exactly after bidi normalisation (65 and 2968 chars), thumbnail URL served, published_at 2026-12-02T12:34:01Z; update_video reported teaser playlist PLCJn7gAoYIJs and contains_synthetic_media success. The tool returns no duration and no playback stats, and a private Short cannot be opened without the owner sign-in, so this Short has NOT been watched: playback, Short-format registration and the publish decision stay with the owner (crew publish efmp-408-ur)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-02",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -4657,13 +4663,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-02T12:38:27.312Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T17:01:31.679Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T17:01:48.357Z"
     }
    ],
    "script_sha256": "7c3684b935012c877eeb225a0830ae31c9e1087c60df94c6e82b0c2793e67f01",
    "encoded_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.mp4",
    "thumbnail_file": "~/studio-media/teasers/efmp-408/ur/efmp-408-ur.thumb.jpg",
    "youtube_id": "MeJmFE1Bo4A",
-   "uploaded_at": "2026-12-02T12:33:30Z"
+   "uploaded_at": "2026-12-02T12:33:30Z",
+   "published_at": "2026-12-10T17:01:48Z"
   },
   {
    "key": "efmp-409-ur",
