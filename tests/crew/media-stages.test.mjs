@@ -182,3 +182,12 @@ test('pack_prep writes text in the text slots; pack_make and pack_finish hold a 
   assert.deepEqual(stageLanes('pack_make'), ['notebook', 'notebook2']);
   assert.deepEqual(stageLanes('pack_finish'), ['notebook', 'notebook2']);
 });
+
+test('limitMedia: pack script drafts run side by side, pack video phases one at a time', () => {
+  const prep = (topic) => ({ stage: 'pack_prep', course: 'GENG-300', unit: 1, topic });
+  const make = (course, topic) => ({ stage: 'pack_make', course, unit: 1, topic });
+  assert.equal(limitMedia([prep(2), prep(3)], []).length, 2);
+  assert.equal(limitMedia([make('GENG-300', 1), make('GENG-300', 3)], []).length, 1);
+  assert.equal(limitMedia([make('GENG-300', 1)], [make('EFMP-301', 1)]).length, 0);
+  assert.equal(limitMedia([prep(3)], [make('EFMP-301', 1)]).length, 1);
+});

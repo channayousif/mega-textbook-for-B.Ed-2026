@@ -249,6 +249,14 @@ buttons queue the same command. `scripts/crew/decisions-sync.mjs` (run by `tick.
 sign-off key) applies queued decisions through `crew.mjs cmd ... --via web --json`, refuses a
 decision made on an older version of the item, marks it applied or refused with the reply, and
 pushes the fresh list (`owner_queue`). Approvals made there show `via: "web"` in `media.json`.
+Between ticks, `scripts/crew/decisions-fast.sh` (cron every 3 minutes, skips while `tick.lock` is
+held) runs the same sync, so a decision is applied within minutes; the next tick plans the job that
+follows from it. Content pack gates (script, cut points, Shorts) are decided on
+`/app/admin/content-packs`, which lists every waiting gate at the top and shows a decision already
+made as "Decided, crew working" until the next pack job syncs the pack.
+
+Install line (crontab):
+`1-59/3 * * * * /home/a2ahs/crew-system/scripts/crew/decisions-fast.sh >> /home/a2ahs/.crew/mega-book/cron.log 2>&1`
 
 - `C-007 merge` / `C-007 hold` / `C-007 yes ...`: answer a decision (free text after it is kept).
 - `crew status`, `crew pause`, `crew resume`, `crew prioritise EFMP-305`, `crew stop <job>`,

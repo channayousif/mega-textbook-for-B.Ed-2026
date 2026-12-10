@@ -80,6 +80,10 @@ test('jobs writing one ledger are kept apart; a running job holds its lane', () 
   assert.equal(ledgerOf({ stage: 'media_assemble', course: 'B' }), 'teasers');
   assert.equal(ledgerOf({ stage: 'studio_media', course: 'EFMP-301', unit: 4 }), 'studio:EFMP-301#4');
   assert.equal(ledgerOf({ stage: 'studio_publish', course: 'EFMP-301', unit: 4 }), 'studio:EFMP-301#4');
+  assert.equal(ledgerOf({ stage: 'pack_prep', course: 'GENG-300', unit: 1, topic: 2 }), 'pack:GENG-300#1#2');
+  assert.notEqual(ledgerOf({ stage: 'pack_prep', course: 'GENG-300', unit: 1, topic: 3 }), ledgerOf({ stage: 'pack_prep', course: 'GENG-300', unit: 1, topic: 2 }));
+  assert.equal(ledgerOf({ stage: 'pack_make', course: 'EFMP-301', unit: 4, topic: 1 }), 'packs');
+  assert.equal(ledgerOf({ stage: 'pack_finish', course: 'GENG-300', unit: 1, topic: 1 }), 'packs');
   assert.equal(ledgerOf({ stage: 'illustrate', course: 'A', unit: 1 }), null);
   assert.equal(laneOf({ stage: 'illustrate', lane: 'codex' }), 'codex');
   assert.equal(laneOf({ stage: 'illustrate' }), 'agy'); // launched before lanes existed
