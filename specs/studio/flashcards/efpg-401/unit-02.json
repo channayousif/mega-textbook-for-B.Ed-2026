@@ -1,0 +1,356 @@
+{
+ "course": "EFPG-401",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Prose lesson",
+     "definition": "A lesson that teaches a continuous English text such as a story, an essay or an informational passage. The aim is to help pupils read and understand it in English, not to translate it."
+    },
+    {
+     "term": "Warm-up",
+     "definition": "The first stage of a prose lesson. It connects the lesson to pupils' lives with a picture, two or three simple questions and an introduction to the topic in English."
+    },
+    {
+     "term": "New words",
+     "definition": "The stage where the teacher pre-teaches four to six words pupils cannot guess from the text, each in a simple English sentence. A short, well-taught set is better than a long list."
+    },
+    {
+     "term": "Model reading",
+     "definition": "The teacher reads the text aloud with natural expression while pupils follow in their books. It models pronunciation, pausing and intonation. Read once without stopping to explain."
+    },
+    {
+     "term": "Silent reading",
+     "definition": "Pupils read the text silently at their own pace. It is the heart of the lesson because each pupil can focus on meaning without the pressure of performing aloud."
+    },
+    {
+     "term": "Comprehension questions",
+     "definition": "Questions asked after reading that move from literal to inferential to personal response. A good set has all three types."
+    },
+    {
+     "term": "Literal question",
+     "definition": "A comprehension question that checks facts stated in the text, for example \"Who found the axe?\""
+    },
+    {
+     "term": "Inferential question",
+     "definition": "A comprehension question that asks pupils to read between the lines, for example \"Why did the woodcutter refuse the gold axe?\""
+    },
+    {
+     "term": "Personal response question",
+     "definition": "A comprehension question that asks for the pupil's own view, for example \"Would you have returned the axe? Why?\""
+    },
+    {
+     "term": "Follow-up",
+     "definition": "The last stage of a prose lesson, in which pupils use the text for a short speaking or writing task, such as retelling the story in pairs."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نثری درس",
+     "definition": "ایسا درس جو مسلسل انگریزی عبارت، جیسے کہانی، مضمون یا معلوماتی عبارت، پڑھاتا ہے۔ مقصد بچوں کو اسے انگریزی میں پڑھنے اور سمجھنے میں مدد دینا ہے، ترجمہ کرنا نہیں۔"
+    },
+    {
+     "term": "گرم جوشی",
+     "definition": "نثری درس کا پہلا مرحلہ۔ یہ تصویر، دو یا تین سادہ سوالات اور انگریزی میں موضوع کے تعارف سے سبق کو بچوں کی زندگی سے جوڑتا ہے۔"
+    },
+    {
+     "term": "نئے الفاظ",
+     "definition": "وہ مرحلہ جس میں استاد چار سے چھ ایسے الفاظ پہلے سکھاتا ہے جو بچے عبارت سے اندازہ نہ لگا سکیں، ہر ایک سادہ انگریزی جملے میں۔ مختصر اور اچھی طرح سکھائی گئی فہرست لمبی فہرست سے بہتر ہے۔"
+    },
+    {
+     "term": "ماڈل خوانی",
+     "definition": "استاد قدرتی تاثرات کے ساتھ عبارت بلند آواز سے پڑھتا ہے اور بچے کتابوں میں پیروی کرتے ہیں۔ یہ تلفظ، وقفے اور لب و لہجے کا نمونہ پیش کرتی ہے۔ ایک بار بغیر رکے پڑھیں۔"
+    },
+    {
+     "term": "خاموش خوانی",
+     "definition": "بچے عبارت خاموشی سے اپنی رفتار سے پڑھتے ہیں۔ یہ سبق کا دل ہے کیونکہ ہر بچہ بلند آواز سے ادا کرنے کے دباؤ کے بغیر مفہوم پر توجہ دے سکتا ہے۔"
+    },
+    {
+     "term": "تفہیمی سوالات",
+     "definition": "پڑھنے کے بعد پوچھے جانے والے سوالات جو صریح سے استنباطی اور ذاتی جواب کی طرف بڑھتے ہیں۔ ایک اچھے مجموعے میں تینوں اقسام ہوتی ہیں۔"
+    },
+    {
+     "term": "صریح سوال",
+     "definition": "ایسا تفہیمی سوال جو عبارت میں موجود حقائق کی جانچ کرتا ہے، مثلاً \"Who found the axe?\"۔"
+    },
+    {
+     "term": "استنباطی سوال",
+     "definition": "ایسا تفہیمی سوال جو بچوں سے لکیروں کے درمیان پڑھنے کو کہتا ہے، مثلاً \"Why did the woodcutter refuse the gold axe?\"۔"
+    },
+    {
+     "term": "ذاتی جواب کا سوال",
+     "definition": "ایسا تفہیمی سوال جو بچے کی اپنی رائے مانگتا ہے، مثلاً \"Would you have returned the axe? Why?\"۔"
+    },
+    {
+     "term": "بعد کا کام",
+     "definition": "نثری درس کا آخری مرحلہ جس میں بچے عبارت کو مختصر بولنے یا لکھنے کے کام کے لیے استعمال کرتے ہیں، جیسے جوڑوں میں کہانی دوبارہ بیان کرنا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Poetry lesson",
+     "definition": "A lesson that teaches a poem, a short, patterned text. A poem is a different kind of text from prose, so it needs a different kind of lesson."
+    },
+    {
+     "term": "Poem",
+     "definition": "A short, patterned text that uses rhythm, rhyme and imagery to express feeling and meaning. It is not a prose passage with line breaks."
+    },
+    {
+     "term": "Rhythm",
+     "definition": "One of the features a poem uses to express feeling and meaning. Pupils mark it by tapping the beat."
+    },
+    {
+     "term": "Rhyme",
+     "definition": "One of the features a poem uses to express feeling and meaning. Pupils identify the rhyming words, such as street and feet."
+    },
+    {
+     "term": "Imagery",
+     "definition": "One of the features a poem uses to express feeling and meaning. The teacher discusses the pictures the poem creates in the mind."
+    },
+    {
+     "term": "Memorisation",
+     "definition": "Learning a poem by heart. It can be a valuable result of a poetry lesson, but it is not the main aim."
+    },
+    {
+     "term": "Listening and enjoyment",
+     "definition": "The first stage of a poetry lesson. The teacher reads the poem twice while pupils listen with books closed. It is about enjoyment, not explanation."
+    },
+    {
+     "term": "Understanding the poem",
+     "definition": "The second stage of a poetry lesson. The poem is read again and the work is on meaning: difficult words are explained in context and questions move from literal to inferential."
+    },
+    {
+     "term": "Reading, responding and performing",
+     "definition": "The third stage of a poetry lesson. Pupils read aloud in chorus and then individually, tap the rhythm, find the rhyming words and talk about one image they liked."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شاعری کا درس",
+     "definition": "ایسا درس جو نظم پڑھاتا ہے، یعنی مختصر اور منظم عبارت۔ نظم نثر سے مختلف قسم کی عبارت ہے، اس لیے اسے مختلف قسم کا درس چاہیے۔"
+    },
+    {
+     "term": "نظم",
+     "definition": "ایک مختصر، منظم عبارت جو تال، قافیہ اور خیالِ تصویری کے ذریعے جذبات اور مفہوم کا اظہار کرتی ہے۔ یہ سطروں میں تقسیم کی گئی نثر نہیں ہے۔"
+    },
+    {
+     "term": "تال",
+     "definition": "نظم کی ان خصوصیات میں سے ایک جو جذبات اور مفہوم کے اظہار کے لیے استعمال ہوتی ہیں۔ بچے ہر ضرب پر تال لگا کر اسے نشان زد کرتے ہیں۔"
+    },
+    {
+     "term": "قافیہ",
+     "definition": "نظم کی ان خصوصیات میں سے ایک جو جذبات اور مفہوم کے اظہار کے لیے استعمال ہوتی ہیں۔ بچے قافیے کے الفاظ پہچانتے ہیں، جیسے street اور feet۔"
+    },
+    {
+     "term": "خیالِ تصویری",
+     "definition": "نظم کی ان خصوصیات میں سے ایک جو جذبات اور مفہوم کے اظہار کے لیے استعمال ہوتی ہیں۔ استاد ان تصاویر پر بحث کرتا ہے جو نظم ذہن میں بناتی ہے۔"
+    },
+    {
+     "term": "رٹا لگانا",
+     "definition": "نظم کو دل سے یاد کرنا۔ یہ شاعری کے درس کا قیمتی نتیجہ ہو سکتا ہے، مگر اصل مقصد نہیں۔"
+    },
+    {
+     "term": "سننا اور لطف اٹھانا",
+     "definition": "شاعری کے درس کا پہلا مرحلہ۔ استاد نظم دو بار پڑھتا ہے اور بچے کتابیں بند کر کے سنتے ہیں۔ یہ لطف اٹھانے کے بارے میں ہے، وضاحت کے بارے میں نہیں۔"
+    },
+    {
+     "term": "نظم کو سمجھنا",
+     "definition": "شاعری کے درس کا دوسرا مرحلہ۔ نظم دوبارہ پڑھی جاتی ہے اور مفہوم پر کام ہوتا ہے: مشکل الفاظ سیاق میں سمجھائے جاتے ہیں اور سوالات صریح سے استنباطی کی طرف بڑھتے ہیں۔"
+    },
+    {
+     "term": "پڑھنا، جواب دینا اور ادا کرنا",
+     "definition": "شاعری کے درس کا تیسرا مرحلہ۔ بچے پہلے باجماعت اور پھر انفرادی طور پر بلند آواز سے پڑھتے ہیں، تال لگاتے ہیں، قافیے کے الفاظ پہچانتے ہیں اور ایک پسندیدہ تصویر پر بات کرتے ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Composition",
+     "definition": "Writing that expresses the learner's own ideas in English. It ranges from careful practice, where the teacher controls almost every word, to free writing."
+    },
+    {
+     "term": "Guided-to-free continuum",
+     "definition": "The four steps of composition teaching: copying, completing, guided writing and free writing. Each step gives the pupil less support and more responsibility for the content."
+    },
+    {
+     "term": "Copying",
+     "definition": "The first step. The pupil traces or copies a model text. It builds handwriting and spelling and shows the shape of a paragraph, but it is a starting point only."
+    },
+    {
+     "term": "Completing",
+     "definition": "The second step. The pupil finishes a partly written text, for example by writing the rest of a paragraph after the teacher's first two sentences."
+    },
+    {
+     "term": "Guided writing",
+     "definition": "The third step. The pupil writes with support from a frame, prompts or questions. The frame guides the ideas, but the pupil writes the sentences."
+    },
+    {
+     "term": "Free writing",
+     "definition": "The fourth step. The pupil writes independently on a new topic. The teacher gives a clear task and time but no frame. It is the goal of composition teaching."
+    },
+    {
+     "term": "Model text",
+     "definition": "A text pupils copy or study to see the shape of a paragraph. Copying alone does not teach pupils to generate ideas."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تحریر",
+     "definition": "وہ لکھائی جو سیکھنے والے کے اپنے خیالات کا انگریزی میں اظہار کرتی ہے۔ یہ احتیاط پر مبنی مشق، جہاں استاد تقریباً ہر لفظ کو کنٹرول کرتا ہے، سے لے کر آزاد تحریر تک پھیلی ہوئی ہے۔"
+    },
+    {
+     "term": "رہنمائی سے آزاد تحریر کا سلسلہ",
+     "definition": "تحریر کی تدریس کے چار مراحل: کاپی کرنا، مکمل کرنا، رہنمائی والی تحریر اور آزاد تحریر۔ ہر مرحلہ بچے کو کم سہارا اور مواد پر زیادہ ذمہ داری دیتا ہے۔"
+    },
+    {
+     "term": "کاپی کرنا",
+     "definition": "پہلا مرحلہ۔ بچہ نمونہ عبارت کی نقل کرتا ہے یا اسے کاپی کرتا ہے۔ یہ خوشخطی اور املا پروان چڑھاتا اور پیراگراف کی شکل دکھاتا ہے، مگر صرف نقطہ آغاز ہے۔"
+    },
+    {
+     "term": "مکمل کرنا",
+     "definition": "دوسرا مرحلہ۔ بچہ جزوی طور پر لکھی گئی عبارت مکمل کرتا ہے، مثلاً استاد کے لکھے پہلے دو جملوں کے بعد پیراگراف کا باقی حصہ لکھتا ہے۔"
+    },
+    {
+     "term": "رہنمائی والی تحریر",
+     "definition": "تیسرا مرحلہ۔ بچہ ڈھانچے، اشاروں یا سوالات کی مدد سے لکھتا ہے۔ ڈھانچہ خیالات کی رہنمائی کرتا ہے، مگر جملے بچہ لکھتا ہے۔"
+    },
+    {
+     "term": "آزاد تحریر",
+     "definition": "چوتھا مرحلہ۔ بچہ نئے موضوع پر آزادانہ لکھتا ہے۔ استاد واضح کام اور وقت دیتا ہے مگر کوئی ڈھانچہ نہیں۔ یہ تحریر کی تدریس کا مقصد ہے۔"
+    },
+    {
+     "term": "نمونہ عبارت",
+     "definition": "وہ عبارت جسے بچے پیراگراف کی شکل دیکھنے کے لیے کاپی کرتے یا دیکھتے ہیں۔ صرف کاپی کرنا بچوں کو خیالات پیدا کرنا نہیں سکھاتا۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Vocabulary teaching",
+     "definition": "Teaching that helps learners acquire, retain and use new words. It is not finished by memorising a list of meanings."
+    },
+    {
+     "term": "Deep learning",
+     "definition": "Learning that comes when a pupil meets a word in context, processes its meaning and uses it in speech or writing."
+    },
+    {
+     "term": "Picture",
+     "definition": "A way to present a word with a flash card, photograph or drawing. It is good for concrete nouns such as mango, bridge and umbrella."
+    },
+    {
+     "term": "Realia",
+     "definition": "A way to present a word by showing the real thing or a model. It makes the word memorable because pupils can touch the object."
+    },
+    {
+     "term": "Mime",
+     "definition": "A way to present a word by acting out its meaning. It is good for verbs and adjectives such as run, laugh, tall and heavy, and needs no resources."
+    },
+    {
+     "term": "Example sentence",
+     "definition": "A way to present a word by using it in a simple English sentence. It is good for words that depend on context and shows how the word is used."
+    },
+    {
+     "term": "Synonym",
+     "definition": "A known English word with a similar meaning, given to present a new word, such as big for large. It is good for building connections between words."
+    },
+    {
+     "term": "Translation",
+     "definition": "Giving the mother-tongue meaning as a final support. It is quick, but it should not be the first or only method."
+    }
+   ],
+   "ur": [
+    {
+     "term": "الفاظ کی تدریس",
+     "definition": "ایسی تدریس جو سیکھنے والوں کو نئے الفاظ حاصل کرنے، برقرار رکھنے اور استعمال کرنے میں مدد دیتی ہے۔ یہ معانی کی فہرست رٹا لگانے سے مکمل نہیں ہوتی۔"
+    },
+    {
+     "term": "گہرا سیکھنا",
+     "definition": "وہ سیکھنا جو اس وقت آتا ہے جب بچہ لفظ سے سیاق میں ملے، اس کے مفہوم پر کام کرے اور اسے بول یا تحریر میں استعمال کرے۔"
+    },
+    {
+     "term": "تصویر",
+     "definition": "لفظ پیش کرنے کا ایک طریقہ، فلیش کارڈ، تصویر یا نقاشی کے ساتھ۔ یہ mango، bridge اور umbrella جیسے ٹھوس اسماء کے لیے اچھا ہے۔"
+    },
+    {
+     "term": "حقیقی شے (realia)",
+     "definition": "لفظ پیش کرنے کا ایک طریقہ، اصل چیز یا ماڈل دکھا کر۔ یہ لفظ کو یادگار بناتا ہے کیونکہ بچے شے کو چھو سکتے ہیں۔"
+    },
+    {
+     "term": "اشارہ (mime)",
+     "definition": "لفظ پیش کرنے کا ایک طریقہ، مفہوم کو اشارے سے ادا کر کے۔ یہ run، laugh، tall اور heavy جیسے افعال اور صفات کے لیے اچھا ہے اور کسی وسائل کا محتاج نہیں۔"
+    },
+    {
+     "term": "مثال جملہ",
+     "definition": "لفظ پیش کرنے کا ایک طریقہ، اسے سادہ انگریزی جملے میں استعمال کر کے۔ یہ سیاق پر منحصر الفاظ کے لیے اچھا ہے اور دکھاتا ہے کہ لفظ کیسے استعمال ہوتا ہے۔"
+    },
+    {
+     "term": "مترادف",
+     "definition": "ایک معلوم انگریزی لفظ جس کا مطلب ملتا جلتا ہو، نیا لفظ پیش کرنے کے لیے دیا جاتا ہے، جیسے large کے لیے big۔ یہ الفاظ کے درمیان رشتے بنانے کے لیے اچھا ہے۔"
+    },
+    {
+     "term": "ترجمہ",
+     "definition": "مادری زبان کا مطلب آخری مدد کے طور پر دینا۔ یہ جلدی ہو جاتا ہے، مگر یہ پہلا یا واحد طریقہ نہیں ہونا چاہیے۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Pronunciation teaching",
+     "definition": "Teaching that helps learners produce sounds, stress and intonation that other people can understand. It is not about copying a British or American accent."
+    },
+    {
+     "term": "Intelligibility",
+     "definition": "The real target of pronunciation teaching: a listener can understand the message without strain. It depends on a few sounds that change meaning, word stress and sentence intonation."
+    },
+    {
+     "term": "Individual sounds",
+     "definition": "The first area needing attention. Some English sounds do not exist in Urdu, Sindhi or Pashto, or are easily confused."
+    },
+    {
+     "term": "Minimal pair",
+     "definition": "Two words that differ in one sound, such as vest and west. Drilling a minimal pair helps pupils notice the difference and then produce it."
+    },
+    {
+     "term": "Word stress",
+     "definition": "In an English word of more than one syllable, the one syllable that sounds louder and longer, such as the first of teacher. Wrong stress can stop listeners recognising the word."
+    },
+    {
+     "term": "Sentence intonation",
+     "definition": "The rise and fall of the voice across a sentence. It carries meaning: a rising voice ends a yes/no question and a falling voice ends a statement."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تلفظ کی تدریس",
+     "definition": "ایسی تدریس جو سیکھنے والوں کو ایسی آوازیں، زور اور لب و لہجہ پیدا کرنے میں مدد دیتی ہے جو دوسرے لوگ سمجھ سکیں۔ یہ برطانوی یا امریکی لہجے کی نقل کرنے کے بارے میں نہیں ہے۔"
+    },
+    {
+     "term": "قابلِ فہمی",
+     "definition": "تلفظ کی تدریس کا حقیقی ہدف: سننے والا پیغام بغیر مشقت کے سمجھ سکے۔ یہ چند آوازوں پر منحصر ہے جو مفہوم بدلتی ہیں، لفظی زور اور جملے کے لب و لہجے پر۔"
+    },
+    {
+     "term": "انفرادی آوازیں",
+     "definition": "توجہ طلب پہلا شعبہ۔ کچھ انگریزی آوازیں اردو، سندھی یا پشتو میں موجود نہیں ہیں، یا ان میں آسانی سے الجھن ہوتی ہے۔"
+    },
+    {
+     "term": "قریبی جوڑا",
+     "definition": "دو الفاظ جو ایک آواز میں مختلف ہوں، جیسے vest اور west۔ قریبی جوڑے کی مشق بچوں کو فرق محسوس کرنے اور پھر اسے ادا کرنے میں مدد دیتی ہے۔"
+    },
+    {
+     "term": "لفظی زور",
+     "definition": "ایک سے زیادہ ہجے والے انگریزی لفظ کا وہ ایک ہجہ جو اونچی اور لمبی آواز سے ادا ہوتا ہے، جیسے teacher کا پہلا۔ زور غلط ہو تو سننے والے لفظ کو پہچان نہیں سکتے۔"
+    },
+    {
+     "term": "جملے کا لب و لہجہ",
+     "definition": "جملے کے دوران آواز کا اتار چڑھاؤ۔ یہ مفہوم رکھتا ہے: ہاں/ناں والے سوال کے آخر میں آواز چڑھتی ہے اور بیان کے آخر میں گرتی ہے۔"
+    }
+   ]
+  }
+ }
+}
