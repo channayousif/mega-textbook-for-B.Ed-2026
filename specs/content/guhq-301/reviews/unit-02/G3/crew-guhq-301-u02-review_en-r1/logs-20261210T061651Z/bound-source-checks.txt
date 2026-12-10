@@ -1,0 +1,18 @@
+Bound source passages read for this review (2026-12-10)
+
+corpus.quran.com/documentation/tagset.jsp: "[each w]ord may be classified as a nominal ism, verb fi'il or a particle harf. The set of
+nominals include nouns, pronouns, adjectives and adverbs. The particles include prepositions, conjunctions and interrogatives".
+corpus.quran.com/documentation/nominal.jsp: "The first of the three basic parts-of-speech are the nominals ism"; its table lists PRON
+(personal pronoun), DEM and REL (relative pronoun) under nominals.
+corpus.quran.com/wordmorphology.jsp?location=(1:5:2): "The second word of verse (1:5) is an imperfect verb. The verb is first person
+plural and is in the indicative mood (marfu')." naʿbudu: the final -u is the mood marker.
+corpus.quran.com/wordmorphology.jsp?location=(2:22:6): al-samaa: "The noun is feminine ... triliteral root is sin mim waw".
+corpus.quran.com/qurandictionary.jsp?q=Elm: root ʿ-l-m "occurs 854 times ... 382 times as the form I verb ʿalima".
+
+Dukes, Atwell & Sharaf (2010), lrec-conf.org/proceedings/lrec2010/pdf/278_Paper.pdf, HTTP 200 after redirect, 619,987 bytes,
+sha256 477e8a81ac3d48f064dd544b925d7a3754338d35df16b53e099e3031e5258855, read with pdftotext.
+Section headings in the paper: 1 Introduction; 2.1 Traditional Arabic Grammar; 2.2 The Syntactic Annotation Process; 2.3 Syntactic
+Dependency Relations; 3.1 Verbs, Subjects and Objects; 3.2 Hidden and Empty Nodes; 3.3 Preposition Phrase Attachment; 4 Conclusion.
+"three" occurs in the paper only for the noun cases, the verb moods and "three months". The paper has no statement that words are of
+exactly three kinds, no section on the parts of speech, none on verb morphology, and none on particles or negation ("neg Negation" is
+one row in the relations table). The unit's own bound note (sources/texts/dukes-2010-treebank.md) says the same.

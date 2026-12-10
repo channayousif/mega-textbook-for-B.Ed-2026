@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "course_code": "GUHQ-301",
+  "unit_no": 2,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/guhq-301/unit-02",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "topic-04",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U2-1",
+    "fig-U2-2",
+    "fig-U2-3",
+    "fig-U2-4",
+    "fig-U2-5",
+    "fig-U2-6",
+    "fig-U2-7",
+    "fig-U2-8",
+    "fig-U2-10",
+    "fig-U2-11",
+    "fig-U2-12",
+    "fig-U2-13"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/guhq-301/unit-02/fig-U2-2.svg",
+    "topic-03: visible image did not load: /img/figures/guhq-301/unit-02/fig-U2-6.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-10T06:19:42.670Z"
+}

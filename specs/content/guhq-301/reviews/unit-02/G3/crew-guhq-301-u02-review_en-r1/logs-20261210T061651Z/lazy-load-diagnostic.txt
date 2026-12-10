@@ -1,0 +1,44 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+desktop topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-10.webp","natural":"1376x768","complete":true,"shown":true}
+desktop topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-1.svg","natural":"165x150","complete":true,"shown":true}
+desktop topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-2.svg","natural":"254x150","complete":true,"shown":true}
+desktop topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-11.webp","natural":"1376x768","complete":true,"shown":true}
+desktop topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-3.svg","natural":"300x119","complete":true,"shown":true}
+desktop topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-4.svg","natural":"300x115","complete":true,"shown":true}
+desktop topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-12.webp","natural":"1376x768","complete":true,"shown":true}
+desktop topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-5.svg","natural":"300x100","complete":true,"shown":true}
+desktop topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-6.svg","natural":"254x150","complete":true,"shown":true}
+desktop topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-13.webp","natural":"1376x768","complete":true,"shown":true}
+desktop topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-7.svg","natural":"221x150","complete":true,"shown":true}
+desktop topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-8.svg","natural":"285x150","complete":true,"shown":true}
+narrow360 topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-10.webp","natural":"1376x768","complete":true,"shown":true}
+narrow360 topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-1.svg","natural":"165x150","complete":true,"shown":true}
+narrow360 topic-01 {"src":"/img/figures/guhq-301/unit-02/fig-U2-2.svg","natural":"254x150","complete":true,"shown":true}
+narrow360 topic-01 table {"n":0,"client":328,"scroll":606,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-01 table {"n":1,"client":328,"scroll":504,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-01 table {"n":2,"client":328,"scroll":504,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-01 table {"n":3,"client":328,"scroll":407,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":344}
+narrow360 topic-01 table {"n":4,"client":328,"scroll":328,"tabindex":null,"role":null,"aria":null,"lastColumnRightAfterScroll":344}
+narrow360 topic-01 table {"n":5,"client":289,"scroll":477,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":326}
+narrow360 topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-11.webp","natural":"1376x768","complete":true,"shown":true}
+narrow360 topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-3.svg","natural":"300x119","complete":true,"shown":true}
+narrow360 topic-02 {"src":"/img/figures/guhq-301/unit-02/fig-U2-4.svg","natural":"300x115","complete":true,"shown":true}
+narrow360 topic-02 table {"n":0,"client":328,"scroll":328,"tabindex":null,"role":null,"aria":null,"lastColumnRightAfterScroll":344}
+narrow360 topic-02 table {"n":1,"client":328,"scroll":328,"tabindex":null,"role":null,"aria":null,"lastColumnRightAfterScroll":343}
+narrow360 topic-02 table {"n":2,"client":289,"scroll":481,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":327}
+narrow360 topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-12.webp","natural":"1376x768","complete":true,"shown":true}
+narrow360 topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-5.svg","natural":"300x100","complete":true,"shown":true}
+narrow360 topic-03 {"src":"/img/figures/guhq-301/unit-02/fig-U2-6.svg","natural":"254x150","complete":true,"shown":true}
+narrow360 topic-03 table {"n":0,"client":328,"scroll":500,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-03 table {"n":1,"client":328,"scroll":419,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":344}
+narrow360 topic-03 table {"n":2,"client":328,"scroll":487,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-03 table {"n":3,"client":328,"scroll":410,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":344}
+narrow360 topic-03 table {"n":4,"client":289,"scroll":453,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":326}
+narrow360 topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-13.webp","natural":"1376x768","complete":true,"shown":true}
+narrow360 topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-7.svg","natural":"221x150","complete":true,"shown":true}
+narrow360 topic-04 {"src":"/img/figures/guhq-301/unit-02/fig-U2-8.svg","natural":"285x150","complete":true,"shown":true}
+narrow360 topic-04 table {"n":0,"client":328,"scroll":466,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":344}
+narrow360 topic-04 table {"n":1,"client":328,"scroll":435,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-04 table {"n":2,"client":328,"scroll":328,"tabindex":null,"role":null,"aria":null,"lastColumnRightAfterScroll":344}
+narrow360 topic-04 table {"n":3,"client":328,"scroll":582,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":343}
+narrow360 topic-04 table {"n":4,"client":289,"scroll":481,"tabindex":"0","role":"region","aria":"Scrollable table, scroll sideways to see all columns","lastColumnRightAfterScroll":326}

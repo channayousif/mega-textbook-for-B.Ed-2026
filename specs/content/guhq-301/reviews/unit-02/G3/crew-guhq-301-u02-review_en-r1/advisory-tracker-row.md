@@ -1,0 +1,5 @@
+# Advisory tracker row - GUHQ-301 Unit 2 G3, cycle 2
+
+The same row is appended to specs/content/guhq-301/tasks.md with status not done.
+
+| Unit 2 | G3 en-review | ▢ | | advisory: escalate (second and last ADR-0019 cycle); report specs/content/guhq-301/reviews/unit-02/G3/crew-guhq-301-u02-review_en-r1.json; all five cycle 1 findings verified fixed; eleven new blocking findings - "wa over 20,000" is wrong (about 9,600) and two verb counts are root counts, 7:143 misquoted as "You will never see Me" (topic-04, fig-U2-7, fig-U2-8), qad plus present taught as "may", naʿbudu's -u taught as a pronoun, pronouns unclassified and fig-U2-2 makes them particles, fig-U2-6 mislabels Form IV past verbs, fig-U2-7 cites 2:255 for ʿalā, Dukes 2010 cited for passages it does not contain, samāʾ given as alif mamdūda, ERQ 3 rubric names the wrong referent, and the live self-check options no longer match the printed key (needs a re-import by ops); three uncertain points need a qualified reader; render-review exit 1 is lazy-load only; owner decides on a third cycle; no initials, not certified |

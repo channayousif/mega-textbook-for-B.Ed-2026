@@ -1,0 +1,5 @@
+$ npm run -s check:no-em-dash
+started: 2026-12-10T06:21:12Z
+✓ no em dash in authored content (scanned: docs, licence, guides, i18n, specs/content, glossary.json)
+finished: 2026-12-10T06:21:13Z
+exit: 0
