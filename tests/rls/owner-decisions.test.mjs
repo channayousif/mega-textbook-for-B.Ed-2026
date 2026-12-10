@@ -25,10 +25,24 @@ describe.skipIf(!rlsConfigured)('owner decisions', () => {
     const teacher = await createSignedInUser({ role: 'teacher' }); created.push(teacher.authUserId);
 
     // Only the service role replaces the queue. Keep whatever the live crew pushed, plus our item.
-    const { data: live } = await svc().from('owner_queue').select('item_key,kind,title,summary,details,links,actions,digest,waiting_since');
     expect((await admin.client.rpc('replace_owner_queue', { p_items: [ITEM], p_snapshot_at: new Date().toISOString() })).error).toBeTruthy();
-    const pushed = await svc().rpc('replace_owner_queue', { p_items: [...(live ?? []).filter((i) => i.item_key !== KEY), ITEM], p_snapshot_at: new Date().toISOString() });
-    expect(pushed.error).toBeNull();
+    // The live crew replaces the shared queue every few minutes (decisions-fast.sh), which can drop
+    // our item mid-test. Re-push it before each step that needs it, and retry a decision refused
+    // only because the item vanished in between.
+    const pushItem = async () => {
+      const { data: now } = await svc().from('owner_queue').select('item_key,kind,title,summary,details,links,actions,digest,waiting_since');
+      return svc().rpc('replace_owner_queue', { p_items: [...(now ?? []).filter((i) => i.item_key !== KEY), ITEM], p_snapshot_at: new Date().toISOString() });
+    };
+    const record = async (args) => {
+      let r;
+      for (let i = 0; i < 3; i++) {
+        await pushItem();
+        r = await admin.client.rpc('record_owner_decision', { p_item_key: KEY, ...args });
+        if (!/no longer waiting/.test(r.error?.message ?? '')) return r;
+      }
+      return r;
+    };
+    expect((await pushItem()).error).toBeNull();
 
     // Admin reads; a teacher reads nothing and cannot record.
     expect((await admin.client.from('owner_queue').select('item_key').eq('item_key', KEY)).data).toHaveLength(1);
@@ -37,17 +51,19 @@ describe.skipIf(!rlsConfigured)('owner decisions', () => {
     // No direct client writes, even for an admin.
     expect((await admin.client.from('owner_decisions').insert({ item_key: KEY, kind: 'short', action: 'publish', digest: 'abc' })).error).toBeTruthy();
     expect((await admin.client.from('owner_queue').delete().eq('item_key', KEY)).error).toBeTruthy();
+    await pushItem();
     expect((await svc().from('owner_queue').select('item_key').eq('item_key', KEY)).data).toHaveLength(1);
 
+    await pushItem();
     // The RPC refuses an action not offered, a reject without a note, and an unknown item.
     expect((await admin.client.rpc('record_owner_decision', { p_item_key: KEY, p_action: 'approve' })).error).toBeTruthy();
     expect((await admin.client.rpc('record_owner_decision', { p_item_key: KEY, p_action: 'reject', p_note: ' ' })).error).toBeTruthy();
     expect((await admin.client.rpc('record_owner_decision', { p_item_key: 'short:zzrls-951-ur', p_action: 'publish' })).error).toBeTruthy();
 
     // A decision copies the item's digest; a second one supersedes it (one queued per item).
-    const first = await admin.client.rpc('record_owner_decision', { p_item_key: KEY, p_action: 'publish' });
+    const first = await record({ p_action: 'publish' });
     expect(first.error).toBeNull();
-    const second = await admin.client.rpc('record_owner_decision', { p_item_key: KEY, p_action: 'reject', p_note: 'face is soft' });
+    const second = await record({ p_action: 'reject', p_note: 'face is soft' });
     expect(second.error).toBeNull();
     const rows = (await admin.client.from('owner_decisions').select('id,status,digest,action').eq('item_key', KEY)).data;
     expect(rows.filter((r) => r.status === 'queued')).toHaveLength(1);
@@ -61,11 +77,12 @@ describe.skipIf(!rlsConfigured)('owner decisions', () => {
     expect((await svc().rpc('mark_owner_decision', { p_id: second.data, p_status: 'applied', p_result: 'held', p_command: 'crew reject zzrls-950-ur face is soft' })).error).toBeNull();
     expect((await svc().rpc('mark_owner_decision', { p_id: second.data, p_status: 'refused' })).error).toBeTruthy();
     expect((await admin.client.rpc('withdraw_owner_decision', { p_id: second.data })).error).toBeTruthy();
-    const third = await admin.client.rpc('record_owner_decision', { p_item_key: KEY, p_action: 'publish' });
+    const third = await record({ p_action: 'publish' });
     expect((await admin.client.rpc('withdraw_owner_decision', { p_id: third.data })).error).toBeNull();
 
     // Replacing the queue without the item removes it.
-    expect((await svc().rpc('replace_owner_queue', { p_items: (live ?? []).filter((i) => i.item_key !== KEY), p_snapshot_at: new Date().toISOString() })).error).toBeNull();
+    const { data: current } = await svc().from('owner_queue').select('item_key,kind,title,summary,details,links,actions,digest,waiting_since');
+    expect((await svc().rpc('replace_owner_queue', { p_items: (current ?? []).filter((i) => i.item_key !== KEY), p_snapshot_at: new Date().toISOString() })).error).toBeNull();
     expect((await svc().from('owner_queue').select('item_key').eq('item_key', KEY)).data).toEqual([]);
   });
 });
