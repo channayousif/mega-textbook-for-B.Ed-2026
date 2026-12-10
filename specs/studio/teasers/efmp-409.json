@@ -14,62 +14,60 @@
  "sources": [
   "docs/semester-4/efmp-409/course-overview.mdx",
   "catalog/courses.json",
-  "docs/semester-4/efmp-409/unit-03/topic-04.mdx",
-  "docs/semester-4/efmp-409/unit-05/topic-02.mdx",
-  "docs/semester-4/efmp-409/unit-03/topic-03.mdx"
+  "docs/semester-4/efmp-409/unit-03/topic-04.mdx"
  ],
- "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school and teacher-training college with whitewashed walls, plain green blackboards with no writing, wooden desks, pupils in school uniform. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, posters and screens are plain, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: one government school courtyard with a whitewashed wall and one old brass water tap, pupils in school uniform. One continuous story: every shot keeps the same tap, the same teacher and the same four pupils. Modest dress; women wear dupattas covering the hair. No maps, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; books, papers, posters and screens are plain, blurred and unreadable. In shots 1 and 6 the on-screen presenter speaks to the camera; in shots 2-5 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
   "name": "presenter and voice-over",
-  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  "description": "On screen in shots 1 and 6: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-5: an unseen Pakistani woman narrator, lively and quick, voice-over only."
  },
  "shots": [
   {
    "n": 1,
    "beat": "hook",
-   "visual": "In a bright teacher-training college classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair closes a plain notebook on her desk, looks up thoughtfully, then turns to the camera; quick push-in to a close-up as student teachers sit at wooden desks behind her."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair stands next to the tap, which drips steadily into a small muddy puddle on the ground; she glances at the falling drops, then turns to the camera; quick push-in to a close-up."
   },
   {
    "n": 2,
    "beat": "value",
-   "visual": "Smooth dolly shot along rows of wooden desks where student teachers in modest shalwar kameez and dupattas read and turn the blurred pages of plain books, leaning in to compare ideas; a woman tutor in a modest dupatta moves between the rows guiding them; every page is blurred and unreadable."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair stands with her mouth closed and points at the tap dripping into a small muddy puddle; the same four Class 5 pupils, two boys in grey shalwar kameez uniform and two girls in white uniform with white dupattas covering their hair gather round her in a half circle and lean in, curious; smooth tracking shot that begins on the teacher's pointing hand and ends on the pupils' faces."
   },
   {
    "n": 3,
    "beat": "value",
-   "visual": "Tracking shot around a small group of student teachers in modest dress seated in a circle on a shaded college verandah, discussing animatedly and taking turns to speak; one nods and points to a blurred notebook page, then a quick whip-pan to two others comparing notes; no readable writing anywhere."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, one of two schoolgirls in white uniform with white dupattas covering their hair sets a plain steel jug under the dripping tap and drops splash into it, while two schoolboys in grey shalwar kameez uniform crouch beside her and one jots in a blurred notebook; a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair watches from behind, silent; slow dolly shot in towards the jug."
   },
   {
    "n": 4,
    "beat": "value",
-   "visual": "Rising crane shot over a sunlit classroom where a small group of teachers in modest dress sit in a circle with blurred papers, discussing and nodding as they connect ideas to a plain model of a school; focused, cooperative atmosphere."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, the same four Class 5 pupils, two boys in grey shalwar kameez uniform and two girls in white uniform with white dupattas covering their hair crouch close to the dripping tap, puzzled, and one boy points at the top of the tap while a girl tilts her head, thinking; a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair kneels beside them with a small wrench in her hand, listening silently; crane shot that descends from above the group to eye level at the tap."
   },
   {
    "n": 5,
    "beat": "value",
-   "visual": "Steadicam tracking shot along a shaded college courtyard where two student teachers in modest shalwar kameez and dupattas kneel beside a planted bed, sifting soil through their fingers and measuring a seedling against a blurred ruler while a woman teacher in a modest dupatta watches from the step behind them; the ruler is blurred and unreadable."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair kneels, mouth closed, and steadies the tap as a schoolboy in grey shalwar kameez uniform tightens its top with a small wrench after fitting a new black rubber washer; the last drop falls and the dripping stops, and two girls in white dupattas and another boy break into silent smiles; fast push-in to the now dry spout."
   },
   {
    "n": 6,
    "beat": "value",
-   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+   "visual": "In the sunlit courtyard of a Pakistani government school, beside one old brass water tap on a whitewashed wall with a neem tree on the left, the tap is now dry and the puddle is gone; a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair stands next to the tap with the same four Class 5 pupils, two boys in grey shalwar kameez uniform and two girls in white uniform with white dupattas covering their hair sitting in a half circle behind her, smiling; she looks from the tap to the camera; gentle push-in to a close-up."
   }
  ],
  "locales": {
   "ur": {
    "narration": [
-    "کیا آپ جانتے ہیں کہ ہر اسکول کے پیچھے کون سے خیالات اور قوتیں ہیں؟",
-    "Pragmatism میں علم ایک اوزار ہے: جو خیال کام آئے وہی سچا، بچہ کر کے سیکھتا ہے۔",
-    "پالیسی چھ جگہ رکتی ہے: رقم، حکمرانی، صلاحیت، تسلسل، اعداد اور سیاست۔",
-    "رقم کے بغیر ہر ہدف صرف ایک خواہش ہوتی ہے؛ پہلے بجٹ، پھر تقریر۔",
-    "Naturalism بے ترتیبی نہیں: گرم چائے دانی چھونے والا بچہ خود احتیاط سیکھتا ہے، ڈنٹا نہیں۔",
-    "پچاس سال بعد بھی ملک کی خواندگی 38.9 فیصد ہے، دیہی خواتین بعض صوبوں میں 27۔"
+    "اسکول کا نل ٹپک رہا ہے۔ کیا اسی نل سے پورا سبق پڑھایا جا سکتا ہے؟",
+    "پہلا قدم، مسئلہ: بچوں کو نل دکھائیں، پوچھیں، ہر گھنٹے کتنا پانی ضائع ہوتا ہے؟",
+    "دوسرا قدم، مشاہدہ: نل کے نیچے jug رکھیں، دس منٹ ناپیں، پھر پورے دن کا حساب لگائیں۔",
+    "تیسرا قدم، hypothesis: بچے خود وجہ سوچیں۔ پانی کیوں ٹپکتا ہے؟ شاید washer گھس گیا ہو۔",
+    "چوتھا قدم، تجربہ: بیس روپے کا نیا washer لگائیں اور دیکھیں، پانی رکا یا نہیں؟",
+    "پانچواں قدم، غور: نل ٹھیک ہوا، بچوں نے کیا سیکھا؟ یہی John Dewey کا inquiry cycle ہے۔"
    ],
    "end_card": {
     "headline": "تعلیم کی بنیادیں (EFMP-409)",
     "cta": "پورا کورس مفت پڑھیں"
    },
-   "youtube_title": "ہر اسکول کے پیچھے کون سے خیالات ہیں؟ تعلیم کی بنیادیں | EFMP-409",
+   "youtube_title": "ٹپکتا نل، پورا سبق کیسے؟ تعلیم کی بنیادیں | EFMP-409",
    "keywords": [
     "foundations of education",
     "تعلیم کی بنیادیں",
@@ -78,6 +76,8 @@
     "philosophy of education",
     "تعلیم کا فلسفہ",
     "sociology of education",
+    "John Dewey",
+    "inquiry cycle",
     "EFMP-409"
    ],
    "course_summary": "سمسٹر 4 کا یہ پیشہ ورانہ کورس ان خیالات اور قوتوں کو دیکھتا ہے جو ہر اسکول کی بنیاد ہیں: اس کی فلسفیانہ، سماجی، نفسیاتی، نظریاتی اور تاریخی بنیادیں۔ یہ مستقبل کے اساتذہ سے پوچھتا ہے کہ مشرق اور مغرب کے عظیم ماہرینِ تعلیم نے تعلیم کو کیسے شکل دی، اور یہ بنیادیں آج پاکستان کی تعلیم کی خوبیوں اور مسائل کو سمجھنے میں کیسے مدد دیتی ہیں۔"
