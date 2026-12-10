@@ -18,7 +18,6 @@ links:
 files:
   - scripts/crew/workers.mjs
   - tests/crew/stage-mcp.test.mjs
-  - specs/040-process-automation/tasks.md
 tests:
   - node --test tests/crew/*.test.mjs (293 pass, 2 new)
   - live check with claude-crew: with the deny flag the worker reported no youtube-uploader or gflow tools; without it, all five youtube-uploader tools
@@ -48,7 +47,7 @@ could not be tested live, so it is left for a follow-up. Codex has only 9remote.
 
 - ✅ Impact: a review, authoring or maintenance job can no longer upload, edit or generate on the owner's YouTube, Flow or NotebookLM accounts, whatever text it reads.
 - 🧪 Tests: 293 crew tests pass (2 new).
-- 📁 Files: workers.mjs, stage MCP test, tasks.md.
+- 📁 Files: workers.mjs, stage MCP test. T013 is ticked in a later PR, so the neighbouring tasks.md lines of the parallel Phase 2 PRs do not conflict.
 - 🔁 Next prompts: fenced briefs and the injection test (#1100); social intent (#1097) after #1120; qwen MCP deny when qwen is back.
 - 🧠 Reflection: deny by server name is simpler and safer than generating per-stage MCP config files, which would copy server definitions and their secrets.
 
