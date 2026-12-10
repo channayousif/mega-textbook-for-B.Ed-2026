@@ -1,0 +1,240 @@
+{
+ "course": "EFMP-409",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Education report",
+     "definition": "A document produced by a commission or committee that the government appoints to study the education system and recommend changes. It has no force of law, and the government may accept it, change it or ignore it."
+    },
+    {
+     "term": "Terms of reference",
+     "definition": "The written statement that tells a commission what it has to examine."
+    },
+    {
+     "term": "Educational policy",
+     "definition": "A statement of what the government wants to achieve in education and the principles it will follow. The government adopts it and means it to be applied, with aims, targets, funds and offices."
+    },
+    {
+     "term": "National education policy",
+     "definition": "The policy the federal government issues for the whole country. The provinces adapt it to their own schools."
+    },
+    {
+     "term": "Sharif Commission",
+     "definition": "The Commission on National Education, named after its chairman S. M. Sharif. It was appointed on 30 December 1958 and reported in 1959."
+    },
+    {
+     "term": "Implementation",
+     "definition": "The process of carrying out a policy decision and putting it into practice. It is a separate stage from framing, and it is where most policies are won or lost."
+    },
+    {
+     "term": "Launching a policy",
+     "definition": "A policy is launched when it is published and funded. It is applied only when a teacher does something differently in a classroom."
+    },
+    {
+     "term": "Education Management Information System (EMIS)",
+     "definition": "A system the 1998-2010 policy proposed to collect data on progress."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تعلیمی رپورٹ",
+     "definition": "وہ دستاویز جو کوئی کمیشن یا کمیٹی تیار کرتی ہے جسے حکومت نظامِ تعلیم کا مطالعہ کرنے اور تبدیلیوں کی سفارش کرنے کے لیے مقرر کرتی ہے۔ اس کے پیچھے قانون کی قوت نہیں ہوتی، اور حکومت اسے قبول کر سکتی ہے، اس میں ترمیم کر سکتی ہے یا نظر انداز کر سکتی ہے۔"
+    },
+    {
+     "term": "دائرۂ کار (ٹرمز آف ریفرنس)",
+     "definition": "وہ تحریری بیان جو کمیشن کو بتاتا ہے کہ اسے کن امور کا جائزہ لینا ہے۔"
+    },
+    {
+     "term": "تعلیمی پالیسی",
+     "definition": "اس بات کا بیان کہ حکومت تعلیم میں کیا حاصل کرنا چاہتی ہے اور کن اصولوں کی پیروی کرے گی۔ اسے حکومت منظور کرتی ہے اور اس کا مقصد نفاذ ہوتا ہے، اور اس میں مقاصد، اہداف، فنڈز اور دفاتر کا ذکر ہوتا ہے۔"
+    },
+    {
+     "term": "قومی تعلیمی پالیسی",
+     "definition": "وہ پالیسی جو وفاقی حکومت پورے ملک کے لیے جاری کرتی ہے۔ صوبے اسے اپنے اسکولوں کے مطابق ڈھالتے ہیں۔"
+    },
+    {
+     "term": "شریف کمیشن",
+     "definition": "قومی تعلیمی کمیشن، جو اپنے چیئرمین ایس ایم شریف کے نام سے جانا جاتا ہے۔ یہ 30 دسمبر 1958 کو مقرر ہوا اور اس نے 1959 میں رپورٹ پیش کی۔"
+    },
+    {
+     "term": "نفاذ",
+     "definition": "وہ عمل جس کے ذریعے پالیسی کے فیصلے پر عمل درآمد کیا جاتا ہے اور اسے عملی شکل دی جاتی ہے۔ یہ تیاری سے الگ مرحلہ ہے، اور یہیں زیادہ تر پالیسیاں کامیاب یا ناکام ہوتی ہیں۔"
+    },
+    {
+     "term": "پالیسی کا اجرا",
+     "definition": "پالیسی اس وقت جاری ہوتی ہے جب وہ شائع ہو اور اسے فنڈ مل جائیں۔ وہ نافذ صرف اس وقت ہوتی ہے جب کوئی استاد کمرۂ جماعت میں کچھ مختلف انداز سے کرے۔"
+    },
+    {
+     "term": "تعلیمی انتظامی معلوماتی نظام (EMIS)",
+     "definition": "وہ نظام جو 1998-2010 کی پالیسی نے پیش رفت کے بارے میں اعداد و شمار جمع کرنے کے لیے تجویز کیا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Sharif Commission (1959)",
+     "definition": "The commission that recommended twelve years of pre-university schooling, compulsory primary education and Urdu as the medium of instruction from Class VI."
+    },
+    {
+     "term": "Finance",
+     "definition": "The first factor that hinders policies. A target without money is a wish."
+    },
+    {
+     "term": "Governance",
+     "definition": "A hindering factor. If the offices that must act are not named, nothing moves."
+    },
+    {
+     "term": "Capacity",
+     "definition": "A hindering factor. Teachers, head teachers and district officers need training and time."
+    },
+    {
+     "term": "Continuity",
+     "definition": "A hindering factor. A change of government can end a policy before it matures."
+    },
+    {
+     "term": "Data",
+     "definition": "A hindering factor. Without reliable enrolment, attendance and learning data, nobody can tell whether a policy is working."
+    },
+    {
+     "term": "Politics",
+     "definition": "A hindering factor. Education is tied to identity, language and religion, so a policy can be dropped for reasons that have little to do with schools."
+    },
+    {
+     "term": "National Education Policy 1979",
+     "definition": "The policy issued by the Ministry of Education that set nine aims and said education should be harmonised with the concepts of Islam and the ideology of Pakistan."
+    },
+    {
+     "term": "Mosque schools",
+     "definition": "One of the new types of institution the 1979 policy created, with mohalla schools and village workshop schools, to reach children who were not in school."
+    },
+    {
+     "term": "Medium of instruction",
+     "definition": "The language in which teaching is done. The Sharif Commission said the national language should progressively replace English, with Urdu from Class VI."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شریف کمیشن (1959)",
+     "definition": "وہ کمیشن جس نے یونیورسٹی سے پہلے بارہ سال کی تعلیم، لازمی پرائمری تعلیم اور جماعت ششم سے اردو کو ذریعۂ تعلیم بنانے کی سفارش کی۔"
+    },
+    {
+     "term": "مالیات",
+     "definition": "پالیسیوں کے نفاذ میں رکاوٹ بننے والا پہلا عامل۔ پیسے کے بغیر ہدف محض ایک خواہش ہے۔"
+    },
+    {
+     "term": "حکمرانی",
+     "definition": "رکاوٹ بننے والا ایک عامل۔ اگر عمل کرنے والے دفاتر نامزد نہ ہوں تو کچھ بھی حرکت میں نہیں آتا۔"
+    },
+    {
+     "term": "استعداد",
+     "definition": "رکاوٹ بننے والا ایک عامل۔ اساتذہ، ہیڈ ٹیچرز اور ضلعی افسران کو تربیت اور وقت درکار ہے۔"
+    },
+    {
+     "term": "تسلسل",
+     "definition": "رکاوٹ بننے والا ایک عامل۔ حکومت کی تبدیلی کسی پالیسی کو پختہ ہونے سے پہلے ختم کر سکتی ہے۔"
+    },
+    {
+     "term": "اعداد و شمار",
+     "definition": "رکاوٹ بننے والا ایک عامل۔ داخلوں، حاضری اور تعلیمی کارکردگی کے قابلِ اعتماد اعداد و شمار کے بغیر کوئی نہیں بتا سکتا کہ پالیسی کارگر ہے یا نہیں۔"
+    },
+    {
+     "term": "سیاست",
+     "definition": "رکاوٹ بننے والا ایک عامل۔ تعلیم شناخت، زبان اور مذہب سے جڑی ہے، اس لیے کوئی پالیسی ایسی وجوہات سے بھی ترک ہو سکتی ہے جن کا اسکولوں سے بہت کم تعلق ہو۔"
+    },
+    {
+     "term": "قومی تعلیمی پالیسی 1979",
+     "definition": "وزارتِ تعلیم کی جاری کردہ پالیسی جس نے نو مقاصد بیان کیے اور کہا کہ تعلیم کو اسلام کے تصورات اور نظریۂ پاکستان سے ہم آہنگ کیا جائے۔"
+    },
+    {
+     "term": "مسجد اسکول",
+     "definition": "1979 کی پالیسی کے بنائے ہوئے نئی قسم کے اداروں میں سے ایک، محلہ اسکولوں اور ولیج ورکشاپ اسکولوں کے ساتھ، جو اسکول سے باہر بچوں تک پہنچنے کے لیے تھے۔"
+    },
+    {
+     "term": "ذریعۂ تعلیم",
+     "definition": "وہ زبان جس میں تدریس کی جاتی ہے۔ شریف کمیشن نے کہا کہ قومی زبان بتدریج انگریزی کی جگہ لے، اور جماعت ششم سے اردو ہو۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "National Education Policy 1998-2010",
+     "definition": "The policy issued by the Ministry of Education that made universalising primary education by 2010 its cornerstone. It also gave a full chapter to implementation, monitoring and evaluation."
+    },
+    {
+     "term": "Universal primary education",
+     "definition": "The first commitment of the 1998-2010 policy. Every enrolled child should complete the primary cycle, and every school-age child should have access to a school."
+    },
+    {
+     "term": "Non-formal basic education",
+     "definition": "Community schools in the 1998-2010 policy that aimed to enrol 5.5 million out-of-school children, rising to 82,000 by 2002."
+    },
+    {
+     "term": "Baseline",
+     "definition": "The starting level from which a target is measured. The literacy baseline of the 1998-2010 policy was about 39 percent."
+    },
+    {
+     "term": "Target",
+     "definition": "A stated figure and date to reach. To read one, name the baseline, the target and the date, then find a later measurement from a trusted source."
+    },
+    {
+     "term": "Literacy target",
+     "definition": "The 1998-2010 policy aimed to raise literacy to 55 percent in five years and 70 percent by 2010. The World Bank gives 55.4 percent for 2010, so the target was not met."
+    },
+    {
+     "term": "Implementation machinery",
+     "definition": "The offices and bodies that carry a policy out. The 1998 policy proposed a national council, an implementation committee, provincial councils, district authorities and school management committees."
+    },
+    {
+     "term": "Eighteenth Amendment",
+     "definition": "The constitutional change that devolved education to the provinces. It came after the 1998-2010 policy was written."
+    },
+    {
+     "term": "National Education Policy 2009",
+     "definition": "The policy that replaced the 1998-2010 policy."
+    }
+   ],
+   "ur": [
+    {
+     "term": "قومی تعلیمی پالیسی 1998-2010",
+     "definition": "وزارتِ تعلیم کی جاری کردہ پالیسی جس نے 2010 تک پرائمری تعلیم کو سب کے لیے عام کرنا اپنا سنگِ بنیاد بنایا۔ اس نے نفاذ، نگرانی اور جائزے کے لیے ایک پورا باب بھی وقف کیا۔"
+    },
+    {
+     "term": "سب کے لیے پرائمری تعلیم",
+     "definition": "1998-2010 کی پالیسی کا پہلا وعدہ۔ داخلہ لینے والا ہر بچہ پرائمری کا مرحلہ مکمل کرے، اور اسکول جانے کی عمر کے ہر بچے کو اسکول تک رسائی ہو۔"
+    },
+    {
+     "term": "غیر رسمی بنیادی تعلیم",
+     "definition": "1998-2010 کی پالیسی کے کمیونٹی اسکول جن کا مقصد اسکول سے باہر 55 لاکھ بچوں کو داخل کرنا تھا، اور جن کی تعداد 2002 تک 82,000 ہونی تھی۔"
+    },
+    {
+     "term": "ابتدائی سطح",
+     "definition": "وہ آغازی سطح جس سے کسی ہدف کو ناپا جاتا ہے۔ 1998-2010 کی پالیسی میں خواندگی کی ابتدائی سطح تقریباً 39 فیصد تھی۔"
+    },
+    {
+     "term": "ہدف",
+     "definition": "حاصل کرنے کے لیے بیان کی گئی ایک تعداد اور تاریخ۔ اسے پڑھنے کے لیے ابتدائی سطح، ہدف اور تاریخ بتائیں، پھر کسی قابلِ اعتماد ماخذ سے بعد کی پیمائش تلاش کریں۔"
+    },
+    {
+     "term": "خواندگی کا ہدف",
+     "definition": "1998-2010 کی پالیسی نے پانچ برس میں خواندگی 55 فیصد اور 2010 تک 70 فیصد کرنے کا ہدف رکھا۔ عالمی بینک 2010 کے لیے 55.4 فیصد بتاتا ہے، اس لیے ہدف پورا نہیں ہوا۔"
+    },
+    {
+     "term": "نفاذی ڈھانچہ",
+     "definition": "وہ دفاتر اور ادارے جو پالیسی پر عمل کرتے ہیں۔ 1998 کی پالیسی نے قومی کونسل، نفاذ کی کمیٹی، صوبائی کونسلیں، ضلعی اتھارٹیاں اور اسکول مینجمنٹ کمیٹیاں تجویز کیں۔"
+    },
+    {
+     "term": "اٹھارہویں ترمیم",
+     "definition": "وہ آئینی تبدیلی جس کے تحت تعلیم صوبوں کو منتقل ہوئی۔ یہ 1998-2010 کی پالیسی لکھے جانے کے بعد آئی۔"
+    },
+    {
+     "term": "قومی تعلیمی پالیسی 2009",
+     "definition": "وہ پالیسی جس نے 1998-2010 کی پالیسی کی جگہ لی۔"
+    }
+   ]
+  }
+ }
+}
