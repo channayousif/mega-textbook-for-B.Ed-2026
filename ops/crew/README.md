@@ -243,6 +243,8 @@ one failure recurred 25 times before a person found it.
 
 ## Owner commands (Discord or WhatsApp, only from the owner's own ID)
 
+The owner's one-page sheet, with every command and console page: [`ops/OWNER-PROMPTS.md`](../OWNER-PROMPTS.md).
+
 Every decision below can also be made on the **Decisions page** (`/app/admin/decisions`, Feature 035):
 it lists what waits on the owner with the script lines, review notes and YouTube links, and its
 buttons queue the same command. `scripts/crew/decisions-sync.mjs` (run by `tick.sh` with the
