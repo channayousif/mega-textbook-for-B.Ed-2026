@@ -19,10 +19,10 @@
   "docs/semester-4/gent-401/unit-07/topic-02.mdx",
   "docs/semester-4/gent-401/unit-05/topic-02.mdx"
  ],
- "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government teacher-training college and school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded verandah and a sunlit courtyard, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, cards, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government teacher-training college and school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded verandah and a sunlit courtyard, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, cards, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 7 the on-screen presenter speaks to the camera; in shots 2-6 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
   "name": "presenter and voice-over",
-  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  "description": "On screen in shots 1 and 7: a confident young Pakistani woman teacher in a navy blue shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-6: an unseen Pakistani woman narrator, lively and quick, voice-over only."
  },
  "shots": [
   {
@@ -33,27 +33,27 @@
   {
    "n": 2,
    "beat": "value",
-   "visual": "Smooth dolly shot along rows of wooden desks where student teachers in modest shalwar kameez and dupattas discuss ideas excitedly in pairs, gesturing with their hands, while a woman tutor in a modest dupatta listens and nods beside them; every notebook and paper on the desks is plain, blurred and unreadable."
+   "visual": "Smooth dolly shot across a shaded school verandah where a young Pakistani man teacher in a plain white shalwar kameez explains his idea with open hands to three parents, two men and a woman in a modest dupatta, who listen, look at each other and begin to nod with interest; nobody holds any paper or sign."
   },
   {
    "n": 3,
    "beat": "value",
-   "visual": "Tracking shot around a small group of student teachers in modest dress at a table on a shaded college verandah, arranging plain unmarked cards into steps and comparing blurred notebooks as they plan a small venture together; no letters, labels or writing anywhere in the frame."
+   "visual": "Tracking shot along a small bare evening classroom with whitewashed walls where a young Pakistani man teacher in a plain white shalwar kameez sets out empty wooden benches and looks around the silent room, a ceiling fan turning above him and a stack of plain blank worksheets waiting on the desk; no letters or writing anywhere."
   },
   {
    "n": 4,
    "beat": "value",
-   "visual": "Rising crane shot over a sunlit school courtyard where pupils in uniform and a woman teacher in a modest dupatta set up a small stall of plain unmarked handmade craft items for a school community project, smiling and helping each other; a warm, enterprising atmosphere."
+   "visual": "Slow push-in on a wooden school desk where a young Pakistani man teacher in a plain white shalwar kameez sorts coins into small piles, then compares two piles side by side while a woman teacher in a modest dupatta points from one pile to the other; the notebook beside them is plain, blurred and unreadable."
   },
   {
    "n": 5,
    "beat": "value",
-   "visual": "Overhead drone shot rising slowly above a college verandah table where student teachers in modest shalwar kameez and dupattas lay out small piles of coins and blurred ledger sheets, one pointing at a calculator whose screen is blurred while another counts printed notes; every number is blurred and unreadable."
+   "visual": "Rising crane shot over a small sunlit classroom as pupils aged ten to fourteen in school uniform, girls in white dupattas, come in one by one and fill the wooden benches, while a young Pakistani man teacher in a plain white shalwar kameez counts them on his fingers and breaks into a relieved smile."
   },
   {
    "n": 6,
    "beat": "value",
-   "visual": "Whip-pan across a small home workshop where a young woman entrepreneur in a modest dupatta hands a plain paper bag of goods to a customer, then a slow pull-back to shelves of handmade items and a closed cash box on the counter; all labels and notes are blurred and unreadable."
+   "visual": "Whip-pan across a shaded college verandah table from an older man in a plain waistcoat sliding a small plain unmarked cash box forward to a smiling woman in a modest dupatta offering a handshake, then a slow pull-back to a young Pakistani man teacher in a plain white shalwar kameez between them, thinking hard about which to choose; no papers or writing in the frame."
   },
   {
    "n": 7,
@@ -64,13 +64,13 @@
  "locales": {
   "ur": {
    "narration": [
-    "ایک آئیڈیا کیسے کاروبار بنتا ہے؟ آئیے تین قدم میں دیکھتے ہیں۔",
-    "موقع وہاں نہیں جہاں آئیڈیا دلچسپ ہو: مانگ اور اتنی لاگت کہ آپ پہنچا سکیں، دونوں چاہییں۔",
-    "لاگت دو قسم: fixed یعنی کرایہ اور تنخواہ، variable یعنی ہر بچے کا چاپ سامان۔",
-    "بجٹ اگلے مہینے کا plan ہوتا ہے، پھر آخر میں اصل number سے ملاتے ہیں۔",
-    "بیس ہزار مہینہ خرچ، فی بچہ سولہ سو بچت: تیرہ بچے یعنی break-even۔",
-    "قرض میں ملکیت رہتی ہے، مگر ہر مہینے ادائیگی؛ equity میں حصہ جاتا ہے، ادائیگی نہیں۔",
-    "Pitch سات حصوں میں ہوتی ہے، مگر آغاز مسئلے سے: درد نہ لگے تو حل نہیں سنتے۔"
+    "ایک idea کاروبار کیسے بنتا ہے؟ عمران tuition centre کھولنا چاہتا ہے: کیا اس کا idea چلے گا؟",
+    "کیا لوگ fee دیں گے؟ Demand بھی ہو اور خرچ بھی پورا ہو، تبھی idea ایک opportunity ہے۔",
+    "بچے نہ آئیں تو کون سا خرچ پھر بھی ہو گا؟ کرایہ fixed cost ہے، worksheets variable cost۔",
+    "کیا budget صرف اندازہ ہے؟ نہیں! یہ plan ہے: مہینے کے آخر میں اصل خرچ سے ملائیں۔",
+    "ماہانہ خرچ بیس ہزار، فی بچہ بچت سولہ سو: کتنے بچے چاہییں؟ تیرہ! یہی break-even point ہے۔",
+    "شروع کے پیسے کم ہیں، loan لیں یا investor؟ Loan میں قسط دیں، equity میں ملکیت کا حصہ۔",
+    "Investor آپ کی بات کیوں سنے گا؟ Pitch میں پہلے مسئلہ دکھائیں۔ بتائیں، آپ کا idea کیا ہے؟"
    ],
    "end_card": {
     "headline": "کاروباری صلاحیت (GENT-401)",
