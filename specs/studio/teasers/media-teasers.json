@@ -4876,9 +4876,14 @@
      "state": "scripted",
      "at": "2026-12-02T10:44:17.203Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-10T21:47:16.837Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "2546dbe992f8c9f2c5414ad2750dc99a2954703da9242b5ec67a1647b788e6c4"
+   "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3"
   }
  ]
 }
