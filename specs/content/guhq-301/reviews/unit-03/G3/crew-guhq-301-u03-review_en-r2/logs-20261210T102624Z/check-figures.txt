@@ -1,0 +1,4 @@
+# command: npm run -s check:figures
+# started: 2026-12-10T10:26:34Z  cwd HEAD: 857b7a5ad26048dcae06d5328d7ce3c7247031c0
+✓ Figure gate passed (≥ 2 RENDERED figures per topic, a placed schematic per unit, well-formed, unique; manifest consistent; placed assets exist).
+# exit: 0

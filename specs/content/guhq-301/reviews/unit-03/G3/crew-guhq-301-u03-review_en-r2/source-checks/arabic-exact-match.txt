@@ -1,0 +1,35 @@
+# Each run of vowelled Arabic in the English unit files, NFD-normalised, searched for in the Uthmani verse texts (quran-api-verses.txt). Single dictionary words are not quotations.
+topic-01.mdx:21 MATCH 2:2 ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ
+topic-01.mdx:33 MATCH 2:2 ذَٰلِكَ ٱلْكِتَـٰبُ
+topic-01.mdx:35 NO MATCH أُولَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ
+topic-01.mdx:35 MATCH 2:157 عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ
+topic-01.mdx:43 MATCH 2:152 فَٱذْكُرُونِىٓ أَذْكُرْكُمْ
+topic-01.mdx:45 MATCH 2:25 وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟
+topic-01.mdx:53 MATCH 1:5 إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+topic-01.mdx:55 MATCH 2:148 وَلِكُلٍّ وِجْهَةٌ هُوَ مُوَلِّيهَا
+topic-01.mdx:65 MATCH 2:91 وَإِذَا قِيلَ لَهُمْ
+topic-02.mdx:33 MATCH 2:282 إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ
+topic-02.mdx:33 MATCH 2:282 تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى
+topic-02.mdx:35 MATCH 2:284 وَإِن تُبْدُوا۟ مَا فِىٓ أَنفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُم بِهِ ٱللَّهُ
+topic-02.mdx:35 MATCH 2:284 أَوْ تُخْفُوهُ
+topic-02.mdx:35 MATCH 2:284 يُحَاسِبْكُم بِهِ ٱللَّهُ
+topic-02.mdx:50 MATCH 99:1 إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا
+topic-02.mdx:52 MATCH 99:2 وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا
+topic-02.mdx:54 MATCH 2:183 كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ
+topic-02.mdx:56 MATCH 2:91 قِيلَ لَهُمْ
+topic-02.mdx:64 MATCH 2:91 وَإِذَا قِيلَ لَهُمْ ءَامِنُوا۟ بِمَآ أَنزَلَ ٱللَّهُ قَالُوا۟ نُؤْمِنُ بِمَآ أُنزِلَ عَلَيْنَا
+topic-02.mdx:67 MATCH 2:91 قِيلَ لَهُمْ
+topic-02.mdx:67 MATCH 2:91 ءَامِنُوا۟ بِمَآ أَنزَلَ ٱللَّهُ
+topic-02.mdx:67 MATCH 2:91 قَالُوا۟ نُؤْمِنُ
+topic-02.mdx:71 MATCH 2:20 وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَـٰرِهِمْ
+topic-02.mdx:71 MATCH 2:20 شَآءَ ٱللَّهُ
+topic-02.mdx:71 MATCH 2:20 لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَـٰرِهِمْ
+topic-02.mdx:79 MATCH 2:91 قَالُوا۟ نُؤْمِنُ
+unit-assessment.mdx:56 MATCH 2:2 ذَٰلِكَ ٱلْكِتَـٰبُ
+unit-assessment.mdx:57 NO MATCH إِنَّ ٱللَّهَ عَلِيمٌ
+unit-assessment.mdx:58 MATCH 2:152 فَٱذْكُرُونِىٓ أَذْكُرْكُمْ
+unit-assessment.mdx:59 NO MATCH أُولَـٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ
+unit-assessment.mdx:71 MATCH 2:284 وَإِن تُبْدُوا۟
+unit-assessment.mdx:72 MATCH 2:284 مَا فِىٓ أَنفُسِكُمْ
+unit-assessment.mdx:73 MATCH 2:284 يُحَاسِبْكُم بِهِ ٱللَّهُ
+unit-assessment.mdx:74 MATCH 2:284 أَوْ تُخْفُوهُ

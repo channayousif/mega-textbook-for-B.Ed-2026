@@ -1,0 +1,12 @@
+# command: scripts/heavy.sh node scripts/measure-figure-text.mjs static/img/figures/guhq-301/unit-03/fig-U3-1.dark.svg static/img/figures/guhq-301/unit-03/fig-U3-1.svg static/img/figures/guhq-301/unit-03/fig-U3-2.dark.svg static/img/figures/guhq-301/unit-03/fig-U3-2.svg static/img/figures/guhq-301/unit-03/fig-U3-3.dark.svg static/img/figures/guhq-301/unit-03/fig-U3-3.svg static/img/figures/guhq-301/unit-03/fig-U3-4.dark.svg static/img/figures/guhq-301/unit-03/fig-U3-4.svg
+# started: 2026-12-10T10:26:54Z  cwd HEAD: 857b7a5ad26048dcae06d5328d7ce3c7247031c0
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/guhq-301/unit-03/fig-U3-1.dark.svg (780x420, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-1.svg (780x420, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-2.dark.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-2.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-3.dark.svg (780x420, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-3.svg (780x420, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-4.dark.svg (780x380, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-301/unit-03/fig-U3-4.svg (780x380, widest text ends at 768.4, wordmark at 675.7)
+# exit: 0
