@@ -54,7 +54,8 @@ Publishing is paced one video at a time (D-2026-0108), so a unit goes public ove
 
 | I want to | Say |
 |---|---|
-| Pause new jobs (running jobs finish) | `crew pause`, then `crew resume` |
+| Pause new jobs (running jobs finish; auto-merge and new social runs also wait) | `crew pause`, then `crew resume` |
+| Stop one outward channel at once (kill switch) | `crew stop uploads`, `publish`, `flow`, `nlm`, `social`, `merge` or `all`; `crew start <same>` lifts it; `crew stop` lists what is stopped |
 | Put a course first | `crew prioritise <COURSE>` |
 | Stop or retry one job | `crew stop <job>`, `crew retry <job>` |
 | Weekly maintenance | `crew maintenance now|skip|status` |

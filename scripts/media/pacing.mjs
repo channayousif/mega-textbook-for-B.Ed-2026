@@ -34,6 +34,7 @@ import { dirname, join, resolve } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { save, withLock } from './ledger.mjs';
+import { readStops, stoppedBy } from '../crew/stops.mjs';
 
 export const LEDGER_FILE = () => process.env.MEGA_BOOK_MEDIA_PACING_FILE || join(homedir(), '.cache', 'mega-book', 'media-pacing.json');
 export const LIMITS_FILE = () => process.env.MEGA_BOOK_MEDIA_LIMITS_FILE || join(homedir(), '.config', 'mega-book', 'media-limits.json');
@@ -216,7 +217,10 @@ export function paceRecord(channel, units = 1, { file = LEDGER_FILE(), nowMs = D
 }
 
 /** Check, check the result, sleep a short gap. Throws PaceHold when the call must wait longer. */
-export function paceCheck(channel, { units = 1, file = LEDGER_FILE(), nowMs = Date.now(), lim = limits(), random = Math.random } = {}) {
+export function paceCheck(channel, { units = 1, file = LEDGER_FILE(), nowMs = Date.now(), lim = limits(), random = Math.random, stops = readStops() } = {}) {
+  // An owner stop (Feature 040, #1094) holds the channel; re-checked hourly until "crew start".
+  const g = stoppedBy(channel, stops);
+  if (g) return { ok: false, resetAt: new Date(nowMs + HOUR).toISOString(), reason: `${channel}: stopped by the owner ("crew start ${g}" lifts it)` };
   return decide(channel, { units, events: events(channel, file), nowMs, lim, random });
 }
 
