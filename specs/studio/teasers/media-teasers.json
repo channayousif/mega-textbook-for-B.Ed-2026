@@ -3779,7 +3779,7 @@
    "id": "giss-401",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -3805,6 +3805,12 @@
      "verdict": "pass",
      "at": "2026-11-28T19:09:31Z",
      "notes": "list_videos: NPmuqqmQ30k private on the channel, title and description intact, custom thumbnail served; update_video reported thumbnail and teaser playlist success. The tool reports no processing status, and the private Short was not played."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-02",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -4011,13 +4017,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T19:09:31.363Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T14:38:03.627Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T14:38:33.954Z"
     }
    ],
    "script_sha256": "686d0c21bf9eb90bd2054dc9f1191e4831253a884a5872d24378ed23bf3c41e2",
    "encoded_file": "~/studio-media/teasers/giss-401/ur/teaser.mp4",
    "thumbnail_file": "~/studio-media/teasers/giss-401/ur/teaser.thumb.jpg",
    "youtube_id": "NPmuqqmQ30k",
-   "uploaded_at": "2026-11-28T19:07:36Z"
+   "uploaded_at": "2026-11-28T19:07:36Z",
+   "published_at": "2026-12-10T14:38:33Z"
   },
   {
    "key": "guhq-301-ur",
