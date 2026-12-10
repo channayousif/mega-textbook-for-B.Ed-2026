@@ -4666,9 +4666,14 @@
      "state": "scripted",
      "at": "2026-12-02T10:44:16.106Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-10T13:02:10.763Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "8594e2d868800e71d82f9e8ca1e4952ca3e1ef09b30800595a46a96d48a5cce1"
+   "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb"
   },
   {
    "key": "efpc-411-ur",
