@@ -14,62 +14,60 @@
  "sources": [
   "docs/semester-4/efpg-402/course-overview.mdx",
   "catalog/courses.json",
-  "docs/semester-4/efpg-402/unit-03/topic-05.mdx",
-  "docs/semester-4/efpg-402/unit-04/topic-03.mdx",
-  "docs/semester-4/efpg-402/unit-03/topic-02.mdx"
+  "docs/semester-4/efpg-402/unit-03/topic-05.mdx"
  ],
- "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government middle school and a simple science laboratory with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, pupils aged nine to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, beakers, picture cards and screens are plain, unmarked, blurred and unreadable. In shots 1 and 5 the on-screen presenter speaks to the camera; in shots 2-4 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government middle-school classroom: the same woman teacher, the same group of Grade 5 pupils in school uniform, the same red horseshoe magnet and the same wooden tray of small objects in every shot. Whitewashed walls, a tall green-framed window on the right, one plain green blackboard with no writing, wooden desks. Modest dress; women and girls wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, coins and tins are plain, unmarked and unreadable. In shots 1 and 6 the on-screen presenter speaks to the camera; in shots 2-5 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
  "narrator": {
   "name": "presenter and voice-over",
-  "description": "On screen in shots 1 and 5: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-4: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  "description": "On screen in shots 1 and 6: a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-5: an unseen Pakistani woman narrator, lively and quick, voice-over only."
  },
  "shots": [
   {
    "n": 1,
    "beat": "hook",
-   "visual": "In a bright government middle-school science classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair holds a plain magnifying glass over a leaf on her desk, then turns to the camera; quick push-in to a close-up as pupils in uniform sit at wooden desks behind her."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair stands at the front desk holding up a plain unmarked red horseshoe magnet in one hand, a wooden tray of small everyday objects in front of her, then looks from the magnet to the camera with a questioning smile; soft and blurred behind her sit Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair at wooden desks; quick push-in to a close-up."
   },
   {
    "n": 2,
    "beat": "value",
-   "visual": "Smooth dolly shot along rows of wooden desks where pupils in uniform and girls in white dupattas examine plain leaves and stones with magnifying glasses in small groups, while a woman teacher in a modest dupatta shows a tablet with a blurred screen; every book, paper and screen is plain, blurred and unreadable."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, mouth closed, sets a wooden tray and a plain unmarked red horseshoe magnet on a desk in front of a group of five Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair; on the tray lie a steel pin, a plain coin, a key, a plastic button, a crumpled piece of silver foil, an eraser, an iron nail and a steel spoon; the pupils lean in, mouths closed; smooth dolly shot from the teacher's hands along the desk to the tray of objects."
   },
   {
    "n": 3,
    "beat": "value",
-   "visual": "Tracking shot through a simple school science laboratory where pupils in uniform and a woman teacher in a modest dupatta pour clear water between plain unmarked beakers and tend a small potted plant on the bench, while closed blurred notebooks lie beside them; no labels, letters or writing anywhere in the frame."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a close group of five Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair, mouths closed and delighted, bend over a wooden tray of small objects as a girl lowers a plain unmarked red horseshoe magnet and a steel pin and an iron nail jump up and cling to it; behind them a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair watches, mouth closed, smiling; fast push-in from the pupils' faces to the pin and nail hanging from the magnet."
   },
   {
    "n": 4,
    "beat": "value",
-   "visual": "Rising crane shot over a shaded school verandah where a woman teacher in a modest dupatta checks pupils' blurred notebooks while pupils in uniform raise their hands and nod, holding plain unmarked picture cards; a curious, cooperative atmosphere."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a girl in a close group of five Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair touches a plain unmarked red horseshoe magnet to a crumpled piece of silver foil on a wooden tray and lifts the magnet away, and the foil stays lying on the tray; the pupils look at each other in surprise, mouths closed; behind them a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair, mouth closed, raises her eyebrows and points an open hand at the foil; slow orbit shot around the tray and the foil."
   },
   {
    "n": 5,
    "beat": "value",
-   "visual": "Slow dolly-in across a wooden desk where pupils in uniform and girls in white dupattas crowd around small plastic cups of yellow turmeric water, one girl adding a few drops from a spoon while a woman teacher in a modest dupatta leans in to watch the colour change; every cup label and sheet is blurred and unreadable."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a close group of five Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair, mouths closed, sort small objects on a wooden tray into two piles, a steel pin, an iron nail and a steel spoon beside a plain unmarked red horseshoe magnet on the left, and a crumpled piece of silver foil, a plain coin, a plastic button and an eraser on the right; a boy slides the foil across to the right pile and the group nods; behind them a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair nods, mouth closed; rising crane shot that ends looking straight down on the two piles."
   },
   {
    "n": 6,
    "beat": "value",
-   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+   "visual": "In a small sunlit Pakistani government middle-school classroom with whitewashed walls, a tall green-framed window on the right and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a maroon shalwar kameez with a cream dupatta covering her hair stands at the front desk with a plain unlabelled steel food tin in one hand and a plain unmarked red horseshoe magnet in the other, brings the magnet to the tin so that it snaps on, then turns to the camera with a bright smile; soft and blurred behind her Grade 5 pupils, boys in grey shalwar kameez uniform and girls in white uniform with white dupattas covering their hair raise their hands at wooden desks; gentle push-in to a close-up."
   }
  ],
  "locales": {
   "ur": {
    "narration": [
-    "سائنس پڑھانا مشکل لگتا ہے؟ بچوں میں تجسس اور مسئلے حل کرنے کی صلاحیت کیسے پیدا کریں؟",
-    "قاعدہ پہلے یا آخر میں؟ یہی inductive اور deductive دونوں طریقوں کا فرق ہے۔",
-    "بچے آٹھ چیزیں جانچتے ہیں تو قاعدہ خود بنتا ہے: مقناطیس سب دھاتیں نہیں، لوہا کھینچتا ہے۔",
-    "نیا تصور ہو تو مثالیں پہلے، قاعدہ آخر میں۔ وقت کم ہو تو قاعدہ پہلے دیں۔",
-    "Practical سے پہلے سوال اور prediction، بعد میں نتیجہ: صرف steps دہرانے سے سیکھنا نہیں بڑھتا۔",
-    "مہنگے kit سے قریب کی اشیاء بہتر ہیں: پاکستانی تحقیق میں سمجھ اور تجسس دونوں بڑھے ہیں۔"
+    "Science کا law یعنی قاعدہ بچوں کو بتائیں، یا بچے اسے خود دریافت کریں؟ آئیے magnet سے دیکھیں۔",
+    "Law ابھی نہ بتائیں۔ ہر group کو magnet اور آٹھ چیزیں دیں، اور pattern ڈھونڈنے کو کہیں۔",
+    "Pin اور nail چپک گئے! بچوں نے پہلا law بنایا: magnet ہر metal کو کھینچتا ہے۔",
+    "اب مشکل example: aluminium foil بھی metal ہے، مگر magnet نے اسے نہیں کھینچا۔ Law غلط نکلا!",
+    "بچوں نے law خود درست کیا: magnet iron اور steel کی چیزیں کھینچتا ہے۔ یہی inductive method ہے۔",
+    "اسی law سے نئی چیز پر prediction کریں، یہ deductive method ہے۔ بچے law رٹتے نہیں، سمجھتے ہیں!"
    ],
    "end_card": {
     "headline": "سائنس کی تدریس (EFPG-402)",
     "cta": "پورا کورس مفت پڑھیں"
    },
-   "youtube_title": "سائنس پڑھانا مشکل لگتا ہے؟ سائنس کی تدریس | EFPG-402",
+   "youtube_title": "سائنس کا law بتائیں یا دریافت کروائیں؟ سائنس کی تدریس | EFPG-402",
    "keywords": [
     "teaching of science",
     "سائنس کی تدریس",
@@ -79,6 +77,8 @@
     "science lesson plan",
     "science laboratory",
     "micro-teaching",
+    "inductive method",
+    "deductive method",
     "EFPG-402"
    ],
    "course_summary": "سمسٹر 4 کا یہ pedagogy کورس آپ کو General Science مؤثر انداز میں پڑھانے کے لیے تیار کرتا ہے۔ یہ physics، chemistry، biology اور mathematics سے اخذ کرتا ہے اور سائنس پڑھانے کے طریقوں، resources، lesson planning، laboratory میں practical work اور بچوں کی learning کی جانچ پر توجہ دیتا ہے۔ مقصد ایسا استاد ہے جو بچوں میں تجسس پیدا کرے، انہیں تنقیدی سوچ اور مسئلہ حل کرنا سکھائے۔ مثالیں پاکستان کے National Curriculum 2022-23 for Science کے مطابق چوتھی سے آٹھویں جماعت کی General Science سے لی گئی ہیں۔"
