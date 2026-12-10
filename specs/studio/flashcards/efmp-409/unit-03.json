@@ -1,0 +1,434 @@
+{
+ "course": "EFMP-409",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Idealism",
+     "definition": "Ultimate reality consists of ideas, mind and spirit; the physical universe is a shadow or manifestation of a higher spiritual reality."
+    },
+    {
+     "term": "Theory of Forms",
+     "definition": "Plato argued that every physical object is an imperfect copy of an eternal, non-physical Form. The highest Form is the Form of the Good."
+    },
+    {
+     "term": "Allegory of the Cave",
+     "definition": "Plato's picture in The Republic of prisoners chained in a dark cave who see only shadows and take them for reality. Education is the difficult turning of the soul toward the truth."
+    },
+    {
+     "term": "Socratic method (Dialectic)",
+     "definition": "The teacher does not pour knowledge into an empty mind but uses structured questioning and dialogue to help pupils examine assumptions, recognise contradictions and recall latent truth."
+    },
+    {
+     "term": "Epistemology",
+     "definition": "The branch concerned with knowledge. For idealism, genuine knowledge is intellectual and rational, not merely sensory, and is found through reflection and reasoning."
+    },
+    {
+     "term": "Axiology",
+     "definition": "The branch concerned with values. For idealism, Truth, Goodness and Beauty are objective, unchanging and absolute."
+    },
+    {
+     "term": "Curriculum",
+     "definition": "The idealist curriculum prioritises the liberal arts and humanities: literature, history, philosophy, ethics, fine arts and pure mathematics."
+    },
+    {
+     "term": "Role of the teacher",
+     "definition": "In idealism the teacher is a moral role model, an intellectual guide and a spiritual mentor, not merely an information technician."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مثالیات",
+     "definition": "حتمی حقیقت تصورات، ذہن اور روح پر مشتمل ہے۔ طبعی کائنات ایک بلند تر روحانی حقیقت کا سایہ یا مظہر ہے۔"
+    },
+    {
+     "term": "نظریۂ امثال",
+     "definition": "افلاطون کا استدلال تھا کہ ہر طبعی شے ایک ابدی، غیر طبعی مثال (Form) کی ناقص نقل ہے۔ سب سے بلند مثال خیرِ مطلق ہے۔"
+    },
+    {
+     "term": "تمثیلِ غار",
+     "definition": "ریاست میں افلاطون کی تمثیل: غار میں زنجیروں سے بندھے قیدی صرف سائے دیکھتے اور انھیں حقیقت سمجھتے ہیں۔ تعلیم روح کو سچائی کی طرف موڑنے کا مشکل عمل ہے۔"
+    },
+    {
+     "term": "سقراطی طریقہ (جدلیات)",
+     "definition": "استاد خالی ذہن میں علم نہیں انڈیلتا، بلکہ منظم سوالات اور مکالمے سے طلبہ کو مفروضات پرکھنے، تضادات پہچاننے اور پوشیدہ سچائی یاد کرنے میں مدد دیتا ہے۔"
+    },
+    {
+     "term": "علمیات",
+     "definition": "علم سے متعلق شعبہ۔ مثالیات کے نزدیک حقیقی علم عقلی اور استدلالی ہوتا ہے، محض حسی نہیں، اور غور و فکر اور استدلال سے دریافت ہوتا ہے۔"
+    },
+    {
+     "term": "اقداریات",
+     "definition": "اقدار سے متعلق شعبہ۔ مثالیات کے نزدیک سچائی، نیکی اور حسن معروضی، ناقابلِ تغیر اور مطلق اقدار ہیں۔"
+    },
+    {
+     "term": "نصاب",
+     "definition": "مثالی نصاب فنونِ لطیفہ اور انسانیات کو ترجیح دیتا ہے: ادب، تاریخ، فلسفہ، اخلاقیات، فنونِ جمیلہ اور خالص ریاضی۔"
+    },
+    {
+     "term": "استاد کا کردار",
+     "definition": "مثالیات میں استاد محض معلومات فراہم کرنے والا نہیں، بلکہ اخلاقی نمونہ، فکری رہنما اور روحانی مربی ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Realism",
+     "definition": "Realism holds that the physical universe of matter, energy and physical laws is real and objective, and that things exist outside our perception."
+    },
+    {
+     "term": "Hylomorphism",
+     "definition": "Aristotle's view that reality consists of physical particulars composed of both matter, the physical substance, and form, the organising structure or essence."
+    },
+    {
+     "term": "Eudaimonia",
+     "definition": "Aristotle's supreme goal of human life and education, translated as human flourishing, happiness or living well, reached through the active exercise of reason in accordance with virtue."
+    },
+    {
+     "term": "Habituation",
+     "definition": "Moral virtues such as honesty, courage and temperance are acquired by practising the acts repeatedly until they become second nature, not by memorising rules."
+    },
+    {
+     "term": "Correspondence theory of truth",
+     "definition": "A statement is true if and only if it accurately corresponds to objective reality."
+    },
+    {
+     "term": "Epistemology",
+     "definition": "For realism, knowledge originates in sensory perception and empirical observation; through induction the mind abstracts universal principles from particular facts."
+    },
+    {
+     "term": "Curriculum",
+     "definition": "The realist curriculum gives pride of place to the natural and physical sciences, mathematics, geography, history and practical technical skills, organised into distinct disciplines."
+    },
+    {
+     "term": "Pedagogy",
+     "definition": "Realist pedagogy relies on sensory experience: direct observation, object lessons, laboratory experiments, field trips, demonstrations and inductive reasoning."
+    }
+   ],
+   "ur": [
+    {
+     "term": "واقعیت",
+     "definition": "واقعیت کے مطابق مادے، توانائی اور طبعی قوانین پر مشتمل طبعی کائنات حقیقی اور معروضی ہے، اور اشیا ہمارے ادراک سے باہر موجود ہیں۔"
+    },
+    {
+     "term": "ہیولیٰ اور صورت کا نظریہ",
+     "definition": "ارسطو کا نظریہ کہ حقیقت ٹھوس طبعی جزئیات پر مشتمل ہے جو مادے (طبعی جوہر) اور صورت (منظم کرنے والی ساخت یا ماہیت) دونوں سے بنتی ہیں۔"
+    },
+    {
+     "term": "یودیمونیا",
+     "definition": "ارسطو کے نزدیک انسانی زندگی اور تعلیم کا سب سے بڑا مقصد، یعنی انسانی فلاح، خوشی یا اچھی زندگی، جو فضیلت کے مطابق عقل کے فعال استعمال سے حاصل ہوتی ہے۔"
+    },
+    {
+     "term": "عادت سازی",
+     "definition": "اخلاقی فضائل جیسے دیانت داری، جرأت اور اعتدال قواعد یاد کرنے سے نہیں، بلکہ ان اعمال کو بار بار کرنے سے حاصل ہوتے ہیں، یہاں تک کہ وہ فطرتِ ثانیہ بن جائیں۔"
+    },
+    {
+     "term": "مطابقت کا نظریۂ صداقت",
+     "definition": "کوئی بیان تبھی سچا ہے جب وہ معروضی حقیقت سے درست مطابقت رکھتا ہو۔"
+    },
+    {
+     "term": "علمیات",
+     "definition": "واقعیت کے نزدیک علم حسی ادراک اور تجربی مشاہدے سے جنم لیتا ہے، اور استقرا سے ذہن جزوی حقائق سے آفاقی اصول اخذ کرتا ہے۔"
+    },
+    {
+     "term": "نصاب",
+     "definition": "واقعیت پسند نصاب فطری و طبعی علوم، ریاضی، جغرافیہ، تاریخ اور عملی تکنیکی مہارتوں کو نمایاں مقام دیتا ہے، اور مضامین الگ الگ شعبوں میں منظم ہوتے ہیں۔"
+    },
+    {
+     "term": "تدریسیات",
+     "definition": "واقعیت پسند تدریسیات حسی تجربے پر انحصار کرتی ہے: براہِ راست مشاہدہ، اشیا کے ذریعے اسباق، تجربہ گاہی تجربات، مطالعاتی دورے، مظاہرے اور استقرائی استدلال۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Naturalism",
+     "definition": "Nature is the ultimate reality; there is no separate, inaccessible spiritual realm beyond nature, and nature is fundamentally good."
+    },
+    {
+     "term": "Child-centred education",
+     "definition": "Rousseau insisted that childhood has its own ways of seeing, thinking and feeling, so children must not be treated as miniature adults."
+    },
+    {
+     "term": "Negative education",
+     "definition": "Before about age 12, education should shield the child's heart from vice and mind from error rather than actively teach adult virtues and verbal facts."
+    },
+    {
+     "term": "Infancy",
+     "definition": "The first of Rousseau's four stages (ages 0 to 5), called the stage of the animal, focused on bodily health, sensory-motor freedom and outdoor exposure."
+    },
+    {
+     "term": "Childhood",
+     "definition": "The second stage (ages 5 to 12), called the stage of the savage, focused on educating the senses through running, climbing and handling materials, with no book learning."
+    },
+    {
+     "term": "Adolescence",
+     "definition": "The fourth stage (ages 15 to 20), the stage of social and moral birth, when conscience, moral empathy and social responsibility awaken."
+    },
+    {
+     "term": "Discipline by natural consequences",
+     "definition": "Naturalists reject corporal punishment and arbitrary detention; the consequence arises naturally from the action, teaching responsibility without resentment toward the teacher."
+    },
+    {
+     "term": "Role of the teacher",
+     "definition": "In naturalism the teacher is an observer, a facilitator and a stage-setter who designs safe natural environments and steps back, rather than a lecturing dictator."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فطریت",
+     "definition": "فطرت حتمی حقیقت ہے۔ فطرت سے ماورا کوئی الگ، ناقابلِ رسائی روحانی عالم نہیں، اور فطرت بنیادی طور پر اچھی ہے۔"
+    },
+    {
+     "term": "بچہ مرکز تعلیم",
+     "definition": "روسو کا اصرار تھا کہ بچپن کے دیکھنے، سوچنے اور محسوس کرنے کے اپنے طریقے ہیں، اس لیے بچوں کو چھوٹے بالغ نہ سمجھا جائے۔"
+    },
+    {
+     "term": "منفی تعلیم",
+     "definition": "تقریباً 12 سال کی عمر سے پہلے تعلیم کو بالغانہ فضائل اور زبانی حقائق سکھانے کے بجائے بچے کے دل کو برائی اور ذہن کو غلطی سے بچانا چاہیے۔"
+    },
+    {
+     "term": "شیرخوارگی",
+     "definition": "روسو کے چار مراحل میں پہلا (عمر 0 سے 5 سال)، جسے حیوان کا مرحلہ کہا گیا، جس میں جسمانی صحت، حسی و حرکی آزادی اور کھلی فضا پر توجہ ہوتی ہے۔"
+    },
+    {
+     "term": "بچپن",
+     "definition": "دوسرا مرحلہ (عمر 5 سے 12 سال)، جسے وحشی کا مرحلہ کہا گیا، جس میں دوڑنے، چڑھنے اور اشیا برتنے سے حواس کی تعلیم ہوتی ہے، کتابی تعلیم نہیں۔"
+    },
+    {
+     "term": "مراہقت",
+     "definition": "چوتھا مرحلہ (عمر 15 سے 20 سال)، سماجی اور اخلاقی پیدائش کا مرحلہ، جس میں ضمیر، اخلاقی ہمدردی اور سماجی ذمہ داری بیدار ہوتے ہیں۔"
+    },
+    {
+     "term": "فطری نتائج کے ذریعے نظم و ضبط",
+     "definition": "فطریت پسند جسمانی سزا اور من مانی حراست کو مسترد کرتے ہیں؛ نتیجہ عمل سے فطری طور پر پیدا ہوتا ہے اور استاد سے رنجش کے بغیر ذمہ داری سکھاتا ہے۔"
+    },
+    {
+     "term": "استاد کا کردار",
+     "definition": "فطریت میں استاد مشاہدہ کرنے والا، سہولت کار اور ماحول ترتیب دینے والا ہے جو محفوظ فطری ماحول بنا کر پیچھے ہٹ جاتا ہے، لیکچر دینے والا آمر نہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Pragmatism",
+     "definition": "For pragmatists, reality is an ongoing, dynamic process of change, growth and interaction between living organisms and their environment; experience is the core of reality."
+    },
+    {
+     "term": "Instrumentalism",
+     "definition": "Knowledge is an instrument created through active inquiry to solve real problems; an idea is true if it works to resolve a genuine difficulty and guides action successfully."
+    },
+    {
+     "term": "Reconstruction of experience",
+     "definition": "Dewey defined education as the reconstruction or reorganisation of experience which adds to its meaning and increases ability to direct the course of later experience."
+    },
+    {
+     "term": "Reflective inquiry cycle",
+     "definition": "Dewey's five-step cycle of thinking: meet a problem, clarify it, form hypotheses, test them in action, then reflect on consequences and form new inquiry."
+    },
+    {
+     "term": "Democratic school",
+     "definition": "Dewey viewed the classroom as an embryonic democratic community in which pupils collaborate in small groups on shared tasks and learn mutual respect and shared decision-making."
+    },
+    {
+     "term": "Gradual instruction (at-tadrij)",
+     "definition": "Ibn Khaldun's principle that teaching proceeds in three gradual, cumulative cycles: a concise overview, a deeper repetition, then a thorough revisit leading to mastery."
+    },
+    {
+     "term": "Malaka",
+     "definition": "Ibn Khaldun's term for an ingrained habit, skill or practical faculty; true learning is acquiring it through continuous practical exercise, not memorising technical terms."
+    },
+    {
+     "term": "Problem-based learning (PBL)",
+     "definition": "Units of study begin with an authentic local problem, such as waste accumulation, rather than with textbook chapter outlines."
+    },
+    {
+     "term": "Project method",
+     "definition": "Pupils plan, carry out and evaluate real projects in collaborative groups, applying mathematics, science, language and social studies together."
+    }
+   ],
+   "ur": [
+    {
+     "term": "افادیت پسندی",
+     "definition": "افادیت پسندوں کے نزدیک حقیقت تبدیلی، نشوونما اور جانداروں اور ماحول کے باہمی عمل کا مسلسل متحرک عمل ہے؛ تجربہ حقیقت کا مرکز ہے۔"
+    },
+    {
+     "term": "آلیت",
+     "definition": "علم ایک آلہ ہے جو حقیقی مسائل حل کرنے کے لیے فعال تحقیق سے تخلیق ہوتا ہے؛ کوئی خیال تب سچا ہے جب وہ حقیقی مشکل حل کرے اور عمل کی کامیاب رہنمائی کرے۔"
+    },
+    {
+     "term": "تجربے کی تعمیرِ نو",
+     "definition": "ڈیوی کے نزدیک تعلیم تجربے کی وہ تعمیرِ نو یا تنظیمِ نو ہے جو اس کے مفہوم میں اضافہ کرے اور آئندہ تجربے کا رخ متعین کرنے کی صلاحیت بڑھائے۔"
+    },
+    {
+     "term": "تاملی تحقیق کا دائرہ",
+     "definition": "ڈیوی کا سوچ کا پانچ مرحلوں کا دائرہ: مسئلے کا سامنا، اس کی وضاحت، مفروضے بنانا، عمل میں آزمانا، پھر نتائج پر غور کر کے نئی تحقیق شروع کرنا۔"
+    },
+    {
+     "term": "جمہوری اسکول",
+     "definition": "ڈیوی کمرۂ جماعت کو ابتدائی جمہوری برادری سمجھتے تھے جس میں طلبہ مشترکہ کاموں پر مل کر کام کرتے اور باہمی احترام اور مشترکہ فیصلہ سازی سیکھتے ہیں۔"
+    },
+    {
+     "term": "تدریجی تدریس (التدریج)",
+     "definition": "ابن خلدون کا اصول کہ تدریس تین تدریجی، ایک دوسرے پر استوار دوروں میں ہو: مختصر جائزہ، گہری دہرائی، پھر مکمل مطالعہ جو مہارت تک لے جائے۔"
+    },
+    {
+     "term": "ملکہ",
+     "definition": "ابن خلدون کی اصطلاح برائے راسخ عادت، مہارت یا عملی صلاحیت؛ حقیقی سیکھنا اسے مسلسل عملی مشق سے حاصل کرنا ہے، تکنیکی اصطلاحات رٹنا نہیں۔"
+    },
+    {
+     "term": "مسئلے پر مبنی سیکھنا (PBL)",
+     "definition": "مطالعے کے یونٹ درسی کتاب کے ابواب کے خاکوں کے بجائے کسی حقیقی مقامی مسئلے، جیسے کچرے کے ڈھیر، سے شروع ہوتے ہیں۔"
+    },
+    {
+     "term": "منصوبہ جاتی طریقہ",
+     "definition": "طلبہ مل جل کر گروہوں میں حقیقی منصوبوں کی منصوبہ بندی، عمل درآمد اور جائزہ کرتے ہیں، اور ریاضی، سائنس، زبان اور معاشرتی علوم کو یکجا استعمال کرتے ہیں۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Khudi",
+     "definition": "For Iqbal, the unique, conscious, creative individuality God places in every human being: the moral personality and the capacity for self-realisation, freedom and responsibility."
+    },
+    {
+     "term": "Fortification of Khudi",
+     "definition": "Iqbal's supreme aim of education: a good school awakens the learner's dormant individuality, strengthens self-respect and inspires active, creative, purposeful agency."
+    },
+    {
+     "term": "Tag-o-dou",
+     "definition": "Iqbal's term for life as continuous creative action, struggle and overcoming obstacles, set against the fatalistic belief that humans are helpless leaves blown by destiny."
+    },
+    {
+     "term": "Millat",
+     "definition": "The community. Iqbal held that the individual (fard) finds full realisation and moral purpose only through service to the millat."
+    },
+    {
+     "term": "Shaheen (Falcon)",
+     "definition": "Iqbal's educational ideal for youth, with four traits: high soaring ambition, self-reliance, courage and solitude, and refusal of captivity."
+    },
+    {
+     "term": "Aql (Intellect)",
+     "definition": "Empirical observation, scientific inquiry, logical analysis and technological skill; indispensable for mastering the physical world but, alone, can be cold, selfish and destructive."
+    },
+    {
+     "term": "Ishq (Love)",
+     "definition": "Deep moral vision, spiritual conviction, compassion and creative devotion to high ideals; it provides the moral compass that intellect lacks."
+    },
+    {
+     "term": "Murshid",
+     "definition": "In Iqbal's view the teacher is a Murshid: an enlightened spiritual and intellectual mentor of high moral character who respects the pupil's developing Khudi."
+    }
+   ],
+   "ur": [
+    {
+     "term": "خودی",
+     "definition": "اقبال کے نزدیک وہ منفرد، باشعور، تخلیقی انفرادیت جو خدا نے ہر انسان میں رکھی ہے: اخلاقی شخصیت اور خود شناسی، آزادی اور ذمہ داری کی صلاحیت۔"
+    },
+    {
+     "term": "خودی کا استحکام",
+     "definition": "اقبال کے نزدیک تعلیم کا اعلیٰ ترین مقصد: اچھا اسکول سیکھنے والے کی سوئی ہوئی انفرادیت جگاتا، خود احترامی مضبوط کرتا اور فعال، تخلیقی اور بامقصد عمل کی ترغیب دیتا ہے۔"
+    },
+    {
+     "term": "تگ و دو",
+     "definition": "اقبال کی اصطلاح برائے زندگی بطور مسلسل تخلیقی عمل، جدوجہد اور رکاوٹوں پر قابو، جو اس تقدیر پرستانہ عقیدے کے خلاف ہے کہ انسان تقدیر کے اڑائے ہوئے بے بس پتے ہیں۔"
+    },
+    {
+     "term": "ملت",
+     "definition": "برادری۔ اقبال کے نزدیک فرد کو مکمل تکمیل اور اخلاقی مقصد صرف ملت کی خدمت سے ملتا ہے۔"
+    },
+    {
+     "term": "شاہین",
+     "definition": "اقبال کا نوجوانوں کے لیے تعلیمی آدرش، جس کی چار خصوصیات ہیں: بلند پرواز عزم، خود انحصاری، جرأت و تنہائی، اور قید سے انکار۔"
+    },
+    {
+     "term": "عقل",
+     "definition": "تجربی مشاہدہ، سائنسی تحقیق، منطقی تجزیہ اور تکنیکی مہارت؛ طبعی دنیا پر عبور کے لیے لازم، مگر تنہا یہ سرد، خود غرض اور تباہ کن ہو سکتی ہے۔"
+    },
+    {
+     "term": "عشق",
+     "definition": "گہری اخلاقی بصیرت، روحانی یقین، ہمدردی اور اعلیٰ آدرشوں سے تخلیقی لگن؛ یہ وہ اخلاقی سمت نما دیتا ہے جو عقل کے پاس نہیں۔"
+    },
+    {
+     "term": "مرشد",
+     "definition": "اقبال کے نزدیک استاد مرشد ہے: بلند اخلاقی کردار کا روشن خیال روحانی اور فکری رہنما جو طالب علم کی نشوونما پاتی خودی کا احترام کرتا ہے۔"
+    }
+   ]
+  },
+  "6": {
+   "en": [
+    {
+     "term": "Theocentric",
+     "definition": "Muslim educational thought is fundamentally theocentric, that is, centred on God, while keeping robust empirical and rational dimensions."
+    },
+    {
+     "term": "Tawhid",
+     "definition": "The divine unity of God, in which Muslim scholars root all educational inquiry."
+    },
+    {
+     "term": "Sociopedagogy",
+     "definition": "The study of education as a social and civilisational process."
+    },
+    {
+     "term": "Areas of convergence",
+     "definition": "Points on which thinkers agree: active learning with staged progression, rejection of coercive pedagogy, and holistic development of the whole person."
+    },
+    {
+     "term": "Areas of fundamental divergence",
+     "definition": "Points on which Western and Muslim thought differ: the epistemological foundation, the aim of human existence, and the role of the teacher."
+    },
+    {
+     "term": "Khilafah (vicegerency)",
+     "definition": "In Islamic pedagogy, human selfhood reaches its highest maturity in willing moral obedience and active vicegerency before God, not in unfettered autonomy."
+    },
+    {
+     "term": "Mu'addib",
+     "definition": "In Islamic educational thought the teacher keeps sacred moral authority as an ethical exemplar, called Mu'addib."
+    },
+    {
+     "term": "Murabbi",
+     "definition": "In Islamic educational thought the teacher is also a spiritual guide, called Murabbi."
+    }
+   ],
+   "ur": [
+    {
+     "term": "خدا مرکز",
+     "definition": "مسلم تعلیمی فکر بنیادی طور پر خدا مرکز (اللہ پر مبنی) ہے، اگرچہ اس میں مضبوط تجربی اور عقلی پہلو بھی ہیں۔"
+    },
+    {
+     "term": "توحید",
+     "definition": "اللہ کی وحدانیت، جس میں مسلم اہلِ علم تمام تعلیمی تحقیق کو بنیاد دیتے ہیں۔"
+    },
+    {
+     "term": "سماجی تدریسیات",
+     "definition": "تعلیم کو سماجی اور تہذیبی عمل کے طور پر پڑھنے کا علم۔"
+    },
+    {
+     "term": "ہم آہنگی کے شعبے",
+     "definition": "وہ نکات جن پر مفکرین متفق ہیں: فعال تعلم اور مرحلہ وار ترقی، جبری تدریسیات کا رد، اور پوری شخصیت کی ہمہ جہت نشوونما۔"
+    },
+    {
+     "term": "بنیادی اختلاف کے شعبے",
+     "definition": "وہ نکات جن پر مغربی اور مسلم فکر مختلف ہیں: علمیاتی بنیاد، انسانی وجود کا مقصد، اور استاد کا کردار۔"
+    },
+    {
+     "term": "خلافت",
+     "definition": "اسلامی تدریسیات میں انسانی ذات اپنی بلند ترین پختگی بے لگام خود مختاری میں نہیں، بلکہ اللہ کے حضور رضاکارانہ اخلاقی اطاعت اور فعال خلافت میں پاتی ہے۔"
+    },
+    {
+     "term": "مؤدب",
+     "definition": "اسلامی تعلیمی فکر میں استاد مقدس اخلاقی اختیار کا حامل اخلاقی نمونہ ہے جسے مؤدب کہا جاتا ہے۔"
+    },
+    {
+     "term": "مربی",
+     "definition": "اسلامی تعلیمی فکر میں استاد روحانی رہنما بھی ہے جسے مربی کہا جاتا ہے۔"
+    }
+   ]
+  }
+ }
+}
