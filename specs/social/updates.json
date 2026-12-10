@@ -1454,7 +1454,7 @@
    "id": "2026-12-09-feature",
    "kind": "feature",
    "date": "2026-12-09",
-   "state": "drafted",
+   "state": "rejected",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -1482,7 +1482,45 @@
    "collected_at": "2026-12-09T10:02:00.218Z",
    "since": "2026-12-07T10:01:37.108Z",
    "card": "~/studio-media/social/2026-12-09-feature.jpg",
-   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-09-feature.jpg"
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-09-feature.jpg",
+   "rejected": {
+    "note": "This is an admin feature not user facing.",
+    "at": "2026-12-10T01:15:25.250Z"
+   }
+  },
+  {
+   "id": "2026-12-10-feature",
+   "kind": "feature",
+   "date": "2026-12-10",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1083"
+     ],
+     "en": "Content pack console: after you approve a step, the page now says the crew is working on it, and waiting decisions are listed at the top.",
+     "ur": "کونٹینٹ پیک کنسول: منظوری دینے کے بعد صفحہ بتاتا ہے کہ ٹیم کام کر رہی ہے، اور منتظر فیصلے سب سے اوپر نظر آتے ہیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1083,
+     "card_en": "Content packs: approved steps now show the crew is working",
+     "card_ur": "کونٹینٹ پیک: منظور شدہ مراحل پر ٹیم کا کام نظر آتا ہے"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1083"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-10T10:02:26.661Z",
+   "since": "2026-12-09T10:02:00.218Z",
+   "card": "~/studio-media/social/2026-12-10-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-10-feature.jpg"
   }
  ]
 }
