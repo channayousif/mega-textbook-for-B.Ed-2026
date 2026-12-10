@@ -11,6 +11,7 @@ words ("crew status"). A leading `/` is accepted. Every gate below is also a but
 |---|---|---|
 | See what the crew is doing | `crew status` | `/app/admin/overview` |
 | See everything waiting on me | `crew status` (section "Needs the owner") | `/app/admin/decisions` |
+| Check the setup before media hours (disk, tunnels, logins, tokens) | `crew doctor` (also sent at 14:45 PKT when something fails) | none |
 | Answer a crew question | `C-007 <option> [note]` | `/app/admin/decisions` |
 | Approve a PR the crew or a session opened | approve it from the reviewer account, then say `approved <PR>, merge on green` | GitHub |
 | Leave a direction for the crew | `crew note <direction>` | |
