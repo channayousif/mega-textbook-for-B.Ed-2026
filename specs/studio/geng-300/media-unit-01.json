@@ -3,7 +3,7 @@
  "unit": 1,
  "items": [
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -50,6 +50,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-26",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -84,6 +90,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-26T12:20:07.267Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.621Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.617Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 1,
@@ -101,10 +119,11 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-01/t1-en-audio-p1.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-01/t1-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "Fre7sTw5_6c",
-   "uploaded_at": "2026-11-26T12:19:48Z"
+   "uploaded_at": "2026-11-26T12:19:48Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -156,6 +175,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-26",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success; no GENG-300 video playlist exists on the channel yet, so the item was uploaded without a playlist (add one with update_video when the owner creates it); tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -190,6 +215,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-26T13:20:22.374Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.677Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.684Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 1,
@@ -206,10 +243,11 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-01/t1-en-video.yt.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "ENYN7SBfvio",
-   "uploaded_at": "2026-11-26T13:19:38Z"
+   "uploaded_at": "2026-11-26T13:19:38Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -256,6 +294,12 @@
      "by": "list_videos + YouTube Data API snippet check",
      "date": "2026-11-26",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processing succeeded, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build when all unit items are uploaded"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -290,6 +334,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-26T19:24:08.224Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.733Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.742Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 2,
@@ -307,10 +363,11 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-audio-p1.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "DPYt3jQonhw",
-   "uploaded_at": "2026-11-26T19:22:47Z"
+   "uploaded_at": "2026-11-26T19:22:47Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -362,6 +419,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact; no GENG-300 video playlist exists on the channel yet, so it was uploaded without one (add it with update_video when the owner creates it); tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -396,6 +459,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-07T23:43:13.152Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.795Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.801Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 2,
@@ -412,10 +487,11 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.yt.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-02/t2-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "7ifK57fXOBM",
-   "uploaded_at": "2026-12-07T23:43:03Z"
+   "uploaded_at": "2026-12-07T23:43:03Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -462,6 +538,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -496,6 +578,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-07T22:41:31.098Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.860Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.857Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 3,
@@ -513,10 +607,11 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "U2IwWi49Y7g",
-   "uploaded_at": "2026-12-07T22:41:09Z"
+   "uploaded_at": "2026-12-07T22:41:09Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -568,6 +663,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, processed with thumbnail, title and description intact; no GENG-300 video playlist exists on the channel yet, so it was uploaded without one (add it with update_video when the owner creates it); tags repaired in place via yt-describe.mjs; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-10",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -602,6 +703,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T00:44:33.957Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-10T01:49:10.919Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-10T01:50:34.921Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-10T01:50:38.526Z"
     }
    ],
    "topic": 3,
@@ -618,7 +731,8 @@
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "XEeyIya0_1I",
-   "uploaded_at": "2026-12-08T00:44:26Z"
+   "uploaded_at": "2026-12-08T00:44:26Z",
+   "published_at": "2026-12-10T01:50:34Z"
   },
   {
    "state": "placed",
