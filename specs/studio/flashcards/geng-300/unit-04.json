@@ -1,0 +1,78 @@
+{
+ "course": "GENG-300",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Genre", "definition": "A type of writing with a typical structure, a typical tone and a typical set of phrases. Learning a genre means writing in a way that fits the reader's expectations." },
+    { "term": "Business email", "definition": "The most common professional writing format today. It is used to request, inform, confirm or follow up, and its tone is polite and direct." },
+    { "term": "Subject line", "definition": "The short, specific first element of a business email. \"Leave request for 23 September\" is better than \"Request\"." },
+    { "term": "Memo", "definition": "Short for memorandum. An internal document used to inform or instruct people within the same organisation." },
+    { "term": "Short report", "definition": "A document used to present findings, often to a supervisor or a small committee. It has a title, introduction, findings, and conclusion and recommendation." },
+    { "term": "Formal letter", "definition": "A document for communication outside the organisation or for official communication within it, such as a complaint, request, application or recommendation." },
+    { "term": "Application letter", "definition": "A cover letter that follows the formal letter structure. It does not repeat the CV but picks two or three points from it and explains why they matter for the post." },
+    { "term": "Clarity over decoration", "definition": "The quality that memos and reports reward: short paragraphs, plain headings and concrete detail instead of vague, wordy writing." },
+    { "term": "Writing process", "definition": "The route from plan to draft, revise, edit and final version. Revising rethinks structure and content; editing fixes grammar, punctuation and tone." }
+   ],
+   "ur": [
+    { "term": "صنف", "definition": "تحریر کی ایک قسم جس کی مخصوص ساخت، مخصوص لہجہ اور مخصوص جملے ہوتے ہیں۔ صنف سیکھنے کا مطلب ایسی تحریر لکھنا ہے جو قاری کی توقع کے مطابق ہو۔" },
+    { "term": "کاروباری ای میل", "definition": "آج کل پیشہ ورانہ تحریر کی سب سے عام شکل۔ یہ درخواست کرنے، اطلاع دینے، تصدیق کرنے یا پیروی کے لیے استعمال ہوتی ہے اور اس کا لہجہ مہذب اور براہِ راست ہوتا ہے۔" },
+    { "term": "موضوعی سطر", "definition": "کاروباری ای میل کا مختصر اور واضح پہلا حصہ۔ \"23 ستمبر کی رخصت کی درخواست\" صرف \"درخواست\" سے بہتر ہے۔" },
+    { "term": "میمو", "definition": "میمورینڈم کا مخفف۔ ایک ہی ادارے کے اندر لوگوں کو اطلاع دینے یا ہدایت دینے کی اندرونی دستاویز۔" },
+    { "term": "مختصر رپورٹ", "definition": "نتائج پیش کرنے کی دستاویز، جو اکثر نگران یا چھوٹی کمیٹی کے لیے ہوتی ہے۔ اس میں عنوان، تعارف، نتائج اور نتیجہ و سفارش شامل ہوتے ہیں۔" },
+    { "term": "رسمی خط", "definition": "ادارے سے باہر یا ادارے کے اندر سرکاری رابطے کی دستاویز، مثلاً شکایت، درخواست، عرضی یا سفارش کا خط۔" },
+    { "term": "درخواستی خط", "definition": "رسمی خط کی ساخت پر مبنی کور لیٹر۔ یہ سی وی کو دہراتا نہیں بلکہ اس میں سے دو تین نکات چن کر بتاتا ہے کہ وہ اس عہدے کے لیے کیوں اہم ہیں۔" },
+    { "term": "سجاوٹ پر وضاحت کو ترجیح", "definition": "وہ خوبی جو میمو اور رپورٹ میں پسند کی جاتی ہے: مبہم اور طویل تحریر کے بجائے مختصر پیراگراف، سادہ عنوانات اور ٹھوس تفصیل۔" },
+    { "term": "تحریری عمل", "definition": "منصوبہ بندی سے مسودہ، نظرثانی، تدوین اور حتمی نسخے تک کا راستہ۔ نظرثانی میں ساخت اور مواد پر دوبارہ غور ہوتا ہے اور تدوین میں گرامر، رموزِ اوقاف اور لہجہ درست کیا جاتا ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Intercultural communication", "definition": "The study of how people from different cultural backgrounds communicate, and how cultural assumptions shape the way messages are sent, received and interpreted." },
+    { "term": "High-context communication", "definition": "Communication in which much of the meaning is carried by the context: the relationship, shared history, setting and what is left unsaid. The listener reads between the lines." },
+    { "term": "Low-context communication", "definition": "Communication in which meaning is carried mainly by the words. The speaker is explicit, direct and efficient, and the listener should not have to guess." },
+    { "term": "Tendency", "definition": "How Hall (1976) treats the high-context and low-context distinction: not a rule, because every person and conversation falls somewhere on the spectrum." },
+    { "term": "Directness", "definition": "A dimension of intercultural variation. In some cultures a direct \"no\" is honest and efficient; in others it threatens the relationship and is avoided." },
+    { "term": "Face", "definition": "The public self-image every person wants to maintain, as described by Brown and Levinson (1987)." },
+    { "term": "Positive face", "definition": "The want to be liked, appreciated and approved of." },
+    { "term": "Negative face", "definition": "The want to be unimpeded, to have freedom of action without pressure." },
+    { "term": "Face-saving strategy", "definition": "A way of speaking that protects your own face or the other person's face, such as hedging, giving reasons before a refusal, asking questions instead of commanding, or apologising." },
+    { "term": "Hedging", "definition": "Softening a statement, for example \"I wonder if you might...\" or \"Perhaps we could...\"." }
+   ],
+   "ur": [
+    { "term": "بین الثقافتی ابلاغ", "definition": "اس بات کا مطالعہ کہ مختلف ثقافتی پس منظر کے لوگ کیسے بات چیت کرتے ہیں اور ثقافتی مفروضے پیغام بھیجنے، وصول کرنے اور سمجھنے کو کیسے متاثر کرتے ہیں۔" },
+    { "term": "اعلیٰ سیاق والا ابلاغ", "definition": "ایسا ابلاغ جس میں مفہوم کا بڑا حصہ سیاق سے ملتا ہے: تعلق، مشترکہ تاریخ، ماحول اور وہ بات جو کہی نہیں گئی۔ سننے والا سطروں کے درمیان پڑھتا ہے۔" },
+    { "term": "کم سیاق والا ابلاغ", "definition": "ایسا ابلاغ جس میں مفہوم زیادہ تر الفاظ سے ملتا ہے۔ بولنے والا واضح، براہِ راست اور مختصر ہوتا ہے اور سننے والے کو اندازہ نہیں لگانا پڑتا۔" },
+    { "term": "رجحان", "definition": "ہال (1976) کے نزدیک اعلیٰ اور کم سیاق کے فرق کی نوعیت: یہ قاعدہ نہیں، کیونکہ ہر شخص اور ہر گفتگو ان دو سروں کے درمیان کہیں آتی ہے۔" },
+    { "term": "براہِ راست پن", "definition": "بین الثقافتی فرق کا ایک پہلو۔ بعض ثقافتوں میں سیدھا \"نہیں\" کہنا دیانت داری اور کفایت ہے، اور بعض میں یہ تعلق کے لیے خطرہ سمجھا جاتا ہے اور اس سے بچا جاتا ہے۔" },
+    { "term": "عزتِ نفس کا تاثر", "definition": "وہ عوامی تصویر جسے ہر شخص برقرار رکھنا چاہتا ہے، جیسا کہ براؤن اور لیونسن (1987) نے بیان کیا (انگریزی میں face)۔" },
+    { "term": "مثبت تاثر", "definition": "یہ خواہش کہ لوگ پسند کریں، قدر کریں اور منظور کریں۔" },
+    { "term": "منفی تاثر", "definition": "یہ خواہش کہ کوئی رکاوٹ نہ ڈالے اور دباؤ کے بغیر عمل کی آزادی ملے۔" },
+    { "term": "عزت بچانے کی حکمتِ عملی", "definition": "بات کرنے کا ایسا انداز جو اپنی یا دوسرے کی عزت کا تحفظ کرے، مثلاً بات نرم کرنا، انکار سے پہلے وجہ بتانا، حکم کی جگہ سوال کرنا یا معذرت کرنا۔" },
+    { "term": "بات نرم کرنا", "definition": "کسی بیان کو نرم بنانا، مثلاً \"میں سوچ رہا ہوں کہ شاید آپ...\" یا \"شاید ہم...\"۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Adapting communication", "definition": "Taking a message and reshaping its register, tone and content so it works for a new audience or a new purpose." },
+    { "term": "Register", "definition": "The level of formality a situation demands." },
+    { "term": "Tone", "definition": "The writer's attitude toward the subject and the audience." },
+    { "term": "Audience and purpose", "definition": "The two things to analyse first, for both the original and the new situation: who will read the message, and what they should think, feel or do after reading it." },
+    { "term": "Formal-official", "definition": "The register used with a district officer, for example \"I am writing to inform you that the Class 8 examinations will commence on 10 October.\"" },
+    { "term": "Formal-professional", "definition": "The register used with a colleague, for example \"Just to let you know, the Class 8 exams start on 10 October.\"" },
+    { "term": "Informal-warm", "definition": "The register used with parents with limited schooling: plain, warm and clear, with a thank-you." },
+    { "term": "Add, remove, reorder", "definition": "Three ways to revise content: add what the new reader needs, remove what they do not need, and put the most important information first." }
+   ],
+   "ur": [
+    { "term": "ابلاغ کو ڈھالنا", "definition": "کسی پیغام کے اندازِ بیان، لہجے اور مواد کو اس طرح بدلنا کہ وہ نئے قاری یا نئے مقصد کے لیے کارآمد ہو۔" },
+    { "term": "اندازِ بیان", "definition": "رسمیت کی وہ سطح جو کوئی صورتِ حال تقاضا کرتی ہے۔" },
+    { "term": "لہجہ", "definition": "لکھنے والے کا موضوع اور قاری کی طرف رویہ۔" },
+    { "term": "قاری اور مقصد", "definition": "وہ دو باتیں جن کا پہلے تجزیہ کرنا ہے، اصل اور نئی دونوں صورتوں میں: پیغام کون پڑھے گا اور پڑھنے کے بعد وہ کیا سوچے، محسوس کرے یا کرے۔" },
+    { "term": "رسمی سرکاری", "definition": "ضلعی افسر کے ساتھ استعمال ہونے والا اندازِ بیان، مثلاً \"میں آپ کو مطلع کرتا ہوں کہ آٹھویں جماعت کے امتحانات 10 اکتوبر سے شروع ہوں گے۔\"" },
+    { "term": "رسمی پیشہ ورانہ", "definition": "ساتھی استاد کے ساتھ استعمال ہونے والا اندازِ بیان، مثلاً \"آپ کی اطلاع کے لیے، آٹھویں جماعت کے امتحانات 10 اکتوبر سے شروع ہو رہے ہیں۔\"" },
+    { "term": "غیر رسمی گرم جوش", "definition": "کم تعلیم یافتہ والدین کے ساتھ استعمال ہونے والا اندازِ بیان: سادہ، گرم جوش اور واضح، شکریے کے ساتھ۔" },
+    { "term": "اضافہ، حذف، ترتیب", "definition": "مواد پر نظرثانی کے تین طریقے: نئے قاری کو جو چاہیے وہ شامل کرنا، جو نہیں چاہیے وہ نکالنا اور سب سے اہم معلومات کو پہلے رکھنا۔" }
+   ]
+  }
+ }
+}
