@@ -22,6 +22,11 @@ needs evidence; skip a check that finds nothing.
 
 ## Decisions
 - ADRs amended or superseded by a later ADR whose status line does not say so.
+- Owner rulings copied into skills, agents, prompts and `ops/OWNER-PROMPTS.md`: run
+  `node scripts/check-ruling-citations.mjs`. Read each `amended` finding against the newer ruling; where
+  the copied text no longer matches, make it a `skill` or `docs` task that fixes the text and cites the
+  newer ruling. A citation that still matches only needs the newer code added. `unknown` is a typo or a
+  missing log entry; `pending` must not be presented as binding.
 - Links between ADRs that do not resolve, and missing back-links.
 - Decisions made this week (owner rulings in PHRs, `D-YYYY-NNNN` entries) that meet the AGENTS.md
   ADR significance test: suggest, never create.
