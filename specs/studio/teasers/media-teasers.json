@@ -4948,7 +4948,7 @@
    "id": "efpc-411",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4959,6 +4959,12 @@
      "by": "owner",
      "date": "2026-12-11",
      "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-11",
+     "notes": "All six shots have a passing take; strips reviewed for text, camera interface, maps, dress and speech."
     }
    },
    "clips": [
@@ -4982,6 +4988,11 @@
       "heard": "آپ نے ایک ٹیچر کا لیسن دیکھا اور کہا بہت اچھا کیا یہ واقعی فیڈبیک ہے؟",
       "missing": [],
       "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable chalk text on the blackboard (Urdu letter jeem plus the digit 5); the script requires a plain green blackboard with nothing written on it."
      }
     },
     {
@@ -4995,7 +5006,12 @@
      "file": "~/studio-media/teasers/efpc-411/ur/shot-2-t1.mp4",
      "sha256": "e2c025ee835a27028a86e5f5c201b06cddd53440f6720507d4d98444e27699c9",
      "source": "generated",
-     "producer": "gflow.video"
+     "producer": "gflow.video",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 0.941; plain blackboard, dress and red notebook match, speech matches the line."
+     }
     },
     {
      "shot": 3,
@@ -5017,6 +5033,11 @@
       "heard": "ویٹ ٹائم یعنی سوال کے بعد کا انتظار اب اپنین نہیں فیکٹ لکھیں گیارہ سوال دو سیکنڈز انتظار",
       "missing": [],
       "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "QG2 1.0; no readable text (only faint chalk smudges on the blackboard), dress and red notebook match, speech matches the line."
      }
     },
     {
@@ -5041,6 +5062,11 @@
        "feedback"
       ],
       "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 0.944; whisper missed the word feedback but the spoken line is correct; plain blackboard, dress and red notebook match."
      }
     },
     {
@@ -5063,6 +5089,130 @@
       "heard": "اب وہی فیکٹ سامنے رکھیں آپ نے گیارہ سوال پوچھے اور ویٹ ٹائم تقریباً دو سیکنڈز تھا",
       "missing": [],
       "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 1.0; plain blackboard, dress and red notebook match, speech matches the line."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-11T18:04:58.426Z",
+     "artifact_id": "5e62a162-08d7-4e02-b4ee-90d0c0a27899",
+     "media_id": "5e62a162-08d7-4e02-b4ee-90d0c0a27899",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-6-t1.mp4",
+     "sha256": "b9695ff3e38ed4cf5f5701b51d48419d899179fd4ad0e6d4e5900ebe0df01478",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پھر ایک next step تے کریں اگلے لیسن میں 5 سیکنڈز رکھیں یہ ہے specific feedback",
+      "missing": [
+       "طے",
+       "پانچ"
+      ],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable Urdu text written across the cream dupatta (a learn-more phrase); the script forbids on-screen text and calligraphy."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-12-11T18:12:43.870Z",
+     "artifact_id": "3d0dfbe7-1f0c-4a4d-9c81-ebd47a55f071",
+     "media_id": "3d0dfbe7-1f0c-4a4d-9c81-ebd47a55f071",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-1-t2.mp4",
+     "sha256": "90aa87f5e6a4737a1c0f66378db3e04e61f9eed41747554c33da36b5a8bafad0",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "آپ نے ایک ٹیچر کا لیسن دیکھا اور کہا بہت اچھا کیا یہ واقعی فیڈ بیک ہے؟",
+      "missing": [
+       "feedback"
+      ],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Retake: blackboard now plain with only faint chalk smudges, no readable text; dress and red notebook match; QG2 0.938."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2026-12-11T18:20:22.080Z",
+     "artifact_id": "fd136928-996e-4cdc-b5fe-0f01a8b525d3",
+     "media_id": "fd136928-996e-4cdc-b5fe-0f01a8b525d3",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-6-t2.mp4",
+     "sha256": "6f5fdcd3fd6880135b4ecb1919f5591e0f4820e3824803411fa7c2544b261de8",
+     "source": "recovered",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پھر ایک نیکس ٹیپ تہہ کریں اگلے لیسن میں پانچ سیکنڈز رکھیں یہ ہے سپیسیفک فیڈبیک",
+      "missing": [
+       "step",
+       "طے"
+      ],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-6-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Retake still carries readable Urdu text across the cream dupatta (legible script in the final frames); the script forbids on-screen text and calligraphy."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 3,
+     "at": "2026-12-11T18:28:05.717Z",
+     "artifact_id": "6a7ab15b-1e8e-462f-b96a-2924227ffd91",
+     "media_id": "6a7ab15b-1e8e-462f-b96a-2924227ffd91",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-6-t3.mp4",
+     "sha256": "35f1070447589c37145dd8ac5912ed2b3355693c958d5f63b4e6f02b8669c38e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پھر ایک نیکس ٹیپ تہ کریں اگلے لیسن میں پانچ سیکنڈز رکیں یہ ہے سپیسیفک فیڈباک",
+      "missing": [
+       "step",
+       "طے"
+      ],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-6-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Second retake: dupatta is plain with no readable text, blackboard plain, dress and red notebook match; QG2 0.875."
      }
     }
    ],
@@ -5098,6 +5248,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-11T16:02:29.418Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-11T18:29:49.917Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-11T18:29:50.099Z"
     }
    ],
    "script_sha256": "251f10a6ec091fc8bccf9521d0695e330976761109fa53b9f82f2c342a41a32e"
