@@ -4685,14 +4685,137 @@
    "id": "efmp-409",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-11T10:49:43.771Z",
+     "artifact_id": "8a4166af-0d3a-44b2-b491-95c9eb4c83c8",
+     "media_id": "8a4166af-0d3a-44b2-b491-95c9eb4c83c8",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-1-t1.mp4",
+     "sha256": "4a8f37dc349ac594f874735c89b8475ab93c4f425bcf336bb9b6268fbe4d13ef",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسکول کا نل ٹپک رہا ہے کیا اسی نل سے پورا سبق پڑھایا جا سکتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-1-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-11T10:56:57.166Z",
+     "artifact_id": "97781a0c-ec02-4b08-88f2-6b2a42ada850",
+     "media_id": "97781a0c-ec02-4b08-88f2-6b2a42ada850",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-2-t1.mp4",
+     "sha256": "8b4ca014fa8ef939999036e3d9b5e7349011e51d8230a26bd3cf2d6ab001bc61",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.933,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پہلا قدم مسئلہ بچوں کو نل دکھائیں پوچھیں ہر غنٹے کتنا پانی زائع ہوتا ہے",
+      "missing": [
+       "ضایع"
+      ],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-2-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-11T11:03:08.614Z",
+     "artifact_id": "35389575-1282-424f-a473-9e65ceed8597",
+     "media_id": "35389575-1282-424f-a473-9e65ceed8597",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-3-t1.mp4",
+     "sha256": "3acaa7748fd4f194b22d2db8b9f8de460e542977a64f5db14c12427255321191",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "دوسرا قدم مشاہدہ نل کے نیچے جگ رکھیں دس منٹ ناپیں پھر پورے دن کا حساب لگائیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-3-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-11T11:09:31.167Z",
+     "artifact_id": "f31c8a4d-f488-4426-8485-6cf972698758",
+     "media_id": "f31c8a4d-f488-4426-8485-6cf972698758",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-4-t1.mp4",
+     "sha256": "0588080c483135b0fa5eb8b846ae942b61e700d3283a41a672442ed4ad754e57",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تیسرا قدم، ہائپوثیس، بچے خود وجہ سوچیں، پانی کیوں ٹپکتا ہے؟ شاید واشر گھس گیا ہو۔",
+      "missing": [
+       "hypothesis"
+      ],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-4-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-11T11:17:06.447Z",
+     "artifact_id": "916724f0-560f-4e43-9d2e-edc007d2092a",
+     "media_id": "916724f0-560f-4e43-9d2e-edc007d2092a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-5-t1.mp4",
+     "sha256": "638fd0e9e23db5a11ab9f8937b947a529f024f4e1242158678b787807588f4aa",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.933,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا قدم تجربہ 20 روپے کا نیا واشر لگائیں اور دیکھیں پانی رکھا یا نہیں",
+      "missing": [
+       "بیس"
+      ],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-5-t1.strip.jpg"
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -4716,6 +4839,10 @@
      "state": "scripted",
      "at": "2026-12-10T13:02:10.763Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-11T10:47:40.696Z"
     }
    ],
    "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb"
