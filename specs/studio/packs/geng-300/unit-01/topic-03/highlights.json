@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-11T22:40:35.494Z",
+  "candidates": [
+    {
+      "id": "short-01",
+      "approved": false,
+      "source": "script",
+      "hook": "English has 44 sounds and 26 letters. That gap is the whole lesson.",
+      "heading": "The English sound system: more sounds than letters",
+      "start": 47.4,
+      "end": 80.1,
+      "duration": 32.7,
+      "score": 0,
+      "reasons": [
+        "planned in the script",
+        "placed by hand from the narration timings"
+      ],
+      "text": "Why is spelling and speaking in English just so frustrating for learners? Well, it's a numbers game. English has about 44 distinct sounds, or phonemes, but we only use 26 letters in our alphabet to represent all of them. That means the spelling-to-sound relationship is absolutely not a simple one-to-one match. You can't just look at a letter and know exactly how it's going to sound in every context. For your Urdu-speaking students, this creates a huge hurdle. They're basically trying to map this wildly complex 44-sound English system onto their own completely different linguistic framework. The"
+    },
+    {
+      "id": "short-02",
+      "approved": false,
+      "source": "script",
+      "hook": "Pupils say \"tink\" for \"think\". It is not laziness; the sound is missing in Urdu.",
+      "heading": "Sounds that do not exist in Urdu",
+      "start": 108.6,
+      "end": 137.3,
+      "duration": 28.7,
+      "score": 0,
+      "reasons": [
+        "planned in the script",
+        "placed by hand from the narration timings"
+      ],
+      "text": "So how does this theoretical gap actually look in a real classroom? The source introduces us to Miss Hina, who teaches class 6 English in a government school in Islamabad. When she asks her people, to pronounce the word think, a bunch of them say tink. When she asks them to say this, they say dis, and vet turns into wet. Now, these students aren't just making random mistakes, right? They're automatically swapping out unfamiliar English sounds for the closest familiar sound they know from their native language."
+    },
+    {
+      "id": "short-03",
+      "approved": false,
+      "source": "script",
+      "hook": "Ship or sheep? If both words sound the same to you, that is the lesson.",
+      "heading": "Vowel length and the pairs that trip",
+      "start": 205.5,
+      "end": 236.9,
+      "duration": 31.4,
+      "score": 0,
+      "reasons": [
+        "planned in the script",
+        "placed by hand from the narration timings"
+      ],
+      "text": "Because of this, Urdu doesn't naturally distinguish between certain short and long vowel pairs. So the common mistake you're going to hear in your classroom is students failing to differentiate between words like ship and sheep, or full and fool, or cat and cut. To an untrained learner's ear, those pairs literally sound exactly the same. So how do we actually fix this in class? Enter the minimal pairs activity. Minimal pairs are just two words that differ by only one sound, like ship and sheep, or fan and van."
+    },
+    {
+      "id": "short-04",
+      "approved": false,
+      "source": "script",
+      "hook": "Stress and intonation carry meaning. Sounds alone do not.",
+      "heading": "Stress and intonation carry meaning",
+      "start": 256.8,
+      "end": 300,
+      "duration": 43.2,
+      "score": 0,
+      "reasons": [
+        "planned in the script",
+        "placed by hand from the narration timings"
+      ],
+      "text": "stress and intonation we're moving beyond individual sounds and getting into musicality okay here is an absolutely crucial point clear speech is not just about nailing your vowels and consonants it's also about stress and intonation in english every single word with more than one syllable has one syllable that gets stressed that means it's spoken louder held longer and pitched just a little bit higher and getting that word stress right is fundamental to being understood it can completely change a word's function take the word record for example if you shift the stress it goes from the noun record like a vinyl record to the verb record like pressing record on a camera urdu stress"
+    },
+    {
+      "id": "short-05",
+      "approved": false,
+      "source": "script",
+      "hook": "\"Desks\" becomes \"deskes\" when a final cluster is new. Here is the fix.",
+      "heading": "Final clusters, and the goal is clarity",
+      "start": 369.6,
+      "end": 408.1,
+      "duration": 38.5,
+      "score": 0,
+      "reasons": [
+        "planned in the script",
+        "placed by hand from the narration timings"
+      ],
+      "text": "So, beyond single consonants, we've got consonant clusters. Multiple consonants grouped together. And English loves to jam these at the ends of words, like in desks, texts, or films. But here's the catch. Urdu simply does not allow consonant clusters at the ends of syllables. Because of that native phonetic rule, the common mistake is students automatically inserting an extra vowel just to break up the cluster. So, desks becomes descus, and films becomes filmus. To tackle this in the classroom, a teacher should highlight that these words are only a single beat. You've got to train students to hold that final consonant instead of dropping a new vowel at the end."
+    }
+  ]
+}
