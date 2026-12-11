@@ -108,3 +108,10 @@ test("today's media plan shows each lane's job, the next one and why it waits", 
   assert.match(md, /youtube\.upload 1\/4/);
   assert.match(todayPlan({ open: false, nextOpenAt: '2026-11-26T04:00:00.000Z', running: [], queued: [] }), /closed; next opening 2026-11-26/);
 });
+
+test('a pack job whose next step is NotebookLM needs NotebookLM room, not upload room (GENG-300 1.2)', () => {
+  assert.deepEqual(laneChannels('pack_make', 'notebook', 'notebooklm'), ['nlm.studio']);
+  assert.deepEqual(laneChannels('pack_make', 'notebook2', 'notebooklm'), ['nlm2.studio']);
+  assert.deepEqual(laneChannels('pack_make', 'notebook', 'longform'), ['nlm.studio', 'youtube.upload']);
+  assert.deepEqual(laneChannels('studio_media', 'notebook'), ['nlm.studio', 'youtube.upload']);
+});

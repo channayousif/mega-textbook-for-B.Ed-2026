@@ -332,7 +332,7 @@ export function mediaTask(j) {
 
 const L = 'node scripts/notebook-studio/media-ledger.mjs';
 /** NotebookLM artifact creation goes through MCP too, so the agent paces it like uploads. */
-export const paceNlm = (channel = 'nlm.studio') => `Before every NotebookLM \`studio_create\` run \`node scripts/media/pacing.mjs check ${channel}\`: on \`hold\`, create nothing more, print one CREW-HANDOFF line with the next allowed time and stop. Right after each successful creation run \`node scripts/media/pacing.mjs record ${channel}\`.`;
+export const paceNlm = (channel = 'nlm.studio') => `Before every NotebookLM \`studio_create\` run \`node scripts/media/pacing.mjs check ${channel}\`: on \`hold\`, create nothing more, print \`MEDIA-HOLD: quota until <the next allowed time it printed, ISO> - ${channel} <its reason>\` on a line of its own and one CREW-HANDOFF line with the next allowed time, commit nothing, and stop: the crew requeues the job without using an attempt. Right after each successful creation run \`node scripts/media/pacing.mjs record ${channel}\`.`;
 export const PACE_NLM = paceNlm();
 
 /**
