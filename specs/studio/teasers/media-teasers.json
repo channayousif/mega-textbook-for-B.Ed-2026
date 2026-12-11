@@ -5312,7 +5312,7 @@
    "id": "efpg-402",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5323,6 +5323,10 @@
      "by": "owner",
      "date": "2026-12-11",
      "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
     }
    },
    "clips": [
@@ -5456,6 +5460,33 @@
       "by": "claude",
       "notes": "QG2 0.944 (cfai; method heard as میں تھا). Five pupils sort the tray objects into two piles: steel pin, iron nail and steel spoon beside the plain red horseshoe magnet on the left, crumpled foil, coin, plastic button and eraser on the right; a boy slides the foil to the right pile; teacher nods behind; magnet carries no N/S letters; no readable text, map or flag, no camera interface; mouths closed (voice-over shot); crane move visible; speech matches the approved line."
      }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-11T22:35:52.713Z",
+     "artifact_id": "ea652c8e-df3e-403c-a2d9-8e50a884711a",
+     "media_id": "ea652c8e-df3e-403c-a2d9-8e50a884711a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-6-t1.mp4",
+     "sha256": "d9fa6f3fcc36a0882bd8aa8608593706caa48977d6efd24f4ea6d3943e4b9fe2",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسی لاؤ سے نئی چیز پر پریڈکشن کریں یہ ڈیڈاکٹیو میتھڈ ہے بچے لاؤ رٹھتے نہیں سمجھتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 1.0 (cfai). Teacher in maroon kameez and cream dupatta stands at the front desk holding a plain unlabelled steel food tin in one hand and the plain red horseshoe magnet in the other, the magnet snapped onto the tin; she turns to camera smiling; Grade 5 pupils in grey/white uniform raise hands behind; magnet carries no N/S letters; no readable text, map or flag, no camera interface; speech matches the approved line."
+     }
     }
    ],
    "history": [
@@ -5485,6 +5516,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-11T21:32:12.334Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-11T22:36:58.171Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-11T22:36:58.442Z"
     }
    ],
    "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061"
