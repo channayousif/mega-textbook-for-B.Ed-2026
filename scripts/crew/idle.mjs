@@ -85,3 +85,15 @@ export function exceptionLines(health, board, chainOf, nowMs = Date.now()) {
 }
 
 function hours(min) { return min < 90 ? `${Math.round(min)} min` : `${Math.round(min / 60)} h`; }
+
+/**
+ * A worker set `down` (by the owner or the lead, e.g. a pause or a retired plan) stays down: only
+ * `crew.mjs health <worker> ok` lifts it. A job that was already running on it may still finish, and
+ * its success must not clear the pause (2026-12-11: the owner's pause of claude was erased twice that
+ * way, and the crew launched new jobs on it).
+ */
+export const isPaused = (h) => h?.state === 'down';
+
+/** Health after a job on this worker succeeded: back to ok with no strikes, unless it is paused. */
+export const healthAfterSuccess = (h) => (isPaused(h) ? h : { state: 'ok', strikes: 0 });
+
