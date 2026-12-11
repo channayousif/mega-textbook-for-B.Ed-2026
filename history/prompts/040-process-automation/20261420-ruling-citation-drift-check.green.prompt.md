@@ -19,7 +19,6 @@ files:
   - scripts/check-ruling-citations.mjs
   - tests/crew/ruling-citations.test.mjs
   - .claude/skills/weekly-maintenance/references/survey-checklist.md
-  - specs/040-process-automation/tasks.md
 tests:
   - node --test tests/crew/*.test.mjs (320 pass, 3 new)
   - node scripts/check-ruling-citations.mjs (70 files, 90 rulings, 4 findings)
@@ -64,7 +63,7 @@ out of `scripts/lib/gates.mjs`, and a test asserts that, so no G2 evidence can g
 
 - ✅ Impact: copies of owner rulings that later rulings changed are now found every week instead of by chance.
 - 🧪 Tests: 320 crew tests pass (3 new, including one on the real log).
-- 📁 Files: the check, its test, the maintenance survey checklist, tasks.md.
+- 📁 Files: the check, its test, the maintenance survey checklist. The T018 tick moves to a follow-up PR, because adjacent ticks in other open PRs would conflict.
 - 🔁 Next prompts: T015-T016 calibration of agent G3 verdicts against the CMY desk certifications.
 - 🧠 Reflection: a citation graph is precise; prose matching is not. The one tempting phrase rule would have raised a false alarm on its first run.
 
