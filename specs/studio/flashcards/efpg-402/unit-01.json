@@ -1,0 +1,110 @@
+{
+ "course": "EFPG-402",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Science", "definition": "Both a body of knowledge about the natural world and the way that knowledge is built and checked." },
+    { "term": "Hypothesis", "definition": "A possible answer to a question that can be tested." },
+    { "term": "Empirical", "definition": "Based on experience and evidence: observation, measurement and experiment. An idea that cannot be connected to any observation is not a scientific idea." },
+    { "term": "Testable", "definition": "A scientific claim is testable when it can be checked and could turn out to be wrong." },
+    { "term": "Tentative", "definition": "Scientific knowledge is the best explanation we have for now. It is reliable, but it stays open to change if strong new evidence appears." },
+    { "term": "Cumulative", "definition": "New scientific knowledge builds on what came before. Each generation of scientists starts from where the last one stopped." },
+    { "term": "Self-correcting", "definition": "Because claims are tested again and again by different people, mistakes are found and corrected, and old ideas are replaced or extended when the evidence demands it." },
+    { "term": "Superstition", "definition": "A belief held without testing. Science cannot support it." }
+   ],
+   "ur": [
+    { "term": "سائنس", "definition": "فطری دنیا کے بارے میں علم کا ذخیرہ بھی، اور وہ طریقہ بھی جس سے یہ علم تعمیر اور پرکھا جاتا ہے۔" },
+    { "term": "مفروضہ", "definition": "کسی سوال کا ممکنہ جواب جسے آزمایا جا سکے۔" },
+    { "term": "تجربی", "definition": "تجربے اور شواہد پر مبنی: مشاہدہ، پیمائش اور تجربہ۔ جس خیال کو کسی مشاہدے سے نہ جوڑا جا سکے وہ سائنسی خیال نہیں۔" },
+    { "term": "قابلِ آزمائش", "definition": "سائنسی دعویٰ قابلِ آزمائش تب ہے جب اسے پرکھا جا سکے اور وہ غلط بھی نکل سکے۔" },
+    { "term": "غیر حتمی", "definition": "سائنسی علم فی الحال ہماری بہترین وضاحت ہے۔ یہ قابلِ اعتبار ہے، مگر مضبوط نئے شواہد آنے پر بدلنے کے لیے کھلا رہتا ہے۔" },
+    { "term": "تراکمی", "definition": "نیا سائنسی علم پہلے سے موجود علم پر تعمیر ہوتا ہے۔ ہر نسل کے سائنس دان وہاں سے آغاز کرتے ہیں جہاں پچھلی نسل رکی تھی۔" },
+    { "term": "خود اصلاح کرنے والا", "definition": "چونکہ دعووں کو مختلف لوگ بار بار آزماتے ہیں، اس لیے غلطیاں پکڑی اور درست کی جاتی ہیں، اور شواہد کے تقاضے پر پرانے خیالات بدل یا بڑھا دیے جاتے ہیں۔" },
+    { "term": "توہم", "definition": "بغیر آزمائے مانا جانے والا عقیدہ۔ سائنس اس کی تائید نہیں کر سکتی۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Process skills", "definition": "The separate abilities used in finding out, such as observing, measuring, questioning and testing." },
+    { "term": "Fair test", "definition": "An experiment in which only one thing is changed and everything else is kept the same." },
+    { "term": "Fact", "definition": "A direct observation that anyone can repeat and check." },
+    { "term": "Concept", "definition": "An idea that groups many facts under one name." },
+    { "term": "Law", "definition": "A statement of a pattern that holds every time, often written as a rule or a formula. It says what happens." },
+    { "term": "Theory", "definition": "A well-tested explanation of why things happen, which ties many facts, concepts and laws together." },
+    { "term": "Scientific attitude", "definition": "A settled way of thinking and behaving that respects evidence." },
+    { "term": "Open-mindedness", "definition": "Willingness to change your view when the evidence shows you were wrong, and to listen to other people's ideas." },
+    { "term": "Honesty", "definition": "Reporting what you actually observed, including results that look wrong." }
+   ],
+   "ur": [
+    { "term": "عملی مہارتیں", "definition": "دریافت میں استعمال ہونے والی الگ الگ صلاحیتیں، مثلاً مشاہدہ، پیمائش، سوال کرنا اور آزمائش۔" },
+    { "term": "منصفانہ آزمائش", "definition": "ایسا تجربہ جس میں صرف ایک چیز بدلی جائے اور باقی سب کچھ یکساں رکھا جائے۔" },
+    { "term": "حقیقت", "definition": "ایسا براہِ راست مشاہدہ جسے کوئی بھی دہرا کر پرکھ سکے۔" },
+    { "term": "تصور", "definition": "ایسا خیال جو بہت سے حقائق کو ایک نام کے تحت جمع کرتا ہے۔" },
+    { "term": "قانون", "definition": "ہر بار درست رہنے والے کسی نمونے کا بیان، جو اکثر قاعدے یا فارمولے کی صورت میں لکھا جاتا ہے۔ یہ بتاتا ہے کہ کیا ہوتا ہے۔" },
+    { "term": "نظریہ", "definition": "اس بات کی خوب آزمائی ہوئی وضاحت کہ چیزیں کیوں ہوتی ہیں، جو بہت سے حقائق، تصورات اور قوانین کو آپس میں جوڑتی ہے۔" },
+    { "term": "سائنسی رویہ", "definition": "سوچنے اور برتاؤ کا ایک پختہ انداز جو شواہد کا احترام کرتا ہے۔" },
+    { "term": "کھلا ذہن", "definition": "شواہد دکھائیں کہ آپ غلط تھے تو اپنی رائے بدلنے اور دوسروں کے خیالات سننے پر آمادگی۔" },
+    { "term": "دیانت داری", "definition": "جو آپ نے واقعی دیکھا وہی بتانا، ان نتائج سمیت جو غلط لگتے ہیں۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Aim", "definition": "A broad, long-term purpose. It describes what science education should achieve over years of schooling, and no single lesson can complete it." },
+    { "term": "Objective", "definition": "A specific, short-term result of one lesson or unit. It says what pupils will be able to do by the end, in words that can be checked." },
+    { "term": "Scientific literacy", "definition": "Enough understanding of science, and of how science works, to make sense of everyday life and take part in decisions as a citizen." },
+    { "term": "Enquiry skills", "definition": "Skills pupils learn through the Scientific Enquiry strand: asking questions, running fair tests, recording results and reasoning to a conclusion." },
+    { "term": "Scientific attitudes", "definition": "Curiosity, honesty and open-mindedness, built every time pupils check their results or suggest improvements to an experiment." },
+    { "term": "Action verb", "definition": "An observable verb, such as label, describe, compare, measure, predict or explain, that a good objective uses to name what pupils will do." }
+   ],
+   "ur": [
+    { "term": "مقصد", "definition": "ایک وسیع اور طویل مدتی غرض۔ یہ بتاتا ہے کہ سائنسی تعلیم کو برسوں کی اسکولنگ میں کیا حاصل کرنا چاہیے، اور کوئی ایک سبق اسے مکمل نہیں کر سکتا۔" },
+    { "term": "ہدف", "definition": "ایک سبق یا یونٹ کا مخصوص اور قلیل مدتی نتیجہ۔ یہ ایسے الفاظ میں بتاتا ہے کہ آخر تک شاگرد کیا کر سکیں گے جنہیں پرکھا جا سکے۔" },
+    { "term": "سائنسی خواندگی", "definition": "سائنس کی، اور سائنس کے کام کرنے کے طریقے کی، اتنی سمجھ کہ روزمرہ زندگی کو سمجھا جا سکے اور شہری کے طور پر فیصلوں میں حصہ لیا جا سکے۔" },
+    { "term": "تحقیقی مہارتیں", "definition": "وہ مہارتیں جو شاگرد سائنسی تحقیق کے حصے سے سیکھتے ہیں: سوال پوچھنا، منصفانہ آزمائشیں کرنا، نتائج ریکارڈ کرنا اور استدلال سے نتیجے تک پہنچنا۔" },
+    { "term": "سائنسی رویے", "definition": "تجسس، دیانت داری اور کھلا ذہن، جو ہر اس موقع پر تعمیر ہوتے ہیں جب شاگرد اپنے نتائج جانچتے یا تجربے میں بہتری تجویز کرتے ہیں۔" },
+    { "term": "قابلِ مشاہدہ فعل", "definition": "ایسا فعل، مثلاً نام لکھنا، بیان کرنا، موازنہ کرنا، ناپنا، پیش گوئی کرنا یا وضاحت کرنا، جسے اچھا ہدف یہ بتانے کے لیے استعمال کرتا ہے کہ شاگرد کیا کریں گے۔" }
+   ]
+  },
+  "4": {
+   "en": [
+    { "term": "Value", "definition": "A lasting benefit that learning science brings to a person and to society, beyond the facts themselves." },
+    { "term": "Intellectual values", "definition": "Benefits to the mind: reasoning clearly from evidence, asking how you know, solving problems step by step and thinking for yourself." },
+    { "term": "Moral values", "definition": "Benefits to character: honesty, humility, responsibility for safe work and respect for life." },
+    { "term": "Social values", "definition": "Benefits to the community: cooperation, respect for others' ideas, care for community health and the environment, and informed citizenship." },
+    { "term": "Humility", "definition": "Accepting that you were wrong when the evidence says so." },
+    { "term": "Respect for life", "definition": "Handling plants and animals gently and returning them unharmed." },
+    { "term": "Community health", "definition": "A social value: care for matters such as hygiene, clean water and vaccination." },
+    { "term": "Citizenship", "definition": "The ability to take part in decisions that need scientific understanding." }
+   ],
+   "ur": [
+    { "term": "قدر", "definition": "وہ دیرپا فائدہ جو سائنس سیکھنے سے فرد اور معاشرے کو، خود حقائق سے آگے، حاصل ہوتا ہے۔" },
+    { "term": "ذہنی اقدار", "definition": "ذہن کے فوائد: شواہد سے واضح استدلال، یہ پوچھنا کہ آپ کیسے جانتے ہیں، مسائل قدم بہ قدم حل کرنا اور خود سوچنا۔" },
+    { "term": "اخلاقی اقدار", "definition": "کردار کے فوائد: دیانت داری، عاجزی، محفوظ کام کی ذمہ داری اور زندگی کا احترام۔" },
+    { "term": "سماجی اقدار", "definition": "برادری کے فوائد: تعاون، دوسروں کے خیالات کا احترام، برادری کی صحت اور ماحول کی فکر، اور باخبر شہریت۔" },
+    { "term": "عاجزی", "definition": "جب شواہد کہیں کہ آپ غلط تھے تو اسے تسلیم کرنا۔" },
+    { "term": "زندگی کا احترام", "definition": "پودوں اور جانوروں کو نرمی سے سنبھالنا اور انہیں بغیر نقصان پہنچائے واپس چھوڑنا۔" },
+    { "term": "برادری کی صحت", "definition": "ایک سماجی قدر: حفظانِ صحت، صاف پانی اور ویکسین جیسے معاملات کی فکر۔" },
+    { "term": "شہریت", "definition": "ایسے فیصلوں میں حصہ لینے کی صلاحیت جن کے لیے سائنسی سمجھ درکار ہو۔" }
+   ]
+  },
+  "5": {
+   "en": [
+    { "term": "Vaccine", "definition": "A result of knowing that germs cause disease and that the body can learn to fight them. It prepares the body before the disease arrives." },
+    { "term": "Expanded Programme on Immunization", "definition": "Pakistan's national immunization programme, launched in 1978 to protect children against tuberculosis, polio, diphtheria, whooping cough, tetanus and measles." },
+    { "term": "Biotechnology", "definition": "The use of living cells to make products. It can produce crops with more nutrition." },
+    { "term": "Renewable and non-renewable energy", "definition": "Two kinds of energy source that Grade 6 pupils compare, for example by building a small solar oven." },
+    { "term": "Positive and negative effects", "definition": "Science brings harm as well as benefit. It does not decide how it is used; people do, and they decide better when they understand the science." },
+    { "term": "Scientifically literate citizen", "definition": "A citizen who makes decisions that need scientific understanding, such as whether to vaccinate a child, and does not judge by appearance alone." }
+   ],
+   "ur": [
+    { "term": "ویکسین", "definition": "اس علم کا نتیجہ کہ جراثیم بیماری پیدا کرتے ہیں اور جسم ان سے لڑنا سیکھ سکتا ہے۔ یہ بیماری آنے سے پہلے جسم کو تیار کرتی ہے۔" },
+    { "term": "توسیعی پروگرام برائے حفاظتی ٹیکہ جات", "definition": "پاکستان کا قومی حفاظتی ٹیکوں کا پروگرام، جو 1978 میں بچوں کو تپِ دق، پولیو، خناق، کالی کھانسی، تشنج اور خسرہ سے بچانے کے لیے شروع ہوا۔" },
+    { "term": "حیاتیاتی ٹیکنالوجی", "definition": "مصنوعات بنانے کے لیے زندہ خلیوں کا استعمال۔ اس سے زیادہ غذائیت والی فصلیں بنائی جا سکتی ہیں۔" },
+    { "term": "قابلِ تجدید اور ناقابلِ تجدید توانائی", "definition": "توانائی کے دو قسم کے ذرائع جن کا موازنہ چھٹی جماعت کے شاگرد کرتے ہیں، مثلاً چھوٹا شمسی اوون بنا کر۔" },
+    { "term": "مثبت اور منفی اثرات", "definition": "سائنس فائدے کے ساتھ نقصان بھی لاتی ہے۔ اس کا استعمال سائنس طے نہیں کرتی، لوگ کرتے ہیں، اور سائنس سمجھ کر وہ بہتر فیصلہ کرتے ہیں۔" },
+    { "term": "سائنسی طور پر خواندہ شہری", "definition": "ایسا شہری جو ان فیصلوں میں، مثلاً بچے کو ویکسین لگوانا، سائنسی سمجھ سے کام لیتا ہے اور صرف ظاہری حالت سے فیصلہ نہیں کرتا۔" }
+   ]
+  }
+ }
+}
