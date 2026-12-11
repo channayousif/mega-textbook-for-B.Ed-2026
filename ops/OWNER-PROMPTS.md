@@ -27,6 +27,16 @@ words ("crew status"). A leading `/` is accepted. Every gate below is also a but
 
 Switch: `crew packs on|off|status`.
 
+**Sampled gates (D-2026-0109).** Cut points, Shorts selection, pack scripts and teaser scripts relax
+after a clean run of your approvals (10, 10, 20 and 20 in a row): then the crew accepts most items and
+sends you 1 in 5, 1 in 4, 1 in 3 and 1 in 3 as audits. Making a video public and social posts always
+come to you.
+
+| I want to | Say |
+|---|---|
+| See each gate's clean run and whether it is sampled | `crew gates` |
+| Report a mistake found after an item passed (resets that gate) | `crew gate-miss pack.cuts\|pack.shorts\|pack.script\|teaser.script <key> <what was wrong>` |
+
 ## Study Studio and teasers (Features 029, 030)
 
 | I want to | Say |

@@ -13,6 +13,9 @@
 // Exit: 0 every requested shot has a new take; 1 some shot failed; 3 clip quota out; 4 no producer
 // reachable; 5 held for the owner. Lines starting `MEDIA-HOLD:` tell the crew why it stopped.
 import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { AUTO_VIA } from '../crew/gate-ramp.mjs';
+import { STATE_DIR } from '../crew/state.mjs';
 import { join, resolve, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
@@ -43,6 +46,23 @@ export function shotsToMake(item, requested, total) {
 /** Clip ids already recorded anywhere in the teaser ledger: never adopt one twice. */
 export const claimedIds = (ledger) => new Set(ledger.items.flatMap((i) => (i.clips ?? []).flatMap((c) => [c.artifact_id, c.media_id].filter(Boolean))));
 
+/**
+ * Credits are spent only on a script the owner approved, or one the crew accepted under D-2026-0109
+ * (gate ramp, `scripts/crew/gate-ramp.mjs`). The second counts only when the crew's own record
+ * (~/.crew/mega-book/media.json, outside the repository) holds that auto-accept for this exact sha.
+ */
+export function scriptCleared(item, key, sha, { crewMedia = readCrewMedia() } = {}) {
+  if (item.script_sha256 !== sha) return false;
+  const by = item.gates?.script?.by;
+  if (by === 'owner') return true;
+  const rec = crewMedia?.approvals?.[key]?.script;
+  return by === 'crew-auto' && rec?.via === AUTO_VIA && rec?.sha256 === sha;
+}
+
+function readCrewMedia() {
+  try { return JSON.parse(readFileSync(join(STATE_DIR, 'media.json'), 'utf8')); } catch { return null; }
+}
+
 export async function makeClips(id, { shots, impls, log = console.log, root = ROOT, qa = true } = {}) {
   const key = `${id}-ur`;
   const script = loadScript(id, root);
@@ -52,7 +72,7 @@ export async function makeClips(id, { shots, impls, log = console.log, root = RO
   const item = L0.items.find((i) => i.key === key);
   if (!item) throw new Error(`no ledger item ${key}`);
   if (!['script-approved', 'clips-generated'].includes(item.state)) throw new Error(`${key} is ${item.state}: clips need the owner's script approval first`);
-  if (item.gates?.script?.by !== 'owner' || item.script_sha256 !== sha) throw new Error(`${key}: the owner approved a different script (or none); no credits are spent`);
+  if (!scriptCleared(item, key, sha)) throw new Error(`${key}: the owner approved a different script (or none); no credits are spent`);
   const outDir = join(homedir(), 'studio-media', 'teasers', id, 'ur');
   const job = { key, script, recipe, locale: 'ur', outDir };
   impls ??= { 'gflow.video': gflowVideo(), 'gflow2.video': gflow2Video(), 'manual.flow': manualFlow() };

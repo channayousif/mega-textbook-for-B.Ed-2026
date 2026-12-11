@@ -26,3 +26,4 @@
 - [ ] T017 Reviewer deputy onboarding guide; settle CMY vs YM in `human-reviewers.md` (FR-013) (#1103)
 - [ ] T018 Ruling-citation drift check in maintenance (FR-013) (#1104)
 - [ ] T019 Stale owner-checkout warning in `crew status` (FR-013) (#1105)
+- [x] T020 Gate ramp for the confirmed gate-policy rows 1-4 (D-2026-0109): clean-run counting, sampled audits, `crew gates`, `crew gate-miss`

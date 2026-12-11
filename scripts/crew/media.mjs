@@ -16,6 +16,7 @@
  * (resources.mjs ledgerOf). Each runs on its producer lane (resources.mjs). Teasers are off until
  * the owner turns them on (`crew media on`); Study Studio has its own switch (`crew studio on`).
  */
+import { logDecision, rejectedBefore, AUTO_VIA, RULING, RAMP } from './gate-ramp.mjs';
 import { ledgerOf } from './resources.mjs';
 
 export const MEDIA_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish', 'audio_overview', 'studio_media', 'studio_publish', 'pack_prep', 'pack_make', 'pack_finish'];
@@ -207,25 +208,29 @@ export function mediaLaunchProblem(j, { item, approval, currentSha }) {
 // ------------------------------------------------------------ owner commands (pure)
 
 /** `crew approve-script <key>`: records the owner's approval of the script as it is now. */
-export function approveScript(approvals, key, { item, sha, via, at }) {
+export function approveScript(approvals, key, { item, sha, via, at, basis = null }) {
   if (!item) throw new Error(`no teaser ${key} in the ledger`);
   if (item.state !== 'scripted') throw new Error(`${key} is ${item.state}, not waiting for script approval`);
   if (!sha || item.script_sha256 !== sha) throw new Error(`${key}: the script file does not match its recorded hash; the crew must rehash it first`);
   const rec = approvals[key] ?? {};
+  const auto = via === AUTO_VIA;
+  logDecision(approvals, { gate: 'teaser.script', key, sha, verdict: 'approve', by: auto ? 'auto' : 'owner', unchanged: !rejectedBefore(approvals.gateLog, 'teaser.script', key), basis, at });
   rec.script = { sha256: sha, at, via };
   delete rec.reject;
   approvals[key] = rec;
+  if (auto) return `accepted the ${key} script under ${RULING} (sha ${sha.slice(0, 12)})`;
   return `approved the ${key} script (sha ${sha.slice(0, 12)}); clips are generated when a clip producer is free`;
 }
 
 /** `crew reject <key> <note>`: the script is redrafted with the note; or a private Short is held. */
-export function rejectMedia(approvals, key, note, { item, sha, via, at }) {
+export function rejectMedia(approvals, key, note, { item, sha, via, at, basis = null }) {
   if (!item) throw new Error(`no teaser ${key} in the ledger`);
   if (!note) throw new Error('usage: crew reject <key> <what must change>');
   const rec = approvals[key] ?? {};
   if (item.state === 'scripted') {
     rec.reject = { note, sha256: sha, at, via };
     delete rec.script;
+    logDecision(approvals, { gate: 'teaser.script', key, sha, verdict: 'reject', by: 'owner', basis, at });
     approvals[key] = rec;
     return `rejected the ${key} script; the crew redrafts it with your note`;
   }
@@ -304,7 +309,8 @@ export function mediaTask(j) {
       return `${j.note ? `The owner rejected the current ${key} script: "${j.note}". Revise \`specs/studio/teasers/${id}.json\` to answer that note (keep what was not criticised), run \`${T} check ${id}\` until it passes, then \`${T} rehash ${key}\`.`
         : `Draft the Urdu course teaser script for ${j.course} (studio-teaser skill, steps 1-3) at \`specs/studio/teasers/${id}.json\`, following recipe teaser@4 (\`specs/studio/recipes/teaser@4.json\`, \`"recipe": { "name": "teaser", "version": 4 }\`): beats hook → value → value → ... (one hook, then one value line per shot), so about 90% of the Short teaches and about 10% brands (D-2026-0107). Pick the depth the unit earns: 5, 6 or 7 shots (reviewer, 2026-12-02: the Short may run 30 to 60 s, not a hard 30), and each shot is one paid Veo clip, so a dense unit that genuinely has six classroom-usable ideas gets six value lines and a thin one stays at four. Shot 1 poses the question the course answers; every shot after it teaches one thing a teacher can use in class tomorrow - a rule, a distinction, a number, a misconception - never a list of units and never the site, the price or a subscription, which QG0 rejects in a spoken line. An on-screen presenter speaks to the camera in shot 1 and the last shot, an unseen woman narrator speaks over action in between, each with a named camera move (push-in, crane, dolly, tracking, whip-pan...), at most 18 Urdu words a line, no maps, flags, emblems or readable text, Pakistani school settings and modest dress. Take every fact from the course overview, \`catalog/courses.json\` and the unit topic pages you list in \`sources\`, and model the shape on an existing script in \`specs/studio/teasers/\` (ignore their older advert beats). Run \`${T} check ${id}\` until it passes, then \`${T} plan ${id} ur\` (unless the item exists) and \`${T} advance ${key} scripted --json '{"script_sha256":"<sha256sum of the file>","gates":{"qg0":{"verdict":"pass","by":"teaser.mjs"}}}'\`.`} Stop at \`scripted\`: the owner approves with \`crew approve-script ${key}\`. ${NO_CREDITS} ${NEVER_PUBLIC}`;
     case 'teaser_clips':
-      return `The owner approved the ${key} script with \`crew approve-script\`${j.approval ? ` (via ${j.approval.via} at ${j.approval.at}, script sha256 ${j.approval.sha256})` : ''}. If the ledger item is still \`scripted\`, record it first: \`${T} advance ${key} script-approved --json '{"gates":{"script":{"verdict":"approve","by":"owner","date":"${(j.approval?.at ?? '').slice(0, 10)}","note":"crew approve-script via ${j.approval?.via ?? 'owner'}"}}}'\` (it refuses if the script changed). Then run \`node scripts/media/teaser-clips.mjs ${id}\`: it makes every missing shot through gflow (recovering a clip Flow finished but did not report, never paying twice), records each take, and prints the QG1 result and the QG2 transcript match with a 3-frame strip. Read every strip image and transcript: fail a take with a drawn camera interface, readable text, a map or flag, wrong dress, or speech that misses the line; record each verdict with \`${T} clipqa ${key} <shot> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"claude","notes":"..."}'\`. Retake a failed shot once with \`node scripts/media/teaser-clips.mjs ${id} --shots <n>\` (at most two retakes per shot; never retake a shot because gflow timed out, the script recovers it). When every shot has a passing take, advance to \`clips-generated\` and then \`clips-qa\` with \`{"gates":{"clips":{"verdict":"pass","by":"claude"}}}\`. If teaser-clips.mjs exits 3, 4 or 5 (MEDIA-HOLD: quota, no producer, or held for the owner), stop: commit any takes it recorded, print its MEDIA-HOLD line as a CREW-HANDOFF line, and exit. ${NEVER_PUBLIC}`;
+      const autoScript = j.approval?.via === AUTO_VIA;
+      return `${autoScript ? `The crew accepted the ${key} script under owner ruling ${RULING} (sampled, not approved item by item; at ${j.approval.at}, script sha256 ${j.approval.sha256})` : `The owner approved the ${key} script with \`crew approve-script\`${j.approval ? ` (via ${j.approval.via} at ${j.approval.at}, script sha256 ${j.approval.sha256})` : ''}`}. If the ledger item is still \`scripted\`, record it first: \`${T} advance ${key} script-approved --json '{"gates":{"script":{"verdict":"approve","by":"${autoScript ? 'crew-auto' : 'owner'}","date":"${(j.approval?.at ?? '').slice(0, 10)}","note":"${autoScript ? `auto-accept under ${RULING}` : `crew approve-script via ${j.approval?.via ?? 'owner'}`}"}}}'\` (it refuses if the script changed). Then run \`node scripts/media/teaser-clips.mjs ${id}\`: it makes every missing shot through gflow (recovering a clip Flow finished but did not report, never paying twice), records each take, and prints the QG1 result and the QG2 transcript match with a 3-frame strip. Read every strip image and transcript: fail a take with a drawn camera interface, readable text, a map or flag, wrong dress, or speech that misses the line; record each verdict with \`${T} clipqa ${key} <shot> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"claude","notes":"..."}'\`. Retake a failed shot once with \`node scripts/media/teaser-clips.mjs ${id} --shots <n>\` (at most two retakes per shot; never retake a shot because gflow timed out, the script recovers it). When every shot has a passing take, advance to \`clips-generated\` and then \`clips-qa\` with \`{"gates":{"clips":{"verdict":"pass","by":"claude"}}}\`. If teaser-clips.mjs exits 3, 4 or 5 (MEDIA-HOLD: quota, no producer, or held for the owner), stop: commit any takes it recorded, print its MEDIA-HOLD line as a CREW-HANDOFF line, and exit. ${NEVER_PUBLIC}`;
     case 'media_assemble':
       return `Assemble and upload the ${key} Short PRIVATE (studio-teaser skill, steps 8-10). From the ledger's chosen takes, run \`scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs ${id} ur ~/studio-media/teasers/${id}/ur/teaser.mp4 <shot1> ... <shotN>\` (one path per shot of the script, so 5 to 7 for teaser@4; its speed and length band come from the script's recipe: teaser@2 and teaser@3 fail over 30 s, teaser@4 runs 30 to 60 s), then \`scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs <out> --kind short --stage encoded\`, look at the end card and thumbnail, and advance to \`assembled\` and \`qa-pass\`. Upload with youtube-uploader \`upload_video\` using \`${T} meta ${key}\` (privacy_status private, the AI-content disclosure on), then \`update_video\` with the playlist and thumbnail, and advance to \`uploaded-private\`. ${PACE_UPLOAD} QG3: \`list_videos\` shows it private and processed, title and description intact; advance to \`qa3-pass\`. Continue from whatever state the item is in. The owner watches it and replies \`crew publish ${key}\` or \`crew reject ${key} <note>\`. ${NEVER_PUBLIC}`;
     case 'media_publish':
@@ -397,7 +403,7 @@ export function packNeeds(packs, approvals = {}) {
  * Record the owner's decision on a pack gate (crew approve-pack / reject-pack, also from the console).
  * Checked against the current file: `sha` is the gate file's sha256 now. Returns the reply line.
  */
-export function decidePack(approvals, { course, unit, topic, gate, verdict, sha, ids = [], candidates = [], note = '', waiting, via, at }) {
+export function decidePack(approvals, { course, unit, topic, gate, verdict, sha, ids = [], candidates = [], note = '', waiting, via, at, basis = null }) {
   const key = packKey(course, unit, topic);
   if (!Object.values(PACK_GATE_OF).includes(gate)) throw new Error(`gate must be one of: ${Object.values(PACK_GATE_OF).join(', ')}`);
   if (waiting !== gate) throw new Error(`${key} is not waiting for your ${gate} decision${waiting ? ` (it waits for: ${waiting})` : ''}`);
@@ -414,7 +420,12 @@ export function decidePack(approvals, { course, unit, topic, gate, verdict, sha,
     rec.ids = [...new Set(ids)];
   }
   approvals.packs = { ...(approvals.packs ?? {}), [key]: rec };
+  const g = `pack.${gate}`;
+  const auto = via === AUTO_VIA;
+  const keptAll = gate !== 'shorts' || verdict !== 'approve' || candidates.every((c) => rec.ids.includes(c.id));
+  logDecision(approvals, { gate: g, key, sha, verdict, by: auto ? 'auto' : 'owner', unchanged: verdict === 'approve' && keptAll && !rejectedBefore(approvals.gateLog, g, key), basis, at });
   const what = { script: 'script', cuts: 'cut points', shorts: `Shorts ${rec.ids?.join(', ') ?? ''}`.trim() }[gate];
+  if (auto) return `accepted the ${key} ${what} under ${RULING} (sha ${sha.slice(0, 12)}; 1 in ${RAMP[g].audit} of these go to the owner)`;
   return verdict === 'reject'
     ? `rejected the ${key} ${what}: the next pack job revises it with your note`
     : `approved the ${key} ${what} (sha ${sha.slice(0, 12)}); the next pack job records it and carries on`;
@@ -423,14 +434,17 @@ export function decidePack(approvals, { course, unit, topic, gate, verdict, sha,
 /** The first lines of a pack brief when the owner decided a gate on the console or over chat. */
 function ownerGateLines(j, ref) {
   const d = j.ownerGate; if (!d) return '';
-  const by = `"curriculum owner (${d.via} ${String(d.at).slice(0, 10)})"`;
+  const auto = d.via === AUTO_VIA;
+  const by = auto ? `"crew auto-accept under ${RULING} (${String(d.at).slice(0, 10)})"` : `"curriculum owner (${d.via} ${String(d.at).slice(0, 10)})"`;
   const spec = `specs/studio/packs/${j.course.toLowerCase()}/unit-${String(j.unit).padStart(2, '0')}/topic-${String(j.topic).padStart(2, '0')}`;
   const check = `First check that the sha256 of \`${spec}/${PACK_GATE_FILE[d.gate]}\` is ${d.sha}; if it is not, the file changed after the owner decided: change nothing for this gate, stop and print one CREW-HANDOFF line saying so.`;
   if (d.verdict === 'reject') return `The owner REJECTED the ${d.gate === 'cuts' ? 'cut points' : d.gate} of this pack (${d.via}, ${d.at}) with this note: "${d.note}". ${check} Then revise it to meet the note (the script with specs/studio/prompts/pack/script.md; cut points with \`debrand.mjs detect\` or \`confirm\` options only after the owner says which; Shorts by re-ranking with \`highlights.mjs\`), leave it waiting for the owner again, and stop. `;
   const record = d.gate === 'script' ? `\`node scripts/media/pack/pack.mjs approve-script ${ref} --by ${by}\``
     : d.gate === 'cuts' ? `\`node scripts/media/pack/debrand.mjs confirm ${spec}/cuts.json --by ${by}\``
       : `set \`"approved": true\` on exactly ${d.ids.join(', ')} in \`${spec}/highlights.json\` and nothing else`;
-  return `The owner APPROVED the ${d.gate === 'cuts' ? 'cut points' : d.gate === 'shorts' ? `Shorts ${d.ids.join(', ')}` : 'script'} of this pack (${d.via}, ${d.at}). ${check} Then record that approval, which is the owner's and not yours: ${record}. Then continue as below. `;
+  const what = d.gate === 'cuts' ? 'cut points' : d.gate === 'shorts' ? `Shorts ${d.ids.join(', ')}` : 'script';
+  if (auto) return `The crew ACCEPTED the ${what} of this pack under owner ruling ${RULING} (${d.at}): this gate has a clean run of owner approvals, so it is sampled, not approved item by item. ${check} Then record it exactly as an auto-accept, never as the owner's approval: ${record}. Then continue as below. `;
+  return `The owner APPROVED the ${what} of this pack (${d.via}, ${d.at}). ${check} Then record that approval, which is the owner's and not yours: ${record}. Then continue as below. `;
 }
 
 function packTask(j) {

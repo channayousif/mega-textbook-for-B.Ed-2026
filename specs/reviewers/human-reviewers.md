@@ -35,7 +35,7 @@ default: certifying G5 needs Urdu register judgement that certifying G3 does not
 
 | Initials | Scope | Qualification evidence | Date | Status |
 |---|---|---|---|---|
-| YM | All courses, G3 and G5 | Curriculum owner. Every G1-G7 row in `specs/content/*/tasks.md` to date, including EFMP-301 Unit 1 and EFMP-302 Unit 1 at v3.0 and the v4.0 concept-graph retrofit. | 2026-09-13 | active |
+| CMY | All courses, G3 and G5 | Curriculum owner. Every G1-G7 row in `specs/content/*/tasks.md` to date, including EFMP-301 Unit 1 and EFMP-302 Unit 1 at v3.0 and the v4.0 concept-graph retrofit. | 2026-09-13 | active (initials CMY per D-2026-0109; tracker rows signed YM before it are the same person) |
 
 **Grant record.** `privilege_audit` row **6936**, `false -> true`, 2026-09-14 03:47 UTC, on profile
 `45e8770e-d9e2-43fa-92c1-eef2b76b89bc`.
@@ -51,7 +51,10 @@ the first audit row of the first delegation of a content gate.
 Every subsequent grant and revocation must go through the admin page, where the actor resolves. A
 second NULL-actor row in this table is a defect, not a precedent.
 
-### YM - the curriculum owner
+### CMY - the curriculum owner
+
+The owner signs desk certifications as **CMY** (D-2026-0109). Twenty-five earlier tracker rows carry
+**YM**; they are the same person and are left as written.
 
 Granted first, before anyone external holds the capability. **Operationally this changes nothing**:
 the same person certifies the same units they already certified. What it buys is that the whole
