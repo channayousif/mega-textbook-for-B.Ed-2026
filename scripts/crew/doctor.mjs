@@ -63,6 +63,8 @@ export function evaluate(p, nowMs = Date.now()) {
   }
   out.push(p.youtube?.ok ? row('youtube', 'pass', 'token refreshes') : row('youtube', 'fail', `token: ${p.youtube?.error || 'unknown'}`, 'run the youtube-uploader authenticate flow (studio-media skill)'));
   out.push(p.openclaw ? row('openclaw', 'pass', 'CLI present') : row('openclaw', 'fail', 'openclaw missing: owner messages go to OUTBOX.md', 'reinstall openclaw'));
+  const open = p.actions ?? [];
+  out.push(open.length ? row('actions', 'warn', `${open.length} outward action(s) with an unknown outcome: ${open.slice(0, 3).map((a) => a.id).join(', ')}`, 'the next run of that job checks the provider first; node scripts/media/youtube.mjs pending lists them') : row('actions', 'pass', 'no outward action left unresolved'));
   const cool = longCooling(p.health || {}, nowMs);
   out.push(cool.length ? row('workers', 'warn', cool.map((c) => `${c.worker} cooling until ${c.until.slice(0, 16)}Z`).join('; '), 'check the reset time is real (a false trip clears with: node scripts/crew/crew.mjs health <worker> ok)') : row('workers', 'pass', 'no worker cooling over 24 h'));
   return out;
@@ -114,6 +116,7 @@ export async function probeAll() {
     youtube,
     openclaw: ok('bash', ['-c', 'command -v openclaw']),
     health: load('health'),
+    actions: (await import('../media/actions.mjs')).unresolved(),
   };
 }
 

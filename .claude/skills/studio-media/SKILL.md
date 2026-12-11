@@ -143,8 +143,11 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
      `static/content-index.json`.
      The playlist is the language's podcast playlist for audio, or the course video playlist
      for video; IDs are under "Channel facts" below.
-   - Run `node scripts/media/pacing.mjs check youtube.upload` first (a `hold` means stop and hand off with the time; media-studio "Pacing"), then call `upload_video` with `file_path` = the encoded mp4 and the `upload_video` fields.
-     After a successful upload run `node scripts/media/pacing.mjs record youtube.upload`.
+   - Run `node scripts/media/youtube.mjs upload-intent <course>-<unit>:<key> --title "<title>"` first
+     (media-studio "Governed door"): `go` means upload now, `done <id>` means it is already on
+     YouTube (use that ID, never upload again), `hold` means stop and hand off with the time. Then
+     call `upload_video` with `file_path` = the encoded mp4 and the `upload_video` fields.
+     Right after a successful upload run `node scripts/media/youtube.mjs upload-done <course>-<unit>:<key> <youtube_id>`.
    - Then call `update_video` with the `update_video` fields (playlist, thumbnail,
      `contains_synthetic_media`).
    - Finish with `L advance … uploaded-private --json '{"youtube_id":"…","uploaded_at":"<ISO now>"}'`.
@@ -159,10 +162,11 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
    advance each item to `approved` with
    `{"gates":{"owner":{"verdict":"approve","by":"owner","date":"…"}}}`. Items the owner names
    for fixes are blocked with their words.
-10. **Publish and place.** One approved item at a time: run `node scripts/media/pacing.mjs check
-    youtube.publish` (a `hold` means stop, leave the rest `approved` and hand off with the time;
-    D-2026-0108), call `update_video` with `privacy_status: "public"`, run `node
-    scripts/media/pacing.mjs record youtube.publish`, then `L advance … public --json '{"published_at":"<ISO now>"}'`.
+10. **Publish and place.** One approved item at a time: run `node scripts/media/youtube.mjs publish
+    <youtube_id> --studio <COURSE>#<unit>:<key>` (never `update_video` for this). It checks the
+    owner's approval, the stop switch and the pacing, and records the action; a `hold` means stop,
+    leave the rest `approved` and hand off with the time (D-2026-0108), and `refused` means the
+    item stays private. Then `L advance … public --json '{"published_at":"<ISO now>"}'`.
     Then:
     - `node scripts/notebook-studio/place-media.mjs <course> <unit>` (writes placed rows with
       `host_url` into `specs/studio/<course>/unit-NN.json`, and moves items to `placed`)

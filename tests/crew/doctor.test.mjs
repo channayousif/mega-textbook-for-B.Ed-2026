@@ -46,9 +46,10 @@ describe('crew doctor', () => {
       ...good, memMb: 2048,
       nlm: { profiles: { default: { ok: true, at: '2026-12-08T09:00:00Z' } } },
       health: { qwen: { state: 'cooling', until: '2026-12-30T00:00:00Z', last_error: 'weekly limit' } },
+      actions: [{ id: 'youtube.upload:efmp-301-4:t3-en-video', at: '2026-12-10T11:00:00Z' }],
     }, NOW);
-    assert.deepEqual(rows.filter((r) => r.status === 'warn').map((r) => r.name), ['memory', 'nlm default', 'workers']);
-    assert.equal(summary(rows), 'crew doctor: all pass, 3 warning');
+    assert.deepEqual(rows.filter((r) => r.status === 'warn').map((r) => r.name), ['memory', 'nlm default', 'actions', 'workers']);
+    assert.equal(summary(rows), 'crew doctor: all pass, 4 warning');
     const t = table(rows);
     assert.match(t, /⚠️ workers: qwen cooling until 2026-12-30T00:00Z -> /);
     assert.match(t, /✅ disk: 20\.0 GB free$/m);

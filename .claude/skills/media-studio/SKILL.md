@@ -145,12 +145,19 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
 
 - Veo is counted in credits at submission (Flow charges then); everything else counts requests,
   successful or not.
-- **YouTube uploads go through MCP**, so the agent paces them: `node scripts/media/pacing.mjs check
-  youtube.upload` before each `upload_video` (exit 4 and `hold:` means stop and hand off with the
-  time), `node scripts/media/pacing.mjs record youtube.upload` right after a successful upload.
+- **Governed door (Feature 040).** Every upload and every switch to public goes through
+  `scripts/media/youtube.mjs`, which applies the stop switch, the pacing and the action ledger in
+  code (`~/.cache/mega-book/actions.json`: intent before, outcome after, never twice):
+  - Upload: `youtube.mjs upload-intent <item key> --title "<title>"` before `upload_video` (`go`
+    upload, `done <id>` already uploaded so never upload again, `hold` stop and hand off), then
+    `youtube.mjs upload-done <item key> <youtube_id>`. After a crash the next run checks the
+    channel's uploads for that title before uploading again.
+  - Publish: `youtube.mjs publish <youtube_id> --studio <COURSE>#<unit>:<item>` or `--teaser
+    <key>`, never `update_video privacy_status`. It refuses without the owner's recorded approval.
+  - `youtube.mjs pending` lists actions whose outcome is still unknown.
   The playlist and thumbnail `update_video` right after an upload belong to that upload.
-- **Publishing is one video at a time** (D-2026-0108): `check youtube.publish` before each
-  `update_video privacy_status public`, `record youtube.publish` after it. A hold leaves the rest
+- **Publishing is one video at a time** (D-2026-0108): `youtube.mjs publish` paces each switch on
+  `youtube.publish`. A hold leaves the rest
   at `approved`; the crew launches `studio_publish` or `media_publish` again only when the next
   switch is allowed, so a unit's videos go public over several hours, never together.
 - **Later edits** to videos already up (thumbnail backfill, `yt-describe.mjs`, playlist changes):

@@ -132,11 +132,17 @@ test('the crew never publishes: only an owner-approved media_publish may, and no
   approvePublish(approvals, 'gqur-300-ur', { item: item('qa3-pass', { youtube_id: 'abc' }), via: 'cli', at: 'x' });
   const r = teaserNeeds({ courses: [{ code: 'GQUR-300' }], items: { 'gqur-300-ur': item('qa3-pass') }, approvals, shaOf: () => 'a'.repeat(64) });
   assert.deepEqual(r.jobs.map((j) => j.stage), ['media_publish']);
-  // no crew or media module sets a video public in code
+  // No crew or media module sets a video public in code, except the governed door
+  // (scripts/media/youtube.mjs, Feature 040), which checks the owner's recorded approval first.
+  const DOOR = join(ROOT, 'scripts/media/youtube.mjs');
   const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
-  for (const f of [...walk(join(ROOT, 'scripts/crew')), ...walk(join(ROOT, 'scripts/media'))].filter((x) => x.endsWith('.mjs'))) {
+  for (const f of [...walk(join(ROOT, 'scripts/crew')), ...walk(join(ROOT, 'scripts/media'))].filter((x) => x.endsWith('.mjs') && x !== DOOR)) {
     assert.doesNotMatch(readFileSync(f, 'utf8'), /privacy_?[sS]tatus['"]?\s*[:=]\s*['"]public/, f);
   }
+  const door = readFileSync(DOOR, 'utf8');
+  const pub = door.slice(door.indexOf('export async function publish('));
+  assert.ok(pub.indexOf('publishGate(') > 0 && pub.indexOf('publishGate(') < pub.indexOf("method: 'PUT'"), 'publish() checks the owner approval before the PUT');
+  assert.match(pub.slice(pub.indexOf('publishGate('), pub.indexOf("method: 'PUT'")), /if \(!g\.ok\) throw/);
 });
 
 test('media stage names are recognised', () => {

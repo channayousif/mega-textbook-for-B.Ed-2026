@@ -14,7 +14,7 @@
 - [x] T009 Metrics digest (FR-008) (#1095)
 
 ## Phase 2: governed door and least privilege
-- [ ] T010 Outward action ledger and `scripts/media/youtube.mjs` wrapper (FR-009) (#1096)
+- [x] T010 Outward action ledger and `scripts/media/youtube.mjs` wrapper (FR-009) (#1096)
 - [ ] T011 Social posts record intent per platform (FR-009) (#1097)
 - [ ] T012 Stage-to-allowed-paths check in `finishSuccess` (FR-010) (#1098)
 - [ ] T013 Per-stage MCP access for crew workers (FR-010) (#1099)
