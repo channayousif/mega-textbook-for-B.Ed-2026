@@ -31,7 +31,7 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 | Unit 6 | G4 ur-translation | ▢ | | Complete draft Urdu mirror: four MDX pages and four localised RTL schematic SVGs with derived dark twins. Handoff: specs/content/gicp-400/reviews/unit-06/G4/translation-handoff.md. Stage remains open per translate-unit Step 7; independent G5 and browser/A4 inspection pending. |
 | Unit 6 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 6 | G6 assets | ▢ | | Four EN schematic SVGs placed with derived dark variants; banner remains prompt-only. Previews rendered and inspected with sharp; Chromium geometry check not run under the crew brief's browser prohibition |
-| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-07/G2/20261123T052746741Z-gates.json |
+| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-07/G2/20261211T022959849Z-gates.json |
 | Unit 7 | G3 en-review | ▢ | | Advisory escalation by agent:claude-g3; report at specs/content/gicp-400/reviews/unit-07/G3/ddc654f7-48bb-4e03-a89f-fea2dde7b9d0.json; readability passes, sources, coverage, assessment and pedagogy fail, authority and accessibility unverified; 10 blocking findings (Dean misattributions, Article 251 and 5(2) misstatements, unsourced integration and 1971 claims, ERQ rubric mismatches, Zainab scenario, fig-U7-1 overprint) plus an owner ruling on the ideology strand; no browser or print inspection; G3 remains open and unsigned |
 | Unit 7 | G4 ur-translation | ▢ | | Complete draft Urdu mirror: three MDX pages and three localised RTL schematic SVGs with derived dark twins. Handoff: specs/content/gicp-400/reviews/unit-07/G4/translation-handoff.md. Stage remains open per translate-unit Step 7; independent G5 and browser/A4 inspection pending. |
 | Unit 7 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
@@ -79,3 +79,4 @@ Unit 6 owner flag: the reading-list note for pak-constitution-1973 names only th
 | Unit 5 | G3 en-review | ▢ | agent:claude | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gicp-400/reviews/unit-07/G3/20261127T192818Z-g3-desk-8c240516.json |
 
+| Unit 7 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
