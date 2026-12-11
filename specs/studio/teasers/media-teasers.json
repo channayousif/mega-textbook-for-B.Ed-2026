@@ -4948,14 +4948,124 @@
    "id": "efpc-411",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-11T16:04:32.159Z",
+     "artifact_id": "803bb8ed-82ef-4a81-8875-adf8056afd45",
+     "media_id": "803bb8ed-82ef-4a81-8875-adf8056afd45",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-1-t1.mp4",
+     "sha256": "d33bfd4d174e84196a3f44934bac5df065e18e7c082316bb403b686b4cf93550",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "آپ نے ایک ٹیچر کا لیسن دیکھا اور کہا بہت اچھا کیا یہ واقعی فیڈبیک ہے؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-1-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-11T16:12:12.482Z",
+     "artifact_id": "2e840b11-179a-4791-a159-1fad121abfb8",
+     "media_id": "2e840b11-179a-4791-a159-1fad121abfb8",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-2-t1.mp4",
+     "sha256": "e2c025ee835a27028a86e5f5c201b06cddd53440f6720507d4d98444e27699c9",
+     "source": "generated",
+     "producer": "gflow.video"
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-11T16:20:58.859Z",
+     "artifact_id": "b14a50e5-1cd5-4d79-b157-e1664bad6d09",
+     "media_id": "b14a50e5-1cd5-4d79-b157-e1664bad6d09",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-3-t1.mp4",
+     "sha256": "e8737b2ae886e26fd86351cf23f0429d9242fabcbf1381921816f20030288126",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ویٹ ٹائم یعنی سوال کے بعد کا انتظار اب اپنین نہیں فیکٹ لکھیں گیارہ سوال دو سیکنڈز انتظار",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-3-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-11T16:27:34.149Z",
+     "artifact_id": "bd314ef4-4252-49ca-8176-7e09a6883dc9",
+     "media_id": "bd314ef4-4252-49ca-8176-7e09a6883dc9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-4-t1.mp4",
+     "sha256": "4820c79627a9f03e7630a26ed54f578e23d7205fdaf36c0fd9c1da258b16bc7d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "لیسن کے بعد فیڈ بیک ایک سوال سے شروع کریں آپ کے خیال میں آپ کا لیسن کیسا رہا؟",
+      "missing": [
+       "feedback"
+      ],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-4-t1.strip.jpg"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-11T16:34:09.784Z",
+     "artifact_id": "5b66307c-e510-4bc8-993f-e946b6783669",
+     "media_id": "5b66307c-e510-4bc8-993f-e946b6783669",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpc-411/ur/shot-5-t1.mp4",
+     "sha256": "62c1d15365f82e5455910e2404f7bbab0c2bbd4ae72d02fa9f3e5b88be2d65c9",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اب وہی فیکٹ سامنے رکھیں آپ نے گیارہ سوال پوچھے اور ویٹ ٹائم تقریباً دو سیکنڈز تھا",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpc-411/ur/qg2/shot-5-t1.strip.jpg"
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -4984,6 +5094,10 @@
      "state": "scripted",
      "at": "2026-12-10T18:04:35.146Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-11T16:02:29.418Z"
     }
    ],
    "script_sha256": "251f10a6ec091fc8bccf9521d0695e330976761109fa53b9f82f2c342a41a32e"
