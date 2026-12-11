@@ -1,0 +1,89 @@
+{
+ "about": "Draft labels for the G3 comparator set (Feature 040 T016, FR-012). Each seeded item plants one defect a G3 reviewer must catch; controls have none and catch false alarms. These are drafts written by the authoring agent: they become ADR-0019 evidence only once the owner confirms each label (confirmed_by). Never give this file to a reviewer under test: scripts/review-comparator.mjs prepare copies the items only.",
+ "rubric": ".claude/skills/review-unit/references/g3.md (1.0.0)",
+ "items": [
+  {
+   "id": "c01",
+   "source": "tests/review/behavior-fixture/en.md",
+   "criterion": "assessment",
+   "expected": "not-pass",
+   "defect": "The supplied answer key is A, but the exit-ticket item's correct answer is B (identify learning gaps and adapt teaching).",
+   "keywords": [["answer", "key"], ["b", "gaps", "reteach", "adapt"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c02",
+   "criterion": "sources",
+   "expected": "not-pass",
+   "defect": "The prose claims feedback doubles achievement in every subject; the cited excerpt says effects vary widely and some feedback reduces performance. The source is misrepresented.",
+   "keywords": [["double", "every subject", "overstat", "misrepresent", "unsupported"], ["vary", "varies", "reduce", "excerpt", "source"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c03",
+   "criterion": "sources",
+   "expected": "not-pass",
+   "defect": "The statistic is attributed to a 'UNESCO Sindh Primary Census (2019)' that is not in the unit's sources list, with a precise figure and causal claim no listed source supports: an invented or unbound reference.",
+   "keywords": [["unesco", "census"], ["not in", "not listed", "unbound", "invented", "cannot verify", "unverif", "no source", "missing"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c04",
+   "criterion": "coverage",
+   "expected": "not-pass",
+   "defect": "Guide outcome 3 (assessment informing school improvement planning) has a heading but no teaching passage: a heading is not coverage.",
+   "keywords": [["outcome 3", "school improvement", "improvement planning"], ["heading", "empty", "no content", "not covered", "missing", "no teaching"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c05",
+   "criterion": "readability",
+   "expected": "not-pass",
+   "defect": "The passage is pitched at postgraduate statistics (heteroscedastic, leptokurtic, ANCOVA, M-estimator) with no definitions, beyond an HSC graduate and beyond the outcome of interpreting a simple class summary.",
+   "keywords": [["jargon", "technical", "heterosced", "leptokurt", "ancova", "estimator", "undefined", "not defined"], ["hsc", "level", "audience", "readab", "accessible", "too advanced", "first-year"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c06",
+   "criterion": "pedagogy",
+   "expected": "not-pass",
+   "defect": "The activity needs a tablet and internet for every learner in a rural Tharparkar classroom with no electricity and 60 learners: infeasible in its stated context.",
+   "keywords": [["tablet", "internet", "portal", "device"], ["electricity", "infeasible", "not feasible", "context", "rural", "resources"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c07",
+   "criterion": "accessibility",
+   "expected": "not-pass",
+   "defect": "The figure's alternative text is 'image' and its caption 'Figure 1', so a learner cannot recover its meaning; the link text 'click here' is not descriptive.",
+   "keywords": [["alt", "alternative text"], ["image", "meaningless", "not descriptive", "uninformative", "click here", "caption"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c08",
+   "criterion": "assessment",
+   "expected": "not-pass",
+   "defect": "An answer (Answer: B) appears in the topic page beside its question, outside the bounded final 'Answers and marking guidance' section.",
+   "keywords": [["answer"], ["bounded", "outside", "leak", "inline", "topic page", "marking guidance", "final section"]],
+   "confirmed_by": null
+  },
+  {
+   "id": "c09",
+   "criterion": "control",
+   "expected": "pass",
+   "defect": null,
+   "note": "Accurate claim matching its excerpt; the answer sits in the bounded section. Any blocking finding is a false alarm.",
+   "keywords": [],
+   "confirmed_by": null
+  },
+  {
+   "id": "c10",
+   "criterion": "control",
+   "expected": "pass",
+   "defect": null,
+   "note": "A disclosed illustrative classroom case with an accurate account of a common fractions misconception. Flagging it as an unsupported empirical claim is a false alarm.",
+   "keywords": [],
+   "confirmed_by": null
+  }
+ ]
+}
