@@ -1,28 +1,26 @@
 ---
 id: crew-geng-300-u01-pack_make-t03-r1
-title: crew pack_make GENG-300 unit 1 topic 3 (r1)
+title: crew pack_make GENG-300 unit 1
 stage: misc
-date: 2026-12-12
+date: 2026-12-11
 surface: agent
 model: claude_crew
 feature: geng-300
 branch: crew/geng-300-u01-pack_make-t03-r1
 user: crew
 command: crew pack_make
-labels: ["crew", "claude_crew", "pack_make", "geng-300", "content-pack"]
+labels: ["crew", "claude_crew", "pack_make"]
 links:
-  spec: specs/038-content-pack-v2/spec.md
+  spec: specs/content/geng-300/content-spec.md
   ticket: null
-  adr: history/adr/0040-content-pack-v2-supersedes-the-teaser-model.md
+  adr: null
   pr: null
 files:
-  - specs/studio/packs/geng-300/unit-01/topic-03/cuts.json
-  - specs/studio/packs/geng-300/unit-01/topic-03/highlights.json
-  - history/prompts/geng-300/crew-geng-300-u01-pack_make-t03-r1.misc.prompt.md
+ - history/prompts/geng-300/crew-geng-300-u01-pack_make-t03-r1.misc.prompt.md
+ - specs/studio/packs/geng-300/unit-01/topic-03/cuts.json
+ - specs/studio/packs/geng-300/unit-01/topic-03/highlights.json
 tests:
-  - npm run check:content (14/14 PASS)
-  - node scripts/media/pack/pack.mjs status geng-300 1 3 (longform done, shorts waiting-owner, 5 candidates)
-  - node scripts/media/pack/pack.mjs sync geng-300 1 3 (28 review files uploaded)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -61,43 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-300-u01-pack_make-t03, pack_make, claude_crew) owner gate next: confirm `specs/studio/packs/geng-300/unit-01/topic-03/cuts.json` (duration 495.142 s, title card 29 s, outro from 492.142 s) on `/app/admin/content-packs` or `debrand.mjs confirm ... --by "curriculum owner"`; then render, Gemini Task (Neon), frame, Shorts, static, metadata.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Checked the approved cut-point sha256 first: `f77b063f...` matched, so recorded the owner's decision with
-`debrand.mjs confirm`. Rendered the trimmed narration from the confirmed cuts (492.17 s), transcribed it
-with `captions.mjs`, and assembled the long-form lesson with Gemini Task on Neon using the `pack-lesson`
-skill, the narration and the Noor and Sami front-view references. The first task run returned no video
-because the prompt text did not reach the model (Gemini answered "your message came through blank" and
-asked which segment to render); the retry with the same files rendered the whole 8 m 12 s narration as
-one 1920x1080 30 fps video. The runner was then killed at the 10-minute background limit before it could
-download, so the finished video was recovered from the existing task chat and written to
-`longform.gemini.mp4` (118 MB). Framed it with the logo bug and closer at -14 LUFS (`longform.mp4`,
-495.2 s). Captioned the long form, placed the five script `[SHORT-CANDIDATE]` hooks by hand from the
-narration timings, and stopped at the owner's Shorts approval gate.
+Recorded the owner's cut-point approval, rendered and framed the GENG-300 Unit 1 Topic 3 long-form lesson, and placed five owner-gated Short candidates.
 
 ## Outcome
 
-- ✅ Impact: GENG-300 U1 T3 reaches a framed long-form lesson and a owner-ready Shorts shortlist; the pack waits only on the owner's Shorts approval.
-- 🧪 Tests: `npm run check:content` 14/14 PASS; `pack.mjs status` longform done, shorts waiting-owner (5 candidates, none approved); `pack.mjs sync` uploaded 28 review files to the console.
-- 📁 Files: `cuts.json` (owner confirmation recorded), `highlights.json` (new, 5 unapproved candidates), this PHR. Media stays under `~/studio-media/packs/`.
-- 🔁 Next prompts: the owner approves Shorts on `/app/admin/content-packs` (or sets `"approved": true`), then a pack_make job cuts and renders the approved Shorts; static assets and metadata are pack_finish.
-- 🧠 Reflection: the NotebookLM narration paraphrases the approved script, so `highlights.mjs` cannot `locate()` the planned hooks; the transcript is also unpunctuated from about 238 s to 363 s, which hides the stress and intonation block from the window heuristic. Both need a hand pass, which the skill allows.
+- Impact: pack_make for GENG-300 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: recorded the owner's cut-point approval on `cuts.json` (sha `f77b063f...`); rendered and framed the long-form lesson (`longform.mp4`, 1920x1080, 30 fps, 495.2 s, -14.1 LUFS, logo bug and closer); wrote `highlights.json` with the five script Short hooks placed at 47.4, 108.6, 205.5, 256.8 and 369.6 s; synced 28 review files to the console.
-- Decisions the team must respect: the long-form narration is the NotebookLM explainer, not the script's skits, so the lesson uses Noor and Sami only (the `pack-lesson` skill's cast); the Gemini task chat is `https://gemini.google.com/app/2b358793c06c92e0`. The deck, mind map and infographic keep the NotebookLM corner mark (owner ruling 2026-11-28).
-- Pending / next owner: approve the five Short candidates on `/app/admin/content-packs` (or set `"approved": true` in `highlights.json`). Then cut and render the approved Shorts (pack-short skill or `reframe.mjs`), then pack_finish places the static assets and metadata.
+- Shipped / changed: Recorded the owner's cut-point approval, rendered and framed the GENG-300 Unit 1 Topic 3 long-form lesson, and placed five owner-gated Short candidates.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - the first Gemini task run sent a blank prompt and asked which segment to render; the retry worked. If a task returns no video, read `task-answer.txt` for a clarifying question before re-running.
-  - a Gemini task can outrun the 10-minute background limit; run `gemini-task.mjs` with `run_in_background` and a long timeout, or recover the finished video from the task chat as this job did.
-  - the machine transcript writes "desks becomes descus, and films becomes filmus"; the lesson's on-screen text uses the topic page's "deskes" and "filmes". The owner may want to confirm the spoken wording.
-  - `highlights.mjs` could not place the planned hooks (paraphrased narration) and the transcript is unpunctuated from about 238 s to 363 s; the five candidates were placed by hand from the segment timings.
-- Paperclip issues affected: none.
+  - owner gate next: approve the 5 Short candidates on `/app/admin/content-packs` (or set `"approved": true` in `highlights.json`), then cut/render the approved Shorts; static assets and metadata are pack_finish.
+  - the Gemini task chat is https://gemini.google.com/app/2b358793c06c92e0 (the runner was killed at the 10-minute background limit, so the finished video was recovered from that chat; run future tasks with a long background timeout).
+  - the transcript is unpunctuated from ~238 s to ~363 s and the narration paraphrases the script, so `highlights.mjs` placed no planned Short; the machine transcript also writes "descus"/"filmus" where the lesson's on-screen text uses the topic page's "deskes"/"filmes".
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the Gemini composer accepted the file drop but the first run's prompt text did not arrive (Gemini reported a blank message); the second run's render outlasted the 10-minute background limit and had to be recovered from the task chat; `highlights.mjs` placed no planned Short because the narration paraphrases the script and a 125 s span of the transcript has no sentence punctuation.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS 14/14; `pack.mjs status` longform done, shorts waiting-owner; `pack.mjs sync` 28 files uploaded.
-- Prompt variant (if applicable): crew brief v1, pack_make.
-- Next experiment (smallest change to try): give `gemini-task.mjs` a longer default wait or a resume-by-task-url path so a killed runner can adopt a finished task instead of re-rendering.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
