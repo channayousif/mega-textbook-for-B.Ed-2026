@@ -35,6 +35,12 @@ tests:
 
 confirm 1-4, keep 5-6, desk certification initials should be CMY
 
+Follow-up prompts in the same PR:
+
+what do you mean by deputy, is it an assistant ai, or a human?
+
+we already have a route on live site to apply for a reviewer. Once anyone applies for it we will add.
+
 ## Response snapshot
 
 The owner confirmed rows 1-4 of the proposed gate policy and kept rows 5-6. The ruling is recorded
@@ -62,6 +68,11 @@ as D-2026-0109 and wired into the crew.
   approved `by: 'owner'`. It now also takes `crew-auto`, but only when the crew's own `media.json`,
   outside the repository, records that auto-accept for the exact script sha.
 - **Owner commands:** `crew gates` (each gate's run) and `crew gate-miss` (report a later mistake).
+- **Deputy.** The owner asked whether a deputy is an AI or a person. It is a second qualified person;
+  agent certification is ADR-0019's separate route. The owner pointed to the existing route on the live
+  site: `/app/reviewer/apply`, where a candidate applies with evidence, and `/app/admin/reviewers`,
+  where the owner decides. So no onboarding guide is written. `gate-policy.md` records the route and
+  T017 is ticked.
 - **CMY.** `human-reviewers.md` now lists the owner as CMY, the initials on 344 tracker rows. The 25
   earlier YM rows are the same person and are left as written: editing the trackers is not needed.
 
@@ -70,7 +81,7 @@ as D-2026-0109 and wired into the crew.
 - ✅ Impact: the four confirmed media gates stop needing the owner item by item once the owner's approvals prove them, while public steps stay with the owner.
 - 🧪 Tests: 317 crew tests pass (7 new); a dry-run plan against live state is clean, and every gate starts at 0.
 - 📁 Files: the decision log, gate policy, reviewer list, owner prompt sheet, gate-ramp module, media and crew wiring, the teaser credit guard, and the test.
-- 🔁 Next prompts: the deputy G3/G5 reviewer question (T017); calibration T015-T016; drift check T018; stale checkout warning T019.
+- 🔁 Next prompts: calibration T015-T016; drift check T018; stale checkout warning T019.
 - 🧠 Reflection: the real work was evidence, not switches. A ramp needs a history of decisions, and the crew kept only the last one.
 
 ## Handoff (for CEO and agents)
@@ -80,5 +91,5 @@ as D-2026-0109 and wired into the crew.
   - An auto-accepted item is always recorded as the crew's under D-2026-0109, never as the owner's.
   - Rows 5-6 (making a video public, social posts) stay with the owner.
   - Never back-fill or edit `gateLog`; use `crew gate-miss` to report a mistake.
-- Pending: the owner approves this PR. A deputy reviewer is not named yet (T017 stays open).
-- Issues: none closed. T020 is added already ticked; T017 (#1103) is partly done (CMY settled; the deputy guide remains).
+- Pending: the owner approves this PR. A deputy is added when someone applies at `/app/reviewer/apply` and passes the blind comparison.
+- Issues: closes #1103 (T017). T020 is added already ticked.

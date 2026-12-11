@@ -38,8 +38,11 @@ method: "Automating Repeatable Processes with AI, with Humans in the Loop" (Pana
 ## Deputies
 
 The case study's risk "one person as the bottleneck" applies: only the owner (CMY) is a registered
-human reviewer (`specs/reviewers/human-reviewers.md`) and 58 units await G3. Naming a deputy for each
-"never" gate is an owner decision; Feature 040 Phase 3 adds the onboarding guide.
+human reviewer (`specs/reviewers/human-reviewers.md`) and 58 units await G3. A deputy is a second
+qualified **person**, not an agent (agent certification is ADR-0019's separate route). The owner's
+route for one (2026-12-11): candidates apply on the live site at `/app/reviewer/apply` with their
+qualification evidence; the owner decides each application at `/app/admin/reviewers`, then adds the
+person to `human-reviewers.md` after the blind comparison that file describes. No separate guide.
 
 ## Where evidence is kept
 
