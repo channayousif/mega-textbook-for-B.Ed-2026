@@ -5312,14 +5312,183 @@
    "id": "efpg-402",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-11T21:34:51.950Z",
+     "artifact_id": "4e76a5f8-40b3-4b50-9d57-bf3fce99282e",
+     "media_id": "4e76a5f8-40b3-4b50-9d57-bf3fce99282e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-1-t1.mp4",
+     "sha256": "0c02b4c881e8a577646ff89f88f5500a12b5ae73e0182866c53ab3c4f87eb1d3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سائنس کا لاؤ یعنی قائدہ بچوں کو بتائیں یا بچے اسے خود دریافت کریں آئیے میکنٹ سے دیکھیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 1.0 (cfai). Presenter in maroon kameez, cream dupatta covering hair, holding plain red horseshoe magnet at front desk; Grade 5 pupils in grey/white uniform behind; green blackboard blank, no readable text, no map/flag, no camera interface; speech matches the approved line exactly."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-11T21:42:37.009Z",
+     "artifact_id": "9ab7a56d-113f-4f8d-b362-094d373be8e8",
+     "media_id": "9ab7a56d-113f-4f8d-b362-094d373be8e8",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-2-t1.mp4",
+     "sha256": "9d8b0de95bb9241899b8ff3735a18ecc8aaa7e38a7f296681abbf333056755f4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 0.941 (cfai, آٹھ heard as آٹ). Teacher sets a wooden tray and plain red horseshoe magnet on the desk before five Grade 5 pupils in grey/white uniform; eight plain objects visible (pin, coin, key, button, foil, eraser, nail, spoon), no readable text or labels, no map/flag, no camera interface; mouths closed (voice-over shot); dolly move visible; speech matches the approved line."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-11T21:49:54.717Z",
+     "artifact_id": "cf24d193-ea8b-405d-8c5a-fe775bb21d8d",
+     "media_id": "cf24d193-ea8b-405d-8c5a-fe775bb21d8d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-3-t1.mp4",
+     "sha256": "087d6056dbb4be5597a77ee5fffb4ae5efc72d05c8d45a9577c8a4beefaca7bd",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پن اور نیل چپک گئے بچوں نے پہلا لاؤ بنایا ماغنٹ ہر میٹل کو کھینچتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 1.0 (cfai). Five Grade 5 pupils in grey/white uniform lean over the tray; a girl lowers the plain red horseshoe magnet and a steel pin and iron nail jump up and cling to it; teacher watches behind; magnet carries no N/S letters; no readable text, map or flag, no camera interface; mouths closed (voice-over shot); push-in visible; speech matches the approved line."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-11T21:57:20.767Z",
+     "artifact_id": "b8f5b193-8417-45ce-8b24-1f2ab82b1460",
+     "media_id": "b8f5b193-8417-45ce-8b24-1f2ab82b1460",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-4-t1.mp4",
+     "sha256": "bce7df557981361f347305e3fe08cdaac1f785719532c2fe144d1e777f972baa",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اب مشکل اگزامپل الومینیم فائل بھی میٹل ہے مگر مائگنٹ نے اسے نہیں کھینچا لاغ غلط نکلا",
+      "missing": [
+       "example",
+       "law"
+      ],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 0.882 (cfai; example/law heard as اگزامپل/لاغ). Girl touches the plain red horseshoe magnet to the crumpled silver foil on the wooden tray and lifts it away; the foil stays lying on the tray and the magnet carries nothing; teacher points an open hand; five pupils in grey/white uniform watch; no readable text, map or flag, no camera interface; mouths closed (voice-over shot); orbit move visible; speech matches the approved line."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-11T22:05:40.255Z",
+     "artifact_id": "c37b2f66-c30f-4490-b812-b618c689069c",
+     "media_id": "c37b2f66-c30f-4490-b812-b618c689069c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-5-t1.mp4",
+     "sha256": "b71a5b9b0521a539956feeb41cada8700f57b9e63e8ceea75673fa5fa33d139d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچوں نے لاؤ خود درست کیا، ماغنٹ، آئرن اور سٹیل کی چیزیں کھینچتا ہے، یہی انڈکٹیو میں تھا ہے۔",
+      "missing": [
+       "method"
+      ],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 0.944 (cfai; method heard as میں تھا). Five pupils sort the tray objects into two piles: steel pin, iron nail and steel spoon beside the plain red horseshoe magnet on the left, crumpled foil, coin, plastic button and eraser on the right; a boy slides the foil to the right pile; teacher nods behind; magnet carries no N/S letters; no readable text, map or flag, no camera interface; mouths closed (voice-over shot); crane move visible; speech matches the approved line."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-11T22:35:52.713Z",
+     "artifact_id": "ea652c8e-df3e-403c-a2d9-8e50a884711a",
+     "media_id": "ea652c8e-df3e-403c-a2d9-8e50a884711a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efpg-402/ur/shot-6-t1.mp4",
+     "sha256": "d9fa6f3fcc36a0882bd8aa8608593706caa48977d6efd24f4ea6d3943e4b9fe2",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسی لاؤ سے نئی چیز پر پریڈکشن کریں یہ ڈیڈاکٹیو میتھڈ ہے بچے لاؤ رٹھتے نہیں سمجھتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efpg-402/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG2 1.0 (cfai). Teacher in maroon kameez and cream dupatta stands at the front desk holding a plain unlabelled steel food tin in one hand and the plain red horseshoe magnet in the other, the magnet snapped onto the tin; she turns to camera smiling; Grade 5 pupils in grey/white uniform raise hands behind; magnet carries no N/S letters; no readable text, map or flag, no camera interface; speech matches the approved line."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -5343,6 +5512,18 @@
      "state": "scripted",
      "at": "2026-12-10T19:32:23.088Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-11T21:32:12.334Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-11T22:36:58.171Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-11T22:36:58.442Z"
     }
    ],
    "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061"
