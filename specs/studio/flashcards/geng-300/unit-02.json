@@ -1,0 +1,76 @@
+{
+ "course": "GENG-300",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Purpose", "definition": "Why a text was written: to inform, persuade, entertain, instruct or express. One purpose is usually dominant." },
+    { "term": "Audience", "definition": "Who the text is written for. It explains the choices the writer has made." },
+    { "term": "Context", "definition": "The situation in which the text was produced and is being read. It shapes what can be said and how." },
+    { "term": "Tone", "definition": "The writer's attitude toward the subject or the audience, such as formal, humorous or sarcastic." },
+    { "term": "Bias", "definition": "A tendency to favour one perspective over others. A biased text presents one side as if it were the only side." },
+    { "term": "Stereotype", "definition": "A fixed, oversimplified belief about a group of people. Texts can reinforce or challenge stereotypes." },
+    { "term": "Assumption", "definition": "Something the writer takes for granted without stating it. Spotting it shows what a text does not say." },
+    { "term": "Inference", "definition": "A conclusion the reader draws from evidence in the text, even if the text does not say it directly." }
+   ],
+   "ur": [
+    { "term": "مقصد", "definition": "متن کے لکھے جانے کی وجہ: معلومات دینا، قائل کرنا، لطف دینا، ہدایت دینا یا اظہار کرنا۔ عموماً ایک مقصد غالب ہوتا ہے۔" },
+    { "term": "قاری / سامعین", "definition": "وہ لوگ جن کے لیے متن لکھا گیا ہو۔ اس سے لکھنے والے کے انتخاب سمجھ آتے ہیں۔" },
+    { "term": "سیاق", "definition": "وہ صورتِ حال جس میں متن تخلیق ہوا اور پڑھا جا رہا ہے۔ یہ طے کرتی ہے کہ کیا اور کیسے کہا جا سکتا ہے۔" },
+    { "term": "لہجہ", "definition": "موضوع یا قاری کے بارے میں لکھنے والے کا رویہ، مثلاً رسمی، مزاحیہ یا طنزیہ۔" },
+    { "term": "تعصب", "definition": "ایک نقطۂ نظر کو دوسروں پر ترجیح دینے کا رجحان۔ متعصب متن ایک پہلو کو یوں پیش کرتا ہے جیسے وہی واحد پہلو ہو۔" },
+    { "term": "دقیانوسی تصور", "definition": "لوگوں کے کسی گروہ کے بارے میں ایک جما ہوا، حد سے زیادہ سادہ عقیدہ۔ متن اسے مضبوط بھی کر سکتے ہیں اور چیلنج بھی۔" },
+    { "term": "مفروضہ", "definition": "وہ بات جسے لکھنے والا بغیر کہے درست مان لیتا ہے۔ اسے پہچاننے سے پتا چلتا ہے کہ متن کیا نہیں کہتا۔" },
+    { "term": "استنباط", "definition": "وہ نتیجہ جو قاری متن کی شہادت سے نکالتا ہے، چاہے متن اسے براہِ راست نہ کہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Skimming", "definition": "Reading quickly to get the main idea of a text. It suits deciding whether a text is relevant." },
+    { "term": "Scanning", "definition": "Reading quickly to find specific information, such as a name, a date, a number or a keyword." },
+    { "term": "Making predictions", "definition": "Using the title, headings and illustrations to anticipate what a text will say, then confirming or revising as you read." },
+    { "term": "Questioning", "definition": "Turning headings into questions before reading and keeping up the inquiry throughout, to keep attention focused." },
+    { "term": "Summarising", "definition": "Pausing at checkpoints to restate the key ideas in your own words and set aside minor details." },
+    { "term": "SQ4R", "definition": "A structured strategy for reading in depth: survey, question, read, recite, review, reflect." },
+    { "term": "Critical reading", "definition": "Reading to evaluate a text, not just understand it, by asking about purpose, assumptions, evidence and what is left out." },
+    { "term": "Active listening", "definition": "Listening with the intention to understand, not just to hear. It is the aural equivalent of critical reading." },
+    { "term": "Focused listening", "definition": "Listening for a specific purpose, such as the main idea, detail or tone." },
+    { "term": "Note-taking", "definition": "Recording what you hear in a way that helps you remember and review, for example linear notes, mind maps or Cornell notes." }
+   ],
+   "ur": [
+    { "term": "سرسری مطالعہ", "definition": "متن کا مرکزی خیال جاننے کے لیے تیزی سے پڑھنا۔ یہ دیکھنے کے لیے موزوں ہے کہ متن متعلقہ ہے یا نہیں۔" },
+    { "term": "مخصوص معلومات کی تلاش", "definition": "کوئی خاص معلومات، مثلاً نام، تاریخ، عدد یا کلیدی لفظ، ڈھونڈنے کے لیے تیزی سے پڑھنا۔" },
+    { "term": "پیش گوئی کرنا", "definition": "عنوان، ذیلی عنوانات اور تصاویر سے اندازہ لگانا کہ متن کیا کہے گا، پھر پڑھتے ہوئے اس کی تصدیق یا ترمیم کرنا۔" },
+    { "term": "سوال اٹھانا", "definition": "پڑھنے سے پہلے عنوانات کو سوالات میں بدلنا اور پورے متن میں سوال جاری رکھنا تاکہ توجہ مرکوز رہے۔" },
+    { "term": "خلاصہ کرنا", "definition": "وقفوں پر رک کر اہم نکات اپنے الفاظ میں دہرانا اور معمولی تفصیلات چھوڑ دینا۔" },
+    { "term": "ایس کیو فور آر (SQ4R)", "definition": "گہرے مطالعے کی منظم حکمتِ عملی: جائزہ، سوال، مطالعہ، دہرانا، نظرِ ثانی، غور و فکر۔" },
+    { "term": "تنقیدی مطالعہ", "definition": "متن کو صرف سمجھنے کے بجائے پرکھنے کے لیے پڑھنا، یعنی مقصد، مفروضوں، شہادت اور چھوڑی گئی باتوں پر سوال کرنا۔" },
+    { "term": "فعال سماعت", "definition": "صرف سننے کے بجائے سمجھنے کے ارادے سے سننا۔ یہ تنقیدی مطالعے کا سماعتی مترادف ہے۔" },
+    { "term": "مرکوز سماعت", "definition": "کسی خاص مقصد کے لیے سننا، مثلاً مرکزی خیال، تفصیل یا لہجہ۔" },
+    { "term": "نوٹس لینا", "definition": "جو سنا جائے اسے یوں لکھنا کہ یاد اور دہرائی میں مدد ملے، مثلاً خطی نوٹس، ذہنی نقشے یا کارنیل نوٹس۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Surface features", "definition": "The purpose, audience, context and tone of a text. This is the first move in analysing a complete text." },
+    { "term": "Hidden features", "definition": "What a text assumes, what can be inferred, and which biases or stereotypes are present. They need deeper reading." },
+    { "term": "Evaluating the strategies", "definition": "Judging whether the writer's choices, structure and evidence suit the purpose and audience. It moves from description to judgement." },
+    { "term": "Connecting to your own context", "definition": "Asking whether a text works for a Pakistani classroom, and whether to use, adapt or reject it. It moves from analysis to application." },
+    { "term": "Critical listening", "definition": "Listening that follows the same four moves as critical reading. Note-taking matters more because spoken texts disappear." },
+    { "term": "Purpose", "definition": "Why a text was written. In an analysis you identify it among the surface features." },
+    { "term": "Assumption", "definition": "Something the text takes for granted without stating it. It is a hidden feature to identify." },
+    { "term": "Bias", "definition": "A tendency to favour one perspective. A text can be well written and still be biased." }
+   ],
+   "ur": [
+    { "term": "ظاہری خصوصیات", "definition": "متن کا مقصد، قاری، سیاق اور لہجہ۔ مکمل متن کے تجزیے کی پہلی چال یہی ہے۔" },
+    { "term": "پوشیدہ خصوصیات", "definition": "متن کیا فرض کرتا ہے، کیا استنباط ہو سکتا ہے اور کون سے تعصبات یا دقیانوسی تصورات موجود ہیں۔ ان کے لیے گہرا مطالعہ درکار ہے۔" },
+    { "term": "حکمتِ عملیوں کی پرکھ", "definition": "یہ جانچنا کہ لکھنے والے کے انتخاب، ساخت اور شہادت مقصد اور قاری کے لیے موزوں ہیں یا نہیں۔ اس میں بیان سے فیصلے کی طرف جاتے ہیں۔" },
+    { "term": "اپنے سیاق سے جوڑنا", "definition": "یہ پوچھنا کہ متن پاکستانی کلاس روم کے لیے کارآمد ہے یا نہیں، اور اسے جوں کا توں لینا ہے، ڈھالنا ہے یا رد کرنا ہے۔" },
+    { "term": "تنقیدی سماعت", "definition": "ایسی سماعت جو تنقیدی مطالعے والی چار چالوں پر چلتی ہے۔ نوٹس لینا زیادہ اہم ہے کیونکہ بولا گیا متن غائب ہو جاتا ہے۔" },
+    { "term": "مقصد", "definition": "متن کے لکھے جانے کی وجہ۔ تجزیے میں اسے ظاہری خصوصیات میں پہچانا جاتا ہے۔" },
+    { "term": "مفروضہ", "definition": "وہ بات جسے متن بغیر کہے درست مان لیتا ہے۔ یہ پہچاننے کے لیے ایک پوشیدہ خصوصیت ہے۔" },
+    { "term": "تعصب", "definition": "ایک نقطۂ نظر کو ترجیح دینے کا رجحان۔ متن اچھا لکھا ہو کر بھی متعصب ہو سکتا ہے۔" }
+   ]
+  }
+ }
+}
