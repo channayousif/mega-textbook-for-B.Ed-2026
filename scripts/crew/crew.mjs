@@ -39,6 +39,7 @@ import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { noteIdle, exceptionLines } from './idle.mjs';
+import { outside as envelopeOutside, envelopeWhy } from './envelope.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
@@ -1157,6 +1158,11 @@ function finishSuccess(board, j, logText) {
   if (!workFiles(produced).length && !mergedMainWithoutWork({ stage: j.stage, mainInHead, mainInStart })) {
     return { ok: false, why: 'the worker committed only a PHR (history/prompts/); a job must produce its stage\'s work, and the crew writes the PHR itself' };
   }
+  // Least privilege in code (Feature 040, #1098): exact-scope stages fail on a file outside their
+  // scope; corpus stages only log it, to learn the real envelope first.
+  const env = envelopeOutside(j, produced);
+  if (env.mode === 'enforce' && env.files.length) return { ok: false, why: envelopeWhy(j, env.files) };
+  if (env.mode === 'observe' && env.files.length) log(board, j, `envelope: ${env.files.length} file(s) outside ${j.course}: ${env.files.slice(0, 6).join(', ')}`);
   if (selfJob(board, j)) {
     const changed = sh('git', ['diff', '--name-only', 'origin/main...HEAD'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
     const content = contentFiles(changed);
