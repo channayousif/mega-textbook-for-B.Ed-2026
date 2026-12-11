@@ -11,11 +11,15 @@
  *   node scripts/crew/doctor.mjs --if-due   run once a day from 14:45 PKT; notify failures
  *   node scripts/crew/doctor.mjs --json     one JSON line
  */
+import { checkoutFacts, checkoutLine, CHECKOUT_FIX } from './checkout.mjs';
 import { spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { pathToFileURL } from 'node:url';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { resolve, dirname } from 'node:path';
 import { WT_DIR, load, save, now } from './state.mjs';
 import { longCooling } from './idle.mjs';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
 const PKT = 5 * 3600e3;
 export const DUE_HOUR_PKT = 14;
@@ -65,6 +69,10 @@ export function evaluate(p, nowMs = Date.now()) {
   out.push(p.openclaw ? row('openclaw', 'pass', 'CLI present') : row('openclaw', 'fail', 'openclaw missing: owner messages go to OUTBOX.md', 'reinstall openclaw'));
   const open = p.actions ?? [];
   out.push(open.length ? row('actions', 'warn', `${open.length} outward action(s) with an unknown outcome: ${open.slice(0, 3).map((a) => a.id).join(', ')}`, 'the next run of that job checks the provider first; node scripts/media/youtube.mjs pending lists them') : row('actions', 'pass', 'no outward action left unresolved'));
+  if (p.checkout !== undefined) {
+    const line = checkoutLine(p.checkout);
+    out.push(line ? row('checkout', 'warn', line, CHECKOUT_FIX) : row('checkout', 'pass', p.checkout ? `owner checkout on ${p.checkout.branch}, ${p.checkout.behind ?? '?'} behind main` : 'no owner checkout found'));
+  }
   const cool = longCooling(p.health || {}, nowMs);
   out.push(cool.length ? row('workers', 'warn', cool.map((c) => `${c.worker} cooling until ${c.until.slice(0, 16)}Z`).join('; '), 'check the reset time is real (a false trip clears with: node scripts/crew/crew.mjs health <worker> ok)') : row('workers', 'pass', 'no worker cooling over 24 h'));
   return out;
@@ -117,6 +125,7 @@ export async function probeAll() {
     openclaw: ok('bash', ['-c', 'command -v openclaw']),
     health: load('health'),
     actions: (await import('../media/actions.mjs')).unresolved(),
+    checkout: checkoutFacts(undefined, ROOT),
   };
 }
 
