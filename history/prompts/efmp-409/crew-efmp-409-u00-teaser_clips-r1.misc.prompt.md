@@ -1,15 +1,15 @@
 ---
 id: crew-efmp-409-u00-teaser_clips-r1
-title: crew teaser_clips EFMP-409 unit 0 (retry 1)
+title: crew teaser_clips EFMP-409 unit 0
 stage: misc
 date: 2026-12-11
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-409
 branch: crew/efmp-409-u00-teaser_clips-r1
 user: crew
 command: crew teaser_clips
-labels: ["crew", "claude", "teaser_clips"]
+labels: ["crew", "claude_crew", "teaser_clips"]
 links:
   spec: specs/content/efmp-409/content-spec.md
   ticket: null
@@ -59,32 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-409-u00-teaser_script-r1, teaser_script, claude) Clip prompts carry only each shot's `visual` (not `visual_style`), so continuity is written into every visual; at clip review compare all six strips for the same tap, teacher and pupils.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-The ledger already carried the owner's script approval and takes for shots 1–5, so this run made only the missing shot 6 through gflow (10 credits, QG1 pass, QG2 1.0), read all six strips and transcripts, recorded a `clipqa` pass for every take, and advanced the item to `clips-generated` then `clips-qa`. No retakes were needed.
+Generated the missing EFMP-409 ur teaser shot 6, reviewed all six strips and transcripts, recorded a clipqa pass per take, advanced the ledger to clips-qa, and committed the ledger and PHRs.
 
 ## Outcome
 
-- Impact: teaser_clips for EFMP-409 Unit 0 by claude (attempt 2, resume). The EFMP-409 ur teaser now has a passing take for all six shots at `clips-qa`.
-- Tests: `npm run build:content-status` then `npm run check:content`: all 14 content gates PASS.
+- Impact: teaser_clips for EFMP-409 Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
-- Next prompts: the crew planner derives the unit's next stage (media_assemble) from main after merge.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/teasers/media-teasers.json` item `efmp-409-ur` advanced `script-approved -> clips-generated -> clips-qa`, with `clipqa` pass on all six take-1 shots and `gates.clips` pass by claude. Shot 6 take 1 generated and recorded; shots 1–5 reused from the earlier run.
-- Decisions the team must respect: the script sha256 507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb is the owner-approved identity; the crew drafts and uploads private only, and only the owner's `crew publish` may make the Short public (FR-013).
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path); then `media_assemble` for EFMP-409 ur.
+- Shipped / changed: Generated the missing EFMP-409 ur teaser shot 6, reviewed all six strips and transcripts, recorded a clipqa pass per take, advanced the ledger to clips-qa, and committed the ledger and PHRs.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Six Veo Lite shots (60 credits) are recorded; `chosenTakes` for assembly are `shot-1-t1.mp4` … `shot-6-t1.mp4` in `~/studio-media/teasers/efmp-409/ur/`.
-  - QG2 heard `20 روپے` for `بیس روپے` (shot 5) and `جان ڈوی / انکوائری سائیکل` for `John Dewey / inquiry cycle` (shot 6); both are the same spoken words, so the takes pass.
-  - Continuity holds across all six strips: same brass tap, whitewashed wall, neem tree, teacher in maroon with cream dupatta, four pupils in grey and white uniform.
+  - EFMP-409 ur is at `clips-qa`; the next stage is `media_assemble`, which needs `shot-1-t1.mp4` … `shot-6-t1.mp4` in `~/studio-media/teasers/efmp-409/ur/` and must upload private (only the owner's `crew publish` can make it public).
+  - QG2 normalisations to expect on re-check: shot 5 heard `20 روپے` for `بیس روپے`, shot 6 heard `جان ڈوی / انکوائری سائیکل` for `John Dewey / inquiry cycle`; both are the same spoken words.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none this run. The earlier attempt stopped at the gflow hourly cap after shot 5; this run started in an empty hourly window and finished shot 6 in one call.
-- Graders run and results (PASS/FAIL): check:content PASS (14 gates)
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
