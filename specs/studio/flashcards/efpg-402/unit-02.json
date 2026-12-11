@@ -1,0 +1,308 @@
+{
+ "course": "EFPG-402",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Curriculum",
+     "definition": "A plan for what pupils should learn, in what order and how. It comes first; the textbook is one tool for carrying it out."
+    },
+    {
+     "term": "Child-centredness",
+     "definition": "A principle that builds the curriculum around the learner. Content, language and activities match the age and thinking level of the pupils."
+    },
+    {
+     "term": "Activity basis",
+     "definition": "A principle that science is learned best by doing. The curriculum includes observations, experiments, model-building and fieldwork, not only reading and listening."
+    },
+    {
+     "term": "Relevance",
+     "definition": "A principle that what pupils learn should connect to their daily life and to the problems of their community."
+    },
+    {
+     "term": "Flexibility",
+     "definition": "A principle that the national framework sets the core standards, but provinces and schools can add local content. A rigid curriculum becomes outdated quickly."
+    },
+    {
+     "term": "Integration",
+     "definition": "A principle that links science with mathematics, language, social studies and Islamic studies instead of treating it as a separate box."
+    },
+    {
+     "term": "Student Learning Outcomes (SLOs)",
+     "definition": "The outcomes the National Curriculum of Pakistan 2022-23 sets for each grade, with concepts growing deeper as the child grows older."
+    },
+    {
+     "term": "Textbook",
+     "definition": "One resource for carrying out the curriculum. It is not the curriculum itself, which is the plan."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نصاب",
+     "definition": "ایک منصوبہ کہ شاگرد کیا سیکھیں، کس ترتیب سے اور کیسے۔ یہ پہلے آتا ہے اور درسی کتاب اسے عمل میں لانے کا ایک ذریعہ ہے۔"
+    },
+    {
+     "term": "بچے پر مرکوز ہونا",
+     "definition": "وہ اصول جس میں نصاب سیکھنے والے کے گرد بنتا ہے۔ مواد، زبان اور سرگرمیاں شاگردوں کی عمر اور سوچ کی سطح سے میل کھاتی ہیں۔"
+    },
+    {
+     "term": "سرگرمی پر مبنی ہونا",
+     "definition": "وہ اصول کہ سائنس کرنے سے سب سے اچھی سیکھی جاتی ہے۔ نصاب میں مشاہدے، تجربے، ماڈل سازی اور میدانی کام شامل ہوتے ہیں، صرف پڑھنا اور سننا نہیں۔"
+    },
+    {
+     "term": "متعلقہ ہونا",
+     "definition": "وہ اصول کہ شاگرد جو سیکھیں وہ ان کی روزمرہ زندگی اور ان کی برادری کے مسائل سے جڑا ہو۔"
+    },
+    {
+     "term": "لچک دار ہونا",
+     "definition": "وہ اصول کہ قومی ڈھانچہ بنیادی معیار طے کرتا ہے مگر صوبے اور اسکول مقامی مواد شامل کر سکتے ہیں۔ سخت نصاب جلد پرانا ہو جاتا ہے۔"
+    },
+    {
+     "term": "مربوط ہونا",
+     "definition": "وہ اصول جو سائنس کو الگ خانے میں رکھنے کے بجائے ریاضی، زبان، معاشرتی علوم اور اسلامیات سے جوڑتا ہے۔"
+    },
+    {
+     "term": "طالب علم کے نتیجہ ہائے تعلم (SLOs)",
+     "definition": "وہ نتائج جو قومی نصاب پاکستان 2022-23 ہر جماعت کے لیے مقرر کرتا ہے، اور بچے کی عمر بڑھنے کے ساتھ تصورات گہرے ہوتے جاتے ہیں۔"
+    },
+    {
+     "term": "درسی کتاب",
+     "definition": "نصاب کو عمل میں لانے کا ایک ذریعہ۔ یہ خود نصاب نہیں، نصاب منصوبہ ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Aim",
+     "definition": "A broad, long-term direction, for example developing scientific literacy."
+    },
+    {
+     "term": "Objective",
+     "definition": "A specific, measurable outcome for one lesson or unit."
+    },
+    {
+     "term": "Student Learning Outcomes (SLOs)",
+     "definition": "In the NCP 2022-23, each topic of a domain carries SLOs, which are measurable objectives."
+    },
+    {
+     "term": "Scientific Enquiry strand",
+     "definition": "The strand of the NCP 2022-23 that sits beside the three content domains: life, physical, and earth and space sciences."
+    },
+    {
+     "term": "Enquiry (process) skills",
+     "definition": "Asking questions, planning fair tests, recording observations and drawing conclusions, developed through the Scientific Enquiry strand."
+    },
+    {
+     "term": "Scientific attitudes",
+     "definition": "Curiosity, honesty, open-mindedness and willingness to revise ideas."
+    },
+    {
+     "term": "DCAR Sindh",
+     "definition": "The Directorate of Curriculum, Assessment and Research, which adopts the national curriculum and may add or adapt content for the province."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مقصد (aim)",
+     "definition": "ایک وسیع، طویل مدتی سمت، مثلاً سائنسی خواندگی پیدا کرنا۔"
+    },
+    {
+     "term": "ہدف (objective)",
+     "definition": "ایک سبق یا یونٹ کا مخصوص، قابلِ پیمائش نتیجہ۔"
+    },
+    {
+     "term": "طالب علم کے نتیجہ ہائے تعلم (SLOs)",
+     "definition": "قومی نصاب 2022-23 میں ہر شعبے کے ہر موضوع کے ساتھ SLOs ہیں، جو قابلِ پیمائش اہداف ہیں۔"
+    },
+    {
+     "term": "سائنسی تحقیق (Scientific Enquiry) کا حصہ",
+     "definition": "قومی نصاب 2022-23 کا وہ حصہ جو تین مواد کے شعبوں، یعنی حیاتیاتی، طبعی، اور زمین اور خلا کی سائنس، کے ساتھ رکھا گیا ہے۔"
+    },
+    {
+     "term": "تحقیقی (عملی) مہارتیں",
+     "definition": "سوال پوچھنا، منصفانہ آزمائشیں بنانا، مشاہدے درج کرنا اور نتائج اخذ کرنا، جو سائنسی تحقیق کے حصے سے پیدا ہوتی ہیں۔"
+    },
+    {
+     "term": "سائنسی رویے",
+     "definition": "تجسس، دیانت داری، کھلا ذہن اور خیالات پر نظرِ ثانی کی آمادگی۔"
+    },
+    {
+     "term": "DCAR سندھ",
+     "definition": "ڈائریکٹوریٹ آف کریکولم، اسیسمنٹ اینڈ ریسرچ، جو قومی نصاب اختیار کرتا ہے اور صوبے کے لیے مواد شامل کر سکتا ہے یا ڈھال سکتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Organisation",
+     "definition": "How topics are grouped when curriculum designers decide what to teach in each grade."
+    },
+    {
+     "term": "Sequencing",
+     "definition": "The order in which topics appear in the curriculum."
+    },
+    {
+     "term": "Topical (logical) organisation",
+     "definition": "Each topic is taught once, completely, at one grade level. Everything on it sits in one place, but pupils may forget it because they never return to it."
+    },
+    {
+     "term": "Concentric organisation",
+     "definition": "A set of topics is taught every year and the circle widens with more detail. Without a plan for the depth to add, teachers may simply repeat the same content."
+    },
+    {
+     "term": "Spiral organisation",
+     "definition": "Proposed by Jerome Bruner (1960). The same core concepts return at each grade, each time with new depth, new connections and new applications."
+    },
+    {
+     "term": "Progression grid",
+     "definition": "The NCP grid that lists the same domains for every grade from 4 to 8, with concepts returning each time with deeper SLOs."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تنظیم",
+     "definition": "نصاب تیار کرنے والے جب ہر جماعت کا مواد طے کرتے ہیں تو موضوعات کو کیسے گروہ بند کیا جائے۔"
+    },
+    {
+     "term": "ترتیب",
+     "definition": "وہ سلسلہ جس میں موضوعات نصاب میں آتے ہیں۔"
+    },
+    {
+     "term": "موضوعاتی (یا منطقی) تنظیم",
+     "definition": "ہر موضوع ایک جماعت میں ایک بار مکمل پڑھایا جاتا ہے۔ سب کچھ ایک جگہ ہوتا ہے، مگر شاگرد اسے بھول سکتے ہیں کیونکہ اس کی طرف لوٹتے نہیں۔"
+    },
+    {
+     "term": "مرکزی (concentric) تنظیم",
+     "definition": "موضوعات کا ایک مجموعہ ہر سال پڑھایا جاتا ہے اور دائرہ مزید تفصیل سے پھیلتا ہے۔ گہرائی کے منصوبے کے بغیر استاد وہی مواد دہرا سکتے ہیں۔"
+    },
+    {
+     "term": "حلزونی (spiral) تنظیم",
+     "definition": "جیروم برونر (1960) نے پیش کی۔ وہی بنیادی تصورات ہر جماعت میں لوٹتے ہیں، ہر بار نئی گہرائی، نئے روابط اور نئے اطلاق کے ساتھ۔"
+    },
+    {
+     "term": "تدریجی جدول",
+     "definition": "قومی نصاب کا جدول جو چوتھی سے آٹھویں تک ہر جماعت کے لیے وہی شعبے درج کرتا ہے، اور تصورات ہر بار گہرے SLOs کے ساتھ لوٹتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Textbook",
+     "definition": "A teaching resource, not the curriculum itself. A good one turns the curriculum's SLOs into readable lessons, activities and assessments."
+    },
+    {
+     "term": "Accuracy",
+     "definition": "Every fact, diagram and formula must match current science. Check the textbook against the NCP 2022-23 SLOs and a reliable reference."
+    },
+    {
+     "term": "Curriculum alignment",
+     "definition": "Each chapter should cover the SLOs assigned to that grade and topic."
+    },
+    {
+     "term": "Language",
+     "definition": "The text should be clear and suited to the age of the pupils, with key terms defined when they first appear."
+    },
+    {
+     "term": "Activities",
+     "definition": "A science textbook should have experiments or investigations that use materials available in the school or found at low cost."
+    },
+    {
+     "term": "Illustrations",
+     "definition": "Diagrams should be clear, correctly labelled, accurately drawn and culturally appropriate, with labels matching the terms used in the text."
+    },
+    {
+     "term": "Inclusivity",
+     "definition": "The textbook should show girls and boys doing science, rural and urban settings, and a variety of communities."
+    }
+   ],
+   "ur": [
+    {
+     "term": "درسی کتاب",
+     "definition": "تدریس کا ایک وسیلہ، خود نصاب نہیں۔ اچھی درسی کتاب نصاب کے SLOs کو پڑھنے کے قابل اسباق، سرگرمیوں اور جائزوں میں ڈھالتی ہے۔"
+    },
+    {
+     "term": "درستی",
+     "definition": "ہر حقیقت، خاکہ اور فارمولا موجودہ سائنس سے میل کھائے۔ درسی کتاب کو قومی نصاب 2022-23 کے SLOs اور کسی معتبر حوالے سے جانچیں۔"
+    },
+    {
+     "term": "نصاب سے ہم آہنگی",
+     "definition": "ہر باب اس جماعت اور موضوع کے مقرر SLOs کا احاطہ کرے۔"
+    },
+    {
+     "term": "زبان",
+     "definition": "متن واضح اور شاگردوں کی عمر کے مطابق ہو، اور اہم اصطلاحات پہلی بار آنے پر واضح کی جائیں۔"
+    },
+    {
+     "term": "سرگرمیاں",
+     "definition": "سائنس کی درسی کتاب میں تجربے یا تحقیقات ہوں جن میں اسکول میں دستیاب یا کم لاگت سے ملنے والا سامان استعمال ہو۔"
+    },
+    {
+     "term": "تصاویر اور خاکے",
+     "definition": "خاکے واضح، درست لیبل شدہ، درست بنے ہوئے اور ثقافتی طور پر مناسب ہوں، اور لیبل متن کی اصطلاحات سے میل کھائیں۔"
+    },
+    {
+     "term": "شمولیت",
+     "definition": "درسی کتاب میں لڑکیاں اور لڑکے سائنس کرتے دکھائے جائیں، نیز دیہی اور شہری ماحول اور مختلف برادریاں۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Correlation",
+     "definition": "Planning deliberate connections between subjects so that what pupils learn in one class supports what they learn in another."
+    },
+    {
+     "term": "Science and mathematics",
+     "definition": "Science uses mathematics for measurement, data recording, calculation and graphing. Coordination between the two teachers prevents lessons from stalling."
+    },
+    {
+     "term": "Science and languages",
+     "definition": "Science builds vocabulary, reading comprehension and writing. Defining terms in both English and Urdu helps pupils who think in Urdu."
+    },
+    {
+     "term": "Science and social studies",
+     "definition": "Many science topics connect to society: health, environment, technology and history."
+    },
+    {
+     "term": "Science and Islamiat",
+     "definition": "Science and faith answer different kinds of questions. Stewardship (khalifah) links to environment topics, and honesty is a shared value."
+    },
+    {
+     "term": "Stewardship (khalifah)",
+     "definition": "A concept in Islamiat that human beings are responsible for caring for the earth."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ربط (correlation)",
+     "definition": "مضامین کے درمیان جان بوجھ کر روابط کی منصوبہ بندی تاکہ ایک جماعت میں سیکھا گیا دوسری جماعت کے سیکھنے کو سہارا دے۔"
+    },
+    {
+     "term": "سائنس اور ریاضی",
+     "definition": "سائنس پیمائش، اعداد و شمار کے اندراج، حساب اور گراف کے لیے ریاضی استعمال کرتی ہے۔ دونوں اساتذہ کی ہم آہنگی سے سبق رکتا نہیں۔"
+    },
+    {
+     "term": "سائنس اور زبانیں",
+     "definition": "سائنس ذخیرۂ الفاظ، فہمِ مطالعہ اور تحریر بناتی ہے۔ اصطلاحات کو انگریزی اور اردو دونوں میں بیان کرنا اردو میں سوچنے والے شاگردوں کی مدد کرتا ہے۔"
+    },
+    {
+     "term": "سائنس اور معاشرتی علوم",
+     "definition": "سائنس کے کئی موضوع معاشرے سے جڑتے ہیں: صحت، ماحول، ٹیکنالوجی اور تاریخ۔"
+    },
+    {
+     "term": "سائنس اور اسلامیات",
+     "definition": "سائنس اور ایمان مختلف قسم کے سوالوں کے جواب دیتے ہیں۔ امانت داری (خلیفہ) ماحول کے موضوعات سے جڑتی ہے، اور دیانت داری مشترک قدر ہے۔"
+    },
+    {
+     "term": "امانت داری (خلیفہ)",
+     "definition": "اسلامیات کا تصور کہ انسان زمین کی دیکھ بھال کے ذمہ دار ہیں۔"
+    }
+   ]
+  }
+ }
+}
