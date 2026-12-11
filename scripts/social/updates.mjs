@@ -414,7 +414,12 @@ async function main(argv) {
     out(await publishPost(id, platforms));
     return;
   }
-  console.error('commands: collect [--since iso] [--date d] [--dry] | show [id] | copy id n --en t --ur t | check id | render id | approve id [--by owner|auto] | reject id note | publish id [--platforms a,b] | snapshot');
+  if (cmd === 'resolve') {
+    const { resolvePlatform } = await import('./publish.mjs');
+    out(resolvePlatform(id, rest[0], rest[1]));
+    return;
+  }
+  console.error('commands: collect [--since iso] [--date d] [--dry] | show [id] | copy id n --en t --ur t | check id | render id | approve id [--by owner|auto] | reject id note | publish id [--platforms a,b] | resolve id platform post-id|none | snapshot');
   process.exit(2);
 }
 

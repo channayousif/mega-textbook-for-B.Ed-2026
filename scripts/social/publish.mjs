@@ -2,11 +2,19 @@
 // bucket `social-cards` (Instagram and Facebook fetch images by URL; no media in git), then each
 // platform is posted and recorded. A platform that fails is retried on the next publish; one that
 // succeeded is never posted again. The service-role key stays on this server and is never printed.
+//
+// Feature 040 (FR-009, #1097): each platform post is an outward action with a durable ID,
+// `social.post:<post id>:<platform>`, in the action ledger (scripts/media/actions.mjs). The intent is
+// written before the call. If a run dies mid-call, the next publish finds the intent, reports the
+// platform as `unknown` and does not post again until someone checks the platform and settles it with
+// `node scripts/social/updates.mjs resolve <id> <platform> <post-id|none>`.
 import { existsSync, readFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { update } from '../media/ledger.mjs';
+import { PaceHold } from '../media/pacing.mjs';
+import * as actions from '../media/actions.mjs';
 import { LEDGER, loadLedger, captionFor, altText } from './updates.mjs';
 import { postImage } from '../notebook-studio/social-post.mjs';
 
@@ -45,7 +53,20 @@ export async function uploadCard(file, id) {
   return pub;
 }
 
-export async function publishPost(id, platforms) {
+/**
+ * True when a failed post certainly changed nothing, so the next run may post again: a pace hold
+ * (thrown before any call), a 4xx refusal, or a setup error raised before the first request.
+ * Anything else (a network drop, a 5xx, a timeout) may have posted, so the outcome stays unknown.
+ */
+export function refusedBeforeEffect(e) {
+  if (e instanceof PaceHold) return true;
+  const m = String(e?.message ?? '');
+  return / -> 4\d\d\b/.test(m) || /not supported on|no linked Instagram|not connected|no token|run .*connect/i.test(m);
+}
+
+export const actionKey = (id, platform) => `${id}:${platform}`;
+
+export async function publishPost(id, platforms, { post = postImage, actionsFile = actions.ACTIONS_FILE() } = {}) {
   const p = loadLedger().posts.find((x) => x.id === id);
   if (!p) throw new Error(`no post ${id}`);
   if (p.state !== 'approved' && p.state !== 'posted') throw new Error(`${id} is ${p.state}: only an approved post is published`);
@@ -55,11 +76,26 @@ export async function publishPost(id, platforms) {
   const results = {};
   for (const platform of platforms) {
     if (p.platforms?.[platform]?.state === 'posted') { results[platform] = 'already posted'; continue; }
+    const args = { file, imageUrl, caption: captionFor(p, platform), altText: altText(p) }; // before the intent: a bad draft throws here, nothing sent
+    const a = actions.begin('social.post', actionKey(id, platform), { post: id, platform }, { file: actionsFile });
+    if (a.state === 'done') { results[platform] = { ...a.record.outcome, state: 'posted' }; continue; }
+    if (a.state === 'unknown') {
+      results[platform] = { state: 'unknown', error: `an earlier attempt (${a.record.at}) never reported back: check ${platform}, then run updates.mjs resolve ${id} ${platform} <post-id|none>` };
+      continue;
+    }
     try {
-      const r = await postImage(platform, { file, imageUrl, caption: captionFor(p, platform), altText: altText(p) });
+      const r = await post(platform, args);
+      actions.finish(a.id, { post_id: r.post_id ?? null, url: r.url ?? null }, { file: actionsFile });
       results[platform] = r;
     } catch (e) {
-      results[platform] = { state: 'failed', error: e.message.slice(0, 300) };
+      const error = e.message.slice(0, 300);
+      if (refusedBeforeEffect(e)) {
+        actions.abandon(a.id, error, { file: actionsFile });
+        results[platform] = { state: 'failed', error };
+      } else {
+        // The intent stays open: the post may have gone out. The next run holds this platform.
+        results[platform] = { state: 'unknown', error };
+      }
     }
   }
   return update(LEDGER, (L) => {
@@ -69,5 +105,24 @@ export async function publishPost(id, platforms) {
     for (const [k, v] of Object.entries(results)) if (typeof v === 'object') q.platforms[k] = { ...v, at: new Date().toISOString() };
     if (platforms.every((k) => q.platforms[k]?.state === 'posted')) q.state = 'posted';
     return { id, state: q.state, platforms: q.platforms };
+  });
+}
+
+/**
+ * Settles a platform whose earlier attempt never reported back, after someone looked at the platform:
+ * a post id (found) records it as posted; `none` frees the platform for the next publish.
+ */
+export function resolvePlatform(id, platform, found, { actionsFile = actions.ACTIONS_FILE() } = {}) {
+  const aid = actions.actionId('social.post', actionKey(id, platform));
+  const rec = actions.get(aid, actionsFile);
+  if (rec?.state !== 'intent') throw new Error(`${aid} is ${rec?.state ?? 'not in the ledger'}: only an unknown outcome is resolved`);
+  const outcome = found && found !== 'none' ? { post_id: found, url: null } : null;
+  actions.resolve(aid, outcome, { file: actionsFile });
+  return update(LEDGER, (L) => {
+    const q = L.posts.find((x) => x.id === id);
+    if (!q) throw new Error(`no post ${id}`);
+    q.platforms = { ...(q.platforms ?? {}) };
+    q.platforms[platform] = outcome ? { state: 'posted', ...outcome, reconciled: true, at: new Date().toISOString() } : { state: 'failed', error: 'not found on the platform', at: new Date().toISOString() };
+    return { id, platform, state: q.platforms[platform].state };
   });
 }
