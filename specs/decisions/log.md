@@ -5400,3 +5400,41 @@ content-improvement loop with no further cycle.
      changes to videos already up: 3 min gap (+0-2 min), 10 an hour, 30 a day. The playlist and
      thumbnail set right after an upload belong to that upload.
   6. The owner may still tighten or loosen any value in `~/.config/mega-book/media-limits.json`.
+
+## D-2026-0109 - Four media owner gates may relax to sampling after a clean run; desk certifications are signed CMY
+
+- **Status:** confirmed
+- **Gate:** none (Feature 038 content packs and the teaser lane; no content gate, G3/G5 unchanged)
+- **Scope:** `specs/040-process-automation/gate-policy.md` rows 1-6, `scripts/crew/gate-ramp.mjs`,
+  `scripts/crew/media.mjs`, `scripts/crew/crew.mjs`, `scripts/media/teaser-clips.mjs`,
+  `specs/reviewers/human-reviewers.md`
+- **Decided by:** curriculum owner, 2026-12-11 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. **Rows 1-4 confirmed as proposed.** Each gate starts at "every item approved" and may move to
+     "accepted by the crew, 1 in n audited by the owner" after a run of the owner's clean approvals:
+     - content pack cut points: 10 in a row, then 1 in 5 audited;
+     - content pack Shorts selection: 10 in a row, then 1 in 4 audited;
+     - content pack script: 20 in a row, then 1 in 3 audited;
+     - teaser script: 20 in a row, then 1 in 3 audited.
+  2. **What counts.** Clean means the owner approved the item as first presented: no earlier rejection
+     of that item at that gate, and for Shorts every proposed candidate kept. Items the crew accepted
+     without an audit are never evidence. The run starts counting at this ruling; earlier approvals
+     are not back-filled.
+  3. **What resets.** A rejection, an audit the owner rejects, or a later correction
+     (`crew gate-miss <gate> <key> <note>`) sends that gate back to every item. A change to the files
+     the gate depends on (its prompt, recipe, skill or script, hashed as the gate's basis) restarts the
+     run.
+  4. **How it is shown.** The draw (audit or accept) is random, made once per item and recorded. An
+     accepted item is recorded as the crew's under this ruling, never as the owner's approval. Each
+     day's accepted items are listed in the daily digest; `crew gates` shows every gate's run.
+  5. **Rows 5 and 6 are kept.** Making a video public and posting on social media stay "every item
+     approved by the owner". G3/G5, merges, rulings, credits and paid plans stay never-relax as in the
+     gate policy.
+  6. **Desk certification initials are CMY.** The curriculum owner signs G3/G5 desk certifications as
+     CMY, the initials on 344 tracker rows. The 25 earlier rows signed YM are the same person and stay
+     as written.
+- **Basis:** owner message 2026-12-11: "confirm 1-4, keep 5-6, desk certification initials should be
+  CMY", answering the proposed gate policy of Feature 040.
+- **Limits:** Certifies no content and relaxes no content gate. A deputy G3/G5 reviewer is not named
+  by this ruling. Credits are still spent only on a script the owner approved or one accepted under
+  point 1 for that exact file.

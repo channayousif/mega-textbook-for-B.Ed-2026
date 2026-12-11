@@ -40,6 +40,7 @@ import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldS
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
 import { noteIdle, exceptionLines } from './idle.mjs';
 import { outside as envelopeOutside, envelopeWhy } from './envelope.mjs';
+import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
@@ -361,7 +362,9 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   const { approvals } = load('media');
   const courses = walkCourses(ROOT).filter((c) => relative(ROOT, c.courseDir).startsWith('docs/') && existsSync(join(c.courseDir, 'course-overview.mdx'))).map((c) => ({ code: c.courseCode }));
   const items = Object.fromEntries(loadTeaserLedger(ROOT).items.map((i) => [i.key, i]));
-  const { jobs, owner } = teaserNeeds({ courses, items, approvals, shaOf: (id) => (existsSync(scriptPath(id, ROOT)) ? scriptSha(id, ROOT) : undefined) });
+  const shaOf = (id) => (existsSync(scriptPath(id, ROOT)) ? scriptSha(id, ROOT) : undefined);
+  let { jobs, owner } = teaserNeeds({ courses, items, approvals, shaOf });
+  if (control.media === 'on' && rampTeasers(owner.scripts, items, shaOf)) ({ jobs, owner } = teaserNeeds({ courses, items, approvals: load('media').approvals, shaOf }));
   const units = studioLedgers();
   const studio = studioNeeds(units, { candidates: studioCandidates, approvals });
   board.media = { on: control.media === 'on', owner: { ...owner, watch: studio.owner.watch }, at: now() };
@@ -371,12 +374,49 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, { ...(j.plan ? { plan: true } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
   const packs = packLedgers();
-  const pk = packNeeds(packs, load('media').approvals ?? {});
+  let pk = packNeeds(packs, load('media').approvals ?? {});
+  if (control.packs === 'on' && rampPacks(pk.gates)) pk = packNeeds(packs, load('media').approvals ?? {});
   board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, at: now() };
   if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
   added.push(...limitMedia(media, inFlight, { awaitingScripts }));
+}
+
+/**
+ * Gate ramp (D-2026-0109): a pack gate or teaser script waiting for the owner at a gate whose clean
+ * run is long enough is drawn once: 1 in n stays with the owner as an audit, the rest the crew accepts
+ * (recorded as the crew's, never as the owner's). Returns true when something was accepted.
+ */
+function rampPacks(gates) {
+  const media = load('media'); media.approvals ??= {};
+  const A = media.approvals; let accepted = 0;
+  for (const g of gates) {
+    const gate = `pack.${g.gate}`;
+    const st = rampState(A, gate, basisOf(gate, ROOT));
+    if (!st.relaxed) continue;
+    if (drawFor(A, gate, packKey(g.course, g.unit, g.topic), g.sha, { audit: st.audit }) === 'audit') { g.audit = true; continue; }
+    try {
+      decidePack(A, { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, verdict: 'approve', sha: g.sha, ids: (g.candidates ?? []).map((c) => c.id), candidates: g.candidates ?? [], waiting: g.gate, via: AUTO_VIA, at: now(), basis: st.basis });
+      accepted++;
+    } catch (e) { g.rampError = e.message; }
+  }
+  if (!DRY) save('media', media);
+  return accepted > 0;
+}
+
+function rampTeasers(keys, items, shaOf) {
+  const media = load('media'); media.approvals ??= {};
+  const A = media.approvals; let accepted = 0;
+  const st = rampState(A, 'teaser.script', basisOf('teaser.script', ROOT));
+  if (!st.relaxed) return false;
+  for (const key of keys) {
+    const sha = shaOf(key.replace(/-(ur|en)$/, ''));
+    if (!sha || drawFor(A, 'teaser.script', key, sha, { audit: st.audit }) === 'audit') continue;
+    try { approveScript(A, key, { item: items[key], sha, via: AUTO_VIA, at: now(), basis: st.basis }); accepted++; } catch { /* left for the owner */ }
+  }
+  if (!DRY) save('media', media);
+  return accepted > 0;
 }
 
 /** Every content pack on main (specs/studio/packs/<course>/unit-NN/topic-NN/topic.json) with its derived stages. */
@@ -515,7 +555,7 @@ function mediaCommand(v, arg, control, via) {
   const course = key.replace(/-(ur|en)$/, '').toUpperCase();
   const { item, sha } = teaserFacts(course);
   const media = load('media');
-  const ctx = { item, sha, via, at: now() };
+  const ctx = { item, sha, via, at: now(), basis: basisOf('teaser.script', ROOT) };
   let msg;
   try {
     msg = v === 'approve-script' ? approveScript(media.approvals, key, ctx)
@@ -546,7 +586,7 @@ function packCommand(v, arg, via) {
   try {
     msg = decidePack(media.approvals, { course: c, unit, topic, gate: gate.toLowerCase(), verdict: v === 'approve-pack' ? 'approve' : 'reject',
       sha: facts.gateSha[gate.toLowerCase()], ids: v === 'approve-pack' ? rest.map((x) => x.toLowerCase()) : [], candidates: facts.candidates,
-      note: v === 'reject-pack' ? rest.join(' ') : '', waiting, via, at: now() });
+      note: v === 'reject-pack' ? rest.join(' ') : '', waiting, via, at: now(), basis: RAMP[`pack.${gate.toLowerCase()}`] ? basisOf(`pack.${gate.toLowerCase()}`, ROOT) : null });
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
@@ -1743,7 +1783,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1759,6 +1799,15 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     const arg = c[2].trim();
     if (v === 'status') return statusText(board, health, decisions, control);
     if (v === 'help') return HELP;
+    if (v === 'gates') return [`Gate ramp (${RULING}); private-to-public and social posts stay with you.`, ...rampLines(load('media').approvals ?? {}, (g) => basisOf(g, ROOT))].join('\n');
+    if (v === 'gate-miss') {
+      const [gate, key, ...note] = arg.split(/\s+/).filter(Boolean);
+      const media = load('media'); media.approvals ??= {};
+      let msg;
+      try { msg = gateMiss(media.approvals, gate, key, note.join(' '), { at: now(), via }); } catch (e) { return refuse(e.message); }
+      save('media', media);
+      return msg;
+    }
     if (v === 'metrics') return metricsTable(crewMetrics(board, decisions, { days: Number(arg) || 7 }));
     if (v === 'doctor') { const r = spawnSync(process.execPath, [join(ROOT, 'scripts/crew/doctor.mjs')], { encoding: 'utf8', timeout: 180000 }); return (r.stdout || r.stderr || 'crew doctor gave no output').trim(); }
     if (v === 'pause') { control.paused = true; return 'paused: running jobs finish, no new jobs start. "crew resume" restarts.'; }
@@ -1965,7 +2014,13 @@ Awaiting your G3 sign-off: ${g3Line(board)}
 Weekly maintenance: ${maintenanceLine(board)}
 Intelligence: ${intelLine(board)}`;
   const ex = exceptionLines(health, board, (stage) => STAGES[stage]?.chain);
-  send([text, ex.cooling, ex.stuck, metricsLine(crewMetrics(board, load('decisions')))].filter(Boolean).join('\n'), { dryRun: DRY });
+  send([text, ex.cooling, ex.stuck, metricsLine(crewMetrics(board, load('decisions'))), rampDigest(since)].filter(Boolean).join('\n'), { dryRun: DRY });
+}
+
+/** The digest line for items the crew accepted under the gate ramp in the last 24 h, so the owner can look at any of them. */
+function rampDigest(since) {
+  const auto = (load('media').approvals?.gateLog ?? []).filter((e) => e.by === 'auto' && Date.parse(e.at) > since);
+  return auto.length ? `Accepted by the crew under ${RULING} (sampled gates): ${auto.map((e) => `${e.key} ${RAMP[e.gate].label}`).join(', ')}. Send any back with \`crew gate-miss <gate> <key> <note>\`.` : '';
 }
 
 // ---------------------------------------------------------------- self-maintenance and intelligence
