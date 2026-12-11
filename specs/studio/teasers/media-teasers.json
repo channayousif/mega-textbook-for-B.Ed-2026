@@ -4685,7 +4685,7 @@
    "id": "efmp-409",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4712,6 +4712,12 @@
      "by": "Claude QG3",
      "date": "2026-12-11",
      "notes": "list_videos: Fc3KEkteGAo private, processed, title and description intact"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -4935,13 +4941,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-11T14:46:44.907Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-11T20:33:04.901Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-11T20:33:32.161Z"
     }
    ],
    "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb",
    "encoded_file": "~/studio-media/teasers/efmp-409/ur/teaser.mp4",
    "thumbnail_file": "~/studio-media/teasers/efmp-409/ur/teaser.thumb.jpg",
    "youtube_id": "Fc3KEkteGAo",
-   "uploaded_at": "2026-12-11T13:50:00Z"
+   "uploaded_at": "2026-12-11T13:50:00Z",
+   "published_at": "2026-12-11T20:33:31Z"
   },
   {
    "key": "efpc-411-ur",
