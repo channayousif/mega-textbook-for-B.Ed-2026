@@ -45,7 +45,7 @@ export const laneOf = (j) => j.lane ?? stageLanes(j.stage)?.[0] ?? null;
  * Paced channels a job on this lane spends; it may launch when ANY of them has room today.
  * An empty list means the job spends nothing paced.
  */
-export function laneChannels(stage, lane) {
+export function laneChannels(stage, lane, step = null) {
   // Setting a video public is paced one at a time (D-2026-0108).
   if (stage === 'media_publish' || stage === 'studio_publish') return ['youtube.publish'];
   // Clips try the first account, then the second (producers/index.mjs REGISTRY.clip): either has room.
@@ -55,6 +55,10 @@ export function laneChannels(stage, lane) {
   if (lane === 'agy2') return ['agy2.image'];
   if (lane === 'codex') return ['codex.image'];
   if (lane === 'meta') return ['meta.image'];
+  // A pack job whose next step makes NotebookLM artifacts needs NotebookLM room itself: with only upload
+  // room it launches into a hold (GENG-300 1.2, 2026-12-10: three attempts burnt in an hour).
+  if (step === 'notebooklm' && lane === 'notebook') return ['nlm.studio'];
+  if (step === 'notebooklm' && lane === 'notebook2') return ['nlm2.studio'];
   // A studio job either makes NotebookLM artifacts or uploads finished ones, so either counts.
   if (lane === 'notebook') return ['nlm.studio', 'youtube.upload'];
   if (lane === 'notebook2') return ['nlm2.studio', 'youtube.upload'];
@@ -106,7 +110,7 @@ export function pickLane(j, { open, busy, room, producerOk = () => true }) {
   for (const lane of lanes) {
     if (busy.has(lane)) { reasons.push(`${lane} busy`); continue; }
     if (!producerOk(lane)) { reasons.push(`${lane} out of quota or offline`); continue; }
-    const chans = laneChannels(j.stage, lane);
+    const chans = laneChannels(j.stage, lane, j.step);
     if (chans.length && !chans.some(room)) { reasons.push(`${lane} daily cap reached`); continue; }
     return LANE_PRODUCER[lane] && j.stage === 'illustrate' ? { lane, producer: LANE_PRODUCER[lane] } : { lane };
   }

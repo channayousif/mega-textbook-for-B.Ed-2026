@@ -513,14 +513,19 @@ function mediaHoldReason(j) {
 }
 
 /**
- * A teaser_clips job that stopped on a MEDIA-HOLD line. Quota is recorded against gflow.video; with
- * no take recorded the job goes back to the queue without using an attempt. A `held` stop (an
- * unexplained Flow charge) blocks the job and tells the owner. Returns true when it handled the job.
+ * A media job that stopped on a MEDIA-HOLD line: a teaser_clips job (teaser-clips.mjs prints it; quota
+ * is recorded against gflow.video) or a NotebookLM pack or Study Studio job (the paceNlm brief asks for
+ * it on a pacing hold). With nothing made the job goes back to the queue without using an attempt. A
+ * `held` stop (an unexplained Flow charge) blocks the job and tells the owner. Returns true when it
+ * handled the job.
  */
+const HOLD_REQUEUE_STAGES = new Set(['teaser_clips', 'studio_media', 'audio_overview', ...PACK_STAGES]);
+
 function mediaHoldRequeue(board, events, j, tail) {
   const hold = mediaHold(tail);
   if (!hold) return false;
-  if (hold.kind === 'quota') recordMediaQuota('gflow.video', hold.resetAt, hold.reason);
+  // Clip quota is the producer's own; NotebookLM holds come from pacing.mjs, which already counts them.
+  if (hold.kind === 'quota' && j.stage === 'teaser_clips') recordMediaQuota('gflow.video', hold.resetAt, hold.reason);
   const base = j.startHead || 'origin/main';
   const changed = [
     ...sh('git', ['diff', '--name-only', base], j.worktree, { allowFail: true }).out.split('\n'),
@@ -538,7 +543,7 @@ function mediaHoldRequeue(board, events, j, tail) {
   j.status = 'queued';
   j.attempts = Math.max(0, (j.attempts || 1) - 1);
   delete j.feedback;
-  log(board, j, `clip producer ${hold.kind}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
+  log(board, j, `${j.stage === 'teaser_clips' ? 'clip producer' : 'producer'} ${hold.kind}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
   return true;
 }
 
@@ -1302,7 +1307,7 @@ function reapOne(board, health, events, j) {
   pruneScratch(j.worktree);
   const ahead = Number(sh('git', ['rev-list', '--count', 'origin/main..HEAD'], j.worktree, { allowFail: true }).out || 0);
   if (j.stage === 'illustrate' && imageQuotaRequeue(board, events, j, tail)) return;
-  if (j.stage === 'teaser_clips' && mediaHoldRequeue(board, events, j, tail)) return;
+  if (HOLD_REQUEUE_STAGES.has(j.stage) && mediaHoldRequeue(board, events, j, tail)) return;
   // A provider config or auth failure (PROVIDER_RE, 2026-W47 M3; digests 2026-11-14 C1 and
   // 2026-11-19 C1) is handled like a quota: the worker is at fault, not the job's work.
   const end = tail.slice(-1500);
