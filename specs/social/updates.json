@@ -1521,6 +1521,67 @@
    "since": "2026-12-09T10:02:00.218Z",
    "card": "~/studio-media/social/2026-12-10-feature.jpg",
    "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-10-feature.jpg"
+  },
+  {
+   "id": "2026-12-11-content",
+   "kind": "content",
+   "date": "2026-12-11",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:efmp-408-ur",
+      "teaser:guhq-301-ur",
+      "teaser:giss-401-ur"
+     ],
+     "card_en": "3 new 30-second course videos in Urdu",
+     "card_ur": "3 نئی 30 سیکنڈ کی کورس ویڈیوز اردو میں",
+     "en": "3 new 30-second videos on YouTube, in Urdu, introduce EFMP-408 Educational Assessment and Evaluation, GUHQ-301 Fehm-e-Quran - I and GISS-401 Islamic Studies.",
+     "ur": "یوٹیوب پر اردو میں 3 نئے 30 سیکنڈ کے تعارفی ویڈیو: EFMP-408 تعلیمی جانچ اور تشخیص، GUHQ-301 فہمِ قرآن - I اور GISS-401 اسلامیات۔",
+     "link": "/",
+     "date": "2026-12-10T17:01:48Z"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:efmp-408-ur",
+    "teaser:guhq-301-ur",
+    "teaser:giss-401-ur"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-11T10:02:50.679Z",
+   "since": "2026-12-10T10:02:26.661Z",
+   "card": "~/studio-media/social/2026-12-11-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-11-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-11T10:03:03.075Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122117501265545614",
+     "url": "https://www.facebook.com/1404300426106517_122117501265545614",
+     "at": "2026-12-11T10:03:31.242Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18380253352209746",
+     "url": "https://www.instagram.com/p/DgzeEBfpedO/",
+     "at": "2026-12-11T10:03:31.242Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7537094707852750849",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7537094707852750849/",
+     "at": "2026-12-11T10:03:31.242Z"
+    }
+   }
   }
  ]
 }
