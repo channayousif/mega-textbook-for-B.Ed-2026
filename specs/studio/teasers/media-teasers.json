@@ -4685,7 +4685,7 @@
    "id": "efmp-409",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4696,6 +4696,10 @@
      "by": "owner",
      "date": "2026-12-11",
      "note": "crew approve-script via web"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
     }
    },
    "clips": [
@@ -4719,6 +4723,11 @@
       "heard": "اسکول کا نل ٹپک رہا ہے کیا اسی نل سے پورا سبق پڑھایا جا سکتا ہے",
       "missing": [],
       "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "strip clean: teacher at the brass tap in maroon with cream dupatta, no drawn camera UI, no readable text, no map or flag; transcript matches the hook line."
      }
     },
     {
@@ -4743,6 +4752,11 @@
        "ضایع"
       ],
       "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "teacher points at the tap, four pupils in uniform gather; no overlay, no text; transcript matches (the heard زائع is the same spoken ضائع)."
      }
     },
     {
@@ -4765,6 +4779,11 @@
       "heard": "دوسرا قدم مشاہدہ نل کے نیچے جگ رکھیں دس منٹ ناپیں پھر پورے دن کا حساب لگائیں",
       "missing": [],
       "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "jug under the tap, boy jots in a blurred notebook (no readable text), teacher watches silently; transcript matches."
      }
     },
     {
@@ -4789,6 +4808,11 @@
        "hypothesis"
       ],
       "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "pupils puzzled at the tap, teacher kneels with a wrench; no overlay or text; transcript matches (ہائپوثیس for hypothesis)."
      }
     },
     {
@@ -4813,6 +4837,38 @@
        "بیس"
       ],
       "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "boy fits the washer with the wrench, drip stops, pupils smile; no overlay or text; transcript heard 20 روپے, the same twenty rupees as بیس روپے."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-11T12:34:41.232Z",
+     "artifact_id": "fb46b629-9f21-41cd-ac7f-96ef9771f8a3",
+     "media_id": "fb46b629-9f21-41cd-ac7f-96ef9771f8a3",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/efmp-409/ur/shot-6-t1.mp4",
+     "sha256": "9d8b819fd9fed4565ea4470f31c36b33d25713999d2ca2035fac41e5e5be4905",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پانچمہ قدم، غور، نل ٹھیک ہوا، بچوں نے کیا سیکھا؟ یہی جان ڈوی کا انکوائری سائیکل ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/efmp-409/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "dry tap, no puddle, teacher with the four pupils in a half circle, she looks from tap to camera; no overlay, text, map or flag; transcript matches the closing line (جان ڈوی / انکوائری سائیکل for John Dewey / inquiry cycle)."
      }
     }
    ],
@@ -4843,6 +4899,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-11T10:47:40.696Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-11T12:36:23.804Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-11T12:36:23.913Z"
     }
    ],
    "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb"
