@@ -41,6 +41,7 @@ import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stal
 import { noteIdle, exceptionLines } from './idle.mjs';
 import { outside as envelopeOutside, envelopeWhy } from './envelope.mjs';
 import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
+import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
@@ -1932,6 +1933,7 @@ function statusText(board, health, decisions, control = load('control')) {
     summaryLine(board, health),
     ...(stopLine(control.stops) ? [`⛔ ${stopLine(control.stops)}`] : []),
     ...(control.launchStall ? [`⚠️ ${stallLine(control.launchStall)}`] : []),
+    ...[checkoutLine(checkoutFacts(undefined, ROOT))].filter(Boolean).map((l) => `⚠️ ${l}`),
     ...(control.idle ? [`⚠️ nothing running since ${control.idle.since.slice(0, 16)}Z with ${control.idle.queued} job(s) queued`] : []),
     ...Object.values(exceptionLines(health, board, (stage) => STAGES[stage]?.chain)).filter(Boolean).map((l) => `⚠️ ${l}`),
     `Running: ${running.join(', ') || 'none'}`,
