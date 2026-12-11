@@ -1,0 +1,232 @@
+{
+ "course": "GCCE-400",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Civics",
+     "definition": "The study of how a community or country is run, and of the rights, duties and part of the people who belong to it."
+    },
+    {
+     "term": "Politics",
+     "definition": "The contest over power and public decisions: parties, campaigns, elections and debates over policy."
+    },
+    {
+     "term": "Civic education",
+     "definition": "Education that, in Dean's account, needs knowledge, skills, values and dispositions, and real experience of taking part."
+    },
+    {
+     "term": "Civic participation",
+     "definition": "People taking part in the public life of their community. Who could take part has changed a great deal over time."
+    },
+    {
+     "term": "Franchise",
+     "definition": "The right to vote. A restricted franchise means many adults did not have it."
+    },
+    {
+     "term": "Universal adult franchise",
+     "definition": "One person, one vote. Pakistan's 1970 general elections were the first held nationally on this basis."
+    },
+    {
+     "term": "Civic engagement",
+     "definition": "Any action a person takes, alone or with others, to improve the life of their community or to influence public decisions."
+    },
+    {
+     "term": "Volunteering",
+     "definition": "Giving time without pay, for example at a relief camp after a flood or in a literacy class."
+    },
+    {
+     "term": "Peaceful protest",
+     "definition": "Article 16 gives every citizen the right to assemble peacefully and without arms, subject to reasonable limits set by law in the interest of public order."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شہریات",
+     "definition": "کسی برادری یا ملک کے چلانے کا مطالعہ، اور ان لوگوں کے حقوق، فرائض اور حصے کا مطالعہ جو اس سے تعلق رکھتے ہیں۔"
+    },
+    {
+     "term": "سیاست",
+     "definition": "طاقت اور عوامی فیصلوں پر مقابلہ: جماعتیں، مہمات، انتخابات، اور پالیسی پر بحث۔"
+    },
+    {
+     "term": "شہری تعلیم",
+     "definition": "ڈین کے مطابق ایسی تعلیم جس کو علم، مہارت، اقدار و رجحانات اور حصہ لینے کے حقیقی تجربے کی ضرورت ہوتی ہے۔"
+    },
+    {
+     "term": "شہری شرکت",
+     "definition": "لوگوں کا اپنی برادری کی عوامی زندگی میں حصہ لینا۔ وقت کے ساتھ یہ بات بہت بدلی ہے کہ کون حصہ لے سکتا ہے۔"
+    },
+    {
+     "term": "رأی دہی",
+     "definition": "رأی دینے کا حق۔ محدود رأی دہی کا مطلب ہے کہ بہت سے بالغوں کے پاس یہ حق نہیں تھا۔"
+    },
+    {
+     "term": "عام بالغ رأی دہی",
+     "definition": "ایک شخص، ایک رأی۔ پاکستان کے 1970 کے عام انتخابات پہلی بار ملک بھر میں اسی بنیاد پر ہوئے۔"
+    },
+    {
+     "term": "شہری سرگرمی",
+     "definition": "کوئی بھی کام جو ایک شخص اکیلے یا دوسروں کے ساتھ اپنی برادری کی زندگی بہتر بنانے یا عوامی فیصلوں پر اثر ڈالنے کے لیے کرتا ہے۔"
+    },
+    {
+     "term": "رضاکارانہ خدمت",
+     "definition": "بغیر معاوضے کے وقت دینا، مثلاً سیلاب کے بعد امدادی کیمپ میں یا خواندگی کی کلاس میں۔"
+    },
+    {
+     "term": "پرامن احتجاج",
+     "definition": "دفعہ 16 ہر شہری کو پرامن اور غیر ہتھیار اجتماع کرنے کا حق دیتا ہے، بشرطیکہ قانون کے تحت عام نظم کی خاطر معقول حدود مقرر کی جائیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Citizen",
+     "definition": "A full member of a state, who holds rights from it and owes duties to it."
+    },
+    {
+     "term": "Citizenship",
+     "definition": "Full membership of a state and everything that comes with it. It has three dimensions: legal status, rights and duties in action, and membership and identity."
+    },
+    {
+     "term": "Legal status",
+     "definition": "The law of the state recognises a person as a member, with civil, political and social rights. An identity card is proof of registration, not what makes a person a citizen."
+    },
+    {
+     "term": "Political agency",
+     "definition": "Rights and duties in action: the citizen can take part in public life, vote, speak, join others and hold power to account."
+    },
+    {
+     "term": "Membership and identity",
+     "definition": "A feeling of belonging to a political community, a shared \"we\"."
+    },
+    {
+     "term": "Subject",
+     "definition": "A person who obeys a ruler and has few rights and no say. Before 1947, people in South Asia were subjects of the British Crown."
+    },
+    {
+     "term": "Voter",
+     "definition": "A citizen who, with the vote, chooses who governs them. In Pakistan universal adult franchise came nationally in 1970."
+    },
+    {
+     "term": "Participant",
+     "definition": "A citizen who also takes part between elections, through associations, meetings and community work."
+    },
+    {
+     "term": "Digital participant",
+     "definition": "A citizen who takes part in public life online as well."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شہری",
+     "definition": "ریاست کا مکمل رکن، جو اس سے حقوق رکھتا ہے اور اس کے لیے فرائض ادا کرتا ہے۔"
+    },
+    {
+     "term": "شہریت",
+     "definition": "ریاست کی مکمل رکنیت اور جو کچھ اس کے ساتھ آتا ہے۔ اس کے تین پہلو ہیں: قانونی حیثیت، حقوق و فرائض عمل میں، اور رکنیت و شناخت۔"
+    },
+    {
+     "term": "قانونی حیثیت",
+     "definition": "ریاست کا قانون شخص کو رکن قرار دیتا ہے، جس کے ساتھ مدنی، سیاسی اور سماجی حقوق ہوتے ہیں۔ شناختی کارڈ اندراج کا ثبوت ہے، شہری بنانے والی چیز نہیں۔"
+    },
+    {
+     "term": "سیاسی فاعلیت",
+     "definition": "حقوق و فرائض عمل میں: شہری عوامی زندگی میں حصہ لے سکتا ہے، رأی دے، بولے، دوسروں سے ملے اور طاقت کو جوابدہ رکھے۔"
+    },
+    {
+     "term": "رکنیت اور شناخت",
+     "definition": "ایک سیاسی برادری سے تعلق کا احساس، ایک مشترکہ \"ہم\"۔"
+    },
+    {
+     "term": "تابع",
+     "definition": "وہ شخص جو حکمران کی تعمیل کرتا ہے اور چند حقوق رکھتا ہے اور حکومت میں کوئی کردار نہیں رکھتا۔ 1947 سے پہلے جنوبی ایشیا کے لوگ برطانوی تاج کے تابع تھے۔"
+    },
+    {
+     "term": "رأی دہندہ",
+     "definition": "وہ شہری جو رأی کے ساتھ منتخب کرتا ہے کہ کون اس پر حکومت کرے۔ پاکستان میں عام بالغ رأی دہی پہلی بار 1970 میں ملک بھر میں آئی۔"
+    },
+    {
+     "term": "شریک",
+     "definition": "وہ شہری جو انتخابات کے درمیان بھی حصہ لیتا ہے، انجمنوں، اجلاسات اور برادری کے کام کے ذریعے۔"
+    },
+    {
+     "term": "ڈیجیٹل شریک",
+     "definition": "وہ شہری جو عوامی زندگی میں آن لائن بھی حصہ لیتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Active citizenship",
+     "definition": "Taking part in public life, not only holding a legal status: keeping informed, voting, obeying just laws, helping others and acting when something is wrong, peacefully and within the law."
+    },
+    {
+     "term": "Participatory citizenship",
+     "definition": "A more organised kind of active citizenship, where people organise, join or lead collective efforts such as committees, associations, campaigns and community projects."
+    },
+    {
+     "term": "Personally responsible citizen",
+     "definition": "In Westheimer and Kahne's account, a citizen who acts well as an individual, for example by giving food to a food drive."
+    },
+    {
+     "term": "Digital citizenship",
+     "definition": "Taking part in civic life through digital tools such as phones, the internet and social media, safely, ethically and responsibly."
+    },
+    {
+     "term": "Digital divide",
+     "definition": "The unequal access to digital tools among people in Pakistan; infrastructure and access to technology were the leading reasons why some could not use them."
+    },
+    {
+     "term": "Modern society",
+     "definition": "A society that is large and mixed, whose members speak different languages, follow different faiths and mostly never meet. Citizenship helps hold it together."
+    },
+    {
+     "term": "Four pillars of citizenship",
+     "definition": "The four things citizenship supplies to a modern society: law, rights, participation and shared identity."
+    },
+    {
+     "term": "Public reasonableness",
+     "definition": "The ability to listen to others and state your own view with respect for their different experiences, a quality diverse societies need."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فعال شہریت",
+     "definition": "عوامی زندگی میں حصہ لینا، صرف قانونی حیثیت رکھنا نہیں: مطلع رہنا، رأی دینا، منصفانہ قوانین کی پابندی کرنا، دوسروں کی مدد کرنا اور غلط ہونے پر پرامن اور قانون کے اندر کام کرنا۔"
+    },
+    {
+     "term": "شراکتی شہریت",
+     "definition": "فعال شہریت کا ایک زیادہ منظم روپ، جس میں لوگ اجتماعی کوششوں، جیسے کمیٹیوں، انجمنوں، مہمات اور برادری کے منصوبوں کو منظم کرتے، ان میں شامل ہوتے یا ان کی قیادت کرتے ہیں۔"
+    },
+    {
+     "term": "ذاتی طور پر ذمہ دار شہری",
+     "definition": "ویسٹ ہائمر اور کاہنے کے بیان میں وہ شہری جو انفرادی طور پر اچھا کام کرتا ہے، مثلاً کھانے کی مہم میں کھانا دیتا ہے۔"
+    },
+    {
+     "term": "ڈیجیٹل شہریت",
+     "definition": "ڈیجیٹل اوزار جیسے فون، انٹرنیٹ اور سوشل میڈیا کے ذریعے شہری زندگی میں حصہ لینا، محفوظ، اخلاقی اور ذمہ دارانہ انداز میں۔"
+    },
+    {
+     "term": "ڈیجیٹل شکاف",
+     "definition": "پاکستان کے لوگوں میں ڈیجیٹل اوزار تک رسائی کا فرق؛ بنیادی ڈھانچہ اور ٹیکنالوجی تک رسائی بعض لوگوں کے انہیں استعمال نہ کر سکنے کی بڑی وجوہات تھیں۔"
+    },
+    {
+     "term": "جدید معاشرہ",
+     "definition": "بڑا اور مخلوط معاشرہ، جس کے لوگ مختلف زبانیں بولتے، مختلف مذہب اختیار کرتے ہیں اور زیادہ تر ایک دوسرے سے کبھی نہیں ملتے۔ شہریت اسے جوڑے رکھنے میں مدد دیتی ہے۔"
+    },
+    {
+     "term": "شہریت کے چار ستون",
+     "definition": "وہ چار چیزیں جو شہریت جدید معاشرے کو دیتی ہے: قانون، حقوق، شرکت اور مشترکہ شناخت۔"
+    },
+    {
+     "term": "عوامی معقولیت",
+     "definition": "دوسروں کی بات سننے اور ان کے مختلف تجربات کا احترام کرتے ہوئے اپنی رائے بیان کرنے کی صلاحیت، جو متنوع معاشروں کو درکار ہے۔"
+    }
+   ]
+  }
+ }
+}
