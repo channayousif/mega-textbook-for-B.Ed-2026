@@ -4948,7 +4948,7 @@
    "id": "efpc-411",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "qa3-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4965,6 +4965,18 @@
      "by": "claude",
      "date": "2026-12-11",
      "notes": "All six shots have a passing take; strips reviewed for text, camera interface, maps, dress and speech."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Claude QG1",
+     "date": "2026-12-12",
+     "notes": "media-qa short/encoded pass: 35.1 s inside the 30-60 band of teaser@4 at 1.4x, 1080x1920 h264 30 fps, -15.7 LUFS integrated, -3 dBTP, 0 silences, 0 black runs. Eleven frames checked across the cut plus the three pill windows (4.82-7.02, 16.07-18.27, 25.71-27.91): captions are the approved narration verbatim, fully visible in the lower third, Urdu reads RTL with English terms as inline LTR runs (teacher, lesson, feedback, specific feedback, wait time, seconds, next step); the amber-outlined logo shoutout pill is constant and legible over every background. End card shows the exact address textbook.com.pk /ur/semester-4/efpc-411/course-overview/. Thumbnail hook reads at phone size (thumbnail.mjs preview)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Claude QG3",
+     "date": "2026-12-12",
+     "notes": "UDvavDi9gio: uploadStatus processed, privacyStatus private, title and description intact (4,481 bytes), madeForKids false, containsSyntheticMedia true, in teaser playlist PLCJn7gAoYIJs (25 items). Custom 1080x1920 thumbnail applied and verified live at shortsAspectRatio. Short URL https://youtube.com/shorts/UDvavDi9gio"
     }
    },
    "clips": [
@@ -5256,9 +5268,29 @@
     {
      "state": "clips-qa",
      "at": "2026-12-11T18:29:50.099Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-11T19:21:33.488Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-11T19:22:31.455Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-11T19:23:22.610Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-11T19:26:10.878Z"
     }
    ],
-   "script_sha256": "251f10a6ec091fc8bccf9521d0695e330976761109fa53b9f82f2c342a41a32e"
+   "script_sha256": "251f10a6ec091fc8bccf9521d0695e330976761109fa53b9f82f2c342a41a32e",
+   "encoded_file": "~/studio-media/teasers/efpc-411/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/efpc-411/ur/teaser.thumb.jpg",
+   "youtube_id": "UDvavDi9gio",
+   "uploaded_at": "2026-12-11T19:24:00Z"
   },
   {
    "key": "efpg-402-ur",
