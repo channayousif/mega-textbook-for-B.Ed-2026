@@ -18,7 +18,7 @@
 - [ ] T011 Social posts record intent per platform (FR-009) (#1097)
 - [x] T012 Stage-to-allowed-paths check in `finishSuccess` (FR-010) (#1098)
 - [ ] T013 Per-stage MCP access for crew workers (FR-010) (#1099)
-- [ ] T014 Fenced data blocks in briefs and a planted-injection test (FR-011) (#1100)
+- [x] T014 Fenced data blocks in briefs and a planted-injection test (FR-011) (#1100)
 
 ## Phase 3: calibrate, then ramp trust (owner decisions)
 - [ ] T015 `scripts/review-calibration.mjs` agent-human G3 agreement report (FR-012) (#1101)
