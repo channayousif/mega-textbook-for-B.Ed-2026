@@ -62,24 +62,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Advanced efmp-409-ur to approved, made Fc3KEkteGAo public through the governed door (`youtube.mjs publish`), confirmed it public with `list_videos`, advanced the ledger to public, refreshed teaser-stats.json and committed with this PHR.
+Published the EFMP-409 Urdu teaser Fc3KEkteGAo (ledger advanced to public, teaser-stats refreshed) and committed the ledger, stats and PHR.
 
 ## Outcome
 
 - Impact: media_publish for EFMP-409 Unit 0 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Advanced efmp-409-ur from qa3-pass to approved then public, made Fc3KEkteGAo public via `node scripts/media/youtube.mjs publish Fc3KEkteGAo --teaser efmp-409-ur`, confirmed `privacy_status: public` with `list_videos`, advanced the ledger with `published_at` 2026-12-11T20:33:31Z, refreshed `specs/studio/teaser-stats.json`, and committed.
-- Decisions the team must respect: the owner's `crew publish` approval was already recorded in `~/.crew/mega-book/media.json`; the governed door checked it and recorded the action, so this must never run twice. G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). The owner still has to pin the `pinned_comment` from `node scripts/notebook-studio/teaser.mjs meta efmp-409-ur` in YouTube Studio (the MCP has no comment tool); cross-posting (studio-teaser step 11) has not been done.
+- Shipped / changed: Published the EFMP-409 Urdu teaser Fc3KEkteGAo (ledger advanced to public, teaser-stats refreshed) and committed the ledger, stats and PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The crew brief template (`scripts/crew/media.mjs` `PACE_PUBLISH`) still ends with a stale sentence telling the worker to set the video public with youtube-uploader `update_video`. That contradicts the Feature 040 rule and the studio-teaser skill ("never `update_video` for this"). This job followed the skill and used only `youtube.mjs publish`; the template should be fixed.
-  - `youtube.publish` is 1/6 today, held until 2026-12-11T21:33:10.238Z; the next publish switch needs that gap and the 1/hour cap.
+  - owner still has to pin the `pinned_comment` from `node scripts/notebook-studio/teaser.mjs meta efmp-409-ur` in YouTube Studio; cross-posting (studio-teaser step 11) is not done.
+  - `scripts/crew/media.mjs` `PACE_PUBLISH` still ends with a stale "set public with youtube-uploader `update_video`" sentence that contradicts Feature 040; the template should be fixed.
+  - `youtube.publish` is 1/6 today, held until 2026-12-11T21:33:10.238Z.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
@@ -87,4 +88,4 @@ Advanced efmp-409-ur to approved, made Fc3KEkteGAo public through the governed d
 - Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): fix the stale `update_video` sentence in the `media_publish` brief template.
+- Next experiment (smallest change to try): none
