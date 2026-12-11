@@ -85,13 +85,24 @@ export function qwenRouting(stage, env = process.env) {
 }
 
 /** `family` is the model family; review stages never use the author's family. */
+/**
+ * Least privilege for tools (Feature 040, FR-010, #1099): the YouTube, Flow and NotebookLM MCP
+ * servers act on the owner's accounts, so only the media stages (the skills that use them) keep
+ * them. Every other stage runs with them denied (`--disallowedTools mcp__<server>` removes all of
+ * that server's tools even under --dangerously-skip-permissions; verified 2026-12-11).
+ */
+export const MEDIA_MCP = ['mcp__youtube-uploader', 'mcp__gflow', 'mcp__gemini-notebook-studio', 'mcp__gemini-notebook-api'];
+const MEDIA_SKILLS = new Set(['studio-teaser', 'studio-media', 'studio-pack', 'media-studio']);
+export const mcpDeny = (stage) => (MEDIA_SKILLS.has(STAGES[stage]?.skill) ? [] : MEDIA_MCP);
+const denyArgs = (stage) => { const d = mcpDeny(stage); return d.length ? ['--disallowedTools', ...d] : []; };
+
 export const WORKERS = {
   claude: {
     family: 'anthropic',
     maxConcurrent: 1,
     cmd: (prompt, stage) => {
       const { model, effort } = claudeRouting(stage);
-      return ['claude', ['-p', prompt, '--dangerously-skip-permissions', '--model', model, '--effort', effort]];
+      return ['claude', ['-p', prompt, '--dangerously-skip-permissions', '--model', model, '--effort', effort, ...denyArgs(stage)]];
     },
   },
   codex: {
@@ -128,7 +139,7 @@ export const WORKERS = {
   claude_crew: {
     family: 'longcat',
     maxConcurrent: 2,
-    cmd: (prompt) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions']],
+    cmd: (prompt, stage) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions', ...denyArgs(stage)]],
   },
   // Qwen Code on the owner's Alibaba ModelStudio token plan (ADR-0030 amendment 2026-11-30). `--yolo`
   // is required, not a shortcut: a headless text run under auto or ask-permissions drops the shell,
