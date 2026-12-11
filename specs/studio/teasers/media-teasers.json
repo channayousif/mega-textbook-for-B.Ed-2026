@@ -4685,7 +4685,7 @@
    "id": "efmp-409",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "uploaded-private",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4700,6 +4700,12 @@
     "clips": {
      "verdict": "pass",
      "by": "claude"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "Claude QG1",
+     "date": "2026-12-11",
+     "notes": "34.2 s, 1080x1920, -16.1 LUFS, peak -3.1; captions visible RTL, end card shows textbook.com.pk and course-overview path, thumbnail hook readable"
     }
    },
    "clips": [
@@ -4907,9 +4913,25 @@
     {
      "state": "clips-qa",
      "at": "2026-12-11T12:36:23.913Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-11T13:38:06.879Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-11T13:38:07.015Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-11T13:38:43.953Z"
     }
    ],
-   "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb"
+   "script_sha256": "507b70fb93ebefa1ded5c936bc27c3c08665aced57cafc4337b019d1f55488bb",
+   "encoded_file": "~/studio-media/teasers/efmp-409/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/efmp-409/ur/teaser.thumb.jpg",
+   "youtube_id": "Fc3KEkteGAo",
+   "uploaded_at": "2026-12-11T13:50:00Z"
   },
   {
    "key": "efpc-411-ur",
