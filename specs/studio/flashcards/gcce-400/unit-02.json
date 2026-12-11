@@ -1,0 +1,154 @@
+{
+ "course": "GCCE-400",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "State",
+     "definition": "A political community of people who live in a defined territory, under their own government, and who are free to run their own affairs."
+    },
+    {
+     "term": "Government",
+     "definition": "The organisation of a state that makes laws, carries them out and settles disputes. It is only one of the four elements of a state."
+    },
+    {
+     "term": "Sovereignty",
+     "definition": "The final power inside a state's territory. No outside power controls a sovereign state, and only such a state can sign treaties and deal with other states as an equal."
+    },
+    {
+     "term": "Federation",
+     "definition": "A system in which the Constitution divides power between a central government and the governments of the units, here the provinces."
+    },
+    {
+     "term": "Local government",
+     "definition": "The third tier of government in Pakistan. Article 140A requires each province to set it up by law, with elected local representatives."
+    },
+    {
+     "term": "Federal Legislative List",
+     "definition": "The list of matters, such as defence, foreign affairs and currency, on which Parliament alone makes laws. Provincial Assemblies make laws on every matter not in it."
+    },
+    {
+     "term": "Legislature",
+     "definition": "The branch of government that makes laws: Parliament and the Provincial Assemblies."
+    },
+    {
+     "term": "Executive",
+     "definition": "The branch of government that carries out laws and runs public services: the Federal and Provincial Governments, their departments and local councils."
+    },
+    {
+     "term": "Judiciary",
+     "definition": "The branch of government that interprets laws and settles disputes: the courts."
+    },
+    {
+     "term": "Separation of powers",
+     "definition": "Keeping the jobs of making laws, carrying them out and settling disputes in different hands. It protects citizens because no single person or body holds all the power."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ریاست",
+     "definition": "ایسی سیاسی برادری جو متعین علاقے میں رہتی ہے، جس کی اپنی حکومت ہوتی ہے، اور جو اپنے معاملات خود چلانے کی آزادی رکھتی ہے۔"
+    },
+    {
+     "term": "حکومت",
+     "definition": "ریاست کا وہ ادارہ جو قوانین بناتا ہے، ان پر عمل کرتا ہے اور تنازعات کا فیصلہ کرتا ہے۔ وہ ریاست کے چار عناصر میں سے صرف ایک ہے۔"
+    },
+    {
+     "term": "حاکمیت",
+     "definition": "ریاست کے علاقے کے اندر اعلیٰ طاقت۔ کوئی بیرونی طاقت حاکم ریاست پر تسلط نہیں ڈالتی، اور صرف ایسی ریاست معاہدے کر سکتی ہے اور دوسرے ملکوں سے برابری کے ساتھ معاملہ کر سکتی ہے۔"
+    },
+    {
+     "term": "وفاقی نظام",
+     "definition": "ایسا نظام جس میں آئین اختیارات کو مرکزی حکومت اور اکائیوں، یہاں صوبوں، کی حکومتوں کے درمیان تقسیم کرتا ہے۔"
+    },
+    {
+     "term": "مقامی حکومت",
+     "definition": "پاکستان میں حکومت کی تیسری سطح۔ دفعہ 140A کے مطابق ہر صوبہ اسے قانون کے ذریعے قائم کرتا ہے، اور اس میں منتخب مقامی نمائندے ہوتے ہیں۔"
+    },
+    {
+     "term": "وفاقی قانون سازی فہرست",
+     "definition": "وہ مسائل جن پر صرف پارلیمنٹ قانون بناتی ہے، جیسے دفاع، خارجی امور اور کرنسی۔ جو مسئلہ اس فہرست میں نہ ہو اس پر صوبائی اسمبلی قانون بناتی ہے۔"
+    },
+    {
+     "term": "مقننہ",
+     "definition": "حکومت کا وہ شعبہ جو قوانین بناتا ہے: پارلیمنٹ اور صوبائی اسمبلیاں۔"
+    },
+    {
+     "term": "انتظامیہ",
+     "definition": "حکومت کا وہ شعبہ جو قوانین پر عمل کرتا ہے اور عوامی خدمات چلاتا ہے: وفاقی اور صوبائی حکومتیں، ان کے محکمے اور مقامی کونسلیں۔"
+    },
+    {
+     "term": "عدلیہ",
+     "definition": "حکومت کا وہ شعبہ جو قوانین کی تشریح کرتا ہے اور تنازعات کا فیصلہ کرتا ہے: عدالتیں۔"
+    },
+    {
+     "term": "تقسیمِ اختیار",
+     "definition": "قانون بنانے، ان پر عمل کرنے اور تنازعات کا فیصلہ کرنے کے کاموں کو الگ الگ ہاتھوں میں رکھنا۔ یہ شہریوں کی حفاظت کرتی ہے، کیونکہ کوئی ایک شخص یا ادارہ تمام اختیار نہیں رکھتا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Civil society",
+     "definition": "The space where citizens join together, by their own choice, to pursue shared aims, outside the family, the market and the state."
+    },
+    {
+     "term": "NGO",
+     "definition": "A registered non-governmental organisation. It is one kind of civil-society group, but only one."
+    },
+    {
+     "term": "Association",
+     "definition": "A civil-society group that people join by choice, such as a teachers' association or a trade union."
+    },
+    {
+     "term": "Democracy",
+     "definition": "A system that needs civil society, and that protects it through the rights of association, speech and peaceful assembly."
+    },
+    {
+     "term": "Political participation",
+     "definition": "The actions citizens take to influence who governs and what the government does."
+    },
+    {
+     "term": "Representation",
+     "definition": "Elected people acting for the citizens who chose them. It also asks whether every group has a voice."
+    },
+    {
+     "term": "Reserved seats",
+     "definition": "Seats the Constitution keeps in the assemblies for groups that might otherwise be left out, such as women and non-Muslims."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سول سوسائٹی",
+     "definition": "وہ دائرہ جہاں شہری اپنی مرضی سے مشترکہ مقاصد کے لیے اکٹھے ہوتے ہیں، خاندان، منڈی اور ریاست سے باہر۔"
+    },
+    {
+     "term": "این جی او",
+     "definition": "رجسٹرڈ غیر سرکاری تنظیم۔ وہ سول سوسائٹی کے گروہ کی ایک قسم ہے، مگر صرف ایک۔"
+    },
+    {
+     "term": "انجمن",
+     "definition": "سول سوسائٹی کا ایک گروہ جس میں لوگ اپنی مرضی سے شامل ہوتے ہیں، جیسے اساتذہ کی انجمن یا ٹریڈ یونین۔"
+    },
+    {
+     "term": "جمہوریت",
+     "definition": "ایسا نظام جسے سول سوسائٹی کی ضرورت ہے، اور جو انجمن سازی، اظہارِ رائے اور پُرامن اجتماع کے حقوق کے ذریعے اس کی حفاظت کرتا ہے۔"
+    },
+    {
+     "term": "سیاسی شرکت",
+     "definition": "وہ اقدامات جو شہری اس بات پر اثر ڈالنے کے لیے کرتے ہیں کہ حکومت کون کرے اور حکومت کیا کرے۔"
+    },
+    {
+     "term": "نمائندگی",
+     "definition": "منتخب افراد کا ان شہریوں کی طرف سے کام کرنا جنہوں نے انہیں منتخب کیا۔ یہ بھی پوچھتی ہے کہ ہر گروہ کی آواز ہے یا نہیں۔"
+    },
+    {
+     "term": "مخصوص نشستیں",
+     "definition": "اسمبلیوں میں وہ نشستیں جو آئین ایسے گروہوں کے لیے رکھتا ہے جو ورنہ باہر رہ سکتے ہیں، جیسے خواتین اور غیر مسلم۔"
+    }
+   ]
+  }
+ }
+}
