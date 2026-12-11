@@ -21,7 +21,7 @@
 - [x] T014 Fenced data blocks in briefs and a planted-injection test (FR-011) (#1100)
 
 ## Phase 3: calibrate, then ramp trust (owner decisions)
-- [ ] T015 `scripts/review-calibration.mjs` agent-human G3 agreement report (FR-012) (#1101)
+- [x] T015 `scripts/review-calibration.mjs` agent-human G3 agreement report (FR-012) (#1101)
 - [ ] T016 Wire `tests/review/behavior-fixture/en.md` into a test; draft a G3 comparator set (FR-012) (#1102)
 - [x] T017 Reviewer deputy route (existing `/app/reviewer/apply` and `/app/admin/reviewers`, owner 2026-12-11); CMY settled in `human-reviewers.md` (D-2026-0109) (FR-013) (#1103)
 - [ ] T018 Ruling-citation drift check in maintenance (FR-013) (#1104)
