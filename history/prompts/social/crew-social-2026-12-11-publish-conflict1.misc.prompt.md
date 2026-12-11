@@ -16,7 +16,9 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/031-social-updates/20261422-publish-2026-12-10-feature.green.prompt.md
  - history/prompts/social/crew-social-2026-12-11-publish-conflict1.misc.prompt.md
+ - history/prompts/social/crew-social-2026-12-11-publish.misc.prompt.md
  - specs/social/updates.json
 tests:
  - npm run check:content
@@ -57,25 +59,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Merged the moved `origin/main` (`f67643634`) into `crew/social-2026-12-11-publish` as `09ea81b35`, resolving the single `specs/social/updates.json` conflict by keeping this branch's published state for `2026-12-10-feature` (`state: posted` plus `approved` and the three permalinks); main's version of that post was still `drafted`. The merge brought in main's `2026-12-11-content` block with no duplicate. All 14 content gates pass.
+Merged origin/main into crew/social-2026-12-11-publish, resolving the specs/social/updates.json conflict in favour of the branch's published 2026-12-10-feature record, and left all 14 content gates green.
 
 ## Outcome
 
 - Impact: fix for SOCIAL Unit 12111 by claude_crew (attempt 1).
-- Tests: npm run check:content passed (14/14 content gates PASS) after `npm run build:content-status`.
-- Files: 2 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Merged `origin/main` (`f67643634`) into `crew/social-2026-12-11-publish` as `09ea81b35`; the only conflict was `specs/social/updates.json`, resolved by keeping this branch's posted `2026-12-10-feature` record with its approval and three platform permalinks. `npm run check:content` is green.
+- Shipped / changed: Merged origin/main into crew/social-2026-12-11-publish, resolving the specs/social/updates.json conflict in favour of the branch's published 2026-12-10-feature record, and left all 14 content gates green.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The merge result keeps main's `2026-12-11-content` post exactly once; the earlier note about the unmerged roundup branch adding the same block is now moot because main already carries it.
-  - `specs/social/updates.json` on this branch now records `2026-12-10-feature` as posted with Facebook, Instagram and LinkedIn permalinks; do not re-publish it.
-  - No post is approved-and-waiting now; the next social job is a roundup, and a publish run inside the same hour as another post can only pace-hold.
+  - `2026-12-10-feature` is now recorded as posted with Facebook/Instagram/LinkedIn permalinks; do not re-publish it.
+  - main already carries the `2026-12-11-content` post, so the earlier roundup-branch merge note is moot.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
