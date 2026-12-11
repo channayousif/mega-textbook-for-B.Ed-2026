@@ -1,0 +1,348 @@
+{
+ "course": "EFPG-402",
+ "unit": 8,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Scientific temper",
+     "definition": "An open-minded, evidence-seeking disposition that questions unfounded dogmas, superstitions and misinformation."
+    },
+    {
+     "term": "Community educator and health advocate",
+     "definition": "The science teacher who gives accurate, evidence-based guidance on health and turns biological concepts into life-saving civic practices."
+    },
+    {
+     "term": "Superstitions",
+     "definition": "Unfounded beliefs about illnesses, lunar eclipses or crop failures that the teacher gently helps learners examine against empirical evidence."
+    },
+    {
+     "term": "Environmental stewardship",
+     "definition": "The teacher's role in conservation: leading tree plantation, promoting water conservation and modelling safe disposal of plastic waste."
+    },
+    {
+     "term": "Science in Context",
+     "definition": "A strand of the National Curriculum of Pakistan 2022-23 stressing that pupils must recognize human impacts on ecosystems and take part in conservation."
+    },
+    {
+     "term": "Scientific careers",
+     "definition": "Future paths such as medicine, engineering, agriculture and environmental sciences, to which the teacher encourages diverse learners, including girls and low-income pupils."
+    },
+    {
+     "term": "Scientific literacy",
+     "definition": "The ability of citizens to evaluate evidence, protect public health and steward local natural resources; the ultimate goal of science teaching in society."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سائنسی مزاج",
+     "definition": "ایک کھلا ذہن اور شواہد کی تلاش کا رویہ جو بے بنیاد توہمات، مفروضوں اور غلط فہمیوں پر سوال اٹھاتا ہے۔"
+    },
+    {
+     "term": "کمیونٹی معلم اور صحت کا وکیل",
+     "definition": "وہ سائنس استاد جو صحت کے بارے میں درست اور شواہد پر مبنی رہنمائی دیتا ہے اور حیاتیاتی تصورات کو جان بچانے والے شہری اقدامات میں بدلتا ہے۔"
+    },
+    {
+     "term": "توہم پرستی",
+     "definition": "بیماریوں، چاند گرہن یا فصلوں کی تباہی کے بارے میں بے بنیاد عقائد، جنہیں استاد شواہد کی روشنی میں پرکھنے میں نرمی سے مدد دیتا ہے۔"
+    },
+    {
+     "term": "ماحولیاتی تحفظ",
+     "definition": "تحفظ میں استاد کا کردار: شجرکاری کی قیادت، پانی کی بچت کی ترغیب اور پلاسٹک کچرے کو محفوظ طریقے سے ٹھکانے لگانے کا نمونہ پیش کرنا۔"
+    },
+    {
+     "term": "سائنس ان کانٹیکسٹ",
+     "definition": "پاکستان کے قومی نصاب 2022-23 کا ایک حصہ جو زور دیتا ہے کہ طلبہ ماحولیاتی نظام پر انسانی اثرات کو پہچانیں اور تحفظ میں حصہ لیں۔"
+    },
+    {
+     "term": "سائنسی پیشے",
+     "definition": "مستقبل کے راستے جیسے طب، انجینئرنگ، زراعت اور ماحولیاتی علوم، جن کی طرف استاد طالبات اور کم آمدنی والے بچوں سمیت مختلف طلبہ کو ترغیب دیتا ہے۔"
+    },
+    {
+     "term": "سائنسی خواندگی",
+     "definition": "شہریوں کی وہ صلاحیت کہ وہ شواہد کا جائزہ لیں، عوامی صحت کا تحفظ کریں اور مقامی قدرتی وسائل کی نگہداشت کریں؛ معاشرے میں سائنس تدریس کا حتمی مقصد۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Pedagogical Content Knowledge (PCK)",
+     "definition": "The specialized knowledge of how to make specific science concepts comprehensible to young learners."
+    },
+    {
+     "term": "Subject-matter mastery",
+     "definition": "Thorough understanding of foundational concepts across physical, life and earth sciences."
+    },
+    {
+     "term": "Improvisation and resourcefulness",
+     "definition": "Making apparatus from low-cost, locally available materials when specialized laboratory kits are absent or locked."
+    },
+    {
+     "term": "Inquiry questioning techniques",
+     "definition": "Asking open-ended, higher-order questions instead of closed, recall-only questions."
+    },
+    {
+     "term": "Formative diagnostic assessment",
+     "definition": "Using exit tickets, peer checks and classroom observation to diagnose learning gaps immediately rather than after end-of-term exams."
+    },
+    {
+     "term": "Laboratory safety and organization",
+     "definition": "Maintaining rigorous safety routines, labeling non-hazardous reagents and organizing hands-on activities so the environment stays orderly and secure."
+    },
+    {
+     "term": "Intellectual humility",
+     "definition": "Admitting honestly when one does not know an answer and offering to look at the evidence together with the pupil."
+    },
+    {
+     "term": "Continuous professional development (CPD)",
+     "definition": "Ongoing professional growth through workshops, professional reading, peer observation and reflective journaling; an ethical obligation for every practicing teacher."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تدریسی مواد کا علم (PCK)",
+     "definition": "اس مخصوص علم کا نام کہ سائنسی تصورات کو کم عمر طلبہ کے لیے کس طرح قابلِ فہم بنایا جائے۔"
+    },
+    {
+     "term": "مضمون پر گہری گرفت",
+     "definition": "طبعی، حیاتیاتی اور ارضیاتی علوم کے بنیادی تصورات پر مکمل عبور۔"
+    },
+    {
+     "term": "کم لاگت متبادل کی تیاری اور وسائل سازی",
+     "definition": "لیب کٹس موجود نہ ہوں یا بند ہوں تو کم لاگت اور مقامی اشیا سے آلات بنانا۔"
+    },
+    {
+     "term": "استفساری سوالات کی تکنیک",
+     "definition": "بند اور صرف یادداشت پر مبنی سوالات کے بجائے کھلے اور اعلیٰ درجے کے سوالات پوچھنا۔"
+    },
+    {
+     "term": "تشخیصی اور تشکیلی جانچ",
+     "definition": "ایگزٹ سلپس، ساتھیوں کے جائزے اور مشاہدے سے سیکھنے کی خامیوں کی فوری تشخیص کرنا، نہ کہ امتحان کے اختتام پر۔"
+    },
+    {
+     "term": "لیبارٹری کی حفاظت اور نظم و ضبط",
+     "definition": "سخت حفاظتی معمولات اپنانا، غیر خطرناک اشیا پر لیبل لگانا اور عملی سرگرمیوں میں نظم رکھنا تاکہ ماحول محفوظ رہے۔"
+    },
+    {
+     "term": "علمی عاجزی",
+     "definition": "جواب معلوم نہ ہونے پر کھلے دل سے اعتراف کرنا اور طالب علم کے ساتھ مل کر شواہد دیکھنے کی پیشکش کرنا۔"
+    },
+    {
+     "term": "مسلسل پیشہ ورانہ ترقی",
+     "definition": "ورکشاپس، مطالعے، ساتھی اساتذہ کے مشاہدے اور تاملی ڈائری کے ذریعے جاری پیشہ ورانہ ترقی؛ ہر عملی استاد کی اخلاقی ذمہ داری۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Action research",
+     "definition": "A disciplined, self-reflective inquiry that teachers carry out in their own classrooms to make their practice more reasoned, effective and fair, and to understand it better."
+    },
+    {
+     "term": "Plan",
+     "definition": "The first stage of the cycle: identify the problem, diagnose root causes with baseline data and formulate an action intervention."
+    },
+    {
+     "term": "Act",
+     "definition": "The second stage: implement the pedagogical intervention deliberately over a defined period while staying responsive to classroom dynamics."
+    },
+    {
+     "term": "Observe",
+     "definition": "The third stage: systematically collect qualitative and quantitative evidence to monitor the effects of the intervention."
+    },
+    {
+     "term": "Reflect",
+     "definition": "The fourth stage: analyze the data against the baseline, evaluate what worked and revise plans, leading into the next cycle."
+    },
+    {
+     "term": "Conducted by insiders",
+     "definition": "A characteristic of action research: the practicing teacher studies their own classroom, unlike external academics studying other people's schools."
+    },
+    {
+     "term": "Context-bound and immediate",
+     "definition": "A characteristic of action research: it seeks immediate, context-specific solutions to local learning difficulties rather than broad generalizable theories."
+    },
+    {
+     "term": "Baseline data",
+     "definition": "Evidence such as diagnostic test results and pupil interview remarks, gathered to understand why a difficulty exists."
+    }
+   ],
+   "ur": [
+    {
+     "term": "عملی تحقیق",
+     "definition": "ایک منظم، خود تاملی تحقیق جو اساتذہ اپنی جماعت میں کرتے ہیں تاکہ تدریس زیادہ معقول، موثر اور منصفانہ ہو اور بہتر سمجھی جا سکے۔"
+    },
+    {
+     "term": "منصوبہ بندی",
+     "definition": "چکر کا پہلا مرحلہ: مسئلے کی نشاندہی، ابتدائی ڈیٹا سے وجوہات کی تشخیص اور تدریسی مداخلت کی تشکیل۔"
+    },
+    {
+     "term": "عمل",
+     "definition": "دوسرا مرحلہ: ایک مقررہ مدت تک تدریسی مداخلت کو نافذ کرنا اور جماعت کی حرکیات کے مطابق ردوبدل رکھنا۔"
+    },
+    {
+     "term": "مشاہدہ",
+     "definition": "تیسرا مرحلہ: مداخلت کے اثرات جانچنے کے لیے معیاری اور مقداری شواہد باقاعدگی سے جمع کرنا۔"
+    },
+    {
+     "term": "غور و فکر",
+     "definition": "چوتھا مرحلہ: ڈیٹا کا ابتدائی صورتحال سے موازنہ، کامیابی کا جائزہ اور منصوبوں کی بہتری، جو اگلے چکر کا آغاز بنتی ہے۔"
+    },
+    {
+     "term": "اندرونی فرد کی تحقیق",
+     "definition": "عملی تحقیق کی ایک خصوصیت: عملی استاد اپنی ہی جماعت کا مطالعہ کرتا ہے، بیرونی ماہرین کے برعکس جو دوسروں کے اسکولوں کا مطالعہ کرتے ہیں۔"
+    },
+    {
+     "term": "سیاق و سباق سے جڑی اور فوری",
+     "definition": "عملی تحقیق کی خصوصیت: وسیع عمومی نظریات کے بجائے مقامی سیکھنے کی مشکلات کے فوری، مخصوص حل تلاش کرنا۔"
+    },
+    {
+     "term": "ابتدائی ڈیٹا",
+     "definition": "تشخیصی ٹیسٹ اور طلبہ کے انٹرویو جیسے شواہد جو یہ سمجھنے کے لیے جمع کیے جاتے ہیں کہ مسئلہ کیوں موجود ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Sustainable development",
+     "definition": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs."
+    },
+    {
+     "term": "Environmental education (EE)",
+     "definition": "A multidisciplinary learning process that builds knowledge, awareness, skills, attitudes and commitments for informed decisions and responsible action on the environment."
+    },
+    {
+     "term": "Education for Sustainable Development (ESD)",
+     "definition": "An educational approach that empowers learners to take informed decisions and responsible actions for environmental integrity, economic viability and a just society."
+    },
+    {
+     "term": "Interdependent pillars",
+     "definition": "The three interdependent pillars that sustainable development balances: economic growth, social equity and environmental protection."
+    },
+    {
+     "term": "Sustainable Development Goals (SDGs)",
+     "definition": "The 17 Global Goals of the 2030 Agenda, adopted by all United Nations Member States in 2015."
+    },
+    {
+     "term": "SDG 6: Clean Water and Sanitation",
+     "definition": "The goal connected to lessons on mixtures, solutions, filtration, water conservation in the Indus basin and protecting groundwater from contamination."
+    },
+    {
+     "term": "SDG 13: Climate Action",
+     "definition": "The goal intertwined with lessons on weather, climate, the greenhouse effect, global warming, carbon footprints and disaster risk reduction."
+    },
+    {
+     "term": "Infusion model",
+     "definition": "Teaching environmental education by weaving environmental and sustainability concepts into existing science units rather than adding a new subject."
+    }
+   ],
+   "ur": [
+    {
+     "term": "پائیدار ترقی",
+     "definition": "وہ ترقی جو موجودہ نسل کی ضروریات کو آئندہ نسلوں کی اپنی ضروریات پوری کرنے کی صلاحیت کو نقصان پہنچائے بغیر پورا کرے۔"
+    },
+    {
+     "term": "ماحولیاتی تعلیم",
+     "definition": "ایک بین المضامین تعلیمی عمل جو ماحول کے بارے میں علم، آگاہی، مہارتیں اور رویے پیدا کرتا ہے تاکہ باخبر فیصلے اور ذمہ دارانہ اقدام ہوں۔"
+    },
+    {
+     "term": "پائیدار ترقی کے لیے تعلیم (ESD)",
+     "definition": "ایک تعلیمی طریقہ جو طلبہ کو ماحولیاتی تحفظ، معاشی استحکام اور منصفانہ معاشرے کے لیے باخبر فیصلوں اور ذمہ دارانہ اقدامات کے قابل بناتا ہے۔"
+    },
+    {
+     "term": "باہم منحصر ستون",
+     "definition": "وہ تین باہم منحصر ستون جنہیں پائیدار ترقی متوازن رکھتی ہے: معاشی ترقی، سماجی مساوات اور ماحولیاتی تحفظ۔"
+    },
+    {
+     "term": "پائیدار ترقی کے اہداف",
+     "definition": "2030 ایجنڈے کے 17 عالمی اہداف، جو 2015 میں اقوامِ متحدہ کے تمام رکن ممالک نے اپنائے۔"
+    },
+    {
+     "term": "ہدف 6: صاف پانی اور صفائی کا انتظام",
+     "definition": "وہ ہدف جو آمیزوں، محلول، چھاننے، دریائے سندھ کے طاس میں پانی کے تحفظ اور زیرِ زمین پانی کو آلودگی سے بچانے کے اسباق سے جڑتا ہے۔"
+    },
+    {
+     "term": "ہدف 13: موسمیاتی اقدامات",
+     "definition": "وہ ہدف جو موسم، آب و ہوا، گرین ہاؤس اثر، گلوبل وارمنگ، کاربن کے اخراج اور آفات کے خطرے میں کمی کے اسباق سے متعلق ہے۔"
+    },
+    {
+     "term": "انفیوژن ماڈل",
+     "definition": "ماحولیاتی تعلیم کو نیا مضمون بنانے کے بجائے موجودہ سائنسی اکائیوں میں ماحولیاتی اور پائیداری کے تصورات شامل کر کے پڑھانا۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "STEM",
+     "definition": "An approach that integrates Science, Technology, Engineering and Mathematics into cohesive learning based on real-world applications."
+    },
+    {
+     "term": "STEAM",
+     "definition": "STEM that also incorporates the Arts and Humanities, fostering creative design, communication and ethical considerations alongside technical analysis."
+    },
+    {
+     "term": "BSCS 5E Instructional Model",
+     "definition": "A structured inquiry model with five phases: Engage, Explore, Explain, Elaborate and Evaluate."
+    },
+    {
+     "term": "Inquiry-based and problem-based learning",
+     "definition": "Instruction in which learners begin with a puzzling phenomenon, form hypotheses, test variables and build their own understanding from observed evidence."
+    },
+    {
+     "term": "PhET Interactive Simulations",
+     "definition": "Free, open-access digital simulations that let learners manipulate variables in atomic models, electric circuits and planetary orbits."
+    },
+    {
+     "term": "Citizen science",
+     "definition": "Pupils taking part as genuine researchers by gathering authentic empirical data for broader scientific initiatives."
+    },
+    {
+     "term": "Differentiated instruction",
+     "definition": "Using multi-modal representations such as diagrams, manipulatives, tactile models, animations and bilingual glossaries so all diverse learners have equitable access."
+    },
+    {
+     "term": "Socio-scientific reasoning",
+     "definition": "A focus of 21st-century science education, alongside scientific literacy for all citizens and transdisciplinary STEM problem-solving."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسٹیم (STEM)",
+     "definition": "سائنس، ٹیکنالوجی، انجینئرنگ اور ریاضی کو حقیقی زندگی کے اطلاقات پر مبنی مربوط تعلیم میں یکجا کرنے کا طریقہ۔"
+    },
+    {
+     "term": "اسٹیم (STEAM)",
+     "definition": "وہ اسٹیم جس میں فنونِ لطیفہ اور ہیومینٹیز بھی شامل ہوں، جو تکنیکی تجزیے کے ساتھ تخلیقی ڈیزائن، ابلاغ اور اخلاقی پہلو فروغ دیتا ہے۔"
+    },
+    {
+     "term": "BSCS 5E تدریسی ماڈل",
+     "definition": "پانچ مراحل پر مبنی منظم استفساری ماڈل: Engage, Explore, Explain, Elaborate اور Evaluate۔"
+    },
+    {
+     "term": "استفساری اور مسئلہ پر مبنی تدریس",
+     "definition": "ایسی تدریس جس میں طلبہ حیران کن مظہر سے آغاز کرتے ہیں، مفروضے بناتے ہیں، عوامل جانچتے ہیں اور شواہد سے اپنی فہم خود بناتے ہیں۔"
+    },
+    {
+     "term": "پی ایچ ای ٹی سمولیشنز",
+     "definition": "مفت اور اوپن ایکسس ڈیجیٹل سمولیشنز جو طلبہ کو ایٹمی ماڈلز، برقی سرکٹس اور سیاروں کے مداروں کے عوامل بدلنے دیتی ہیں۔"
+    },
+    {
+     "term": "عوامی سائنس",
+     "definition": "طلبہ کا وسیع سائنسی منصوبوں کے لیے حقیقی ڈیٹا جمع کر کے اصلی محقق کے طور پر حصہ لینا۔"
+    },
+    {
+     "term": "متنوع ہدایات",
+     "definition": "کثیر الجہتی وسائل جیسے خاکے، ماڈلز، لمسی اشیا، اینیمیشنز اور دو لسانی فرہنگ استعمال کرنا تاکہ ہر طرح کے طلبہ کو یکساں رسائی ملے۔"
+    },
+    {
+     "term": "معاشرتی و سائنسی استدلال",
+     "definition": "اکیسویں صدی کی سائنسی تعلیم کا ایک مرکز، سب شہریوں کے لیے سائنسی خواندگی اور مربوط اسٹیم مسائل کے حل کے ساتھ۔"
+    }
+   ]
+  }
+ }
+}
