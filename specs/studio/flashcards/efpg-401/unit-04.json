@@ -1,0 +1,92 @@
+{
+ "course": "EFPG-401",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Functional approach",
+     "definition": "A way of teaching grammar that begins with meaning and use instead of rules. The teacher asks what each grammar point's form, meaning and use are."
+    },
+    {
+     "term": "Form",
+     "definition": "The accurate use of a grammatical feature. For the present continuous it is subject plus am, is or are plus the -ing form of the verb."
+    },
+    {
+     "term": "Meaning",
+     "definition": "The message that a grammatical feature encodes. For the present continuous, an action is happening now, at the moment of speaking."
+    },
+    {
+     "term": "Pragmatic use",
+     "definition": "How a grammatical feature is applied in a real context. A grammar item is not learned until a pupil can handle form, meaning and use."
+    },
+    {
+     "term": "Declarative knowledge",
+     "definition": "Knowledge about the language. Memorising a rule gives a pupil this kind of knowledge."
+    },
+    {
+     "term": "Procedural knowledge",
+     "definition": "Knowledge of how to do something. Using the language in speech and writing needs this kind of knowledge."
+    },
+    {
+     "term": "Deductive presentation",
+     "definition": "A way of presenting grammar in which the teacher states the rule first and then gives examples."
+    },
+    {
+     "term": "Inductive presentation",
+     "definition": "A way of presenting grammar in which the teacher gives examples first and guides pupils to notice the pattern and work out the rule themselves."
+    },
+    {
+     "term": "Controlled practice",
+     "definition": "Practice that keeps the target structure fixed so pupils can focus on accuracy, such as substitution drills or gap-fill sentences. It teaches form but not use."
+    },
+    {
+     "term": "Meaningful practice",
+     "definition": "Practice that asks pupils to use the structure for a purpose, so they must attend to meaning and not only to form."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فعلی طریقہ",
+     "definition": "گرائمر کی تدریس کا وہ انداز جو اصولوں کے بجائے معنی اور استعمال سے شروع ہوتا ہے۔ استاد ہر نکتے کی صورت، معنی اور استعمال کے بارے میں پوچھتا ہے۔"
+    },
+    {
+     "term": "صورت",
+     "definition": "کسی گرائمری خصوصیت کا درست استعمال۔ فعل حال جاری میں یہ فاعل مع am، is یا are اور فعل کی -ing والی حالت ہے۔"
+    },
+    {
+     "term": "معنی",
+     "definition": "وہ پیغام یا مفہوم جو گرائمری خصوصیت میں پوشیدہ ہوتا ہے۔ فعل حال جاری میں یہ ہے کہ کوئی عمل بولنے کے عین وقت پر ہو رہا ہے۔"
+    },
+    {
+     "term": "عملی استعمال",
+     "definition": "کسی حقیقی سیاق میں گرائمری خصوصیت کا اطلاق۔ گرائمر کا نکتہ اس وقت تک نہیں سیکھا جاتا جب تک طالب علم صورت، معنی اور استعمال تینوں کو نہ سنبھال لے۔"
+    },
+    {
+     "term": "بیانی علم",
+     "definition": "زبان کے بارے میں معلومات پر مشتمل علم۔ کسی اصول کو یاد کرنے سے طالب علم کو یہی علم ملتا ہے۔"
+    },
+    {
+     "term": "عملی علم",
+     "definition": "یہ جاننا کہ کوئی کام عملی طور پر کیسے کیا جائے۔ بول چال اور تحریر میں زبان استعمال کرنے کے لیے یہی علم درکار ہوتا ہے۔"
+    },
+    {
+     "term": "استنباطی پیشکش",
+     "definition": "گرائمر پیش کرنے کا طریقہ جس میں استاد پہلے اصول بیان کرتا ہے اور پھر مثالیں دیتا ہے۔"
+    },
+    {
+     "term": "استقرائی پیشکش",
+     "definition": "گرائمر پیش کرنے کا طریقہ جس میں استاد پہلے مثالیں دیتا ہے اور طلبہ کی رہنمائی کرتا ہے کہ وہ نمونے کو دیکھیں اور خود اصول اخذ کریں۔"
+    },
+    {
+     "term": "محدود مشق",
+     "definition": "وہ مشق جو مطلوبہ ساخت کو طے شدہ رکھتی ہے تاکہ طلبہ درستگی پر توجہ دیں، جیسے متبادل مشقیں یا خالی جگہ والے جملے۔ یہ صورت سکھاتی ہے، استعمال نہیں۔"
+    },
+    {
+     "term": "بامعنی مشق",
+     "definition": "وہ مشق جو طلبہ سے کسی مقصد کے لیے ساخت کا استعمال کرواتی ہے، تاکہ وہ محض صورت پر نہیں بلکہ معنی پر بھی توجہ دیں۔"
+    }
+   ]
+  }
+ }
+}

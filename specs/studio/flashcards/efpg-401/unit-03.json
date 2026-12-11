@@ -1,0 +1,482 @@
+{
+ "course": "EFPG-401",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Grammar-Translation Method (GTM)",
+     "definition": "A traditional teacher-centred approach built on explicit deductive grammar rules, bilingual vocabulary memorisation and translation of written sentences. It was first developed to teach classical Greek and Latin."
+    },
+    {
+     "term": "Primacy of written language",
+     "definition": "The main focus is on reading and writing. Listening and speaking get little or no systematic teaching, and pronunciation is addressed only incidentally when pupils read aloud."
+    },
+    {
+     "term": "Deductive grammar instruction",
+     "definition": "The teacher presents a grammar rule first, explains its exceptions in the mother tongue, and then pupils apply the rule to practice sentences."
+    },
+    {
+     "term": "Mother tongue",
+     "definition": "The learner's native language (L1). In GTM it is the medium of instruction: the teacher explains ideas, clarifies vocabulary and manages the class in it."
+    },
+    {
+     "term": "Bilingual vocabulary lists",
+     "definition": "Isolated lists in which learners memorise English words beside their direct L1 equivalents. Abstract words are defined through translation, not context or visual realia."
+    },
+    {
+     "term": "Sentence-level translation",
+     "definition": "The core activity: translating isolated sentences from the target language into the mother tongue and back. Grammatical accuracy at the sentence boundary matters most."
+    },
+    {
+     "term": "Cognitive translation habit",
+     "definition": "A weakness of GTM: pupils mentally translate every phrase into Urdu or Sindhi before responding, which causes hesitation and a bottleneck in real communication."
+    },
+    {
+     "term": "Decontextualised language",
+     "definition": "Words learned in isolated pairs rather than natural collocations, which leads to awkward, unnatural English phrasing such as literal translation of idioms."
+    }
+   ],
+   "ur": [
+    {
+     "term": "قواعد و ترجمہ کا طریقہ",
+     "definition": "ایک روایتی استاد مرکز طریقہ جو واضح استنباطی قواعدی اصولوں، دو لسانی الفاظ کو یاد کرنے اور تحریری جملوں کے ترجمے پر مبنی ہے۔ یہ اصل میں کلاسیکی یونانی اور لاطینی سکھانے کے لیے بنایا گیا تھا۔"
+    },
+    {
+     "term": "تحریری زبان کی برتری",
+     "definition": "بنیادی توجہ پڑھنے اور لکھنے پر ہوتی ہے۔ سننے اور بولنے کی بہت کم یا کوئی منظم تدریس نہیں ہوتی، اور تلفظ پر صرف ضمنی طور پر توجہ دی جاتی ہے جب طلبہ بلند آواز سے پڑھتے ہیں۔"
+    },
+    {
+     "term": "استنباطی قواعدی تدریس",
+     "definition": "استاد پہلے قواعدی اصول پیش کرتا ہے، اس کی مستثنیات مادری زبان میں سمجھاتا ہے، پھر طلبہ مشقی جملوں پر اس اصول کا اطلاق کرتے ہیں۔"
+    },
+    {
+     "term": "مادری زبان",
+     "definition": "سیکھنے والے کی اپنی زبان (L1)۔ قواعد و ترجمہ میں یہی ذریعۂ تعلیم ہوتی ہے: استاد اسی میں خیالات سمجھاتا، الفاظ واضح کرتا اور جماعت چلاتا ہے۔"
+    },
+    {
+     "term": "دو لسانی الفاظ کی فہرستیں",
+     "definition": "الگ تھلگ فہرستیں جن میں سیکھنے والے انگریزی الفاظ کو ان کے براہِ راست L1 مترادفات کے ساتھ یاد کرتے ہیں۔ مجرد الفاظ سیاق یا بصری اشیا کے بجائے ترجمے سے سمجھائے جاتے ہیں۔"
+    },
+    {
+     "term": "جملے کی سطح پر ترجمہ",
+     "definition": "بنیادی سرگرمی: الگ تھلگ جملوں کا ہدفی زبان سے مادری زبان میں اور واپس ترجمہ کرنا۔ جملے کی حد پر قواعدی درستی سب سے اہم ہوتی ہے۔"
+    },
+    {
+     "term": "ذہنی ترجمے کی عادت",
+     "definition": "قواعد و ترجمہ کی ایک کمزوری: طلبہ جواب دینے سے پہلے ہر فقرے کا ذہن میں اردو یا سندھی میں ترجمہ کرتے ہیں، جس سے حقیقی گفتگو میں ہچکچاہٹ اور رکاوٹ پیدا ہوتی ہے۔"
+    },
+    {
+     "term": "سیاق سے کٹی ہوئی زبان",
+     "definition": "الفاظ فطری ہم نشینی کے بجائے الگ تھلگ جوڑوں میں سیکھے جاتے ہیں، جس سے انگریزی کے بھدے اور غیر فطری جملے بنتے ہیں، جیسے محاوروں کا لفظی ترجمہ۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Direct Method",
+     "definition": "A method that arose as a reaction against Grammar-Translation. It copies the natural, immersive conditions of first-language learning and teaches English without translation."
+    },
+    {
+     "term": "Direct association of meaning",
+     "definition": "Words and grammatical forms are linked directly to the learner's senses and mental concepts, without the native language as a bridge."
+    },
+    {
+     "term": "Target-language exclusivity",
+     "definition": "Instruction, commands, praise and greetings are all in English, so the teacher builds an English-speaking micro-environment inside the classroom."
+    },
+    {
+     "term": "Inductive grammar instruction",
+     "definition": "The teacher gives many spoken and visual examples of a pattern, and learners work out the grammar rule intuitively from them, as in first-language acquisition."
+    },
+    {
+     "term": "Oral communication precedes written text",
+     "definition": "Listening and speaking are taught before reading and writing. Pupils practise oral question-and-answer before they meet written forms in textbooks."
+    },
+    {
+     "term": "Realia",
+     "definition": "Real objects that teachers use to clarify the meanings of nouns, adjectives and verbs, along with flashcards, wall posters, chalkboard sketches, pantomime and gestures."
+    },
+    {
+     "term": "Mental detour",
+     "definition": "The inefficient step the Direct Method removes: a pupil thinks of an object in Urdu, translates the word into English, and pauses before speaking."
+    },
+    {
+     "term": "Abstract concepts",
+     "definition": "Ideas such as justice, freedom or honesty. Conveying them only through mime and pictures can be exhausting, time-consuming and prone to pupil misinterpretation."
+    }
+   ],
+   "ur": [
+    {
+     "term": "براہِ راست طریقہ",
+     "definition": "ایک طریقہ جو قواعد و ترجمہ کے ردِعمل میں ابھرا۔ یہ پہلی زبان سیکھنے کے فطری، ڈوب کر سیکھنے والے حالات کی نقل کرتا ہے اور انگریزی کو ترجمے کے بغیر سکھاتا ہے۔"
+    },
+    {
+     "term": "معنی کا براہِ راست ربط",
+     "definition": "الفاظ اور قواعدی صورتوں کو اپنی زبان کو پل بنائے بغیر براہِ راست سیکھنے والے کے حواس اور ذہنی تصورات سے جوڑا جاتا ہے۔"
+    },
+    {
+     "term": "صرف ہدفی زبان کا استعمال",
+     "definition": "تدریس، احکامات، تعریف اور سلام دعا سب انگریزی میں ہوتے ہیں، یوں استاد کلاس روم کے اندر انگریزی بولنے کا ایک چھوٹا ماحول بناتا ہے۔"
+    },
+    {
+     "term": "استقرائی قواعدی تدریس",
+     "definition": "استاد کسی نمونے کی بہت سی بولی جانے والی اور بصری مثالیں پیش کرتا ہے، اور سیکھنے والے ان سے قواعدی اصول خود بخود اخذ کرتے ہیں، جیسے پہلی زبان کے حصول میں ہوتا ہے۔"
+    },
+    {
+     "term": "زبانی ابلاغ تحریری متن سے پہلے",
+     "definition": "سننا اور بولنا پڑھنے اور لکھنے سے پہلے سکھائے جاتے ہیں۔ طلبہ نصابی کتب میں تحریری صورتیں دیکھنے سے پہلے زبانی سوال و جواب کی مشق کرتے ہیں۔"
+    },
+    {
+     "term": "حقیقی اشیا",
+     "definition": "حقیقی اشیا جنہیں اساتذہ اسما، صفات اور افعال کے معانی واضح کرنے کے لیے استعمال کرتے ہیں، ساتھ فلیش کارڈز، دیواری پوسٹرز، تختۂ سیاہ کے خاکے، اشارے اور حرکات۔"
+    },
+    {
+     "term": "ذہنی چکر",
+     "definition": "وہ غیر مؤثر مرحلہ جسے براہِ راست طریقہ ختم کرتا ہے: طالب علم کسی شے کو اردو میں سوچتا ہے، لفظ کا انگریزی میں ترجمہ کرتا ہے، اور بولنے سے پہلے رک جاتا ہے۔"
+    },
+    {
+     "term": "مجرد تصورات",
+     "definition": "انصاف، آزادی یا دیانت داری جیسے خیالات۔ انہیں صرف اشاروں اور تصویروں سے سمجھانا تھکا دینے والا، وقت طلب اور طلبہ کی غلط فہمی کا شکار ہو سکتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Audio-Lingual Approach",
+     "definition": "An approach that began in the United States during the Second World War. It combines structural linguistics with behaviorist psychology to build conversational competence quickly."
+    },
+    {
+     "term": "Behaviorist psychology",
+     "definition": "The psychology, associated with B. F. Skinner, that defines learning as habit formation through stimulus, response and positive reinforcement."
+    },
+    {
+     "term": "Habit formation",
+     "definition": "Language learning seen as the mechanical formation of speech habits: hear a stimulus, give an immediate oral response and get positive reinforcement until structures become automatic."
+    },
+    {
+     "term": "Positive reinforcement",
+     "definition": "The immediate reward a learner receives after a correct oral response, which helps automate grammatical structures."
+    },
+    {
+     "term": "Primacy of aural-oral skills",
+     "definition": "Skills follow a fixed order: listening first, speaking second, reading third and writing last. Speech is the primary reality and script is secondary."
+    },
+    {
+     "term": "Dialogue",
+     "definition": "The core teaching unit. New structures and vocabulary are presented in memorised dialogues, which pupils learn by choral mimicry before analysing any grammar."
+    },
+    {
+     "term": "Pattern drill",
+     "definition": "The main technique: intensive, rapid practice (repetition, substitution, transformation and expansion) that changes structural slots while keeping the grammatical frame stable."
+    },
+    {
+     "term": "Fossilization",
+     "definition": "The fear behind immediate correction: uncorrected errors are thought to harden into permanent bad habits, so teachers fix slips at once."
+    },
+    {
+     "term": "Mechanical parroting",
+     "definition": "A limitation: pupils recite memorised dialogues mechanically without processing the meaning of what they chant."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سمعی و زبانی طریقہ",
+     "definition": "ایک طریقہ جو دوسری جنگِ عظیم کے دوران امریکہ میں شروع ہوا۔ یہ ساختیاتی لسانیات اور طرزِ عمل پسند نفسیات کو ملا کر بول چال کی اہلیت تیزی سے پیدا کرتا ہے۔"
+    },
+    {
+     "term": "طرزِ عمل پسندی پر مبنی نفسیات",
+     "definition": "وہ نفسیات، جو بی ایف سکنر سے منسوب ہے، جو سیکھنے کو محرک، ردِعمل اور مثبت تقویت کے ذریعے عادت کی تشکیل قرار دیتی ہے۔"
+    },
+    {
+     "term": "عادت کی تشکیل",
+     "definition": "زبان سیکھنے کو بولنے کی عادات کی میکانکی تشکیل سمجھنا: محرک سننا، فوری زبانی ردِعمل دینا اور مثبت تقویت پانا، یہاں تک کہ ساختیں خودکار ہو جائیں۔"
+    },
+    {
+     "term": "مثبت تقویت",
+     "definition": "درست زبانی ردِعمل کے بعد سیکھنے والے کو ملنے والا فوری انعام، جو قواعدی ساختوں کو خودکار بنانے میں مدد دیتا ہے۔"
+    },
+    {
+     "term": "سماعی و زبانی مہارتوں کی سخت برتری",
+     "definition": "مہارتیں ایک مقررہ ترتیب میں سکھائی جاتی ہیں: پہلے سننا، پھر بولنا، پھر پڑھنا اور آخر میں لکھنا۔ بولی جانے والی زبان بنیادی حقیقت اور تحریر ثانوی ہے۔"
+    },
+    {
+     "term": "مکالمہ",
+     "definition": "بنیادی تدریسی اکائی۔ نئی ساختیں اور الفاظ یاد کیے جانے والے مکالموں میں پیش کیے جاتے ہیں، جنہیں طلبہ کسی قواعدی تجزیے سے پہلے اجتماعی نقل کے ذریعے سیکھتے ہیں۔"
+    },
+    {
+     "term": "نمونہ جاتی مشق",
+     "definition": "بنیادی تکنیک: گہری اور تیز مشق (تکرار، متبادل، تبدیلی اور توسیع) جو ساختی خانے بدلتی ہے مگر قواعدی ڈھانچہ مستحکم رکھتی ہے۔"
+    },
+    {
+     "term": "fossilization",
+     "definition": "فوری تصحیح کے پیچھے خدشہ: غلطیاں درست نہ ہوں تو مستقل بری عادتوں میں پختہ ہو جاتی ہیں، اس لیے اساتذہ لغزشیں فوراً درست کرتے ہیں۔"
+    },
+    {
+     "term": "میکانکی رٹا",
+     "definition": "ایک حد: طلبہ یاد کیے ہوئے مکالمے اس کا مفہوم سمجھے بغیر میکانکی انداز میں دہراتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Structural Approach",
+     "definition": "An approach holding that language competence depends on mastering the core structural patterns (syntax and morphology) that form the skeleton of the language."
+    },
+    {
+     "term": "Selection of structures",
+     "definition": "Curriculum designers choose which structures to teach using four criteria: frequency, simplicity, teachability and productivity."
+    },
+    {
+     "term": "Frequency",
+     "definition": "A selection criterion: how commonly the pattern occurs in everyday English."
+    },
+    {
+     "term": "Productivity",
+     "definition": "A selection criterion: how many new sentences the pattern enables learners to generate."
+    },
+    {
+     "term": "Teachability",
+     "definition": "A selection criterion: how readily the structure can be demonstrated using classroom objects or visual aids."
+    },
+    {
+     "term": "Gradation of structures",
+     "definition": "Selected structures are arranged from simple to complex, so learners meet no complex transformation until basic Subject-Verb-Object syntax is automated."
+    },
+    {
+     "term": "Pattern practice over formal rules",
+     "definition": "Structures are learned by actively manipulating oral and written patterns, not by reciting abstract rules. The teacher models the pattern and pupils produce it repeatedly."
+    },
+    {
+     "term": "Substitution table",
+     "definition": "The main tool of the approach: a grid of vertical columns, each a syntactic slot. Learners build sentences by choosing one item from each column from left to right."
+    },
+    {
+     "term": "Sentence pattern",
+     "definition": "Not a static string of words but a flexible, generative framework of functional slots into which thousands of different lexical items can be inserted."
+    },
+    {
+     "term": "Structural over-focus",
+     "definition": "A limitation: if lessons end at the substitution table, learning stays at mechanical assembly and neglects the communicative purpose of speaking or writing."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ساختیاتی طریقہ",
+     "definition": "ایک طریقہ جس کے مطابق زبان کی اہلیت بنیادی ساختی نمونوں (نحو اور صرف) پر عبور پر منحصر ہے جو زبان کا ڈھانچہ بناتے ہیں۔"
+    },
+    {
+     "term": "ساختوں کا انتخاب",
+     "definition": "نصاب ساز چار معیارات کی بنیاد پر منتخب کرتے ہیں کہ کون سی ساختیں سکھانی ہیں: کثرتِ استعمال، سادگی، قابلِ تدریس ہونا اور پیداواریت۔"
+    },
+    {
+     "term": "کثرتِ استعمال",
+     "definition": "انتخاب کا ایک معیار: روزمرہ انگریزی میں یہ نمونہ کتنی کثرت سے آتا ہے۔"
+    },
+    {
+     "term": "پیداواریت",
+     "definition": "انتخاب کا ایک معیار: یہ نمونہ سیکھنے والوں کو کتنے نئے جملے بنانے کے قابل بناتا ہے۔"
+    },
+    {
+     "term": "قابلِ تدریس ہونا",
+     "definition": "انتخاب کا ایک معیار: جماعت کی اشیا یا بصری معاونات سے اس ساخت کا مظاہرہ کتنی آسانی سے کیا جا سکتا ہے۔"
+    },
+    {
+     "term": "ساختوں کی درجہ بندی",
+     "definition": "منتخب ساختوں کو سادہ سے پیچیدہ ترتیب میں رکھا جاتا ہے، تاکہ بنیادی فاعل-فعل-مفعول نحو خودکار ہونے سے پہلے سیکھنے والوں کا پیچیدہ تبدیلیوں سے سامنا نہ ہو۔"
+    },
+    {
+     "term": "رسمی اصولوں کے بجائے نمونوں کی مشق",
+     "definition": "ساختیں مجرد اصول دہرانے کے بجائے زبانی اور تحریری نمونوں میں فعال ردوبدل سے سیکھی جاتی ہیں۔ استاد نمونہ پیش کرتا ہے اور طلبہ اسے بار بار بناتے ہیں۔"
+    },
+    {
+     "term": "متبادل جدول",
+     "definition": "اس طریقے کا بنیادی آلہ: عمودی کالموں کی ایک جالی، جس کا ہر کالم ایک نحوی خانہ ہے۔ سیکھنے والے بائیں سے دائیں ہر کالم سے ایک شے چن کر جملے بناتے ہیں۔"
+    },
+    {
+     "term": "جملے کا نمونہ",
+     "definition": "الفاظ کی جامد لڑی نہیں بلکہ فعال خانوں کا ایک لچکدار، پیداواری ڈھانچہ جس میں ہزاروں مختلف لغوی اشیا ڈالی جا سکتی ہیں۔"
+    },
+    {
+     "term": "ساخت پر حد سے زیادہ توجہ",
+     "definition": "ایک حد: اگر اسباق متبادل جدول پر ختم ہو جائیں تو سیکھنا میکانکی جملہ سازی تک محدود رہتا ہے اور بولنے یا لکھنے کا ترسیلی مقصد نظر انداز ہوتا ہے۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Communicative Language Teaching (CLT)",
+     "definition": "Also called the Communicative Approach. It arose in the 1970s and 1980s as a critique of Grammar-Translation and the Audio-Lingual Approach, and it places grammar inside real communicative contexts."
+    },
+    {
+     "term": "Communicative competence",
+     "definition": "A term coined by Dell Hymes: knowing grammar is not enough, a speaker must also know when to speak, what to say to whom and how to say it politely."
+    },
+    {
+     "term": "Grammatical competence",
+     "definition": "One dimension of communicative competence: knowledge of vocabulary, morphology, syntax and phonology."
+    },
+    {
+     "term": "Sociolinguistic competence",
+     "definition": "One dimension of communicative competence: understanding social context, politeness norms and appropriate register."
+    },
+    {
+     "term": "Discourse competence",
+     "definition": "One dimension of communicative competence: connecting sentences logically into cohesive paragraphs, conversations or stories."
+    },
+    {
+     "term": "Strategic competence",
+     "definition": "One dimension of communicative competence: using coping techniques such as rephrasing, gestures or asking for clarification to overcome communication breakdowns."
+    },
+    {
+     "term": "Information gap",
+     "definition": "The principle that real communication happens only when one person has information the other does not, as when Partner A holds a timetable that Partner B must consult."
+    },
+    {
+     "term": "Fluency before accuracy",
+     "definition": "In early oral practice, teachers put message transmission ahead of perfection and avoid mid-sentence correction. They note errors and address them in a debriefing afterwards."
+    },
+    {
+     "term": "Student talk time (STT)",
+     "definition": "The time pupils spend speaking. CLT maximises it through structured pair work and small-group problem solving."
+    },
+    {
+     "term": "Facilitator",
+     "definition": "The teacher's role in CLT: an interactive facilitator, monitor and resource guide instead of an authoritative lecturer."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ترسیلی طریقۂ تدریسِ زبان",
+     "definition": "اسے ترسیلی طریقہ بھی کہتے ہیں۔ یہ 1970 اور 1980 کی دہائیوں میں قواعد و ترجمہ اور سمعی و زبانی طریقے کی تنقید کے طور پر ابھرا، اور قواعد کو حقیقی ترسیلی سیاق میں رکھتا ہے۔"
+    },
+    {
+     "term": "ترسیلی اہلیت",
+     "definition": "ڈیل ہائمز کی وضع کردہ اصطلاح: صرف قواعد جاننا کافی نہیں، بولنے والے کو یہ بھی جاننا چاہیے کہ کب بولنا ہے، کس سے کیا کہنا ہے اور شائستگی سے کیسے کہنا ہے۔"
+    },
+    {
+     "term": "قواعدی اہلیت",
+     "definition": "ترسیلی اہلیت کی ایک جہت: الفاظ، صرف، نحو اور صوتیات کا علم۔"
+    },
+    {
+     "term": "سماجی لسانی اہلیت",
+     "definition": "ترسیلی اہلیت کی ایک جہت: سماجی سیاق، شائستگی کے آداب اور مناسب اندازِ بیان کی سمجھ۔"
+    },
+    {
+     "term": "کلامی اہلیت",
+     "definition": "ترسیلی اہلیت کی ایک جہت: جملوں کو منطقی طور پر جوڑ کر مربوط پیراگراف، گفتگو یا کہانیاں بنانا۔"
+    },
+    {
+     "term": "حکمتِ عملی کی اہلیت",
+     "definition": "ترسیلی اہلیت کی ایک جہت: ابلاغ کی رکاوٹ پر قابو پانے کے لیے بات دوسرے الفاظ میں کہنے، اشارے کرنے یا وضاحت طلب کرنے جیسی تکنیکیں استعمال کرنا۔"
+    },
+    {
+     "term": "معلوماتی خلا",
+     "definition": "یہ اصول کہ حقیقی ابلاغ صرف تب ہوتا ہے جب ایک شخص کے پاس ایسی معلومات ہوں جو دوسرا نہیں جانتا، جیسے ساتھی الف کے پاس ٹائم ٹیبل ہو جو ساتھی ب کو دیکھنا پڑے۔"
+    },
+    {
+     "term": "درستی سے پہلے روانی",
+     "definition": "زبانی مشق کے ابتدائی مراحل میں اساتذہ پیغام کی ترسیل کو کمال پر ترجیح دیتے ہیں اور جملے کے بیچ ٹوکنے سے بچتے ہیں۔ وہ غلطیاں نوٹ کرتے ہیں اور بعد میں جائزے میں ان پر بات کرتے ہیں۔"
+    },
+    {
+     "term": "طلبہ کے بولنے کا وقت",
+     "definition": "وہ وقت جو طلبہ بولنے میں گزارتے ہیں۔ ترسیلی طریقہ منظم جوڑی کے کام اور چھوٹے گروہوں میں مسائل حل کرنے سے اسے زیادہ سے زیادہ کرتا ہے۔"
+    },
+    {
+     "term": "سہولت کار",
+     "definition": "ترسیلی طریقے میں استاد کا کردار: بااختیار لیکچرر کے بجائے ایک باہمی سہولت کار، نگران اور رہنما وسیلہ۔"
+    }
+   ]
+  },
+  "6": {
+   "en": [
+    {
+     "term": "Word building",
+     "definition": "The study, called morphology, of how words are formed from smaller meaningful units. Teaching it lets pupils decode and produce many related words instead of memorising each one."
+    },
+    {
+     "term": "Morphology",
+     "definition": "The scientific name for word building: the study of how words are formed from morphemes."
+    },
+    {
+     "term": "Morpheme",
+     "definition": "A smaller meaningful linguistic unit from which words are formed."
+    },
+    {
+     "term": "Base root (free morpheme)",
+     "definition": "The core building block of meaning that can stand alone as a word with dictionary meaning, such as play or help. Every word family grows from a root."
+    },
+    {
+     "term": "Affixation (bound morphemes)",
+     "definition": "Adding affixes, which are meaningful units that cannot stand alone and must attach to a root word. It has two types: prefixes and suffixes."
+    },
+    {
+     "term": "Prefix",
+     "definition": "An affix added to the front of a base word. It mainly changes the meaning, such as un-, re-, dis- and pre-, but usually does not change the part of speech."
+    },
+    {
+     "term": "Suffix",
+     "definition": "An affix added to the end of a base word. It frequently changes the grammatical category, such as -er, -ful, -less, -ly and -ness."
+    },
+    {
+     "term": "Compounding",
+     "definition": "Joining two or more independent base words to make a new compound word with a specialised meaning, such as sun + flower = sunflower."
+    },
+    {
+     "term": "Word family",
+     "definition": "The set of words that grow from one root. From help, pupils built helper, helpful, helpless, unhelpful and helpfully."
+    },
+    {
+     "term": "Overgeneralization",
+     "definition": "A pitfall: young learners overuse affixation rules and make non-words such as unpossible instead of impossible, so teachers give gentle corrective feedback."
+    }
+   ],
+   "ur": [
+    {
+     "term": "الفاظ سازی",
+     "definition": "الفاظ چھوٹی بامعنی اکائیوں سے کیسے بنتے ہیں اس کا مطالعہ، جسے علمِ اشکال کہتے ہیں۔ اسے سکھانے سے طلبہ ہر لفظ رٹنے کے بجائے کئی متعلقہ الفاظ کی رمز کشائی اور تشکیل کر سکتے ہیں۔"
+    },
+    {
+     "term": "علمِ اشکال",
+     "definition": "الفاظ سازی کا علمی نام: اس بات کا مطالعہ کہ الفاظ مارفیمز سے کیسے بنتے ہیں۔"
+    },
+    {
+     "term": "مارفیم",
+     "definition": "چھوٹی بامعنی لسانی اکائی جس سے الفاظ بنتے ہیں۔"
+    },
+    {
+     "term": "بنیادی مادّہ (آزاد مارفیم)",
+     "definition": "معنی کی مرکزی اینٹ جو لغوی معنی کے ساتھ ایک لفظ کے طور پر اکیلی کھڑی ہو سکتی ہے، جیسے play یا help۔ الفاظ کا ہر خاندان ایک مادّے سے پھوٹتا ہے۔"
+    },
+    {
+     "term": "سابقے لاحقے لگانا (پابند مارفیم)",
+     "definition": "سابقے لاحقے لگانا، جو بامعنی اکائیاں ہیں اور اکیلی کھڑی نہیں ہو سکتیں بلکہ مادّے سے جڑتی ہیں۔ اس کی دو اقسام ہیں: سابقے اور لاحقے۔"
+    },
+    {
+     "term": "سابقہ",
+     "definition": "بنیادی لفظ کے شروع میں لگنے والا جزو۔ یہ بنیادی طور پر معنی بدلتا ہے، جیسے un-، re-، dis- اور pre-، مگر عام طور پر قسمِ کلام نہیں بدلتا۔"
+    },
+    {
+     "term": "لاحقہ",
+     "definition": "بنیادی لفظ کے آخر میں لگنے والا جزو۔ یہ اکثر قواعدی قسم بدل دیتا ہے، جیسے -er، -ful، -less، -ly اور -ness۔"
+    },
+    {
+     "term": "الفاظ کی ترکیب",
+     "definition": "دو یا زیادہ آزاد بنیادی الفاظ کو جوڑ کر مخصوص معنی کا نیا مرکب لفظ بنانا، جیسے sun + flower = sunflower۔"
+    },
+    {
+     "term": "الفاظ کے خاندان",
+     "definition": "وہ الفاظ جو ایک مادّے سے پھوٹتے ہیں۔ help سے طلبہ نے helper، helpful، helpless، unhelpful اور helpfully بنائے۔"
+    },
+    {
+     "term": "حد سے زیادہ تعمیم",
+     "definition": "ایک خطرہ: چھوٹے سیکھنے والے سابقے لاحقے کے اصولوں کو حد سے زیادہ عام کر کے unpossible جیسے غیر حقیقی الفاظ بناتے ہیں، اس لیے استاد نرمی سے اصلاح کرتے ہیں۔"
+    }
+   ]
+  }
+ }
+}
