@@ -24,6 +24,6 @@
 - [ ] T015 `scripts/review-calibration.mjs` agent-human G3 agreement report (FR-012) (#1101)
 - [ ] T016 Wire `tests/review/behavior-fixture/en.md` into a test; draft a G3 comparator set (FR-012) (#1102)
 - [x] T017 Reviewer deputy route (existing `/app/reviewer/apply` and `/app/admin/reviewers`, owner 2026-12-11); CMY settled in `human-reviewers.md` (D-2026-0109) (FR-013) (#1103)
-- [x] T018 Ruling-citation drift check in maintenance (FR-013) (#1104)
+- [ ] T018 Ruling-citation drift check in maintenance (FR-013) (#1104)
 - [ ] T019 Stale owner-checkout warning in `crew status` (FR-013) (#1105)
 - [x] T020 Gate ramp for the confirmed gate-policy rows 1-4 (D-2026-0109): clean-run counting, sampled audits, `crew gates`, `crew gate-miss`
