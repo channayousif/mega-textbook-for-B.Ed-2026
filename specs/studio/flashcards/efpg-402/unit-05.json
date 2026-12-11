@@ -1,0 +1,380 @@
+{
+ "course": "EFPG-402",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Lesson plan",
+     "definition": "A structured, detailed roadmap designed by the teacher to guide pupil learning during a single class period."
+    },
+    {
+     "term": "Student Learning Outcomes (SLOs)",
+     "definition": "The targeted outcomes from the National Curriculum of Pakistan 2022-23 that a lesson plan keeps the lesson focused on."
+    },
+    {
+     "term": "Cognitive dissonance",
+     "definition": "The uneasy feeling when what we observe does not match what we expected, which makes pupils want an explanation."
+    },
+    {
+     "term": "Efficient time and resource management",
+     "definition": "A written time breakdown stops teachers running out of time before reaching the core concept or evaluating understanding."
+    },
+    {
+     "term": "Safety and risk mitigation",
+     "definition": "Planning forces the teacher to anticipate hazards, set safety rules and arrange materials before pupils enter the room."
+    },
+    {
+     "term": "Active mental engagement",
+     "definition": "A planned lesson replaces teacher monologues with interactive challenges, demonstrations and structured pupil discussions."
+    },
+    {
+     "term": "Cognitive coherence",
+     "definition": "Concepts unfold logically from simple to complex, and from concrete physical observations to abstract generalizations."
+    },
+    {
+     "term": "Fair and aligned assessment",
+     "definition": "Pupils are evaluated on the skills and concepts practised during the lesson, not on unannounced recall tasks."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سبقی منصوبہ",
+     "definition": "ایک منظم، تفصیلی نقشۂ راہ جو استاد ایک ہی پیریڈ میں شاگردوں کے تعلم کی رہنمائی کے لیے تیار کرتا ہے۔"
+    },
+    {
+     "term": "طالب علم کے نتیجہ ہائے تعلم (SLOs)",
+     "definition": "سائنس کے قومی نصاب پاکستان 2022-23 کے مقررہ نتائج جن پر سبقی منصوبہ سبق کو مرکوز رکھتا ہے۔"
+    },
+    {
+     "term": "ذہنی کشمکش",
+     "definition": "وہ بے چینی جو اس وقت ہوتی ہے جب ہمارا مشاہدہ ہماری توقع سے نہ ملے؛ یہ شاگردوں میں وضاحت جاننے کی خواہش پیدا کرتی ہے۔"
+    },
+    {
+     "term": "وقت اور وسائل کا مؤثر انتظام",
+     "definition": "تحریری وقت کی تقسیم اساتذہ کو بنیادی تصور تک پہنچنے یا سمجھ جانچنے سے پہلے وقت ختم ہونے سے بچاتی ہے۔"
+    },
+    {
+     "term": "حفاظت اور خطرے میں کمی",
+     "definition": "منصوبہ بندی استاد کو مجبور کرتی ہے کہ شاگردوں کے کمرے میں آنے سے پہلے خطرات کا اندازہ کرے، حفاظتی قواعد طے کرے اور سامان ترتیب دے۔"
+    },
+    {
+     "term": "فعال ذہنی شرکت",
+     "definition": "منصوبہ بند سبق استاد کی یک طرفہ تقریر کی جگہ دلچسپ چیلنج، مظاہرے اور شاگردوں کی منظم گفتگو لاتا ہے۔"
+    },
+    {
+     "term": "ذہنی ہم آہنگی",
+     "definition": "تصورات منطقی ترتیب سے کھلتے ہیں: سادہ سے پیچیدہ کی طرف، اور ٹھوس طبعی مشاہدات سے مجرد تعمیمات کی طرف۔"
+    },
+    {
+     "term": "منصفانہ اور ہم آہنگ جانچ",
+     "definition": "شاگردوں کی جانچ سبق میں مشق کی گئی مہارتوں اور تصورات پر ہوتی ہے، نہ کہ غیر اعلانیہ یادداشتی کاموں پر۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Apperception",
+     "definition": "A psychological process where new sensory experiences are assimilated into existing mental representations."
+    },
+    {
+     "term": "Generalization",
+     "definition": "The Herbartian step where targeted questioning helps pupils synthesize observed facts into a general scientific principle, law or rule."
+    },
+    {
+     "term": "Input (Instructional Objectives)",
+     "definition": "Clear behavioural objectives stated as observable pupil performance across the cognitive domains."
+    },
+    {
+     "term": "Process (Learning Experiences)",
+     "definition": "Differentiated learning activities, teacher questions and pupil tasks chosen to evoke the cognitive level each objective demands."
+    },
+    {
+     "term": "Output (Evaluation)",
+     "definition": "Criterion-referenced assessment items that directly measure whether each stated behavioural objective was achieved."
+    },
+    {
+     "term": "5E instructional model",
+     "definition": "An inquiry-based, constructivist learning cycle developed by the BSCS team led by Rodger Bybee, with five sequential phases."
+    },
+    {
+     "term": "Engage",
+     "definition": "The phase where a perplexing demonstration, question or scenario captures interest and exposes misconceptions; no formal definitions are given."
+    },
+    {
+     "term": "Explore",
+     "definition": "The phase where pupils in cooperative groups investigate phenomena with hands-on materials while the teacher acts as an inquiry coach."
+    },
+    {
+     "term": "Explain",
+     "definition": "The phase where pupils first state their own explanations, then the teacher introduces scientific vocabulary, models and formal theories."
+    },
+    {
+     "term": "Elaborate",
+     "definition": "The phase where pupils apply and extend the new concept to an unfamiliar situation or community problem."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ادراکِ ذہنی",
+     "definition": "ایک نفسیاتی عمل جس میں نئے حسی تجربات پہلے سے موجود ذہنی تصورات میں جذب ہوتے ہیں۔"
+    },
+    {
+     "term": "تعمیم",
+     "definition": "ہربارٹ کا مرحلہ جس میں ہدف بند سوالات شاگردوں کی مدد کرتے ہیں کہ مشاہدہ کیے گئے حقائق کو عام سائنسی اصول، قانون یا قاعدے میں سمیٹیں۔"
+    },
+    {
+     "term": "مدخل (تدریسی مقاصد)",
+     "definition": "واضح طرزِ عمل کے مقاصد جو ادراکی دائروں میں شاگردوں کی قابلِ مشاہدہ کارکردگی کی صورت میں بیان ہوں۔"
+    },
+    {
+     "term": "عمل (تعلمی تجربات)",
+     "definition": "متنوع تعلمی سرگرمیاں، استاد کے سوالات اور شاگردوں کے کام جو ہر مقصد کی مطلوبہ ادراکی سطح ابھارنے کے لیے چنے جائیں۔"
+    },
+    {
+     "term": "حاصل (جانچ)",
+     "definition": "معیار پر مبنی جانچ کے سوالات جو براہِ راست ناپیں کہ ہر بیان کردہ طرزِ عمل کا مقصد حاصل ہوا یا نہیں۔"
+    },
+    {
+     "term": "5E تدریسی ماڈل",
+     "definition": "BSCS کی ٹیم کا Rodger Bybee کی قیادت میں تیار کردہ تحقیق پر مبنی، تعمیریتی تعلمی چکر جس کے پانچ ترتیب وار مراحل ہیں۔"
+    },
+    {
+     "term": "دلچسپی ابھارنا",
+     "definition": "وہ مرحلہ جس میں حیران کن مظاہرہ، سوال یا صورتحال دلچسپی حاصل کرتی اور غلط فہمیاں سامنے لاتی ہے؛ کوئی باقاعدہ تعریف نہیں دی جاتی۔"
+    },
+    {
+     "term": "کھوج",
+     "definition": "وہ مرحلہ جس میں شاگرد اشتراکی گروہوں میں عملی سامان سے مظاہر کی تحقیق کرتے ہیں اور استاد تحقیق کے رہنما کا کردار ادا کرتا ہے۔"
+    },
+    {
+     "term": "وضاحت",
+     "definition": "وہ مرحلہ جس میں شاگرد پہلے اپنی وضاحتیں بیان کرتے ہیں، پھر استاد سائنسی ذخیرۂ الفاظ، ماڈل اور رسمی نظریات متعارف کراتا ہے۔"
+    },
+    {
+     "term": "توسیع",
+     "definition": "وہ مرحلہ جس میں شاگرد نئے تصور کو غیر مانوس صورتحال یا برادری کے مسئلے پر لاگو کرتے اور آگے بڑھاتے ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Educational aims",
+     "definition": "Broad, long-range societal aspirations."
+    },
+    {
+     "term": "Curriculum goals",
+     "definition": "Subject-level statements of intent covering a whole term or year."
+    },
+    {
+     "term": "Instructional objectives (SLOs)",
+     "definition": "Specific, operational statements of what the learner will be able to perform, demonstrate or produce by the end of a single lesson."
+    },
+    {
+     "term": "Mager's three-part framework",
+     "definition": "An instructional objective answers three questions: Behaviour, Condition and Degree or Criterion."
+    },
+    {
+     "term": "Behaviour (B)",
+     "definition": "The observable action verb for what the learner will do, such as identify or calculate, not an invisible state such as know or understand."
+    },
+    {
+     "term": "Condition (C)",
+     "definition": "The circumstances, materials or restrictions under which the behaviour will take place."
+    },
+    {
+     "term": "Degree or Criterion (D)",
+     "definition": "The standard of performance that indicates acceptable mastery."
+    },
+    {
+     "term": "Audience (A)",
+     "definition": "The fourth element many textbooks add: who the learner is, giving the ABCD framework."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تعلیمی غایات",
+     "definition": "وسیع، طویل مدتی معاشرتی امنگیں۔"
+    },
+    {
+     "term": "نصابی اہداف",
+     "definition": "پوری ٹرم یا سال پر محیط مضمون کی سطح کے ارادے کے بیانات۔"
+    },
+    {
+     "term": "تدریسی مقاصد (SLOs)",
+     "definition": "مخصوص، عملی بیانات جو بتائیں کہ ایک سبق کے اختتام تک سیکھنے والا کیا کر کے دکھا سکے گا، ثابت کر سکے گا یا بنا سکے گا۔"
+    },
+    {
+     "term": "Mager کا تین جزو خاکہ",
+     "definition": "تدریسی مقصد تین سوالوں کا جواب دیتا ہے: طرزِ عمل، شرط، اور درجہ یا معیار۔"
+    },
+    {
+     "term": "طرزِ عمل (B)",
+     "definition": "قابلِ مشاہدہ عملی فعل جو بتائے کہ سیکھنے والا کیا کرے گا، جیسے پہچاننا یا حساب لگانا، نہ کہ جاننا یا سمجھنا جیسی نظر نہ آنے والی کیفیت۔"
+    },
+    {
+     "term": "شرط (C)",
+     "definition": "وہ حالات، سامان یا پابندیاں جن میں طرزِ عمل ظاہر ہوگا۔"
+    },
+    {
+     "term": "درجہ یا معیار (D)",
+     "definition": "کارکردگی کا وہ معیار جو قابلِ قبول مہارت ظاہر کرے۔"
+    },
+    {
+     "term": "مخاطب (A)",
+     "definition": "وہ چوتھا جزو جو بہت سی درسی کتب شامل کرتی ہیں: سیکھنے والا کون ہے؛ اس سے ABCD خاکہ بنتا ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Lower-order questions",
+     "definition": "Convergent or recall questions that require retrieval of previously learned facts, names or formulas and generally have a single expected response."
+    },
+    {
+     "term": "Higher-order questions",
+     "definition": "Divergent, process or evaluative questions that require pupils to analyze data, predict outcomes or evaluate evidence, with several reasoned answers."
+    },
+    {
+     "term": "Wait-time 1",
+     "definition": "A deliberate pause of 3 to 5 seconds after posing a question, before selecting a pupil to answer."
+    },
+    {
+     "term": "Wait-time 2",
+     "definition": "A deliberate pause of 3 to 5 seconds after a pupil finishes answering, before the teacher speaks, praises or calls on someone else."
+    },
+    {
+     "term": "Pose-Pause-Pounce-Bounce",
+     "definition": "Pose the question to the class, pause 3 to 5 seconds, call on one pupil, then invite a second pupil to build on or critique the answer."
+    },
+    {
+     "term": "Orient and link to prior knowledge",
+     "definition": "The first stage of an explanation: begin with a concrete hook or familiar phenomenon that pupils encounter daily."
+    },
+    {
+     "term": "Introduce concept with an analogy",
+     "definition": "Use an accessible physical analogy to give pupils a mental picture of the concept."
+    },
+    {
+     "term": "Formative check for understanding",
+     "definition": "Pause to check comprehension with a quick probe, concept question or mini-whiteboard response before moving forward."
+    },
+    {
+     "term": "Synthesize and summarize",
+     "definition": "Revisit the original everyday phenomenon and state the scientific rule or principle in clear, concise language."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نچلے درجے کے سوالات",
+     "definition": "متقارب یا یادداشتی سوالات جن میں پہلے سیکھے ہوئے حقائق، نام یا فارمولے یاد کرنے ہوتے ہیں اور جن کا عموماً ایک ہی متوقع جواب ہوتا ہے۔"
+    },
+    {
+     "term": "اعلیٰ درجے کے سوالات",
+     "definition": "متباعد، عمل یا جائزاتی سوالات جن میں شاگرد اعداد کا تجزیہ، نتائج کی پیش گوئی یا شواہد کا جائزہ لیتے ہیں اور کئی مدلل جواب ممکن ہوتے ہیں۔"
+    },
+    {
+     "term": "وقفہ سوچ 1",
+     "definition": "سوال پوچھنے کے بعد، جواب کے لیے شاگرد چننے سے پہلے 3 سے 5 سیکنڈ کا جان بوجھ کر کیا گیا وقفہ۔"
+    },
+    {
+     "term": "وقفہ سوچ 2",
+     "definition": "شاگرد کے جواب مکمل کرنے کے بعد، استاد کے بولنے، تعریف کرنے یا کسی اور کو پکارنے سے پہلے 3 سے 5 سیکنڈ کا جان بوجھ کر کیا گیا وقفہ۔"
+    },
+    {
+     "term": "پوچھو، رکو، پکڑو، اچھالو",
+     "definition": "جماعت سے سوال پوچھیں، 3 سے 5 سیکنڈ رکیں، ایک شاگرد کو پکاریں، پھر دوسرے شاگرد کو جواب پر اضافہ یا تنقید کی دعوت دیں۔"
+    },
+    {
+     "term": "سمت دیں اور سابقہ علم سے جوڑیں",
+     "definition": "وضاحت کا پہلا مرحلہ: کسی ٹھوس دلچسپ آغاز یا ایسے مانوس مظہر سے شروع کریں جو شاگرد روز دیکھتے ہیں۔"
+    },
+    {
+     "term": "تشبیہ کے ساتھ تصور متعارف کرائیں",
+     "definition": "شاگردوں کو ذہنی تصویر دینے کے لیے کوئی قابلِ فہم طبعی تشبیہ استعمال کریں۔"
+    },
+    {
+     "term": "سمجھ کی تشکیلی جانچ",
+     "definition": "آگے بڑھنے سے پہلے رک کر مختصر کریدنے والے سوال، تصوری سوال یا چھوٹی سلیٹ پر جواب سے سمجھ جانچیں۔"
+    },
+    {
+     "term": "سمیٹیں اور خلاصہ کریں",
+     "definition": "اصل روزمرہ مظہر پر واپس جائیں اور سائنسی قاعدہ یا اصول صاف، مختصر زبان میں بیان کریں۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Purposeful, orderly activity",
+     "definition": "The goal of science classroom management, instead of dead silence."
+    },
+    {
+     "term": "Cooperative group organization and assigned roles",
+     "definition": "Stable groups of four or five pupils with explicit, rotating responsibilities for every practical investigation."
+    },
+    {
+     "term": "Materials Manager",
+     "definition": "The only pupil authorized to leave the group's desk to collect and return apparatus."
+    },
+    {
+     "term": "Data Recorder (Scribe)",
+     "definition": "The pupil who accurately records measurements, observations and tables in the group log."
+    },
+    {
+     "term": "Safety and Clean-up Officer",
+     "definition": "The pupil who ensures safety rules are obeyed during the trial and inspects the desk before dismissal."
+    },
+    {
+     "term": "Investigation trays",
+     "definition": "Pre-assembled numbered trays holding all items one group needs, so the whole class never crowds the front desk."
+    },
+    {
+     "term": "Raised-Hand Countdown",
+     "definition": "The teacher raises a hand with five fingers spread; pupils who see it raise a hand, stop talking and turn to the teacher within five seconds."
+    },
+    {
+     "term": "Safety agreements and reserved clean-up buffers",
+     "definition": "Practical lessons must never run up against the bell; the last minutes are kept for clean-up, a material count and desk inspection."
+    }
+   ],
+   "ur": [
+    {
+     "term": "بامقصد، منظم سرگرمی",
+     "definition": "سائنس کی جماعت کے انتظام کا ہدف، مکمل خاموشی کے بجائے۔"
+    },
+    {
+     "term": "اشتراکی گروہی تنظیم اور مقررہ کردار",
+     "definition": "ہر عملی تحقیق کے لیے چار یا پانچ شاگردوں کے مستحکم گروہ جن کی واضح، باری باری بدلتی ذمہ داریاں ہوں۔"
+    },
+    {
+     "term": "سامان کا منتظم (Materials Manager)",
+     "definition": "واحد شاگرد جسے آلات لانے اور واپس کرنے کے لیے گروپ کی ڈیسک چھوڑنے کی اجازت ہے۔"
+    },
+    {
+     "term": "ڈیٹا ریکارڈر (محرر)",
+     "definition": "وہ شاگرد جو پیمائشیں، مشاہدات اور جدول گروپ کی کاپی میں درست درج کرتا ہے۔"
+    },
+    {
+     "term": "حفاظت اور صفائی افسر",
+     "definition": "وہ شاگرد جو یقینی بناتا ہے کہ آزمائش کے دوران حفاظتی قواعد پر عمل ہو اور چھٹی سے پہلے ڈیسک کا معائنہ کرتا ہے۔"
+    },
+    {
+     "term": "تحقیقی ٹرے",
+     "definition": "پہلے سے تیار شدہ نمبر والی ٹرے جن میں ایک گروپ کی ضرورت کی تمام چیزیں ہوں، تاکہ پوری جماعت اگلی میز پر نہ جمع ہو۔"
+    },
+    {
+     "term": "اٹھے ہاتھ کی الٹی گنتی",
+     "definition": "استاد پانچوں انگلیاں پھیلا کر ہاتھ اٹھاتا ہے؛ جو شاگرد اسے دیکھتے ہیں وہ ہاتھ اٹھاتے، بات بند کرتے اور پانچ سیکنڈ میں استاد کی طرف مڑتے ہیں۔"
+    },
+    {
+     "term": "حفاظتی معاہدے اور صفائی کے لیے مخصوص وقت",
+     "definition": "عملی اسباق کو کبھی گھنٹی سے ٹکرانا نہیں چاہیے؛ آخری منٹ صفائی، سامان کی گنتی اور ڈیسک کے معائنے کے لیے مخصوص رہتے ہیں۔"
+    }
+   ]
+  }
+ }
+}

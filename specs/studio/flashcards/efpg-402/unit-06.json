@@ -1,0 +1,150 @@
+{
+ "course": "EFPG-402",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    {"term": "Science laboratory", "definition": "The pedagogical bridge that connects abstract theoretical propositions with concrete sensory reality."},
+    {"term": "Manipulative and psychomotor skills", "definition": "Skills such as handling delicate glassware, measuring volumes without parallax error and focusing microscope lenses, which cannot be gained by watching videos or listening to lectures."},
+    {"term": "Scientific attitudes", "definition": "Intellectual honesty, objectivity, willingness to suspend judgement until evidence is gathered, and tolerance for experimental error."},
+    {"term": "Conceptual understanding", "definition": "Abstract concepts become tangible when pupils observe them firsthand; concrete manipulation anchors mental models and gives longer retention than verbal transmission."},
+    {"term": "Inquiry habits", "definition": "In open or guided inquiry, pupils form testable hypotheses, identify variables, design control setups, record data and draw evidence-based conclusions."},
+    {"term": "Mobile science kits", "definition": "Equipment stored in sturdy metal or wooden trunks that can be carried into regular classrooms for inquiry at ordinary pupil desks."},
+    {"term": "Teacher demonstration station", "definition": "A front table with an improvised spill tray and water containers, used for phenomena that need scarce reagents or strict supervision."},
+    {"term": "Pupil activity workstation", "definition": "A side table where small groups rotate and use safe household materials, so that every child manipulates materials."},
+    {"term": "Outdoor campus inquiry", "definition": "Using the schoolyard, agricultural fields and local irrigation channels as natural living laboratories."}
+   ],
+   "ur": [
+    {"term": "سائنس لیبارٹری", "definition": "ایک تدریسی پُل جو تجریدی نظریاتی دعووں کو ٹھوس حسی حقیقت سے جوڑتا ہے۔"},
+    {"term": "عملی اور حرکی مہارتیں", "definition": "نازک شیشے کے برتن سنبھالنے، مائعات کا حجم درست ناپنے اور مائکروسکوپ کے لینز فوکس کرنے جیسی مہارتیں، جو ویڈیو دیکھنے یا لیکچر سننے سے حاصل نہیں ہو سکتیں۔"},
+    {"term": "سائنسی رویے", "definition": "فکری دیانت، معروضیت، شواہد ملنے تک فیصلے کو مؤخر کرنے کی آمادگی اور تجرباتی غلطیوں کو برداشت کرنے کا مزاج۔"},
+    {"term": "تصوراتی فہم", "definition": "تجریدی تصورات اس وقت واضح ہوتے ہیں جب طلبہ ان کا خود مشاہدہ کرتے ہیں؛ ٹھوس تعامل ذہنی نمونوں کو پختہ کرتا ہے اور زبانی پڑھائی سے دیرپا یادداشت دیتا ہے۔"},
+    {"term": "تحقیق کی عادات", "definition": "آزادانہ یا رہنمائی والی تحقیق میں طلبہ قابلِ آزمائش مفروضے بناتے ہیں، متغیرات پہچانتے ہیں، کنٹرول سیٹ اپ بناتے ہیں، ڈیٹا درج کرتے ہیں اور شواہد پر مبنی نتائج اخذ کرتے ہیں۔"},
+    {"term": "متحرک سائنس کٹس (Mobile science kits)", "definition": "مضبوط دھاتی یا لکڑی کے صندوقوں میں محفوظ سامان جو عام کلاس روم میں لایا جا سکتا ہے اور عام ڈیسکوں پر تحقیق کو ممکن بناتا ہے۔"},
+    {"term": "استاد کے مظاہرے کی میز (Teacher demonstration stations)", "definition": "کلاس کے سامنے پانی کے برتن اور ٹرے والی میز، جس پر نایاب کیمیکلز یا کڑی نگرانی والے مظاہرے کیے جاتے ہیں۔"},
+    {"term": "طلبہ کی عملی سرگرمی کے گوشے (Workstations)", "definition": "کلاس کی سائنس میز جس پر چھوٹے گروہ باری باری محفوظ گھریلو اشیا کے ساتھ کام کرتے ہیں، تاکہ ہر بچہ خود سامان استعمال کرے۔"},
+    {"term": "کیمپس کے باہر کھلی فضا میں تحقیق", "definition": "اسکول کے صحن، زرعی کھیتوں اور مقامی نہروں کو قدرتی لیبارٹریوں کے طور پر استعمال کرنا۔"}
+   ]
+  },
+  "2": {
+   "en": [
+    {"term": "Teacher demonstration bench", "definition": "A bench at the front on a low raised platform (15 cm), so all pupils see demonstrations clearly; it holds master shutoff switches, a deep sink and access to the display."},
+    {"term": "Student workstation islands", "definition": "Central rectangular benches with wide gangways around them, each seating 6 to 8 pupils working in pairs."},
+    {"term": "Perimeter service and washing sinks", "definition": "Sinks, taps and drying racks placed along the outer walls, not in central aisles, to prevent water puddles in high-traffic corridors."},
+    {"term": "Safety and emergency station", "definition": "A station beside the primary exit holding an eye-wash station, first-aid cabinet, fire blanket and sand buckets."},
+    {"term": "Preparation and chemical storage room", "definition": "A separate, secure room open only to the teacher and laboratory attendant, with lockable cupboards, ventilated shelving and a preparation bench."},
+    {"term": "Dual outward-opening emergency exits", "definition": "At least two independent exit doors at opposite ends of the room, opening outward and kept unlocked and unobstructed, so pupils can leave if one door is blocked."},
+    {"term": "Wide gangways", "definition": "Aisles between student benches with at least 1.5 metres of clear space, so two pupils carrying glassware can pass and the teacher can circulate."},
+    {"term": "Master utility shutoffs", "definition": "Central isolation switches for gas and electricity that let the teacher cut power or fuel to the whole room at once in an emergency."},
+    {"term": "Ventilation and illumination", "definition": "Natural cross-ventilation through large windows plus ceiling exhaust fans prevents fume build-up; large windows also give light for reading graduations."}
+   ],
+   "ur": [
+    {"term": "استاد کے مظاہرے کی میز", "definition": "کمرے کے سامنے کم اونچائی والے چبوترے (15 سینٹی میٹر) پر میز، جس سے تمام طلبہ مظاہرے واضح دیکھتے ہیں؛ اس میں مرکزی کٹ آف سوئچ، گہرا سنک اور ڈسپلے تک رسائی ہوتی ہے۔"},
+    {"term": "طلبہ کے جزیرہ نما ورک اسٹیشنز", "definition": "درمیان میں رکھی مستطیل میزیں جن کے گرد کشادہ راستے ہوں؛ ہر میز 6 سے 8 طلبہ کے لیے ہے جو جوڑوں میں کام کرتے ہیں۔"},
+    {"term": "بیرونی دیواروں پر دھلائی کے سنک", "definition": "سنک، نلکے اور سکھانے کے ریک مرکزی راستوں کے بجائے باہر کی دیواروں کے ساتھ لگائے جاتے ہیں تاکہ آمد و رفت والی راہداریوں میں پانی جمع نہ ہو۔"},
+    {"term": "حفاظتی اور ہنگامی اسٹیشن", "definition": "مرکزی دروازے کے ساتھ واقع اسٹیشن جس میں آنکھ دھونے کا فوارہ، ابتدائی طبی امداد کا ڈبہ، آگ بجھانے والا کمبل اور ریت کی بالٹیاں ہوتی ہیں۔"},
+    {"term": "تیاری اور کیمیکل اسٹور روم", "definition": "ایک الگ محفوظ کمرہ جس تک صرف استاد اور لیبارٹری اٹینڈنٹ کی رسائی ہو، جس میں مقفل الماریاں، ہوادار شیلف اور تیاری کی میز ہو۔"},
+    {"term": "باہر کی طرف کھلنے والے دو ہنگامی راستے", "definition": "کمرے کے مخالف سروں پر کم از کم دو آزاد دروازے جو باہر کی طرف کھلیں اور بے رکاوٹ رہیں، تاکہ ایک دروازہ بند ہونے پر طلبہ دوسرے سے نکل سکیں۔"},
+    {"term": "کشادہ راستے", "definition": "طلبہ کی میزوں کے درمیان کم از کم 1.5 میٹر کھلی راہداریاں، تاکہ شیشے کا سامان اٹھائے دو طلبہ گزر سکیں اور استاد چکر لگا سکے۔"},
+    {"term": "مرکزی یوٹیلیٹی سوئچ (Master controls)", "definition": "گیس اور بجلی کے مرکزی کٹ آف سوئچ جو استاد کو ہنگامی صورت میں پورے کمرے کی بجلی یا گیس فوری بند کرنے دیتے ہیں۔"},
+    {"term": "ہوا کی آمد و رفت اور روشنی", "definition": "بڑی کھڑکیوں سے قدرتی کراس وینٹیلیشن اور چھت کے ایگزاسٹ پنکھے بخارات جمع ہونے سے روکتے ہیں؛ بڑی کھڑکیاں پڑھنے کے لیے روشنی بھی دیتی ہیں۔"}
+   ]
+  },
+  "3": {
+   "en": [
+    {"term": "Compatibility grouping", "definition": "Arranging chemicals by whether they react with each other, not alphabetically, so a broken bottle or leak cannot start fires, toxic gas or explosions."},
+    {"term": "Inorganic mineral acids", "definition": "Acids such as HCl, H2SO4 and HNO3, kept in a corrosion-resistant cabinet on bottom shelves inside plastic trays; nitric acid is a potent oxidizer and is kept apart from other acids."},
+    {"term": "Inorganic bases and alkalis", "definition": "Substances such as NaOH, KOH and aqueous ammonia, stored away from mineral acids because mixing an acid with a concentrated base releases extreme heat."},
+    {"term": "Flammable liquids", "definition": "Solvents such as ethanol and acetone, kept in an approved steel flammables cabinet in a cool, ventilated area away from sunlight, radiators and electrical switches."},
+    {"term": "Oxidizing agents", "definition": "Chemicals such as KMnO4, KClO3 and concentrated H2O2, which must be isolated from combustible organic materials, charcoal, sulfur and flammable solvents."},
+    {"term": "Water-reactive solids", "definition": "Alkali metals such as sodium and potassium react violently with water and moisture; they stay fully immersed in dry liquid paraffin or mineral oil in sealed containers."},
+    {"term": "Harmless, water-soluble substances", "definition": "Neutral, non-toxic salts and dilute sugar or starch solutions may go down the drain if flushed with at least twenty times their volume of cold water."},
+    {"term": "Neutralisation of dilute acids and bases", "definition": "Waste acid is collected, then neutralised slowly with sodium carbonate or bicarbonate until bubbling stops and the pH is 6 to 8; bases are neutralised with dilute acid, then flushed."},
+    {"term": "Heavy metal solutions", "definition": "Compounds of copper, lead, barium and mercury are persistent toxins; they are never poured down drains but collected, precipitated, filtered and stored for hazardous waste collection."}
+   ],
+   "ur": [
+    {"term": "مطابقت کے گروہ (Compatibility grouping)", "definition": "کیمیکلز کو حروفِ تہجی کے بجائے باہمی ردِ عمل کے لحاظ سے رکھنا، تاکہ بوتل ٹوٹنے یا رساؤ سے آگ، زہریلی گیس یا دھماکہ نہ ہو۔"},
+    {"term": "غیر نامیاتی معدنی تیزاب (Inorganic mineral acids)", "definition": "HCl، H2SO4 اور HNO3 جیسے تیزاب، جو زنگ سے محفوظ الماری میں نچلی شیلفوں پر پلاسٹک ٹرے میں رکھے جاتے ہیں؛ نائٹرک ایسڈ قوی آکسیڈائزر ہے اور دوسرے تیزابوں سے بھی الگ رکھا جاتا ہے۔"},
+    {"term": "غیر نامیاتی اساس اور الکلیز (Inorganic bases)", "definition": "NaOH، KOH اور آبی امونیا جیسے مادے، جو معدنی تیزابوں سے دور رکھے جاتے ہیں کیونکہ تیزاب اور مرتکز اساس ملانے سے شدید حرارت خارج ہوتی ہے۔"},
+    {"term": "آتش گیر مائعات (Flammable liquids)", "definition": "ایتھنول اور ایسیٹون جیسے سالوینٹس، جو ٹھنڈی ہوادار جگہ پر اسٹیل کی مضبوط الماری میں، دھوپ، ہیٹر اور بجلی کے سوئچز سے دور رکھے جاتے ہیں۔"},
+    {"term": "آکسیڈائزنگ ایجنٹس (Oxidizing agents)", "definition": "KMnO4، KClO3 اور مرتکز H2O2 جیسے کیمیکلز، جنہیں جلنے والے نامیاتی مادوں، کوئلے، سلفر اور آتش گیر سالوینٹس سے الگ رکھنا چاہیے۔"},
+    {"term": "پانی کے ساتھ ردِ عمل کرنے والے ٹھوس مادے (Water-reactives)", "definition": "سوڈیم اور پوٹاشیم جیسی الکلی دھاتیں پانی اور نمی سے شدید ردِ عمل کرتی ہیں؛ انہیں خشک پیرافین آئل یا مٹی کے تیل میں مکمل ڈبو کر بند ڈبوں میں رکھا جاتا ہے۔"},
+    {"term": "بے ضرر، پانی میں حل پذیر مادے", "definition": "غیر زہریلے نمکیات اور چینی یا نشاستے کا ہلکا محلول سنک میں بہایا جا سکتا ہے، بشرطیکہ ساتھ کم از کم بیس گنا ٹھنڈا نلکے کا پانی بہایا جائے۔"},
+    {"term": "ہلکے تیزاب اور اساس کی تعدیل (neutralize)", "definition": "تیزابی فضلہ جمع کر کے آہستہ آہستہ سوڈیم کاربونیٹ یا بائی کاربونیٹ سے تعدیل کیا جاتا ہے جب تک بلبلے بند نہ ہوں اور پی ایچ 6 سے 8 ہو جائے؛ اساس کو ہلکے تیزاب سے معتدل کر کے بہایا جاتا ہے۔"},
+    {"term": "بھاری دھاتوں کے محلول", "definition": "تانبے، سیسے، بیریم اور پارے کے مرکبات پائیدار ماحولیاتی زہر ہیں؛ انہیں نالی میں نہیں بہایا جاتا بلکہ جمع کر کے رسوب بنایا، فلٹر کیا اور مضر فضلہ جمع کرنے والوں کے لیے محفوظ رکھا جاتا ہے۔"}
+   ]
+  },
+  "4": {
+   "en": [
+    {"term": "Chemical identity and concentration", "definition": "The full formal chemical name, the formula and the exact molarity or percentage concentration on a label; never obscure brand names or ambiguous shorthand."},
+    {"term": "Signal word", "definition": "A prominent alert word on the label: DANGER for severe hazards such as concentrated acids or poisons, WARNING for moderate hazards."},
+    {"term": "Hazard pictograms and statements", "definition": "Standardized diamond symbols showing that a substance is corrosive, flammable, toxic or an oxidizer, with concise risk statements."},
+    {"term": "Precautionary instructions", "definition": "Specific protective handling instructions on a label, such as wearing eye protection and gloves and using the chemical in a well-ventilated space."},
+    {"term": "Administrative metadata", "definition": "Date received, date opened or prepared, lot or batch number, and the name or initials of the teacher who prepared the solution."},
+    {"term": "Permanent stock register", "definition": "Records durable assets that last several years, such as microscopes and balances; each item gets an accession number matching the mark on the apparatus."},
+    {"term": "Consumable stock register", "definition": "Records materials that are consumed or transformed during experiments, such as chemical salts, acids, indicators and filter papers."},
+    {"term": "Breakage and condemnation register", "definition": "Logs apparatus that is broken, worn out or beyond repair, with date, item, cause, the person involved and whether replacement cost was recovered."},
+    {"term": "Board of survey", "definition": "A formal board that, once a year, condemns written-off items to adjust the permanent ledger balances."}
+   ],
+   "ur": [
+    {"term": "کیمیکل کی شناخت اور ارتکاز", "definition": "لیبل پر مکمل رسمی کیمیائی نام، فارمولا اور درست مولیریٹی یا فیصد ارتکاز؛ مبہم تجارتی نام یا مختصر الفاظ کبھی استعمال نہ کریں۔"},
+    {"term": "اشاراتی لفظ (Signal word)", "definition": "لیبل پر خطرے کی شدت ظاہر کرنے والا نمایاں لفظ: شدید خطرات کے لیے \"DANGER\" اور درمیانے خطرات کے لیے \"WARNING\"۔"},
+    {"term": "خطرے کی تصویری علامات اور انتباہات", "definition": "معیاری چوکور علامات جو ظاہر کریں کہ مادہ سنکنرن پیدا کرنے والا، آتش گیر، زہریلا یا آکسیڈائزر ہے، ساتھ مختصر خطرے کا بیان۔"},
+    {"term": "احتیاطی ہدایات", "definition": "لیبل پر مخصوص حفاظتی ہدایات، جیسے آنکھوں کی حفاظت اور دستانے استعمال کرنا اور ہوادار جگہ پر کام کرنا۔"},
+    {"term": "انتظامی معلومات", "definition": "وصولی کی تاریخ، کھولنے یا بنانے کی تاریخ، لاٹ یا بیچ نمبر، اور محلول تیار کرنے والے استاد کا نام یا دستخط۔"},
+    {"term": "مستقل اسٹاک رجسٹر (Permanent stock register)", "definition": "کئی سال چلنے والے پائیدار اثاثوں، جیسے مائکروسکوپ اور ترازو، کا اندراج؛ ہر چیز کا نمبر آلے پر کندہ یا پینٹ نمبر سے میل کھاتا ہے۔"},
+    {"term": "قابلِ صرف اسٹاک رجسٹر (Consumable stock register)", "definition": "ان چیزوں کا اندراج جو تجربات کے دوران خرچ یا تبدیل ہو جاتی ہیں، جیسے کیمیائی نمکیات، تیزاب، انڈیکیٹرز اور فلٹر پیپر۔"},
+    {"term": "ٹوٹ پھوٹ اور منسوخی کا رجسٹر (Breakage and condemnation register)", "definition": "ٹوٹے، گھسے یا ناقابلِ مرمت سامان کا اندراج جس میں تاریخ، شے، وجہ، متعلقہ فرد اور لاگت کی وصولی لکھی جاتی ہے۔"},
+    {"term": "سروے بورڈ", "definition": "ایک باضابطہ بورڈ جو سال میں ایک بار منسوخ شدہ اشیا کی توثیق کرتا ہے تاکہ مستقل رجسٹر کے کھاتے درست ہوں۔"}
+   ]
+  },
+  "5": {
+   "en": [
+    {"term": "Personal protective equipment (PPE)", "definition": "Safety spectacles or goggles with side shields, worn when heating, handling glassware under pressure or manipulating solutions, plus closed-toe footwear and secured loose clothing."},
+    {"term": "Behavioral discipline and zero horseplay", "definition": "Running, pushing, practical jokes, eating, drinking and chewing gum are strictly forbidden in the laboratory."},
+    {"term": "Apparatus and heating safety", "definition": "Never point a heated test tube at anyone, heat liquids gently over a wire gauze on a tripod, never seal a heated container, and put out spirit burners with the metal cap."},
+    {"term": "Wafting", "definition": "Gently fanning the air above a container toward the nose with an open hand from a safe distance, instead of tasting, inhaling or directly smelling a chemical."},
+    {"term": "Immediate accident reporting", "definition": "Pupils must report every spill, breakage, splash or minor burn to the teacher at once, however minor it appears."},
+    {"term": "Chemical splash in eyes", "definition": "Hold the eyelids open and flush the eye continuously with cold, clean water or sterile saline for at least fifteen minutes; never use neutralizing agents or home remedies."},
+    {"term": "Chemical splash on skin", "definition": "Strip off contaminated clothing and flood the skin with running cold water for fifteen minutes; do not apply grease, butter or ointments."},
+    {"term": "Thermal burns", "definition": "Submerge the burnt skin in clean cold water for ten to fifteen minutes, cover loosely with sterile gauze and never burst blisters."},
+    {"term": "Toxic fume inhalation", "definition": "Move the victim into fresh air at once, loosen tight clothing, keep the pupil calm and warm, monitor breathing and summon medical help."}
+   ],
+   "ur": [
+    {"term": "ذاتی حفاظتی سامان (PPE)", "definition": "گرم کرتے، دباؤ میں شیشے کا سامان استعمال کرتے یا محلول سنبھالتے وقت حفاظتی چشمہ، ساتھ بند جوتے اور باندھے ہوئے ڈھیلے کپڑے۔"},
+    {"term": "کلاسی نظم و ضبط اور شرارتوں کی ممانعت", "definition": "لیبارٹری میں دوڑنا، دھکے دینا، مذاق کرنا، کھانا پینا اور چیونگم چبانا سخت منع ہے۔"},
+    {"term": "آلات اور حرارت کی حفاظت", "definition": "گرم نالی کا منہ کسی کی طرف نہ کریں، مائعات کو ٹرائی پوڈ پر جالی کے ذریعے ہلکی آنچ پر گرم کریں، گرم برتن بند نہ کریں اور اسپرٹ لیمپ کو دھاتی ڈھکن سے بجھائیں۔"},
+    {"term": "ہاتھ سے بخارات ناک کی طرف لانا (Wafting)", "definition": "کیمیکل کو چکھنے یا براہِ راست سونگھنے کے بجائے محفوظ فاصلے سے ہاتھ ہلا کر ہوا کو ناک کی طرف لانے کی تکنیک۔"},
+    {"term": "حادثے کی فوری اطلاع", "definition": "طلبہ کسی بھی کیمیکل گرنے، ٹوٹ پھوٹ، چھینٹے یا معمولی جلنے کی اطلاع فوراً استاد کو دیں، چاہے وہ کتنا ہی معمولی لگے۔"},
+    {"term": "آنکھ میں کیمیکل پڑنا", "definition": "پلکیں کھول کر آنکھ کو کم از کم پندرہ منٹ تک ٹھنڈے صاف پانی یا سیلائن سے مسلسل دھوئیں؛ معتدل کرنے والے مادے یا گھریلو ٹوٹکے نہ ڈالیں۔"},
+    {"term": "جلد پر کیمیکل گرنا", "definition": "آلودہ کپڑے اتار دیں اور جلد کو پندرہ منٹ تک بہتے ٹھنڈے پانی سے دھوئیں؛ گھی، مکھن یا مرہم نہ لگائیں۔"},
+    {"term": "گرم برتنوں یا شعلے سے جلنا", "definition": "جلی ہوئی جگہ کو دس سے پندرہ منٹ ٹھنڈے پانی میں رکھیں، صاف خشک پٹی سے ڈھانپیں اور چھالے کبھی نہ پھوڑیں۔"},
+    {"term": "زہریلے دھوئیں کا سانس میں جانا", "definition": "متاثرہ فرد کو فوراً تازہ ہوا میں لے جائیں، کپڑے ڈھیلے کریں، پرسکون رکھیں، سانس کی نگرانی کریں اور طبی مدد طلب کریں۔"}
+   ]
+  },
+  "6": {
+   "en": [
+    {"term": "Pre-laboratory preparation phase", "definition": "The phase before class: curriculum planning and risk assessment, trial testing, material staging and safety inspection."},
+    {"term": "Trial testing of experimental procedures", "definition": "The teacher runs the experiment 24 to 48 hours before class to check that reagents are fresh, burners give enough heat and the reaction occurs within class time."},
+    {"term": "Material staging", "definition": "Pre-measuring reagents and apparatus and arranging them on trays for each student group, which removes queueing at the central chemical cupboard."},
+    {"term": "During-laboratory supervision phase", "definition": "Live instruction: a clear briefing and safety contract, active circulating supervision, and pacing so that time remains for cleaning and debriefing."},
+    {"term": "Active circulating supervision", "definition": "The teacher moves continuously among benches to observe techniques, correct unsafe habits at once, ask probing questions and guide struggling pairs."},
+    {"term": "Post-laboratory management phase", "definition": "The phase after class: supervising student cleanup, auditing the apparatus issued, and securing the facility."},
+    {"term": "Weekly maintenance routine", "definition": "A structured weekly schedule that prevents deterioration of facilities and keeps the laboratory ready for teaching."},
+    {"term": "Facility safety audit", "definition": "The Monday check of the main gas shutoff valve and electrical breaker box, confirming that both emergency exits open freely."},
+    {"term": "Security lockup and ledger reconciliation", "definition": "The Friday task of reconciling consumable usage logs, securing storage cabinets, checking window latches and getting the headmaster's weekly sign-off."}
+   ],
+   "ur": [
+    {"term": "لیبارٹری سے قبل کی تیاری کا مرحلہ", "definition": "کلاس سے پہلے کا مرحلہ: نصاب کی منصوبہ بندی اور خطرات کا جائزہ، آزمائشی تجربہ، سامان کی ترتیب اور حفاظتی معائنہ۔"},
+    {"term": "تجرباتی طریقوں کی آزمائش", "definition": "استاد کلاس سے 24 تا 48 گھنٹے پہلے تجربہ خود کر کے دیکھتا ہے کہ کیمیکل تازہ ہیں، برنر کافی حرارت دیتے ہیں اور ردِ عمل کلاس کے وقت میں ہوتا ہے۔"},
+    {"term": "سامان کی پیشگی ترتیب", "definition": "کیمیکل اور آلات پہلے سے ناپ کر ہر گروہ کی ٹرے میں رکھنا، جس سے کیمیکل کی الماری پر قطاریں ختم ہو جاتی ہیں۔"},
+    {"term": "لیبارٹری کے دوران نگرانی کا مرحلہ", "definition": "براہِ راست تدریس: واضح بریفنگ اور حفاظتی معاہدہ، فعال چکر لگاتی نگرانی، اور وقت کی ایسی تقسیم کہ صفائی اور جائزے کے لیے وقت بچے۔"},
+    {"term": "فعال چکر لگاتی نگرانی", "definition": "استاد میزوں کے درمیان مسلسل چلتا ہے تاکہ تکنیک دیکھے، غیر محفوظ عادات فوراً درست کرے، سوالات پوچھے اور مشکل میں مبتلا جوڑوں کی رہنمائی کرے۔"},
+    {"term": "لیبارٹری کے بعد کا انتظامی مرحلہ", "definition": "کلاس کے بعد کا مرحلہ: طلبہ کی صفائی کی نگرانی، جاری شدہ سامان کا حساب، اور سہولت کی حفاظت یقینی بنانا۔"},
+    {"term": "ہفتہ وار دیکھ بھال کا معمول", "definition": "ہفتہ وار منظم شیڈول جو سہولیات کی خرابی روکتا ہے اور تدریسی تیاری برقرار رکھتا ہے۔"},
+    {"term": "بنیادی حفاظت کا آڈٹ", "definition": "پیر کو مین گیس شٹ آف والو اور الیکٹرک بریکر بکس کا معائنہ، اور اس بات کی تصدیق کہ دونوں ہنگامی دروازے آسانی سے کھلتے ہیں۔"},
+    {"term": "سیکیورٹی لاک اپ اور رجسٹرز کی مفاہمت", "definition": "جمعہ کو استعمال شدہ سامان کا اندراج مکمل کرنا، الماریاں مقفل کرنا، کھڑکیاں دیکھنا اور ہیڈ ماسٹر سے ہفتہ وار دستخط کروانا۔"}
+   ]
+  }
+ }
+}
