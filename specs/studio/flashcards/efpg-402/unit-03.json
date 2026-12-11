@@ -1,0 +1,448 @@
+{
+ "course": "EFPG-402",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Lecture method",
+     "definition": "The teacher explains a topic orally, usually with the board, while pupils listen and take notes. Information flows mainly one way, from teacher to pupils."
+    },
+    {
+     "term": "Discussion method",
+     "definition": "The teacher and pupils share and test ideas through talk about one question. The teacher plans the question and guides the talk, but pupils do much of the thinking aloud."
+    },
+    {
+     "term": "Chunking a lecture",
+     "definition": "Breaking a long lecture into short chunks with checks between them. Pupils then think, speak and are checked every few minutes, so wrong ideas are found during the lesson."
+    },
+    {
+     "term": "Think, pair, share",
+     "definition": "A form of discussion. Each pupil thinks alone, then talks with a partner, then pairs report to the class."
+    },
+    {
+     "term": "Open question",
+     "definition": "A question with more than one reasonable answer. A good discussion needs one; a question with a single answer ends the talk after one reply."
+    },
+    {
+     "term": "Ground rules",
+     "definition": "Simple rules for a discussion: one speaker at a time; give a reason; respond to the idea, not the person."
+    },
+    {
+     "term": "Model scientific thinking",
+     "definition": "The teacher thinks aloud as a scientist would: here is the question, here is the evidence, so we conclude. A good lecture can do this."
+    }
+   ],
+   "ur": [
+    {
+     "term": "لیکچر کے طریقے",
+     "definition": "استاد کسی موضوع کی زبانی وضاحت کرتا ہے، عموماً تختے کی مدد سے، جبکہ شاگرد سنتے اور نوٹ لیتے ہیں۔ معلومات زیادہ تر ایک ہی سمت میں، استاد سے شاگردوں کی طرف، بہتی ہیں۔"
+    },
+    {
+     "term": "مباحثے کے طریقے",
+     "definition": "استاد اور شاگرد ایک سوال کے بارے میں گفتگو کے ذریعے خیالات بانٹتے اور پرکھتے ہیں۔ استاد سوال کی منصوبہ بندی اور گفتگو کی رہنمائی کرتا ہے، مگر بلند آواز میں سوچنے کا بڑا حصہ شاگرد انجام دیتے ہیں۔"
+    },
+    {
+     "term": "لیکچر کو حصوں میں بانٹنا",
+     "definition": "ایک لمبے لیکچر کو چھوٹے حصوں میں بانٹنا اور ان کے درمیان جانچ رکھنا۔ یوں شاگرد ہر چند منٹ بعد سوچتے، بولتے اور جانچے جاتے ہیں، اس لیے غلط خیالات سبق کے دوران ہی پکڑے جاتے ہیں۔"
+    },
+    {
+     "term": "سوچیں، جوڑی بنائیں، بتائیں",
+     "definition": "مباحثے کی ایک صورت۔ ہر شاگرد اکیلے سوچتا ہے، پھر ساتھی سے بات کرتا ہے، پھر جوڑیاں جماعت کو بتاتی ہیں۔"
+    },
+    {
+     "term": "کھلا سوال",
+     "definition": "ایسا سوال جس کے ایک سے زیادہ معقول جوابات ہوں۔ اچھے مباحثے کو ایسا سوال چاہیے؛ ایک ہی جواب والا سوال ایک جواب کے بعد گفتگو ختم کر دیتا ہے۔"
+    },
+    {
+     "term": "سادہ اصول",
+     "definition": "مباحثے کے سادہ اصول: ایک وقت میں ایک بولنے والا؛ دلیل دیں؛ شخص کو نہیں، خیال کو جواب دیں۔"
+    },
+    {
+     "term": "سائنسی سوچ کا نمونہ پیش کرنا",
+     "definition": "استاد بلند آواز میں یوں سوچتا ہے جیسے سائنس دان سوچتا ہے: یہ سوال ہے، یہ شواہد ہیں، اس لیے ہم نتیجہ نکالتے ہیں۔ اچھا لیکچر یہ کر سکتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Laboratory method",
+     "definition": "Pupils themselves handle materials and apparatus, usually in small groups, to observe, measure, test or investigate. The teacher plans and supervises."
+    },
+    {
+     "term": "Demonstration method",
+     "definition": "The teacher or a pupil helper performs an experiment or shows an object or process in front of the class. Pupils watch, predict and answer questions but do not each handle the materials."
+    },
+    {
+     "term": "Recipe lab",
+     "definition": "A practical where pupils follow steps without knowing why. Research found it no better than other methods for learning the subject."
+    },
+    {
+     "term": "Prediction",
+     "definition": "What pupils say will happen before the practical or demonstration. Predicting first makes pupils think instead of only watching."
+    },
+    {
+     "term": "Indicator",
+     "definition": "A substance that changes colour in acids or bases. Turmeric in water is an example."
+    },
+    {
+     "term": "Discrepant event",
+     "definition": "Something that surprises pupils because it goes against what they expect. It is one way to engage pupils at the start of a lesson."
+    },
+    {
+     "term": "Trial run",
+     "definition": "The teacher tries the demonstration beforehand, with the apparatus ready, to be sure it works in front of the class."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تجربہ گاہی طریقے",
+     "definition": "شاگرد خود، عموماً چھوٹے گروہوں میں، سامان اور آلات کو ہاتھ میں لیتے ہیں تاکہ مشاہدہ، پیمائش، آزمائش یا تحقیق کریں۔ استاد منصوبہ بندی اور نگرانی کرتا ہے۔"
+    },
+    {
+     "term": "مظاہرے کے طریقے",
+     "definition": "استاد یا کوئی مددگار شاگرد جماعت کے سامنے تجربہ کرتا ہے یا کوئی شے یا عمل دکھاتا ہے۔ شاگرد دیکھتے، پیش گوئی کرتے اور سوالوں کے جواب دیتے ہیں، مگر ہر ایک خود سامان ہاتھ میں نہیں لیتا۔"
+    },
+    {
+     "term": "ترکیبی تجربہ",
+     "definition": "ایسا عملی کام جس میں شاگرد وجہ جانے بغیر مراحل پر چلتے ہیں۔ تحقیق کے مطابق مضمون سیکھنے میں یہ دوسرے طریقوں سے بہتر نہیں۔"
+    },
+    {
+     "term": "پیش گوئی",
+     "definition": "وہ بات جو شاگرد عملی کام یا مظاہرے سے پہلے بتاتے ہیں کہ کیا ہوگا۔ پہلے پیش گوئی کرنے سے شاگرد صرف دیکھنے کے بجائے سوچتے ہیں۔"
+    },
+    {
+     "term": "اشاریہ",
+     "definition": "ایسا مادہ جو تیزابوں یا اساسوں میں رنگ بدلتا ہے۔ پانی میں ہلدی اس کی ایک مثال ہے۔"
+    },
+    {
+     "term": "خلافِ توقع واقعہ",
+     "definition": "ایسی بات جو شاگردوں کو حیران کرتی ہے کیونکہ وہ ان کی توقع کے خلاف ہوتی ہے۔ یہ سبق کے آغاز میں شاگردوں کی دلچسپی جگانے کا ایک طریقہ ہے۔"
+    },
+    {
+     "term": "آزمائشی مشق",
+     "definition": "استاد مظاہرے سے پہلے آلات تیار رکھ کر اسے خود آزماتا ہے تاکہ جماعت کے سامنے اس کے کام کرنے کا یقین ہو۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Scientific method",
+     "definition": "Pupils find out about the natural world by working through the steps of a scientific enquiry: observing, asking a question, suggesting a hypothesis, testing, recording, concluding and sharing."
+    },
+    {
+     "term": "Hypothesis",
+     "definition": "A possible answer that can be tested. It is a guess to be tested, not a fact to be proved."
+    },
+    {
+     "term": "Variable",
+     "definition": "Anything that can change in an experiment, such as the amount of water or light."
+    },
+    {
+     "term": "Fair test",
+     "definition": "Pupils change only one variable, measure its effect, and keep everything else the same."
+    },
+    {
+     "term": "Problem-solving method",
+     "definition": "Pupils work through a real problem, one they actually feel, using what they know and careful reasoning to reach a solution."
+    },
+    {
+     "term": "Felt difficulty",
+     "definition": "The starting point of Dewey's steps of reflective thinking: a real problem that puzzles or bothers pupils."
+    },
+    {
+     "term": "Reason about the solutions",
+     "definition": "The fourth problem-solving step. Pupils think through which idea is likely to work and how to test it."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سائنسی طریقے",
+     "definition": "شاگرد سائنسی تحقیق کے مراحل سے گزر کر قدرتی دنیا کے بارے میں معلوم کرتے ہیں: مشاہدہ، سوال، مفروضہ، جانچ، ریکارڈ، نتیجہ اور اسے بتانا۔"
+    },
+    {
+     "term": "مفروضہ",
+     "definition": "ایک ممکنہ جواب جسے آزمایا جا سکے۔ یہ ایک اندازہ ہے جسے جانچنا ہے، ایسی حقیقت نہیں جسے ثابت کرنا ہو۔"
+    },
+    {
+     "term": "متغیر",
+     "definition": "ہر وہ چیز جو تجربے میں بدل سکتی ہو، جیسے پانی یا روشنی کی مقدار۔"
+    },
+    {
+     "term": "منصفانہ جانچ",
+     "definition": "شاگرد صرف ایک متغیر بدلتے ہیں، اس کا اثر ناپتے ہیں، اور باقی سب کچھ ایک جیسا رکھتے ہیں۔"
+    },
+    {
+     "term": "مسئلہ حل کرنے کے طریقے",
+     "definition": "شاگرد ایک حقیقی مسئلے پر، جسے وہ واقعی محسوس کرتے ہوں، اپنے علم اور محتاط استدلال کی مدد سے کام کرتے ہوئے حل تک پہنچتے ہیں۔"
+    },
+    {
+     "term": "محسوس شدہ مشکل",
+     "definition": "ڈیوی کے غور و فکر کے مراحل کا نقطۂ آغاز: ایک حقیقی مسئلہ جو شاگردوں کو الجھاتا یا پریشان کرتا ہے۔"
+    },
+    {
+     "term": "حلوں پر استدلال",
+     "definition": "مسئلہ حل کرنے کا چوتھا مرحلہ۔ شاگرد سوچتے ہیں کہ کون سا خیال کارگر ہو سکتا ہے اور اسے کیسے آزمایا جائے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Project method",
+     "definition": "Pupils carry out a task with a real purpose, usually over several days or weeks, and produce something such as a model, a device, a survey report or an exhibition."
+    },
+    {
+     "term": "Purposing",
+     "definition": "The first step of the project method: the class sets the goal."
+    },
+    {
+     "term": "Task project",
+     "definition": "A project in which the teacher sets the project and the method. Grade 4 to 8 pupils usually start with these."
+    },
+    {
+     "term": "Discipline project",
+     "definition": "A project in which the teacher sets the subject area and pupils design their own approach."
+    },
+    {
+     "term": "Problem project",
+     "definition": "A project in which pupils choose almost everything."
+    },
+    {
+     "term": "Field-trip method",
+     "definition": "The teacher takes pupils out of the classroom to learn from a real place, such as a farm, a canal bank, a factory or the school garden."
+    },
+    {
+     "term": "After the trip",
+     "definition": "The step most often skipped. Pupils need discussion, presentations and reflection back in class to turn a pleasant day into lasting learning."
+    }
+   ],
+   "ur": [
+    {
+     "term": "منصوبے کے طریقے",
+     "definition": "شاگرد حقیقی مقصد والا کام، عموماً کئی دنوں یا ہفتوں میں، انجام دیتے ہیں اور کچھ تیار کرتے ہیں، جیسے ماڈل، آلہ، سروے رپورٹ یا نمائش۔"
+    },
+    {
+     "term": "مقصد طے کرنا",
+     "definition": "منصوبے کے طریقے کا پہلا مرحلہ: جماعت مقصد طے کرتی ہے۔"
+    },
+    {
+     "term": "کام کے منصوبے",
+     "definition": "ایسا منصوبہ جس میں استاد منصوبہ اور طریقہ دونوں طے کرتا ہے۔ چوتھی سے آٹھویں جماعت کے شاگرد عموماً انہی سے آغاز کرتے ہیں۔"
+    },
+    {
+     "term": "مضمونی منصوبے",
+     "definition": "ایسا منصوبہ جس میں استاد مضمون کا دائرہ طے کرتا ہے اور شاگرد اپنا طریقہ خود بناتے ہیں۔"
+    },
+    {
+     "term": "مسئلے کے منصوبے",
+     "definition": "ایسا منصوبہ جس میں شاگرد تقریباً ہر چیز خود چنتے ہیں۔"
+    },
+    {
+     "term": "مطالعاتی دورے کے طریقے",
+     "definition": "استاد شاگردوں کو کسی حقیقی جگہ سے سیکھنے کے لیے جماعت سے باہر لے جاتا ہے، جیسے کھیت، نہر کا کنارہ، کارخانہ یا اسکول کا باغ۔"
+    },
+    {
+     "term": "دورے کے بعد",
+     "definition": "وہ مرحلہ جو سب سے زیادہ چھوڑ دیا جاتا ہے۔ ایک خوشگوار دن کو دیرپا سیکھنے میں بدلنے کے لیے شاگردوں کو جماعت میں واپس بحث، پیشکش اور غور و فکر چاہیے۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Inductive reasoning",
+     "definition": "Reasoning that moves from particular examples to a general rule."
+    },
+    {
+     "term": "Inductive method",
+     "definition": "The teacher gives examples, observations or data first; pupils look for the pattern; the general rule is stated only after pupils have found or nearly found it."
+    },
+    {
+     "term": "Deductive reasoning",
+     "definition": "Reasoning that moves from a general rule to particular cases."
+    },
+    {
+     "term": "Deductive method",
+     "definition": "The teacher states the rule, law or formula first, explains it, shows how it applies to examples, and then gives pupils practice in applying it."
+    },
+    {
+     "term": "Pattern",
+     "definition": "What pupils look for when they compare examples in the inductive method, before stating a rule in their own words."
+    },
+    {
+     "term": "Strengths of the inductive method",
+     "definition": "It builds understanding rather than memory, keeps pupils active and suits younger pupils and new concepts. It takes more time."
+    },
+    {
+     "term": "Strengths of the deductive method",
+     "definition": "It is quick and orderly and suits older pupils, revision and rules pupils cannot easily discover. Pupils may memorise the rule without understanding it."
+    }
+   ],
+   "ur": [
+    {
+     "term": "استقرائی استدلال",
+     "definition": "وہ استدلال جو خاص مثالوں سے عمومی اصول کی طرف جاتا ہے۔"
+    },
+    {
+     "term": "استقرائی طریقے",
+     "definition": "استاد پہلے مثالیں، مشاہدات یا اعداد و شمار دیتا ہے؛ شاگرد نمونہ تلاش کرتے ہیں؛ اور عمومی اصول تب بیان ہوتا ہے جب شاگرد اسے پا لیں یا قریب پہنچ جائیں۔"
+    },
+    {
+     "term": "استخراجی استدلال",
+     "definition": "وہ استدلال جو عمومی اصول سے خاص صورتوں کی طرف جاتا ہے۔"
+    },
+    {
+     "term": "استخراجی طریقے",
+     "definition": "استاد پہلے اصول، قانون یا فارمولا بیان کرتا ہے، اس کی وضاحت کرتا ہے، دکھاتا ہے کہ یہ مثالوں پر کیسے لاگو ہوتا ہے، اور پھر شاگردوں کو اس کے اطلاق کی مشق دیتا ہے۔"
+    },
+    {
+     "term": "نمونہ",
+     "definition": "وہ چیز جو شاگرد استقرائی طریقے میں مثالوں کا موازنہ کرتے وقت تلاش کرتے ہیں، اس سے پہلے کہ اصول اپنے الفاظ میں بیان کریں۔"
+    },
+    {
+     "term": "استقرائی طریقے کی خوبیاں",
+     "definition": "یہ یادداشت کے بجائے فہم بناتا ہے، شاگردوں کو سرگرم رکھتا ہے اور کم عمر شاگردوں اور نئے تصورات کے لیے موزوں ہے۔ اس میں زیادہ وقت لگتا ہے۔"
+    },
+    {
+     "term": "استخراجی طریقے کی خوبیاں",
+     "definition": "یہ تیز اور منظم ہے اور بڑے شاگردوں، دہرائی اور ان اصولوں کے لیے موزوں ہے جو شاگرد آسانی سے دریافت نہیں کر سکتے۔ شاگرد اصول کو سمجھے بغیر رٹ سکتے ہیں۔"
+    }
+   ]
+  },
+  "6": {
+   "en": [
+    {
+     "term": "Inquiry-based learning",
+     "definition": "Pupils learn science by investigating: they start from a question, a problem or puzzling observations, collect evidence, form explanations and share them."
+    },
+    {
+     "term": "Confirmation inquiry",
+     "definition": "The teacher gives the question and the procedure, and pupils already know the result. They confirm it and practise skills such as recording data."
+    },
+    {
+     "term": "Structured inquiry",
+     "definition": "The teacher gives the question and the procedure; pupils find the answer and explain it from their evidence."
+    },
+    {
+     "term": "Guided inquiry",
+     "definition": "The teacher gives only the question; pupils plan the procedure, collect data and explain."
+    },
+    {
+     "term": "Open inquiry",
+     "definition": "Pupils ask their own question, plan and carry out the test, and communicate the result."
+    },
+    {
+     "term": "5E model",
+     "definition": "The BSCS instructional model for organising an inquiry lesson in five phases: engage, explore, explain, elaborate and evaluate."
+    },
+    {
+     "term": "Discovery learning",
+     "definition": "Pupils work largely on their own to find a concept or rule the teacher has in mind. In its purest form the teacher does not direct their efforts."
+    },
+    {
+     "term": "Guided discovery",
+     "definition": "The teacher plans the materials so the pattern can be found, asks leading questions, gives feedback and names the concept once pupils are close."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تحقیق پر مبنی تعلم",
+     "definition": "شاگرد تحقیق کر کے سائنس سیکھتے ہیں: وہ کسی سوال، مسئلے یا الجھانے والے مشاہدات سے شروع کرتے ہیں، شواہد جمع کرتے، وضاحتیں بناتے اور انہیں دوسروں کو بتاتے ہیں۔"
+    },
+    {
+     "term": "تصدیقی تحقیق",
+     "definition": "استاد سوال اور طریقۂ کار دیتا ہے، اور شاگرد نتیجہ پہلے سے جانتے ہیں۔ وہ اس کی تصدیق کرتے اور ڈیٹا ریکارڈ کرنے جیسی مہارتوں کی مشق کرتے ہیں۔"
+    },
+    {
+     "term": "ساختہ تحقیق",
+     "definition": "استاد سوال اور طریقۂ کار دیتا ہے؛ شاگرد جواب تلاش کرتے اور اپنے شواہد سے اس کی وضاحت کرتے ہیں۔"
+    },
+    {
+     "term": "رہنمائی والی تحقیق",
+     "definition": "استاد صرف سوال دیتا ہے؛ شاگرد طریقۂ کار بناتے، ڈیٹا جمع کرتے اور وضاحت کرتے ہیں۔"
+    },
+    {
+     "term": "کھلی تحقیق",
+     "definition": "شاگرد اپنا سوال خود پوچھتے ہیں، جانچ کی منصوبہ بندی کر کے اسے انجام دیتے ہیں، اور نتیجہ دوسروں کو بتاتے ہیں۔"
+    },
+    {
+     "term": "5E ماڈل",
+     "definition": "تحقیقی سبق کو منظم کرنے کا BSCS تدریسی ماڈل، جس کے پانچ مرحلے ہیں: دلچسپی جگانا، کھوج، وضاحت، توسیع اور جائزہ۔"
+    },
+    {
+     "term": "دریافتی تعلم",
+     "definition": "شاگرد زیادہ تر خود وہ تصور یا اصول ڈھونڈتے ہیں جو استاد کے ذہن میں ہوتا ہے۔ اپنی خالص ترین شکل میں استاد ان کی کوششوں کی رہنمائی نہیں کرتا۔"
+    },
+    {
+     "term": "رہنمائی والی دریافت",
+     "definition": "استاد سامان یوں ترتیب دیتا ہے کہ نمونہ مل سکے، رہنما سوالات پوچھتا ہے، رائے دیتا ہے، اور جب شاگرد قریب پہنچیں تو تصور کا نام بتاتا ہے۔"
+    }
+   ]
+  },
+  "7": {
+   "en": [
+    {
+     "term": "Activity-based learning",
+     "definition": "Pupils learn by doing: handling materials, making models, playing learning games, role-playing, sorting cards or carrying out small investigations."
+    },
+    {
+     "term": "Experiential learning",
+     "definition": "An approach that explains how an experience turns into learning. The most cited model is David Kolb's four-stage experiential learning cycle."
+    },
+    {
+     "term": "Concrete experience",
+     "definition": "The first stage of Kolb's cycle: the learner takes part in a new experience."
+    },
+    {
+     "term": "Reflective observation",
+     "definition": "The second stage of Kolb's cycle: the learner looks back on the experience and observes it from different angles."
+    },
+    {
+     "term": "Abstract conceptualisation",
+     "definition": "The third stage of Kolb's cycle: the learner forms an idea or rule that explains the observations."
+    },
+    {
+     "term": "Active experimentation",
+     "definition": "The fourth stage of Kolb's cycle: the learner uses the idea to make decisions, predict and solve problems, which leads to a new experience."
+    },
+    {
+     "term": "Minds-on activity",
+     "definition": "Hands-on activities are not enough; experiences must also be minds on. The teacher asks questions at each stage and introduces the scientific explanation."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سرگرمی پر مبنی تعلم",
+     "definition": "شاگرد کر کے سیکھتے ہیں: سامان ہاتھ میں لینا، ماڈل بنانا، تعلیمی کھیل کھیلنا، کردار ادا کرنا، کارڈ چھانٹنا یا چھوٹی تحقیقات کرنا۔"
+    },
+    {
+     "term": "تجرباتی تعلم",
+     "definition": "وہ نقطۂ نظر جو بتاتا ہے کہ تجربہ کیسے سیکھنے میں بدلتا ہے۔ سب سے زیادہ حوالہ دیا جانے والا ماڈل David Kolb کا چار مرحلوں والا تجرباتی تعلم کا چکر ہے۔"
+    },
+    {
+     "term": "ٹھوس تجربہ",
+     "definition": "Kolb کے چکر کا پہلا مرحلہ: سیکھنے والا ایک نئے تجربے میں شریک ہوتا ہے۔"
+    },
+    {
+     "term": "تاملی مشاہدہ",
+     "definition": "Kolb کے چکر کا دوسرا مرحلہ: سیکھنے والا تجربے پر نظر دوڑاتا ہے اور اسے مختلف زاویوں سے دیکھتا ہے۔"
+    },
+    {
+     "term": "مجرد تصور سازی",
+     "definition": "Kolb کے چکر کا تیسرا مرحلہ: سیکھنے والا ایسا خیال یا اصول بناتا ہے جو مشاہدات کی وضاحت کرے۔"
+    },
+    {
+     "term": "فعال تجربہ آزمائی",
+     "definition": "Kolb کے چکر کا چوتھا مرحلہ: سیکھنے والا خیال کو فیصلے کرنے، پیش گوئی کرنے اور مسائل حل کرنے میں استعمال کرتا ہے، جو ایک نئے تجربے تک لے جاتا ہے۔"
+    },
+    {
+     "term": "ذہن کی شمولیت والی سرگرمی",
+     "definition": "ہاتھ سے کی جانے والی سرگرمیاں کافی نہیں؛ تجربات میں ذہن کی شمولیت بھی ضروری ہے۔ استاد ہر مرحلے پر سوال پوچھتا اور سائنسی وضاحت پیش کرتا ہے۔"
+    }
+   ]
+  }
+ }
+}
