@@ -1,0 +1,480 @@
+{
+ "course": "EFPG-401",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Activity",
+     "definition": "A planned task in which pupils use language to do something. The pupil has to produce or process language, not just hear it."
+    },
+    {
+     "term": "Controlled work",
+     "definition": "Work in which the teacher holds the language steady. A good lesson moves from controlled work to free work."
+    },
+    {
+     "term": "Free work",
+     "definition": "Work in which the pupils take the language over and use it with little or no support."
+    },
+    {
+     "term": "Warm-up",
+     "definition": "The opening stage of a lesson. It settles the class and activates English words the pupils already know."
+    },
+    {
+     "term": "Presentation",
+     "definition": "The stage that introduces new vocabulary or language through context, not translation."
+    },
+    {
+     "term": "Production",
+     "definition": "The stage where pupils use the language freely for a real communicative purpose."
+    },
+    {
+     "term": "Review",
+     "definition": "The closing stage. It checks learning and gives the teacher evidence to act on."
+    },
+    {
+     "term": "Lesson plan",
+     "definition": "A thinking tool for the teacher. It forces the teacher to decide what the pupils will do, not only what the teacher will say."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سرگرمی",
+     "definition": "ایک منصوبہ بند کام جس میں شاگرد زبان استعمال کر کے کچھ کرتے ہیں۔ شاگرد کو زبان بنانی یا سمجھ کر برتنی ہوتی ہے، صرف سننی نہیں ہوتی۔"
+    },
+    {
+     "term": "محدود کام",
+     "definition": "وہ کام جس میں استاد زبان کو قابو میں رکھتا ہے۔ اچھا سبق محدود کام سے آزادانہ کام کی طرف بڑھتا ہے۔"
+    },
+    {
+     "term": "آزادانہ کام",
+     "definition": "وہ کام جس میں شاگرد زبان کو اپنے ہاتھ میں لیتے ہیں اور بہت کم یا بغیر کسی مدد کے استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "آغاز کی سرگرمی",
+     "definition": "سبق کا ابتدائی مرحلہ۔ یہ جماعت کو پرسکون کرتا ہے اور شاگردوں کے پہلے سے معلوم انگریزی الفاظ کو تازہ کرتا ہے۔"
+    },
+    {
+     "term": "پیشکش",
+     "definition": "وہ مرحلہ جو نئے الفاظ یا زبان کو ترجمے کے بجائے سیاق کے ذریعے متعارف کراتا ہے۔"
+    },
+    {
+     "term": "آزادانہ استعمال",
+     "definition": "وہ مرحلہ جس میں شاگرد زبان کو ایک حقیقی ابلاغی مقصد کے لیے آزادی سے استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "دہرائی",
+     "definition": "اختتامی مرحلہ۔ یہ سیکھنے کی جانچ کرتا ہے اور استاد کو آگے کے فیصلے کے لیے ثبوت دیتا ہے۔"
+    },
+    {
+     "term": "سبقی منصوبہ",
+     "definition": "استاد کے لیے سوچنے کا ایک ذریعہ۔ یہ استاد کو طے کرنے پر مجبور کرتا ہے کہ شاگرد کیا کریں گے، صرف یہ نہیں کہ استاد کیا کہے گا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Learning outcomes",
+     "definition": "What the pupils will be able to do by the end of the lesson, written from the pupil's point of view."
+    },
+    {
+     "term": "Warm-up",
+     "definition": "A short task that settles the class and brings English into the room, such as a song, a quick question or a pair chat."
+    },
+    {
+     "term": "Presentation",
+     "definition": "The step where the teacher introduces new language in a clear context. Pupils see or hear it before they produce it."
+    },
+    {
+     "term": "Practice",
+     "definition": "Controlled tasks where pupils use the new language with support. The teacher holds the language steady and corrects errors."
+    },
+    {
+     "term": "Production",
+     "definition": "Freer tasks where pupils use the language for a real purpose, with less support. This is where the language becomes theirs."
+    },
+    {
+     "term": "Assessment",
+     "definition": "A check on what pupils have learned, such as a short quiz or a written sentence. The teacher uses it to decide what to reteach."
+    },
+    {
+     "term": "Homework",
+     "definition": "A small task that continues the learning outside the lesson, linked to what was taught."
+    },
+    {
+     "term": "Lesson plan",
+     "definition": "A sequence of steps, and each step has a job. If a step is missing or misplaced, the whole lesson leans."
+    }
+   ],
+   "ur": [
+    {
+     "term": "نتیجہ ہائے تعلم",
+     "definition": "سبق کے اختتام تک شاگرد کیا کرنے کے قابل ہوں گے، جو شاگرد کے نقطۂ نظر سے لکھا جاتا ہے۔"
+    },
+    {
+     "term": "آغاز کی سرگرمی",
+     "definition": "ایک مختصر کام جو جماعت کو پرسکون کرتا ہے اور کمرے میں انگریزی لے آتا ہے، جیسے گیت، فوری سوال یا جوڑی کی گفتگو۔"
+    },
+    {
+     "term": "پیشکش",
+     "definition": "وہ مرحلہ جس میں استاد نئی زبان کو واضح سیاق میں متعارف کراتا ہے۔ شاگرد اسے بنانے سے پہلے دیکھتے یا سنتے ہیں۔"
+    },
+    {
+     "term": "مشق",
+     "definition": "محدود کام جن میں شاگرد مدد کے ساتھ نئی زبان استعمال کرتے ہیں۔ استاد زبان کو قابو میں رکھتا ہے اور غلطیوں کی اصلاح کرتا ہے۔"
+    },
+    {
+     "term": "آزادانہ استعمال",
+     "definition": "زیادہ آزاد کام جن میں شاگرد کم مدد کے ساتھ کسی حقیقی مقصد کے لیے زبان استعمال کرتے ہیں۔ یہاں زبان ان کی اپنی بنتی ہے۔"
+    },
+    {
+     "term": "تشخیص",
+     "definition": "اس بات کی جانچ کہ شاگردوں نے کیا سیکھا، جیسے مختصر کوئز یا لکھا ہوا جملہ۔ استاد اسے طے کرنے کے لیے استعمال کرتا ہے کہ کیا دوبارہ پڑھانا ہے۔"
+    },
+    {
+     "term": "گھر کا کام",
+     "definition": "ایک چھوٹا کام جو سبق کے باہر سیکھنے کو جاری رکھتا ہے اور جو پڑھایا گیا اس سے جڑا ہوتا ہے۔"
+    },
+    {
+     "term": "سبقی منصوبہ",
+     "definition": "مراحل کی ایک ترتیب، اور ہر مرحلے کا ایک کام ہے۔ اگر کوئی مرحلہ غائب یا غلط جگہ پر ہو تو پورا سبق ٹیڑھا ہو جاتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Activity-based learning",
+     "definition": "Organising the lesson so that pupils learn by doing. Explanation is short and followed by a task that makes pupils use it."
+    },
+    {
+     "term": "Pair work",
+     "definition": "Two pupils work together on a short task. It is the quickest way to double the speaking in a lesson."
+    },
+    {
+     "term": "Group work",
+     "definition": "Four to six pupils work together on a longer task. The teacher must give each pupil a role."
+    },
+    {
+     "term": "Games",
+     "definition": "A game is a task with a rule and a winner or a goal. Games make repetition enjoyable."
+    },
+    {
+     "term": "Role play",
+     "definition": "Pupils act out a situation, such as buying fruit in a market. It gives pupils a reason to use the language."
+    },
+    {
+     "term": "Set up",
+     "definition": "The first teacher move in group work: state the task, the time and the outcome, and give each pupil a role."
+    },
+    {
+     "term": "Monitor",
+     "definition": "The teacher move of walking around and listening, and noting which groups are stuck and which have finished early."
+    },
+    {
+     "term": "Support",
+     "definition": "The teacher move of helping a stuck group with a question rather than an answer, keeping the support brief."
+    },
+    {
+     "term": "Report back",
+     "definition": "The teacher move of bringing the class together so one or two groups share. It gives the work an audience."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سرگرمی پر مبنی تعلم",
+     "definition": "سبق کو اس طرح ترتیب دینا کہ شاگرد کر کے سیکھیں۔ وضاحت مختصر ہوتی ہے اور اس کے بعد ایسا کام آتا ہے جو شاگردوں سے اسے استعمال کراتا ہے۔"
+    },
+    {
+     "term": "جوڑیوں میں کام",
+     "definition": "دو شاگرد مل کر ایک مختصر کام کرتے ہیں۔ یہ سبق میں بولنے کی مقدار کو دوگنا کرنے کا تیز ترین طریقہ ہے۔"
+    },
+    {
+     "term": "گروہی کام",
+     "definition": "چار سے چھ شاگرد مل کر ایک طویل کام کرتے ہیں۔ استاد کو ہر شاگرد کو ایک کردار دینا چاہیے۔"
+    },
+    {
+     "term": "کھیل",
+     "definition": "کھیل ایک ایسا کام ہے جس کا ایک اصول اور ایک فاتح یا ہدف ہوتا ہے۔ کھیل تکرار کو پرلطف بنا دیتے ہیں۔"
+    },
+    {
+     "term": "کردار نگاری",
+     "definition": "شاگرد کسی صورتِ حال کو اداکاری سے پیش کرتے ہیں، جیسے بازار میں پھل خریدنا۔ یہ شاگردوں کو زبان استعمال کرنے کی ایک وجہ دیتی ہے۔"
+    },
+    {
+     "term": "ترتیب دینا",
+     "definition": "گروہی کام میں استاد کا پہلا قدم: کام، وقت اور نتیجہ بیان کرنا اور ہر شاگرد کو ایک کردار دینا۔"
+    },
+    {
+     "term": "نگرانی",
+     "definition": "استاد کا گھومنے اور سننے کا قدم، اور یہ نوٹ کرنا کہ کون سے گروہ اٹکے ہیں اور کون سے جلدی فارغ ہو گئے ہیں۔"
+    },
+    {
+     "term": "مدد",
+     "definition": "استاد کا اٹکے ہوئے گروہ کی مدد جواب کے بجائے سوال سے کرنے کا قدم، اور مدد کو مختصر رکھنا۔"
+    },
+    {
+     "term": "رپورٹ پیش کرنا",
+     "definition": "استاد کا جماعت کو اکٹھا کرنے کا قدم تاکہ ایک یا دو گروہ اپنا کام پیش کریں۔ اس سے کام کو سامعین ملتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Structural lesson",
+     "definition": "A lesson that teaches a sentence pattern. It moves the pattern from the teacher's mouth to the pupil's own speech."
+    },
+    {
+     "term": "Pattern",
+     "definition": "The sentence pattern chosen as the centre of a structural lesson, such as a tense, a question form or \"There is a ...\"."
+    },
+    {
+     "term": "Presentation",
+     "definition": "Stage 1. The teacher introduces the pattern in a context and models it two or three times. Pupils repeat."
+    },
+    {
+     "term": "Controlled practice",
+     "definition": "Stage 2. Pupils use the pattern in a task where the language is held steady. The teacher corrects errors immediately."
+    },
+    {
+     "term": "Free practice",
+     "definition": "Stage 3. Pupils use the pattern to talk or write about something real, with less support."
+    },
+    {
+     "term": "Accuracy",
+     "definition": "The aim at the controlled practice stage, which is why the teacher corrects errors immediately."
+    },
+    {
+     "term": "Fluency",
+     "definition": "The aim at the free practice stage, where the teacher does not correct every error."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ساختاری سبق",
+     "definition": "وہ سبق جو جملے کی کوئی ساخت سکھاتا ہے۔ یہ ساخت کو استاد کے منہ سے شاگرد کی اپنی بول چال تک پہنچاتا ہے۔"
+    },
+    {
+     "term": "ساخت",
+     "definition": "جملے کی وہ ساخت جسے ساختاری سبق کا مرکز بنایا جاتا ہے، جیسے کوئی زمانہ، سوال کی صورت یا \"There is a ...\"۔"
+    },
+    {
+     "term": "پیشکش",
+     "definition": "پہلا مرحلہ۔ استاد ساخت کو ایک سیاق میں متعارف کراتا ہے اور دو یا تین بار اس کا نمونہ پیش کرتا ہے۔ شاگرد دہراتے ہیں۔"
+    },
+    {
+     "term": "محدود مشق",
+     "definition": "دوسرا مرحلہ۔ شاگرد ساخت کو ایسے کام میں استعمال کرتے ہیں جس میں زبان قابو میں رکھی جاتی ہے۔ استاد غلطیوں کی فوراً اصلاح کرتا ہے۔"
+    },
+    {
+     "term": "آزادانہ مشق",
+     "definition": "تیسرا مرحلہ۔ شاگرد کم مدد کے ساتھ کسی حقیقی چیز کے بارے میں بات کرنے یا لکھنے کے لیے ساخت استعمال کرتے ہیں۔"
+    },
+    {
+     "term": "درستگی",
+     "definition": "محدود مشق کے مرحلے کا مقصد، اسی لیے استاد غلطیوں کی فوراً اصلاح کرتا ہے۔"
+    },
+    {
+     "term": "روانی",
+     "definition": "آزادانہ مشق کے مرحلے کا مقصد، جہاں استاد ہر غلطی کی اصلاح نہیں کرتا۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Pre-reading",
+     "definition": "The first stage of a prose lesson. The teacher prepares pupils for the text and gives them a reason to read."
+    },
+    {
+     "term": "Literal question",
+     "definition": "A comprehension question such as \"What did the boy do?\". Questions move from literal to inferential."
+    },
+    {
+     "term": "Inferential question",
+     "definition": "A comprehension question such as \"Why did he do it?\", which comes after literal questions."
+    },
+    {
+     "term": "Extension activity",
+     "definition": "A task in which pupils use the language of the story, such as role-playing or writing a different ending."
+    },
+    {
+     "term": "Listening for enjoyment",
+     "definition": "The first stage of a poetry lesson. The teacher reads the poem aloud twice and pupils feel its rhythm and mood."
+    },
+    {
+     "term": "Recitation and reading",
+     "definition": "Pupils read the poem aloud, individually and in chorus. The teacher corrects pronunciation and models the rhythm."
+    },
+    {
+     "term": "Discussing meaning",
+     "definition": "The teacher talks about the poem through simple questions. Pupils are allowed to give different answers."
+    },
+    {
+     "term": "Appreciation and response",
+     "definition": "The last stage of a poetry lesson. The aim is a personal response, not a single correct meaning."
+    }
+   ],
+   "ur": [
+    {
+     "term": "پڑھنے سے پہلے",
+     "definition": "نثر کے سبق کا پہلا مرحلہ۔ استاد شاگردوں کو متن کے لیے تیار کرتا ہے اور انہیں پڑھنے کی ایک وجہ دیتا ہے۔"
+    },
+    {
+     "term": "لفظی سوال",
+     "definition": "فہم کا ایسا سوال جیسے \"What did the boy do?\"۔ سوالات لفظی سے استنباطی کی طرف بڑھتے ہیں۔"
+    },
+    {
+     "term": "استنباطی سوال",
+     "definition": "فہم کا ایسا سوال جیسے \"Why did he do it?\"، جو لفظی سوالات کے بعد آتا ہے۔"
+    },
+    {
+     "term": "توسیعی سرگرمی",
+     "definition": "ایسا کام جس میں شاگرد کہانی کی زبان استعمال کرتے ہیں، جیسے کردار نگاری کرنا یا مختلف انجام لکھنا۔"
+    },
+    {
+     "term": "لطف کے لیے سننا",
+     "definition": "نظم کے سبق کا پہلا مرحلہ۔ استاد نظم دو بار بلند آواز سے پڑھتا ہے اور شاگرد اس کا آہنگ اور کیفیت محسوس کرتے ہیں۔"
+    },
+    {
+     "term": "بلند خوانی اور پڑھنا",
+     "definition": "شاگرد نظم کو انفرادی طور پر اور مل کر بلند آواز سے پڑھتے ہیں۔ استاد تلفظ کی اصلاح کرتا ہے اور آہنگ کا نمونہ پیش کرتا ہے۔"
+    },
+    {
+     "term": "معنی پر گفتگو",
+     "definition": "استاد سادہ سوالات کے ذریعے نظم کے بارے میں بات کرتا ہے۔ شاگردوں کو مختلف جواب دینے کی اجازت ہوتی ہے۔"
+    },
+    {
+     "term": "تحسین اور ردِ عمل",
+     "definition": "نظم کے سبق کا آخری مرحلہ۔ مقصد ذاتی ردِ عمل ہے، کوئی ایک درست معنی نہیں۔"
+    }
+   ]
+  },
+  "6": {
+   "en": [
+    {
+     "term": "Guided writing",
+     "definition": "A five-step sequence used in paragraph, story and essay lessons: model, analyse, plan together, write and share."
+    },
+    {
+     "term": "Model",
+     "definition": "Step 1. The teacher shows a good example of the writing pupils will produce, short and at the pupils' level."
+    },
+    {
+     "term": "Analyse",
+     "definition": "Step 2. The class looks at the model together and names its parts."
+    },
+    {
+     "term": "Plan together",
+     "definition": "Step 3. Teacher and pupils plan a new piece on the board. Pupils suggest ideas and the teacher organises them."
+    },
+    {
+     "term": "Share",
+     "definition": "Step 5. Pupils read their work to a partner or the class. Sharing gives the writing an audience."
+    },
+    {
+     "term": "Topic sentence",
+     "definition": "A part of a model paragraph, along with supporting sentences and a closing sentence."
+    },
+    {
+     "term": "Supporting sentences",
+     "definition": "The two or three sentences of a model paragraph that come between the topic sentence and the closing sentence."
+    },
+    {
+     "term": "Closing sentence",
+     "definition": "The last part of a model paragraph, after the topic sentence and the supporting sentences."
+    }
+   ],
+   "ur": [
+    {
+     "term": "رہنمائی شدہ تحریر",
+     "definition": "پانچ مراحل کی ترتیب جو پیراگراف، کہانی اور مضمون کے اسباق میں استعمال ہوتی ہے: نمونہ، تجزیہ، مل کر منصوبہ بنانا، لکھنا اور سنانا۔"
+    },
+    {
+     "term": "نمونہ",
+     "definition": "پہلا قدم۔ استاد اس تحریر کی ایک اچھی مثال دکھاتا ہے جو شاگرد لکھیں گے، جو مختصر اور شاگردوں کی سطح کے مطابق ہو۔"
+    },
+    {
+     "term": "تجزیہ",
+     "definition": "دوسرا قدم۔ جماعت مل کر نمونے کو دیکھتی ہے اور اس کے حصوں کے نام بتاتی ہے۔"
+    },
+    {
+     "term": "مل کر منصوبہ بنانا",
+     "definition": "تیسرا قدم۔ استاد اور شاگرد تختہ تحریر پر نئی تحریر کا منصوبہ بناتے ہیں۔ شاگرد خیالات تجویز کرتے ہیں اور استاد انہیں ترتیب دیتا ہے۔"
+    },
+    {
+     "term": "سنانا",
+     "definition": "پانچواں قدم۔ شاگرد اپنا کام کسی ساتھی یا جماعت کو پڑھ کر سناتے ہیں۔ سنانے سے تحریر کو سامعین ملتے ہیں۔"
+    },
+    {
+     "term": "موضوعی جملہ",
+     "definition": "نمونہ پیراگراف کا ایک حصہ، جو معاون جملوں اور اختتامی جملے کے ساتھ آتا ہے۔"
+    },
+    {
+     "term": "معاون جملے",
+     "definition": "نمونہ پیراگراف کے دو یا تین جملے جو موضوعی جملے اور اختتامی جملے کے درمیان آتے ہیں۔"
+    },
+    {
+     "term": "اختتامی جملہ",
+     "definition": "نمونہ پیراگراف کا آخری حصہ، جو موضوعی جملے اور معاون جملوں کے بعد آتا ہے۔"
+    }
+   ]
+  },
+  "7": {
+   "en": [
+    {
+     "term": "Functional approach",
+     "definition": "The view that grammar is learned best through meaning and use, not through rules alone. A grammar lesson begins with a situation."
+    },
+    {
+     "term": "Form",
+     "definition": "How a grammar point is built, for example \"have\" plus a past participle."
+    },
+    {
+     "term": "Meaning",
+     "definition": "What a grammar point says, for example an action that happened at an unknown time or that matters now."
+    },
+    {
+     "term": "Use",
+     "definition": "When a speaker chooses a grammar point: to talk about experience, report news or describe a recent event."
+    },
+    {
+     "term": "Context",
+     "definition": "The first stage of the filled grammar plan. A photo gives the grammar a meaning the pupils can see."
+    },
+    {
+     "term": "Task",
+     "definition": "A stage where pupils must choose the form for themselves, for example by describing three changes in their school."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فعلی طریقہ",
+     "definition": "یہ نقطۂ نظر کہ گرائمر محض اصولوں کے بجائے معنی اور استعمال کے ذریعے بہترین طور پر سیکھی جاتی ہے۔ گرائمر کا سبق ایک صورتِ حال سے شروع ہوتا ہے۔"
+    },
+    {
+     "term": "صورت",
+     "definition": "گرائمر کا نکتہ کیسے بنتا ہے، مثلاً \"have\" کے ساتھ فعل کی تیسری حالت (past participle)۔"
+    },
+    {
+     "term": "معنی",
+     "definition": "گرائمر کا نکتہ کیا کہتا ہے، مثلاً کوئی ایسا عمل جو کسی نامعلوم وقت پر ہوا یا جس کی اہمیت اب ہے۔"
+    },
+    {
+     "term": "استعمال",
+     "definition": "بولنے والا گرائمر کا نکتہ کب منتخب کرتا ہے: تجربے کے بارے میں بات کرنے، خبر دینے یا کسی حالیہ واقعے کو بیان کرنے کے لیے۔"
+    },
+    {
+     "term": "سیاق",
+     "definition": "گرائمر کے مکمل منصوبے کا پہلا مرحلہ۔ ایک تصویر گرائمر کو ایسا معنی دیتی ہے جو شاگرد دیکھ سکتے ہیں۔"
+    },
+    {
+     "term": "کام",
+     "definition": "وہ مرحلہ جس میں شاگردوں کو صورت خود منتخب کرنی ہوتی ہے، مثلاً اپنے اسکول کی تین تبدیلیاں بیان کرنا۔"
+    }
+   ]
+  }
+ }
+}

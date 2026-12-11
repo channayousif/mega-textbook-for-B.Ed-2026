@@ -1,0 +1,138 @@
+{
+ "course": "EFPG-401",
+ "unit": 7,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Objective-type test",
+     "definition": "A test in which each item has one fixed answer that a marker can check without using personal judgement."
+    },
+    {
+     "term": "Multiple choice",
+     "definition": "An item type that presents a stem and four options, one of which is the key."
+    },
+    {
+     "term": "True/false",
+     "definition": "An item type that presents a statement the pupil marks as true or false."
+    },
+    {
+     "term": "Matching",
+     "definition": "An item type that presents two columns the pupil joins."
+    },
+    {
+     "term": "Fill in the blank",
+     "definition": "An item type that presents a sentence with a gap the pupil completes."
+    },
+    {
+     "term": "Stem",
+     "definition": "The part of a multiple-choice item that carries the question. It can be answered before reading the options."
+    },
+    {
+     "term": "Key",
+     "definition": "The one fixed correct option in a multiple-choice item."
+    },
+    {
+     "term": "Distractor",
+     "definition": "A wrong option in a multiple-choice item. It must be plausible but clearly wrong."
+    }
+   ],
+   "ur": [
+    {
+     "term": "معروضی ٹیسٹ",
+     "definition": "ایسا امتحان جس میں ہر سوال کا ایک طے شدہ جواب ہوتا ہے جسے ممتحن ذاتی فیصلے کے بغیر جانچ سکتا ہے۔"
+    },
+    {
+     "term": "کثیر الانتخابی",
+     "definition": "سوال کی ایک قسم جو ایک بنیادی عبارت اور چار متبادلات پیش کرتی ہے، جن میں سے ایک درست جواب ہوتا ہے۔"
+    },
+    {
+     "term": "درست یا غلط",
+     "definition": "سوال کی ایک قسم جو ایک بیان پیش کرتی ہے جسے طالب علم درست یا غلط کے طور پر نشان زد کرتا ہے۔"
+    },
+    {
+     "term": "جوڑ ملانا",
+     "definition": "سوال کی ایک قسم جو دو کالم پیش کرتی ہے جنہیں طالب علم آپس میں جوڑتا ہے۔"
+    },
+    {
+     "term": "خالی جگہ پر کرنا",
+     "definition": "سوال کی ایک قسم جو ایک ایسا جملہ پیش کرتی ہے جس میں ایک خالی جگہ ہوتی ہے جسے طالب علم مکمل کرتا ہے۔"
+    },
+    {
+     "term": "بنیادی عبارت",
+     "definition": "کثیر الانتخابی سوال کا وہ حصہ جس میں سوال ہوتا ہے۔ متبادلات پڑھے بغیر بھی اس کا جواب دیا جا سکتا ہے۔"
+    },
+    {
+     "term": "درست جواب",
+     "definition": "کثیر الانتخابی سوال میں ایک طے شدہ درست متبادل۔"
+    },
+    {
+     "term": "غلط متبادل",
+     "definition": "کثیر الانتخابی سوال کا ایک غلط متبادل۔ اسے قرینِ قیاس مگر واضح طور پر غلط ہونا چاہیے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Subjective-type test",
+     "definition": "A test in which the pupil writes a longer answer and the marker judges its quality using a rubric or mark scheme."
+    },
+    {
+     "term": "Task",
+     "definition": "The part of a subjective test item that tells the pupil what to do and how long the answer should be."
+    },
+    {
+     "term": "Model answer",
+     "definition": "The part of a subjective test item that shows what a good answer looks like."
+    },
+    {
+     "term": "Rubric",
+     "definition": "The part of a subjective test item that says which features are marked and how many marks each feature carries."
+    },
+    {
+     "term": "Analytic rubric",
+     "definition": "A rubric that breaks the answer into criteria and gives each criterion a mark range."
+    },
+    {
+     "term": "Mark scheme",
+     "definition": "A guide that gives the marker a short model answer and the points to look for."
+    },
+    {
+     "term": "Reliability",
+     "definition": "How consistently a test is marked. For subjective tests it depends on how clear the rubric is."
+    }
+   ],
+   "ur": [
+    {
+     "term": "انشائی ٹیسٹ",
+     "definition": "ایسا امتحان جس میں طالب علم نسبتاً طویل جواب لکھتا ہے اور جانچنے والا معیارِ جانچ یا نمبروں کی اسکیم کے مطابق اس کے معیار کا فیصلہ کرتا ہے۔"
+    },
+    {
+     "term": "کام",
+     "definition": "انشائی سوال کا وہ حصہ جو طالب علم کو بتاتا ہے کہ اسے کیا کرنا ہے اور جواب کتنا لمبا ہونا چاہیے۔"
+    },
+    {
+     "term": "نمونے کا جواب",
+     "definition": "انشائی سوال کا وہ حصہ جو دکھاتا ہے کہ ایک اچھا جواب کیسا ہوتا ہے۔"
+    },
+    {
+     "term": "معیارِ جانچ",
+     "definition": "انشائی سوال کا وہ حصہ جو بتاتا ہے کہ کن خصوصیات پر نمبر دیے جائیں گے اور ہر خصوصیت کے کتنے نمبر ہیں۔"
+    },
+    {
+     "term": "تجزیاتی معیارِ جانچ",
+     "definition": "ایسا معیارِ جانچ جو جواب کو مختلف معیارات میں تقسیم کرتا ہے اور ہر معیار کے لیے نمبروں کی حد مقرر کرتا ہے۔"
+    },
+    {
+     "term": "نمبروں کی اسکیم",
+     "definition": "ممتحن کے لیے ایک رہنما جو اسے ایک مختصر نمونے کا جواب اور جانچنے کے اہم نکات فراہم کرتی ہے۔"
+    },
+    {
+     "term": "اعتماديت",
+     "definition": "ٹیسٹ کی نمبر دہی کتنی یکساں ہے۔ انشائی ٹیسٹ میں اس کا انحصار اس بات پر ہے کہ معیارِ جانچ کس قدر واضح ہے۔"
+    }
+   ]
+  }
+ }
+}
