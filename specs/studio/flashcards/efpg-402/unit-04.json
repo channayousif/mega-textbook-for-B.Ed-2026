@@ -1,0 +1,372 @@
+{
+ "course": "EFPG-402",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Teaching aid",
+     "definition": "Any instructional material, object, model, graphic or digital device that a teacher uses to make learning meaningful, active and concrete."
+    },
+    {
+     "term": "Cone of experience",
+     "definition": "Edgar Dale's (1969) arrangement of instructional media on a continuum, from direct concrete experiences at the base to abstract symbols at the apex."
+    },
+    {
+     "term": "Direct purposeful experiences",
+     "definition": "The base of Dale's cone: pupils touch, measure and test real materials themselves."
+    },
+    {
+     "term": "Contrived experiences",
+     "definition": "The level of working models, cutaways, demonstrations or improvised simulators, used when direct reality is too dangerous, huge or inaccessible."
+    },
+    {
+     "term": "Visual and auditory media",
+     "definition": "Charts, wall diagrams, video clips, animations and photographs that visually represent processes."
+    },
+    {
+     "term": "Verbal symbols",
+     "definition": "The apex of Dale's cone: abstract terminology, formulas and textbook prose."
+    },
+    {
+     "term": "Long-term retention",
+     "definition": "Information received through several senses (seeing, touching, hearing, manipulating) forms richer neural connections than purely verbal transmission."
+    },
+    {
+     "term": "Inclusive, equitable learning",
+     "definition": "Visual and tangible aids let learners who struggle with complex textbook prose grasp core scientific ideas in multilingual classrooms."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تدریسی معاون",
+     "definition": "ہر وہ تعلیمی مواد، شے، ماڈل، خاکہ یا ڈیجیٹل آلہ جسے استاد سیکھنے کے عمل کو بامعنی، فعال اور ٹھوس بنانے کے لیے استعمال کرتا ہے۔"
+    },
+    {
+     "term": "مخروطِ تجربہ",
+     "definition": "ایڈگر ڈیل (1969) کا تعلیمی ذرائع کو ایک تسلسل میں ترتیب دینے کا نمونہ، جس کی بنیاد پر ٹھوس براہِ راست تجربات اور چوٹی پر تجریدی علامات ہیں۔"
+    },
+    {
+     "term": "براہِ راست بامقصد تجربات",
+     "definition": "ڈیل کے مخروط کی بنیاد: طلبہ حقیقی اشیاء کو خود چھو کر، ناپ کر اور جانچ کر سیکھتے ہیں۔"
+    },
+    {
+     "term": "تیار کردہ تجربات",
+     "definition": "فعال ماڈلز، اندرونی کٹاؤ، عملی مظاہروں یا خود ساختہ آلات کی سطح، جو اس وقت استعمال ہوتی ہے جب براہِ راست حقیقت بہت خطرناک، بہت بڑی یا ناقابلِ رسائی ہو۔"
+    },
+    {
+     "term": "بصری اور سماعتی ذرائع",
+     "definition": "چارٹس، تصویری خاکے، ویڈیو کلپس، اینیمیشنز اور تصاویر جو عمل کو بصری طور پر ظاہر کرتی ہیں۔"
+    },
+    {
+     "term": "لفظی اور تحریری علامات",
+     "definition": "ڈیل کے مخروط کی چوٹی: تجریدی اصطلاحات، فارمولے اور درسی کتاب کی تحریر۔"
+    },
+    {
+     "term": "دیرپا برقراری",
+     "definition": "متعدد حسی راستوں (دیکھنا، چھونا، سننا اور ہاتھوں سے استعمال کرنا) سے حاصل معلومات خالصتاً زبانی ترسیل کے مقابلے میں دماغ میں زیادہ گہرے روابط بناتی ہے۔"
+    },
+    {
+     "term": "شمولیتی اور منصفانہ تعلیم",
+     "definition": "بصری اور ٹھوس معاونات کثیر لسانی کلاس رومز میں ان طلبہ کو بنیادی سائنسی تصورات سمجھنے میں مدد دیتی ہیں جو پیچیدہ درسی عبارت میں دشواری محسوس کرتے ہیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Test tube",
+     "definition": "Thin cylindrical glassware used for heating, mixing and observing chemical reactions on a small scale. Hold it with a wooden holder."
+    },
+    {
+     "term": "Bumping",
+     "definition": "Sudden boiling eruption in a heated test tube. Heating gently along the side while swirling the liquid prevents it."
+    },
+    {
+     "term": "Beaker",
+     "definition": "Flat-bottomed vessel for holding, mixing and roughly estimating liquid volumes. Heat it on a wire gauze over a tripod stand."
+    },
+    {
+     "term": "Graduated measuring cylinder",
+     "definition": "Narrow calibrated vessel for determining exact liquid volumes in cm³ or mL. It must never be heated."
+    },
+    {
+     "term": "Meniscus",
+     "definition": "The curved liquid surface in a measuring cylinder. For aqueous solutions the reading is taken at its bottom, with the eye level with the surface."
+    },
+    {
+     "term": "Parallax error",
+     "definition": "A reading error that occurs whenever the line of sight is not perpendicular to the instrument scale."
+    },
+    {
+     "term": "Spirit burner",
+     "definition": "Safe, low-temperature heat source fuelled by methylated spirits. Never leave it lit and unattended; put out the flame with the cap, never by blowing."
+    },
+    {
+     "term": "Spring balance",
+     "definition": "Instrument that measures gravitational force and friction in newtons. Check that the indicator is at zero before attaching a load."
+    },
+    {
+     "term": "Gravity filtration",
+     "definition": "A common practical set-up using a retort stand, ring clamp, glass funnel and filter paper to separate a cloudy mixture into a receiver beaker."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ٹیسٹ ٹیوب",
+     "definition": "شیشے کی پتلی نلی جو چھوٹے پیمانے پر کیمیائی تعاملات کو گرم کرنے، ملانے اور مشاہدہ کرنے کے لیے استعمال ہوتی ہے۔ اسے لکڑی کے ہولڈر سے پکڑیں۔"
+    },
+    {
+     "term": "ابلنے کا جھٹکا (bumping)",
+     "definition": "گرم کی جانے والی ٹیسٹ ٹیوب میں اچانک ابال کا پھوٹنا۔ ٹیوب کو کنارے سے آہستہ گرم کرنے اور مائع کو گھمانے سے اس سے بچاؤ ہوتا ہے۔"
+    },
+    {
+     "term": "بیکر",
+     "definition": "چپٹی بنیاد والا برتن جو مائعات رکھنے، ملانے اور اندازاً حجم معلوم کرنے کے لیے ہے۔ اسے تپائی اسٹینڈ پر تار کی جالی رکھ کر گرم کریں۔"
+    },
+    {
+     "term": "گریجویٹڈ پیمائشی سلنڈر",
+     "definition": "باریک نشان زدہ برتن جو cm³ یا mL میں مائعات کے درست حجم کے تعین کے لیے ہے۔ اسے کبھی گرم نہ کریں۔"
+    },
+    {
+     "term": "ہلالہ (meniscus)",
+     "definition": "پیمائشی سلنڈر میں مائع کی گھماؤ دار سطح۔ پانی کے محلول میں ریڈنگ اس کے نچلے حصے پر، آنکھ کو سطح کے برابر رکھ کر لی جاتی ہے۔"
+    },
+    {
+     "term": "زاویہ نگاہ کی غلطی (parallax error)",
+     "definition": "پڑھنے کی وہ غلطی جو اس وقت ہوتی ہے جب نظر کی لکیر آلے کے پیمانے پر عمودی نہ ہو۔"
+    },
+    {
+     "term": "اسپرٹ لیمپ",
+     "definition": "میتھائیلیٹڈ اسپرٹ سے جلنے والا محفوظ، کم تپش والا حرارتی ذریعہ۔ جلتا چھوڑ کر نہ جائیں؛ شعلہ ڈھکن سے بجھائیں، پھونک سے نہیں۔"
+    },
+    {
+     "term": "اسپرنگ بیلنس",
+     "definition": "نیوٹن میں کششِ ثقل کی قوت اور رگڑ ناپنے کا آلہ۔ بوجھ لٹکانے سے پہلے تصدیق کریں کہ سوئی صفر پر ہے۔"
+    },
+    {
+     "term": "گریویٹی فلٹریشن",
+     "definition": "ریٹارٹ اسٹینڈ، رنگ کلیمپ، شیشے کی کیف اور فلٹر پیپر سے گدلے آمیزے کو بیکر میں چھاننے کا عام عملی انتظام۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Low-cost teaching aids",
+     "definition": "Instructional devices that teachers and pupils build from readily available local, recycled or inexpensive everyday items."
+    },
+    {
+     "term": "Five-step design cycle",
+     "definition": "The deliberate process for making an aid: identify the SLO, source safe local materials, build a prototype, test and calibrate, then teach, involve and reflect."
+    },
+    {
+     "term": "Student Learning Outcome (SLO)",
+     "definition": "The exact scientific principle or mechanism pupils must understand. An aid must serve a specific one, not just look attractive."
+    },
+    {
+     "term": "Prototype",
+     "definition": "A working model built for mechanical stability and durability, whose moving parts operate smoothly under repeated pupil handling."
+    },
+    {
+     "term": "Working lung model",
+     "definition": "A plastic bottle, balloons and straw model showing how thoracic volume and diaphragm movement change lung air pressure."
+    },
+    {
+     "term": "Simple circuit tester",
+     "definition": "A dry cell, small bulb, paper clips and wire scraps on cardboard, used to test whether everyday objects conduct electricity."
+    },
+    {
+     "term": "Pinhole camera",
+     "definition": "A shoebox with a pinhole at one end and tracing paper at the other. It shows that light travels in straight lines and forms inverted real images."
+    },
+    {
+     "term": "Liquid density column",
+     "definition": "A jar of honey, coloured water and cooking oil. Immiscible liquids form layers by relative density."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کم خرچ تدریسی معاونات",
+     "definition": "وہ تعلیمی آلات جو اساتذہ اور طلبہ باآسانی دستیاب مقامی، ری سائیکل شدہ یا سستی روزمرہ اشیاء سے بناتے ہیں۔"
+    },
+    {
+     "term": "پانچ مرحلہ جاتی ڈیزائن دائرہ",
+     "definition": "معاون بنانے کا سوچا سمجھا عمل: SLO کا تعین، محفوظ مقامی اشیاء کا حصول، پروٹوٹائپ کی تعمیر، آزمائش اور جانچ، پھر تدریس، شمولیت اور تامل۔"
+    },
+    {
+     "term": "نتیجہ ہائے تعلم (SLO)",
+     "definition": "وہ مخصوص سائنسی اصول یا میکانزم جو طلبہ کو سمجھنا ہے۔ معاون کو کسی مخصوص نتیجے کی خدمت کرنی چاہیے، صرف خوبصورت نظر آنا کافی نہیں۔"
+    },
+    {
+     "term": "پروٹوٹائپ",
+     "definition": "میکانیکل استحکام اور پائیداری کے ساتھ بنایا گیا فعال ماڈل، جس کے متحرک حصے طلبہ کے بار بار استعمال میں روانی سے کام کرتے ہیں۔"
+    },
+    {
+     "term": "پھیپھڑوں کا فعال ماڈل",
+     "definition": "پلاسٹک کی بوتل، غبارے اور اسٹرا سے بنا ماڈل جو دکھاتا ہے کہ چھاتی کا حجم اور ڈایافرام کی حرکت پھیپھڑوں میں ہوا کے دباؤ کو کیسے بدلتی ہے۔"
+    },
+    {
+     "term": "سادہ برقی سرکٹ ٹیسٹر",
+     "definition": "گتے پر ڈرائی سیل، چھوٹے بلب، پیپر کلپس اور تار کے ٹکڑوں سے بنا آلہ جو جانچتا ہے کہ روزمرہ اشیاء بجلی کی موصل ہیں یا نہیں۔"
+    },
+    {
+     "term": "پن ہول کیمرہ",
+     "definition": "جوتوں کے ڈبے سے بنا کیمرہ جس کے ایک سرے پر باریک سوراخ اور دوسرے پر ٹریسنگ پیپر ہے۔ یہ ثابت کرتا ہے کہ روشنی سیدھی لکیروں میں چلتی اور الٹا حقیقی عکس بناتی ہے۔"
+    },
+    {
+     "term": "مائعات کی کثافت کا کالم",
+     "definition": "شہد، رنگین پانی اور کھانے کے تیل کا جار۔ نہ ملنے والے مائعات اپنی اضافی کثافت کے مطابق تہیں بناتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Information and Communication Technology (ICT)",
+     "definition": "Digital hardware, software, multimedia resources and connectivity that support teaching and learning."
+    },
+    {
+     "term": "Interactive digital simulation",
+     "definition": "Open educational software, such as PhET, that lets learners change variables in a virtual environment."
+    },
+    {
+     "term": "Video demonstrations and animations",
+     "definition": "Curated videos that present rare, hazardous, extreme or microscopic processes."
+    },
+    {
+     "term": "Data logger",
+     "definition": "An electronic probe connected to a computer or microcontroller that records temperature, light, sound or pH continuously and plots graphs automatically."
+    },
+    {
+     "term": "Offline simulation storage",
+     "definition": "Downloading simulations and videos onto USB drives or memory cards while internet is available so they run without a live connection."
+    },
+    {
+     "term": "Kinesthetic role-play",
+     "definition": "When power fails, pupils act as vibrating particles in solids, liquids and gases in place of a particle simulation."
+    },
+    {
+     "term": "Printed classification keys",
+     "definition": "Printed dichotomous plant and insect charts on display boards, used instead of mobile species apps."
+    },
+    {
+     "term": "When to use digital ICT",
+     "definition": "Use it for phenomena that are too small, too vast, too dangerous, or too fast or too slow to observe directly."
+    },
+    {
+     "term": "When to use real physical materials",
+     "definition": "Use them when learning needs manipulative skill, direct sensory evidence, authentic measurement reality or collaborative physical interaction."
+    }
+   ],
+   "ur": [
+    {
+     "term": "معلوماتی و مواصلاتی ٹیکنالوجی (آئی سی ٹی)",
+     "definition": "ڈیجیٹل ہارڈ ویئر، سافٹ ویئر، ملٹی میڈیا وسائل اور نیٹ ورک جو تدریس اور سیکھنے کے عمل کو سہارا دیتے ہیں۔"
+    },
+    {
+     "term": "انٹرایکٹو ڈیجیٹل سمولیشن",
+     "definition": "اوپن تعلیمی سافٹ ویئر، جیسے PhET، جو سیکھنے والوں کو ورچوئل ماحول میں متغیرات بدلنے دیتا ہے۔"
+    },
+    {
+     "term": "ویڈیو مظاہرے اور اینیمیشنز",
+     "definition": "منتخب ویڈیو وسائل جو نایاب، خطرناک، شدید یا خردبینی عمل کو پیش کرتے ہیں۔"
+    },
+    {
+     "term": "ڈیٹا لاگر",
+     "definition": "کمپیوٹر یا مائیکرو کنٹرولر سے جڑا الیکٹرانک پروب جو درجہ حرارت، روشنی، آواز یا pH کو مسلسل ریکارڈ کرتا اور خود بخود گراف بناتا ہے۔"
+    },
+    {
+     "term": "آف لائن سمولیشن اسٹوریج",
+     "definition": "انٹرنیٹ دستیاب ہونے پر سمولیشنز اور ویڈیوز کو یو ایس بی ڈرائیو یا میموری کارڈ میں ڈاؤن لوڈ کرنا تاکہ وہ انٹرنیٹ کے بغیر چل سکیں۔"
+    },
+    {
+     "term": "حرکی کردار نبھانے کے ماڈلز",
+     "definition": "بجلی جانے پر ذرات کی سمولیشن کی جگہ طلبہ ٹھوس، مائع اور گیس میں کانپتے ذرات بن کر خود حرکت کرتے ہیں۔"
+    },
+    {
+     "term": "پرنٹ شدہ شناختی کنجیاں",
+     "definition": "پودوں اور کیڑے مکوڑوں کے پرنٹ شدہ چارٹس جو ڈسپلے بورڈز پر لگائے جاتے ہیں اور موبائل ایپس کا متبادل ہیں۔"
+    },
+    {
+     "term": "ڈیجیٹل آئی سی ٹی کب استعمال کریں",
+     "definition": "اسے ان مظاہر کے لیے استعمال کریں جو بہت چھوٹے، بہت وسیع، بہت خطرناک، یا بہت تیز یا بہت سست ہوں۔"
+    },
+    {
+     "term": "حقیقی مادی اشیاء کب استعمال کریں",
+     "definition": "انہیں اس وقت استعمال کریں جب سیکھنے کے لیے حرکی اور عملی مہارت، براہِ راست حسی شواہد، پیمائش کی حقیقی صورتِ حال یا گروہی باہمی تعامل درکار ہو۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Community resources",
+     "definition": "Authentic learning sites in every village, town and city, such as farms, clinics, workshops, canals and kilns, that connect curriculum outcomes to local life."
+    },
+    {
+     "term": "Science field trip",
+     "definition": "An instructional investigation conducted outside the classroom, not a recreational picnic."
+    },
+    {
+     "term": "Pre-trip planning",
+     "definition": "The teacher visits the site, secures written parental consent and approval, assesses risks and prepares a pupil enquiry worksheet."
+    },
+    {
+     "term": "On-site investigation",
+     "definition": "Pupils work in supervised small groups, recording data, collecting safe specimens, sketching and interviewing local practitioners."
+    },
+    {
+     "term": "Post-trip debrief",
+     "definition": "After the visit the teacher leads a discussion, helps pupils analyse their data and links observations back to the textbook SLOs."
+    },
+    {
+     "term": "School science exhibition",
+     "definition": "An educational event where pupils display self-constructed models, investigative projects and demonstrations. It builds enquiry skills, speaking confidence and scientific literacy."
+    },
+    {
+     "term": "Four phases of an exhibition",
+     "definition": "Preparation and problem selection, project development and testing, exhibition day, and reflection and debriefing after the event."
+    },
+    {
+     "term": "Secchi disc",
+     "definition": "A homemade disc used on a canal visit to measure water transparency."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کمیونٹی وسائل",
+     "definition": "ہر گاؤں، قصبے اور شہر میں موجود مستند تعلیمی مقامات، جیسے فارم، کلینک، ورکشاپس، نہریں اور بھٹے، جو نصابی نتائج کو مقامی زندگی سے جوڑتے ہیں۔"
+    },
+    {
+     "term": "سائنس فیلڈ ٹرپ",
+     "definition": "کلاس روم سے باہر کی جانے والی ایک تعلیمی تحقیق، نہ کہ تفریحی پکنک۔"
+    },
+    {
+     "term": "ٹرپ سے پہلے کی منصوبہ بندی",
+     "definition": "استاد پہلے جگہ کا دورہ کرتا ہے، والدین کی تحریری رضامندی اور اجازت حاصل کرتا ہے، خطرات کا جائزہ لیتا ہے اور طلبہ کے لیے تحقیقی ورک شیٹ تیار کرتا ہے۔"
+    },
+    {
+     "term": "موقع پر تحقیق",
+     "definition": "طلبہ نگرانی میں چھوٹے گروہوں میں ڈیٹا ریکارڈ کرتے، محفوظ نمونے جمع کرتے، خاکے بناتے اور مقامی پیشہ ور افراد سے انٹرویو کرتے ہیں۔"
+    },
+    {
+     "term": "ٹرپ کے بعد کا مباحثہ",
+     "definition": "دورے کے فوراً بعد استاد مباحثے کی قیادت کرتا ہے، طلبہ کو ڈیٹا کے تجزیے میں مدد دیتا ہے اور مشاہدات کو درسی کتاب کے نتائجِ تعلم سے جوڑتا ہے۔"
+    },
+    {
+     "term": "اسکول سائنس نمائش",
+     "definition": "ایک تعلیمی تقریب جہاں طلبہ اپنے تیار کردہ ماڈلز، تحقیقی منصوبے اور مظاہرے پیش کرتے ہیں۔ یہ تحقیقی مہارتیں، گفتگو کا اعتماد اور سائنسی خواندگی پیدا کرتی ہے۔"
+    },
+    {
+     "term": "نمائش کے چار مراحل",
+     "definition": "تیاری اور مسئلے کا انتخاب، پراجیکٹ کی تعمیر اور جانچ، نمائش کا دن، اور تقریب کے بعد تامل اور اختتامی جائزہ۔"
+    },
+    {
+     "term": "سیکی ڈسک (Secchi disc)",
+     "definition": "نہر کے دورے میں پانی کی شفافیت ناپنے کے لیے استعمال ہونے والی ہاتھ سے بنی ڈسک۔"
+    }
+   ]
+  }
+ }
+}
