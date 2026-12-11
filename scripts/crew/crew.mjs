@@ -38,7 +38,7 @@ import { weekId, local, harvestSlot, slotsBetween, harvestDue, distillDue, maint
 import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
-import { noteIdle, exceptionLines } from './idle.mjs';
+import { noteIdle, exceptionLines, healthAfterSuccess } from './idle.mjs';
 import { outside as envelopeOutside, envelopeWhy } from './envelope.mjs';
 import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
 import { checkoutFacts, checkoutLine } from './checkout.mjs';
@@ -1027,6 +1027,7 @@ function cool(health, worker, reason) {
   const h = health[worker] || {};
   const strikes = (h.strikes || 0) + 1;
   const mins = Math.max(COOLDOWN_MIN[Math.min(strikes, COOLDOWN_MIN.length) - 1], resetMinutes(reason) ?? 0);
+  if (h.state === 'down') return mins; // paused: a limit hit by a job still running on it must not turn the pause into a cooling that expires
   health[worker] = { state: 'cooling', strikes, until: new Date(Date.now() + mins * 60000).toISOString(), last_error: reason.slice(-300) };
   return mins;
 }
@@ -1317,7 +1318,7 @@ function reapOne(board, health, events, j) {
   }
   const result = code === 0 ? finishSuccess(board, j, logText) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
   if (result.ok) {
-    health[j.worker] = { state: 'ok', strikes: 0 };
+    health[j.worker] = healthAfterSuccess(health[j.worker]);
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
     if (j.stage === 'pr_review') { recordPrReview(board, j, result.verdict, result.summary, events); return; }
     if (j.parent) {
