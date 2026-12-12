@@ -1,0 +1,318 @@
+{
+  "course": "EFMP-302",
+  "unit": 5,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Issues and Challenges in the Teaching Profession",
+    "ur": "تدریسی پیشے کے مسائل اور چیلنج"
+  },
+  "subtitle": {
+    "en": "EFMP-302 Teaching Profession, Unit 5",
+    "ur": "EFMP-302 پیشہ تدریس، یونٹ 5"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 5.1: The conditions you will actually teach in",
+        "ur": "موضوع 5.1: وہ حالات جن میں آپ اصل میں پڑھائیں گے"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "What actually consumes a teacher's week",
+        "ur": "استاد کا ہفتہ عملاً کن کاموں میں گزرتا ہے"
+      },
+      "figure": "/img/figures/efmp-302/unit-05/fig-U5-1",
+      "caption": {
+        "en": "The invisible parts of the job are the parts that expand.",
+        "ur": "کام کے جو حصے باہر سے نظر نہیں آتے، وہی بڑھتے جاتے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Workload falls hardest on those who care most",
+        "ur": "کام کا بوجھ سب سے زیادہ پرواہ کرنے والوں پر"
+      },
+      "points": {
+        "en": [
+          "The invisible parts of the job expand",
+          "The elastic parts land on whoever absorbs them",
+          "Preparation is dropped first: no external deadline",
+          "Official workload and actual workload diverge"
+        ],
+        "ur": [
+          "کام کے جو حصے باہر سے نظر نہیں آتے وہ بڑھتے رہتے ہیں",
+          "اضافی کام وہی سنبھالتا ہے جو آمادہ ہو",
+          "تیاری پہلے چھوٹتی ہے: اس کی کوئی بیرونی آخری تاریخ نہیں",
+          "سرکاری اور اصل کام کا بوجھ الگ ہو جاتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Stress is episodic; burnout is chronic",
+        "ur": "دباؤ وقتاً فوقتاً، تھکن مسلسل"
+      },
+      "points": {
+        "en": [
+          "Stress resolves when the demand passes or resources arrive",
+          "Burnout has three dimensions: exhaustion, cynicism, reduced accomplishment",
+          "It comes from the balance of demands and resources",
+          "Cynicism is the dimension that looks like competence"
+        ],
+        "ur": [
+          "دباؤ ختم ہو جاتا ہے جب تقاضا گزرے یا وسائل پہنچ جائیں",
+          "تھکن کے تین پہلو: تھکن، بے دلی، کامیابی کے احساس میں کمی",
+          "یہ تقاضوں اور وسائل کے توازن سے آتی ہے",
+          "بے دلی وہ پہلو ہے جو مہارت معلوم ہوتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Resources, multilingual and multi-grade classrooms",
+        "ur": "وسائل، کثیر اللسانی اور کثیر درجاتی جماعتیں"
+      },
+      "points": {
+        "en": [
+          "Missing resources: physical, human, instructional, structural",
+          "The last two are the most underestimated",
+          "Multilingual: a real load, easily misread as low ability",
+          "Multi-grade teaching is a distinct, barely taught skill"
+        ],
+        "ur": [
+          "غیر موجود وسائل: مادی، انسانی، تدریسی، ساختی",
+          "آخری دو سب سے کم سمجھے جاتے ہیں",
+          "کثیر اللسانی: حقیقی بوجھ، آسانی سے کم صلاحیت سمجھا جاتا ہے",
+          "کثیر درجاتی تدریس الگ مہارت ہے، شاید ہی پڑھائی جائے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 5.2: What is asked of you, and by whom",
+        "ur": "موضوع 5.2: آپ سے کیا مانگا جاتا ہے، اور کون مانگتا ہے"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Six parties, each measuring something else",
+        "ur": "چھ فریق، ہر ایک کچھ اور ناپتا ہے"
+      },
+      "figure": "/img/figures/efmp-302/unit-05/fig-U5-3",
+      "caption": {
+        "en": "What each party wants is not what it measures.",
+        "ur": "ہر فریق جو چاہتا ہے وہ اس چیز سے مختلف ہے جو وہ ناپتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Accountability without autonomy",
+        "ur": "خود مختاری کے بغیر جوابدہی"
+      },
+      "points": {
+        "en": [
+          "The case for accountability is sound",
+          "It does not by itself make the measured work easier",
+          "What is measured becomes what is done",
+          "Effort moves from the work to the record of the work"
+        ],
+        "ur": [
+          "جوابدہی کا دعویٰ مضبوط ہے",
+          "یہ بذاتِ خود ناپے گئے کام کو آسان نہیں بناتی",
+          "جو ناپا جاتا ہے وہی کیا جاتا ہے",
+          "محنت کام سے کام کے ریکارڈ کی طرف جاتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Status is not the same as recognition",
+        "ur": "مقام اور پذیرائی ایک نہیں"
+      },
+      "points": {
+        "en": [
+          "Teaching's status is uneven rather than simply low",
+          "Status shapes who enters the profession",
+          "Practice shapes the recognition a community extends",
+          "Conflating the two says nothing a teacher does matters"
+        ],
+        "ur": [
+          "تدریس کا مقام محض کم نہیں، غیر ہموار ہے",
+          "مقام طے کرتا ہے پیشے میں کون آتا ہے",
+          "روزمرہ عمل برادری کی پذیرائی بناتا ہے",
+          "دونوں کو ملانا یہ کہتا ہے کہ استاد کا کوئی عمل اثر نہیں ڈالتا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 5.3: Professionalism in the digital age",
+        "ur": "موضوع 5.3: ڈیجیٹل دور میں پیشہ واریت"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Judge each use, not technology itself",
+        "ur": "ٹیکنالوجی کو نہیں، ہر استعمال کا جائزہ لیں"
+      },
+      "points": {
+        "en": [
+          "Almost none of the pressure comes from a question about learning",
+          "Educational technology does some things well, many poorly, none automatically",
+          "What does it add that was not possible before?",
+          "What does it cost, and what does it replace that was working?"
+        ],
+        "ur": [
+          "دباؤ کا تقریباً کچھ بھی سیکھنے کے سوال سے نہیں نکلتا",
+          "تعلیمی ٹیکنالوجی کچھ کام اچھے کرتی ہے، بہت سے ناقص، کوئی خود بخود نہیں",
+          "وہ کیا شامل کرتا ہے جو پہلے سے ممکن نہ تھا؟",
+          "اس کی لاگت کیا ہے، اور وہ کس کام کر رہی چیز کی جگہ لیتا ہے؟"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Four uses, judged by three questions",
+        "ur": "چار استعمال، تین سوالوں کے ساتھ"
+      },
+      "figure": "/img/figures/efmp-302/unit-05/fig-U5-5",
+      "caption": {
+        "en": "What it adds, what it costs, what it replaces that was working.",
+        "ur": "وہ کیا شامل کرتا ہے، اس کی لاگت کیا ہے، اور کس کام کر رہی چیز کی جگہ لیتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Obligations do not change with the medium",
+        "ur": "ذریعہ بدلنے سے ذمہ داریاں نہیں بدلتیں"
+      },
+      "points": {
+        "en": [
+          "Private messaging with pupils: the default is no",
+          "Class groups exclude, expand availability, and are permanent",
+          "Personal accounts carry professional consequence",
+          "Pupil data and images are not yours to circulate"
+        ],
+        "ur": [
+          "شاگردوں کے ساتھ نجی رابطہ: بنیادی اصول گریز ہے",
+          "جماعتی گروپ خارج کرتے ہیں، دستیابی بڑھاتے ہیں، مستقل رہتے ہیں",
+          "ذاتی اکاؤنٹس کے پیشہ ورانے نتائج ہوتے ہیں",
+          "شاگردوں کا ڈیٹا اور تصویریں پھیلانے کے لیے آپ کی نہیں ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 5.4: Responding: growth rather than endurance",
+        "ur": "موضوع 5.4: جواب: برداشت نہیں، ترقی"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "What you control, what you can influence",
+        "ur": "جو اختیار میں ہے، جس پر اثر ڈال سکتے ہیں"
+      },
+      "figure": "/img/figures/efmp-302/unit-05/fig-U5-7",
+      "caption": {
+        "en": "Most frustration comes from effort spent in the third region.",
+        "ur": "بیشتر پیشہ ورانہ مایوسی تیسرے حلقے میں لگی محنت سے آتی ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Resilience alone is not the answer",
+        "ur": "لچک اکیلی جواب نہیں"
+      },
+      "points": {
+        "en": [
+          "Naming the third region does not make it acceptable",
+          "Resilience relocates a system's failure onto an individual",
+          "Adding a resource is a lever when removing a demand is not",
+          "Resources available: an honest colleague, a method, knowing the content"
+        ],
+        "ur": [
+          "تیسرا حلقہ اختیار سے باہر ہے، یہ اسے قابلِ قبول نہیں بناتا",
+          "لچک نظام کی ناکامی کو فرد پر منتقل کرتی ہے",
+          "تقاضا کم نہ ہو تو وسیلہ بڑھانا راستہ ہے",
+          "دستیاب وسائل: دیانتدار ساتھی، کام کم کرنے والا طریقہ، مواد کی سمجھ"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Turn one challenge into one change",
+        "ur": "ایک چیلنج کو ایک تبدیلی میں بدلیں"
+      },
+      "points": {
+        "en": [
+          "Name the challenge precisely",
+          "Place it honestly across the three regions",
+          "Choose the smallest change that touches it",
+          "Decide the evidence in advance, act, and check"
+        ],
+        "ur": [
+          "چیلنج کا ٹھیک نام لیجیے",
+          "دیانتداری سے تین حلقوں میں رکھیے",
+          "سب سے چھوٹی تبدیلی چنیے جو اس پر اثر ڈالے",
+          "شہادت پہلے طے کیجیے، عمل کیجیے، جانچیے"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What is actually within your reach",
+        "ur": "جو اصل میں آپ کے لیے ممکن ہے"
+      },
+      "points": {
+        "en": [
+          "See the invisible work",
+          "Ask what is measured and what is supplied",
+          "Place the challenge honestly",
+          "Change one thing small enough to start"
+        ],
+        "ur": [
+          "نظر نہ آنے والے کام کو دیکھیے",
+          "پوچھیے کہ کیا ناپا جاتا ہے اور کیا فراہم ہوتا ہے",
+          "چیلنج کو دیانتداری سے رکھیے",
+          "ایک ایسی چھوٹی تبدیلی کریں جس سے آغاز ہو سکے"
+        ]
+      }
+    }
+  ]
+}
