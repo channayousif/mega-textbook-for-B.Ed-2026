@@ -131,8 +131,14 @@ export function phrSignals(text, source, at) {
 // as `fn sources` (2026-11-04 digest C5: 12 such clusters; maintenance M4 of 2026-W45). Desk
 // reviews also write an unnumbered rubric area (`Assessment: `, `Sources/citations: `) or a status
 // carry-forward (`Prior finding 2 partly unresolved: `, `Carry-forward prior finding 1: `), in any
-// case (2026-11-10 digest C2: 21 signals in 7 clusters; maintenance M3 of 2026-W46).
-const FINDING_LABEL = /^(?:(?:[FPR]|A-)\d+(?:,?\s+(?:blocking|uncertain|advisory))?(?:,?\s+[a-z][\w-]*)?|(?:sources|pedagogy|assessment|accessibility|authority|readability|structure|language)(?:\/\w+)?|Previous finding \d+|Prior finding \d+ (?:remains|(?:partly )?unresolved)|Carry-forward prior finding \d+|P\d+ carried):\s+/i;
+// case (2026-11-10 digest C2: 21 signals in 7 clusters; maintenance M3 of 2026-W46). The 2026-12-10
+// reports add three prefix forms: a label closed by a period (`ASSESSMENT. `), a label with a
+// parenthetical (`ASSESSMENT (production data, not MDX). `) and a file locator used as the label
+// (`topic-02.mdx: `). The old pattern kept the label alone, so `SOURCES` fell under the 8-character
+// minimum in `signal` and 17 open findings never reached a cluster (2026-12-11 digest C5;
+// 2026-W50 M3). Accept a `.` or `:` after the label, an optional parenthetical, and a file locator
+// as the label, then keep the clause that follows.
+const FINDING_LABEL = /^(?:(?:[FPR]|A-)\d+(?:,?\s+(?:blocking|uncertain|advisory))?(?:,?\s+[a-z][\w-]*)?|(?:sources|pedagogy|assessment|accessibility|authority|readability|structure|language)(?:\/\w+)?|Previous finding \d+|Prior finding \d+ (?:remains|(?:partly )?unresolved)|Carry-forward prior finding \d+|P\d+ carried|[\w][\w./-]*\.(?:mdx|md|markdown|txt|json|csv|ya?ml|html?|svg|png|webp|jpe?g|gif|pdf|tsx?|jsx?|mjs|cjs|css))(?:\s+\([^)\n]{0,80}\))?[.:]\s+/i;
 
 /** The clause of a finding's message that names the defect, after one leading label. */
 export function findingClause(message) {

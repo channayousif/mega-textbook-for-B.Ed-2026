@@ -79,6 +79,20 @@ test('reviewSignals strips unnumbered rubric areas and status carry-forwards, in
   assert.equal(findingClause('Assessment: Pedagogy: the bank is short'), 'Pedagogy');
 });
 
+test('reviewSignals reads a label closed by a period, a parenthetical or a file locator (2026-12-11 C5, 2026-W50 M3)', () => {
+  const sigs = (...messages) => reviewSignals({ findings: messages.map((message) => ({ message })) }, 'g3:x', 't').map((s) => s.text);
+  assert.deepEqual(sigs(
+    'ASSESSMENT. The MCQ key names option B for every item. Rebalance it.',
+    'SOURCES. The waw of the oath is taught as "and". Fix it.',
+    'ASSESSMENT (production data, not MDX). The live quiz still serves the old bank. Re-import it.',
+    'topic-02.mdx: yawm is described as masculine. Fix it.',
+  ), ['The MCQ key names option B for every item', 'The waw of the oath is taught as "and"',
+    'The live quiz still serves the old bank', 'yawm is described as masculine']);
+  // A label-only message under the 8-character minimum is still dropped by `signal`.
+  assert.deepEqual(reviewSignals({ findings: [{ message: 'SOURCES. ' }] }, 'g3:x', 't'), []);
+  assert.deepEqual(sigs('ASSESSMENT. '), ['ASSESSMENT']);
+});
+
 test('boardSignals drops the handoff notes of intel_distill jobs but keeps their failures (2026-11-13 C2)', () => {
   const jobs = [
     { id: 'intel-2026-11-14', stage: 'intel_distill', feedback: 'the worker exited without committing any change',
