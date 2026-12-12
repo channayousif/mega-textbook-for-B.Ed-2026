@@ -27,7 +27,7 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-02/G2/20261212T152236246Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
-| Unit 2 | G4 ur-translation | ▢ | | Separate job |
+| Unit 2 | G4 ur-translation | ▢ | | Separate job; see translations/unit-02/handoff.md |
 | Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 2 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
