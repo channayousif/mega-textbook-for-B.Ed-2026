@@ -1,0 +1,262 @@
+{
+ "course": "GENG-301",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Purpose",
+     "definition": "The effect the writer wants to have on the reader. Every piece of writing has a purpose, and the writer should identify it before starting."
+    },
+    {
+     "term": "To inform",
+     "definition": "Present facts, explain a topic and help the reader understand something new. Its strategy is clarity, logical organization and evidence."
+    },
+    {
+     "term": "To analyze",
+     "definition": "Break a topic into parts and examine how they relate. Classification and cause and effect are analytical strategies."
+    },
+    {
+     "term": "To persuade",
+     "definition": "Argue for a position and convince the reader to accept it. Its strategy is a clear thesis, strong evidence and acknowledgment of counter-arguments."
+    },
+    {
+     "term": "To entertain",
+     "definition": "Engage the reader through storytelling, humour or vivid description. Its strategy is anecdotes, varied sentence rhythm and concrete detail."
+    },
+    {
+     "term": "Key words",
+     "definition": "Words in a writing task that signal its purpose, such as explain, describe or outline for inform, analyze, compare or evaluate for analyze, argue, defend or recommend for persuade, and reflect, narrate or share for entertain."
+    },
+    {
+     "term": "Strategy",
+     "definition": "The approach a writer uses to serve a purpose, matched to it: facts for informing, breaking a topic into parts for analyzing, arguing for persuading."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مقصد",
+     "definition": "مصنف کی طرف سے قاری پر مراد اثر۔ ہر تحریر کا ایک مقصد ہوتا ہے، اور مصنف کو شروع کرنے سے پہلے اسے پہچاننا چاہیے۔"
+    },
+    {
+     "term": "آگاہ کرنا",
+     "definition": "حقائق پیش کرنا، موضوع کی وضاحت کرنا اور قاری کو کسی نئی چیز سمجھنے میں مدد دینا۔ اس کی حکمتِ عمل وضاحت، منطقی ترتیب اور شواہد ہیں۔"
+    },
+    {
+     "term": "تجزیہ کرنا",
+     "definition": "موضوع کو حصوں میں تقسیم کرنا اور ان کے باہمی تعلق کا جائزہ لینا۔ درجہ بندی اور سبب و اثر تجزیاتی حکمتِ عمل ہیں۔"
+    },
+    {
+     "term": "قائل کرنا",
+     "definition": "کسی پوزیشن کے حق میں دلیل دینا اور قاری کو اسے قبول کرنے پر قائل کرنا۔ اس کی حکمتِ عمل واضح نظریہ، مضبوط شواہد اور مخالف دلائل کا اعتراف ہے۔"
+    },
+    {
+     "term": "تفریح کرنا",
+     "definition": "کہانی، مزاح یا واضح وصف کے ذریعے قاری کو مشغول رکھنا۔ اس کی حکمتِ عمل واقعات، جملوں کی متنوع رفتار اور واضح تفصیل ہیں۔"
+    },
+    {
+     "term": "کلیدی الفاظ",
+     "definition": "کام میں ایسے الفاظ جو مقصد بتاتے ہیں، جیسے آگاہ کرنے کے لیے وضاحت، بیان یا خاکہ، تجزیہ کے لیے تجزیہ، موازنہ یا جائزہ، قائل کرنے کے لیے دلیل، دفاع یا سفارش، اور تفریح کے لیے تدبر، بیان یا اشتراک۔"
+    },
+    {
+     "term": "حکمتِ عمل",
+     "definition": "مقصد پورا کرنے کے لیے مصنف جو ترکیب اپناتا ہے، جیسے آگاہ کرنے کے لیے حقائق، تجزیہ کے لیے موضوع کو حصوں میں تقسیم کرنا، اور قائل کرنے کے لیے دلیل دینا۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Formality",
+     "definition": "Avoiding contractions, slang and overly emotional language, and writing something like 'The evidence suggests' rather than 'I really think'."
+    },
+    {
+     "term": "Objectivity",
+     "definition": "Presenting evidence and reasoning rather than personal feeling; 'Research indicates that...' is stronger than 'I feel that...'."
+    },
+    {
+     "term": "Evidence-based reasoning",
+     "definition": "Supporting every factual claim with a source, example or data; an unsupported claim is just an opinion."
+    },
+    {
+     "term": "Citation",
+     "definition": "Giving the source when you use someone else's idea, data or words."
+    },
+    {
+     "term": "Hedging language",
+     "definition": "Words like suggests, may, appears to and in many cases that show you are not overclaiming. 'Homework may improve learning when it is short and specific' is more careful than 'Homework always improves learning'."
+    },
+    {
+     "term": "Structure",
+     "definition": "A clear introduction, an organized body and an explicit conclusion, which academic readers expect."
+    },
+    {
+     "term": "Academic conventions",
+     "definition": "The conventions academic readers expect: citation of sources, clear structure and hedging language."
+    }
+   ],
+   "ur": [
+    {
+     "term": "رسمیت",
+     "definition": "اختصارات، عامیانہ الفاظ اور حد سے زیادہ جذباتی زبان سے گریز کرنا، اور 'I really think' کے بجائے 'The evidence suggests' جیسی عبارت لکھنا۔"
+    },
+    {
+     "term": "غیر جانبداری",
+     "definition": "ذاتی احساس کے بجائے شواہد اور استدلال پیش کرنا؛ 'I feel that...' کے مقابلے میں 'Research indicates that...' مضبوط ہے۔"
+    },
+    {
+     "term": "شواہد پر مبنی استدلال",
+     "definition": "ہر حقیقی دعویٰ کو ماخذ، مثال یا اعدادوشمار سے سہارا دینا؛ بے سہارا دعویٰ صرف رائے ہے۔"
+    },
+    {
+     "term": "حوالہ نگاری",
+     "definition": "جب آپ کسی اور کا خیال، اعدادوشمار یا الفاظ استعمال کرتے ہیں تو ماخذ کا حوالہ دینا۔"
+    },
+    {
+     "term": "احتیاطی زبان",
+     "definition": "suggests، may، appears to اور in many cases جیسے الفاظ جو دکھاتے ہیں کہ آپ حد سے زیادہ دعویٰ نہیں کر رہے۔ 'Homework may improve learning when it is short and specific'، 'Homework always improves learning' سے زیادہ احتیاطی ہے۔"
+    },
+    {
+     "term": "ڈھانچہ",
+     "definition": "واضح تعارف، منظم متن اور صریح اختتامہ، جو تعلیمی قاری توقع کرتا ہے۔"
+    },
+    {
+     "term": "تعلیمی روایات",
+     "definition": "تعلیمی قاری کی متوقع روایات: ماخذ کا حوالہ دینا، واضح ڈھانچہ اور احتیاطی زبان۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Accessible",
+     "definition": "Using short sentences, common words and no jargon; if a word has a simpler synonym, use it."
+    },
+    {
+     "term": "Engaging",
+     "definition": "Opening with something that matters to the reader, such as a question, a short story or a surprising fact."
+    },
+    {
+     "term": "Scannable",
+     "definition": "Using headings, short paragraphs and key information first, so a busy reader finds the key point in the first line."
+    },
+    {
+     "term": "Opinion columns",
+     "definition": "The writer's view on a current issue, supported by reasoning and examples; usually 400-800 words and opening with a strong hook."
+    },
+    {
+     "term": "School newsletters",
+     "definition": "A public writing form with a short, factual, welcoming tone, bullet points, clear headings and prominent dates and times."
+    },
+    {
+     "term": "Blog posts",
+     "definition": "A public writing form that is informal but informative, with a conversational tone, short paragraphs, subheadings and sometimes a personal voice."
+    },
+    {
+     "term": "Public writing",
+     "definition": "Writing for general readers such as parents, community members and newspaper readers; it is accessible, engaging and scannable."
+    }
+   ],
+   "ur": [
+    {
+     "term": "رسائی پذیر",
+     "definition": "چھوٹے جملے، عام الفاظ اور کوئی متخصصین کی زبان نہیں؛ اگر کسی لفظ کا آسان متبادل ہو تو اسے استعمال کرنا۔"
+    },
+    {
+     "term": "دلکش",
+     "definition": "ایسی چیز سے آغاز کرنا جو قاری کے لیے اہم ہو، جیسے سوال، مختصر کہانی یا حیرت انگیز حقیقت۔"
+    },
+    {
+     "term": "سرسری نگری کے قابل",
+     "definition": "سرخیاں، مختصر پیراگراف اور پہلے اہم معلومات؛ تاکہ مصروف قاری پہلی لائن میں اہم نکتہ پا لے۔"
+    },
+    {
+     "term": "رائے کے کالم",
+     "definition": "مصنف کا کسی موجودہ مسئلے پر نظریہ، استدلال اور مثالوں سے سہارا لیا ہوا؛ عموماً 400 تا 800 الفاظ اور مضبوط آغاز کے ساتھ۔"
+    },
+    {
+     "term": "اسکول نیوز لیٹر",
+     "definition": "ایک عوامی تحریر کی شکل جس میں مختصر، حقیقی اور خوش آمدید انداز، نقطہ کارت، واضح سرخیاں اور تاریخ و وقت نمایاں ہوں۔"
+    },
+    {
+     "term": "بلاگ پوسٹ",
+     "definition": "ایک عوامی تحریر کی شکل جو غیر رسمی مگر آگاہ کرنے والی ہے؛ بات چیت کا انداز، مختصر پیراگراف، ذیلی سرخیاں اور بعض اوقات ذاتی آواز۔"
+    },
+    {
+     "term": "عوامی تحریر",
+     "definition": "والدین، معاشرے کے افراد اور اخبار کے قاریوں جیسے عام قاریوں کے لیے تحریر؛ یہ رسائی پذیر، دلکش اور سرسری نگری کے قابل ہوتی ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Tone",
+     "definition": "The writer's attitude toward the reader and the topic, expressed through word choice, sentence structure and level of formality."
+    },
+    {
+     "term": "Register",
+     "definition": "The level of formality in a piece of writing, operating on a spectrum from formal to informal."
+    },
+    {
+     "term": "Audience",
+     "definition": "Who the writing is for. A tutor expects formality, a parent newsletter expects warmth and clarity, and a personal reflection allows intimacy."
+    },
+    {
+     "term": "Purpose",
+     "definition": "Why the writing is being done. An argumentative essay needs a confident tone, an informative essay a neutral tone, and a reflective journal may be exploratory and questioning."
+    },
+    {
+     "term": "Form",
+     "definition": "The kind of writing. An academic essay usually uses a formal register, a blog may use conversational language, and a notice may use a direct invitation."
+    },
+    {
+     "term": "Formal register",
+     "definition": "Precise, clear language, technical terms only when needed and usually no contractions; appropriate for academic essays and reports."
+    },
+    {
+     "term": "Semi-formal register",
+     "definition": "A mix of first and third person with moderate sentence length; appropriate for professional emails and newsletters."
+    },
+    {
+     "term": "Informal register",
+     "definition": "First person, short sentences, contractions and a conversational tone; appropriate for reflections, blogs and notes."
+    }
+   ],
+   "ur": [
+    {
+     "term": "لہجہ",
+     "definition": "مصنف کا قاری اور موضوع کے تعلق کا رویہ، جو لفظ کشی، جملے کی ساخت اور رسمیت کی سطح سے ظاہر ہوتا ہے۔"
+    },
+    {
+     "term": "سطحِ رسمیت",
+     "definition": "تحریر کی رسمیت کی سطح، جو رسمی سے غیر رسمی تک کے سلسلے میں حرکت کرتی ہے۔"
+    },
+    {
+     "term": "سامعین",
+     "definition": "یہ تحریر کس کے لیے لکھی گئی ہے۔ ممتحن رسمیت چاہتا ہے، اسکول نیوز لیٹر گرم پن اور وضاحت چاہتی ہے، اور ذاتی تاثر قرب کی اجازت دیتا ہے۔"
+    },
+    {
+     "term": "مقصد",
+     "definition": "یہ تحریر کیوں لکھی گئی ہے۔ استدلالی مضمون کو پراعتماد لہجہ، آگاہ کرنے والے مضمون کو غیر جانبدار لہجہ، اور تاملی جریدہ تحقیقی اور سوالیہ لہجہ چاہیے۔"
+    },
+    {
+     "term": "شکل",
+     "definition": "تحریر کی قسم۔ تعلیمی مضمون عموماً رسمی رجسٹر استعمال کرتا ہے، بلاگ بات چیت کی زبان اور نوٹس براہ راست دعوت دے سکتا ہے۔"
+    },
+    {
+     "term": "رسمی رجسٹر",
+     "definition": "دقیق، واضح زبان، فنی اصطلاحات صرف ضرورت سے، عموماً کوئی اختصارات نہیں؛ تعلیمی مضامین اور رپورٹوں کے لیے موزوں۔"
+    },
+    {
+     "term": "نیم رسمی رجسٹر",
+     "definition": "اول شخص اور تیسرے شخص کا مزج اور درمیانی لمبائی کے جملے؛ پیشہ ورانہ ای میلز اور نیوز لیٹرز کے لیے موزوں۔"
+    },
+    {
+     "term": "غیر رسمی رجسٹر",
+     "definition": "اول شخص، چھوٹے جملے، اختصارات اور بات چیت کا لہجہ؛ تاثرات، بلاگز اور نوٹس کے لیے موزوں۔"
+    }
+   ]
+  }
+ }
+}
