@@ -16,15 +16,15 @@ links:
   adr: null
   pr: null
 files:
- - specs/content/gqur-300/reviews/unit-02/G2/20261212T085132349Z-gates.json
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-bloom-bands.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-concept-graph.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-depth-gate.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-docs-sync.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-figures.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-no-answer-keys.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-no-em-dash.txt
- - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/validate-content.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/20261212T090549598Z-gates.json
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-bloom-bands.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-concept-graph.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-depth-gate.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-docs-sync.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-figures.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-no-answer-keys.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-no-em-dash.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/validate-content.txt
  - specs/content/gqur-300/tasks.md
  - specs/content/svg-style-baseline.json
  - static/img/figures/gqur-300/unit-02/fig-U2-1.dark.svg
@@ -95,7 +95,7 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered, gridded Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, derived the dark variants, shrank the svg-style baseline by the two fixed entries, refreshed the G2 evidence and appended a ▢ G3 row; `check:content` passes.
+Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered, gridded Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, restored EN/UR structural parity on fig-U2-4, derived the dark variants, shrank the svg-style baseline by the two fixed entries, refreshed the G2 evidence and appended a ▢ G3 row; `check:content` passes.
 
 ## Outcome
 
@@ -107,7 +107,7 @@ Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered, gridded Featu
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the six English schematics redrawn with `layer-regions`/`layer-edges`/`layer-nodes`/`layer-labels` and stable `node-*` / `edge-*` / `region-*` / `label-*` ids; the six `.ur.svg` rebuilt from the new English drawing, translated, then run through `mirror-figure-rtl.mjs` (wordmark restored to bottom-left); dark twins regenerated; baseline entries for `fig-U2-5.svg`/`fig-U2-5.ur.svg` removed.
+- Shipped / changed: the six English schematics redrawn with `layer-regions`/`layer-edges`/`layer-nodes`/`layer-labels` and stable `node-*` / `edge-*` / `region-*` / `label-*` ids; the six `.ur.svg` rebuilt from the new English drawing, translated, then run through `mirror-figure-rtl.mjs` (wordmark restored to bottom-left); `fig-U2-4.ur.svg` re-wrapped to the English line structure so the twins are structurally identical; dark twins regenerated; baseline entries for `fig-U2-5.svg`/`fig-U2-5.ur.svg` removed.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything. The four raster illustrations (fig-U2-7 to fig-U2-10) were left untouched.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
