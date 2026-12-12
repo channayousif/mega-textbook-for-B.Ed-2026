@@ -1,0 +1,58 @@
+{
+  "course": "GICP-400",
+  "unit": 6,
+  "topics": {
+    "1": {
+      "en": [
+        { "term": "Majlis-e-Shoora (Parliament)", "definition": "Pakistan's federal legislature. Under Article 50 it consists of the President and two Houses, the National Assembly and the Senate. The President is formally part of Parliament but does not sit or vote in either House." },
+        { "term": "National Assembly", "definition": "The House of 336 seats under Article 51(1): 266 general, 60 for women and 10 for non-Muslims. Voters aged 18 or over choose general members directly, and its seats are based on population using the last published census." },
+        { "term": "Senate", "definition": "The House of 96 members under Article 59(1) that cannot be dissolved. Provincial Assembly members elect each Province's 23 senators, who serve six years with about half retiring every three years. It gives equal weight to the federating units." },
+        { "term": "Head of State", "definition": "The office the President holds, representing the unity of the Republic under Article 41(1). An electoral college of both Houses and all the Provincial Assemblies elects the President for five years." },
+        { "term": "chief executive", "definition": "The role Article 90(1) gives the Prime Minister. The Federal Government acts through the Prime Minister, so real executive power lies with the Prime Minister and the Cabinet." },
+        { "term": "Article 48(1)", "definition": "The article that requires the President to act on and in accordance with the advice of the Cabinet or the Prime Minister. The President may ask once for advice to be reconsidered within fifteen days, then must act on the advice given." },
+        { "term": "Article 99(1)", "definition": "The article that says all executive actions are expressed to be taken in the name of the President. It explains why a notice can carry the President's name when the decision was made elsewhere." },
+        { "term": "no-confidence", "definition": "A vote by which the National Assembly can end the Prime Minister's office. At least twenty per cent of its total membership can move the resolution, and a majority of the total membership removes the Prime Minister under Article 95." },
+        { "term": "Federal Constitutional Court", "definition": "The court created by the Twenty-seventh Amendment of 2025. Under Article 189(1) its decisions bind all other courts, including the Supreme Court, and Article 175B requires an equal number of judges from each Province." },
+        { "term": "Judicial Commission", "definition": "The body under Article 175A that nominates judges. It includes senior judges, the Federal Law Minister, the Attorney-General, a senior advocate and members of both Houses. The President appoints the person it nominates." }
+      ],
+      "ur": [
+        { "term": "مجلسِ شوریٰ (پارلیمنٹ)", "definition": "پاکستان کی وفاقی مقننہ۔ آرٹیکل 50 کے تحت یہ صدر اور دو ایوانوں، قومی اسمبلی اور سینیٹ، پر مشتمل ہے۔ صدر رسمی طور پر پارلیمنٹ کا حصہ ہے مگر کسی ایوان میں نہ بیٹھتا ہے نہ ووٹ دیتا ہے۔" },
+        { "term": "قومی اسمبلی", "definition": "آرٹیکل 51(1) کے تحت 336 نشستوں والا ایوان: 266 عام، 60 خواتین اور 10 غیر مسلموں کے لیے۔ اٹھارہ سال یا اس سے زیادہ عمر کے ووٹر عام ارکان براہِ راست منتخب کرتے ہیں، اور اس کی نشستیں آخری شائع شدہ مردم شماری کے مطابق آبادی پر مبنی ہیں۔" },
+        { "term": "سینیٹ", "definition": "آرٹیکل 59(1) کے تحت 96 ارکان والا ایوان جو تحلیل نہیں ہو سکتا۔ صوبائی اسمبلی کے ارکان ہر صوبے کے 23 سینیٹر منتخب کرتے ہیں، جو چھ سال رہتے ہیں اور تقریباً نصف ہر تین سال بعد سبک دوش ہوتے ہیں۔ یہ وفاقی اکائیوں کو برابر وزن دیتی ہے۔" },
+        { "term": "سربراہِ مملکت", "definition": "وہ عہدہ جو صدر کے پاس ہے، جو آرٹیکل 41(1) کے تحت جمہوریہ کے اتحاد کی نمائندگی کرتا ہے۔ دونوں ایوانوں اور تمام صوبائی اسمبلیوں پر مشتمل انتخابی کالج صدر کو پانچ سال کے لیے منتخب کرتا ہے۔" },
+        { "term": "چیف ایگزیکٹو", "definition": "وہ کردار جو آرٹیکل 90(1) وزیرِ اعظم کو دیتا ہے۔ وفاقی حکومت وزیرِ اعظم کے ذریعے کام کرتی ہے، اس لیے حقیقی انتظامی اختیار وزیرِ اعظم اور کابینہ کے پاس ہے۔" },
+        { "term": "آرٹیکل 48(1)", "definition": "وہ آرٹیکل جو صدر سے کابینہ یا وزیرِ اعظم کے مشورے پر اور اس کے مطابق عمل کرنے کو کہتا ہے۔ صدر پندرہ دن کے اندر ایک بار مشورے پر دوبارہ غور کو کہہ سکتا ہے، پھر دیے گئے مشورے کے مطابق عمل کرنا ہوتا ہے۔" },
+        { "term": "آرٹیکل 99(1)", "definition": "وہ آرٹیکل جو کہتا ہے کہ تمام انتظامی اقدامات صدر کے نام سے کیے گئے ظاہر ہوتے ہیں۔ یہ اس بات کی وضاحت کرتا ہے کہ اطلاع پر صدر کا نام اس وقت بھی ہو سکتا ہے جب فیصلہ کہیں اور ہوا ہو۔" },
+        { "term": "عدم اعتماد", "definition": "وہ ووٹ جس سے قومی اسمبلی وزیرِ اعظم کا عہدہ ختم کر سکتی ہے۔ اس کی کل رکنیت کے کم از کم بیس فی صد ارکان قرارداد پیش کر سکتے ہیں، اور آرٹیکل 95 کے تحت کل رکنیت کی اکثریت وزیرِ اعظم کو عہدے سے ہٹا دیتی ہے۔" },
+        { "term": "وفاقی آئینی عدالت", "definition": "وہ عدالت جو ستائیسویں ترمیم 2025 سے قائم ہوئی۔ آرٹیکل 189(1) کے تحت اس کے فیصلے سپریم کورٹ سمیت تمام دوسری عدالتوں پر لازم ہیں، اور آرٹیکل 175B ہر صوبے سے ججوں کی برابر تعداد کا تقاضا کرتا ہے۔" },
+        { "term": "جوڈیشل کمیشن", "definition": "وہ ادارہ جو آرٹیکل 175A کے تحت ججوں کی نامزدگی کرتا ہے۔ اس میں سینئر جج، وفاقی وزیرِ قانون، اٹارنی جنرل، ایک سینئر وکیل اور دونوں ایوانوں کے ارکان شامل ہیں۔ صدر اس کے نامزد کردہ شخص کو مقرر کرتا ہے۔" }
+      ]
+    },
+    "2": {
+      "en": [
+        { "term": "constitutional amendment", "definition": "A formal change to the words of the Constitution. It adds, removes or replaces a provision. Under Article 238 it is made by an Act of the Majlis-e-Shoora." },
+        { "term": "Article 239", "definition": "The article that sets the route for an Amendment Bill: two-thirds of the total membership of each House, no joint sitting, and the consent of a Province whose limits would change under clause (4)." },
+        { "term": "total membership", "definition": "All the seats in a House, and not only the members present in the room. It is the test for an Amendment Bill: the National Assembly needs 224 votes, two-thirds of 336, and the Senate 64, two-thirds of 96." },
+        { "term": "Article 239(4)", "definition": "The clause that requires a Bill altering a Province's limits to be passed by two-thirds of the total membership of that Province's own Assembly before it can go to the President." },
+        { "term": "Eighteenth Amendment", "definition": "The 2010 amendment that repealed the Legal Framework Order 2002 and the Seventeenth Amendment, removed the Concurrent List, limited the President's powers, added rights and created the Judicial Commission." },
+        { "term": "Concurrent List", "definition": "The list removed by the Eighteenth Amendment under Article 142. Subjects not on the Federal List went to the Provinces, except criminal law, procedure and evidence, which are shared. Its entry 38 covered curriculum, syllabus, planning and policy." },
+        { "term": "Nineteenth Amendment", "definition": "The amendment in force from 1 January 2011 that changed judicial appointments. It raised the Supreme Court judges on the Commission from two to four and required the Parliamentary Committee to record reasons for refusing a nominee." },
+        { "term": "Twenty-fifth Amendment", "definition": "The amendment in force from 31 May 2018 that merged FATA into Khyber Pakhtunkhwa and the provincially administered tribal areas into their Provinces, omitted Article 247, and reduced seats in both Houses." },
+        { "term": "Federally Administered Tribal Areas (FATA)", "definition": "The area that lay outside any Province before the Twenty-fifth Amendment, where federal executive authority extended under Article 247 and the courts' jurisdiction was limited. The amendment merged it into Khyber Pakhtunkhwa." },
+        { "term": "Council of Common Interests", "definition": "The body strengthened by the Eighteenth Amendment, chaired by the Prime Minister with the Chief Ministers and three federal members, meeting at least every ninety days under Articles 153 and 154." }
+      ],
+      "ur": [
+        { "term": "آئینی ترمیم", "definition": "آئین کے الفاظ میں رسمی تبدیلی۔ یہ کوئی شق شامل، حذف یا تبدیل کرتی ہے۔ آرٹیکل 238 کے تحت یہ مجلسِ شوریٰ کے ایکٹ سے ہوتی ہے۔" },
+        { "term": "آرٹیکل 239", "definition": "وہ آرٹیکل جو ترمیمی بل کا راستہ مقرر کرتا ہے: ہر ایوان کی کل رکنیت کے دو تہائی، کوئی مشترکہ اجلاس نہیں، اور شق (4) کے تحت اس صوبے کی رضامندی جس کی حدود بدلیں۔" },
+        { "term": "کل رکنیت", "definition": "ایوان کی تمام نشستیں، صرف کمرے میں موجود ارکان نہیں۔ یہ ترمیمی بل کی کسوٹی ہے: قومی اسمبلی کو 224 ووٹ، 336 کے دو تہائی، اور سینیٹ کو 64، 96 کے دو تہائی، چاہییں۔" },
+        { "term": "آرٹیکل 239(4)", "definition": "وہ شق جو صوبے کی حدود بدلنے والے بل کو صدر کے پاس جانے سے پہلے اس صوبے کی اپنی اسمبلی کی کل رکنیت کے دو تہائی سے منظور ہونے کا تقاضا کرتا ہے۔" },
+        { "term": "اٹھارویں ترمیم", "definition": "2010 کی وہ ترمیم جس نے لیگل فریم ورک آرڈر 2002 اور سترہویں ترمیم کو منسوخ کیا، مشترکہ فہرست ختم کی، صدارتی اختیارات محدود کیے، حقوق شامل کیے اور جوڈیشل کمیشن بنایا۔" },
+        { "term": "مشترکہ فہرست", "definition": "وہ فہرست جو اٹھارویں ترمیم نے آرٹیکل 142 کے تحت ختم کی۔ وفاقی فہرست سے باہر موضوعات صوبوں کو گئے، سوائے فوجداری قانون، طریقۂ کار اور شہادت کے جو مشترک رہے۔ اس کا اندراج 38 نصاب، درسی خاکہ، منصوبہ بندی اور پالیسی کا تھا۔" },
+        { "term": "انیسویں ترمیم", "definition": "1 جنوری 2011 سے نافذ ہونے والی وہ ترمیم جس نے عدالتی تقرریاں بدلیں۔ اس نے کمیشن میں سپریم کورٹ کے ججوں کی تعداد دو سے چار کی اور پارلیمانی کمیٹی سے نامزد شخص کو مسترد کرتے وقت وجوہ قلم بند کرنے کا حکم دیا۔" },
+        { "term": "پچیسویں ترمیم", "definition": "31 مئی 2018 سے نافذ ہونے والی وہ ترمیم جس نے FATA کو خیبر پختونخوا اور صوبائی زیرِ انتظام قبائلی علاقوں کو ان کے صوبوں میں ضم کیا، آرٹیکل 247 حذف کیا، اور دونوں ایوانوں کی نشستیں کم کیں۔" },
+        { "term": "وفاق کے زیرِ انتظام قبائلی علاقے (FATA)", "definition": "وہ علاقہ جو پچیسویں ترمیم سے پہلے کسی صوبے کا حصہ نہیں تھا، جہاں آرٹیکل 247 کے تحت وفاقی انتظامی اختیار تھا اور عدالتوں کا دائرۂ اختیار محدود تھا۔ ترمیم نے اسے خیبر پختونخوا میں ضم کر دیا۔" },
+        { "term": "مشترکہ مفادات کونسل", "definition": "وہ ادارہ جو اٹھارویں ترمیم نے مضبوط کیا، جس کا سربراہ وزیرِ اعظم ہے اور وزرائے اعلیٰ اور تین وفاقی ارکان اس میں شامل ہیں۔ آرٹیکل 153 اور 154 کے تحت یہ کم از کم ہر نوے دن میں ایک بار اجلاس کرتی ہے۔" }
+      ]
+    }
+  }
+}
