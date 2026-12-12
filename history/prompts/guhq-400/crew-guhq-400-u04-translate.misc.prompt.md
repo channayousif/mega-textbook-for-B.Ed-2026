@@ -2,7 +2,7 @@
 id: crew-guhq-400-u04-translate
 title: crew translate GUHQ-400 unit 4
 stage: misc
-date: 2026-12-13
+date: 2026-12-12
 surface: agent
 model: claude_crew
 feature: guhq-400
@@ -72,27 +72,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u04-author, author, claude_crew) The tafsir content needs the qualified G3 reviewer (content-spec drafting note 8); `ibn-kathir-tafsir`, `maududi-tafhim`, `asbab-seerah-books` and `tafseer-talim-ul-quran` are declared unverifiable in `sources/unit-04.md`.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Translated GUHQ-400 Unit 4 into its complete four-file Urdu mirror with four `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker note, and kept translation_status draft; content gates green.
+Translated GUHQ-400 Unit 4 into its complete four-file Urdu mirror with four localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker note, and kept `translation_status: draft`.
 
 ## Outcome
 
 - Impact: translate for GUHQ-400 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree; the temporary `reviewed` flip reported only the two expected open G4/G5 tracker rows.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 15 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Translated GUHQ-400 Unit 4 into its complete four-file Urdu mirror (index, topics 4.1-4.2, unit assessment with the 10/10/5 bank and bounded answers section), authored four localized RTL `.ur.svg` figures with `.ur.dark.svg` twins, recorded the G4 handoff at `specs/content/guhq-400/reviews/unit-04/G4/translation-handoff.md`, and updated the Unit 4 tracker row.
-- Decisions the team must respect: `translation_status` stays `draft`; G3 and G5 are open and this job does not certify either. The English baseline is `956de91e1`; no English unit file, figure manifest, sources, coverage or concepts file changed, so the Unit 4 G2 evidence `reviews/unit-04/G2/20261212T171622152Z-gates.json` still binds and no `prepare-gate-evidence.mjs` re-run was needed.
-- Pending / next owner: independent G5 reviewer (fresh session, `review-unit` skill), then the qualified G3 religious-content reviewer for drafting note 8.
+- Shipped / changed: Translated GUHQ-400 Unit 4 into its complete four-file Urdu mirror with four localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker note, and kept `translation_status: draft`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Proposed terms awaiting the owner (not banked): Tafsir -> تفسیر, Asbab al-nuzul -> اسباب النزول, Context -> سیاق و سباق, Application -> عمل, plus the concept labels in `concepts/unit-04.md`; `key_terms` uses only banked terms.
-  - G5 must check every rendered verse meaning and the religious-content check in content-spec drafting note 8, plus the four print/category readings `sources/unit-04.md` declares unverifiable.
-  - `render-inspect.mjs` was not run (the brief forbids a local build); G5 should inspect the rendered Urdu at 1280x900, 360x780 and A4 print.
+  - English baseline is `956de91e1`; no English unit file, figure manifest, sources, coverage or concepts file changed, so the Unit 4 G2 evidence `reviews/unit-04/G2/20261212T171622152Z-gates.json` still binds and no `prepare-gate-evidence.mjs` re-run was needed.
+  - proposed terms awaiting the owner (not banked): Tafsir -> تفسیر, Asbab al-nuzul -> اسباب النزول, Context -> سیاق و سباق, Application -> عمل, plus the concept labels in `concepts/unit-04.md`; `key_terms` uses only banked terms.
+  - `render-inspect.mjs` was not run (the brief forbids a local build); G5 should inspect the rendered Urdu at 1280x900, 360x780 and A4 print, and carry the religious-content check in content-spec drafting note 8.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
