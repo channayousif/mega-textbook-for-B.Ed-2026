@@ -51,8 +51,6 @@ files:
  - static/img/figures/guhq-400/unit-02/fig-U2-6.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs static/img/figures/guhq-400/unit-02/*.svg
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/guhq-400/unit-02/*.svg
 ---
 
 ## Prompt
@@ -86,26 +84,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored GUHQ-400 Unit 2 end to end (three topic cycles, the 10/10/5 assessment, coverage/sources/concepts/figure governance, six placed SVGs, the Urdu handoff and refreshed G2 gate evidence), with all 14 content gates green.
+Authored GUHQ-400 Unit 2 (Past Tense and Complex Structures) end to end from the approved content-spec: three per-topic cycles, the 10/10/5 assessment, four governance files, six placed SVGs, the Urdu handoff and refreshed G2 evidence, with all 14 content gates green.
 
 ## Outcome
 
-- ✅ Impact: author for GUHQ-400 Unit 2 by claude_crew (attempt 1).
-- 🧪 Tests: `npm run check:content` passed in the job worktree; `scripts/heavy.sh node scripts/measure-figure-text.mjs` passed on all six SVGs, plain and `--ci-fonts`.
-- 📁 Files: 32 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: author for GUHQ-400 Unit 2 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 33 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored GUHQ-400 Unit 2 (Past Tense and Complex Structures) from the approved content-spec, with three per-topic cycles, the 10/10/5 unit assessment, the four governance files, six placed schematic SVGs with dark variants, the Urdu translation handoff and refreshed G2 gate evidence.
-- Decisions the team must respect: the figures are `placed`, not prompt-only, because `check:figures` requires two rendered figures per topic and a placed schematic per unit; the Urdu `.ur.svg` mirrors, G3 and G4/G5 remain open for the translation job. The two print readings (`muallim-ul-quran`, `badawi-abdelhaleem-2008`) are declared unverifiable in `sources/unit-02.md`.
+- Shipped / changed: Authored GUHQ-400 Unit 2 (Past Tense and Complex Structures) end to end from the approved content-spec: three per-topic cycles, the 10/10/5 assessment, four governance files, six placed SVGs, the Urdu handoff and refreshed G2 evidence, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `specs/content/guhq-400/translations/unit-02/handoff.md` is bound by the G2 input manifest; editing it after the evidence was prepared makes the Unit 2 G2 row stale, so re-run `prepare-gate-evidence.mjs` and repoint the row together.
+  - the G3 reviewer should confirm the fourteen-form paradigm in Topic 2.3 (fig-U2-5) and the two print readings (`muallim-ul-quran`, `badawi-abdelhaleem-2008`), which `sources/unit-02.md` declares unverifiable.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the G2 evidence input manifest binds `specs/content/guhq-400/translations/unit-02/handoff.md`, so editing that file after the evidence is prepared leaves the tracker row stale. The handoff now names the evidence by the tracker row rather than by a commit SHA, so the loop closes.
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (plain and --ci-fonts).
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
