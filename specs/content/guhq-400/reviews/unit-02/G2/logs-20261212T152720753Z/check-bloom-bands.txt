@@ -1,3 +1,0 @@
-$ npm run check:bloom-bands   (repo HEAD 68c80521d, 2026-12-12T15:27:18.837Z)
-✓ Bloom tags honour their unit spec's blueprint bands (2900 items checked).
-exit_code=0

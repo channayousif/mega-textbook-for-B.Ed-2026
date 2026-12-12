@@ -1,3 +1,0 @@
-$ npm run check:no-answer-keys   (repo HEAD 3a9a106cc, 2026-12-12T15:24:48.485Z)
-✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
-exit_code=0

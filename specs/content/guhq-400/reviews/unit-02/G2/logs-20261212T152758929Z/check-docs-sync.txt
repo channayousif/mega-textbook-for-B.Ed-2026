@@ -1,3 +1,0 @@
-$ npm run check:docs-sync   (repo HEAD 92ef26808, 2026-12-12T15:27:58.740Z)
-✓ docs are in sync with the code constants
-exit_code=0

@@ -1,3 +1,0 @@
-$ npm run check:no-em-dash   (repo HEAD 92ef26808, 2026-12-12T15:27:57.325Z)
-✓ no em dash in authored content (scanned: docs, licence, guides, i18n, specs/content, glossary.json)
-exit_code=0
