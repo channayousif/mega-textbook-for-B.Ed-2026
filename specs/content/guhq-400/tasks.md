@@ -1,0 +1,28 @@
+# GUHQ-400 Fehm-e-Quran - II - Task tracker
+
+## Status: content spec approved (G0/G1); Unit 1 English draft authored
+
+English-only authoring from the approved Unit 1 content-spec. No publication or review certification is claimed by this tracker. Other units are outside this job.
+
+## Units
+
+| Unit | Title | EN draft | G3 review | UR translation | G5 review | Figures | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; twelve schematic SVGs placed with dark variants; G3 and Urdu remain open |
+
+**Key:** ▣ = in progress, ☐ = not started, ✓ = done, ✗ = escalated
+
+## Stage rows
+
+`check:pipeline-gate` reads these (`| Unit | Stage | Status | Initials | Notes |`); the last row for a unit and stage is authoritative.
+
+| Unit | Stage | Status | Initials | Notes |
+|---|---|---|---|---|
+| Unit 1 | G2 en-draft | ▣ | | English draft authored 2026-12-12; gate evidence being prepared |
+| Unit 1 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
+| Unit 1 | G4 ur-translation | ▢ | | Separate job; see translations/unit-01/handoff.md |
+| Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
+| Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
+| Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
+
+Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 4, Topics 1.1-1.6 8 each, assessment 10, total 58 minutes, inside the approved 48-70 depth budget band. The assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written.
