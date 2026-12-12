@@ -128,17 +128,19 @@ export function draft(course, unit, topic, { words = null, root = ROOT } = {}) {
 /** youtube-uploader payloads; uploads are always private first (owner gate, FR-016). */
 export function youtubeArgs(meta, { kind = 'longform', shortId = null } = {}) {
   const tags = ['teacher education', 'B.Ed', 'teaching', ...meta.tags].slice(0, 15);
+  // 2026-W50 M2: the MCP's real field names, matching teaser.mjs:274-275 (digests 2026-12-09 C3
+  // and 2026-11-28 C8): `status`, `video_language` and a comma-joined `tags` string.
   if (kind === 'short') {
     const s = meta.shorts.find((x) => x.id === shortId);
     if (!s) throw new Error(`no approved short ${shortId}`);
     return {
-      upload_video: { title: s.hook.slice(0, 95), description: [s.hook, '', meta.related_line ?? 'Full lesson linked above.', meta.lesson_url, '', DISCLOSURE].join('\n'), tags, category_id: '27', default_language: 'en', privacy_status: 'private', made_for_kids: false },
+      upload_video: { title: s.hook.slice(0, 95), description: [s.hook, '', meta.related_line ?? 'Full lesson linked above.', meta.lesson_url, '', DISCLOSURE].join('\n'), tags: tags.join(','), category_id: '27', video_language: 'en', status: 'private', made_for_kids: false },
       update_video: { contains_synthetic_media: true, playlist_id: playlistFor('video.short', meta.course, 'en') ?? undefined },
       related_video: s.related_video,
     };
   }
   return {
-    upload_video: { title: meta.titles[0], description: buildDescription(meta), tags, category_id: '27', default_language: 'en', privacy_status: 'private', made_for_kids: false },
+    upload_video: { title: meta.titles[0], description: buildDescription(meta), tags: tags.join(','), category_id: '27', video_language: 'en', status: 'private', made_for_kids: false },
     update_video: { contains_synthetic_media: true, playlist_id: playlistFor('video.longform', meta.course, 'en') ?? undefined },
   };
 }
