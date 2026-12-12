@@ -59,28 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u02-translate, translate, opencode) G4/G5 tracker rows stay open; the G4 handoff is at `specs/content/gicp-400/reviews/unit-02/G4/translation-handoff.md`, and the proposed non-banked Urdu terms are listed there for the owner.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored and committed the bilingual GICP-400 Unit 2 flashcard deck (specs/studio/flashcards/gicp-400/unit-02.json, 20 EN + 20 UR cards, 10 per topic), removed gicp-400/2 from flashcards-needed.json, and recorded PHR 20261351 with its misc twin. All 14 content gates green.
+Authored and committed the bilingual GICP-400 Unit 2 flashcard deck (specs/studio/flashcards/gicp-400/unit-02.json, 20 EN + 20 UR cards) plus the flashcards-needed.json line and both PHRs, with all 14 content gates green.
 
 ## Outcome
 
 - Impact: flashcards for GICP-400 Unit 2 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the PR was opened; repo validateDeck returned 0 errors.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the bilingual GICP-400 Unit 2 flashcard deck (specs/studio/flashcards/gicp-400/unit-02.json, 20 EN + 20 UR cards), removed gicp-400/2 from flashcards-needed.json, and recorded PHR 20261351 with its misc twin. All 14 content gates green.
-- Decisions the team must respect: decks stay outside the review evidence, so no prepare-gate-evidence ran and no tracker row, topic MDX, glossary.json or terminology.csv was touched. G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Shipped / changed: Authored and committed the bilingual GICP-400 Unit 2 flashcard deck (specs/studio/flashcards/gicp-400/unit-02.json, 20 EN + 20 UR cards) plus the flashcards-needed.json line and both PHRs, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GICP-400 u02 deck is 20 EN + 20 UR (10/10 across topics 2.1 and 2.2); units gicp-400/4, gicp-400/5 and gicp-400/6 remain on flashcards-needed.json.
-  - The coverage run rewrites 30 tracked static/studio/flashcards files for unrelated courses (card re-ordering only); they were reverted, so a future job should stage only specs/studio/flashcards/<course>/unit-NN.json and flashcards-needed.json.
-  - Three fronts are bank-attested (Aligarh Movement, All-India Muslim League, Lahore Resolution). The Turning point front is رخ کا موڑ from the mirror heading; the mirror body spells it ماڑا, an apparent typo.
-  - Still open for G3/G5 and other jobs: English G3 escalated and unsigned pending source verification, run provenance and browser/A4 inspection; Urdu G4/G5 open with the handoff at specs/content/gicp-400/reviews/unit-02/G4/translation-handoff.md; Urdu SVG label geometry and rendered browser checks need a Chromium-capable environment; proposed non-banked Urdu terms sit with the owner.
+  - GICP-400 Unit 2 G3/G5 stay open and unsigned; the Urdu mirror is still draft with the G4 handoff at specs/content/gicp-400/reviews/unit-02/G4/translation-handoff.md, and Chromium-only checks (Urdu SVG geometry, render) remain unrun.
+  - The Turning point front is رخ کا موڑ from the mirror heading; the mirror body spells it ماڑا, an apparent typo, so a future revision should confirm which form the course adopts.
+  - gicp-400/4, /5 and /6 remain on flashcards-needed.json.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
