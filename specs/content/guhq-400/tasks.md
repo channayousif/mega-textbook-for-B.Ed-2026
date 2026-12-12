@@ -8,7 +8,7 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 
 | Unit | Title | EN draft | G3 review | UR translation | G5 review | Figures | Notes |
 |---|---|---|---|---|---|---|---|
-| 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; twelve schematic SVGs placed with dark variants; G3 and Urdu remain open |
+| 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-12-12; complete eight-file Urdu mirror and twelve localized RTL SVG pairs (with derived dark twins) drafted 2026-12-12 against English 27cae5f52; translation_status stays draft pending G3 and G5 |
 
 **Key:** ▣ = in progress, ☐ = not started, ✓ = done, ✗ = escalated
 
@@ -20,7 +20,7 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 |---|---|---|---|---|
 | Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-01/G2/20261212T085610008Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
-| Unit 1 | G4 ur-translation | ▢ | | Separate job; see translations/unit-01/handoff.md |
+| Unit 1 | G4 ur-translation | ▢ | | Complete eight-file draft Urdu mirror and twelve localized RTL SVG pairs (with derived dark variants) prepared from English 27cae5f52; see reviews/unit-01/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
