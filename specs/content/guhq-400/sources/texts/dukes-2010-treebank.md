@@ -25,3 +25,9 @@ These notes identify the checked passages and their support limits. They are not
 > Each of these morphological segments is assigned a part-of-speech in traditional Arabic grammar, and can take an independent syntactic role in the sentence that influences inflection
 
 From section 2.1, page 1823, read 2026-12-12.
+
+## Unit 3 locators and evidence
+
+Consulted again 2026-12-12 for GUHQ-400 Unit 3. The passive relation (nāʾib al-fāʿil) is described in the guidelines' section on the object and the deputy subject; the conditional clauses, vocatives and particles are described in the sections on conditional sentences, the vocative and the particle group.
+
+The guidelines support U3-01 and U3-02 (the passive verb and the deputy subject), and U3-05 (conditional sentences as two clauses, the vocative, and the particles that set mood and emphasis). They do not cover the imperative paradigm, the theme vocabulary or the tafsir, which rest on the other sources.
