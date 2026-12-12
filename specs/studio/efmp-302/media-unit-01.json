@@ -194,7 +194,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -240,6 +240,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-09",
      "notes": "Faithful to all four topic texts: the four marks and the shopkeeper-doctor-teacher comparison (1.1), the industrial-to-inquiry shift and the noticing-and-adjusting misconception (1.2), the four dimensions with the Hyderabad science teacher and pedagogical content knowledge (1.3), and teacher identity, context and the five-step reflection cycle (1.4). It names the four topics in unit order and returns to the village gate at the end. No quiz answers or answer keys. Transcript renders Sindh as Sint and sand, uses American specialized, and never names EFMP-302 or the topic numbers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-12",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN video playlist PLBPGR4jAnhh4 (no EFMP-302 video playlist exists yet, so the EN videos use the EFMP-301 EN playlist). The first update mistakenly also added it to the UR playlist PLZVdgN09a2qs; that entry was removed through the YouTube Data API and the video is confirmed only in PLBPGR4jAnhh4. tags repaired in place via yt-describe.mjs after the MCP array/string mismatch."
     }
    },
    "history": [
@@ -266,6 +272,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-09T00:20:07.745Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-12T02:04:18.069Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-12T02:04:27.651Z"
     }
    ],
    "topic": 1,
@@ -280,7 +294,9 @@
    "file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.mp4",
    "sha256": "880514e61cce8c508061f16fef5ff0608d97c2d8499967009bd47d0653da7ceb",
    "encoded_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg",
+   "youtube_id": "QzGr0miwe4c",
+   "uploaded_at": "2026-12-12T02:05:00Z"
   },
   {
    "state": "qa3-pass",
