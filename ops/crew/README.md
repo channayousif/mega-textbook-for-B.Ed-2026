@@ -96,8 +96,10 @@ is healthy, the review waits while every other kind of job keeps flowing.
    the course tracker, the review reports) and queues missing jobs. Nothing is hand-typed.
    **Images before sign-off** (D-2026-0081): a unit whose G3 is not done and that has no
    `unit-NN.banner.md` gets `plan_illustrations` (at most two in flight), then `illustrate`; until
-   its images are placed it is neither reviewed nor listed as awaiting G3. A `pass` whose own unit
-   files changed after the review is reviewed again before it reaches the desk.
+   its images are placed it is neither reviewed nor listed as awaiting G3. A report (`pass`,
+   `revise` or `escalate`) whose own unit files changed after it was written is reviewed again
+   before it reaches the desk: a changed `revise` gets a fresh `review_en` instead of `repair_en`,
+   because its findings describe bytes the unit no longer has (2026-W50 M1).
    **Reviews wait for the deploy** (2026-W48 M1): `review_en` and `review_ur` are held while the
    production deploy (`~/deploy/deployed-sha`) differs from `HEAD` on the unit's English dir, Urdu
    mirror or figure folder, the same `git diff` `renderStep` gives reviewers. Repair, translate and

@@ -48,6 +48,17 @@
  * question renderStep gives reviewers (the deployed SHA against HEAD on the unit's English dir,
  * Urdu mirror and figure folder), so `review_en` and `review_ur` wait until the deploy includes
  * the unit. Repair, translate and figure work are not bound to the render input and still run.
+ *
+ * On 2026-W50 M1 (dailies 2026-12-08 C3, 2026-11-24 C4 and 2026-11-29 C2): an unrepaired `revise`
+ * whose unit files changed after the report was written is no longer repaired again. The report's
+ * findings describe bytes the unit no longer has, so `repair_en` re-verified work a later commit
+ * had already fixed, appended a tracker row and a PHR, and looped for three weeks (eleven handoffs
+ * across eight courses: GENG-301 U4, GQUR-301 U15, EFPC-411 U3, EFPG-402 U7, GCCE-400 U5,
+ * GENT-401 U7 and others). `g3UnitChanges` now diffs any disposition's `input_manifest`, and
+ * `stagesFor` plans `review_en` for a changed revise while an unchanged one still goes to
+ * `repair_en`. A fresh review spends no repair cycle, so ADR-0019's two-cycle limit is untouched.
+ * `awaitingG3` returns false whenever the unit's inputs changed, so the desk never offers the
+ * owner a unit whose report does not describe the current bytes (2026-12-08 C8).
  */
 
 /** ADR-0019: at most two repair/review cycles per stage per submission. */
@@ -73,9 +84,17 @@ export function stagesFor(u, f) {
   const unrepairedRevise = u.gates.G3 !== 'done' && f.g3Report?.disposition === 'revise' && !f.g3Repaired;
   const unrepairedEscalate = u.gates.G3 !== 'done' && f.g3Report?.disposition === 'escalate' && !f.g3Repaired;
   if (u.gates.G3 !== 'done') {
+    // 2026-W50 M1 (dailies 2026-12-08 C3, 2026-11-24 C4, 2026-11-29 C2): a report whose unit
+    // files changed after it was written is answered with a fresh review, not a repair. The
+    // findings describe bytes the unit no longer has, so a repair job would re-verify work a
+    // later commit already did. No repair cycle is spent, so the ADR-0019 limit is untouched
+    // (a repair is not run, and a fresh review does not count against it). A revise with no
+    // changes still goes to `repair_en`, and a repaired revise is re-reviewed by `reReviewDue`.
+    const changedInputs = unitInputsChanged(f);
     if (!f.g3Report) { if (!hold && !reviewHold) need.push('review_en'); }
+    else if (changedInputs) { if (!hold && !reviewHold) need.push('review_en'); }
     else if (unrepairedRevise) need.push('repair_en');
-    else if (!hold && !reviewHold && (reReviewDue(f) || passStale(f))) need.push('review_en');
+    else if (!hold && !reviewHold && reReviewDue(f)) need.push('review_en');
   }
   if (f.bilingual) {
     if (!f.mirrorComplete) {
@@ -146,12 +165,14 @@ export function unitScopedChanges(before, after, unit) {
 }
 
 /**
- * A `pass` whose unit files changed after the review (images placed, a later fix) describes
- * content the reviewer never saw. It gets a fresh review; a pass used no repair cycle, so the
- * ADR-0019 limit is untouched. `g3UnitChanges` is the unitScopedChanges list for the report.
+ * Any report whose unit files changed after it was written (images placed, a later fix) describes
+ * content the reviewer never saw, whatever its disposition. 2026-W50 M1 (dailies 2026-12-08 C3,
+ * 2026-11-24 C4, 2026-11-29 C2) widened this from a `pass` only: a `revise` whose bytes changed
+ * still queued `repair_en` and a repair job re-verified findings a later commit had fixed.
+ * `g3UnitChanges` is the unitScopedChanges list for the report (scripts/crew/review-facts.mjs).
  */
-function passStale(f) {
-  return f.g3Report?.disposition === 'pass' && (f.g3UnitChanges?.length ?? 0) > 0;
+function unitInputsChanged(f) {
+  return (f.g3UnitChanges?.length ?? 0) > 0;
 }
 
 /**
@@ -167,7 +188,7 @@ export function limitPlanIllustrations(added, inFlight) {
 /** A unit the crew has finished reviewing that waits only for a person's G3 sign-off. */
 export function awaitingG3(u, f) {
   if (!u.authored || u.gates.G3 === 'done' || !f.g3Report || reReviewDue(f)) return false;
-  if (illustrationsPending(u, f) || passStale(f)) return false;
+  if (illustrationsPending(u, f) || unitInputsChanged(f)) return false;
   return f.g3Report.disposition !== 'revise' || f.g3Repaired;
 }
 

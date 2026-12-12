@@ -31,7 +31,9 @@ test('a review waits until the deploy includes the unit (2026-W48 M1)', () => {
   // review_ur is held once G3 is signed off.
   assert.deepEqual(stagesFor(unit('done'), facts({ ...pending, g3Report: { disposition: 'pass' } })), []);
   // Repair, translate and figure work are not bound to the render input and still run.
+  // A revise whose unit inputs changed is the exception: it is re-reviewed, and review_en is held.
   assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'revise' } })), ['repair_en']);
+  assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'revise' }, g3UnitChanges: ['docs/x/unit-01/index.mdx'] })), []);
   assert.deepEqual(stagesFor(unit(), facts({ ...pending, g3Report: { disposition: 'pass' }, mirrorComplete: false })), ['translate']);
   assert.deepEqual(stagesFor(unit('open', 'open', { figures: { prompt_only: 2 } }), facts({ ...pending, g3Report: { disposition: 'pass' } })), ['figures']);
   // Both gates signed off: no review was planned anyway.
@@ -83,6 +85,33 @@ test('awaitingG3: agent review finished, G3 not signed off', () => {
   assert.equal(awaitingG3(unit(), facts({ g3Report: { disposition: 'revise' }, g3Repaired: true, g3Cycles: 2 })), true);
   assert.equal(awaitingG3(unit(), facts()), false);
   assert.equal(awaitingG3(unit('done'), facts({ g3Report: { disposition: 'pass' } })), false);
+});
+
+test('a revise whose unit inputs changed is reviewed fresh, not repaired again (2026-W50 M1)', () => {
+  // Dailies 2026-12-08 C3, 2026-11-24 C4 and 2026-11-29 C2: a repair job re-verified findings a
+  // later commit had already fixed, then appended a tracker row and a PHR, for three weeks.
+  const changed = facts({ g3Report: { disposition: 'revise' }, g3UnitChanges: ['docs/x/unit-01/index.mdx'] });
+  assert.deepEqual(stagesFor(unit(), changed), ['review_en'], 'no repair_en from stale bytes');
+  assert.equal(awaitingG3(unit(), changed), false, 'not offered to the owner on stale bytes');
+  // An unchanged revise still goes to repair_en and still holds translation.
+  const unchanged = facts({ g3Report: { disposition: 'revise' }, g3UnitChanges: [] });
+  assert.deepEqual(stagesFor(unit(), unchanged), ['repair_en']);
+  assert.deepEqual(stagesFor(unit(), facts({ mirrorComplete: false, ...unchanged })), ['repair_en']);
+  // A changed escalate is not repaired either (only a revise is crew-repaired). Its report is
+  // stale, so it is reviewed fresh rather than offered to the owner; an unchanged escalate keeps
+  // its old "awaiting" behaviour. Translation still waits for the owner on an unrepaired escalate.
+  const esc = facts({ g3Report: { disposition: 'escalate' }, g3UnitChanges: ['docs/x/unit-01/index.mdx'] });
+  assert.deepEqual(stagesFor(unit(), esc), ['review_en']);
+  assert.equal(awaitingG3(unit(), esc), false, 'a changed escalate is not "awaiting" the owner');
+  assert.deepEqual(stagesFor(unit(), facts({ mirrorComplete: false, ...esc })), ['review_en']);
+  assert.equal(awaitingG3(unit(), facts({ g3Report: { disposition: 'escalate' }, g3UnitChanges: [] })), true);
+  // A repaired revise with a cycle left is re-reviewed either way (reReviewDue is unchanged).
+  const repaired = facts({ g3Report: { disposition: 'revise' }, g3Repaired: true, g3Cycles: 1, g3UnitChanges: ['docs/x/unit-01/index.mdx'] });
+  assert.deepEqual(stagesFor(unit(), repaired), ['review_en']);
+  // A repaired escalate with a cycle left keeps its old behaviour.
+  const escRepaired = facts({ g3Report: { disposition: 'escalate' }, g3Repaired: true, g3Cycles: 1 });
+  assert.deepEqual(stagesFor(unit(), escRepaired), ['review_en']);
+  assert.equal(awaitingG3(unit(), escRepaired), false);
 });
 
 test('a repaired revise is re-reviewed while ADR-0019 leaves a cycle, then waits for the owner', () => {
@@ -230,10 +259,15 @@ test('a pass whose own unit files changed is re-reviewed; shared-input churn is 
   const clean = facts({ ...placed, g3Report: { disposition: 'pass' }, g3UnitChanges: [] });
   assert.deepEqual(stagesFor(unit(), clean), []);
   assert.equal(awaitingG3(unit(), clean), true);
-  // An exhausted escalate is not re-reviewed by this rule; it returns to the owner once placed.
+  // An escalate whose unit files changed is no longer "awaiting" either: the report does not
+  // describe the current bytes (2026-W50 M1, 2026-12-08 C8). It is re-reviewed rather than
+  // repaired, because the ADR-0019 cycle limit is not spent by a review.
   const esc = facts({ ...placed, g3Report: { disposition: 'escalate' }, g3Repaired: true, g3Cycles: 2, g3UnitChanges: ['docs/x/unit-01/index.mdx'] });
-  assert.deepEqual(stagesFor(unit(), esc), []);
-  assert.equal(awaitingG3(unit(), esc), true);
+  assert.deepEqual(stagesFor(unit(), esc), ['review_en']);
+  assert.equal(awaitingG3(unit(), esc), false);
+  const escClean = facts({ ...placed, g3Report: { disposition: 'escalate' }, g3Repaired: true, g3Cycles: 2, g3UnitChanges: [] });
+  assert.deepEqual(stagesFor(unit(), escClean), []);
+  assert.equal(awaitingG3(unit(), escClean), true);
 
   const before = { 'docs/x/unit-01/topic-01.mdx': 'a', 'scripts/lib/gates.mjs': 'a', 'specs/content/x/figures/unit-010.md': 'a' };
   const after = { 'docs/x/unit-01/topic-01.mdx': 'b', 'scripts/lib/gates.mjs': 'b', 'specs/content/x/figures/unit-010.md': 'b',

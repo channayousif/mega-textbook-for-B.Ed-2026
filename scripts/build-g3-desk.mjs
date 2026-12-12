@@ -68,8 +68,9 @@ for (const c of status.courses) {
         process.stderr.write(`g3-desk: ${c.course_code} unit ${u.unit_no}: ${e.message}\n`);
       }
     }
-    // Same illustration and stale-pass facts the crew planner uses, so a unit missing its
-    // ADR-0029 images is not offered for certify (owner ruling 2026-11-09).
+    // Same illustration and stale-report facts the crew planner uses, so a unit missing its
+    // ADR-0029 images, or whose latest report predates its current bytes, is not offered for
+    // certify (owner ruling 2026-11-09; 2026-W50 M1).
     const facts = {
       ...illustrationFacts(ROOT, c.course_code, u.unit_no),
       g3UnitChanges: u.gates.G3 === 'done' ? [] : g3UnitChanges(ROOT, c.course_code, u.unit_no, report),
