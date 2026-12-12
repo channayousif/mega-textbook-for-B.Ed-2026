@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { packNeeds, decidePack, mediaTask } from '../../scripts/crew/media.mjs';
+import { packNeeds, decidePack, mediaTask, packProgress, roundLoops } from '../../scripts/crew/media.mjs';
 import { buildOwnerQueue, commandFor } from '../../scripts/crew/owner-queue.mjs';
 
 // Content pack owner gates from the console (Feature 038, owner 2026-12-08).
@@ -57,4 +57,28 @@ test('pack gates reach the owner queue and map to crew commands', () => {
   assert.equal(commandFor({ action: 'approve', payload: { approve: ['short-01'] } }, item), 'crew approve-pack geng-300 1 2 shorts short-01');
   assert.throws(() => commandFor({ action: 'approve', payload: { approve: ['x; rm'] } }, item), /not a candidate/);
   assert.equal(commandFor({ action: 'reject', note: 'too long' }, item), 'crew reject-pack geng-300 1 2 shorts too long');
+});
+
+test('an owner decision after two merged rounds queues a third (GENG-300 1.1-1.3, 2026-12-10 to 12-12)', () => {
+  const waiting = pack('shorts', { stages: st('shorts', 'waiting-owner', '5 candidates, none approved') });
+  // Two merged rounds already, each recorded with the pack as it was when it was planned.
+  const merged = [{ progress: 'earlier', readyAt: '2026-12-11T20:00:00Z' }, { progress: packProgress(waiting), readyAt: '2026-12-11T23:31:00Z' }];
+  const now = Date.parse('2026-12-12T03:00:00Z'); // same PKT day as the last round
+  // Without a decision the pack has not moved: still a loop.
+  assert.equal(packNeeds([waiting]).jobs.length, 0);
+  assert.equal(roundLoops(merged, packProgress(waiting), now), true);
+  // The owner approves: the job's progress carries the decision, so it is not a loop.
+  const approvals = {};
+  decidePack(approvals, ctx({ gate: 'shorts', sha: 'c'.repeat(64), waiting: 'shorts', ids: ['short-01'], candidates: waiting.candidates, at: '2026-12-12T00:52:52Z' }));
+  const j = packNeeds([waiting], approvals).jobs[0];
+  assert.equal(j.stage, 'pack_make');
+  assert.match(j.progress, /\|shorts:approve:2026-12-12T00:52:52Z$/);
+  assert.equal(roundLoops(merged, j.progress, now), false);
+});
+
+test('a pack job that is not an owner decision carries the stage statuses as progress', () => {
+  const p = pack('notebooklm', { stages: st('notebooklm', 'in-progress', '2/4') });
+  const j = packNeeds([p]).jobs[0];
+  assert.equal(j.progress, packProgress(p));
+  assert.match(j.progress, /notebooklm:in-progress/);
 });
