@@ -84,6 +84,17 @@ async function paced(channel) {
 
 const hold = (msg) => { console.log(`hold: ${msg}`); process.exit(4); };
 
+/**
+ * Create a course playlist (owner, 2026-12-12: one per course and language). A playlist is public so
+ * viewers can find it; the videos in it keep their own privacy, so a private video stays private.
+ * The only place a playlist is created, here in the governed door. Pacing is the caller's
+ * (playlists.mjs, `youtube.update`).
+ */
+export async function createPlaylist({ title, description, lang }) {
+  const body = { snippet: { title, description, defaultLanguage: lang }, status: { privacyStatus: 'public' } };
+  return (await api('/playlists?part=snippet,status', { method: 'POST', body: JSON.stringify(body) })).id;
+}
+
 export async function uploadIntent(key, title) {
   if (!title) throw new Error('upload-intent needs --title "<the exact upload title>"');
   const id = actionId('youtube.upload', key);

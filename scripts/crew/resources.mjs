@@ -59,6 +59,9 @@ export function laneChannels(stage, lane, step = null) {
   // room it launches into a hold (GENG-300 1.2, 2026-12-10: three attempts burnt in an hour).
   if (step === 'notebooklm' && lane === 'notebook') return ['nlm.studio'];
   if (step === 'notebooklm' && lane === 'notebook2') return ['nlm2.studio'];
+  // A studio round with everything already made only uploads, so it needs upload room itself
+  // (EFMP-302 U1 r8, 2026-12-12: launched twice into the upload cap and failed as PHR-only work).
+  if (step === 'upload' && (lane === 'notebook' || lane === 'notebook2')) return ['youtube.upload'];
   // A studio job either makes NotebookLM artifacts or uploads finished ones, so either counts.
   if (lane === 'notebook') return ['nlm.studio', 'youtube.upload'];
   if (lane === 'notebook2') return ['nlm2.studio', 'youtube.upload'];
@@ -102,6 +105,19 @@ export function dailyUse(channel, evs, lim, nowMs = Date.now()) {
  * @param {(lane: string) => boolean} ctx.producerOk   the producer is reachable and not out of quota
  * @returns {{ lane: string, producer?: string } | { wait: string }}
  */
+/** States where a Study Studio item still has to be made or encoded (before qa2-pass). */
+const MAKING = new Set(['planned', 'generated', 'downloaded', 'qa1-pass', 'encoded']);
+
+/**
+ * The step a Study Studio round is on, from its `progress` (`key:state` pairs, `!` marks a blocked
+ * item): 'upload' when no unblocked item is still being made, so the round can only upload. Pure.
+ */
+export function studioStep(progress) {
+  if (!progress) return null;
+  const states = String(progress).split(',').filter((x) => x && !x.endsWith('!')).map((x) => x.slice(x.lastIndexOf(':') + 1));
+  return states.some((st) => MAKING.has(st)) ? null : 'upload';
+}
+
 export function pickLane(j, { open, busy, room, producerOk = () => true }) {
   const lanes = stageLanes(j.stage);
   if (!lanes) return { wait: 'not a media stage' };
@@ -110,7 +126,7 @@ export function pickLane(j, { open, busy, room, producerOk = () => true }) {
   for (const lane of lanes) {
     if (busy.has(lane)) { reasons.push(`${lane} busy`); continue; }
     if (!producerOk(lane)) { reasons.push(`${lane} out of quota or offline`); continue; }
-    const chans = laneChannels(j.stage, lane, j.step);
+    const chans = laneChannels(j.stage, lane, j.step ?? (j.stage === 'studio_media' ? studioStep(j.progress) : null));
     if (chans.length && !chans.some(room)) { reasons.push(`${lane} daily cap reached`); continue; }
     return LANE_PRODUCER[lane] && j.stage === 'illustrate' ? { lane, producer: LANE_PRODUCER[lane] } : { lane };
   }
