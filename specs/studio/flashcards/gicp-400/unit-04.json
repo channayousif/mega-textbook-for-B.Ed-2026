@@ -1,0 +1,240 @@
+{
+ "course": "GICP-400",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Martial law",
+     "definition": "Rule under military authority that displaces ordinary civilian constitutional government. It is not the same as soldiers assisting civilian authorities during a flood."
+    },
+    {
+     "term": "Abrogation",
+     "definition": "Setting aside a constitution as the governing framework. In Pakistan, the 1956 and 1962 constitutions were abrogated."
+    },
+    {
+     "term": "Suspension",
+     "definition": "Stopping a constitution's normal operation without treating it as permanently replaced, also called holding it in abeyance. It can still be a serious break in constitutional rule."
+    },
+    {
+     "term": "Constitutional breakdown",
+     "definition": "A situation in which power is taken or exercised outside the governing constitutional framework. It is more than a change of leader within a constitution."
+    },
+    {
+     "term": "Restoration of democracy",
+     "definition": "Rebuilding government accountable to the people through constitutional institutions. Elections are essential, but an election date alone does not settle the whole question."
+    },
+    {
+     "term": "Cause",
+     "definition": "A factor that contributes to political conflict or crisis. Explaining the conditions around a takeover is different from establishing constitutional authority for it."
+    },
+    {
+     "term": "Event",
+     "definition": "An action through which authority changes, such as a military takeover. It is distinct from a cause and from a consequence."
+    },
+    {
+     "term": "Consequence",
+     "definition": "A result that follows from an event, such as the closure of elected institutions. It is distinct from a cause and from an event."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مارشل لا",
+     "definition": "فوجی اتھارٹی کے تحت ایسی حکمرانی جو عام سویلین آئینی حکومت کی جگہ لے لیتی ہے۔ سیلاب کے دوران سویلین حکام کی مدد کرنے والے فوجیوں سے یہ ایک جیسا نہیں۔"
+    },
+    {
+     "term": "تنسیخ",
+     "definition": "آئین کو حکمرانی کے بنیادی ڈھانچے کے طور پر مکمل طور پر ختم کر دینا۔ پاکستان میں 1956 اور 1962 کے آئین منسوخ کر دیے گئے۔"
+    },
+    {
+     "term": "معطلی",
+     "definition": "آئین کے معمول کے نفاذ کو عارضی طور پر روک دینا بغیر اسے مستقل طور پر ختم سمجھے، جسے التوا میں رکھنا بھی کہا جاتا ہے۔ یہ بھی آئینی حکمرانی میں سنگین تعطل ہو سکتا ہے۔"
+    },
+    {
+     "term": "آئینی تعطل",
+     "definition": "ایسی صورتحال میں جو اقتدار نافذ العمل آئینی ڈھانچے سے باہر حاصل کیا جائے یا استعمال کیا جائے۔ یہ آئین کے دائرے میں قیادت کی تبدیلی سے کہیں زیادہ ہے۔"
+    },
+    {
+     "term": "جمہوریت کی بحالی",
+     "definition": "آئینی اداروں کے ذریعے عوام کے سامنے جوابدہ حکومت کی ازسرِ نو تعمیر۔ انتخابات ضروری ہیں، مگر صرف انتخابات کی تاریخ اکیلے پورے معاملے کا فیصلہ نہیں کرتی۔"
+    },
+    {
+     "term": "سبب",
+     "definition": "ایسے عوامل جن سے سیاسی تنازع یا بحران پیدا ہوتا ہے۔ اقتدار پر قبضے کے ارد گرد کے حالات کی وضاحت کرنا اس کے لیے آئینی اختیار ثابت کرنے سے مختلف ہے۔"
+    },
+    {
+     "term": "واقعہ",
+     "definition": "ایک ایسا اقدام جس کے ذریعے اقتدار تبدیل ہوتا ہے، مثلاً فوجی اقتدار پر قبضہ۔ یہ سبب اور نتیجے سے الگ ہے۔"
+    },
+    {
+     "term": "نتیجہ",
+     "definition": "واقعہ کے بعد پیدا ہونے والا نتیجہ، مثلاً منتخب اداروں کی بندش۔ یہ سبب اور واقعہ سے الگ ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Interim constitution",
+     "definition": "A temporary governing arrangement used while a more lasting settlement is prepared. It is still a constitutional arrangement, so interim does not mean no rules."
+    },
+    {
+     "term": "Constituent assembly",
+     "definition": "A representative body with the task of framing a constitution. The Assembly involved in the 1972-1973 process also carried ordinary legislative responsibilities."
+    },
+    {
+     "term": "Constitutional compromise",
+     "definition": "An agreement in which parties accept common rules despite continuing differences. It can be valuable precisely because participants disagree."
+    },
+    {
+     "term": "Bicameral",
+     "definition": "A legislature that has two Houses. In a federation, two Houses can represent population and provincial voice differently."
+    },
+    {
+     "term": "Consensus",
+     "definition": "Broad acceptance of a common constitutional framework. It is not proof that political conflict disappeared or that every later action complied with the settlement."
+    },
+    {
+     "term": "Islamic provisions",
+     "definition": "Constitutional clauses concerning the state's Islamic identity, relevant public responsibilities and the relationship of laws to Islamic principles. They are not one single article."
+    },
+    {
+     "term": "Theocracy",
+     "definition": "A system in which religious office itself supplies governing authority. The topic uses it to show that religious constitutional commitments are not rule by a separate priestly authority."
+    },
+    {
+     "term": "Article 2A",
+     "definition": "The article that makes the Objectives Resolution a substantive part of the Constitution. It was inserted in 1985, not in the original 1973 settlement."
+    },
+    {
+     "term": "Federal Shariat Court",
+     "definition": "A court introduced in 1980, not in the original 1973 settlement. Its constitutional judicial functions differ from the advisory role of the Council of Islamic Ideology."
+    },
+    {
+     "term": "Council of Islamic Ideology",
+     "definition": "The body established and described by Articles 228-230. It gives advice and recommendations on relevant legislative questions and is not a replacement for Parliament."
+    }
+   ],
+   "ur": [
+    {
+     "term": "عبوری آئین",
+     "definition": "ایک عارضی حکومتی بندوبست جو اس وقت استعمال ہوتا ہے جب زیادہ پائیدار مستقل تصفیہ تیار ہو رہا ہو۔ یہ بھی ایک آئینی بندوبست ہی ہے، اس لیے عبوری کا مطلب بے قاعدہ یا بے ضابطہ نہیں۔"
+    },
+    {
+     "term": "دستور ساز اسمبلی",
+     "definition": "ایک نمائندہ ادارہ جس کا بنیادی کام آئین کا ڈھانچہ تیار کرنا ہوتا ہے۔ 1972-1973 کے عمل میں شامل اسمبلی عام قانون سازی کی ذمہ داریاں بھی سنبھالے ہوئے تھی۔"
+    },
+    {
+     "term": "آئینی سمجھوتہ",
+     "definition": "ایک ایسا معاہدہ جس میں فریقین اپنے جاری اختلافات کے باوجود مشترکہ قواعد کو قبول کرتے ہیں۔ یہ اس لیے بھی قیمتی ہو سکتا ہے کہ شرکاء باہم اختلاف رکھتے ہیں۔"
+    },
+    {
+     "term": "دو ایوانی",
+     "definition": "ایک مقننہ میں دو ایوان ہوتے ہیں۔ ایک وفاق میں دو ایوان آبادی اور صوبائی آواز کے اصولوں کو الگ الگ طور پر ظاہر کر سکتے ہیں۔"
+    },
+    {
+     "term": "اتفاقِ رائے",
+     "definition": "ایک مشترکہ آئینی ڈھانچے کی وسیع تر قبولیت۔ یہ اس بات کا ثبوت نہیں کہ سیاسی تنازعات غائب ہو گئے یا ہر بعد کا اقدام تصفیے کے مطابق تھا۔"
+    },
+    {
+     "term": "اسلامی دفعات",
+     "definition": "وہ آئینی شقیں جو ریاست کی اسلامی شناخت، متعلقہ عوامی ذمہ داریوں اور اسلامی اصولوں سے قوانین کی مطابقت سے متعلق ہیں۔ یہ کوئی ایک واحد دفعہ نہیں ہیں۔"
+    },
+    {
+     "term": "مذہبی پیشوائی کی حکومت",
+     "definition": "ایسا نظام جس میں مذہبی منصب بذاتِ خود حکومتی اختیار فراہم کرتا ہے۔ یہ موضوع اسے اس بات کی وضاحت کے لیے استعمال کرتی ہے کہ مذہبی آئینی وعدے الگ مذہبی طبقے کی حکمرانی سے ایک جیسے نہیں۔"
+    },
+    {
+     "term": "دفعہ 2A",
+     "definition": "وہ دفعہ جس نے قراردادِ مقاصد کو آئین کا باقاعدہ اور مؤثر حصہ بنایا۔ یہ 1985 میں شامل کی گئی تھی، 1973 کے اصل تصفیے میں نہیں۔"
+    },
+    {
+     "term": "وفاقی شرعی عدالت",
+     "definition": "وہ عدالت جو 1980 میں متعارف کرائی گئی، 1973 کے اصل تصفیے میں نہیں۔ اس کے آئینی عدالتی فرائض اسلامی نظریاتی کونسل کے مشاورتی کردار سے مختلف ہیں۔"
+    },
+    {
+     "term": "اسلامی نظریاتی کونسل",
+     "definition": "وہ ادارہ جو دفعات 228 تا 230 کے ذریعے قائم اور بیان کیا گیا ہے۔ یہ قانون سازی سے متعلقہ سوالات پر سفارشات اور تجاویز دیتا ہے اور پارلیمنٹ کا متبادل نہیں ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Amendment",
+     "definition": "A change to a constitutional text through the relevant procedure, or part of a contested settlement later incorporated into it. It is not the same as a replacement."
+    },
+    {
+     "term": "Replacement",
+     "definition": "Establishing a different constitutional framework. A replacement is not interchangeable with an amendment."
+    },
+    {
+     "term": "Implementation",
+     "definition": "Putting a rule into practice through decisions, procedures and action. A constitutional article can establish a duty, but an institution must act on it."
+    },
+    {
+     "term": "Text",
+     "definition": "The layer that asks what the Constitution says: who has a power, who holds a right, and what conditions or limits accompany it."
+    },
+    {
+     "term": "Institutions",
+     "definition": "The layer that asks which bodies carry the responsibility and what procedures connect them."
+    },
+    {
+     "term": "Practice",
+     "definition": "The layer that asks what institutions and citizens actually do in a particular period or case. A conclusion about one layer is not automatically evidence about another."
+    },
+    {
+     "term": "Survival",
+     "definition": "The framework remained the recognised basis to which the state returned. It is different from continuous compliance."
+    },
+    {
+     "term": "Uninterrupted operation",
+     "definition": "A constitution's rules operating without interruption. The 1977 and 1999 interruptions defeat the claim that the 1973 Constitution operated this way."
+    },
+    {
+     "term": "Article 25A",
+     "definition": "The article inserted by the Eighteenth Amendment in 2010. Its text creates a state responsibility concerning free and compulsory education for children aged five to sixteen, in the manner determined by law."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ترمیم",
+     "definition": "متعلقہ آئینی طریقہ کار کے ذریعے متن کو بدلنے کا عمل، یا تاریخی ریکارڈ میں کسی متنازع تصفیے کا وہ حصہ جو بعد میں اس میں شامل کیا گیا۔ یہ تبدیلی کے مترادف نہیں۔"
+    },
+    {
+     "term": "تبدیلی",
+     "definition": "ایک مختلف آئینی ڈھانچہ قائم کرنا۔ تبدیلی اور ترمیم باہم متبادل نہیں ہیں۔"
+    },
+    {
+     "term": "عمل درآمد",
+     "definition": "فیصلوں، طریقہ کار اور اقدامات کے ذریعے کسی قاعدے کو عملی جامہ پہنانا۔ ایک آئینی دفعہ کوئی فرض قائم کر سکتا ہے، مگر کسی ادارے کو اس پر عمل کرنا ہوتا ہے۔"
+    },
+    {
+     "term": "متن",
+     "definition": "وہ سطح جو پوچھتی ہے کہ آئین کیا کہتا ہے: اختیار کس کے پاس ہے، حق کس کا ہے، اور اس کے ساتھ کون سی شرائط یا حدود وابستہ ہیں۔"
+    },
+    {
+     "term": "ادارے",
+     "definition": "وہ سطح جو پوچھتی ہے کہ کون سے ادارے ذمہ داری اٹھاتے ہیں اور کون سے طریقہ کار انہیں جوڑتے ہیں۔"
+    },
+    {
+     "term": "عملی صورتحال",
+     "definition": "وہ سطح جو پوچھتی ہے کہ وہ کسی مخصوص دور یا مقدمے میں درحقیقت کیا کرتے ہیں۔ کسی ایک سطح کا نتیجہ خود بخود دوسری سطح کا ثبوت نہیں ہوتا۔"
+    },
+    {
+     "term": "بقا",
+     "definition": "یہ کہ فریم ورک وہ تسلیم شدہ بنیاد بنا رہا جس کی طرف ریاست واپس لوٹی۔ یہ مسلسل نفاذ سے مختلف ہے۔"
+    },
+    {
+     "term": "بلا تعطل نفاذ",
+     "definition": "آئین کے قواعد کا بغیر کسی تعطل کے کام کرنا۔ 1977 اور 1999 کے تعطلات اس دعوے کو مسترد کرتے ہیں کہ 1973 کا آئین اس طرح نافذ رہا۔"
+    },
+    {
+     "term": "دفعہ 25A",
+     "definition": "وہ دفعہ جو 2010 میں اٹھارویں ترمیم کے ذریعے شامل کیا گیا۔ اس کا متن پانچ سے سولہ سال کی عمر کے بچوں کے لیے قانون کے طے کردہ طریقے سے مفت اور لازمی تعلیم سے متعلق ریاست کی ذمہ داری قائم کرتا ہے۔"
+    }
+   ]
+  }
+ }
+}
