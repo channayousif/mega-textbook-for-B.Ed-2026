@@ -1,8 +1,8 @@
 # GUHQ-400 Fehm-e-Quran - II - Task tracker
 
-## Status: content spec approved (G0/G1); Units 1 and 3 English drafts authored
+## Status: content spec approved (G0/G1); Units 1, 2 and 3 English drafts authored
 
-English-only authoring from the approved content-spec. No publication or review certification is claimed by this tracker. Other units are outside their own jobs.
+English-only authoring from the approved Unit 1 content-spec. No publication or review certification is claimed by this tracker. Other units are outside this job.
 
 ## Units
 
