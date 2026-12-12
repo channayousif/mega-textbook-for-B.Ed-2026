@@ -241,6 +241,32 @@ async function postLinkedin(file, caption, title) {
   return { state: 'posted', post_id: urn, url: urn ? `https://www.linkedin.com/feed/update/${urn}/` : null };
 }
 
+/** A landscape lesson as a Facebook Page video (Reels must be vertical): one multipart upload. */
+async function postFacebookVideo(file, caption, title) {
+  const m = token('meta');
+  const fd = new FormData();
+  fd.set('access_token', m.page_token);
+  fd.set('description', caption);
+  if (title) fd.set('title', title.slice(0, 255));
+  fd.set('source', new Blob([readFileSync(file)], { type: 'video/mp4' }), 'video.mp4');
+  const { id } = (await call(`https://graph-video.facebook.com/${GRAPH}/${m.page_id}/videos`, { method: 'POST', body: fd })).body;
+  return { state: 'posted', post_id: id, url: `https://www.facebook.com/${m.page_id}/videos/${id}` };
+}
+
+/**
+ * Post one video file with a caption the caller wrote (the cross-post queue, owner 2026-12-12).
+ * Vertical Shorts go to Instagram Reels, Facebook Reels, TikTok (inbox draft) and LinkedIn; a
+ * landscape lesson goes only to Facebook (Page video) and LinkedIn. Pacing is the caller's.
+ */
+export async function postVideo(platform, file, { caption, title = '', vertical = true } = {}) {
+  if (!PROVIDER_OF[platform]) throw new Error(`unknown platform ${platform}`);
+  if (!vertical && ['instagram', 'tiktok'].includes(platform)) throw new Error(`${platform} takes vertical videos only`);
+  if (platform === 'instagram') return postInstagram(file, caption);
+  if (platform === 'facebook') return vertical ? postFacebook(file, caption) : postFacebookVideo(file, caption, title);
+  if (platform === 'tiktok') return postTiktok(file);
+  return postLinkedin(file, caption, title);
+}
+
 /**
  * Post one image card. `imageUrl` is the card's public address (Facebook and Instagram fetch it);
  * `file` is the local copy LinkedIn uploads. TikTok photo posts need a pulled URL from a verified
