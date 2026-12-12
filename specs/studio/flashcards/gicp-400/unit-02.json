@@ -1,0 +1,58 @@
+{
+ "course": "GICP-400",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Political thought", "definition": "Ideas about who should govern, how power should work and how people should live together." },
+    { "term": "Aligarh Movement", "definition": "Sir Syed Ahmad Khan's sustained effort to improve Muslim education and social life, especially through modern subjects and English alongside religious and cultural learning." },
+    { "term": "Muhammadan Anglo-Oriental College", "definition": "The Aligarh Movement's best-known institution, which developed from a school established in 1875 into a college in 1877." },
+    { "term": "Representation", "definition": "Having people able to speak and act for a group in public decisions." },
+    { "term": "Khudi", "definition": "Selfhood: the development of a responsible, purposeful self. It links personal agency to collective life." },
+    { "term": "Agency", "definition": "The capacity to act and take responsibility." },
+    { "term": "Allahabad Address", "definition": "Iqbal's presidential address to the Muslim League in December 1930, proposing a north-western Muslim unit of Punjab, the North-West Frontier Province, Sindh and Baluchistan." },
+    { "term": "Safeguard", "definition": "An arrangement intended to prevent a group from being disadvantaged or excluded, such as guaranteed representation or divided powers." },
+    { "term": "Constituent assembly", "definition": "A body charged with framing a constitution." },
+    { "term": "Equal citizenship", "definition": "The equal civic standing of people of different religions, which Jinnah's August 1947 address treats as a duty of the state." }
+   ],
+   "ur": [
+    { "term": "سیاسی فکر", "definition": "یہ خیالات کہ کسی کو حکومت کرنی چاہیے، طاقت کیسے کام کرنی چاہیے اور لوگوں کو مل کر کیسے رہنا چاہیے۔" },
+    { "term": "تحریکِ الی گڑھ", "definition": "سر سید احمد خان کی مسلم تعلیم اور معاشرتی زندگی کو بہتر بنانے کی مسلسل کوشش، خاص طور پر جدید مضامین اور انگریزی کو مذہبی و ثقافتی تعلیم کے ساتھ ملاتے ہوئے۔" },
+    { "term": "محمدان اینگلو اورینٹل کالج", "definition": "تحریکِ الی گڑھ کا سب سے معلوم ادارہ، جو 1875 میں قائم ہوئے ایک اسکول سے 1877 میں کالج کے طور پر آگے بڑھا۔" },
+    { "term": "نمائندگی", "definition": "ایسے لوگ ہونے کہ جو کسی گروہ کی طرف سے عوامی فیصلوں میں بول اور عمل کر سکیں۔" },
+    { "term": "خودی", "definition": "ذمہ دار اور مقصد تک پہنچنے والے نفس کی نشوونما۔ یہ ذاتی عملی صلاحیت اور اجتماعی زندگی کو جوڑتی ہے۔" },
+    { "term": "عملی صلاحیت", "definition": "عمل کرنے اور ذمہ داری اٹھانے کی قدرت۔" },
+    { "term": "الٰہ آباد خطاب", "definition": "دسمبر 1930 میں مسلم لیگ کو اقبال کا صدارتی خطاب، جس میں پنجاب، شمال مغربی سرحدی صوبہ، سندھ اور بلوچستان کو ایک شمال مغربی مسلم یونٹ میں یکجا کرنے کا تجویز کیا گیا۔" },
+    { "term": "تحفظ", "definition": "ایسا انتظام جو کسی گروہ کو محروم یا خارج ہونے سے بچانے کا ارادہ رکھتا ہے، مثلاً نمائندگی کی ضمانت یا اختیارات کی تقسیم۔" },
+    { "term": "دستور ساز اسمبلی", "definition": "ایسا جسم جو آئین وضع کرنے کے لیے تشکیل پاتا ہے۔" },
+    { "term": "مساوی شہریت", "definition": "مختلف مذاہب کے لوگوں کی مساوی شہری حیثیت، جسے جناح کے اگست 1947 کے خطاب میں ریاست کا فرض قرار دیا گیا ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Proposal", "definition": "An offer of a possible arrangement. It can set a movement's goal without making the goal law." },
+    { "term": "Mandate", "definition": "An authority claimed from electoral support to pursue a policy." },
+    { "term": "Legal change", "definition": "A change that alters recognised governing arrangements." },
+    { "term": "All-India Muslim League", "definition": "The organisation founded at Dhaka in December 1906 to advance Muslim political interests under British rule." },
+    { "term": "Separate electorates", "definition": "A form of representation in which voters classified in a religious community elected representatives for seats reserved for that community." },
+    { "term": "Lucknow Pact", "definition": "The 1916 agreement in which Congress and the League agreed constitutional demands and Muslim representation arrangements." },
+    { "term": "Lahore Resolution", "definition": "The March 1940 resolution that made Muslim-majority areas in the north-west and east central to a demand for independent political arrangements." },
+    { "term": "Chronology", "definition": "The ordering of events in time. It is necessary for explanation, but not sufficient for causation." },
+    { "term": "Turning point", "definition": "An event after which an important part of the situation changes." },
+    { "term": "Indian Independence Act", "definition": "The 1947 Act that provided for the independent Dominions of India and Pakistan and set 15 August as the legal appointed day." }
+   ],
+   "ur": [
+    { "term": "تجویز", "definition": "ایک ممکنہ انتظام پیش کرنا۔ یہ کسی مہم کا ہدف طے کر سکتی ہے بغیر اس کے کہ ہدف قانون بنے۔" },
+    { "term": "تائید", "definition": "انتخابی حمایت سے حاصل کی گئی اختیار جو کسی پالیسی کے لیے دعویٰ کی جاتی ہے۔" },
+    { "term": "قانونی تبدیلی", "definition": "ایسی تبدیلی جو تسلیم شدہ حکومتی انتظام کو بدلتی ہے۔" },
+    { "term": "آل انڈیا مسلم لیگ", "definition": "وہ تنظیم جو دسمبر 1906 میں ڈھاکہ میں برطانوی حکومت کے اندر مسلم سیاسی مفادات آگے بڑھانے کے لیے قائم ہوئی۔" },
+    { "term": "الگ انتخابات", "definition": "نمائندگی کا ایک طریقہ جس میں مذہبی برادری میں بنے ووٹر اس برادری کے لیے مخصوص نشستوں کے لیے نمائندے چنتے تھے۔" },
+    { "term": "لکھنؤ معاہدہ", "definition": "1916 کا معاہدہ جس میں کانگریس اور لیگ نے آئینی مطالبات اور مسلم نمائندگی کے انتظام پر اتفاق کیا۔" },
+    { "term": "قراردادِ لاہور", "definition": "مارچ 1940 کی قرارداد جس نے شمال مغرب اور مشرق کے مذہبی اکثریتی علاقے آزاد سیاسی انتظام کے مطالبے میں مرکزی بنائے۔" },
+    { "term": "سلسلہ وار ترتیب", "definition": "واقعات کو وقت میں ترتیب دینا۔ یہ وضاحت کے لیے ضروری ہے، مگر سب کا سبب بننے کے لیے کافی نہیں۔" },
+    { "term": "رخ کا موڑ", "definition": "ایسا واقعہ جس کے بعد صورتحال کا ایک اہم حصہ بدل جاتا ہے۔" },
+    { "term": "ہندوستان آزادی ایکٹ", "definition": "1947 کا ایکٹ جس نے ہندوستان اور پاکستان کی آزاد ڈومینینوں کا انتظام کیا اور 15 اگست کو قانونی مقررہ دن طے کیا۔" }
+   ]
+  }
+ }
+}

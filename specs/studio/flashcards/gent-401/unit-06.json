@@ -1,0 +1,178 @@
+{
+ "course": "GENT-401",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Brand",
+     "definition": "The entire set of perceptions, emotions and promises that customers associate with a venture, not merely a logo, slogan or business name. It answers why a customer should trust you rather than someone else."
+    },
+    {
+     "term": "Brand equity",
+     "definition": "The commercial value derived from consumer perception, which grows through reliability, honesty and consistent performance over time."
+    },
+    {
+     "term": "Market positioning",
+     "definition": "The deliberate strategic process of creating a distinct image and place for a product or service in the minds of target customers relative to competing alternatives."
+    },
+    {
+     "term": "Positioning map",
+     "definition": "A visual diagram, also called a perceptual map, that plots competing products or services along two key criteria that matter most to buyers, such as price and quality."
+    },
+    {
+     "term": "Marketing",
+     "definition": "The complete process of researching real customer needs, developing a product that solves the problem, setting an accessible price, ensuring convenient distribution and communicating the value truthfully."
+    },
+    {
+     "term": "Promotion",
+     "definition": "All communication activities designed to inform, persuade and remind target customers about a venture's offerings."
+    },
+    {
+     "term": "Bootstrap marketing",
+     "definition": "Creative, low-cost techniques that leverage relationships, community presence and direct demonstrations rather than paid media space."
+    },
+    {
+     "term": "Word-of-mouth marketing",
+     "definition": "Recommendations passed directly from satisfied customers to their peers, a widely used bootstrap technique that costs little or no cash."
+    },
+    {
+     "term": "Product demonstrations and workshops",
+     "definition": "Offering a free demonstration lesson that allows decision-makers to witness the product in action and so eliminates buyer perceived risk."
+    },
+    {
+     "term": "Digital marketing",
+     "definition": "The use of internet-connected digital platforms and communication tools to reach, engage and convert prospective customers."
+    }
+   ],
+   "ur": [
+    {
+     "term": "برانڈ",
+     "definition": "ان تمام تاثرات، جذبات اور وعدوں کا مجموعہ جنہیں گاہک کسی کاروبار سے منسلک کرتے ہیں، محض لوگو، نعرہ یا کاروباری نام نہیں۔ یہ اس سوال کا جواب دیتا ہے کہ کسی گاہک کو کسی اور کے بجائے آپ پر بھروسا کیوں کرنا چاہیے۔"
+    },
+    {
+     "term": "برانڈ ایکویٹی",
+     "definition": "وہ تجارتی قدر جو صارف کے ادراک سے حاصل ہوتی ہے اور وقت کے ساتھ بھروسے، دیانت داری اور مسلسل اچھی کارکردگی کے ذریعے بڑھتی ہے۔"
+    },
+    {
+     "term": "مارکیٹ پوزیشننگ",
+     "definition": "وہ سوچا سمجھا حکمت عملی پر مبنی عمل ہے جس کے ذریعے ہدفی گاہکوں کے ذہنوں میں کسی مصنوع یا خدمت کے لیے حریف متبادلات کے مقابلے میں ایک منفرد تصویر اور مقام بنایا جاتا ہے۔"
+    },
+    {
+     "term": "پوزیشننگ نقشہ",
+     "definition": "ایک بصری خاکہ، جسے ادراکی نقشہ بھی کہا جاتا ہے، جو حریف مصنوعات یا خدمات کو ان دو اہم کسوٹیوں پر دکھاتا ہے جو خریداروں کے لیے سب سے زیادہ اہمیت رکھتی ہیں، جیسے قیمت اور معیار۔"
+    },
+    {
+     "term": "مارکیٹنگ",
+     "definition": "گاہکوں کی حقیقی ضروریات کی تحقیق کرنے، ایسی مصنوع تیار کرنے جو مسئلہ حل کرے، قابلِ رسائی قیمت مقرر کرنے، آسان تقسیم کو یقینی بنانے اور قدر کو سچائی کے ساتھ پہنچانے کا مکمل عمل۔"
+    },
+    {
+     "term": "تشہیر",
+     "definition": "ان تمام ابلاغی سرگرمیوں پر مشتمل ہے جو ہدفی گاہکوں کو کسی کاروبار کی پیشکش کے بارے میں آگاہ کرنے، قائل کرنے اور یاد دلانے کے لیے بنائی جاتی ہیں۔"
+    },
+    {
+     "term": "کم خرچ مارکیٹنگ",
+     "definition": "ایسے تخلیقی اور کم لاگت طریقے جو معاوضے پر حاصل کی گئی میڈیا جگہ کے بجائے تعلقات، کمیونٹی میں موجودگی اور براہِ راست مظاہروں سے فائدہ اٹھاتے ہیں۔"
+    },
+    {
+     "term": "زبانی تشہیر",
+     "definition": "مطمئن گاہکوں کی طرف سے اپنے ساتھیوں کو براہِ راست کی جانے والی سفارشات، کم خرچ مارکیٹنگ کا ایک عام طریقہ جس میں نقد خرچ بہت کم یا بالکل نہیں ہوتا۔"
+    },
+    {
+     "term": "مصنوع کے مظاہرے اور ورکشاپس",
+     "definition": "مفت نمونے کا سبق پیش کرنا جس سے فیصلہ کرنے والے افراد مصنوع کو عملی طور پر کام کرتے دیکھ لیتے ہیں اور خریدار کے ذہن میں موجود خطرے کے احساس کو ختم ہو جاتا ہے۔"
+    },
+    {
+     "term": "ڈیجیٹل مارکیٹنگ",
+     "definition": "انٹرنیٹ سے منسلک ڈیجیٹل پلیٹ فارمز اور ابلاغی ذرائع کا ایسا استعمال ہے جس کے ذریعے ممکنہ گاہکوں تک پہنچا جائے، انہیں متوجہ کیا جائے اور انہیں خریدار بنایا جائے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Sole proprietorship",
+     "definition": "A business owned and managed entirely by one individual, not legally distinct from its owner. It is simplest to form but carries unlimited personal liability."
+    },
+    {
+     "term": "Unlimited personal liability",
+     "definition": "The owner's personal property, including savings, home and vehicle, can be legally confiscated to satisfy creditors if the business accumulates debt or loses a legal dispute."
+    },
+    {
+     "term": "Partnership",
+     "definition": "A formal association of two or more persons, typically up to twenty, who agree to share the profits and liabilities of a venture under the Partnership Act, 1932."
+    },
+    {
+     "term": "Joint and several unlimited liability",
+     "definition": "Every partner is personally responsible for the debts and contracts entered into by any other partner in the regular course of business."
+    },
+    {
+     "term": "Private limited company",
+     "definition": "A corporate entity formed and regulated under the Companies Act, 2017 and supervised by SECP. It is a separate legal person distinct from its shareholders and directors."
+    },
+    {
+     "term": "Limited liability",
+     "definition": "Shareholders risk only the capital they have agreed to invest in their shares, so personal household assets remain legally insulated from corporate debts."
+    },
+    {
+     "term": "eZfile",
+     "definition": "SECP's digital portal used to form a company online, from name reservation through document filing to the Digital Certificate of Incorporation."
+    },
+    {
+     "term": "Memorandum of Association",
+     "definition": "The document prepared at incorporation that states the primary business objects and purposes of the company."
+    },
+    {
+     "term": "Articles of Association",
+     "definition": "The document prepared at incorporation that defines the company's internal governing rules, voting rights and director duties."
+    },
+    {
+     "term": "Intellectual property",
+     "definition": "Intangible creations such as a trade name, course curricula, graphic designs, software code, teaching apparatus and written manuals, protected by IPO-Pakistan."
+    }
+   ],
+   "ur": [
+    {
+     "term": "واحد ملکیت",
+     "definition": "ایسا کاروبار جس کا مالک اور منتظم مکمل طور پر ایک ہی فرد ہو اور قانونی طور پر اپنے مالک سے الگ نہیں ہوتا۔ بنانے میں سب سے آسان ہے مگر اس میں لامحدود ذاتی ذمہ داری ہوتی ہے۔"
+    },
+    {
+     "term": "لامحدود ذاتی ذمہ داری",
+     "definition": "اگر کاروبار پر قرض چڑھ جائے یا وہ کوئی قانونی تنازع ہار جائے تو قرض خواہوں کی ادائیگی کے لیے مالک کی ذاتی جائیداد، بشمول بچت، گھر اور گاڑی، قانونی طور پر ضبط کی جا سکتی ہے۔"
+    },
+    {
+     "term": "شراکت داری",
+     "definition": "دو یا زیادہ افراد، عام طور پر بیس تک، کی باضابطہ انجمن جو کسی کاروبار کے منافع اور ذمہ داریوں میں شریک ہونے پر متفق ہوں اور جس پر پارٹنرشپ ایکٹ، 1932 کا اطلاق ہوتا ہے۔"
+    },
+    {
+     "term": "مشترکہ اور انفرادی لامحدود ذمہ داری",
+     "definition": "ہر شراکت دار ذاتی طور پر ان قرضوں اور معاہدوں کا ذمہ دار ہوتا ہے جو کسی بھی دوسرے شراکت دار نے کاروبار کے معمول کے دوران کیے ہوں۔"
+    },
+    {
+     "term": "پرائیویٹ لمیٹڈ کمپنی",
+     "definition": "کمپنیز ایکٹ، 2017 کے تحت بننے والا اور منظم ہونے والا کارپوریٹ ادارہ جس کی نگرانی SECP کرتا ہے۔ یہ اپنے حصص داروں اور ڈائریکٹروں سے جدا ایک الگ قانونی شخص ہوتی ہے۔"
+    },
+    {
+     "term": "محدود ذمہ داری",
+     "definition": "حصص داروں کو صرف اس سرمائے کا خطرہ ہوتا ہے جو انہوں نے اپنے حصص میں لگانے پر اتفاق کیا ہو، اس لیے ان کے گھریلو ذاتی اثاثے قانونی طور پر کمپنی کے قرضوں سے محفوظ رہتے ہیں۔"
+    },
+    {
+     "term": "eZfile",
+     "definition": "SECP کا ڈیجیٹل پورٹل جس کے ذریعے کمپنی آن لائن بنائی جاتی ہے، نام محفوظ کرنے سے لے کر دستاویزات جمع کرانے اور ڈیجیٹل سرٹیفکیٹ آف انکارپوریشن تک۔"
+    },
+    {
+     "term": "میمورنڈم آف ایسوسی ایشن",
+     "definition": "تشکیل کے وقت تیار ہونے والا وہ دستاویز جو کمپنی کے بنیادی کاروباری مقاصد اور غرض بیان کرتا ہے۔"
+    },
+    {
+     "term": "آرٹیکلز آف ایسوسی ایشن",
+     "definition": "تشکیل کے وقت تیار ہونے والا وہ دستاویز جو کمپنی کے اندرونی انتظامی قواعد، ووٹ کے حقوق اور ڈائریکٹروں کے فرائض متعین کرتا ہے۔"
+    },
+    {
+     "term": "دانشورانہ ملکیت",
+     "definition": "غیر مادی تخلیقات جیسے تجارتی نام، کورس کا نصاب، گرافک ڈیزائن، سافٹ ویئر کوڈ، تدریسی آلات اور تحریری کتابچے جن کا تحفظ IPO-Pakistan کے ذریعے ہوتا ہے۔"
+    }
+   ]
+  }
+ }
+}
