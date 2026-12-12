@@ -17,6 +17,7 @@ links:
   pr: null
 files:
  - history/prompts/efmp-302/crew-efmp-302-u01-studio_media-r8.misc.prompt.md
+ - specs/studio/efmp-302/media-unit-01.json
 tests:
  - npm run check:content
  - node scripts/check-studio-manifest.mjs
@@ -62,38 +63,43 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 ## Response snapshot
 
 Resumed the EFMP-302 Unit 1 Study Studio ledger at `specs/studio/efmp-302/media-unit-01.json`. Four
-audio/video items are at `qa3-pass` (`t1-en-audio-p1` `1EDcts9vRag`, `t1-en-video` `QzGr0miwe4c`,
-`t1-ur-audio-p1` `QRaGze3TDxA`, `t1-ur-video` `kKLzdzIgUVo`); all four mind maps (with their Urdu
-manifest rows) and both study guides are `placed`; and the six remaining audio briefs
+audio/video items were already at `qa3-pass` (`t1-en-audio-p1` `1EDcts9vRag`, `t1-en-video`
+`QzGr0miwe4c`, `t1-ur-audio-p1` `QRaGze3TDxA`, `t1-ur-video` `kKLzdzIgUVo`); all four mind maps (with
+their Urdu manifest rows) and both study guides are `placed`; the six remaining audio briefs
 (`t2-en-audio-p1`, `t2-ur-audio-p1`, `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`,
-`t4-ur-audio-p1`) are at `qa2-pass`, fully staged under `~/studio-media/efmp-302/unit-01/` (encoded
-mp4 and custom thumbnail each). No item is ledger-blocked and no item is missing from the plan.
+`t4-ur-audio-p1`) were at `qa2-pass`, fully staged under `~/studio-media/efmp-302/unit-01/` (encoded
+mp4 and custom thumbnail each). No item was ledger-blocked and no item was missing from the plan.
 
-The only step left for the six briefs is the private YouTube upload. The governed door
-`youtube.mjs upload-intent efmp-302-1:t2-en-audio-p1 --title "From the Factory Model to Inquiry-Based
-Teaching"` returned `hold` (exit 4): the channel's daily upload cap of 4 is reached, next allowed
-`2026-12-12T19:00:00.000Z` (00:00 PKT 2026-12-13). Per the brief nothing more was uploaded, the ledger
-was left at the state reached, and the job stops for the crew to requeue after the reset. No
-NotebookLM creation was needed, so the `nlm.studio` lane was untouched.
+`youtube.upload` was open at 00:05 PKT 2026-12-13 (0 uploads on the new PKT day), so the first brief
+went up: `upload-intent efmp-302-1:t2-en-audio-p1` returned `go`, `upload_video` returned `TDTy_hvldVk`
+(private), `update_video` set the EN audio podcast playlist `PLLdTwYdZvUFc` and the custom thumbnail,
+and `upload-done` added it to the new EFMP-302 English course playlist `PLWzZl5eAh0kA`. QG3
+(`list_videos`) confirmed private, title and description intact. The MCP again mangled the `tags`
+array into a string, so `yt-describe.mjs unit efmp-302 1 t2-en-audio-p1` repaired the snippet in place
+(paced `youtube.update`). The ledger advanced `qa2-pass -> uploaded-private -> qa3-pass`. The next
+`upload-intent` for `t2-ur-audio-p1` returned `hold` (exit 4): hourly cap of 1 reached, next allowed
+`2026-12-12T20:21:39.113Z` (01:21 PKT 2026-12-13). Per the brief nothing more was uploaded and the
+job stops for the crew to requeue after the reset. No NotebookLM creation was needed, so the
+`nlm.studio` lane was untouched.
 
 ## Outcome
 
-- ✅ Impact: no ledger state changed; the six EFMP-302 Unit 1 audio briefs stay at `qa2-pass` because `youtube.upload` is at its 4/4 daily cap until 2026-12-12T19:00:00Z.
-- 🧪 Tests: `npm run check:content` all 14 gates PASS; `node scripts/check-studio-manifest.mjs` 4 manifest(s) OK; `node scripts/media/youtube.mjs pending` no action with an unknown outcome; `youtube.mjs upload-intent` hold (exit 4).
-- 📁 Files: this PHR only. No media in git.
-- 🔁 Next prompts: the next media-hours run (from 19:00 UTC) uploads the six `qa2-pass` briefs private in the order `t2-en`, `t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur`, QG3s each, then runs `sheet efmp-302 1`.
+- ✅ Impact: `t2-en-audio-p1` advanced `qa2-pass -> uploaded-private -> qa3-pass` with `youtube_id` `TDTy_hvldVk` (private); the other five briefs stay at `qa2-pass`.
+- 🧪 Tests: `npm run check:content` all 14 gates PASS; `node scripts/check-studio-manifest.mjs` 4 manifest(s) OK; `node scripts/media/youtube.mjs pending` no action with an unknown outcome; `youtube.mjs upload-intent` for the next item hold (exit 4).
+- 📁 Files: `specs/studio/efmp-302/media-unit-01.json` and this PHR. No media in git.
+- 🔁 Next prompts: requeue after `2026-12-12T20:21:39Z`; upload the five remaining briefs in the order `t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur` (EN playlist `PLLdTwYdZvUFc`, UR `PLH7WvExVOw8U`), QG3 each, then run `sheet efmp-302 1`.
 - 🧠 Reflection: none.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: none; the ledger and manifest are unchanged from `origin/main`.
+- Shipped / changed: `t2-en-audio-p1` uploaded private as `TDTy_hvldVk` and advanced to `qa3-pass`; `specs/studio/efmp-302/media-unit-01.json` updated only through `media-ledger.mjs advance`.
 - Decisions the team must respect: every upload stays `privacy_status: private`; only the owner's `crew approve-studio EFMP-302 1` and `studio_publish` may publish. After an MCP `upload_video`, re-check `tags` through the Data API and repair with a paced `videos.update` (the MCP mangles the array into a string).
-- Pending / next owner: `youtube.upload` held until 2026-12-12T19:00:00Z. The next run uploads the six briefs (EN playlist `PLLdTwYdZvUFc`, UR `PLH7WvExVOw8U`), QG3s each, then `sheet efmp-302 1`. `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at `qa3-pass`; do not change it, confirm with the owner before the sheet.
+- Pending / next owner: `youtube.upload` hourly cap reached; next allowed `2026-12-12T20:21:39.113Z`. Five briefs remain at `qa2-pass` (`t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur`), fully staged. `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at `qa3-pass`; do not change it, confirm with the owner before the sheet.
 - Paperclip issues affected: none.
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none new; the daily upload cap is the expected hold.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); check-studio-manifest PASS; pacing check youtube.upload hold as designed.
+- Failure modes observed: none new; the YouTube hourly upload cap is the expected hold, and the MCP `tags` array/string mismatch recurred (repaired in place).
+- Graders run and results (PASS/FAIL): check:content PASS (14/14); check-studio-manifest PASS (4 manifests); youtube.mjs pending none; pacing check youtube.upload hold as designed.
 - Prompt variant (if applicable): crew brief v1 (default `nlm.studio` lane).
 - Next experiment (smallest change to try): none.
