@@ -62,7 +62,10 @@ revise to the note. Never record an approval no brief names.
    - `gemini-task.mjs --account gemini|gemini2 --skill specs/studio/gemini/skills/pack-lesson/SKILL.md
      --file narration.mp4 --file <cast PNGs> --prompt-file <prompt with the exact narration text>`.
      Neon is forced; Hydrogen has no ffmpeg. Fix transcription errors in the text first.
-   - `frame.mjs longform.gemini.mp4 --out longform.mp4` (logo bug and closer, -14 LUFS).
+   - `frame.mjs longform.gemini.mp4 --out longform.mp4` (logo bug and closer, -14 LUFS). An input over
+     a minute is encoded on Kaggle CPU (D-2026-0110), about 15-25 min. Each run waits up to 8 min; on
+     `KAGGLE-WAIT` (exit 75) run the same command again until it writes the file. On `KAGGLE-HOLD`,
+     stop with a CREW-HANDOFF line and never encode it locally.
 7. **Shorts.**
    - `captions.mjs longform.mp4 --lang en --out-dir <media>`.
    - `highlights.mjs <words.json> --script script.md --out highlights.json`.
@@ -116,4 +119,5 @@ Profile 1's Chrome (CDP 18802) is shared by Meta, nlm, Gemini and ElevenLabs. Pr
 - Characters are clearly animated and never presented as real or credentialed experts.
 - Third-party skill files are never run.
 - No long dashes in anything you write.
-- Heavy local work goes through `scripts/heavy.sh`; renders run on Google's sandbox.
+- Heavy local work goes through `scripts/heavy.sh`; renders run on Google's sandbox, and long encodes
+  on Kaggle CPU (D-2026-0110).

@@ -5438,3 +5438,30 @@ content-improvement loop with no further cycle.
 - **Limits:** Certifies no content and relaxes no content gate. A deputy G3/G5 reviewer is not named
   by this ruling. Credits are still spent only on a script the owner approved or one accepted under
   point 1 for that exact file.
+
+## D-2026-0110 - Encoding jobs run on Kaggle CPU
+
+- **Status:** confirmed
+- **Gate:** none (media encodes; no content gate, no owner media gate, G3/G5 unchanged)
+- **Scope:** `scripts/media/kaggle-encode.mjs`, `scripts/media/kaggle/encode.py`,
+  `scripts/media/pack/frame.mjs`, `scripts/media/pack/pack.mjs`, `.claude/skills/studio-pack/SKILL.md`
+- **Decided by:** curriculum owner, 2026-12-12 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. **Encodes go to Kaggle CPU.** An ffmpeg encode of an input longer than a minute runs in a
+     private Kaggle CPU kernel on the owner's free account, not on this host. `frame.mjs` is the first
+     caller. Short encodes (Shorts, cards) stay local. `MEDIA_ENCODE=local|kaggle` forces either side.
+  2. **CPU, not GPU.** The kernel has no accelerator, so the GPU quota is untouched, and it encodes
+     with software x264 like the local path.
+  3. **Nothing stays on Kaggle.** The inputs go up as a private dataset, and the kernel is private.
+     The output comes back verified against the SHA-256 the kernel reported. The dataset and the
+     kernel are deleted after every job, whether it succeeded or failed.
+  4. **No silent fallback.** A Kaggle failure stops the step with `KAGGLE-HOLD`. The crew never
+     retries the encode locally under the 3 GB cap.
+- **Basis:** owner message 2026-12-12: "kaggle CPU is free and have plenty of usage, we should use it
+  for encoding jobs". It answered the finding that the EFMP-301 4.1 longform encode peaks at
+  3.35 GB, above the crew slice's 3 GB `MemoryMax`, and was killed twice.
+- **Limits:**
+  - Extends VS-ADR-0011 (Kaggle media runner) from the video studio to encodes. It is not a paid plan,
+    and it adds no OCI resource.
+  - Approvals, pacing, privacy-first uploads and publishing are unchanged.
+  - Media still never enters git.

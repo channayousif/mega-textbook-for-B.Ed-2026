@@ -7,13 +7,15 @@
 // 70% opacity inside the safe zone the Gemini skill keeps empty; the closer (3 s, paper background,
 // logo and one line) comes after the content, never before the hook (spec FR-004). Audio is normalised to
 // -14 LUFS. Visible third-party marks are left as they are (ADR-0040 point 5, owner ruling on the
-// NotebookLM corner mark). Light ffmpeg work; run batches through scripts/heavy.sh.
+// NotebookLM corner mark). An input over a minute is encoded on Kaggle CPU (kaggle-encode.mjs,
+// D-2026-0110): a 1080p lesson peaks above the crew's 3 GB cap here. Shorts encode locally.
 // Do not import this file from any content gate.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runEncode } from '../kaggle-encode.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
@@ -44,12 +46,13 @@ export function closerSvg(w, h, line, logoSvg) {
 
 export function probe(file) {
   const out = execFileSync(bin('ffprobe'), ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate', '-of', 'csv=p=0', file], { encoding: 'utf8' }).trim().split(',');
-  return { w: Number(out[0]), h: Number(out[1]), fps: out[2] };
+  const dur = Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], { encoding: 'utf8' }).trim());
+  return { w: Number(out[0]), h: Number(out[1]), fps: out[2], durationS: Number.isFinite(dur) ? dur : 0 };
 }
 
 export async function frame(input, { out, closer = DEFAULT_CLOSER, closerSeconds = 3 } = {}) {
   const sharp = (await import('sharp')).default;
-  const { w, h, fps } = probe(input);
+  const { w, h, fps, durationS } = probe(input);
   const dir = mkdtempSync(join(tmpdir(), 'frame-'));
   try {
     const { bw, x, y } = bugBox(w, h);
@@ -67,8 +70,8 @@ export async function frame(input, { out, closer = DEFAULT_CLOSER, closerSeconds
     }
     steps.push(`${aOut}loudnorm=I=-14:TP=-1.5:LRA=11[aout]`);
     args.push('-filter_complex', steps.join(';'), '-map', vOut, '-map', '[aout]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', out);
-    execFileSync(bin('ffmpeg'), args);
-    return { out, w, h };
+    const r = await runEncode(args, { durationS });
+    return { out, w, h, where: r.wallMin ? 'kaggle' : 'local' };
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
@@ -81,6 +84,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   if (!a[0] || !out) { console.error('usage: frame.mjs <in.mp4> --out <out.mp4> [--closer "<line>"] [--no-closer]'); process.exit(2); }
   try {
     const r = await frame(resolve(a[0]), { out: resolve(out), closer: a.includes('--no-closer') ? null : (opt('--closer') ?? DEFAULT_CLOSER) });
-    console.log(`wrote ${r.out} (${r.w}x${r.h}, logo bug${a.includes('--no-closer') ? '' : ' and closer'}, -14 LUFS)`);
-  } catch (e) { console.error(`frame: ${e.message}`); process.exit(1); }
+    console.log(`wrote ${r.out} (${r.w}x${r.h}, logo bug${a.includes('--no-closer') ? '' : ' and closer'}, -14 LUFS, encoded ${r.where})`);
+  } catch (e) { console.error(`frame: ${e.message}`); process.exit(/^KAGGLE-WAIT/.test(e.message) ? 75 : 1); }
 }
