@@ -321,7 +321,20 @@ const NO_CREDITS = 'Never call gflow, Flow, Veo or any image or video generator 
 /** YouTube uploads go through MCP, so the agent paces them with the CLI (D-2026-0100). */
 /** D-2026-0108: setting videos public in bulk reads as a bot, so each one is paced on its own. */
 export const PACE_PUBLISH = 'Make each video public only with `node scripts/media/youtube.mjs publish <youtube_id> --studio <COURSE>#<unit>:<item key>` (or `--teaser <key>` for a teaser), never with `update_video`: it checks the owner\'s recorded approval, the stop switch and the pacing in code, and records the action so it never runs twice (Feature 040). If it prints `hold`, set nothing more public, keep the ledger at the state reached (the rest stay `approved`), commit what you advanced, print one CREW-HANDOFF line with the next allowed time and stop; the crew runs this job again then. If it says `refused`, leave that video private and name the reason in the handoff. Any other later `update_video` (a new thumbnail, description or playlist on an existing video) is paced the same way on `youtube.update`.';
-export const PACE_UPLOAD = 'Before every YouTube upload run `node scripts/media/youtube.mjs upload-intent <item key> --title "<exact upload title>"` (item key: `<course>-<unit>:<item key>` for Study Studio, e.g. `efmp-301-4:t3-en-video`, or the teaser key). It prints `go ...` (upload now), `done <youtube_id>` (this item is already on YouTube: never upload it again, use that ID) or `hold: ...` (exit 4: upload nothing more, keep the ledger at the state reached, print one CREW-HANDOFF line with the next allowed time and stop). Right after a successful upload run `node scripts/media/youtube.mjs upload-done <item key> <youtube_id>`; if `upload_video` failed before anything was uploaded, run `node scripts/media/youtube.mjs upload-failed <item key> "<error>"`.';
+/**
+ * A media job killed by the job timeout (exit 124) after it committed work and printed its
+ * CREW-HANDOFF line has finished its round: the time went on waiting, not on the work. Pure.
+ */
+export const timedOutAfterHandoff = ({ code, stage, tail = '', ahead = 0 }) =>
+  code === 124 && MEDIA_STAGES.includes(stage) && ahead > 0 && /CREW-HANDOFF/.test(tail);
+
+/**
+ * Every media brief ends a hold the same way. EFMP-302 U1 r7 (2026-12-12) met the upload cap, then
+ * "scheduled chained hourly wakeups" to wait for the reset, and was killed by the 3 h job timeout.
+ */
+export const HOLD_STOP = 'Never wait out a hold or a cap: no sleep, no polling loop, no scheduled wakeups or background timers. Commit what you advanced, print the CREW-HANDOFF line and end your turn at once; the crew relaunches this job after the reset.';
+
+export const PACE_UPLOAD = 'Before every YouTube upload run `node scripts/media/youtube.mjs upload-intent <item key> --title "<exact upload title>"` (item key: `<course>-<unit>:<item key>` for Study Studio, e.g. `efmp-301-4:t3-en-video`, or the teaser key). It prints `go ...` (upload now), `done <youtube_id>` (this item is already on YouTube: never upload it again, use that ID) or `hold: ...` (exit 4: upload nothing more, keep the ledger at the state reached, print one CREW-HANDOFF line with the next allowed time and stop). Right after a successful upload run `node scripts/media/youtube.mjs upload-done <item key> <youtube_id>`; if `upload_video` failed before anything was uploaded, run `node scripts/media/youtube.mjs upload-failed <item key> "<error>"`.' + ' ' + HOLD_STOP;
 
 export function mediaTask(j) {
   const id = j.course.toLowerCase();

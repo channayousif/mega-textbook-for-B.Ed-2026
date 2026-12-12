@@ -23,3 +23,15 @@ test('pack briefs carry the instruction, and the crew requeues pack and studio h
   assert.match(src, /if \(HOLD_REQUEUE_STAGES\.has\(j\.stage\) && mediaHoldRequeue\(board, events, j, tail\)\) return;/);
   assert.match(src, /if \(hold\.kind === 'quota' && j\.stage === 'teaser_clips'\) recordMediaQuota\('gflow\.video'/);
 });
+
+test('a media job killed by the timeout after its CREW-HANDOFF lands its round (EFMP-302 U1 r7, 2026-12-12)', async () => {
+  const { timedOutAfterHandoff, HOLD_STOP, PACE_UPLOAD } = await import('../../scripts/crew/media.mjs');
+  const tail = 'Why I stopped: youtube.upload hold.\nCREW-HANDOFF: six briefs wait for 2026-12-12T19:00:00Z';
+  assert.equal(timedOutAfterHandoff({ code: 124, stage: 'studio_media', tail, ahead: 2 }), true);
+  assert.equal(timedOutAfterHandoff({ code: 124, stage: 'studio_media', tail, ahead: 0 }), false); // nothing committed
+  assert.equal(timedOutAfterHandoff({ code: 124, stage: 'studio_media', tail: 'still working', ahead: 2 }), false); // no handoff
+  assert.equal(timedOutAfterHandoff({ code: 1, stage: 'studio_media', tail, ahead: 2 }), false); // a real failure
+  assert.equal(timedOutAfterHandoff({ code: 124, stage: 'author_en', tail, ahead: 2 }), false); // corpus stages unchanged
+  assert.match(PACE_UPLOAD, /no scheduled wakeups/);
+  assert.ok(PACE_UPLOAD.endsWith(HOLD_STOP));
+});
