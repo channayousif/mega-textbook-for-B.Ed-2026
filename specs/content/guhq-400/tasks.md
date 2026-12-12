@@ -11,7 +11,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-12-12; complete eight-file Urdu mirror and twelve localized RTL SVG pairs (with derived dark twins) drafted 2026-12-12 against English 27cae5f52; translation_status stays draft pending G3 and G5 |
 | 2 | Past Tense and Complex Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; six schematic SVGs placed with dark variants; G3 and Urdu remain open |
 | 3 | Advanced Quranic Linguistics and Interpretation | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; eight schematic SVGs placed with dark variants; G3 and Urdu remain open |
-| 4 | Application, Tafsir and Review | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; four schematic SVGs placed with derived dark variants; Urdu mirror and `.ur.svg` pairs are the separate translation job; translation_status stays draft pending G3 and G5 |
+| 4 | Application, Tafsir and Review | ✓ | ☐ | ▣ | ☐ | placed (EN+UR) | English authored 2026-12-12; complete four-file Urdu mirror and four localized RTL SVG pairs (with derived dark twins) drafted 2026-12-13 against English 956de91e1; translation_status stays draft pending G3 and G5 |
 
 **Key:** ▣ = in progress, ☐ = not started, ✓ = done, ✗ = escalated
 
@@ -41,7 +41,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-04/G2/20261212T171622152Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 8; author self-check is not G3 |
-| Unit 4 | G4 ur-translation | ▢ | | Complete four-file draft Urdu mirror and four localized RTL SVG pairs (with derived dark variants) prepared from the English commit; heading parity exact; zero em dash; key_terms bound to terminology.csv; translation_status stays draft pending independent G5 |
+| Unit 4 | G4 ur-translation | ▢ | | Complete four-file draft Urdu mirror and four localized RTL SVG pairs (with derived dark variants) prepared from English 956de91e1; see reviews/unit-04/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 4 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 4 | G6 assets | ▣ | | Four English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 4 | G7 publish | ▢ | | No publication or deployment performed by this job |
