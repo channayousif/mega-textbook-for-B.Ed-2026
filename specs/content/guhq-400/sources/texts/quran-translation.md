@@ -29,3 +29,15 @@ These notes identify the checked passages and their support limits. They are not
 > He knows what is [presently] before them and what will be after them
 
 From 2:255, Saheeh International, Quran.com.
+
+## Unit 3 locators and evidence
+
+Consulted again 2026-12-12 for GUHQ-400 Unit 3. Additional locators: 2:21, 2:43, 2:83, 2:187, 2:280, 2:286, 3:144, 3:169, 4:28, 4:59, 4:64, 5:33, 9:88, 17:23, 19:38, 20:44, 21:35, 23:1, 31:17, 33:28, 33:32, 33:33, 33:45, 39:20, 39:53, 49:11, 73:1, 74:1, 81:1, 81:8, 81:9, 81:10, 81:11, 81:12, 81:13, 81:14, 112:1, 112:2, 112:3, 112:4.
+
+For the past passive (U3-01, U3-02): 2:13 is wa-idhā qīla lahum, 81:9 is bi-ayyi dhanbin qutilat, 81:1 is idhā al-shamsu kuwwirat, 81:8 is wa-idhā al-mawʾūdatu suʾilat, 81:10 is wa-idhā al-ṣuḥufu nushirat, 81:11 is wa-idhā al-samāʾu kushitat, 81:12 is wa-idhā al-jaḥīmu suʿʿirat, 4:28 is wa-khuliqa al-insānu ḍaʿīfan, 2:180 and 2:183 and 2:216 are kutiba ʿalaykum, and 3:169 is alladhīna qutilū fī sabīli llāhi bal aḥyāʾun ʿinda rabbihim yurzaqūna.
+
+For imperatives (U3-03, U3-04): 2:21 is yā ayyuhā al-nāsu uʿbudū, 2:43 is wa-aqīmū al-ṣalāta wa-ātū al-zakāta, 2:83 is wa-qūlū li-l-nāsi ḥusnan, 2:283 is wa-l-tanẓur nafs, 33:33 is wa-qarna fī buyūtikunna, 20:44 is fa-qūlā lahu qawlan layyinan, 112:1 is qul huwa llāhu aḥad, 33:28 is qul li-azwājika, 4:59 is aṭīʿū llāha, and 33:45 is yā ayyuhā al-nabiyyu innā arsalnāka shāhidan.
+
+For conditions, vocatives and particles (U3-05): 2:180 is idhā ḥaḍara aḥadakumu l-mawtu, 2:280 is wa-in kāna dhū ʿusratin fa-naẓiratun, 2:184 is fa-man kāna minkum marīḍan, 2:20 is wa-law shāa llāhu la-dhahaba, 9:88 is lākinna al-rasūla wa-alladhīna āmanū maʿahu jāhadū, 2:187 is ḥattā yatabayyana lakumu l-khayṭu l-abyaḍu, 2:21 is yā ayyuhā al-nāsu, 2:282 is yā ayyuhā alladhīna āmanū, 33:32 is yā nisāa al-nabiyyi, and 39:53 is yā ʿibādiya alladhīna asrafū.
+
+For themes (U3-06, U3-07, U3-08): 2:21, 2:255 and 112:1-4 carry Tawhid; 33:45 and 3:144 carry Nubuwwah; 3:169, 2:28 and 21:35 carry Akhirah; 2:83, 17:23 and 49:11 carry Adab.
