@@ -59,27 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpg-402-u00-teaser_script-r1, teaser_script, claude) efpg-402-ur is `scripted` with sha256 1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061; no Flow credit before the owner approves it (FR-012).
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Published the EFPG-402 Urdu teaser ivaFsUxxwOk (qa3-pass to public), confirmed it public on the channel, and refreshed the teaser stats the home page ranks by.
+Published the EFPG-402 Urdu teaser ivaFsUxxwOk through the governed door (ledger qa3-pass to public) and refreshed specs/studio/teaser-stats.json, committed with the PHR.
 
 ## Outcome
 
 - Impact: media_publish for EFPG-402 Unit 0 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Published the EFPG-402 Urdu teaser ivaFsUxxwOk through the governed door `youtube.mjs publish` (ledger advanced qa3-pass -> approved -> public, owner gate recorded, published_at 2026-12-12T10:49:55Z), confirmed `privacy_status: public` with `list_videos`, and refreshed `specs/studio/teaser-stats.json`.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. No video was made public except ivaFsUxxwOk.
+- Shipped / changed: Published the EFPG-402 Urdu teaser ivaFsUxxwOk through the governed door (ledger qa3-pass to public) and refreshed specs/studio/teaser-stats.json, committed with the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The owner still has to pin the `pinned_comment` from `node scripts/notebook-studio/teaser.mjs meta efpg-402-ur` in YouTube Studio, and may set the Short's "Related video" there; cross-posting (studio-teaser step 11) is not done.
-  - `scripts/crew/media.mjs` `PACE_PUBLISH` still ends with a stale "set public with youtube-uploader `update_video`" sentence that contradicts Feature 040; the template should be fixed. This job followed Feature 040 (`youtube.mjs publish` only) as the EFMP-409 publish job did.
-  - `youtube.publish` is now 3/6 today, held until 2026-12-12T11:49:56.190Z; `youtube.upload` is 4/4 today, held until 2026-12-12T19:00:00.000Z.
+  - owner still has to pin the `pinned_comment` from `teaser.mjs meta efpg-402-ur` in YouTube Studio (MCP has no comment tool) and may set the Short's "Related video"; cross-posting (studio-teaser step 11) is not done.
+  - `scripts/crew/media.mjs` `PACE_PUBLISH` still ends with the stale "set public with youtube-uploader `update_video`" sentence that contradicts Feature 040; the template needs fixing.
+  - pacing now `youtube.publish` 3/6 today (held until 2026-12-12T11:49:56.190Z) and `youtube.upload` 4/4 today (held until 2026-12-12T19:00:00.000Z).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
@@ -87,4 +88,4 @@ Published the EFPG-402 Urdu teaser ivaFsUxxwOk (qa3-pass to public), confirmed i
 - Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): fix the stale `update_video` sentence in `PACE_PUBLISH`.
+- Next experiment (smallest change to try): none
