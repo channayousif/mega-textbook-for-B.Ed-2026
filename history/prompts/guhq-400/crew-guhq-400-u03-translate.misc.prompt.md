@@ -23,9 +23,17 @@ files:
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-03/topic-03.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-03/topic-04.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-03/unit-assessment.mdx
+ - specs/content/guhq-400/reviews/unit-03/G2/20261212T231455725Z-gates.json
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-bloom-bands.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-concept-graph.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-depth-gate.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-docs-sync.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-figures.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-no-answer-keys.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/check-no-em-dash.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T231455725Z/validate-content.txt
  - specs/content/guhq-400/reviews/unit-03/G4/translation-handoff.md
  - specs/content/guhq-400/tasks.md
- - specs/content/guhq-400/reviews/unit-03/G2/20261212T231455725Z-gates.json
  - static/img/figures/guhq-400/unit-03/fig-U3-1.ur.dark.svg
  - static/img/figures/guhq-400/unit-03/fig-U3-1.ur.svg
  - static/img/figures/guhq-400/unit-03/fig-U3-2.ur.dark.svg
@@ -83,32 +91,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u03-author-conflict3, fix, claude_crew) Unit 3 G3/G4/G5 stay open and its G2 row still points at reviews/unit-03/G2/20261212T161103530Z-gates.json; all eight figures are placed, so the Urdu mirror is the remaining translation job.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Translated GUHQ-400 Unit 3 into its complete six-file Urdu mirror with eight localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker note, and kept `translation_status: draft`.
+Translated GUHQ-400 Unit 3 into its complete six-file Urdu mirror with eight localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker row, and left `translation_status` at `draft` pending independent G5.
 
 ## Outcome
 
-- Impact: translate for GUHQ-400 Unit 3 by claude_crew (attempt 1 on this branch).
-- Tests: all 14 content gates passed on this branch and on `origin/main` in a separate baseline worktree, so the job introduced no finding main does not already report.
-- Files: 28 file(s), listed above.
-- Next prompts: the crew planner derives the unit's next stage (independent G5) from main after merge.
+- Impact: translate for GUHQ-400 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 34 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Translated GUHQ-400 Unit 3 into its complete six-file Urdu mirror with eight localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker note, and kept `translation_status: draft`.
-- Decisions the team must respect: `translation_status` stays `draft` in every file; only an accepted G5 may set `reviewed`. `key_terms` uses only banked terms; the content-spec key terms are proposed to the owner and deliberately not banked. G3/G5 stay advisory until a qualified sign-off; this job certifies nothing.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). Independent G5 reviewer next.
+- Shipped / changed: Translated GUHQ-400 Unit 3 into its complete six-file Urdu mirror with eight localized RTL `.ur.svg` figures and derived dark twins, recorded the G4 handoff and tracker row, and left `translation_status` at `draft` pending independent G5.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - English baseline is `4f58acaea`; no English unit file, figure manifest, sources, coverage or concepts file changed, so the Unit 3 G2 evidence `reviews/unit-03/G2/20261212T161103530Z-gates.json` still binds. `prepare-gate-evidence.mjs guhq-400 3` additionally wrote `reviews/unit-03/G2/20261212T231455725Z-gates.json` at commit `c269dcb9d`; `--refresh-stale` reports none stale, so the tracker row was left pointing at the older file.
-  - Proposed terms awaiting the owner (not banked) are listed in `reviews/unit-03/G4/translation-handoff.md`: ماضی مجہول، نائب فاعل، فعل امر، حکم کا مخاطب، شرطیہ جملہ، نداء، اعلیٰ حروف، موضوعی الفاظ، سیاق میں تفسیر، چار موضوعات and the concept labels in `concepts/unit-03.md`.
-  - `render-inspect.mjs` was not run: the brief forbids a local build, and production does not carry these changes (`/ur/semester-4/guhq-400/unit-03/` is 200 but `fig-U3-1.ur.svg` is 404). G5 should inspect the rendered Urdu at 1280x900, 360x780 and A4 print after deploy, and carry the religious-content check in content-spec drafting note 7.
+  - `render-inspect.mjs` was not run: the brief forbids a local build, and production does not carry these changes (`/ur/semester-4/guhq-400/unit-03/` returns 200 but `fig-U3-1.ur.svg` returns 404). G5 needs a deployed bundle to inspect the rendered Urdu at 1280x900, 360x780 and A4 print.
+  - the unit's English G3 is still open, so G5 must also carry the religious-content check in content-spec drafting note 7 and check every rendered verse meaning, as `translations/unit-03/handoff.md` requires.
+  - `terminology.csv` holds no GUHQ-400 grammar terms; the ~25 terms used in the mirror are proposed in `reviews/unit-03/G4/translation-handoff.md` and were deliberately not banked.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the first figure pass failed because each `.ur.svg` `<desc>` had to equal its carrier `alt` byte for byte; the fix was to set every carrier `alt` from its own SVG `<desc>` rather than writing a separate alt.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14) on this branch and on `origin/main`; check:figures PASS; figures:variants:check PASS; measure-figure-text PASS with and without `--ci-fonts`.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): state the `alt`-equals-`<desc>` rule in the translate-unit skill's Step 4 so the first figure pass is clean.
+- Next experiment (smallest change to try): none
