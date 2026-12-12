@@ -19,6 +19,10 @@ bash scripts/crew/sync-owner-checkout.sh || true
 node scripts/crew/crew.mjs plan
 node scripts/crew/crew.mjs tick
 node scripts/crew/crew.mjs status > /dev/null
+# Cross-posting queue (owner, 2026-12-12, D-2026-0111): list new public videos for the owner, then post
+# at most one approved video to one platform, at least 5 h after that platform's last post (paced).
+timeout 120 node scripts/social/crossposts.mjs sync || true
+timeout 1500 node scripts/social/crossposts.mjs run || true
 # NotebookLM logins: checked once a day from 14:00 PKT (before media hours), refreshed from davinci
 # when expired; a failing profile keeps its notebook lane idle and tells the owner. Never fails the tick.
 timeout 600 node scripts/media/nlm-health.mjs --if-due || echo "nlm-health failed"

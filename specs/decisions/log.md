@@ -5465,3 +5465,33 @@ content-improvement loop with no further cycle.
     and it adds no OCI resource.
   - Approvals, pacing, privacy-first uploads and publishing are unchanged.
   - Media still never enters git.
+
+## D-2026-0111 - Public videos are cross-posted after the owner approves each, at least five hours apart
+
+- **Status:** confirmed
+- **Gate:** none (media publishing; no content gate, G3/G5 unchanged)
+- **Scope:** `scripts/social/crossposts.mjs`, `scripts/notebook-studio/social-post.mjs`,
+  `scripts/crew/owner-queue.mjs`, `scripts/crew/decisions-sync.mjs`, `scripts/crew/crew.mjs`,
+  `scripts/crew/tick.sh`, the Decisions page, migration 0062
+- **Decided by:** curriculum owner, 2026-12-12 (board-direct, relayed through Claude Code)
+- **Decision:**
+  1. **What goes where.**
+     - Shorts (content pack Shorts and course teasers) go to Instagram Reels, Facebook Reels,
+       TikTok and LinkedIn.
+     - Lessons (content pack long-form videos and Study Studio videos) go to Facebook and
+       LinkedIn as native video.
+     - The public teasers still missing from a platform are cross-posted too.
+  2. **The owner approves each video.** The crew lists every public YouTube video not yet on its
+     platforms on the Decisions page. Nothing is posted before the owner's "Post". This keeps D-2026-0109
+     row 6, social posts stay "every item approved".
+  3. **Spacing.** An approved video goes out one platform at a time, at least five hours after that
+     platform's previous post, the daily update cards included. Social pacing (media hours, caps)
+     still applies on top.
+  4. **TikTok** takes an inbox draft through its API. The owner taps Post in the TikTok app.
+- **Basis:** the owner's answers 2026-12-12 to the cross-posting questions: Shorts to Reels and TikTok,
+  lessons to Facebook and LinkedIn, finish the teaser backlog, "schedule them to publish when possible
+  with at least 5 hours gap between them".
+- **Limits:**
+  - Publishing to YouTube is unchanged: private first, then the owner's spot-check.
+  - Course playlists are separate work (#1177).
+  - No paid plan or new account is involved.

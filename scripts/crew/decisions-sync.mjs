@@ -47,6 +47,7 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
     }
   }
   const posts = readJson(SOCIAL_LEDGER, { posts: [] }).posts ?? [];
+  const crossposts = Object.values(readJson(process.env.CROSSPOSTS_FILE ?? join(homedir(), 'studio-media', 'social', 'crossposts.json'), { items: {} }).items ?? {});
   return {
     board: readJson(join(stateDir, 'board.json'), {}),
     decisions: readJson(join(stateDir, 'decisions.json'), { items: [] }),
@@ -56,6 +57,7 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
     studioLedger: (course, unit) => studioLedgers.find((L) => L.course === course.toUpperCase() && L.unit === Number(unit)),
     studioLedgers,
     socialPost: (id) => posts.find((p) => p.id === id),
+    crossposts,
   };
 }
 

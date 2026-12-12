@@ -9,7 +9,7 @@
  * only mirrors it for the "Copy crew command" fallback.
  */
 
-export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crew_question' | 'pack_gate' | 'g3';
+export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crosspost' | 'crew_question' | 'pack_gate' | 'g3';
 export type Action = 'approve' | 'reject' | 'publish' | 'remake' | 'post' | 'answer';
 export type Link = { label: string; url: string };
 
@@ -49,6 +49,7 @@ export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'studio_unit', title: 'Study Studio units', lead: 'Watch the private audio and video of a unit, then approve it or have one item remade.' },
   { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
+  { kind: 'crosspost', title: 'Cross-posts', lead: 'Public YouTube videos for Instagram, Facebook, TikTok and LinkedIn. Approved ones go out one platform at a time, at least 5 hours apart.' },
   { kind: 'crew_question', title: 'Crew questions', lead: 'The crew stopped and asked you.' },
   { kind: 'pack_gate', title: 'Content packs', lead: 'Scripts, cut points and Shorts, decided on the Content packs page next to their files.' },
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
@@ -130,6 +131,8 @@ export function commandPreview(action: Action, form: { note: string; except?: st
       return `crew approve-studio ${d.course} ${d.unit}${form.except?.length ? ` except ${form.except.join(' ')}` : ''}`;
     case 'social_post':
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
+    case 'crosspost':
+      return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'crew_question':
       return `${d.id} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;
     default:

@@ -1791,7 +1791,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | C-### <option> [note]';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1862,6 +1862,13 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       return `Content packs ${control.packs === 'on' ? 'on' : 'off'}${b.packs ? `: ${b.packs.count} pack(s); waiting for you: ${b.packs.owner?.join('; ') || 'nothing'}` : ''}.`;
     }
     if (['social', 'post', 'reject-post'].includes(v)) return socialCommand(v, arg, control, via);
+    if (v === 'crosspost' || v === 'reject-crosspost') {
+      // Cross-posting queue (owner, 2026-12-12, D-2026-0111): approve or reject one video for the other platforms.
+      const [key, ...note] = arg.split(/\s+/);
+      if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
+      const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), v === 'crosspost' ? 'approve' : 'reject', key, ...(v === 'crosspost' ? [] : note), '--via', via], { encoding: 'utf8' });
+      return (r.stdout || r.stderr || `crossposts gave no output`).trim();
+    }
     if (v === 'refresh') return refreshCommand(arg, control);
     if (v === 'flashcards') return flashcardsCommand(arg, control);
     if (v === 'slides') return slidesCommand(arg, control);

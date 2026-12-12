@@ -23,6 +23,7 @@ export const ACTIONS = {
   short: ['publish', 'reject'],
   studio_unit: ['approve', 'remake'],
   social_post: ['post', 'reject'],
+  crosspost: ['post', 'reject'],
   pack_gate: ['approve', 'reject'],
   crew_question: ['answer'],
   studio_progress: [],
@@ -118,6 +119,22 @@ function studioProgressItems(ledgers, watch) {
   return out;
 }
 
+/** A video offered to the other platforms (owner, 2026-12-12, D-2026-0111). */
+function crosspostItem(x) {
+  const waiting = Object.entries(x.platforms ?? {}).filter(([, s]) => s.state !== 'posted').map(([p]) => p);
+  return {
+    // owner_queue.item_key allows one colon (0059), so the key's own colons become underscores.
+    item_key: `crosspost:${x.key.replace(/:/g, '_')}`, kind: 'crosspost',
+    title: `Cross-post: ${x.title}`,
+    summary: `Post this ${x.kind === 'short' ? 'Short' : 'lesson'} to ${waiting.join(', ')}, one platform at a time and at least 5 hours apart, or reject it with a note.`,
+    details: { key: x.key, kind: x.kind, course: x.course, locale: x.locale, platforms: waiting, caption: x.caption, youtube_id: x.youtube_id },
+    links: [{ label: 'Watch on YouTube', url: `https://youtu.be/${x.youtube_id}` }],
+    actions: ACTIONS.crosspost,
+    digest: x.digest,
+    waiting_since: x.proposed_at ?? null,
+  };
+}
+
 function socialItem(p, post) {
   return {
     item_key: `social:${p.id}`, kind: 'social_post',
@@ -186,7 +203,7 @@ function g3Item(units) {
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
  */
-export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined }) {
+export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [] }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
@@ -197,6 +214,7 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
     ...(decisions?.items ?? []).filter((d) => d.status === 'open').map(questionItem),
     ...(board?.packs?.gates ?? []).filter((g) => g.sha).map(packGateItem),
+    ...crossposts.filter((x) => x.state === 'proposed' && x.digest).map(crosspostItem),
   ];
   const g3 = board?.awaitingG3?.units ?? [];
   if (g3.length) items.push(g3Item(g3));
@@ -241,6 +259,9 @@ export function commandFor(decision, item) {
     case 'social_post':
       if (!/^[\w-]+$/.test(d.id)) throw new Error(`bad post id ${d.id}`);
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
+    case 'crosspost':
+      if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(d.key)) throw new Error(`bad cross-post key ${d.key}`);
+      return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'pack_gate': {
       if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts'].includes(d.gate)) throw new Error('bad pack reference');
       const ref = `${d.course} ${d.unit} ${d.topic} ${d.gate}`;

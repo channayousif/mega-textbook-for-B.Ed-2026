@@ -57,6 +57,10 @@ function Details({ item, form, setForm }: { item: QueueItem; form: Form; setForm
     {d.headline && <p><strong>{d.headline}</strong></p>}
     <ul>{(d.highlights ?? []).map((h: any, i: number) => <li key={i}>{h.en}{h.link && <> (<ExtLink href={h.link}>page</ExtLink>)</>}<br /><span dir="rtl" lang="ur">{h.ur}</span></li>)}</ul>
   </>;
+  if (item.kind === 'crosspost') return <>
+    <p>{d.kind === 'short' ? 'Short' : 'Lesson'} ({d.course}, {d.locale === 'ur' ? 'Urdu' : 'English'}) for: <strong>{(d.platforms ?? []).join(', ')}</strong>. TikTok saves a draft in the app for you to post.</p>
+    <details><summary>Caption</summary><pre style={{ whiteSpace: 'pre-wrap' }} dir="auto">{d.caption}</pre></details>
+  </>;
   if (item.kind === 'crew_question') return <>
     {d.files?.length > 0 && <p>Protected files: {d.files.map((f: string) => <code key={f}>{f} </code>)}</p>}
     <fieldset><legend>Your answer</legend>
