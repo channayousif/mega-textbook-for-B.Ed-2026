@@ -9,6 +9,7 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 | Unit | Title | EN draft | G3 review | UR translation | G5 review | Figures | Notes |
 |---|---|---|---|---|---|---|---|
 | 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; twelve schematic SVGs placed with dark variants; G3 and Urdu remain open |
+| 2 | Past Tense and Complex Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; six schematic SVGs placed with dark variants; G3 and Urdu remain open |
 
 **Key:** ▣ = in progress, ☐ = not started, ✓ = done, ✗ = escalated
 
@@ -24,5 +25,11 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | PENDING_EVIDENCE |
+| Unit 2 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
+| Unit 2 | G4 ur-translation | ▢ | | Separate job |
+| Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
+| Unit 2 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
+| Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
 
-Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 4, Topics 1.1-1.6 8 each, assessment 10, total 58 minutes, inside the approved 48-70 depth budget band. The assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written.
+Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 4, Topics 1.1-1.6 8 each, assessment 10, total 58 minutes, inside the approved 48-70 depth budget band. Unit 2: index 4, Topics 2.1-2.3 10, 10 and 12, assessment 10, total 46 minutes, inside the approved 38-54 depth budget band. Each assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written for either unit.
