@@ -108,7 +108,9 @@ export async function uploadDone(key, youtubeId) {
   const { paceRecord } = await import('./pacing.mjs');
   finish(actionId('youtube.upload', key), { youtube_id: youtubeId });
   paceRecord('youtube.upload');
-  return `recorded ${key} -> ${youtubeId}`;
+  // Every upload joins its course playlist (owner, 2026-12-12); a hold leaves it to the backfill.
+  const { afterUpload } = await import('./playlists.mjs');
+  return `recorded ${key} -> ${youtubeId}; ${await afterUpload(key, youtubeId)}`;
 }
 
 export async function publish(videoId, ref) {
