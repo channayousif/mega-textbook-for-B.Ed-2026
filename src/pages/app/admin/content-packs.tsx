@@ -156,6 +156,14 @@ function GateDecision({ item, decision, busy, onDecide }: {
   </div>;
 }
 
+/**
+ * Shown when a stage waits for the owner but no decision is open on this page. Either the owner
+ * already decided (here, or by a crew command, which this page cannot see) and a pack job has yet to
+ * record it, or the crew has not listed the decision yet (owner, 2026-12-12: the old line promised
+ * buttons that never came for a decision made by command).
+ */
+const NO_OPEN_DECISION = 'No decision is open here right now. If you already decided this stage, on this page or by a crew command, the next pack job records it; pack video jobs run one at a time, from 15:00 PKT. If you have not decided it, the buttons appear after the crew\'s next check (every 15 minutes).';
+
 function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload, gate, gateDecision, standing, onDecide }: {
   pack: Pack; stage: StageDef; busy: boolean; files: string[]; viewer: Viewer;
   gate?: GateItem; gateDecision?: GateDecisionRow; standing?: GateDecisionRow;
@@ -178,7 +186,7 @@ function StagePanel({ pack, stage, busy, onStatus, files, viewer, onUpload, gate
     <StageFiles files={files} viewer={viewer} waiting={status === 'waiting-owner'} />
     {gate && <GateDecision item={gate} decision={gateDecision} busy={busy} onDecide={onDecide} />}
     {!gate && standing && <DecidedBox d={standing} />}
-    {!gate && !standing && status === 'waiting-owner' && GATE_OF_STAGE[stage.key] && <p className="alert alert--warning" role="status">The decision buttons appear when the crew next checks this pack (every few minutes). Reload the page then.</p>}
+    {!gate && !standing && status === 'waiting-owner' && GATE_OF_STAGE[stage.key] && <p className="alert alert--info" role="status">{NO_OPEN_DECISION}</p>}
     <details className="margin-top--md"><summary>Manual controls (only when the crew cannot do this stage)</summary>
     <p><small>The crew sets these statuses from the pack files on every sync, so a manual change lasts only until then.</small></p>
     <p><code>{drive}</code> <button type="button" className="button button--sm button--link" onClick={() => void copy()}>{copied ? 'Copied' : 'Copy'}</button></p>
@@ -225,7 +233,7 @@ function PackView({ pack, events, files, viewer, busy, onStatus, onLink, onWater
     <p><strong>{pr.done} of 12</strong> stages done or skipped{pr.next ? <>; next: <a href={`#stage-${pr.next.key}`}>{pr.next.title}</a></> : '; pack complete'}.
       {waiting.length > 0 && <> <strong>{waiting.length}</strong> waiting for you.</>}</p>
     {waiting.map((s) => <div key={s.key} className="alert alert--warning margin-bottom--md" role="status">
-      <strong>Waiting for you: {s.title}.</strong> {pack.stages?.[s.key]?.note} {gateFor(s.key) ? <><a href={`#stage-${s.key}`}>Check the files and decide</a> in the stage below.</> : <>The decision buttons appear when the crew next checks this pack (every few minutes).</>}
+      <strong>Waiting for you: {s.title}.</strong> {pack.stages?.[s.key]?.note} {gateFor(s.key) ? <><a href={`#stage-${s.key}`}>Check the files and decide</a> in the stage below.</> : <>{NO_OPEN_DECISION}</>}
     </div>)}
     {decidedStages.map((s) => { const d = standingDecision(pack, s.key, gateDecisions) ?? decisionFor(gateFor(s.key)); return d ? <div key={s.key} className="alert alert--info margin-bottom--md" role="status">
       <strong>{s.title}:</strong> {decisionLine(d)}</div> : null; })}
