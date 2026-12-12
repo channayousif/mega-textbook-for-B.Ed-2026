@@ -1,14 +1,15 @@
 # GUHQ-400 Fehm-e-Quran - II - Task tracker
 
-## Status: content spec approved (G0/G1); Unit 1 English draft authored
+## Status: content spec approved (G0/G1); Units 1 and 3 English drafts authored
 
-English-only authoring from the approved Unit 1 content-spec. No publication or review certification is claimed by this tracker. Other units are outside this job.
+English-only authoring from the approved content-spec. No publication or review certification is claimed by this tracker. Other units are outside their own jobs.
 
 ## Units
 
 | Unit | Title | EN draft | G3 review | UR translation | G5 review | Figures | Notes |
 |---|---|---|---|---|---|---|---|
 | 1 | Quranic Arabic Grammar and Advanced Structures | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; twelve schematic SVGs placed with dark variants; G3 and Urdu remain open |
+| 3 | Advanced Quranic Linguistics and Interpretation | ✓ | ☐ | ☐ | ☐ | placed (EN) | English authored 2026-12-12; eight schematic SVGs placed with dark variants; G3 and Urdu remain open |
 
 **Key:** ▣ = in progress, ☐ = not started, ✓ = done, ✗ = escalated
 
@@ -24,5 +25,11 @@ English-only authoring from the approved Unit 1 content-spec. No publication or 
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-03/G2/20261212T160929805Z-gates.json |
+| Unit 3 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
+| Unit 3 | G4 ur-translation | ▢ | | Separate job; see translations/unit-03/handoff.md |
+| Unit 3 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
+| Unit 3 | G6 assets | ▣ | | Eight English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
+| Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
 
-Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 4, Topics 1.1-1.6 8 each, assessment 10, total 58 minutes, inside the approved 48-70 depth budget band. The assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written.
+Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 4, Topics 1.1-1.6 8 each, assessment 10, total 58 minutes, inside the approved 48-70 depth budget band. Unit 3: index 4, Topics 3.1-3.4 8, 8, 8 and 10, assessment 10, total 48 minutes, inside the approved 38-55 depth budget band. Each assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written for either unit.
