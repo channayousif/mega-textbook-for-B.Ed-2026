@@ -18,7 +18,7 @@
 ## Phase C
 - [x] T020a Self-check (owner, 2026-11-23: "Terms + server marking"): migration 0055 (self_check_items, self_check_attempts, self_check_questions(), check_self_quiz() with a daily cap), importer scripts/quiz/import-assessment-mcq.mjs (all 259 pages: 140 units EN, 119 UR; 2,590 items live), <SelfCheck> on assessment pages, RLS + unit + e2e tests. Done 2026-11-23.
 - [x] T020b Flashcards: decks built from the reviewed glossary (ranked per topic, own-course terms via specs/studio/glossary-origin.json) for 61 units; crew stage `flashcards` (`crew flashcards on`) authors decks in specs/studio/flashcards/ for the other 79 (flashcards-needed.json), outside every review manifest (glossary.json is review-bound); <Flashcards> tab in the Study Studio panel; tests.
-- [ ] T020 `<Flashcards>`, `<SelfCheck>`, `<Chart>` (data-driven, print fallback, tests); pilots EFMP-301 U4 and one GQUR-301 unit. (#812)
+- [x] T020 `<Flashcards>`, `<SelfCheck>`, `<Chart>` (data-driven, print fallback, tests); pilots EFMP-301 U4 and one GQUR-301 unit. (#812)
 
 ## Phase D
 - [ ] T030 Crew stage `refresh_figures` (planner rules, brief, tests); pilot unit before and after; `crew refresh on`. (#813)

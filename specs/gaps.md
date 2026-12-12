@@ -2045,7 +2045,7 @@ The generated raster illustration `fig-U4-12.webp` places the teacher at the fro
 
 ## G-2026-76 - EFMP-305 tracker records G1 as done on a spec that has never been approved
 
-- **Status:** open
+- **Status:** **resolved** (2026-12-12, issue sweep): the spec reached `status: approved` under `D-2026-0065` (owner, 2026-10-10) after the third intake, so the tracker's G1 row now rests on an approved spec. No content changed.
 - **Gate:** G1 unit-spec (record integrity). Spec 006 FR-002.
 - **Raised by:** agent:evaluator, 2026-10-10, under `D-2026-0047` (same manifest).
 - **Detail:** `specs/content/efmp-305/tasks.md` (not a bound input; read for context) marks
@@ -2472,7 +2472,7 @@ Recorded by `agent:evaluator` under `D-2026-0052`, bound to
 
 ## G-2026-90 - GENG-301: G1 recorded complete by the drafting agent before any intake evaluation
 
-- **Status:** open
+- **Status:** **resolved** (2026-12-12, issue sweep): the spec reached `status: approved` under `D-2026-0062` (owner, 2026-10-10) after the third intake, so the G1 record now rests on an intake evaluation. No content changed.
 - **Gate:** G0 intake / G1 unit-spec (process)
 - **Source:** `D-2026-0050`; bound commit `513894b1` ("update GENG-301 tasks.md - G1/G2 complete for
   all units")

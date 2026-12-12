@@ -25,7 +25,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 0 | Area: ops | Type: new | Priority: p2 | Owner: no
   - Source: owner request 2026-11-25
   - Done when: AGENTS.md Work records has the rule.
-- [ ] T006 Grant the `project` token scope so the Projects board can be created and filled (#796)
+- [x] T006 Grant the `project` token scope so the Projects board can be created and filled (#796)
   - Stage: 6 | Area: ops | Type: new | Priority: p1 | Owner: yes
   - Source: Feature 034 plan
   - Done when: the owner has run `gh auth refresh -s project`; the board "textbook.com.pk work" exists with columns Todo, In progress, Blocked on owner, In review, Done, and every open issue is on it.
@@ -105,11 +105,11 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: figures | Type: carryover | Priority: p2 | Owner: no
   - Source: `specs/032-textbook-visuals/tasks.md` T020 (Flashcards and SelfCheck already shipped)
   - Done when: a data-driven `<Chart>` with a print fallback and tests exists and one GQUR-301 unit uses it.
-- [ ] T026 Review the first `refresh_figures` pilot unit before and after (#813)
+- [x] T026 Review the first `refresh_figures` pilot unit before and after (#813)
   - Stage: 5 | Area: crew | Type: carryover | Priority: p2 | Owner: yes
   - Source: `specs/032-textbook-visuals/tasks.md` T030 (stage turned on 2026-11-25)
   - Done when: the owner has compared the pilot unit's figures before and after and kept or adjusted the stage.
-- [ ] T027 Upload, publish and place the remaining five Study Studio media files (#814)
+- [x] T027 Upload, publish and place the remaining five Study Studio media files (#814)
   - Stage: 5 | Area: media | Type: carryover | Priority: p2 | Owner: no
   - Source: `specs/029-notebook-studio/tasks.md` (t2-ur-video, t3-en-audio-p1, t3-ur-audio-p1, t3-en-video, t3-ur-video)
   - Done when: all five are on YouTube, approved by the owner and linked in the Studio manifest.
@@ -145,7 +145,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: figures | Type: backlog | Priority: p2 | Owner: no
   - Source: `specs/backlog.md` (EFMP-301 G5 F-11)
   - Done when: a design decision is recorded (scroll wrapper or stacked narrow variant) and wide schematics are readable at 360 px in both languages.
-- [ ] T036 Give overflowing figures a visible scroll affordance (#823)
+- [x] T036 Give overflowing figures a visible scroll affordance (#823)
   - Stage: 5 | Area: figures | Type: backlog | Priority: p3 | Owner: no
   - Source: `specs/backlog.md` (EFMP-302 G3 reviews)
   - Done when: a horizontally overflowing figure shows an at-rest cue like tables do, with one shared component change.
@@ -204,7 +204,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: media | Type: carryover | Priority: p2 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P006
   - Done when: the owner approves `video-studio/specs/000-discovery/discovery.md`.
-- [ ] T055 Confirm the Kaggle token and `MEDIA_ROOT` on the host (#837)
+- [x] T055 Confirm the Kaggle token and `MEDIA_ROOT` on the host (#837)
   - Stage: 6 | Area: media | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P007
   - Done when: the owner confirms the token is in place (the animation Kaggle route already runs) and `MEDIA_ROOT` exists; tick P007.
@@ -216,7 +216,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: review-gov | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P009
   - Done when: batched with the next planned standard change so the corpus re-opens once.
-- [ ] T058 Verify the YouTube channel and OAuth setup and tick the 029 task (#840)
+- [x] T058 Verify the YouTube channel and OAuth setup and tick the 029 task (#840)
   - Stage: 6 | Area: media | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/029-notebook-studio/tasks.md` (channel, playlists, Data API, OAuth production)
   - Done when: the owner confirms the OAuth app is in production and the playlists exist (videos are already public, so this is likely done); the 029 box is ticked.
@@ -228,7 +228,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: figures | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (008, 013)
   - Done when: the owner wants it (then a raster re-do and accent pass), or closes it.
-- [ ] T061 G-2026-19: translating a unit invalidates its English review evidence (#843)
+- [x] T061 G-2026-19: translating a unit invalidates its English review evidence (#843)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-19
   - Done when: confirmed fixed by the narrowed binding (ADR-0027) and marked resolved in gaps.md, or fixed.
@@ -296,11 +296,11 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` (TEX-30)
   - Done when: the illustration is regenerated to match its prompt, or the owner rules.
-- [ ] T078 G-2026-76: EFMP-305 tracker records G1 done on a never-approved spec (#860)
+- [x] T078 G-2026-76: EFMP-305 tracker records G1 done on a never-approved spec (#860)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-76
   - Done when: verified against the later approval (`D-2026-0053`) and resolved in gaps.md.
-- [ ] T079 G-2026-90: GENG-301 G1 recorded complete before any intake evaluation (#861)
+- [x] T079 G-2026-90: GENG-301 G1 recorded complete before any intake evaluation (#861)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-90
   - Done when: verified against the later approval (`D-2026-0053`) and resolved in gaps.md.

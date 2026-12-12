@@ -13,7 +13,7 @@
 
 ## Stage 2: Cast
 - [x] T008 `specs/studio/characters/_style-guide.md` and four character folders (Noor, Sami, Lena, Zara); descriptions approved by the owner 2026-11-28
-- [ ] T009 Character sheets with gflow Nano Banana; owner locks season 1; register in Flow (Flow image caps full on 2026-11-28 until 00:00 PKT)
+- [ ] T009 Character sheets with gflow Nano Banana; owner locks season 1; register in Flow (Flow image caps full on 2026-11-28 until 00:00 PKT) (#1167)
 
 ## Stage 3: Flow kit
 - [x] T010 Prompt formula, shot-list template, credit log, prompt library (`specs/studio/flow/`)
@@ -35,7 +35,7 @@
 
 ## Stage 6: Admin page
 - [x] T022 `/app/admin/content-packs` list and 12 stage panels, uploads, checklists, links, watermark status, history; StudioPanel renders `longform`, `short`, `infographic`, `deck_pdf`. Cut and highlight confirmation stay CLI owner steps (`debrand.mjs confirm`, `highlights.json`) shown on the page
-- [ ] T023 E2E test behind admin auth
+- [ ] T023 E2E test behind admin auth (#1168)
 
 ## Stage 7: Prompts
 - [x] T024 `specs/studio/prompts/pack/*` (angle, script, NotebookLM steering, Flow shots, metadata, translation) and the v2 audience section of `_common.md`
@@ -45,4 +45,4 @@
 - [x] T026 `studio-pack` skill; `media-studio` producer table updated
 
 ## Stage 9: Sample
-- [ ] T027 One sample pack end to end, uploaded private, with a time, credit and manual-steps report (EFMP-301 U4 T1: intake, angle and script done; waiting for the owner's script approval)
+- [ ] T027 One sample pack end to end, uploaded private, with a time, credit and manual-steps report (EFMP-301 U4 T1: intake, angle and script done; waiting for the owner's script approval) (#1169)
