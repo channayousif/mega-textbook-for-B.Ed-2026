@@ -26,6 +26,7 @@
     "EFMP-408": { "source": "static/guides/sources/4th-semester.pdf", "pages": [7, 9], "pdf": "guides/semester-4/efmp-408.pdf" },
     "EFMP-409": { "source": "static/guides/sources/4th-semester.pdf", "pages": [13, 15], "pdf": "guides/semester-4/efmp-409.pdf" },
     "EFPC-411": { "source": "static/guides/sources/4th-semester.pdf", "pages": [16, 20], "pdf": "guides/semester-4/efpc-411.pdf" },
-    "EFPG-402": { "source": "static/guides/sources/4th-semester.pdf", "pages": [21, 24], "pdf": "guides/semester-4/efpg-402.pdf" }
+    "EFPG-402": { "source": "static/guides/sources/4th-semester.pdf", "pages": [21, 24], "pdf": "guides/semester-4/efpg-402.pdf" },
+    "GUHQ-400": { "source": "static/guides/sources/4th-semester.pdf", "pages": [1, 3], "pdf": "guides/semester-4/guhq-400.pdf" }
   }
 }
