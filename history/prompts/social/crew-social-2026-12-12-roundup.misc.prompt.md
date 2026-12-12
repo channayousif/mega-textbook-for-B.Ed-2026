@@ -1,6 +1,6 @@
 ---
 id: crew-social-2026-12-12-roundup
-title: crew social_roundup SOCIAL unit 12121
+title: crew social_roundup SOCIAL unit 12120
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -16,10 +16,10 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/social/crew-social-2026-12-12-roundup.misc.prompt.md
  - specs/social/updates.json
 tests:
  - npm run check:content
- - node scripts/social/updates.mjs check 2026-12-12-content
 ---
 
 ## Prompt
@@ -49,32 +49,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Collected one content draft, 2026-12-12-content (2 new 30-second Urdu course videos: EFPC-411 School Observation and EFMP-409 Foundations of Education). `check` passed, `render` produced the card and the JPEG was read (nothing clipped, Urdu right to left, textbook.com.pk visible). The ledger's `config.pilot` is false, so `approve --by auto` was accepted, and `publish` posted to Facebook, Instagram and LinkedIn. Snapshot written to specs/social/updates.json.
+Drafted, rendered, auto-approved and published the 2026-12-12 social content roundup (2 new Urdu course teaser videos) to Facebook, Instagram and LinkedIn, and committed the ledger snapshot with its PHR.
 
 ## Outcome
 
-- Impact: social_roundup for SOCIAL Unit 12121 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree; updates.mjs check 2026-12-12-content passed.
-- Files: 1 file(s), listed above.
+- Impact: social_roundup for SOCIAL Unit 12120 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: content post 2026-12-12-content drafted, rendered, auto-approved and posted to Facebook, Instagram and LinkedIn; ledger snapshot committed on this branch.
-- Decisions the team must respect: the ledger is off pilot (`config.pilot: false`), so a content roundup auto-approves; feature posts still stop at the rendered card for the owner's `crew post <id>`.
+- Shipped / changed: Drafted, rendered, auto-approved and published the 2026-12-12 social content roundup (2 new Urdu course teaser videos) to Facebook, Instagram and LinkedIn, and committed the ledger snapshot with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - This branch started clean: no prior attempt, no commits ahead of origin/main.
-  - The teaser highlight is the generator's own copy (both courses' titles came from catalog/courses.json), so no `copy` pass was needed; no `needs_copy` highlight was present today.
-  - Platform permalinks are recorded in the snapshot; a later publish run retries only platforms not already `posted`.
+  - Feature posts still stop at the rendered card; only the owner approves with `crew post <id>`. The snapshot records per-platform permalinks, so a later publish run retries only platforms not already `posted`.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; updates.mjs check PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
