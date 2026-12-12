@@ -5620,14 +5620,163 @@
    "id": "gent-401",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew approve-script via web at 2026-12-11T10:47:58.333Z"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-12T01:48:55.974Z",
+     "artifact_id": "6b96d1df-0df7-418b-83b2-4d7d4aea1df2",
+     "media_id": "6b96d1df-0df7-418b-83b2-4d7d4aea1df2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-1-t1.mp4",
+     "sha256": "4b81dff762bede8250e91db5fc3379e647e6370612f543eac81d44d8c9d26406",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک آئیڈیا کاروبار کیسے بنتا ہے؟ عمران ٹویشن سینٹر کھولنا چاہتا ہے۔ کیا اس کا آئیڈیا چلے گا؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 transcript matches; woman teacher navy shalwar kameez white dupatta, plain bulb, green blackboard no writing, no text or viewfinder marks"
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-12T01:55:19.313Z",
+     "artifact_id": "871fc909-156a-4ba2-a143-be32dc56cc87",
+     "media_id": "871fc909-156a-4ba2-a143-be32dc56cc87",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-2-t1.mp4",
+     "sha256": "7319d42b475b6ccd9c27d4ea1ba6ec4a302c691749fcbd410746a4207562e481",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کیا لوگ فی دیں گے ڈیمانڈ بھی ہو اور خرچ بھی پورا ہو تب ہی آئیڈیا ایک اوپرچونٹی ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 transcript matches; young man teacher white shalwar kameez with waistcoat speaking to parents under verandah arches, modest dupattas, no text or viewfinder marks"
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-12T02:03:56.070Z",
+     "artifact_id": "bb3c7797-35b4-46c3-8682-565d4e513523",
+     "media_id": "bb3c7797-35b4-46c3-8682-565d4e513523",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-3-t1.mp4",
+     "sha256": "0b576e9a4468c9a7c1609d2b72ddbf87eaf848bf9938567e0583adc814db297b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.889,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچے نہ آئیں تو کون سا خرچ پھر بھی ہوگا؟ کرایا فکسٹ کاؤسٹ ہے، ورکشیٹس، ویریابل کاؤسٹ.",
+      "missing": [
+       "ہو",
+       "گا"
+      ],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.889 transcript matches (missing only future suffix ہو گا); man teacher plain white shalwar kameez in empty whitewashed classroom, ceiling fan, stack of blank worksheets, no writing or viewfinder marks"
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-12T02:12:50.162Z",
+     "artifact_id": "73db833e-20a4-4d93-8b72-a13df210a4d4",
+     "media_id": "73db833e-20a4-4d93-8b72-a13df210a4d4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-4-t1.mp4",
+     "sha256": "19160a4dddfd3cac6f939fecdf3b896032554961ffd9f12460cf17500d5166a3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کیا بجٹ صرف اندازہ ہے؟ نہیں یہ پلان ہے مہینے کے آخر میں اصل خرچ سے ملائیں",
+      "missing": [
+       "budget"
+      ],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.941 transcript matches (budget heard as بجٹ); man teacher white shalwar kameez sorting coins, woman teacher in modest dupatta pointing, plain notebook, blackboard marks faint and unreadable, no viewfinder marks"
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-12T02:19:27.309Z",
+     "artifact_id": "1aaca890-2d47-4fb0-84f6-78bfd85a8b03",
+     "media_id": "1aaca890-2d47-4fb0-84f6-78bfd85a8b03",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-5-t1.mp4",
+     "sha256": "1a24923a551cb2d2b441e54fd928e39ed8ed1be3faa2c7039ddb4deeff71a7af",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مہانہ خرچ بیس ہزار فی بچہ بچت سولہ سو کتنے بچے چاہیے تیرہ یہی بریک ایون پوائنٹ ہے",
+      "missing": [
+       "چاہییں"
+      ],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 0.944 transcript matches (missing only the plural suffix in چاہییں); sunlit classroom of pupils in uniform with girls in white dupattas, man teacher white shalwar kameez counting on his fingers, no text or viewfinder marks"
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -5651,6 +5800,10 @@
      "state": "scripted",
      "at": "2026-12-10T21:47:16.837Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-12T01:46:51.358Z"
     }
    ],
    "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3"
