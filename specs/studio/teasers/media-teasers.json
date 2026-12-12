@@ -4963,7 +4963,7 @@
    "id": "efpc-411",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -4992,6 +4992,12 @@
      "by": "Claude QG3",
      "date": "2026-12-12",
      "notes": "UDvavDi9gio: uploadStatus processed, privacyStatus private, title and description intact (4,481 bytes), madeForKids false, containsSyntheticMedia true, in teaser playlist PLCJn7gAoYIJs (25 items). Custom 1080x1920 thumbnail applied and verified live at shortsAspectRatio. Short URL https://youtube.com/shorts/UDvavDi9gio"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-11",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -5299,13 +5305,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-11T19:26:10.878Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-11T23:46:50.008Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-11T23:47:10.547Z"
     }
    ],
    "script_sha256": "251f10a6ec091fc8bccf9521d0695e330976761109fa53b9f82f2c342a41a32e",
    "encoded_file": "~/studio-media/teasers/efpc-411/ur/teaser.mp4",
    "thumbnail_file": "~/studio-media/teasers/efpc-411/ur/teaser.thumb.jpg",
    "youtube_id": "UDvavDi9gio",
-   "uploaded_at": "2026-12-11T19:24:00Z"
+   "uploaded_at": "2026-12-11T19:24:00Z",
+   "published_at": "2026-12-11T23:47:10Z"
   },
   {
    "key": "efpg-402-ur",
