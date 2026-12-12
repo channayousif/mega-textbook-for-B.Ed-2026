@@ -9,6 +9,7 @@
 // specs/studio/packs/<course>/unit-NN/topic-NN/ and media in ~/studio-media/packs/<course>/unit-NN/topic-NN/.
 // The admin page shows the synced statuses; the owner's own choices on that page (cut and highlight
 // confirmations, uploads) are written by its RPCs. Do not import this file from any content gate.
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -70,11 +71,25 @@ export function derive({ spec, media, has, read, list }) {
   return STAGES.map((k) => s[k]);
 }
 
+/**
+ * A video file counts as made only when ffprobe can read its duration. An encode killed mid-write
+ * leaves a file with no moov atom, which used to mark the stage done (EFMP-301 4.1 longform.mp4,
+ * 2026-12-12). Without ffprobe on the host the file is taken as it is.
+ */
+export function playable(file, run = execFileSync) {
+  try {
+    const d = Number(String(run(process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, 'ffprobe') : 'ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).trim());
+    return Number.isFinite(d) && d > 0;
+  } catch (e) {
+    return e?.code === 'ENOENT';
+  }
+}
+
 export function view(course, unit, topic) {
   const spec = specDir(course, unit, topic); const media = mediaDir(course, unit, topic);
   return {
     spec, media,
-    has: (p) => existsSync(p),
+    has: (p) => existsSync(p) && (!p.endsWith('.mp4') || playable(p)),
     read: (p, as) => (as === 'sha' ? (existsSync(p) ? sha(p) : null) : json(p)),
     list: (d) => mp4s(d),
   };
