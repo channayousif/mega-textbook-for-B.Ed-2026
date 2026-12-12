@@ -5620,7 +5620,7 @@
    "id": "gent-401",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5631,6 +5631,12 @@
      "by": "owner",
      "date": "2026-12-11",
      "note": "crew approve-script via web at 2026-12-11T10:47:58.333Z"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-12",
+     "notes": "All 7 shots have a passing take. QG1 pass on every chosen take; QG2 1.0/1.0/0.889/0.941/0.944/1.0/0.944. Shot 7 take 2 is a 55% centre crop of take 1 (no credits) to remove a wall notice-board; chosen takes: 1t1, 2t1, 3t1, 4t1, 5t1, 6t1, 7t2."
     }
    },
    "clips": [
@@ -5775,6 +5781,78 @@
       "by": "claude",
       "notes": "QG1 pass; QG2 0.944 transcript matches (missing only the plural suffix in چاہییں); sunlit classroom of pupils in uniform with girls in white dupattas, man teacher white shalwar kameez counting on his fingers, no text or viewfinder marks"
      }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-12T03:04:51.092Z",
+     "artifact_id": "231bfe5b-9b12-41fc-a136-2b60e2dc9508",
+     "media_id": "231bfe5b-9b12-41fc-a136-2b60e2dc9508",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-6-t1.mp4",
+     "sha256": "40ff95f7853e13f1b09d99467b3c61305576ed14ac87e3d9c0e1183f6180266a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "شروع کے پیسے کم ہیں لون لیں یا انویسٹر لون میں قسط دیں ایکویٹی میں ملکیت کا حصہ",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "QG1 pass; QG2 1.0 exact line; whip-pan across the verandah table: older man in a plain beige waistcoat slides a small plain unmarked cash box forward, a woman in a modest patterned dupatta offers a handshake, and the young man teacher in plain white shalwar kameez sits between them thinking; no papers with writing, no overlay, no map or flag. Same man teacher as shots 2-5 (plain white shalwar kameez, no waistcoat here)."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-12T03:13:25.301Z",
+     "artifact_id": "0bc4fa2c-7458-4dc8-965c-7f92a9b479ad",
+     "media_id": "0bc4fa2c-7458-4dc8-965c-7f92a9b479ad",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-7-t1.mp4",
+     "sha256": "3f4c7f1661abae91928a0acc347d325b9677b813fa5797c63a58bb67b6b89558",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "انویسٹر آپ کی بات کیوں سنے گا پچھ میں پہلے مسئلہ دکھائیں بتائیں آپ کا آئیڈیا کیا ہے",
+      "missing": [
+       "pitch"
+      ],
+      "strip": "~/studio-media/teasers/gent-401/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "QG1 pass, QG2 0.944 (pitch heard as پچھ). Take 1 shows a large sharp colorful wall notice-board with portrait photos and lettering-shaped pseudo-text on the corridor wall for the first 2.5 s; the script requires charts plain, unmarked and no on-screen text. Marked fail so the cropped take 2 is chosen; the board marks are Veo gibberish, not legible wording."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 2,
+     "at": "2026-12-12T03:25:51.075Z",
+     "artifact_id": "gent-401-ur-s7-crop-of-t1",
+     "model": "veo_lite (t1 cropped 55% to remove a wall notice-board)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/gent-401/ur/shot-7-t2.mp4",
+     "sha256": "06d5c657b61768c0d12ecf6ed62da20d888af3902ee63ad2a0602b8fcf650e96",
+     "source": "crop",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Crop of take 1 (55% centre crop) removes the corridor wall notice-board. QG1 pass, QG2 0.944 (pitch heard as پچھ; every word spoken). Woman teacher navy shalwar kameez, white dupatta covering hair, walks the whitewashed corridor toward camera holding a phone with a dark blank screen; pupils in uniform soft behind; no overlay, readable text, map or flag."
+     }
     }
    ],
    "history": [
@@ -5804,6 +5882,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-12T01:46:51.358Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-12T03:28:43.292Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-12T03:28:51.430Z"
     }
    ],
    "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3"
