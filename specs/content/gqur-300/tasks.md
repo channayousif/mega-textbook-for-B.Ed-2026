@@ -79,7 +79,7 @@ on every unit).
 
 | Unit 4 | G3 en-review | ▢ | | advisory: revise; repairs applied for report reviews/unit-04/G3/20261102T212207Z-g3-desk-186abd28.json; conditional courtyard boundary cases, rice-order analysis, assessment guidance, cylinder scaffolding, concept mappings, EN/UR shelf-length method and limited source attributions repaired; see reviews/unit-04/G3/repair-20261105.md; source authorisation, shared glossary, current renders, blind solve and provenance remain owner follow-ups; no certification |
 
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-300/reviews/unit-04/G2/20261119T053441788Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-300/reviews/unit-04/G2/20261212T103742039Z-gates.json |
 
 | Unit 2 | G3 en-review | ▢ | | advisory: revise; repairs applied for N01, N02, P05, N03, N04 and E03; report reviews/unit-02/G3/20261102T212207Z-g3-desk-710069ea.json; remaining owner evidence and editorial decisions in reviews/unit-02/G3/repair-en-20261105.md; fresh independent review required |
 
@@ -97,4 +97,5 @@ on every unit).
 | Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-300/reviews/unit-02/G3/20261122T175629Z-g3-desk-8d0613c7.json |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 4 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-300/reviews/unit-04/G3/20261122T175629Z-g3-desk-747b3b17.json |
+| Unit 4 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-300/reviews/unit-06/G3/20261122T175629Z-g3-desk-a4fe2886.json |
