@@ -45,7 +45,7 @@ import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy } from '../media/nlm-health.mjs';
@@ -1320,7 +1320,9 @@ function reapOne(board, health, events, j) {
     events.push(`⏸ ${j.worker} cooling ${mins} min; ${j.id} moves to the next worker`);
     return;
   }
-  const result = code === 0 ? finishSuccess(board, j, logText) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
+  const waitedOut = timedOutAfterHandoff({ code, stage: j.stage, tail, ahead });
+  if (waitedOut) log(board, j, 'timed out after its CREW-HANDOFF with work committed; landing the round');
+  const result = code === 0 || waitedOut ? finishSuccess(board, j, logText) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
   if (result.ok) {
     health[j.worker] = healthAfterSuccess(health[j.worker]);
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
