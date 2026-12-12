@@ -219,7 +219,7 @@ If a call returns 401 or `invalid_grant`, call `refreshtoken`. If that fails, re
 - Playlists (IDs are 13 characters on this channel, verified by a successful add): `PLZVdgN09a2qs`, `PLBPGR4jAnhh4`, `PLH7WvExVOw8U`, `PLLdTwYdZvUFc`. Mapping (owner, 2026-11-09):
   - Audio podcast EN: `PLLdTwYdZvUFc` · Audio podcast UR: `PLH7WvExVOw8U`
   - EFMP-301 video EN: `PLBPGR4jAnhh4` · EFMP-301 video UR: `PLZVdgN09a2qs`
-  - Other courses: owner creates one video playlist per course and language; add them here.
+  - Every course: one playlist per course and language, "<CODE> <full name> (English|Urdu)" (owner, 2026-12-12). `youtube.mjs upload-done` adds each upload to it, creating the playlist the first time; `node scripts/media/playlists.mjs list` shows the IDs. Audio still goes in the podcast playlist too.
 - "Set as podcast" waits on channel verification (owner, 2026-11-09); playlist IDs do not change when it is set.
 
 ## Tools on the host

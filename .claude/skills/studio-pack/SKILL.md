@@ -86,7 +86,8 @@ revise to the note. Never record an approval no brief names.
 10. **QA (owner).** The checklist on the console; `qa.json` `{ "verdict": "pass", ... }`.
 11. **Publish.**
     - `metadata.mjs youtube metadata.json --kind longform|short` gives the youtube-uploader payloads.
-      Upload **private**, set playlist and thumbnail.
+      Upload **private**, set the thumbnail. `youtube.mjs upload-done` puts the lesson and each Short
+      in the course playlist for its language (owner, 2026-12-12).
     - **Owner gate:** spot-check, then public.
     - Shorts go out over 1-2 weeks, each with the lesson as its Related Video.
     - Write `links.json`, then

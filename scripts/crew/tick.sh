@@ -24,6 +24,10 @@ node scripts/crew/crew.mjs status > /dev/null
 timeout 600 node scripts/media/nlm-health.mjs --if-due || echo "nlm-health failed"
 # Preflight once a day from 14:45 PKT, before media hours (Feature 040, #1093): failures go to the owner.
 timeout 300 node scripts/crew/doctor.mjs --if-due || echo "crew doctor failed"
+# Course playlists (owner, 2026-12-12): add a few channel videos to their course playlist each hour.
+# Paced as youtube.update, so it does nothing outside media hours or over the caps.
+# Hourly only (the first tick of each hour), because listing the channel costs API quota.
+if [ "$(date +%M)" -lt 15 ]; then timeout 300 node scripts/media/playlists.mjs backfill --max 3 || true; fi
 # Owner G3 decisions from the sign-off desk become one PR (ADR-0032). The service key lives only in
 # $STATE/signoff.env and only this subshell sees it, so crew workers never inherit it. A failed sync
 # must not fail the tick.
