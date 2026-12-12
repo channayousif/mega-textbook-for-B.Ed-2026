@@ -1,6 +1,6 @@
 ---
 id: crew-gent-401-u00-teaser_clips-r1
-title: crew teaser_clips GENT-401 unit 0 (resume, shots 6-7)
+title: crew teaser_clips GENT-401 unit 0
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -11,18 +11,15 @@ user: crew
 command: crew teaser_clips
 labels: ["crew", "claude_crew", "teaser_clips"]
 links:
-  spec: specs/030-media-studio/spec.md
+  spec: specs/content/gent-401/content-spec.md
   ticket: null
-  adr: history/adr/0037-unified-media-studio.md
+  adr: null
   pr: null
 files:
-  - specs/studio/teasers/media-teasers.json
-  - history/prompts/gent-401/crew-gent-401-u00-teaser_clips-r1.misc.prompt.md
+ - history/prompts/gent-401/crew-gent-401-u00-teaser_clips-r1.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
-  - node scripts/notebook-studio/media-qa.mjs --kind clip on every chosen take (QG1 pass)
-  - node scripts/media/qg2.mjs --line on every chosen take (0.889 to 1.0)
-  - node scripts/notebook-studio/teaser.mjs advance gent-401-ur clips-qa
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -61,48 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gent-401-u00-teaser_script-r1, teaser_script, claude) the visuals for shots 2 to 6 share one character (young man teacher, plain white shalwar kameez); at clip QA, check he looks the same across those takes.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Resumed the paused job: the owner approval was already recorded (`script-approved`, sha256
-9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3) and shots 1-5 already had
-passing takes, so no approval step was needed and no script was touched.
-
-After the hourly quota reset, `node scripts/media/teaser-clips.mjs gent-401` generated the two
-missing shots on gflow.video (veo_lite, 10 credits each) and printed QG1 pass with QG2 1.0 (shot 6)
-and 0.944 (shot 7). Shot 6 was clean: whip-pan across the verandah table, older man in a plain beige
-waistcoat, plain unmarked cash box, young man teacher in white shalwar kameez thinking. Shot 7 take 1
-carried a large, sharp, colorful wall notice-board with portrait photos and lettering-shaped marks on
-the corridor wall for the first 2.5 s, against the script's "charts plain, unmarked" rule, so it was
-marked fail and re-framed as a 55% centre crop at zero credit (a crop the board out; QG1 pass, QG2
-0.944). All seven shots then had a passing take and the item advanced to `clips-qa`.
-
-Chosen takes: 1t1, 2t1, 3t1, 4t1, 5t1, 6t1, 7t2.
+Generated and QA'd the two missing GENT-401 Urdu teaser shots (shot 7 as a zero-credit crop to remove a notice-board) and advanced gent-401-ur to clips-qa, committed with its PHR.
 
 ## Outcome
 
-- ✅ Impact: gent-401-ur is `clips-qa` and ready for the assemble stage; nothing uploaded or published.
-- 🧪 Tests: QG1 pass on all seven chosen takes; QG2 1.0/1.0/0.889/0.941/0.944/1.0/0.944.
-- 📁 Files: the teaser ledger (own item only) and this PHR. Media stays in ~/studio-media.
-- 🔁 Next prompts: `media_assemble` (assemble, upload private, QG3, owner spot-check).
-- 🧠 Reflection: the notice-board was sharp and colorful, not blurry; a 3-frame strip showed only its
-  first frame, so the crop test (not a paid retake) was the right call and cost nothing.
+- Impact: teaser_clips for GENT-401 Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: shots 6 and 7 generated and QA'd; gent-401-ur `clips-qa`.
-- Decisions the team must respect: shot 7 is a 55% crop of take 1 (take 2 in the ledger, zero credits);
-  use `chosenTakes` only. The man teacher reads as one person across shots 2-6 (shot 2 has a grey
-  waistcoat, shots 3-6 plain white shalwar kameez).
-- Pending / next owner: `media_assemble`; at the owner spot-check look at the cropped shot 7 framing
-  and the pseudo-text wall charts in shots 2-6. `gent-401-ur` still has no `objectives` (the overview
-  heading is "## Course outcomes"), so the YouTube description will carry none until reconciled.
-- Paperclip issues affected: none.
+- Shipped / changed: Generated and QA'd the two missing GENT-401 Urdu teaser shots (shot 7 as a zero-credit crop to remove a notice-board) and advanced gent-401-ur to clips-qa, committed with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - shot 7 is a 55% crop of take 1 (ledger take 2, zero credits); at the owner spot-check look at its tighter framing and the pseudo-text wall charts in shots 2-6.
+  - gent-401-ur still has no `objectives` (overview heading is "## Course outcomes"), so the YouTube description will carry none until reconciled.
+  - the man teacher reads as one person across shots 2-6 (shot 2 has a grey waistcoat, shots 3-6 plain white shalwar kameez).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: Veo Lite drew a sharp colorful notice-board in a corridor shot; the 3-frame
-  strip caught it only in frame 1, so per-second frames were needed to time it.
-- Graders run and results (PASS/FAIL): QG1 PASS, QG2 PASS, visual review as above.
-- Prompt variant (if applicable): teaser@4.
-- Next experiment (smallest change to try): for corridor shots, check the first second at full size
-  before accepting the 3-frame strip.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
