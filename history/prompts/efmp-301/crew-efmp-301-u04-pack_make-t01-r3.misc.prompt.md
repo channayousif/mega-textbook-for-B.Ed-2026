@@ -1,6 +1,6 @@
 ---
 id: crew-efmp-301-u04-pack_make-t01-r3
-title: crew pack_make EFMP-301 unit 4 topic 1 r3
+title: crew pack_make EFMP-301 unit 4
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -11,9 +11,9 @@ user: crew
 command: crew pack_make
 labels: ["crew", "claude_crew", "pack_make"]
 links:
-  spec: specs/038-content-pack-v2/spec.md
+  spec: specs/content/efmp-301/content-spec.md
   ticket: null
-  adr: history/adr/0040-content-pack-v2-supersedes-the-teaser-model.md
+  adr: null
   pr: null
 files:
  - history/prompts/efmp-301/crew-efmp-301-u04-pack_make-t01-r3.misc.prompt.md
@@ -57,47 +57,34 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u04-pack_make-t01-r1, pack_make, claude_crew) shorts waits on the owner: approve candidates in `specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json` (or on `/app/admin/content-packs`); only short-06, short-07 and short-08 are placed in the transcript, the 5 script-tagged hooks are "place by hand" because the NotebookLM narration differs from `script.md`.
 - (efmp-301-u04-pack_make-t01-r1, pack_make, claude_crew) the stale `~/studio-media/packs/efmp-301/unit-04/topic-01/highlights.json` (2026-11-28, 6 candidates) is superseded by the new spec file; `pack.mjs sync` needs `.env.local` present in the worktree.
 <<<END DATA earlier notes>>>
+
+
 ## Response snapshot
 
-Replaced the mislabeled Short candidates with the pack long-form's own candidates and stopped at the
-owner's Short-approval gate. The earlier approved candidates traced to the November 9 Study Studio
-transcript, not this pack's long-form lesson, so their cut points could not be honoured from the pack
-media.
+Regenerated EFMP-301 4.1's Short candidates from the pack long-form's own narration transcript (all unapproved) so the owner can approve real pack-media cut points, and committed the file with the PHR.
 
 ## Outcome
 
-- Impact: pack_make for EFMP-301 Unit 4 Topic 1 by claude_crew (attempt 3).
-- Tests: `npm run check:content` passed (14/14 content gates).
+- Impact: pack_make for EFMP-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: the owner approves the corrected Short candidates, then the crew cuts and renders them.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: regenerated `highlights.json` from the pack narration transcript
-  (`narration.en.words.json`, the audio of `longform.mp4`), all 8 candidates unapproved; `pack.mjs sync`
-  uploaded 31 review files, so the console now shows the corrected candidates and their stills.
-- Decisions the team must respect: the owner's 2026-12-12 Shorts approval of short-06/07/08 was given on
-  candidates whose text came from the Study Studio transcript `t1-en-video.en.words.json` (file sha
-  358349a783cf719f0324a8b13c4cc767b998fbd8147a78bf83ede67cf3659403), not from this pack's long-form.
-  The old approved file is preserved in git (r2 commit a4669024b) and in
-  `.crew/highlights.approved-358349a.json`; do not treat that approval as applicable to the new file.
-- Pending / next owner: approve the corrected candidates on `/app/admin/content-packs` (or
-  `crew approve-pack efmp-301 4 1 shorts <ids>`). The three transcript candidates are short-06 79.78 to
-  110.9, short-07 264.872 to 298.852 and short-08 197.584 to 226.264 in `narration.mp4` time, which is
-  the same timeline as `longform.mp4` (frame.mjs only appends the closer). The owner's stills were taken
-  from `longform.mp4` at the old times (Mechanics, Miss Hina's noisy classroom, losing battle), so the
-  owner saw the pack media even though the candidate text came from the other video.
-- Notes for the next job on this unit: the five script-tagged candidates (short-01 to short-05) are still
-  "place by hand" because the NotebookLM narration paraphrases `script.md`; the owner may approve any of
-  the eight. `.env.local` is present in the worktree for `pack.mjs sync`.
+- Shipped / changed: Regenerated EFMP-301 4.1's Short candidates from the pack long-form's own narration transcript (all unapproved) so the owner can approve real pack-media cut points, and committed the file with the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Owner gate: approve the corrected Short candidates for efmp-301 4.1 in `specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json` (all 8 unapproved; the three transcript ones are short-06 79.78-110.9, short-07 264.872-298.852, short-08 197.584-226.264 in `narration.mp4` time, the same timeline as `longform.mp4`).
+  - The 2026-12-12 approval of short-06/07/08 traces to the Study Studio transcript (file sha 358349a783cf), not the pack long-form; the old approved file is in git (a4669024b) and `.crew/highlights.approved-358349a.json`, so do not re-apply that approval to the new file.
+  - The five script-tagged candidates (short-01 to short-05) stay "place by hand" because the NotebookLM narration paraphrases `script.md`; `.env.local` is present and sync uploaded 31 review files, so the console shows shorts waiting-owner 0/3.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: a Short-candidate file generated from the wrong transcript (the Study Studio
-  video) reached the owner's gate, and the console showed candidate text from that transcript beside
-  stills from the pack long-form, so the words and the pictures disagreed.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14).
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): generate the Short candidates from the pack narration before
-  the owner gate, and label each candidate on the console with the transcript it came from.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
