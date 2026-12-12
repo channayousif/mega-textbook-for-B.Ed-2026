@@ -4,12 +4,12 @@ title: crew flashcards GENT-401 unit 1
 stage: misc
 date: 2026-12-12
 surface: agent
-model: claude
+model: claude_crew
 feature: gent-401
 branch: crew/gent-401-u01-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "claude", "flashcards"]
+labels: ["crew", "claude_crew", "flashcards"]
 links:
   spec: specs/content/gent-401/content-spec.md
   ticket: null
@@ -59,33 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gent-401-u01-repair_en, repair_en, claude_crew) `butler-iea` edition year 2020 still needs IEA confirmation (`specs/content/gent-401/sources/unit-01.md:17-19`).
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the bilingual GENT-401 Unit 1 flashcard deck (20 EN + 20 UR cards, 10 per topic, every front attested
-in its own topic file or Urdu mirror), removed the unit from flashcards-needed.json, and recorded it in PHR
-20261350 plus this misc twin, with all 14 content gates green.
+Authored and committed the bilingual GENT-401 Unit 1 flashcard deck (specs/studio/flashcards/gent-401/unit-01.json, 20 EN + 20 UR cards), removed the unit from flashcards-needed.json, and recorded PHR 20261350 with its misc twin, all 14 content gates green.
 
 ## Outcome
 
-- Impact: flashcards for GENT-401 Unit 1 by claude (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Impact: flashcards for GENT-401 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the bilingual GENT-401 Unit 1 flashcard deck (20 EN + 20 UR cards, 10/10 across
-  topics 1.1 and 1.2, every front attested in its own topic file or Urdu mirror), removed the unit from
-  flashcards-needed.json, and recorded it in PHR 20261350 plus this misc twin, with all 14 content gates
-  green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not
-  certify anything, and the deck stays outside the review evidence.
+- Shipped / changed: Authored and committed the bilingual GENT-401 Unit 1 flashcard deck (specs/studio/flashcards/gent-401/unit-01.json, 20 EN + 20 UR cards), removed the unit from flashcards-needed.json, and recorded PHR 20261350 with its misc twin, all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GENT-401 u01 deck at specs/studio/flashcards/gent-401/unit-01.json (20 EN + 20 UR, 10/10); units
-    gent-401/4 and gent-401/6 still on flashcards-needed.json.
-  - "How might we...?" and "Design thinking" are the two fronts most likely to move if a repair rewords
-    the topic, because the topic writes them as a quoted frame and a hyphenated compound.
-  - Still open from the brief's notes: butler-iea 2020 edition year needs IEA confirmation, render and
-    print inspection is unverified until deploy, and the Urdu MCQ item 3 shortest-option key awaits G5.
+  - GENT-401 u01 deck is 20 EN + 20 UR (10/10 across topics 1.1 and 1.2); units gent-401/4 and gent-401/6 remain on flashcards-needed.json.
+  - The coverage run rewrites 30 tracked static/studio/flashcards files for unrelated courses (card re-ordering only); they were reverted, so a future job should stage only specs/studio/flashcards/<course>/unit-NN.json and flashcards-needed.json.
+  - Still open for G3/G5 and other jobs: butler-iea 2020 edition year needs IEA confirmation (specs/content/gent-401/sources/unit-01.md:17-19), render/print inspection unverified until deploy, and the Urdu MCQ item 3 shortest-option key; if a repair rewords the topic, "How might we...?" and "Design thinking" are the fronts most likely to move.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
