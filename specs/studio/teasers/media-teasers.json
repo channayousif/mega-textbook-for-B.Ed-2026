@@ -5327,7 +5327,7 @@
    "id": "efpg-402",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5354,6 +5354,12 @@
      "by": "claude",
      "date": "2026-12-12",
      "notes": "list_videos: ivaFsUxxwOk private, title and description intact, custom thumbnail applied, added to playlist PLCJn7gAoYIJs. Awaiting owner spot-check (crew publish efpg-402-ur)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-12",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -5567,13 +5573,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-12T00:55:07.653Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-12T10:49:50.534Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-12T10:50:21.395Z"
     }
    ],
    "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061",
    "encoded_file": "~/studio-media/teasers/efpg-402/ur/teaser.mp4",
    "thumbnail_file": "~/studio-media/teasers/efpg-402/ur/teaser.thumb.jpg",
    "youtube_id": "ivaFsUxxwOk",
-   "uploaded_at": "2026-12-12T00:54:40Z"
+   "uploaded_at": "2026-12-12T00:54:40Z",
+   "published_at": "2026-12-12T10:49:55Z"
   },
   {
    "key": "gcce-400-ur",
