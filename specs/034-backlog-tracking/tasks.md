@@ -145,7 +145,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: figures | Type: backlog | Priority: p2 | Owner: no
   - Source: `specs/backlog.md` (EFMP-301 G5 F-11)
   - Done when: a design decision is recorded (scroll wrapper or stacked narrow variant) and wide schematics are readable at 360 px in both languages.
-- [ ] T036 Give overflowing figures a visible scroll affordance (#823)
+- [x] T036 Give overflowing figures a visible scroll affordance (#823)
   - Stage: 5 | Area: figures | Type: backlog | Priority: p3 | Owner: no
   - Source: `specs/backlog.md` (EFMP-302 G3 reviews)
   - Done when: a horizontally overflowing figure shows an at-rest cue like tables do, with one shared component change.

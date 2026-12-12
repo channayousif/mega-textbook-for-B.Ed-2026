@@ -18,4 +18,4 @@
 - [x] Quiz v2 import script into quiz_items as drafts (service role, owner-run) + RLS test (migration 0056 live 2026-11-24; `scripts/studio/import-quiz-drafts.mjs`; owner still supplies the quiz v2 JSON)
 - [ ] Urdu-reader check of UR assets before wider rollout (#816)
 - [ ] Separate track: Urdu corpus register proposal (style guide + terminology), not in this feature (#817)
-- [ ] Rollout plan per course after the pilot is live (#818)
+- [x] Rollout plan per course after the pilot is live (#818)
