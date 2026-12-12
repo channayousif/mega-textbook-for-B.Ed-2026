@@ -1,0 +1,3 @@
+$ npm run check:concept-graph   (repo HEAD 4196380b4, 2026-12-12T15:27:41.403Z)
+✓ Concept graph is consistent (coverage, no orphans, acyclic, resolvable prerequisites, assessment linkage).
+exit_code=0
