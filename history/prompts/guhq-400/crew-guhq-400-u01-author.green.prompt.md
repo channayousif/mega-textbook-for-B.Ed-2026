@@ -32,6 +32,7 @@ files:
  - specs/content/guhq-400/coverage/unit-01.md
  - specs/content/guhq-400/figures/unit-01.md
  - specs/content/guhq-400/reviews/unit-01/G2/20261212T084743317Z-gates.json
+ - specs/content/guhq-400/reviews/unit-01/G2/20261212T085610008Z-gates.json
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/check-bloom-bands.txt
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/check-concept-graph.txt
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/check-depth-gate.txt
@@ -40,6 +41,14 @@ files:
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/check-no-answer-keys.txt
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/check-no-em-dash.txt
  - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T084743317Z/validate-content.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-bloom-bands.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-concept-graph.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-depth-gate.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-docs-sync.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-figures.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-no-answer-keys.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/check-no-em-dash.txt
+ - specs/content/guhq-400/reviews/unit-01/G2/logs-20261212T085610008Z/validate-content.txt
  - specs/content/guhq-400/sources/texts/dukes-2010-treebank.md
  - specs/content/guhq-400/sources/texts/quran-translation.md
  - specs/content/guhq-400/sources/texts/quranic-arabic-corpus.md
@@ -112,7 +121,7 @@ Authored GUHQ-400 Unit 1 in English end to end: course overview and category, si
 
 - Impact: author for GUHQ-400 Unit 1 by claude (attempt 1).
 - Tests: `npm run check:content` passes (all 14 gates); `measure-figure-text.mjs` exits 0 on all 24 SVGs in normal and `--ci-fonts` modes.
-- Files: 51 file(s), listed above.
+- Files: 64 file(s), listed above (both G2 evidence sets are listed; the tracker row points at the refreshed `20261212T085610008Z` file).
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
