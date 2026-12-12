@@ -1,0 +1,84 @@
+{
+  "course": "GICP-400",
+  "unit": 5,
+  "topics": {
+    "1": {
+      "en": [
+        { "term": "Federalism", "definition": "The Constitution divides power between a central government and regional governments, and each level has its own powers given by the Constitution." },
+        { "term": "Parliamentary system", "definition": "A system in which the head of government comes from the elected assembly and stays in office only while that assembly supports them." },
+        { "term": "Separation of powers", "definition": "The work of the State is divided among three organs, so that no one person or body holds all its power." },
+        { "term": "Legislature", "definition": "The organ of the State that makes laws. At federal level it is Parliament: the President, the National Assembly and the Senate." },
+        { "term": "Executive", "definition": "The organ that runs government and applies the laws. At federal level it is the Prime Minister and the Federal Ministers." },
+        { "term": "Judiciary", "definition": "The organ that decides disputes and interprets the law. Article 175 lists a Federal Constitutional Court, a Supreme Court, a High Court for each Province and for Islamabad, and other courts set up by law." },
+        { "term": "Federal Legislative List", "definition": "The list in the Fourth Schedule on whose matters Parliament alone makes laws. It has two parts, and Part II matters are supervised by the Council of Common Interests." },
+        { "term": "Concurrent Legislative List", "definition": "A third list that existed until 2010, on which both levels could make laws. The Eighteenth Amendment removed it and its subjects went to the provinces." },
+        { "term": "Council of Common Interests", "definition": "A body that brings the Prime Minister, the four Chief Ministers and three federal members together to set policy on Part II matters of the Federal Legislative List." },
+        { "term": "check", "definition": "A power that one organ of the State has to stop or correct another." }
+      ],
+      "ur": [
+        { "term": "وفاقیت", "definition": "آئین اختیارات کو مرکزی حکومت اور علاقائی حکومتوں کے درمیان تقسیم کرتی ہے، اور ہر سطح کے اپنے اختیارات ہوتے ہیں جو آئین دیتا ہے۔" },
+        { "term": "پارلیمانی نظام", "definition": "ایسا نظام جس میں حکومت کا سربراہ منتخب اسمبلی سے آتا ہے، اور جب تک وہ اسمبلی اس کی حمایت کرتی ہے تب تک عہدے پر رہتا ہے۔" },
+        { "term": "اختیارات کی علیحدگی", "definition": "ریاست کا کام تین اداروں میں تقسیم ہوتا ہے، تاکہ اس کا سارا اختیار کسی ایک شخص یا ادارے کے پاس نہ ہو۔" },
+        { "term": "مقننہ", "definition": "ریاست کا وہ ادارہ جو قوانین بناتا ہے۔ وفاقی سطح پر یہ پارلیمنٹ ہے: صدر، قومی اسمبلی اور سینیٹ۔" },
+        { "term": "انتظامیہ", "definition": "وہ ادارہ جو حکومت چلاتا ہے اور قوانین پر عمل کرتا ہے۔ وفاقی سطح پر یہ وزیرِ اعظم اور وفاقی وزراء ہیں۔" },
+        { "term": "عدلیہ", "definition": "وہ ادارہ جو تنازعات کا فیصلہ کرتا ہے اور قانون کی تشریح کرتا ہے۔ دفعہ 175 وفاقی آئینی عدالت، سپریم کورٹ، ہر صوبے اور اسلام آباد کے لیے ہائی کورٹ، اور قانون کے تحت قائم دوسری عدالتوں کو فہرست میں دیتا ہے۔" },
+        { "term": "وفاقی قانون سازی کی فہرست", "definition": "چوتھی جدول میں وہ فہرست جس کے معاملات پر پارلیمنٹ صرف وہی قانون بناتی ہے۔ اس کے دو حصے ہیں، اور حصہ دوم کے معاملات پر مشترکہ مفادات کونسل نظر رکھتی ہے۔" },
+        { "term": "مشترکہ قانون سازی کی فہرست", "definition": "2010 تک موجود تیسری فہرست جس کے معاملات پر دونوں سطحیں قانون بنا سکتی تھیں۔ اٹھارویں ترمیم نے اسے ختم کر دیا اور اس کے موضوعات صوبوں کو منتقل ہو گئے۔" },
+        { "term": "مشترکہ مفادات کونسل", "definition": "ایسا ادارہ جو وزیرِ اعظم، چاروں وزرائے اعلیٰ اور تین وفاقی اراکین کو وفاقی قانون سازی کی فہرست کے حصہ دوم کے معاملات پر پالیسی طے کرنے کے لیے اکٹھا کرتا ہے۔" },
+        { "term": "نگرانی", "definition": "ایسا اختیار جو کسی ادارے کو دوسرے کو روکنے یا درست کرنے کے لیے ہوتا ہے۔" }
+      ]
+    },
+    "2": {
+      "en": [
+        { "term": "Fundamental Rights", "definition": "Basic rights that the Constitution guarantees and that ordinary law cannot simply take away. In the 1973 Constitution they are in Part II, Chapter 1, Articles 8 to 28." },
+        { "term": "abridge", "definition": "To cut a right down. Article 8(2) bars the State from making a law that takes away or abridges these rights." },
+        { "term": "void", "definition": "Having no legal effect. A law or custom that conflicts with these rights is void to the extent of the conflict." },
+        { "term": "State", "definition": "The bodies the rights mainly bind. Article 7 defines it as the Federal Government, Parliament, a Provincial Government, a Provincial Assembly, and local or other authorities with legal power to impose a tax or cess." },
+        { "term": "reasonable restrictions", "definition": "Limits the article itself allows on a right, imposed by law on grounds such as public order, decency or morality. Article 19 gives speech such limits." },
+        { "term": "enforcement", "definition": "Getting an authority, usually a court, to make the State respect a right." },
+        { "term": "aggrieved person", "definition": "Someone directly harmed by the action. Under Article 199(1)(c) a High Court can give directions to enforce a Fundamental Right on the application of any aggrieved person." },
+        { "term": "writ petition", "definition": "The application to a High Court under Article 199(1)(c) asking it to give directions to enforce a Fundamental Right. In Sindh it goes to the Sindh High Court." },
+        { "term": "Federal Constitutional Court", "definition": "The court created by the Twenty-seventh Amendment of 13 November 2025. Under Article 175E(3) it can order the kind of relief a High Court can, on an application about enforcing a Fundamental Right of public importance." },
+        { "term": "Article 184(3)", "definition": "The article that gave the Supreme Court the power to enforce Fundamental Rights of public importance. The Twenty-seventh Amendment omitted Article 184, so today the power is under Article 175E(3)." }
+      ],
+      "ur": [
+        { "term": "بنیادی حقوق", "definition": "وہ بنیادی حقوق جن کی ضمانت آئین دیتی ہے اور جنہیں عام قانون آسانی سے نہیں چھین سکتا۔ 1973 کے آئین میں یہ حصہ دوم، باب 1 میں دفعات 8 تا 28 ہیں۔" },
+        { "term": "کم کرنا", "definition": "کسی حق کو گھٹانا۔ دفعہ 8(2) ریاست کو ایسے قانون بنانے سے روکتی ہے جو ان حقوق کو چھین لے یا کم کرے۔" },
+        { "term": "کالعدم", "definition": "کوئی قانونی اثر نہ ہونا۔ کوئی قانون یا رواج جو ان حقوق سے تصادم میں ہو وہ اس حد تک کالعدم ہے۔" },
+        { "term": "ریاست", "definition": "وہ ادارے جن کو یہ حقوق بنیادی طور پر پابند کرتے ہیں۔ دفعہ 7 اسے وفاقی حکومت، پارلیمنٹ، صوبائی حکومت، صوبائی اسمبلی، اور مقامی یا دوسرے ایسے ادارے کہتا ہے جو ٹیکس یا چندہ لگانے کا قانونی اختیار رکھتے ہیں۔" },
+        { "term": "مناسب حدود", "definition": "وہ حدود جو دفعہ خود کسی حق پر اجازت دیتا ہے، قانون کے تحت عوامی نظم، حیا یا اخلاقیات جیسی بنیادوں پر۔ دفعہ 19 اظہارِ رائے کو ایسی حدود دیتا ہے۔" },
+        { "term": "نفاذ", "definition": "کسی اختیاری ادارے، عموماً عدالت، سے ریاست کو حق کا پابند کروانا۔" },
+        { "term": "متاثرہ شخص", "definition": "وہ شخص جو اس کارروائی سے براہِ راست متاثر ہوا ہو۔ دفعہ 199(1)(c) کے تحت ہائی کورٹ کسی متاثرہ شخص کی درخواست پر کسی بنیادی حق کے نفاذ کے لیے ہدایات دے سکتی ہے۔" },
+        { "term": "رٹ درخواست", "definition": "دفعہ 199(1)(c) کے تحت ہائی کورٹ میں دی جانے والی درخواست جس میں کسی بنیادی حق کے نفاذ کے لیے ہدایات مانگے جاتے ہیں۔ سندھ میں یہ سندھ ہائی کورٹ میں جاتی ہے۔" },
+        { "term": "وفاقی آئینی عدالت", "definition": "وہ عدالت جو 13 نومبر 2025 کی سیونتاویں ترمیم سے قائم ہوئی۔ دفعہ 175E(3) کے تحت، اگر کسی بنیادی حق کے نفاذ سے متعلق عوامی اہمیت کا سوال پیش ہو تو وہ ایسا حکم دے سکتی ہے جیسا ہائی کورٹ دے سکتا ہے۔" },
+        { "term": "دفعہ 184(3)", "definition": "وہ دفعہ جس نے سپریم کورٹ کو عوامی اہمیت کے بنیادی حقوق کے نفاذ کا اختیار دیتا تھا۔ سیونتاویں ترمیم نے دفعہ 184 حذف کر دیا، اس لیے آج یہ اختیار دفعہ 175E(3) کے تحت ہے۔" }
+      ]
+    },
+    "3": {
+      "en": [
+        { "term": "Principles of Policy", "definition": "Goals for the State in Part II, Chapter 2, Articles 29 to 40. Article 29(1) makes every organ and authority of the State responsible for acting in accordance with them." },
+        { "term": "Social justice", "definition": "The benefits and burdens of society are shared fairly, with special care for those who start with the least. The Constitution has no single article with that definition; it comes from several Principles read together." },
+        { "term": "Islamic way of life", "definition": "The heading of Article 31. It requires steps to enable the Muslims of Pakistan to order their lives by Islam, and efforts to make the teaching of the Holy Quran and Islamiat compulsory for Muslims." },
+        { "term": "Article 29(2)", "definition": "A Principle may be subject to the availability of resources, so the State can say it cannot yet afford the duty." },
+        { "term": "Article 30(2)", "definition": "A law or action cannot be challenged on the ground that it does not follow the Principles, and no action lies on that ground." },
+        { "term": "Article 37(b)", "definition": "The Principle that directs the State to remove illiteracy and provide free and compulsory secondary education within the minimum possible period. It is not a Fundamental Right." },
+        { "term": "Article 25A", "definition": "The article added by the Eighteenth Amendment in 2010. It makes free and compulsory education for children aged five to sixteen a Fundamental Right." },
+        { "term": "Eighteenth Amendment", "definition": "The 2010 amendment that removed the Concurrent Legislative List and added the rights to fair trial, information and education, including Article 25A." },
+        { "term": "minorities", "definition": "Groups whose rights and interests Article 36 directs the State to safeguard, including representation in services." },
+        { "term": "legal equality", "definition": "The principle that the law must treat people alike. Article 25 states it as a Fundamental Right, while social justice asks whether real life gives people a fair chance." }
+      ],
+      "ur": [
+        { "term": "حکمتِ عملی کے اصول", "definition": "ریاست کے لیے حصہ دوم، باب 2 میں دفعات 29 تا 40 کے مقاصد۔ دفعہ 29(1) ریاست کے ہر ادارے اور اختیار کو ان کے مطابق عمل کرنے کے لیے جوابدہ بناتی ہے۔" },
+        { "term": "سماجی انصاف", "definition": "معاشرے کے فوائد اور بوجھ منصفانہ طور پر تقسیم ہوں، خاص طور پر ان کی جن پاس سب سے کم ہے۔ آئین میں اس تعریف کا کوئی ایک واحد دفعہ نہیں؛ یہ کئی اصولوں کو مل کر پڑھنے سے آتی ہے۔" },
+        { "term": "اسلامی طرزِ زندگی", "definition": "دفعہ 31 کا سرخی۔ یہ پاکستان کے مسلمانوں کو اسلام کے مطابق زندگی گزارنے کے قابل بنانے کے لیے اقدامات اور مسلمانوں کے لیے قرآنِ کریم و اسلامیات کی تعلیم لازمی بنانے کی کوشش مانگتا ہے۔" },
+        { "term": "دفعہ 29(2)", "definition": "کسی اصول پر وسائل کی دستیابی کی شرط ہو سکتی ہے، اس لیے ریاست کہہ سکتی ہے کہ ابھی یہ خرچ برداشت نہیں کر سکتی۔" },
+        { "term": "دفعہ 30(2)", "definition": "کسی قانون یا کارروائی کو اس بنیاد پر چیلنج نہیں کیا جا سکتا کہ وہ اصولوں کے مطابق نہیں، اور اس بنیاد پر کوئی دعویٰ نہیں چل سکتا۔" },
+        { "term": "دفعہ 37(b)", "definition": "وہ اصول جو ریاست سے ناخواندگی کا خاتمہ کرنے اور کم سے کم ممکن مدت میں مفت اور لازمی ثانوی تعلیم فراہم کرنے کو کہتا ہے۔ یہ بنیادی حق نہیں ہے۔" },
+        { "term": "دفعہ 25A", "definition": "وہ دفعہ جو 2010 میں اٹھارویں ترمیم نے شامل کیا۔ یہ پانچ سے سولہ سال کے بچوں کی مفت اور لازمی تعلیم کو بنیادی حق بناتا ہے۔" },
+        { "term": "اٹھارویں ترمیم", "definition": "2010 کی وہ ترمیم جس نے مشترکہ قانون سازی کی فہرست ختم کی اور منصفانہ مقدمے، معلومات اور تعلیم کے حقوق شامل کیے، جن میں دفعہ 25A بھی ہے۔" },
+        { "term": "اقلیتوں", "definition": "وہ گروہ جن کے حقوق و مفادات کا تحفظ، ملازمتوں میں نمائندگی سمیت، دفعہ 36 ریاست سے کرنے کو کہتا ہے۔" },
+        { "term": "قانونی مساوات", "definition": "یہ اصول کہ قانون لوگوں کے ساتھ ایک جیسا سلوک کرے۔ دفعہ 25 اسے بنیادی حق کے طور پر بیان کرتی ہے، جبکہ سماجی انصاف پوچھتا ہے کہ حقیقی زندگی لوگوں کو منصفانہ موقع دیتی ہے یا نہیں۔" }
+      ]
+    }
+  }
+}
