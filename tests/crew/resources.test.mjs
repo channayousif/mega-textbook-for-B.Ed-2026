@@ -115,3 +115,19 @@ test('a pack job whose next step is NotebookLM needs NotebookLM room, not upload
   assert.deepEqual(laneChannels('pack_make', 'notebook', 'longform'), ['nlm.studio', 'youtube.upload']);
   assert.deepEqual(laneChannels('studio_media', 'notebook'), ['nlm.studio', 'youtube.upload']);
 });
+
+test('a Study Studio round with everything made waits for upload room (EFMP-302 U1 r8, 2026-12-12)', async () => {
+  const { studioStep, pickLane, laneChannels } = await import('../../scripts/crew/resources.mjs');
+  const uploadOnly = 't1-en-audio-p1:qa3-pass,t1-en-mindmap:placed,t2-en-audio-p1:qa2-pass,t2-ur-audio-p1:qa2-pass,t3-en-audio-p1:uploaded-private';
+  assert.equal(studioStep(uploadOnly), 'upload');
+  assert.equal(studioStep(`${uploadOnly},t4-en-video:planned`), null); // still something to make
+  assert.equal(studioStep(`${uploadOnly},t4-en-video:planned!`), 'upload'); // a blocked item does not count
+  assert.equal(studioStep(undefined), null);
+  assert.deepEqual(laneChannels('studio_media', 'notebook2', 'upload'), ['youtube.upload']);
+  const j = { stage: 'studio_media', progress: uploadOnly };
+  const nlmOnly = (ch) => ch !== 'youtube.upload';
+  assert.match(pickLane(j, { open: true, busy: new Set(), room: nlmOnly }).wait, /daily cap reached/);
+  assert.equal(pickLane(j, { open: true, busy: new Set(), room: () => true }).lane, 'notebook');
+  // A round with work to make still launches on NotebookLM room alone.
+  assert.equal(pickLane({ stage: 'studio_media', progress: 't1-en-video:planned' }, { open: true, busy: new Set(), room: nlmOnly }).lane, 'notebook');
+});

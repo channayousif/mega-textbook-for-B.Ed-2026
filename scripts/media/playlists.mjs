@@ -113,7 +113,8 @@ export async function ensurePlaylist(code, lang, { reg = readRegistry(), list = 
   let id = found?.id;
   if (!id) {
     await paced();
-    id = (await api('/playlists?part=snippet,status', { method: 'POST', body: JSON.stringify({ snippet: { title: meta.title, description: meta.description, defaultLanguage: lang }, status: { privacyStatus: 'public' } }) })).id;
+    const { createPlaylist } = await import('./youtube.mjs');
+    id = await createPlaylist({ title: meta.title, description: meta.description, lang });
     await record();
   }
   reg[code] = { ...(reg[code] ?? {}), [lang]: id };
