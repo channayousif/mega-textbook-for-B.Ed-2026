@@ -43,7 +43,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 4 | G6 assets | ▢ | | |
 | Unit 4 | G7 publish | ▢ | | |
 | Unit 5 | G1 unit-spec | ▢ | | guide Chapter 5; intake re-evaluation advised (D-2026-0070) |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-05/G2/20261122T100009756Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-05/G2/20261212T212643676Z-gates.json |
 | Unit 5 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory escalation only: reviews/unit-05/G3/crew-review.json; RRQ 6 counterexample, RRQ 7 majority language, source/provenance and G1 evidence need resolution; current render inspection unavailable. No G3 sign-off. Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 5 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 5 | G5 ur-review | ▢ | | |
@@ -234,3 +234,4 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 15 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-15/G3/20261202T210304Z-g3-desk-5e3e2d33.json |
 | Unit 15 | G3 en-review | ▢ | agent:claude | advisory: revise; repairs applied for report specs/content/gqur-301/reviews/unit-15/G3/20261202T210304Z-g3-desk-5e3e2d33.json; the blocking and advisory findings are already resolved in the current bytes (figures commit 0f879048f placed fig-U15-2 to fig-U15-6 with corrected prompts and alt text; repair commit d0c5071bb rewrote the ERQ 2 key and RRQ 10 working, replaced the six broken citation links and bound the source passages, fixed the garbled class size, grammar and teacher-notes wording, stated the rounding routes, made RRQ 7 scenario-based and added the multiple-testing and effect-size passage, in English and Urdu); no further content edit was needed; F12 rendered inspection, F13 source bundle and F14 authority remain for the evaluator/review host; G3 remains open and unticked (ADR-0019) |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
