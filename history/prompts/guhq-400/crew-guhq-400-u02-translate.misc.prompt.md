@@ -1,6 +1,6 @@
 ---
 id: crew-guhq-400-u02-translate
-title: crew translate GUHQ-400 unit 2 into its Urdu mirror
+title: crew translate GUHQ-400 unit 2
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -16,25 +16,12 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-400/crew-guhq-400-u02-translate.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/index.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/topic-01.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/topic-02.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/topic-03.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/unit-assessment.mdx
- - static/img/figures/guhq-400/unit-02/fig-U2-1.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-1.ur.dark.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-2.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-2.ur.dark.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-3.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-3.ur.dark.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-4.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-4.ur.dark.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-5.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-5.ur.dark.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-6.ur.svg
- - static/img/figures/guhq-400/unit-02/fig-U2-6.ur.dark.svg
- - specs/content/guhq-400/translations/unit-02/handoff.md
- - specs/content/guhq-400/tasks.md
  - specs/content/guhq-400/reviews/unit-02/G2/20261212T181859025Z-gates.json
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261212T181859025Z/check-bloom-bands.txt
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261212T181859025Z/check-concept-graph.txt
@@ -44,14 +31,22 @@ files:
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261212T181859025Z/check-no-answer-keys.txt
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261212T181859025Z/check-no-em-dash.txt
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261212T181859025Z/validate-content.txt
+ - specs/content/guhq-400/tasks.md
+ - specs/content/guhq-400/translations/unit-02/handoff.md
+ - static/img/figures/guhq-400/unit-02/fig-U2-1.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-1.ur.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-2.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-2.ur.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-3.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-3.ur.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-4.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-4.ur.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-5.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-5.ur.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-6.ur.dark.svg
+ - static/img/figures/guhq-400/unit-02/fig-U2-6.ur.svg
 tests:
- - npm run build:content-status
  - npm run check:content
- - node scripts/measure-figure-text.mjs static/img/figures/guhq-400/unit-02/*.ur.svg
- - node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/guhq-400/unit-02/*.ur.svg
- - npm run figures:variants
- - npm run figures:variants:check
- - node scripts/prepare-gate-evidence.mjs GUHQ-400 2
 ---
 
 ## Prompt
@@ -90,65 +85,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u02-author, author, claude_crew) the G3 reviewer should confirm the fourteen-form paradigm in Topic 2.3 (fig-U2-5) and the two print readings (`muallim-ul-quran`, `badawi-abdelhaleem-2008`), which `sources/unit-02.md` declares unverifiable.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Translated the whole English unit into the Urdu mirror at
-`i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/`: `index.mdx`,
-`topic-01.mdx` to `topic-03.mdx`, and `unit-assessment.mdx` with the 10/10/5 bank, option letters
-mapped to الف) ب) ج) د) in the same order, Bloom tags translated, and the bounded answers section
-translated item for item. Front matter keeps `course_code`, `unit_no`, `topic_no`, `topic_label`,
-`clo_refs`, `est_reading_minutes` and `translation_status` byte-identical to the English; heading
-level vectors match all five files; the component counts match (6 `<Figure>`, 4 `<PrintHandout>`,
-1 `<TranslationStatusBadge>`).
-
-Authored the six `.ur.svg` figure variants and their `.ur.dark.svg` twins, mirrored the reading
-order (tables right-to-left, the stem diagram swapped, the flowchart reversed), wired them into the
-three Urdu topics, and recorded the translator's handoff at
-`specs/content/guhq-400/translations/unit-02/handoff.md`. Re-ran
-`node scripts/prepare-gate-evidence.mjs GUHQ-400 2` after committing the translation and repointed
-the Unit 2 G2 row at `reviews/unit-02/G2/20261212T181859025Z-gates.json`.
+Translated GUHQ-400 Unit 2 into its complete Urdu mirror with six `.ur.svg` figures, refreshed G2 evidence and the tracker row, all committed with content gates green.
 
 ## Outcome
 
-- Impact: GUHQ-400 Unit 2 now has a complete, gate-clean Urdu mirror ready for independent G5.
-- Tests: `npm run check:content` passes 14/14 after `npm run build:content-status`;
-  `measure-figure-text.mjs` exits 0 on all six `.ur.svg` both normally and with `--ci-fonts`;
-  `figures:variants:check` is clean. With both `index.mdx` files temporarily flipped to
-  `reviewed`, the only `check:pipeline-gate` findings were the expected missing G4/G5 tracker rows.
-- Files: 28 file(s), listed above.
-- Next prompts: the crew planner derives the unit's next stage (independent G5 review) from main.
+- Impact: translate for GUHQ-400 Unit 2 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 29 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the complete Urdu mirror of GUHQ-400 Unit 2 (5 files), six `.ur.svg` figures
-  with dark twins, the translator handoff, refreshed G2 gate evidence and the repointed Unit 2 G2 row.
-- Decisions the team must respect: `translation_status` stays `draft` in both `index.mdx` files.
-  Only an accepted G5 may set `reviewed`; this job did not review its own output. The `key_terms`
-  block uses four terms the bank already holds, so no bank edit was needed and none was made.
-- Pending / next owner: an independent `g5-reviewer` session on the frozen bundle, plus the owner's
-  resolution of the proposed terms below.
+- Shipped / changed: Translated GUHQ-400 Unit 2 into its complete Urdu mirror with six `.ur.svg` figures, refreshed G2 evidence and the tracker row, all committed with content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Proposed terms for the owner (not banked): `Madi (past tense)` -> ماضی, `Third person` -> غائب,
-    `Dual` -> مثنیٰ, `First person` -> متکلم, `Second person` -> حاضر, `Past stem` -> ماضی کا ساق,
-    `Present stem` -> مضارع کا ساق. `concepts/unit-02.md` already carries authored Urdu labels for
-    these and needs G5 checking.
-  - G5 must check every rendered verse meaning against the English (the unit quotes Saheeh
-    International English and renders it into Urdu) and the religious-content check in content-spec
-    drafting note 7, plus the fourteen-form paradigm in Topic 2.3 (fig-U2-5) and the two print
-    readings `sources/unit-02.md` declares unverifiable.
-  - The live site does not yet serve Unit 2 Urdu (the mirror is not merged), so `render-inspect.mjs`
-    against `https://textbook.com.pk` reports page and figure 404s; local `measure-figure-text.mjs`
-    geometry is clean. Section D of render-inspect also flags caption/wordmark overlaps on the
-    already-drafted Unit 1 mirror, so that tool's strict verdict is not a per-unit signal.
+  - Proposed terms awaiting the owner (not banked): Madi -> ماضی, Third person -> غائب, Dual -> مثنیٰ, First person -> متکلم, Second person -> حاضر, Past stem -> ماضی کا ساق, Present stem -> مضارع کا ساق; `concepts/unit-02.md` carries authored Urdu labels that need G5 checking.
+  - G5 must check every rendered verse meaning and the religious-content check in content-spec drafting note 7, plus the fourteen-form paradigm in Topic 2.3 (fig-U2-5) and the two print readings `sources/unit-02.md` declares unverifiable.
+  - `prepare-gate-evidence.mjs` prints the new G2 tracker row but does not write it; the row was repointed by hand in the same commit as the evidence.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: `prepare-gate-evidence.mjs` prints the new tracker row but does not write
-  it; the row must be repointed by hand in the same commit as the evidence.
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (both font sets);
-  figures:variants:check PASS; prepare-gate-evidence PASS.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have `prepare-gate-evidence.mjs` repoint the row itself,
-  as it already prints it, so a translation job cannot commit evidence and a stale row.
+- Next experiment (smallest change to try): none
