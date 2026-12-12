@@ -5,6 +5,15 @@
 - Six schematic SVGs are placed under `static/img/figures/guhq-400/unit-02/` (`fig-U2-1` to `fig-U2-6`) with `.dark.svg` twins. The Urdu mirror needs six `.ur.svg` figures (labels translated, reading order mirrored) with `.ur.dark.svg` twins, wired into the three Urdu topics. Each SVG `<desc>` must equal the Urdu page alt text.
 - `translation_status` stays `draft` in the English `index.mdx`. The Urdu `index.mdx` carries `key_terms` for the pipeline terminology check; the content-spec key terms (Madi, third person, dual, first person, second person) are not in `terminology.csv`, so propose terms for the owner and the G5 reviewer rather than banking them.
 
+## Translator's record (2026-12-12)
+
+- Translated from the English unit at commit `5568ae941` (branch `crew/guhq-400-u02-translate`), bound by the Unit 2 G2 gate evidence `reviews/unit-02/G2/20261212T152823185Z-gates.json`. Five Urdu files: `index.mdx`, `topic-01.mdx` to `topic-03.mdx`, `unit-assessment.mdx`. There is no teacher-notes file in the English unit.
+- Six `.ur.svg` figures authored and wired, with `.ur.dark.svg` twins derived by `npm run figures:variants`; `measure-figure-text.mjs` exits 0 both normally and with `--ci-fonts`.
+- The `key_terms` block uses terms the bank already holds (`Assessment`, `Summative Assessment`, `Rubric`, `Self-Assessment`), so the pipeline terminology check passes without a bank edit. The content-spec key terms are proposed to the owner below and are deliberately not banked.
+- Proposed terms for the owner (not banked, awaiting owner resolution): `Madi (past tense)` -> ماضی, `Third person` -> غائب, `Dual` -> مثنیٰ, `First person` -> متکلم, `Second person` -> حاضر, plus `Past stem` -> ماضی کا ساق and `Present stem` -> مضارع کا ساق. The concept graph at `concepts/unit-02.md` already carries authored Urdu labels for these; the G5 reviewer should check them.
+- `translation_status` stays `draft` in both `index.mdx` files. Only an accepted G5 may set `reviewed`; this job did not review its own output.
+- The figure `<desc>` of each `.ur.svg` equals the Urdu page alt text, as `check:figures` requires.
+
 ## What the translator must know
 
 - The unit is grammar-heavy. Keep the Arabic terms in Arabic script, vowelled where the vowels carry the teaching point, and keep the Latin transliteration beside them as the English does. Root letters stay spaced (ع ل م، ر ز ق، ك ت ب).
