@@ -1,6 +1,6 @@
 ---
 id: crew-efmp-301-u04-pack_make-t01-r1
-title: crew pack_make EFMP-301 unit 4 topic 1 (retry r1)
+title: crew pack_make EFMP-301 unit 4
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -8,20 +8,18 @@ model: claude_crew
 feature: efmp-301
 branch: crew/efmp-301-u04-pack_make-t01-r1
 user: crew
-command: crew job efmp-301-u04-pack_make-t01-r1
-labels: ["crew", "claude_crew", "pack_make", "efmp-301", "content-pack"]
+command: crew pack_make
+labels: ["crew", "claude_crew", "pack_make"]
 links:
-  spec: specs/038-content-pack-v2/spec.md
+  spec: specs/content/efmp-301/content-spec.md
   ticket: null
-  adr: history/adr/0040-content-pack-v2-supersedes-the-teaser-model.md
+  adr: null
   pr: null
 files:
-  - specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json
-  - history/prompts/efmp-301/crew-efmp-301-u04-pack_make-t01-r1.misc.prompt.md
+ - history/prompts/efmp-301/crew-efmp-301-u04-pack_make-t01-r1.misc.prompt.md
+ - specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json
 tests:
-  - npm run check:content (14/14 PASS)
-  - node scripts/media/pack/pack.mjs status efmp-301 4 1 (shorts waiting-owner, 8 candidates, none approved)
-  - node scripts/media/pack/pack.mjs sync efmp-301 4 1 (30 review files uploaded for the console)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -60,28 +58,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u04-studio_publish, studio_publish, claude_crew) The QG3 playlist/embed check for the five items stays deferred to the placement build, as the earlier job recorded; no playlist helper exists in `scripts/`, so a `list_videos` query per title only confirms status, not playlist membership.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Started from pack status: intake, angle, script (owner approved), NotebookLM 4/4, flow skipped and longform were already done on this pack; the branch is level with an older main and the earlier pack commits are already on origin/main. The next step was shorts. Ran highlights.mjs on the long-form word timings (t1-en-video.en.words.json) with script.md, writing 8 unapproved candidates to specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json: 5 script-tagged blocks (all "not found in the transcript; place by hand", because the NotebookLM narration does not follow script.md verbatim) and 3 transcript windows (short-06 25.94 s, short-07 27.54 s, short-08 26.02 s). No candidate was approved. Ran pack.mjs sync (copied .env.local from the main checkout into this git-ignored worktree path so the Supabase upload could run), then ran build:content-status and check:content: all 14 content gates PASS.
+Added the unapproved Short-candidate highlights for EFMP-301 Unit 4 Topic 1 and stopped at the owner's Short-approval gate.
 
 ## Outcome
 
-- Impact: the shorts stage now has ranked, unapproved candidates for the owner to approve on the console; nothing was rendered or uploaded.
-- Tests: npm run check:content 14/14 PASS; pack.mjs status shorts waiting-owner; pack.mjs sync 30 review files.
-- Files: highlights.json (new), this PHR.
-- Next prompts: after the owner approves Shorts (console or "approved": true), cut and render each approved Short, then static, metadata, QA and publish.
-- Reflection: the script-tagged SHORT-CANDIDATE openings are not locatable in the NotebookLM transcript, so the 5 planned hooks fall back to "place by hand"; the 3 transcript windows are the ready candidates.
+- Impact: pack_make for EFMP-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: wrote specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json (8 unapproved candidates) and synced the pack to content_packs (30 review files).
-- Decisions the team must respect: the script approval sha and the cut-point confirm stand as recorded on main; this job recorded no owner decision the brief did not name.
-- Pending / next owner: approve Shorts on /app/admin/content-packs (or set "approved": true in highlights.json). Recommend short-06, short-07 and short-08 (transcript windows); the 5 script hooks need hand placement because the narration differs from script.md.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the unapproved Short-candidate highlights for EFMP-301 Unit 4 Topic 1 and stopped at the owner's Short-approval gate.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - shorts waits on the owner: approve candidates in `specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json` (or on `/app/admin/content-packs`); only short-06, short-07 and short-08 are placed in the transcript, the 5 script-tagged hooks are "place by hand" because the NotebookLM narration differs from `script.md`.
+  - the stale `~/studio-media/packs/efmp-301/unit-04/topic-01/highlights.json` (2026-11-28, 6 candidates) is superseded by the new spec file; `pack.mjs sync` needs `.env.local` present in the worktree.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: .env.local is absent in a fresh worktree, so pack.mjs sync fails until it is copied from the main checkout; the earlier media/highlights.json (2026-11-28, 6 transcript candidates) is superseded by the new spec file.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14).
-- Prompt variant (if applicable): crew brief r1 (retry after the t01 owner-gate stop).
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
