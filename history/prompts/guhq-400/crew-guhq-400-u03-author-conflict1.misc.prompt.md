@@ -1,6 +1,6 @@
 ---
 id: crew-guhq-400-u03-author-conflict1
-title: crew merge conflict resolution GUHQ-400 unit 3 branch
+title: crew fix GUHQ-400 unit 3
 stage: misc
 date: 2026-12-12
 surface: agent
@@ -8,18 +8,66 @@ model: claude_crew
 feature: guhq-400
 branch: crew/guhq-400-u03-author
 user: crew
-command: crew merge conflict resolution
-labels: ["crew", "claude_crew"]
+command: crew fix
+labels: ["crew", "claude_crew", "fix"]
 links:
   spec: specs/content/guhq-400/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - specs/content/guhq-400/tasks.md
+ - docs/semester-4/guhq-400/unit-03/index.mdx
+ - docs/semester-4/guhq-400/unit-03/topic-01.mdx
+ - docs/semester-4/guhq-400/unit-03/topic-02.mdx
+ - docs/semester-4/guhq-400/unit-03/topic-03.mdx
+ - docs/semester-4/guhq-400/unit-03/topic-04.mdx
+ - docs/semester-4/guhq-400/unit-03/unit-assessment.mdx
  - history/prompts/guhq-400/crew-guhq-400-u03-author-conflict1.misc.prompt.md
+ - history/prompts/guhq-400/crew-guhq-400-u03-author.green.prompt.md
+ - specs/content/guhq-400/concepts/unit-03.md
+ - specs/content/guhq-400/coverage/unit-03.md
+ - specs/content/guhq-400/figures/unit-03.md
+ - specs/content/guhq-400/reviews/unit-03/G2/20261212T160929805Z-gates.json
+ - specs/content/guhq-400/reviews/unit-03/G2/20261212T161103530Z-gates.json
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-bloom-bands.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-concept-graph.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-depth-gate.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-docs-sync.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-figures.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-no-answer-keys.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/check-no-em-dash.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T160929805Z/validate-content.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-bloom-bands.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-concept-graph.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-depth-gate.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-docs-sync.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-figures.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-no-answer-keys.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/check-no-em-dash.txt
+ - specs/content/guhq-400/reviews/unit-03/G2/logs-20261212T161103530Z/validate-content.txt
+ - specs/content/guhq-400/sources/texts/dukes-2010-treebank.md
+ - specs/content/guhq-400/sources/texts/quran-translation.md
+ - specs/content/guhq-400/sources/texts/quranic-arabic-corpus.md
+ - specs/content/guhq-400/sources/unit-03.md
+ - specs/content/guhq-400/tasks.md
+ - specs/content/guhq-400/translations/unit-03/handoff.md
+ - static/img/figures/guhq-400/unit-03/fig-U3-1.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-1.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-2.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-2.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-3.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-3.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-4.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-4.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-5.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-5.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-6.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-6.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-7.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-7.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-8.dark.svg
+ - static/img/figures/guhq-400/unit-03/fig-U3-8.svg
 tests:
- - npm run build:content-status
  - npm run check:content
 ---
 
@@ -56,23 +104,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u03-author, author, claude_crew) The unit quotes the Quran.com Uthmani text and Saheeh International; G5 must check every rendered verse meaning.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Merged origin/main into crew/guhq-400-u03-author. The only conflict was specs/content/guhq-400/tasks.md; kept main's updated Unit 1 row and this branch's Unit 3 row, committed the merge, rebuilt content status, and all 14 content gates pass.
+Resolved the origin/main merge conflict in specs/content/guhq-400/tasks.md (kept main's Unit 1 row plus this branch's Unit 3 row), committed the merge and its PHR, and left all 14 content gates green.
 
 ## Outcome
 
-- Impact: merge conflict resolved for GUHQ-400 Unit 3 branch by claude_crew (attempt 1).
-- Tests: npm run check:content passed after the merge (all 14 content gates PASS).
-- Files: 2 file(s), listed above.
+- Impact: fix for GUHQ-400 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 51 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Resolved the origin/main merge conflict in specs/content/guhq-400/tasks.md by keeping main's updated Unit 1 row (UR translation ▣, placed EN+UR) and this branch's new Unit 3 row; committed the merge; all content gates green.
-- Decisions the team must respect: main's Unit 1 entry was kept verbatim (never change or remove a main entry); the branch's Unit 3 row was preserved; no shared registry (glossary, decisions log, gaps, terminology) was touched by either side, so no append-only merge was needed.
+- Shipped / changed: Resolved the origin/main merge conflict in specs/content/guhq-400/tasks.md (kept main's Unit 1 row plus this branch's Unit 3 row), committed the merge and its PHR, and left all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The branch now carries main's Unit 1 translation work; the tasks.md Unit 1 row is main's and must not be reverted by a later merge.
+  - Unit 3 G3/G4/G5 stay open; the G2 row still points at reviews/unit-03/G2/20261212T161103530Z-gates.json.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
