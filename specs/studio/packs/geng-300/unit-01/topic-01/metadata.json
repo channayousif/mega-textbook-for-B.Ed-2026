@@ -1,0 +1,167 @@
+{
+  "course": "geng-300",
+  "unit": 1,
+  "topic": 1,
+  "titles": [
+    "Words in Context: What 'Correct' English Still Gets Wrong",
+    "Register, Collocation and Connotation for Teachers",
+    "The Six Grammar Errors Your Pupils Make Most (and Fixes)"
+  ],
+  "summary": "Why does a pupil's letter that is grammatically correct still sound wrong? This lesson explains vocabulary in context (register, collocation, connotation) and communicative grammar (agreement, tenses, fragments, run-ons, modifiers, articles), with the classroom move and the common mistake for each idea. You will leave able to pick the right word for the situation and to fix the six errors your pupils make most.",
+  "lesson_url": "https://textbook.com.pk/semester-1/geng-300/unit-01/topic-01",
+  "chapters": [
+    {
+      "t": "00:00",
+      "title": "Two letters to the headteacher"
+    },
+    {
+      "t": "00:26",
+      "title": "What we will cover"
+    },
+    {
+      "t": "01:38",
+      "title": "Words in context: the situation decides"
+    },
+    {
+      "t": "02:39",
+      "title": "Collocation: words that belong together"
+    },
+    {
+      "t": "03:28",
+      "title": "Connotation: the feeling a word carries"
+    },
+    {
+      "t": "04:17",
+      "title": "Communicative grammar: rules that create meaning"
+    },
+    {
+      "t": "04:50",
+      "title": "A quick check: three errors in one page"
+    },
+    {
+      "t": "05:30",
+      "title": "The table: six errors, six fixes"
+    },
+    {
+      "t": "06:21",
+      "title": "The misconception: rules are fixed and universal"
+    },
+    {
+      "t": "06:48",
+      "title": "Recap"
+    },
+    {
+      "t": "07:47",
+      "title": "Call to action"
+    }
+  ],
+  "tags": [
+    "vocabulary in context",
+    "register",
+    "collocation",
+    "connotation",
+    "communicative grammar",
+    "grammar mistakes",
+    "English teaching",
+    "teacher training",
+    "B.Ed"
+  ],
+  "thumbnail_text": [
+    "Correct, but still wrong",
+    "Six errors, six fixes"
+  ],
+  "pinned_comment": "Which of these six errors do your pupils make most, and what is the one sentence you say when you spot it?",
+  "platform_captions": {
+    "youtube": "Grammatically correct can still be wrong. A practical lesson on vocabulary in context and communicative grammar for teachers, with free notes, slides and a mind map on textbook.com.pk.",
+    "instagram": "A pupil wrote 'Kindly issue me the card at your earliest convenience'. The grammar is correct and the tone is wrong. Here is how to teach both. #englishteaching #grammar #vocabulary #teachertraining #BEd",
+    "tiktok": "Your pupils write 'I am needing' and 'make a mistake'. Here is the one idea that fixes both. #teachertok #grammar #englishteacher",
+    "facebook": "Why does correct grammar still sound unnatural? A free lesson on register, collocation and connotation, and the six grammar errors to fix first.",
+    "linkedin": "For teacher educators: a short lesson on vocabulary in context and communicative grammar, built from a real classroom letter, with a common mistake and a classroom move for every idea."
+  },
+  "sources": [
+    "Azar, B. S. *Understanding and Using English Grammar.* (guide recommended)",
+    "Murphy, R. *English Grammar in Use.* (guide recommended)",
+    "Swan, M. *Practical English Usage.* (guide recommended)"
+  ],
+  "disclosure": "Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.",
+  "subtitles": [
+    {
+      "locale": "en",
+      "status": "checked"
+    },
+    {
+      "locale": "ur",
+      "status": "draft"
+    },
+    {
+      "locale": "hi",
+      "status": "draft"
+    },
+    {
+      "locale": "es",
+      "status": "draft"
+    }
+  ],
+  "audio_tracks": [
+    "en"
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "hook": "Same task. Two letters. Both are wrong, and neither is wrong the way you think.",
+      "start": 54,
+      "end": 100,
+      "related_video": null
+    },
+    {
+      "id": "short-02",
+      "hook": "In English we make a decision and make a mistake. Saying \"commit a mistake\" is a direct translation from Urdu.",
+      "start": 155,
+      "end": 185,
+      "related_video": null
+    },
+    {
+      "id": "short-03",
+      "hook": "Why?",
+      "start": 186.164,
+      "end": 211.844,
+      "related_video": null
+    },
+    {
+      "id": "short-04",
+      "hook": "\"Thin\" and \"slim\" mean the same thing. They do not feel the same.",
+      "start": 212.384,
+      "end": 255.152,
+      "related_video": null
+    },
+    {
+      "id": "short-05",
+      "hook": "Grammar is not a list of rules. It is how meaning gets made.",
+      "start": 258.672,
+      "end": 303.212,
+      "related_video": null
+    },
+    {
+      "id": "short-06",
+      "hook": "Six errors your pupils make most, and the fix for each one.",
+      "start": 333,
+      "end": 367,
+      "related_video": null
+    },
+    {
+      "id": "short-07",
+      "hook": "Why?",
+      "start": 368.42,
+      "end": 404.36,
+      "related_video": null
+    },
+    {
+      "id": "short-08",
+      "hook": "Myth or fact? Grammar rules are fixed and universal.",
+      "start": 406,
+      "end": 445,
+      "related_video": null
+    }
+  ],
+  "uses_elevenlabs": true
+}
