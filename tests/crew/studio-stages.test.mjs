@@ -2,7 +2,7 @@
 // unit, wait for the owner's spot-check, publish only what the owner approved.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { studioNeeds, studioProgress, limitMedia, approveStudio, rejectStudio, mediaTask, mediaLaunchProblem, studioKey, MAX_AWAITING_WATCH, ownerLine } from '../../scripts/crew/media.mjs';
+import { studioNeeds, studioProgress, roundLoops, limitMedia, approveStudio, rejectStudio, mediaTask, mediaLaunchProblem, studioKey, MAX_AWAITING_WATCH, ownerLine } from '../../scripts/crew/media.mjs';
 import { isCorpusStage } from '../../scripts/crew/planner.mjs';
 
 const it = (key, state, over = {}) => ({ key, state, ...over });
@@ -111,4 +111,19 @@ test('a round is progress when any item state moved (GENG-300 U1, cut short by t
   assert.notEqual(studioProgress(a), studioProgress(b));
   assert.equal(studioProgress(a), studioProgress([...a].reverse()));
   assert.notEqual(studioProgress(a), studioProgress([it('t2-en-video', 'qa2-pass', { blocked: 'redo' }), a[1]]));
+});
+
+test('a round that changed nothing waits for the next PKT day, not forever (EFMP-302 U1, 2026-12-09 to 12-12)', () => {
+  const p = 'a:qa2-pass,b:qa2-pass';
+  const r5 = { progress: 'a:planned,b:qa2-pass', readyAt: '2026-12-09T10:00:00Z' };
+  const r6 = { progress: p, readyAt: '2026-12-09T13:31:08Z' };
+  // Same PKT day (12-09 18:31 PKT ended, now 12-09 23:00 PKT): still a loop.
+  assert.equal(roundLoops([r5, r6], p, Date.parse('2026-12-09T18:00:00Z')), true);
+  // The next PKT day (12-10 05:00 PKT) the caps have reset: one more round.
+  assert.equal(roundLoops([r5, r6], p, Date.parse('2026-12-10T00:00:00Z')), false);
+  // Moved ledger: always a new round. Fewer than two merged rounds: never a loop.
+  assert.equal(roundLoops([r5, r6], 'a:qa3-pass,b:qa2-pass', Date.parse('2026-12-09T18:00:00Z')), false);
+  assert.equal(roundLoops([r6], p, Date.parse('2026-12-09T18:00:00Z')), false);
+  // Corpus stages carry no progress: two merged rounds stay a loop, whatever the day.
+  assert.equal(roundLoops([r5, r6], undefined, Date.parse('2026-12-20T00:00:00Z')), true);
 });

@@ -129,6 +129,28 @@ export const STUDIO_IN_PROGRESS = 1;
 /** The unit's item states as one string: a round that changed none of them made no progress. */
 export const studioProgress = (items) => items.map((i) => `${i.key}:${i.state}${i.blocked ? '!' : ''}`).sort().join(',');
 
+const PKT_MS = 5 * 3600e3;
+const pktDay = (ms) => new Date(ms + PKT_MS).toISOString().slice(0, 10);
+/**
+ * The planner's loop guard for a unit's repeated rounds. After two merged rounds, a new round runs
+ * only when the ledger moved since the last one (`progress` differs), or when the last round ended
+ * on an earlier PKT day. A round that only met the daily upload or NotebookLM caps changes nothing,
+ * and the caps reset each PKT day, so it gets one fresh round per day instead of a permanent stop.
+ * EFMP-302 U1 stopped for three days (2026-12-09 to 12-12) on the old rule, and with one Studio unit
+ * at a time that stopped the whole Studio. A round that cannot move for another reason costs at most
+ * one round a day.
+ * @param {object[]} merged   prior merged jobs of this unit and stage, oldest first
+ * @param {string|undefined} progress   the unit's progress now (media rounds only)
+ */
+export function roundLoops(merged, progress, nowMs = Date.now()) {
+  if (merged.length < 2) return false;
+  if (!progress) return true;
+  const last = merged.at(-1);
+  if (last.progress !== progress) return false;
+  const ended = Date.parse(last.readyAt ?? last.pushedAt ?? last.createdAt ?? '');
+  return !(Number.isFinite(ended) && pktDay(ended) < pktDay(nowMs));
+}
+
 /**
  * What the Study Studio needs next (owner, 2026-11-25: the crew plans, schedules and manages it).
  * Per unit ledger: items before `qa3-pass` -> `studio_media` (resume from any state); items at

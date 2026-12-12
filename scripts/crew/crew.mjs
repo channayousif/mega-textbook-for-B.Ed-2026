@@ -45,7 +45,7 @@ import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy } from '../media/nlm-health.mjs';
@@ -213,10 +213,9 @@ function plan() {
     const prior = board.jobs.filter((j) => j.id === base || j.id.startsWith(`${base}-r`));
     if (prior.some((j) => ACTIVE.includes(j.status) || j.status === 'blocked')) return;
     // A merged job whose need persists means its output did not change main's state; do not loop on it.
-    // A media round that moved its ledger (`progress` differs from the last merged round) is not a
-    // loop: Study Studio rounds stop at the pacing caps by design (owner, 2026-12-08).
-    const merged = prior.filter((j) => j.status === 'merged');
-    if (merged.length >= 2 && !(extra.progress && merged.at(-1).progress !== extra.progress)) return;
+    // A media round that moved its ledger, or whose last round ended on an earlier PKT day (caps reset),
+    // is not a loop: Study Studio rounds stop at the pacing caps by design (owner, 2026-12-08).
+    if (roundLoops(prior.filter((j) => j.status === 'merged'), extra.progress)) return;
     const id = prior.length ? `${base}-r${prior.length}` : base;
     added.push({ id, course, unit, stage, status: 'queued', attempts: 0, tried: [], createdAt: now(), ...extra });
   };
