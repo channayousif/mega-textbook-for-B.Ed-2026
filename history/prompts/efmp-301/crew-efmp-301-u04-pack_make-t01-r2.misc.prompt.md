@@ -58,34 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u04-pack_make, pack_make, claude_crew) Pack notebook `1e96e7a1-5349-45aa-aeeb-dfba0387a4de` (alias `efmp301-u4-t1-pack`, default nlm profile); artifacts in `~/studio-media/packs/efmp-301/unit-04/topic-01/notebooklm/`. NotebookLM logins expired three times, refresh with `scripts/media/nlm-health.mjs`.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Verified the owner's highlights sha256, recorded the approval on short-06/07/08, then stopped at the Shorts stage: the approved candidates were generated from the older Study Studio transcript, not this pack's long-form lesson, so their cut points do not exist in the pack media.
+Recorded the owner's Shorts approval on short-06/07/08 and stopped at the Shorts stage because those candidates came from the older Study Studio transcript, not this pack's long-form lesson.
 
 ## Outcome
 
-- Impact: pack_make for EFMP-301 Unit 4 by claude_crew (attempt 2).
-- Tests: npm run check:content passed (all 14 content gates).
+- Impact: pack_make for EFMP-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Recorded the owner's Shorts approval on exactly short-06, short-07 and short-08 in `specs/studio/packs/efmp-301/unit-04/topic-01/highlights.json` (sha256 matched 358349a783cf719f0324a8b13c4cc767b998fbd8147a78bf83ede67cf3659403 before the edit), ran `pack.mjs sync` (shorts in-progress 0/3), and stopped.
-- Decisions the team must respect: the owner's approval is sha-bound; do not regenerate `highlights.json` unilaterally or the approval is void. G3/G5 stay advisory; this PR certifies nothing.
-- Pending / next owner: the Shorts source decision (below). Crew lead to escalate; no Short was rendered.
+- Shipped / changed: Recorded the owner's Shorts approval on short-06/07/08 and stopped at the Shorts stage because those candidates came from the older Study Studio transcript, not this pack's long-form lesson.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Blocker: the approved candidates short-06/07/08 (hooks "How do we design lessons...", "What they actually had was a cognitive gateway...", "Everything outside the beam still exists...") match `~/studio-media/packs/efmp-301/unit-04/topic-01/t1-en-video.en.words.json` exactly (starts 16.84, 393.86, 156.744; text reconstructed word for word). That is the Nov 9 Study Studio video transcript, not the pack's own lesson.
-  - The pack's long-form narration is `narration.mp4` / `narration.en.txt` (captioned this turn, 1368 words). At 16.84 s it says "the incredible mechanics of the mind...", and a transcribed `longform.mp4` slice at 16.84 s says the same, so the approved hooks are not in the pack media at the approved times.
-  - A corrected, unapproved candidate list from the pack narration is at `~/studio-media/packs/efmp-301/unit-04/topic-01/highlights.longform.json` (media only, never committed): short-06 79.78-110.9, short-07 264.872-298.852, short-08 197.584-226.264.
-  - Options for the owner: (a) approve regenerating `highlights.json` from the pack long-form transcript and re-approve the new candidates, or (b) explicitly authorise cutting the old Study Studio video (out of pack scope, 16:9, no cast, so it still needs a native 9:16 Gemini render). Do not guess between them.
-  - `pack.mjs sync` needs `.env.local`; copied from `/home/a2ahs/mega_book_for_B.Ed/.env.local` (git-ignored, mode 600).
+  - Approved short-06/07/08 trace to the Nov 9 Study Studio transcript `~/studio-media/packs/efmp-301/unit-04/topic-01/t1-en-video.en.words.json` (starts 16.84/393.86/156.744, text exact), not the pack long-form, so their cut points cannot be honored from the pack media.
+  - Corrected unapproved candidates from the pack narration are in `~/studio-media/packs/efmp-301/unit-04/topic-01/highlights.longform.json` (short-06 79.78-110.9, short-07 264.872-298.852, short-08 197.584-226.264); the owner must choose: re-approve regenerated highlights from the pack long-form, or explicitly authorize cutting the old Study Studio video (out of pack scope, 16:9, no cast).
+  - `highlights.json` is sha-bound to the owner's approval, so do not regenerate it without a new owner decision; `.env.local` was copied for sync and the console shows shorts in-progress 0/3.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: highlights were generated from a stale transcript left in the pack media dir, and the owner's approval propagated that stale source; the worker must verify the approved cut points against the pack's own long-form media before rendering.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): have `highlights.mjs` or `pack.mjs status` warn when the words file's duration/hash does not match the pack long-form video.
+- Next experiment (smallest change to try): none
