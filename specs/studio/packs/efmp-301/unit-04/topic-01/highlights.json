@@ -78,7 +78,7 @@
     },
     {
       "id": "short-06",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "How do we design lessons that actually work with human cognitive limits instead of constantly fighting against them?",
       "start": 16.84,
@@ -96,7 +96,7 @@
     },
     {
       "id": "short-07",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "What they actually had was a cognitive gateway that the busy road was successfully competing for.",
       "start": 393.86,
@@ -113,7 +113,7 @@
     },
     {
       "id": "short-08",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "Everything outside the beam still exists, sure, but it's not being processed for learning.",
       "start": 156.744,
