@@ -5327,7 +5327,7 @@
    "id": "efpg-402",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "qa3-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5342,6 +5342,18 @@
     "clips": {
      "verdict": "pass",
      "by": "claude"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-12",
+     "notes": "QG1 encoded pass: 34.8 s (teaser@4 band 30-60 s), 1080x1920, -16.2 LUFS, -3.1 dBTP, no black runs. Nine frames checked: captions fully visible, Urdu RTL with English terms isolated, end card shows textbook.com.pk and /ur/semester-4/efpg-402/course-overview/. Thumbnail hook reads at feed size."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-12",
+     "notes": "list_videos: ivaFsUxxwOk private, title and description intact, custom thumbnail applied, added to playlist PLCJn7gAoYIJs. Awaiting owner spot-check (crew publish efpg-402-ur)."
     }
    },
    "clips": [
@@ -5539,9 +5551,29 @@
     {
      "state": "clips-qa",
      "at": "2026-12-11T22:36:58.442Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-12T00:51:18.959Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-12T00:53:01.579Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-12T00:54:40.594Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-12T00:55:07.653Z"
     }
    ],
-   "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061"
+   "script_sha256": "1d47d16e58813bd218e29f4e1f5cae9a554be6fb0500fd8df784286bbfb36061",
+   "encoded_file": "~/studio-media/teasers/efpg-402/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/efpg-402/ur/teaser.thumb.jpg",
+   "youtube_id": "ivaFsUxxwOk",
+   "uploaded_at": "2026-12-12T00:54:40Z"
   },
   {
    "key": "gcce-400-ur",
