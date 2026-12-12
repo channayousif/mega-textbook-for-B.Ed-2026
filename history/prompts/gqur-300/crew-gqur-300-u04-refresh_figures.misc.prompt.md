@@ -28,36 +28,32 @@ files:
  - specs/content/gqur-300/reviews/unit-04/G2/logs-20261212T103742039Z/validate-content.txt
  - specs/content/gqur-300/tasks.md
  - specs/content/svg-style-baseline.json
- - static/img/figures/gqur-300/unit-04/fig-U4-1.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-1.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-1.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-1.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-1.ur.dark.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-2.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-2.ur.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-1.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-2.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-2.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-2.ur.dark.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-3.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-3.ur.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-2.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-3.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-3.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-3.ur.dark.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-4.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-4.ur.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-3.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-4.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-4.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-4.ur.dark.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-5.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-5.ur.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-4.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-5.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-5.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-5.ur.dark.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-6.svg
- - static/img/figures/gqur-300/unit-04/fig-U4-6.ur.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-5.ur.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-6.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-6.svg
  - static/img/figures/gqur-300/unit-04/fig-U4-6.ur.dark.svg
+ - static/img/figures/gqur-300/unit-04/fig-U4-6.ur.svg
 tests:
  - npm run check:content
- - npm run figures:variants -- --check
- - npm run check:svg-style
- - node scripts/measure-figure-text.mjs (local fonts)
- - node scripts/measure-figure-text.mjs --ci-fonts
 ---
 
 ## Prompt
@@ -97,35 +93,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gqur-300-u04-repair_en-r1, repair_en, opencode) The Nov 8 G3 report's input-manifest hashes for the unit files do not match origin/main, so its findings were carried forward from the pre-repair state; a fresh G3 run against the committed bytes is needed before acceptance.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Redrew GQUR-300 Unit 4's six placed SVG schematics to the layered Feature 032
-standard, rebuilt and RTL-mirrored the six Urdu twins, derived the dark
-variants, refreshed the G2 evidence, appended a fresh-run G3 row, and dropped
-the two fixed svg-style baseline entries. `npm run check:content` passes.
+Redrew GQUR-300 Unit 4's six placed SVG schematics to the layered Feature 032 standard, rebuilt and RTL-mirrored their Urdu twins, derived dark variants, refreshed G2 evidence and appended a fresh-run G3 row, with `check:content` green.
 
 ## Outcome
 
-- ✅ Impact: refresh_figures for GQUR-300 Unit 4 by claude_crew (attempt 1).
-- 🧪 Tests: npm run check:content passed; measure-figure-text exited 0 on all 12 SVGs with local fonts and with --ci-fonts; check:svg-style passed after shrinking the baseline; figures:variants --check clean.
-- 📁 Files: 35 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: refresh_figures for GQUR-300 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 36 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew GQUR-300 Unit 4's six placed SVG schematics to the layered Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, derived dark variants, refreshed the G2 evidence, appended a fresh-run G3 row, and dropped the two fixed svg-style baseline entries.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this branch does not certify anything. The redraw keeps every label, alt text, manifest row and the raster illustrations (fig-U4-7 to fig-U4-10) unchanged.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Redrew GQUR-300 Unit 4's six placed SVG schematics to the layered Feature 032 standard, rebuilt and RTL-mirrored their Urdu twins, derived dark variants, refreshed G2 evidence and appended a fresh-run G3 row, with `check:content` green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - fig-U4-1 keeps its three conversion statements and adds small down arrows between the steps, matching the manifest prompt's "conversion arrows"; the Capacity panel has a single step, so it carries no arrow.
-  - The Urdu twins reuse the old `.ur.svg` label strings; the water and shelf formula cells in fig-U4-6 stay two lines in Urdu where English uses one, as before.
-  - The Nov 8 G3 report's input-manifest hashes still predate this redraw, so a fresh G3 run is required before acceptance.
+  - A fresh G3 run is required; the latest Unit 4 G3 row was ⏳ and the prior report's input-manifest hashes predate this redraw, so the new ▢ row flags it.
+  - fig-U4-1 now carries small down arrows between the ladder steps (the manifest prompt's "conversion arrows"); Capacity has a single step, so it has no arrow. UR fig-U4-6 keeps two-line water/shelf formula cells where English uses one, as before.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (local and --ci-fonts); check:svg-style PASS; figures:variants --check PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
