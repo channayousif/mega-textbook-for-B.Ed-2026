@@ -2,7 +2,7 @@
 id: crew-gicp-400-u05-flashcards
 title: crew flashcards GICP-400 unit 5
 stage: misc
-date: 2026-12-13
+date: 2026-12-12
 surface: agent
 model: claude_crew
 feature: gicp-400
@@ -59,10 +59,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u05-repair_en, repair_en, opencode) F4-F7 (rendered accessibility/narrow-view/A4 evidence, author-run provenance, official Twenty-seventh Amendment primary-source verification, fresh blind assessment solve) remain unavailable to this job and need an authorised browser host plus a fresh independent reviewer; G3 stays open and unticked.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored and committed the bilingual GICP-400 Unit 5 flashcard deck (30 EN + 30 UR cards, 10 per topic)
-plus its PHRs, removing gicp-400/5 from flashcards-needed.json with all 14 content gates green.
+Authored and committed the 30-card bilingual GICP-400 Unit 5 flashcard deck, regenerated flashcards-needed.json, and added its PHRs, with all 14 content gates green.
 
 ## Outcome
 
@@ -74,20 +74,12 @@ plus its PHRs, removing gicp-400/5 from flashcards-needed.json with all 14 conte
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the bilingual GICP-400 Unit 5 flashcard deck (30 EN + 30 UR
-  cards, 10 per topic) plus its PHRs, removing gicp-400/5 from flashcards-needed.json with all 14
-  content gates green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not
-  certify anything.
+- Shipped / changed: Authored and committed the 30-card bilingual GICP-400 Unit 5 flashcard deck, regenerated flashcards-needed.json, and added its PHRs, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - gicp-400/6 and the other needed units remain on specs/studio/flashcards-needed.json for other
-    flashcards jobs.
-  - no terminology.csv pair exists for any of the 30 headwords, so every Urdu front was taken from the
-    unit's own mirror and all 30 are mirror-attested.
-  - G3/G4/G5 for Unit 5 stay draft/open per the earlier notes; this deck certifies nothing and touched
-    no review evidence. fig-U5-7 is a raster and was not touched; F4-F7 still need an authorised browser
-    host and a fresh independent G3 reviewer.
+  - G3/G4/G5 for Unit 5 stay draft/open; F4-F7 (rendered/narrow-view/A4 evidence, provenance, primary-source checks, fresh blind solve) still need an authorised browser host and a fresh independent reviewer, and fig-U5-7 is a raster that was not touched.
+  - The needed-list rebuild also added guhq-400/1, 2 and 4 because that generated file was stale on main; it is normal regeneration, not a finding.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
