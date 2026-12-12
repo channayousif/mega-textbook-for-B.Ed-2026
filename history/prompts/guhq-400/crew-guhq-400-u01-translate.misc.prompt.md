@@ -4,12 +4,12 @@ title: crew translate GUHQ-400 unit 1
 stage: misc
 date: 2026-12-12
 surface: agent
-model: claude
+model: claude_crew
 feature: guhq-400
 branch: crew/guhq-400-u01-translate
 user: crew
 command: crew translate
-labels: ["crew", "claude", "translate"]
+labels: ["crew", "claude_crew", "translate"]
 links:
   spec: specs/content/guhq-400/content-spec.md
   ticket: null
@@ -27,35 +27,32 @@ files:
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-01/unit-assessment.mdx
  - specs/content/guhq-400/reviews/unit-01/G4/translation-handoff.md
  - specs/content/guhq-400/tasks.md
- - static/img/figures/guhq-400/unit-01/fig-U1-1.ur.svg
  - static/img/figures/guhq-400/unit-01/fig-U1-1.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-2.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-2.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-3.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-3.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-4.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-4.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-5.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-5.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-6.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-6.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-7.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-7.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-8.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-8.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-9.ur.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-9.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-10.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-1.ur.svg
  - static/img/figures/guhq-400/unit-01/fig-U1-10.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-11.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-10.ur.svg
  - static/img/figures/guhq-400/unit-01/fig-U1-11.ur.dark.svg
- - static/img/figures/guhq-400/unit-01/fig-U1-12.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-11.ur.svg
  - static/img/figures/guhq-400/unit-01/fig-U1-12.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-12.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-2.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-2.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-3.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-3.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-4.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-4.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-5.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-5.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-6.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-6.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-7.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-7.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-8.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-8.ur.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-9.ur.dark.svg
+ - static/img/figures/guhq-400/unit-01/fig-U1-9.ur.svg
 tests:
  - npm run check:content
- - node scripts/measure-figure-text.mjs static/img/figures/guhq-400/unit-01/*.ur.svg
- - node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/guhq-400/unit-01/*.ur.svg
- - npm run figures:variants:check
 ---
 
 ## Prompt
@@ -93,31 +90,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u01-author, author, claude_crew) The conjugation table and particle descriptions are standard grammar flagged for the G3 reviewer, and the two print readings (`muallim-ul-quran`, `badawi-abdelhaleem-2008`) are declared unverifiable in `sources/unit-01.md`.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Translated GUHQ-400 Unit 1 into a complete eight-file Urdu mirror, authored and wired twelve localized RTL `.ur.svg` figure variants with derived dark twins, recorded the G4 handoff and tracker note, and kept `translation_status` at `draft` pending independent G5.
+Translated GUHQ-400 Unit 1 into its complete eight-file Urdu mirror with twelve localized RTL `.ur.svg` figures and dark twins, recorded the G4 handoff and tracker note, and left `translation_status` at `draft` pending independent G5.
 
 ## Outcome
 
-- Impact: translate for GUHQ-400 Unit 1 by claude (attempt 1 on this branch).
-- Tests: `npm run check:content` passed all 14 content gates; `measure-figure-text.mjs` exited 0 on all twelve `.ur.svg` with and without `--ci-fonts`; `figures:variants:check` clean; a temporary `reviewed` flip reported only the two expected open G4/G5 tracker rows and was reverted.
+- Impact: translate for GUHQ-400 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 35 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: complete Urdu mirror of GUHQ-400 Unit 1 (index, six topics, unit assessment) plus twelve `.ur.svg` figures and dark twins; G4 handoff at `specs/content/guhq-400/reviews/unit-01/G4/translation-handoff.md`; G4 tracker row note updated, status left open.
-- Decisions the team must respect: `translation_status` stays `draft`; G3 and G5 remain open; no certification is claimed. The content-spec grammar key terms are not in `terminology.csv`, so they are proposed in the handoff and deliberately absent from `key_terms` (which carries only banked assessment terms).
-- Pending / next owner: independent G5 reviewer (compare passage-level meaning against English `27cae5f52`, solve the Urdu assessment, check rendered verse meaning, inspect rendered Urdu at 1280x900, 360x780 and A4 print). Owner ruling on the proposed grammar terms.
+- Shipped / changed: Translated GUHQ-400 Unit 1 into its complete eight-file Urdu mirror with twelve localized RTL `.ur.svg` figures and dark twins, recorded the G4 handoff and tracker note, and left `translation_status` at `draft` pending independent G5.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu pages have never been checked as rendered; the crew brief forbids a local build or dev server, and the production base does not carry these changes.
-  - The G2 evidence at `specs/content/guhq-400/reviews/unit-01/G2/20261212T085610008Z-gates.json` still binds English `27cae5f52`; any later English edit requires `prepare-gate-evidence.mjs` and a G2 row refresh.
-- Paperclip issues affected: none.
+  - Urdu pages were not rendered-inspected: the brief forbids a local build/dev server and the production base does not carry these changes, so G5 must inspect 1280x900, 360x780 and A4 print.
+  - The content-spec grammar key terms (مضارع، نہی، شرط، مصدر مؤول، لام الجحود، لام التعلیل، مجہول) are not in `terminology.csv`; they are proposed in the G4 handoff for an owner ruling and deliberately kept out of `key_terms`.
+  - G2 evidence still binds English `27cae5f52`; any later English edit needs `prepare-gate-evidence.mjs guhq-400 1` and a G2 row refresh.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 1 earlier attempt(s); see the board history
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
