@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-12T01:47:24.830Z",
+  "candidates": [
+    {
+      "id": "short-01",
+      "approved": false,
+      "source": "script",
+      "hook": "Your pupils have one spotlight, and it only lights one thing at a time.",
+      "heading": "The gateway: your pupils have one spotlight",
+      "start": null,
+      "end": null,
+      "duration": null,
+      "score": 0,
+      "reasons": [
+        "not found in the transcript; place by hand"
+      ],
+      "text": ""
+    },
+    {
+      "id": "short-02",
+      "approved": false,
+      "source": "script",
+      "hook": "Stop telling a noisy class to pay attention. Here is what works instead.",
+      "heading": "Captured, not commanded",
+      "start": null,
+      "end": null,
+      "duration": null,
+      "score": 0,
+      "reasons": [
+        "not found in the transcript; place by hand"
+      ],
+      "text": ""
+    },
+    {
+      "id": "short-03",
+      "approved": false,
+      "source": "script",
+      "hook": "\"Copy this while I explain\" gives you neat notes and no understanding.",
+      "heading": "The split beam",
+      "start": null,
+      "end": null,
+      "duration": null,
+      "score": 0,
+      "reasons": [
+        "not found in the transcript; place by hand"
+      ],
+      "text": ""
+    },
+    {
+      "id": "short-04",
+      "approved": false,
+      "source": "script",
+      "hook": "Myth or fact: some pupils simply cannot concentrate.",
+      "heading": "It tires, and the myth of the pupil who cannot concentrate",
+      "start": null,
+      "end": null,
+      "duration": null,
+      "score": 0,
+      "reasons": [
+        "not found in the transcript; place by hand"
+      ],
+      "text": ""
+    },
+    {
+      "id": "short-05",
+      "approved": false,
+      "source": "script",
+      "hook": "\"It's obvious, look\" may be the least useful sentence in teaching.",
+      "heading": "Perception: the senses deliver sensations, the mind delivers the world",
+      "start": null,
+      "end": null,
+      "duration": null,
+      "score": 0,
+      "reasons": [
+        "not found in the transcript; place by hand"
+      ],
+      "text": ""
+    },
+    {
+      "id": "short-06",
+      "approved": false,
+      "source": "transcript",
+      "hook": "How do we design lessons that actually work with human cognitive limits instead of constantly fighting against them?",
+      "start": 16.84,
+      "end": 42.78,
+      "duration": 25.94,
+      "score": 9,
+      "reasons": [
+        "opens with a hook",
+        "opens with a question",
+        "corrects a misconception",
+        "ideal length",
+        "ends on a full sentence"
+      ],
+      "text": "How do we design lessons that actually work with human cognitive limits instead of constantly fighting against them? Because understanding how your pupils' minds actually process information, that is a total game changer. We're skipping the dry theory today and jumping straight into the very real, on -the -ground reality of teaching. Let's get into it. To really ground this, we're going to start with a scenario you might actually face during your practicum. It's a structural challenge that's probably going to sound incredibly familiar."
+    },
+    {
+      "id": "short-07",
+      "approved": false,
+      "source": "transcript",
+      "hook": "What they actually had was a cognitive gateway that the busy road was successfully competing for.",
+      "start": 393.86,
+      "end": 421.4,
+      "duration": 27.54,
+      "score": 7,
+      "reasons": [
+        "opens with a hook",
+        "corrects a misconception",
+        "ideal length",
+        "ends on a full sentence"
+      ],
+      "text": "What they actually had was a cognitive gateway that the busy road was successfully competing for. And at 11 a .m., the road usually wins. So how exactly did she outsmart the street noise? Think about that for a second. It was a brilliant structural fix. She just swapped her timetable. She took that highly demanding reading lesson and moved it to the very first period of the day. She caught her pupils when their attention was completely fresh. Well before the traffic and the wedding band even woke up."
+    },
+    {
+      "id": "short-08",
+      "approved": false,
+      "source": "transcript",
+      "hook": "Everything outside the beam still exists, sure, but it's not being processed for learning.",
+      "start": 156.744,
+      "end": 182.764,
+      "duration": 26.02,
+      "score": 6,
+      "reasons": [
+        "opens with a hook",
+        "ideal length",
+        "ends on a full sentence"
+      ],
+      "text": "Everything outside the beam still exists, sure, but it's not being processed for learning. So this spotlight has three specific properties that honestly every teacher needs to know inside and out. First off, attention is captured, not commanded. You literally cannot just demand it. Things like novelty, contrast, meaning, and emotion, that's what pulls the beam. So telling a noisy class to just pay attention pushes the spotlight absolutely nowhere."
+    }
+  ]
+}
