@@ -20,8 +20,6 @@ files:
  - specs/studio/efmp-302/media-unit-01.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
- - node scripts/media/youtube.mjs pending
 ---
 
 ## Prompt
@@ -60,46 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-302-u01-studio_media-r6, studio_media, claude_crew) The UR study guide still has no reflective-cycle steps, so EN and UR now differ there; the next job may want to add the Urdu cycle for parity.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Resumed the EFMP-302 Unit 1 Study Studio ledger at `specs/studio/efmp-302/media-unit-01.json`. Four
-audio/video items were already at `qa3-pass` (`t1-en-audio-p1` `1EDcts9vRag`, `t1-en-video`
-`QzGr0miwe4c`, `t1-ur-audio-p1` `QRaGze3TDxA`, `t1-ur-video` `kKLzdzIgUVo`); all four mind maps (with
-their Urdu manifest rows) and both study guides are `placed`; the six remaining audio briefs
-(`t2-en-audio-p1`, `t2-ur-audio-p1`, `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`,
-`t4-ur-audio-p1`) were at `qa2-pass`, fully staged under `~/studio-media/efmp-302/unit-01/` (encoded
-mp4 and custom thumbnail each). No item was ledger-blocked and no item was missing from the plan.
-
-`youtube.upload` was open at 00:05 PKT 2026-12-13 (0 uploads on the new PKT day), so the first brief
-went up: `upload-intent efmp-302-1:t2-en-audio-p1` returned `go`, `upload_video` returned `TDTy_hvldVk`
-(private), `update_video` set the EN audio podcast playlist `PLLdTwYdZvUFc` and the custom thumbnail,
-and `upload-done` added it to the new EFMP-302 English course playlist `PLWzZl5eAh0kA`. QG3
-(`list_videos`) confirmed private, title and description intact. The MCP again mangled the `tags`
-array into a string, so `yt-describe.mjs unit efmp-302 1 t2-en-audio-p1` repaired the snippet in place
-(paced `youtube.update`). The ledger advanced `qa2-pass -> uploaded-private -> qa3-pass`. The next
-`upload-intent` for `t2-ur-audio-p1` returned `hold` (exit 4): hourly cap of 1 reached, next allowed
-`2026-12-12T20:21:39.113Z` (01:21 PKT 2026-12-13). Per the brief nothing more was uploaded and the
-job stops for the crew to requeue after the reset. No NotebookLM creation was needed, so the
-`nlm.studio` lane was untouched.
+Uploaded EFMP-302 Unit 1 `t2-en-audio-p1` private as `TDTy_hvldVk`, advanced it to `qa3-pass`, repaired its tags, committed the ledger and PHR, and stopped at the YouTube hourly upload hold with five briefs still at `qa2-pass`.
 
 ## Outcome
 
-- ✅ Impact: `t2-en-audio-p1` advanced `qa2-pass -> uploaded-private -> qa3-pass` with `youtube_id` `TDTy_hvldVk` (private); the other five briefs stay at `qa2-pass`.
-- 🧪 Tests: `npm run check:content` all 14 gates PASS; `node scripts/check-studio-manifest.mjs` 4 manifest(s) OK; `node scripts/media/youtube.mjs pending` no action with an unknown outcome; `youtube.mjs upload-intent` for the next item hold (exit 4).
-- 📁 Files: `specs/studio/efmp-302/media-unit-01.json` and this PHR. No media in git.
-- 🔁 Next prompts: requeue after `2026-12-12T20:21:39Z`; upload the five remaining briefs in the order `t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur` (EN playlist `PLLdTwYdZvUFc`, UR `PLH7WvExVOw8U`), QG3 each, then run `sheet efmp-302 1`.
-- 🧠 Reflection: none.
+- Impact: studio_media for EFMP-302 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t2-en-audio-p1` uploaded private as `TDTy_hvldVk` and advanced to `qa3-pass`; `specs/studio/efmp-302/media-unit-01.json` updated only through `media-ledger.mjs advance`.
-- Decisions the team must respect: every upload stays `privacy_status: private`; only the owner's `crew approve-studio EFMP-302 1` and `studio_publish` may publish. After an MCP `upload_video`, re-check `tags` through the Data API and repair with a paced `videos.update` (the MCP mangles the array into a string).
-- Pending / next owner: `youtube.upload` hourly cap reached; next allowed `2026-12-12T20:21:39.113Z`. Five briefs remain at `qa2-pass` (`t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur`), fully staged. `1EDcts9vRag` (`t1-en-audio-p1`) reads `public` on the channel though the ledger has it at `qa3-pass`; do not change it, confirm with the owner before the sheet.
-- Paperclip issues affected: none.
+- Shipped / changed: Uploaded EFMP-302 Unit 1 `t2-en-audio-p1` private as `TDTy_hvldVk`, advanced it to `qa3-pass`, repaired its tags, committed the ledger and PHR, and stopped at the YouTube hourly upload hold with five briefs still at `qa2-pass`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - youtube.upload held until 2026-12-12T20:21:39.113Z (01:21 PKT 2026-12-13); five briefs remain at qa2-pass (t2-ur, t3-en, t3-ur, t4-en, t4-ur), fully staged, and the next run uploads them in that order (EN PLLdTwYdZvUFc, UR PLH7WvExVOw8U), QG3s each, then runs `sheet efmp-302 1`.
+  - `1EDcts9vRag` (t1-en-audio-p1) reads `public` on the channel though the ledger has it at `qa3-pass`; do not change it, confirm with the owner before the sheet.
+  - after each MCP `upload_video`, re-check and repair `tags` with a paced `yt-describe.mjs unit` call (the MCP mangles the array into a string).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none new; the YouTube hourly upload cap is the expected hold, and the MCP `tags` array/string mismatch recurred (repaired in place).
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); check-studio-manifest PASS (4 manifests); youtube.mjs pending none; pacing check youtube.upload hold as designed.
-- Prompt variant (if applicable): crew brief v1 (default `nlm.studio` lane).
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
