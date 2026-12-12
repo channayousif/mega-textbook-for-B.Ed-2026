@@ -2,7 +2,7 @@
 id: crew-efpc-411-u00-media_publish
 title: crew media_publish EFPC-411 unit 0
 stage: misc
-date: 2026-12-11
+date: 2026-12-12
 surface: agent
 model: claude_crew
 feature: efpc-411
@@ -17,8 +17,8 @@ links:
   pr: null
 files:
  - history/prompts/efpc-411/crew-efpc-411-u00-media_publish.misc.prompt.md
- - specs/studio/teasers/media-teasers.json
  - specs/studio/teaser-stats.json
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
 ---
@@ -59,26 +59,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpc-411-u00-teaser_clips-r1, teaser_clips, claude_crew) shot 2 has no `precheck` block because its QG2 was run by hand; harmless, the recorded `qa` verdict is the gate.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Advanced efpc-411-ur from qa3-pass to approved and then public, made UDvavDi9gio public through the governed youtube.mjs publish door, confirmed privacy_status public with list_videos, and refreshed specs/studio/teaser-stats.json.
+Published the EFPC-411 Urdu teaser UDvavDi9gio (advanced qa3-pass to approved to public via the governed door) and refreshed specs/studio/teaser-stats.json, all committed with its PHR.
 
 ## Outcome
 
 - Impact: media_publish for EFPC-411 Unit 0 by claude_crew (attempt 1).
-- Tests: npm run check:content passed (all 14 content gates).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: efpc-411-ur is public on YouTube as UDvavDi9gio (privacy_status public, confirmed via list_videos); the ledger carries gates.owner and published_at; specs/studio/teaser-stats.json refreshed with UDvavDi9gio at 2 views.
-- Decisions the team must respect: publishing went through `youtube.mjs publish --teaser`, never `update_video`; the governed door checked the owner's recorded `crew publish` approval, the stop switch and pacing, and recorded the action so it never runs twice.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). Optional: pin the `pinned_comment` line from `teaser.mjs meta efpc-411-ur` in YouTube Studio (the MCP has no comment tool) and set the Short's "Related video".
+- Shipped / changed: Published the EFPC-411 Urdu teaser UDvavDi9gio (advanced qa3-pass to approved to public via the governed door) and refreshed specs/studio/teaser-stats.json, all committed with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The brief's later sentence says to use youtube-uploader `update_video` to set privacy_status public, but the brief's own hard rule and the studio-teaser skill both forbid `update_video` for publishing; the governed `youtube.mjs publish` was used instead.
-  - UDvavDi9gio is the only video changed; no other teaser was touched.
+  - The brief's later sentence asked for youtube-uploader `update_video` to set privacy_status public, but the brief's own hard rule and the studio-teaser skill both forbid `update_video` for publishing; the governed `youtube.mjs publish --teaser` was used instead and the video is confirmed public.
+  - efpc-411-ur is `public` (published_at 2026-12-11T23:47:10Z) and UDvavDi9gio is the only video touched; optional owner step is pinning the `pinned_comment` from `teaser.mjs meta efpc-411-ur` in YouTube Studio.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
