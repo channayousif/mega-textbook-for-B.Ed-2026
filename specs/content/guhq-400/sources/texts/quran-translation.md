@@ -16,7 +16,7 @@ For number and gender (U1-04, U1-05): 2:255 has yaʿlamu; 2:13 has wa-lākin lā
 
 For the prohibition (U1-06, U1-07): 68:8 is fa-lā tuṭiʿi l-mukadhibīna; 2:168 is wa-lā tattabiʿū khutuwāti sh-shayṭān; 6:151 is wa-lā taqrabū l-fawāḥisha; 17:32 is wa-lā taqrabū z-zinā; 2:283 is wa-lā taktumū sh-shahāda.
 
-For conditions and the interpreted verbal noun (U1-08, U1-09): 2:180 is kutiba ʿalaykum idhā ḥaḍara aḥadakumu l-mawtu in taraka khayran; 2:184 is wa-an taṣūmū khayrun lakum and fa-man kāna minkum marīḍan; 83:30 is wa-idhā marrū bihim yataghāmazūna; 2:282 is wa-lā ya'bā kātibun an yaktuba.
+For conditions and the interpreted verbal noun (U1-08, U1-09): 2:180 is kutiba ʿalaykum idhā ḥaḍara aḥadakumu l-mawtu in taraka khayran; 2:184 is wa-an taṣūmū khayrun lakum and fa-man kāna minkum marīḍan; 83:30 is wa-idhā marrū bihim yataghāmazūna; 2:282 is wa-lā ya'bā kātibun an yaktuba; 2:20 is wa-law shāa l-lāhu la-dhahaba bi-samʿihim, the law-condition with a past verb.
 
 For the two lams (U1-10, U1-11): 27:40 is li-yabluwani a-ashkuru am akfuru; 4:137 is lam yakuni l-lāhu li-yaghfira lahum; 80:4 is aw yadhakkaru fa-tanfaʿahu dh-dhikrā; 106:3 is fa-l-yaʿbudū rabba hādhā l-bayti.
 
