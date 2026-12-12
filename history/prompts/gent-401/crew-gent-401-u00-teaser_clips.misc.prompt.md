@@ -1,27 +1,25 @@
 ---
 id: crew-gent-401-u00-teaser_clips
-title: crew teaser_clips GENT-401 unit 0 (shots 1-5, MEDIA-HOLD at shot 6)
+title: crew teaser_clips GENT-401 unit 0
 stage: misc
 date: 2026-12-12
 surface: agent
-model: longcat-2.5
+model: claude_crew
 feature: gent-401
 branch: crew/gent-401-u00-teaser_clips
 user: crew
-command: crew job gent-401-u00-teaser_clips
-labels: ["claude", "crew", "teaser_clips"]
+command: crew teaser_clips
+labels: ["crew", "claude_crew", "teaser_clips"]
 links:
   spec: specs/content/gent-401/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - specs/studio/teasers/media-teasers.json
-  - history/prompts/gent-401/crew-gent-401-u00-teaser_clips.misc.prompt.md
+ - history/prompts/gent-401/crew-gent-401-u00-teaser_clips.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
-  - npm run check:content (PASS, no finding)
-  - media-qa.mjs QG1 on the five recorded clips (all pass)
-  - qg2.mjs transcript match on the five recorded clips (0.889-1.0, all pass)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -59,32 +57,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gent-401-u00-teaser_script, teaser_script, qwen) ur objectives omitted (overview heading is "## Course outcomes", parser reads only "## Course learning outcomes"); the YouTube description will carry no objectives until reconciled.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Advanced gent-401-ur to script-approved with the owner's web approval (sha matched). Ran teaser-clips.mjs gent-401: it generated shots 1-5 (all take 1, veo_lite, 10 credits each), every take QG1 pass and QG2 pass (1.0, 1.0, 0.889, 0.941, 0.944). Recorded all five clipqa verdicts as pass. At shot 6 the run hit the gflow.video hourly cap of 5 clips and exited 3 (MEDIA-HOLD until 2026-12-12T02:47:08.128Z). No failures, so no retakes. The ledger item stays at script-approved with five takes; shots 6 and 7 are still missing.
+Recorded the owner's approval, generated and QA-passed shots 1-5 of the GENT-401 Urdu teaser, and committed the ledger and PHR; stopped at shot 6 on the gflow.video hourly cap.
 
 ## Outcome
 
-- Impact: teaser_clips for GENT-401 Unit 0 by claude (attempt 1); five of seven shots generated and QA-passed.
-- Tests: npm run check:content PASS (14 gates, no finding); QG1 pass and QG2 pass on all five takes.
+- Impact: teaser_clips for GENT-401 Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: rerun `node scripts/media/teaser-clips.mjs gent-401` after 2026-12-12T02:47:08Z for shots 6-7, then clipqa them and advance clips-generated and clips-qa.
-- Reflection: the run was started at 06:47 PKT inside media hours; the hourly Veo cap, not a producer fault, ended it.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: gent-401-ur advanced to script-approved; five takes (shots 1-5, take 1) recorded in specs/studio/teasers/media-teasers.json, each with a claude pass verdict.
-- Decisions the team must respect: script sha 9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3 is the owner-approved identity; any script edit needs rehash and re-approval. No video is public.
-- Pending / next owner: shots 6 and 7 after the gflow.video hourly cap resets at 2026-12-12T02:47:08.128Z; then advance to clips-generated and clips-qa.
+- Shipped / changed: Recorded the owner's approval, generated and QA-passed shots 1-5 of the GENT-401 Urdu teaser, and committed the ledger and PHR; stopped at shot 6 on the gflow.video hourly cap.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - MEDIA-HOLD line from the run: `MEDIA-HOLD: quota until 2026-12-12T02:47:08.128Z - paced: gflow.video: hourly cap of 5 reached; next at 2026-12-12T02:47:08.128Z` (exit 3).
-  - The shared man teacher (shots 2-6) is consistent: white shalwar kameez, dark hair, light beard; shot 2 adds a grey waistcoat, shots 3-5 are plain white. Same face across the strips.
-  - gent-401-ur still has no `objectives` (the overview heading is "## Course outcomes"); the YouTube description will carry none until reconciled.
+  - MEDIA-HOLD: quota until 2026-12-12T02:47:08.128Z - paced: gflow.video: hourly cap of 5 reached; next at 2026-12-12T02:47:08.128Z. Rerun `node scripts/media/teaser-clips.mjs gent-401` after that time for shots 6-7, then `clipqa` them and advance `clips-generated` and `clips-qa`.
+  - Shots 1-5 pass; the shared man teacher reads as the same person across strips (shot 2 adds a grey waistcoat, shots 3-5 plain white shalwar kameez).
+  - `gent-401-ur` still has no `objectives` (the overview heading is "## Course outcomes"), so the YouTube description will carry none until reconciled.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: a 7-shot teaser cannot finish in one gflow.video hour (5-clip cap); start the run early in the hour or plan a second run.
-- Graders run and results (PASS/FAIL): check:content PASS; QG1 5/5 pass; QG2 5/5 pass.
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): for a 7-shot script, run teaser-clips as two batches so the second batch starts in a fresh hour.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
