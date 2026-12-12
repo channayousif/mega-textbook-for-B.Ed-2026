@@ -1,7 +1,7 @@
 ---
 id: crew-guhq-400-u03-author
 title: crew author GUHQ-400 unit 3
-stage: green
+stage: misc
 date: 2026-12-12
 surface: agent
 model: claude_crew
@@ -68,8 +68,6 @@ files:
  - static/img/figures/guhq-400/unit-03/fig-U3-8.svg
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/measure-figure-text.mjs <unit-03 svgs>
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <unit-03 svgs>
 ---
 
 ## Prompt
@@ -100,32 +98,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Authored GUHQ-400 Unit 3 end to end: the unit opening, four per-topic learning cycles (the past passive, imperatives, conditions and vocatives with themed vocabulary, and reading passages for their themes), the 10/10/5 unit assessment, the coverage, sources, figure and concept-graph artefacts, eight placed schematic SVGs with dark variants, the Urdu translation handoff, and refreshed G2 gate evidence. All 14 content gates pass.
+Authored GUHQ-400 Unit 3 (four per-topic cycles, 10/10/5 assessment, governance artefacts, eight placed SVGs, Urdu handoff and G2 evidence) with all 14 content gates green.
 
 ## Outcome
 
 - Impact: author for GUHQ-400 Unit 3 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates).
-- Files: 49 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 50 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored GUHQ-400 Unit 3 end to end and recorded refreshed G2 gate evidence, with all 14 content gates green.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this branch does not certify anything.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Authored GUHQ-400 Unit 3 (four per-topic cycles, 10/10/5 assessment, governance artefacts, eight placed SVGs, Urdu handoff and G2 evidence) with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - All eight figures are `placed` (not prompt-only) because `check:figures` requires two rendered figures per topic and a placed schematic per unit; the Urdu `.ur.svg` mirrors, G3 and G4/G5 remain open for the translation job.
-  - The conjugation tables, the particle descriptions and the four theme clusters are standard teaching content flagged for the G3 reviewer, and the print readings (`muallim-ul-quran`, `badawi-abdelhaleem-2008`, `fehm-ul-quran-urdu`, `ibn-kathir-tafsir`, `maududi-tafhim`) are declared unverifiable in `sources/unit-03.md`.
-  - The unit quotes the Quran.com Arabic Uthmani text and Saheeh International; the G5 reviewer must check every rendered verse meaning.
+  - All eight figures are placed, so check:figures is green; the Urdu `.ur.svg` mirrors, G3 and G4/G5 stay open for the translation job.
+  - The five print/category readings are declared unverifiable in `sources/unit-03.md`; the conjugation tables, particle descriptions and theme clusters are standard teaching content that the qualified G3 reviewer (drafting note 7) must confirm.
+  - The unit quotes the Quran.com Uthmani text and Saheeh International; G5 must check every rendered verse meaning.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; measure-figure-text PASS (both font modes)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
