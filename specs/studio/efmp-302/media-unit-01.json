@@ -446,7 +446,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.ur.md"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -493,6 +493,12 @@
      "date": "2026-12-09",
      "notes": "Covers all four topics in unit order and returns to the Sindh village gate at the end: the mothers two-year training question, the four marks and the shopkeeper-doctor-teacher comparison, professionalism versus professionalisation (1.1); the two fractions lessons, the industrial models efficiency/control/compliance, inquiry-based noticing and adjusting, and the furniture misconception (1.2); the Hyderabad science teacher, the four dimensions, and the accountability-autonomy-collegiality balance (1.3); teacher identity, context and beliefs, the five-step reflection cycle and who-am-I-becoming (1.4). Technical terms stay in English per register v2. No quiz answers or answer keys. Transcript came back in Urdu script.",
      "urdu_flag": "Whisper artifacts to listen for: the transcript reads kasur ke ek school where the source has one school and two teachers teaching fractions, wustay baradari for the wide professional community, and har teacher for head teacher. Likely transcription, not speech, errors."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-12",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and full description intact, custom thumbnail success, in the UR video playlist PLZVdgN09a2qs. The MCP upload mangled the tags array into a string, so they were repaired in place through the YouTube Data API videos.update and now read B.Ed, EFMP-302, Urdu, teacher education, textbook.com.pk."
     }
    },
    "history": [
@@ -519,6 +525,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-09T02:42:47.869Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-12T03:15:52.756Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-12T03:16:16.201Z"
     }
    ],
    "topic": 1,
@@ -533,7 +547,9 @@
    "file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.mp4",
    "sha256": "3246c6ff6c394e3b39d3dc1d6e95fe3810feba9f959dcfd72bb6ddb7599b35b7",
    "encoded_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
+   "youtube_id": "kKLzdzIgUVo",
+   "uploaded_at": "2026-12-12T03:20:00Z"
   },
   {
    "state": "qa2-pass",
