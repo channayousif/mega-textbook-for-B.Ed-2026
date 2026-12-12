@@ -1,0 +1,178 @@
+{
+ "course": "GENT-401",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Entrepreneur",
+     "definition": "Someone who identifies and acts on an idea or a problem that nobody else has identified or acted on. The idea is put into action and the person accepts the risk that comes with it."
+    },
+    {
+     "term": "Entrepreneurship",
+     "definition": "The process of spotting an opportunity to bring something new, acting on it, and accepting the risk that comes with it. The new thing can be a product, a service, a better method, or an old product taken to people who did not have it before."
+    },
+    {
+     "term": "Entrepreneurial venture",
+     "definition": "Any new business, organisation or project that carries some risk because it acts on an opportunity that was not already established. It does not have to make a profit for its owner."
+    },
+    {
+     "term": "Small business owner",
+     "definition": "A person who runs a business that follows a model that already exists, such as one more stationery shop beside three others. A small business owner is not necessarily an entrepreneur."
+    },
+    {
+     "term": "Economic development",
+     "definition": "A lasting rise in the living standards of a country's people: more and better jobs, higher incomes, and better access to goods and services."
+    },
+    {
+     "term": "Jobs",
+     "definition": "An effect of entrepreneurship on economic development: a new venture needs workers, so it creates employment. Sana's worksheet business started with one person and now pays two helpers."
+    },
+    {
+     "term": "Innovation",
+     "definition": "New products and better ways of working that entrepreneurs bring. Butler argues that the steady pressure to find cheaper, better and more useful products explains most of the long-run rise in living standards."
+    },
+    {
+     "term": "Income",
+     "definition": "An effect of entrepreneurship on economic development: wages go to workers, earnings go to the owner, and taxes go to the state, which can spend them on schools and roads."
+    },
+    {
+     "term": "Competition",
+     "definition": "An effect of entrepreneurship on economic development: when a new venture offers something better, older businesses must improve their quality or prices to keep customers."
+    },
+    {
+     "term": "Community welfare",
+     "definition": "An effect of entrepreneurship on economic development: many ventures meet local needs directly, such as cheaper learning materials, a clinic, clean drinking water or a bus service."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کاروباری فرد",
+     "definition": "وہ شخص جو کسی ایسے خیال یا مسئلے کی نشاندہی کرتا ہے اور اس پر عمل کرتا ہے جسے کسی دوسرے نے نہ دیکھا ہو اور نہ اس پر کام کیا ہو۔ خیال کو عملی شکل دی جاتی ہے اور شخص اس کے ساتھ جڑے خطرے کو قبول کرتا ہے۔"
+    },
+    {
+     "term": "کاروباری صلاحیت",
+     "definition": "کچھ نیا لانے کے موقع کو پہچاننے، اس پر قدم اٹھانے اور اس کے ساتھ جڑے خطرے کو قبول کرنے کا عمل۔ نئی چیز کوئی مصنوع، خدمت، بہتر طریقہ یا پرانی چیز ہو سکتی ہے جسے ان لوگوں تک پہنچایا جائے جن کے پاس پہلے موجود نہ ہو۔"
+    },
+    {
+     "term": "کاروباری اقدام",
+     "definition": "کوئی بھی نیا کاروبار، ادارہ یا منصوبہ جس میں کچھ خطرہ شامل ہو کیونکہ وہ کسی ایسے موقع پر کام کر رہا ہوتا ہے جو پہلے سے قائم شدہ نہیں تھا۔ اس کا مقصد مالک کے لیے منافع کمانا ضروری نہیں۔"
+    },
+    {
+     "term": "چھوٹے کاروبار کا مالک",
+     "definition": "وہ شخص جو پہلے سے موجود ماڈل پر چلنے والا کاروبار چلاتا ہے، جیسے تین اسٹیشنری دکانوں کے برابر میں ایک اور دکان۔ چھوٹے کاروبار کا مالک ضروری نہیں کہ کاروباری فرد ہو۔"
+    },
+    {
+     "term": "معاشی ترقی",
+     "definition": "کسی ملک کے عوام کے معیارِ زندگی میں پائیدار بہتری: زیادہ اور بہتر ملازمتیں، زیادہ آمدنی، اور اشیاء و خدمات تک بہتر رسائی۔"
+    },
+    {
+     "term": "روزگار",
+     "definition": "کاروباری صلاحیت کا معاشی ترقی پر ایک اثر: نئے منصوبے کو کارکنوں کی ضرورت ہوتی ہے، اس لیے ملازمتیں پیدا ہوتی ہیں۔ ثناء کے ورک شیٹ کاروبار کا آغاز ایک فرد سے ہوا اور اب وہ دو مددگاروں کو اجرت دیتی ہیں۔"
+    },
+    {
+     "term": "جدت",
+     "definition": "نئی مصنوعات اور کام کے بہتر طریقے جو کاروباری افراد لاتے ہیں۔ بٹلر کے مطابق سستی، بہتر اور زیادہ مفید اشیاء تلاش کرنے کی مسلسل جدوجہد طویل مدت میں معیارِ زندگی کے بلند ہونے کی بنیادی وجہ ہے۔"
+    },
+    {
+     "term": "آمدنی",
+     "definition": "کاروباری صلاحیت کا معاشی ترقی پر ایک اثر: ملازمین کو اجرت ملتی ہے، مالک منافع کماتا ہے، اور حکومت کو ٹیکس ملتا ہے جسے وہ اسکولوں اور سڑکوں پر خرچ کر سکتی ہے۔"
+    },
+    {
+     "term": "مقابلہ",
+     "definition": "کاروباری صلاحیت کا معاشی ترقی پر ایک اثر: جب کوئی نیا منصوبہ بہتر چیز پیش کرتا ہے، تو پرانے کاروباروں کو اپنے گاہک برقرار رکھنے کے لیے اپنے معیار یا قیمتوں کو بہتر بنانا پڑتا ہے۔"
+    },
+    {
+     "term": "کمیونٹی کی بہبود",
+     "definition": "کاروباری صلاحیت کا معاشی ترقی پر ایک اثر: بہت سے اقدامات مقامی ضروریات کو براہِ راست پورا کرتے ہیں، جیسے سستا تعلیمی مواد، طبی کلینک، پینے کا صاف پانی یا بس سروس۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Creativity",
+     "definition": "The ability to develop something original, especially an idea. Creativity happens in the mind, and it can be developed by following a process and practising it."
+    },
+    {
+     "term": "Innovation",
+     "definition": "Creativity put to use: a change that adds value to an existing product, service or way of working. It happens in the world, when an idea is actually used."
+    },
+    {
+     "term": "Invention",
+     "definition": "A bigger leap: a truly new product, service or process that did not exist before. Most entrepreneurs are innovators, not inventors."
+    },
+    {
+     "term": "Calculated risk",
+     "definition": "A risk taken after careful checking: doing the research needed to make an informed decision that keeps the risk small. Entrepreneurs take calculated risks, not gambles."
+    },
+    {
+     "term": "Problem-solving",
+     "definition": "The other side of risk-taking: treating each problem as information and looking for a fix instead of giving up. Entrepreneurs turn a problem into an opportunity."
+    },
+    {
+     "term": "Manager",
+     "definition": "A person who runs an existing organisation so that it works well. A manager's job is to plan, organise, control costs and meet agreed targets with resources that the organisation already has."
+    },
+    {
+     "term": "Entrepreneurial thinking",
+     "definition": "Thinking that starts from an opportunity and asks how to gather the resources to act on it. It looks for new opportunities and finds resources to act on them."
+    },
+    {
+     "term": "Managerial thinking",
+     "definition": "Thinking that runs an existing organisation well: planning, organising, controlling costs and meeting agreed targets with resources the organisation already has."
+    },
+    {
+     "term": "Design thinking",
+     "definition": "A process described in OpenStax that moves from understanding people's needs, to defining the problem, to generating ideas, to building a small version and testing it. The flowchart is a simplified form of it."
+    },
+    {
+     "term": "\"How might we...?\"",
+     "definition": "A question that turns a complaint into an invitation for ideas, for example turning \"Pupils are hungry\" into \"How might we give pupils a cheap, healthy breakfast before school?\""
+    }
+   ],
+   "ur": [
+    {
+     "term": "تخلیقیت",
+     "definition": "کسی اصل اور اچھوتے خیال کو جنم دینے کی صلاحیت۔ تخلیقیت ذہن کے اندر واقع ہوتی ہے اور طے شدہ عمل کی پیروی اور مشق سے بڑھ سکتی ہے۔"
+    },
+    {
+     "term": "جدت",
+     "definition": "تخلیقیت کا عملی استعمال: ایک ایسی تبدیلی جو کسی موجودہ مصنوع، خدمت یا کام کرنے کے انداز کی قدر میں اضافہ کرے۔ یہ باہر کی دنیا میں اس وقت رونما ہوتی ہے جب خیال واقعی استعمال ہو۔"
+    },
+    {
+     "term": "ایجاد",
+     "definition": "ایک بڑا قدم: بالکل نئی مصنوع، خدمت یا طریقہ کار جو دنیا میں پہلے موجود نہ تھا۔ زیادہ تر کاروباری افراد موجد نہیں بلکہ جدت طراز ہوتے ہیں۔"
+    },
+    {
+     "term": "سوچا سمجھا خطرہ",
+     "definition": "محتاط جانچ کے بعد مول لیا گیا خطرہ: باخبر فیصلہ کرنے کے لیے ضروری معلومات حاصل کرنا تاکہ خطرے کو کم سے کم رکھا جا سکے۔ کاروباری افراد سوچا سمجھا خطرہ مول لیتے ہیں، جوا نہیں کھیلتے۔"
+    },
+    {
+     "term": "مسئلہ حل کرنا",
+     "definition": "خطرہ مول لینے کا دوسرا رخ: ہر مسئلے کو نئی معلومات سمجھنا اور ہمت ہارنے کے بجائے اس کا حل تلاش کرنا۔ کاروباری افراد کسی مسئلے کو موقع میں بدل دیتے ہیں۔"
+    },
+    {
+     "term": "منیجر",
+     "definition": "وہ شخص جو کسی موجودہ ادارے کو چلاتا ہے تاکہ وہ اچھے انداز میں کام کرتا رہے۔ منیجر کا کام دستیاب وسائل کے ساتھ منصوبہ بندی کرنا، تنظیم بنانا، اخراجات پر قابو رکھنا اور طے شدہ اہداف حاصل کرنا ہے۔"
+    },
+    {
+     "term": "کاروباری سوچ",
+     "definition": "وہ سوچ جو کسی موقع سے آغاز کرتی ہے اور دیکھتی ہے کہ اس موقع پر عمل کرنے کے لیے وسائل کیسے اکٹھے کیے جائیں۔ یہ نئے مواقع تلاش کرتی ہے اور ان پر عمل کے لیے وسائل کا بندوبست کرتی ہے۔"
+    },
+    {
+     "term": "انتظامی سوچ",
+     "definition": "وہ سوچ جو موجودہ ادارے کو اچھے انداز میں چلاتی ہے: منصوبہ بندی کرنا، تنظیم بنانا، اخراجات پر قابو رکھنا اور ادارے کے دستیاب وسائل کے ساتھ طے شدہ اہداف حاصل کرنا۔"
+    },
+    {
+     "term": "ڈیزائن تھنکنگ",
+     "definition": "اوپن اسٹیکس میں بیان کردہ ایک عمل جو لوگوں کی ضروریات کو سمجھنے سے، مسئلے کی وضاحت کرنے، خیالات پیدا کرنے، اور چھوٹا سا نمونہ بنا کر اس کی آزمائش کرنے پر مشتمل ہوتا ہے۔ فلو چارٹ اسی کی سادہ شکل ہے۔"
+    },
+    {
+     "term": "\"ہم کس طرح...؟\"",
+     "definition": "ایک ایسا سوال جو کسی شکایت کو خیالات کی دعوت میں بدل دیتا ہے، جیسے \"طلبہ بھوکے ہیں\" کو \"ہم اسکول شروع ہونے سے پہلے طلبہ کو سستا اور صحت بخش ناشتہ کس طرح فراہم کر سکتے ہیں؟\" میں بدلنا۔"
+    }
+   ]
+  }
+ }
+}
