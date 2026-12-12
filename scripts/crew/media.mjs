@@ -398,18 +398,26 @@ export const packKey = (course, unit, topic) => `${String(course).toLowerCase()}
  * sha256): then a job records the decision in git and carries on. QA, publish and learn are the owner's.
  * At most one pack job per pack; the caller limits how many run.
  */
+/**
+ * A pack's state as one string, for the planner's loop guard (roundLoops): every stage's status, and
+ * the owner's decision when one is waiting to be recorded. Pack jobs used to carry none, so after two
+ * merged rounds of a topic, the owner's next approval never queued the third. GENG-300 1.1-1.3 stalled
+ * with their cut points and Shorts approved (2026-12-10 to 12-12).
+ */
+export const packProgress = (p, decision = null) => p.stages.map((x) => `${x.stage}:${x.status}`).join(',') + (decision ? `|${decision.gate}:${decision.verdict}:${decision.at}` : '');
+
 export function packNeeds(packs, approvals = {}) {
   const jobs = []; const owner = []; const gates = [];
   for (const p of packs) {
     const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
     if (!open) continue;
-    const base = { course: p.course.toUpperCase(), unit: p.unit, topic: p.topic };
+    const base = { course: p.course.toUpperCase(), unit: p.unit, topic: p.topic, progress: packProgress(p) };
     if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
       const gate = open.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
       const sha = gate ? p.gateSha?.[gate] : null;
       const d = gate ? approvals.packs?.[packKey(p.course, p.unit, p.topic)] : null;
       if (d && d.gate === gate && sha && d.sha === sha) {
-        jobs.push({ ...base, stage: d.verdict === 'reject' && gate === 'script' ? 'pack_prep' : 'pack_make', step: open.stage, ownerGate: d });
+        jobs.push({ ...base, progress: packProgress(p, d), stage: d.verdict === 'reject' && gate === 'script' ? 'pack_prep' : 'pack_make', step: open.stage, ownerGate: d });
         continue;
       }
       owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);

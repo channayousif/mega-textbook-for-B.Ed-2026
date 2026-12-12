@@ -377,7 +377,7 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   let pk = packNeeds(packs, load('media').approvals ?? {});
   if (control.packs === 'on' && rampPacks(pk.gates)) pk = packNeeds(packs, load('media').approvals ?? {});
   board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, at: now() };
-  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
+  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, progress: j.progress, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
   added.push(...limitMedia(media, inFlight, { awaitingScripts }));
