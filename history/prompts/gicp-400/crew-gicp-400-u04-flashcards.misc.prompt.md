@@ -59,45 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u04-translate, translate, agy) Browser-based rendered inspection across 1280px, 360px, and A4 print emulation remains pending for a permitted session under the environment restrictions.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored and committed the bilingual GICP-400 Unit 4 flashcard deck
-(`specs/studio/flashcards/gicp-400/unit-04.json`, 27 EN + 27 UR cards, 8/10/9 across topics 4.1, 4.2 and
-4.3), removed gicp-400/4 from `specs/studio/flashcards-needed.json`, and recorded PHR 20261437 with this misc
-twin. All 14 content gates green.
+Authored and committed the bilingual GICP-400 Unit 4 flashcard deck (27 EN + 27 UR cards) plus its PHRs, removing gicp-400/4 from flashcards-needed.json with all 14 content gates green.
 
 ## Outcome
 
 - Impact: flashcards for GICP-400 Unit 4 by claude_crew (attempt 1).
-- Tests: `npm run check:content` passed in the job worktree before the PR was opened; repo `validateDeck`
-  returned 0 errors and the scratch attestation checker passed 27 of 27 fronts in each locale.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the bilingual GICP-400 Unit 4 flashcard deck
-  (`specs/studio/flashcards/gicp-400/unit-04.json`, 27 EN + 27 UR cards), removed gicp-400/4 from
-  `specs/studio/flashcards-needed.json`, and recorded PHR 20261437 with this misc twin. All 14 content gates
-  green.
-- Decisions the team must respect: decks stay outside the review evidence, so no prepare-gate-evidence ran
-  and no tracker row, topic MDX, glossary.json or terminology.csv was touched. No headword had a
-  terminology.csv row, so all 27 Urdu fronts come from the mirror and all 27 are mirror-attested. G3/G4/G5
-  stay advisory until a qualified sign-off; this PR does not certify anything.
+- Shipped / changed: Authored and committed the bilingual GICP-400 Unit 4 flashcard deck (27 EN + 27 UR cards) plus its PHRs, removing gicp-400/4 from flashcards-needed.json with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GICP-400 u04 deck is 27 EN + 27 UR (8/10/9 across topics 4.1, 4.2 and 4.3); units gicp-400/5 and
-    gicp-400/6 remain on flashcards-needed.json.
-  - The coverage run rewrites 30 tracked `static/studio/flashcards/` files for unrelated courses (card
-    re-ordering only); they were reverted, so a future job should stage only
-    `specs/studio/flashcards/<course>/unit-NN.json` and `flashcards-needed.json`.
-  - No fronts are bank-attested. The cause, event and consequence cards are three separate cards from the
-    topic's bolded trio, not one combined card.
-  - Still open for G3/G4/G5 and other jobs: both English and Urdu Unit 4 locales remain
-    `translation_status: draft` with G3, G4 and G5 open pending independent review and qualification;
-    browser-based rendered inspection across 1280px, 360px and A4 print emulation remains pending for a
-    permitted session under the host environment restrictions.
+  - gicp-400/5 and gicp-400/6 remain on specs/studio/flashcards-needed.json for other flashcards jobs.
+  - no terminology.csv pair exists for any of the 27 headwords, so every Urdu front was taken from the unit's own mirror and all 27 are mirror-attested.
+  - G3/G4/G5 for Unit 4 stay draft/open per the earlier notes; this deck certifies nothing and touched no review evidence.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
