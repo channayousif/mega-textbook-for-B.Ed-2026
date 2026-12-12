@@ -4,19 +4,29 @@ title: crew refresh_figures GQUR-300 unit 2
 stage: misc
 date: 2026-12-12
 surface: agent
-model: claude
+model: claude_crew
 feature: gqur-300
 branch: crew/gqur-300-u02-refresh_figures
 user: crew
 command: crew refresh_figures
-labels: ["crew", "claude", "refresh_figures"]
+labels: ["crew", "claude_crew", "refresh_figures"]
 links:
   spec: specs/content/gqur-300/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/gqur-300/crew-gqur-300-u02-refresh_figures.misc.prompt.md
+ - specs/content/gqur-300/reviews/unit-02/G2/20261212T085132349Z-gates.json
  - specs/content/gqur-300/reviews/unit-02/G2/20261212T090549598Z-gates.json
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-bloom-bands.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-concept-graph.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-depth-gate.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-docs-sync.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-figures.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-no-answer-keys.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/check-no-em-dash.txt
+ - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T085132349Z/validate-content.txt
  - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-bloom-bands.txt
  - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-concept-graph.txt
  - specs/content/gqur-300/reviews/unit-02/G2/logs-20261212T090549598Z/check-depth-gate.txt
@@ -95,25 +105,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered, gridded Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, restored EN/UR structural parity on fig-U2-4, derived the dark variants, shrank the svg-style baseline by the two fixed entries, refreshed the G2 evidence and appended a ▢ G3 row; `check:content` passes.
+Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, derived dark variants, refreshed the G2 evidence and appended a fresh-run G3 row, with `check:content` passing.
 
 ## Outcome
 
-- Impact: refresh_figures for GQUR-300 Unit 2 by claude (attempt 1, building on an uncommitted earlier redraw).
-- Tests: `npm run check:content` passes; `measure-figure-text.mjs` exits 0 locally and with `--ci-fonts`; `check:svg-style` exits 0.
-- Files: 33 file(s), listed above.
+- Impact: refresh_figures for GQUR-300 Unit 2 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 45 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the six English schematics redrawn with `layer-regions`/`layer-edges`/`layer-nodes`/`layer-labels` and stable `node-*` / `edge-*` / `region-*` / `label-*` ids; the six `.ur.svg` rebuilt from the new English drawing, translated, then run through `mirror-figure-rtl.mjs` (wordmark restored to bottom-left); `fig-U2-4.ur.svg` re-wrapped to the English line structure so the twins are structurally identical; dark twins regenerated; baseline entries for `fig-U2-5.svg`/`fig-U2-5.ur.svg` removed.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything. The four raster illustrations (fig-U2-7 to fig-U2-10) were left untouched.
+- Shipped / changed: Redrew GQUR-300 Unit 2's six placed SVG schematics to the layered Feature 032 standard, rebuilt and RTL-mirrored the six Urdu twins, derived dark variants, refreshed the G2 evidence and appended a fresh-run G3 row, with `check:content` passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - fig-U2-3 keeps the triangular three-corner arrangement but drops the old filled triangle polygon: the previous arrows crossed its edges, and the improved standard forbids crossings. Its alt text and manifest row still say "Triangle diagram", so a fresh G3 reviewer should confirm the arrangement still reads as the same figure.
-  - The Urdu `.ur.svg` files were unmirrored in the earlier attempt; they are now mirrored. `fig-U2-6.ur.svg` has a 1px cosmetic wordmark/check-box overlap reported by `measure-figure-text.mjs` under local fonts (not under `--ci-fonts`); worth a glance if the check box is ever resized.
-  - `fig-U2-6` node-read had overlapping `sh`/`small` lines in both locales; fixed and re-measured.
+  - fig-U2-3 keeps the triangular three-corner arrangement but drops the old filled triangle polygon, whose edges crossed the arrows; alt text and manifest still say "Triangle diagram", so a fresh G3 should confirm it reads as the same figure.
+  - this branch base is 75 commits behind origin/main (main advanced while the branch sat unmerged), so expect merge/CI drift beyond this unit.
+  - fig-U2-6.ur.svg reports a 1px cosmetic wordmark/check-box overlap under local fonts only (clean under `--ci-fonts`).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
