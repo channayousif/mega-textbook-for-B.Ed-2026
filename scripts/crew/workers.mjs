@@ -172,16 +172,18 @@ export const STAGES = {
   // Claude owns raster prompts and alt text (ADR-0024); the skill reference is named in the task.
   plan_illustrations: { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
   illustrate: { chain: ['agy', 'codex'], skill: 'generate-figures' },
+  // claude_crew joins the three Feature 032 chains (owner, 2026-12-12): with claude paused, codex and
+  // qwen cooling and agy retired, nothing else could run them.
   // Feature 032 phase D: redraw a unit's placed schematics to the improved SVG standard (owner switch `crew refresh on`).
-  refresh_figures: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: 'generate-figures' },
+  refresh_figures: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Feature 032 phase C: author a unit's flashcard deck in specs/studio/flashcards/ (owner switch `crew flashcards on`).
-  flashcards: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: null },
+  flashcards: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
   review_en:  { chain: ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'review-unit', reviewOf: ['author', 'repair_en'] },
   translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'translate-unit' },
   review_ur:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'], skill: 'review-unit', reviewOf: 'translate' },
   fix:        { chain: ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
   // Feature 032 phase B: a unit's slide outline, web deck and PowerPoint (owner switch `crew slides on`).
-  slides: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'], skill: null },
+  slides: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
   // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow,
   // youtube-uploader and gemini-notebook-studio MCP servers, which the claude, claude_crew and qwen
   // workers have (~/.claude-crew/.claude.json and ~/.qwen/settings.json carry the same servers, and the

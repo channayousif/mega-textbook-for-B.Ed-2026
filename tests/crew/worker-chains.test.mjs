@@ -32,9 +32,9 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'translate': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'],
     'fix': ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
-    'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
-    'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen'],
+    'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
+    'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
+    'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
     'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
     // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
