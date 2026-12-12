@@ -2,26 +2,26 @@
 id: crew-gicp-400-u06-flashcards
 title: crew flashcards GICP-400 unit 6
 stage: misc
-date: 2026-12-13
+date: 2026-12-12
 surface: agent
-model: claude
+model: claude_crew
 feature: gicp-400
 branch: crew/gicp-400-u06-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "claude", "flashcards"]
+labels: ["crew", "claude_crew", "flashcards"]
 links:
   spec: specs/content/gicp-400/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - specs/studio/flashcards/gicp-400/unit-06.json
- - specs/studio/flashcards-needed.json
  - history/prompts/032-textbook-visuals/20261440-gicp-400-u06-flashcards.green.prompt.md
+ - history/prompts/gicp-400/crew-gicp-400-u06-flashcards.misc.prompt.md
+ - specs/studio/flashcards-needed.json
+ - specs/studio/flashcards/gicp-400/unit-06.json
 tests:
  - npm run check:content
- - node scripts/build-studio-index.mjs --coverage
 ---
 
 ## Prompt
@@ -59,40 +59,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u06-translate, translate, codex) Translation remains draft; independent G5 and authorised browser/A4 inspection are pending.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Wrote the bilingual GICP-400 Unit 6 flashcard deck at `specs/studio/flashcards/gicp-400/unit-06.json`:
-20 English and 20 Urdu cards, 10 each for topic 6.1 and topic 6.2. Topic 6.1 covers the three organs and
-their key articles (Majlis-e-Shoora, National Assembly, Senate, Head of State, chief executive, Article
-48(1), Article 99(1), no-confidence, Federal Constitutional Court, Judicial Commission). Topic 6.2 covers
-the amendment procedure and the three studied amendments (constitutional amendment, Article 239, total
-membership, Article 239(4), Eighteenth Amendment, Concurrent List, Nineteenth Amendment, Twenty-fifth
-Amendment, FATA, Council of Common Interests). Every Urdu front is the term as its own mirror writes it;
-no headword has a terminology.csv pair. Regenerated `specs/studio/flashcards-needed.json` with
-`--coverage`, which dropped gicp-400/6 (139 covered, 34 still needed). Reverted the 30 unrelated
-`static/studio/flashcards/` rewrites the generator makes. `npm run check:content` is green, 14 of 14.
+Authored the 20-card bilingual GICP-400 Unit 6 flashcard deck and regenerated flashcards-needed.json, all 14 content gates green, committed on the branch.
 
 ## Outcome
 
-- Impact: GICP-400 Unit 6 gains a bilingual flashcard deck and leaves flashcards-needed.json.
-- Tests: repo `validateDeck` PASS (0 errors, 10 cards per topic per locale); scratch attestation PASS
-  (20 of 20 English fronts in their own topic, 20 of 20 Urdu fronts verbatim in their own mirror, 0 long
-  dashes, 0 duplicate fronts, every definition within 300 characters); `build-studio-index --coverage`
-  PASS (no skip for this unit); `npm run build:content-status` then `npm run check:content` PASS (14/14).
-- Files: one new deck, one line removed from the needed list, this record and its green twin.
-- Next prompts: crew lead to push and open the PR. gicp-400/7 and the other 33 needed units stay on the
-  list for other flashcards jobs.
+- Impact: flashcards for GICP-400 Unit 6 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped: `specs/studio/flashcards/gicp-400/unit-06.json` and the regenerated
-  `specs/studio/flashcards-needed.json`, committed on `crew/gicp-400-u06-flashcards`, not pushed, no PR.
-- Decisions: decks stay outside the review evidence, so no prepare-gate-evidence ran and no tracker row,
-  topic MDX, glossary.json or terminology.csv was touched. All 20 Urdu fronts are mirror-attested, none
-  bank-attested; G3/G4/G5 for Unit 6 remain open and unsigned.
-- Pending / next owner: push and open the PR. Still open for Unit 6: both locales are
-  `translation_status: draft` with G3, G4 and G5 pending independent review and qualification; 360px
-  and A4 browser rendering needs an authorised host; the official Twenty-fifth Amendment gazette text is
-  still to be verified. If a repair rewords a quoted or bolded sentence, mirror it into the deck; the
-  article-number fronts are the ones most likely to move.
-- Paperclip issues affected: none.
+- Shipped / changed: Authored the 20-card bilingual GICP-400 Unit 6 flashcard deck and regenerated flashcards-needed.json, all 14 content gates green, committed on the branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Unit 6 locales are still `translation_status: draft` with G3/G4/G5 open, and the Twenty-fifth Amendment gazette text is still unverified; the article-number fronts (48(1), 99(1), 239, 239(4), 189(1), 247) are the cards most likely to need mirroring if a repair rewords them.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
