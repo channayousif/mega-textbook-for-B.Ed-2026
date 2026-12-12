@@ -5635,7 +5635,7 @@
    "id": "gent-401",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "qa-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5652,6 +5652,12 @@
      "by": "claude",
      "date": "2026-12-12",
      "notes": "All 7 shots have a passing take. QG1 pass on every chosen take; QG2 1.0/1.0/0.889/0.941/0.944/1.0/0.944. Shot 7 take 2 is a 55% centre crop of take 1 (no credits) to remove a wall notice-board; chosen takes: 1t1, 2t1, 3t1, 4t1, 5t1, 6t1, 7t2."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-13",
+     "notes": "QG1 encoded pass: 40.5 s, 1080x1920, -15.9 LUFS, -3 dBTP; end card address reads correctly; thumbnail hook legible at phone size; all 7 captions fully visible RTL"
     }
    },
    "clips": [
@@ -5905,9 +5911,19 @@
     {
      "state": "clips-qa",
      "at": "2026-12-12T03:28:51.430Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-12T19:10:45.147Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2026-12-12T19:10:50.420Z"
     }
    ],
-   "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3"
+   "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/gent-401/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/gent-401/ur/teaser.thumb.jpg"
   }
  ]
 }
