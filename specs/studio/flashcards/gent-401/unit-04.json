@@ -1,0 +1,170 @@
+{
+ "course": "GENT-401",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Business plan",
+     "definition": "A formal, written document that describes in detail what a new or existing venture intends to accomplish and exactly how it will achieve those goals. It serves an internal audience as an operating roadmap and an external audience as a formal proposal."
+    },
+    {
+     "term": "Executive summary",
+     "definition": "A concise synopsis of the entire business plan, typically running between one and two pages. It appears as the first section after the title page and table of contents, but it must always be drafted last from the completed plan."
+    },
+    {
+     "term": "Living document",
+     "definition": "A business plan that is continually reviewed and adjusted as real customer feedback, supplier price changes and competitor responses reveal flaws in early assumptions, so that it reflects validated learning from the market."
+    },
+    {
+     "term": "Unique value proposition",
+     "definition": "The reason customers will buy the venture's offering instead of existing substitutes. It is one of the six vital elements an effective executive summary must contain."
+    },
+    {
+     "term": "Vision statement",
+     "definition": "A statement that articulates the long-term aspirational destination of the venture, painting an inspiring mental picture of what the world or the organization will look like in 5 to 10 years if the enterprise achieves total success."
+    },
+    {
+     "term": "Mission statement",
+     "definition": "A statement that expresses the organization's present purpose, defining what it does today, whom it serves and how it delivers value. It provides immediate operational guidance for daily decisions, resource allocation and staff behavior."
+    },
+    {
+     "term": "Mission formula",
+     "definition": "A four-part sentence structure for writing an actionable mission statement: Mission = Target Customer + Core Need/Problem + Specific Offering + Distinctive Approach."
+    },
+    {
+     "term": "Market analysis",
+     "definition": "Evidence-based research in a business plan that details target customer demographics, market size, industry growth trends, and an objective analysis of direct and indirect competitors."
+    },
+    {
+     "term": "Appendices and supporting documents",
+     "definition": "The ninth part of a business plan: supplementary records that support statements made in the main text, such as founder diplomas, facility lease agreements, survey data, letters of interest and technical product specifications."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کاروباری منصوبہ",
+     "definition": "ایک رسمی، تحریری دستاویز جو تفصیلاً بیان کرتی ہے کہ کوئی نیا یا موجودہ ادارہ کیا حاصل کرنے کا ارادہ رکھتا ہے اور وہ ان اہداف کو کس طرح حاصل کرے گا۔ یہ اندرونی حلقے کے لیے عملی روڈ میپ اور بیرونی حلقے کے لیے باضابطہ تجویز کے طور پر کام کرتی ہے۔"
+    },
+    {
+     "term": "انتظامی خلاصہ",
+     "definition": "پورے کاروباری منصوبے کا ایک جامع نچوڑ جو عموماً ایک سے دو صفحات پر محیط ہوتا ہے۔ یہ ٹائٹل پیج اور فہرستِ مضامین کے بعد پہلا حصہ نظر آتا ہے، لیکن اسے ہمیشہ مکمل منصوبے سے سب کے آخر میں لکھا جانا چاہیے۔"
+    },
+    {
+     "term": "زندہ دستاویز",
+     "definition": "ایک ایسا کاروباری منصوبہ جو مسلسل جائزہ لیا جاتا ہے اور اس میں تبدیلیاں کی جاتی ہیں جب صارفین کی حقیقی آراء، سپلائرز کی قیمتوں میں تبدیلیاں اور حریفوں کے اقدامات ابتدائی مفروضوں کی خامیاں بے نقاب کرتے ہیں، تاکہ وہ مارکیٹ کے تجربات کی روشنی میں درست سیکھنے کی عکاسی کرے۔"
+    },
+    {
+     "term": "قدر کی منفرد پیشکش",
+     "definition": "وہ وجہ جس سے گاہک موجودہ متادلات کے بجائے ادارے کی پیشکش خریدیں گے۔ یہ مؤثر انتظامی خلاصے میں شامل چھ اہم عناصر میں سے ایک ہے۔"
+    },
+    {
+     "term": "تصور کا بیان",
+     "definition": "وہ بیان جو ادارے کی طویل مدتی اور بلند نظر منزل کو واضح کرتا ہے، ایک متاثر کن تصویر کھینچتا ہے کہ اگر ادارہ مکمل کامیابی حاصل کر لے تو 5 سے 10 سال میں دنیا یا تنظیم کیسی نظر آئے گی۔"
+    },
+    {
+     "term": "مقصد کا بیان",
+     "definition": "وہ بیان جو ادارے کے موجودہ مقصد کو ظاہر کرتا ہے اور طے کرتا ہے کہ یہ آج کیا کرتا ہے، کس کی خدمت کرتا ہے اور کس طرح قدر فراہم کرتا ہے۔ یہ روزمرہ کے فیصلوں، وسائل کی تقسیم اور عملے کے طرزِ عمل کے لیے فوری عملیاتی رہنمائی فراہم کرتا ہے۔"
+    },
+    {
+     "term": "مقصد کا فارمولا",
+     "definition": "قابلِ عمل مقصد کا بیان لکھنے کے لیے چار حصوں پر مشتمل جملے کا ڈھانچہ: مقصد = ہدف گاہک + بنیادی ضرورت/مسئلہ + مخصوص پیشکش + منفرد طریقہ کار۔"
+    },
+    {
+     "term": "مارکیٹ کا تجزیہ",
+     "definition": "کاروباری منصوبے میں شواہد پر مبنی تحقیق جو ہدف گاہکوں کی شماریات، مارکیٹ کے حجم، صنعت کے رجحانات اور براہ راست و بالواسطہ حریفوں کا معروضی تجزیہ تفصیل سے پیش کرتی ہے۔"
+    },
+    {
+     "term": "ضمیمہ جات اور معاون دستاویزات",
+     "definition": "کاروباری منصوبے کا نوواں حصہ: اضافی ریکارڈز جو متن کے بیانات کی تائید کرتے ہیں، جیسے بانیوں کی اسناد، لیز کے معاہدے، سروے ڈیٹا، خریداروں کے تائیدی خطوط اور مصنوعات کی تکنیکی وضاحتیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Marketing plan",
+     "definition": "The operational blueprint that details how an enterprise will identify, reach, attract and retain its target customers. It translates the market analysis from earlier research into specific sales and promotional moves."
+    },
+    {
+     "term": "4Ps marketing mix",
+     "definition": "The classic framework of Product, Price, Place and Promotion around which an effective marketing plan is built, tailored to the venture's target market segment."
+    },
+    {
+     "term": "Product",
+     "definition": "The first P of the marketing mix: exactly what is delivered, including its tangible design, packaging, reliability and after-sales support. In educational ventures this includes curriculum alignment, child safety and teacher guidance materials."
+    },
+    {
+     "term": "Cost-plus pricing",
+     "definition": "A pricing strategy that calculates the total production cost per unit and adds a fixed profit margin. It is one of the common strategies listed under the Price element of the marketing mix."
+    },
+    {
+     "term": "Value-based pricing",
+     "definition": "A pricing strategy that sets prices based on the perceived educational benefit and the money saved by the school or parent. It is one of the common strategies listed under the Price element of the marketing mix."
+    },
+    {
+     "term": "Penetration pricing",
+     "definition": "A pricing strategy that launches with an introductory discount to encourage rapid classroom adoption. It is one of the common strategies listed under the Price element of the marketing mix."
+    },
+    {
+     "term": "Operational plan",
+     "definition": "The part of a business plan that details the physical engine of the enterprise: how inputs such as raw materials, labour and equipment are transformed into finished goods or services and delivered to customers on schedule."
+    },
+    {
+     "term": "Supply chain and inventory",
+     "definition": "An operational dimension covering reliable suppliers for raw materials, minimum order quantities, delivery lead times and inventory safety stock."
+    },
+    {
+     "term": "Quality assurance and control",
+     "definition": "Clear standards and physical inspection checkpoints that apply before any package leaves the workshop, so that a defective or incomplete package is returned to assembly for correction rather than shipped to a buyer."
+    },
+    {
+     "term": "Organizational structure",
+     "definition": "The formal definition of how job tasks are divided, grouped, coordinated and supervised. It establishes the venture's chain of command, showing who reports to whom and who holds final decision-making authority for each business function."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مارکیٹنگ کا منصوبہ",
+     "definition": "وہ عملیاتی خاکہ جو تفصیل سے بیان کرتا ہے کہ ایک ادارہ اپنے ہدف گاہکوں کی شناخت، ان تک رسائی، انہیں راغب اور برقرار کیسے رکھے گا۔ یہ ابتدائی تحقیق سے حاصل ہونے والے مارکیٹ تجزیے کو فروخت اور تشہیر کے مخصوص عملی اقدامات میں بدلتا ہے۔"
+    },
+    {
+     "term": "4Ps مارکیٹنگ مکس",
+     "definition": "پراڈکٹ، قیمت، مقام اور تشہیر کا کلاسیکی فریم ورک جس کے گرد ایک مؤثر مارکیٹنگ منصوبہ تشکیل پاتا ہے، جو ادارے کے مطلوبہ مارکیٹ طبقے کے مطابق تیار کیا جاتا ہے۔"
+    },
+    {
+     "term": "پراڈکٹ یا مصنوع",
+     "definition": "مارکیٹنگ مکس کا پہلا عنصر: گاہک کو کیا فراہم کیا جا رہا ہے، بشمول اس کا مادی ڈیزائن، پیکیجنگ، پائیداری اور فروخت کے بعد کی خدمات۔ تعلیمی منصوبوں میں اس میں نصابی ہم آہنگی، بچوں کی حفاظت اور اساتذہ کے لیے رہنمائی مواد شامل ہیں۔"
+    },
+    {
+     "term": "کاسٹ پلس پرائسنگ",
+     "definition": "ایک قیمت کی حکمتِ عملی جو فی یونٹ کل پیداواری لاگت کا حساب لگا کر ایک مقررہ منافع شامل کرتی ہے۔ یہ مارکیٹنگ مکس کے قیمت عنصر کے تحت درج عام حکمتِ عملیوں میں سے ایک ہے۔"
+    },
+    {
+     "term": "ویلیو بیسڈ پرائسنگ",
+     "definition": "ایک قیمت کی حکمتِ عملی جو اسکول یا والدین کی نظر میں تعلیمی افادیت اور بچت کی بنیاد پر قیمت مقرر کرتی ہے۔ یہ مارکیٹنگ مکس کے قیمت عنصر کے تحت درج عام حکمتِ عملیوں میں سے ایک ہے۔"
+    },
+    {
+     "term": "پینیٹریشن پرائسنگ",
+     "definition": "ایک قیمت کی حکمتِ عملی جو کلاس رومز میں تیزی سے اپنانے کی حوصلہ افزائی کے لیے تعارفی رعایت کے ساتھ شروعات کرتی ہے۔ یہ مارکیٹنگ مکس کے قیمت عنصر کے تحت درج عام حکمتِ عملیوں میں سے ایک ہے۔"
+    },
+    {
+     "term": "عملیاتی منصوبہ",
+     "definition": "کاروباری منصوبے کا وہ حصہ جو ادارے کے مادی انجن کی تفصیلات پیش کرتا ہے: خام مال، محنت اور آلات جیسے داخلی عوامل کو تیار مصنوعات یا خدمات میں کس طرح تبدیل کیا جاتا ہے اور نظام الاوقات کے مطابق گاہکوں تک کس طرح پہنچایا جاتا ہے۔"
+    },
+    {
+     "term": "سپلائی چین اور انوینٹری",
+     "definition": "ایک عملیاتی پہلو جو خام مال کے قابلِ اعتماد سپلائرز، کم از کم آرڈر کی مقدار، ترسیل کا وقت اور ایمرجنسی اسٹاک کا احاطہ کرتا ہے۔"
+    },
+    {
+     "term": "کوالٹی اشورنس اور کنٹرول",
+     "definition": "واضح معیارات اور مادی معائنے کے چیک پوائنٹس جو ورکشاپ سے کوئی بھی پیکٹ باہر نکلنے سے پہلے لاگو ہوتے ہیں، تاکہ خراب یا نامکمل پیکٹ کسی خریدار کو بھیجنے کے بجائے درستگی کے لیے دوبارہ تیاری کے مرحلے پر بھیجا جائے۔"
+    },
+    {
+     "term": "تنظیمی ڈھانچہ",
+     "definition": "رسمی طور پر یہ طے کرنا کہ ملازمت کے کاموں کو کس طرح تقسیم، یکجا، مربوط اور منظم کیا جاتا ہے۔ یہ ادارے کا تنظیمی سلسلہ قائم کرتا ہے جو یہ ظاہر کرتا ہے کہ کون کس کو رپورٹ کرتا ہے اور کاروبار کے ہر شعبے کے لیے حتمی فیصلہ سازی کا اختیار کس کے پاس ہے۔"
+    }
+   ]
+  }
+ }
+}
