@@ -1,0 +1,94 @@
+{
+ "course": "GICT-300",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Malware", "definition": "Harmful software that gets onto a device to do damage or steal, usually arriving as an attachment or a download from a site you did not mean to visit." },
+    { "term": "Virus", "definition": "A form of malware that spreads by attaching itself to files and programs." },
+    { "term": "Ransomware", "definition": "Malware that locks your files and demands money to unlock them." },
+    { "term": "Spyware", "definition": "Malware that sits quietly on a device and reports what you type, including passwords." },
+    { "term": "Phishing", "definition": "A message, by email, SMS or chat, that looks like it is from a trusted source but leads you to a fake page or a harmful link." },
+    { "term": "Social engineering", "definition": "The family of threats that needs no software at all: the attacker simply talks or tricks you, as in pretexting." },
+    { "term": "Pretexting", "definition": "A social-engineering trick in which an attacker calls a helpdesk or security administrator and pretends to be a particular authorized user to get a password reset." },
+    { "term": "CIA triad", "definition": "The three things you protect: confidentiality, keeping information accessible only to those allowed; integrity, assurance that information has not been altered; and availability, information being reachable when authorised people need it." }
+   ],
+   "ur": [
+    { "term": "ملویئر", "definition": "نقصان دہ سافٹ ویئر جو کسی ڈیوائس میں داخل ہو کر نقصان پہنچاتا یا چوری کرتا ہے، اور عموماً اٹیچمنٹ یا کسی ایسی سائٹ سے ڈاؤن لوڈ کی شکل میں آتا ہے جس پر جان بوجھ کر جانا نہیں چاہا جاتا۔" },
+    { "term": "وائرس", "definition": "ملویئر کی ایک قسم جو فائلوں اور پروگراموں سے چمٹ کر پھیلتا ہے۔" },
+    { "term": "رینسم ویئر", "definition": "ملویئر جو آپ کی فائلیں مقفل کر کے کھلوانے کے لیے پیسے مانگتا ہے۔" },
+    { "term": "اسپائی ویئر", "definition": "ملویئر جو چپکے سے بیٹھا رہتا ہے اور جو آپ ٹائپ کرتے ہیں، بشمول پاس ورڈ، رپورٹ کرتا رہتا ہے۔" },
+    { "term": "فشنگ", "definition": "ایک پیغام، ای میل، ایس ایم ایس یا چیٹ، جو بھروسے کے کسی ذریعے سے آیا ہوا لگتا ہے مگر آپ کو جعلی صفحے یا نقصان دہ لنک تک لے جاتا ہے۔" },
+    { "term": "سوشل انجینئرنگ", "definition": "دھمکیوں کا وہ خاندان جسے کسی سافٹ ویئر کی ضرورت نہیں: حملہ آور صرف بات کرتا ہے یا دھوکہ دیتا ہے، جیسے پری ٹیکسٹنگ۔" },
+    { "term": "پری ٹیکسٹنگ", "definition": "سوشل انجینئرنگ کی ایک چال جس میں حملہ آور ہیلپ ڈیسک یا سیکیورٹی ایڈمنسٹریٹر کو فون کر کے خود کو کوئی مخصوص مجاز صارف بتاتا ہے تاکہ پاس ورڈ بدلوایا جا سکے۔" },
+    { "term": "سی آئی اے تینی", "definition": "آپ کی بچانے والی تین چیزوں کا نام: رازداری، یعنی معلومات تک رسائی صرف اجازت والوں کو؛ سالمیت، یعنی اس بات کا یقین کہ معلومات بدلی نہیں گئیں؛ اور دستیابی، یعنی معلومات اجازت والوں کی ضرورت کے وقت تک پہنچنے کے قابل ہوں۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Digital footprint", "definition": "The trail of data a person leaves behind online, and which other people can find." },
+    { "term": "Active footprint", "definition": "The part of a digital footprint you deliberately put out: your posts, photos, comments, likes, profile details and the reviews you write." },
+    { "term": "Passive footprint", "definition": "The part collected about you as you simply use the internet: sites visited, searches, approximate location, device and apps used, and what you pause to watch." },
+    { "term": "Three-question audit", "definition": "The working audit of a footprint: what is already there, what keeps growing, and what you put out deliberately." },
+    { "term": "Deliberate trace", "definition": "What you put out deliberately, the part of your footprint you control completely and can curate." },
+    { "term": "Pupils' data", "definition": "Photographs and details of pupils, which must not be posted or shared without the school's permission, because children cannot consent to a footprint." }
+   ],
+   "ur": [
+    { "term": "ڈیجیٹل فوٹ پرنٹ", "definition": "ڈیٹا کا وہ سلسلہ جو کوئی شخص آن لائن پیچھے چھوڑ جاتا ہے اور جو دوسرے لوگ ڈھونڈ سکتے ہیں۔" },
+    { "term": "فعال فوٹ پرنٹ", "definition": "ڈیجیٹل فوٹ پرنٹ کا وہ حصہ جو آپ جان بوجھ کر باہر رکھتے ہیں: آپ کی پوسٹیں، تصاویر، تبصرے، لائکس، پروفائل تفصیلات اور آپ کی لکھی ہوئی آراء۔" },
+    { "term": "غیر فعال فوٹ پرنٹ", "definition": "وہ حصہ جو آپ کے صرف انٹرنیٹ استعمال کرنے پر آپ کے بارے میں اکٹھا کیا جاتا ہے: دیکھی گئی سائٹیں، سرچیں، تقریباً مقام، استعمال شدہ ڈیوائس اور ایپس، اور جہاں آپ دیکھنے کے لیے رکتے ہیں۔" },
+    { "term": "تین سوالوں کا جائزہ", "definition": "فوٹ پرنٹ کا عملی جائزہ: کیا پہلے سے موجود ہے، کیا مسلسل بڑھ رہا ہے، اور میں جان بوجھ کر کیا باہر رکھتا ہوں۔" },
+    { "term": "جان بوجھ کر رکھی ہوئی نشانی", "definition": "وہ چیز جو آپ جان بوجھ کر باہر رکھتے ہیں، یعنی فوٹ پرنٹ کا وہ حصہ جس پر آپ کا مکمل قابو ہے اور جسے آپ سنوار سکتے ہیں۔" },
+    { "term": "شاگردوں کا ڈیٹا", "definition": "شاگردوں کی تصاویر اور تفصیلات، جنہیں اسکول کی اجازت کے بغیر پوسٹ یا شیئر نہیں کرنا چاہیے، کیونکہ بچے کسی فوٹ پرنٹ کی رضامندی نہیں دے سکتے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Password", "definition": "A secret between you and a system, kept one by length and variety, no reuse across accounts and no sharing." },
+    { "term": "Password manager", "definition": "An application that generates and stores a different strong password for every account, locked behind one master password you do remember." },
+    { "term": "Authentication", "definition": "The system's act of checking that you are who you claim to be, resting on something you know, something you have or something you are." },
+    { "term": "Multi-factor authentication (MFA)", "definition": "Authentication that combines two different kinds of evidence, such as a password plus a code sent to your phone, so a phished password alone opens nothing." },
+    { "term": "Cloud computing", "definition": "Other people's computers, rented by the minute: on-demand, networked, pooled, elastic and metered computing resources." },
+    { "term": "On-demand self-service", "definition": "One of the cloud's five essential characteristics: you get what you need when you need it." },
+    { "term": "Broad network access", "definition": "One of the cloud's five essential characteristics: resources are reached over the network." },
+    { "term": "Resource pooling", "definition": "One of the cloud's five essential characteristics: computing resources come from a shared pool." },
+    { "term": "Rapid elasticity", "definition": "One of the cloud's five essential characteristics: resources scale up and down quickly." },
+    { "term": "Measured service", "definition": "One of the cloud's five essential characteristics: you pay for what you use." }
+   ],
+   "ur": [
+    { "term": "پاس ورڈ", "definition": "آپ اور سسٹم کے درمیان ایک راز، جسے راز رکھنے کے لیے لمبائی اور تنوع، اکاؤنٹ پر دوبارہ استعمال نہ کرنا اور شیئر نہ کرنا درکار ہے۔" },
+    { "term": "پاس ورڈ مینیجر", "definition": "ایک ایپلیکیشن جو ہر اکاؤنٹ کے لیے ایک الگ مضبوط پاس ورڈ بناتی اور رکھتی ہے، جو ایک ماسٹر پاس ورڈ کے پیچھے بند ہوتا ہے جو آپ یاد رکھتے ہیں۔" },
+    { "term": "تصدیق", "definition": "سسٹم کا وہ عمل جو جانچتا ہے کہ آپ وہی ہیں جو کہتے ہیں، اور یہ اس چیز پر کھڑی ہو سکتی ہے جو آپ جانتے ہیں، اس چیز پر جو آپ کے پاس ہے، یا اس چیز پر جو آپ ہیں۔" },
+    { "term": "ملٹی فیکٹر تصدیق (MFA)", "definition": "تصدیق جو دو مختلف اقسام کے ثبوت جوڑتی ہے، جیسے پاس ورڈ کے ساتھ آپ کے فون پر بھیجا گیا کوڈ، اس لیے اکیلا فش شدہ پاس ورڈ کچھ بھی نہیں کھولتا۔" },
+    { "term": "کلاؤڈ کمپیوٹنگ", "definition": "دوسروں کے کمپیوٹر، منٹ کے حساب پر کرائے پر لیے ہوئے: طلب پر، نیٹ ورک پر، مشترک، لچکدار اور ناپے ہوئے کمپیوٹنگ وسائل۔" },
+    { "term": "طلب پر خود سروس", "definition": "کلاؤڈ کی پانچ لازمی خصوصیات میں سے ایک: جو چیز چاہیے تب ملتی ہے۔" },
+    { "term": "وسیع نیٹ ورک رسائی", "definition": "کلاؤڈ کی پانچ لازمی خصوصیات میں سے ایک: وسائل نیٹ ورک کے ذریعے تک پہنچتے ہیں۔" },
+    { "term": "وسائل کا مشترک ذخیرہ", "definition": "کلاؤڈ کی پانچ لازمی خصوصیات میں سے ایک: کمپیوٹنگ وسائل ایک مشترک ذخیرے سے آتے ہیں۔" },
+    { "term": "تیز لچک", "definition": "کلاؤڈ کی پانچ لازمی خصوصیات میں سے ایک: وسائل تیزی سے بڑھتے اور گھٹتے ہیں۔" },
+    { "term": "ناپی ہوئی سروس", "definition": "کلاؤڈ کی پانچ لازمی خصوصیات میں سے ایک: آپ استعمال کے مطابق ادائیگی کرتے ہیں۔" }
+   ]
+  },
+  "4": {
+   "en": [
+    { "term": "Personal data", "definition": "Any information that identifies a living person: name, photograph, phone number, address, marks, health notes or biometric fingerprints." },
+    { "term": "Sensitive personal data", "definition": "Personal data whose leakage harms more than embarrasses, such as health records, religion, biometrics and financial details." },
+    { "term": "Data protection", "definition": "The idea that personal data belongs to the person it describes, not to whoever happens to hold it, so a school is a caretaker and not an owner." },
+    { "term": "Consent", "definition": "A child's agreement to data collection, which cannot be assumed because a child cannot weigh consequences the way an adult can, making the school's duty heavier." },
+    { "term": "Collect the minimum", "definition": "The habit of collecting only the data a task truly needs, so an app that greets a child by name does not need home addresses." },
+    { "term": "The four questions", "definition": "The questions every collection of personal data must survive: why it is collected, where it is stored, who can see it and how long it is kept." },
+    { "term": "Caretaker", "definition": "The school's role toward personal data: it holds the data but does not own it, because the data belongs to the person it describes." },
+    { "term": "Prevention of Electronic Crimes Act 2016", "definition": "Pakistan law that criminalises unauthorised access to and copying of data." }
+   ],
+   "ur": [
+    { "term": "ذاتی ڈیٹا", "definition": "وہ تمام معلومات جو کسی زندہ شخص کی شناخت کرے: نام، تصویر، فون نمبر، پتہ، مارکس، صحت کے نوٹس یا بائیو میٹرک فنگر پرنٹ۔" },
+    { "term": "حساس ذاتی ڈیٹا", "definition": "ایسا ذاتی ڈیٹا جس کے لیک ہونے سے صرف شرمندگی نہیں، اس سے زیادہ نقصان ہوتا ہے، جیسے صحت کے ریکارڈ، مذہب، بائیو میٹرکس اور مالی تفصیلات۔" },
+    { "term": "ڈیٹا تحفظ", "definition": "یہ خیال کہ ذاتی ڈیٹا اس شخص کا ہے جس کے بارے میں ہے، اس کا نہیں جو اتفاق سے اسے اپنے پاس رکھتا ہے، اس لیے اسکول محافظ ہے، مالک نہیں۔" },
+    { "term": "رضامندی", "definition": "بچے کی ڈیٹا اکٹھا کرنے کی رضامندی، جسے فرض نہیں کیا جا سکتا کیونکہ بچہ نتائج کو اس طرح تول نہیں سکتا جس طرح کوئی بڑا کر سکتا ہے، اس لیے اسکول پر ذمہ داری بھاری ہوتی ہے۔" },
+    { "term": "کم سے کم اکٹھا کریں", "definition": "وہ عادت کہ صرف اتنا ڈیٹا اکٹھا کیا جائے جس کی کام کے لیے حقیقی ضرورت ہو، اس لیے جو ایپ بچے کو نام سے استقبال کرتی ہے اسے گھر کے پتوں کی ضرورت نہیں۔" },
+    { "term": "چار سوال", "definition": "وہ سوال جن سے ذاتی ڈیٹا کی ہر اکٹھائی کو گزرنا چاہیے: کیوں اکٹھا کیا جا رہا ہے، کہاں رکھا جائے گا، کون دیکھ سکتا ہے اور کتنی دیر رکھا جائے گا۔" },
+    { "term": "محافظ", "definition": "اسکول کا ذاتی ڈیٹا کے ساتھ کردار: وہ ڈیٹا رکھتا ہے مگر اس کا مالک نہیں، کیونکہ ڈیٹا اس شخص کا ہے جس کے بارے میں ہے۔" },
+    { "term": "الیکٹرانک جرائم کی روک تھام ایکٹ 2016", "definition": "پاکستان کا قانون جو ڈیٹا تک غیر مجاز رسائی اور اس کی نقل کو جرم بناتا ہے۔" }
+   ]
+  }
+ }
+}
