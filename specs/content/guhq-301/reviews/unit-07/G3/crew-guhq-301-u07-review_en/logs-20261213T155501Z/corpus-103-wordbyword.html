@@ -1,0 +1,330 @@
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+<title>The Quranic Arabic Corpus - Word by Word Grammar, Syntax and Morphology of the Holy Quran</title>
+<link href="/css/main.css" type="text/css" rel="stylesheet" />
+<script type="text/javascript">function search() { var e = document.getElementById("searchTextBox");var url = "/search.jsp?t=1&q=" + encodeURIComponent(e.value);document.location.href = url;}</script>
+<script type="text/javascript" src="/javascript/main.js"></script>
+
+    <script type="text/javascript" src="/flash/swfobject.js"></script><script type="text/javascript">var player;var playerItem;function createPlayer() {var so = new SWFObject("/flash/player.swf", "player", "350", "98", "9");so.addParam("allowscriptaccess", "always");so.addParam("wmode", "opaque");so.addVariable("repeat", "list");so.addVariable("playlist", "bottom");so.addVariable("skin", "/flash/simple.swf");so.addVariable("backcolor", "FFFFFF");so.addVariable("frontcolor", "000000");so.addVariable("lightcolor", "79D200");so.addVariable("playlistsize", "78");so.write("flashPlayer");}function onPlayerState(obj) {}function onPlayerItem(obj) {playerItem = obj.index;}function playerReady(obj) {player = window.document[obj.id];player.addModelListener("STATE", "onPlayerState");player.addControllerListener("ITEM", "onPlayerItem");var playList = new Array();playList[0] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103001.mp3",title: "Verse (103:1)",author: "sūrat l-'asr"};playList[1] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103002.mp3",title: "Verse (103:2)",author: "sūrat l-'asr"};playList[2] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103003.mp3",title: "Verse (103:3)",author: "sūrat l-'asr"};player.sendEvent("LOAD", playList);}window.onload = createPlayer;</script>
+	
+</head>
+<body>
+<table border="0" cellpadding="0" cellspacing="0" class="toolbar">
+	<tr>
+		<td class="toolbarLeft">&nbsp;</td>
+		<td class="toolbarRight"><a href="http://www.quran.com">Qur'an</a>
+		| <span>Word by Word</span> | <a href="http://www.quranicaudio.com">Audio</a>
+		| <a href="http://www.waqt.org">Prayer Times</a></td>
+	</tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="pageTemplate">
+	<tr>
+		<td class="logo1" rowspan="2"><a href="/"><img
+			src="/images/logo.png" /></a></td>
+		<td class="pad" rowspan="2">__</td>
+		<td class="userBox"><img src="/images/person2.gif" /> <a href="/login.jsp">Sign In</a></td>
+		<td class="searchBox"><a href="/searchhelp.jsp">Search</a> <input
+			type="text" size="20" id="searchTextBox"
+			onkeypress="if(event.keyCode == 13) { search(); return false; }" />
+		<input type="button" value="Go" onclick="search();" /></td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td class="leedsLogo"><!--  <a
+			href="http://www.comp.leeds.ac.uk/arabic"><img
+			src="/images/leeds.png" /></a>--></td>
+	</tr>
+	<tr>
+		<td class="logoPad"><a href="/"><img src="/images/quran.jpeg"></a></td>
+		<td class="pad">__</td>
+		<td class="title" colspan="2">
+		<h2>Verse (103:1) - Word by Word</h2>
+		</td>
+	</tr>
+	<tr>
+		<td class="menuContainer">
+		<table cellpadding="0" cellspacing="0" border="0" class="menu"><tr><td class="level1 selected"><a href="/wordbyword.jsp?chapter=103&verse=1#(103:1:1)">Word by Word</a></td></tr><tr><td class="level1"><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">Quran Dictionary</a></td></tr><tr><td class="level1"><a href="/translation.jsp?chapter=103&verse=1">English Translation</a></td></tr><tr><td class="level1"><a href="/treebank.jsp?chapter=103&verse=1&token=1">Syntactic Treebank</a></td></tr><tr><td class="level1"><a href="/ontology.jsp">Ontology of Concepts</a></td></tr><tr><td class="level1"><a href="/documentation">Documentation</a></td></tr><tr><td class="level1"><a href="/documentation/grammar.jsp">Quranic Grammar</a></td></tr><tr><td class="level1"><a href="/messageboard.jsp">Message Board</a></td></tr><tr><td class="level1"><a href="/publications.jsp">Resources</a></td></tr><tr><td class="level1"><a href="/feedback.jsp">Feedback</a></td></tr><tr><td class="level1 hideBorder"><a href="/java">Java API</a></td></tr></table>
+		</td>
+		<td class="pad">__</td>
+		<td class="contentCell" colspan="2">
+		<div class="content">
+    <p class="first">
+        Welcome to the <a href="/">Quranic Arabic Corpus</a>, an annotated linguistic resource which shows the Arabic grammar,
+        syntax and morphology for each word in the Holy Quran. Click on an Arabic word
+        below to see details of the word's grammar, or to suggest a correction.
+    </p>
+    <table class="selectChapter" border="0" cellpadding="0" cellspacing="0"><tr><td><select name="chapterList" id="chapterList" onChange="javascript:updateVerses();"><option value="1">Chapter (1) sūrat l-fātiḥah (The Opening)</option><option value="2">Chapter (2) sūrat l-baqarah (The Cow)</option><option value="3">Chapter (3) sūrat āl ʿim'rān (The Family of Imrān)</option><option value="4">Chapter (4) sūrat l-nisāa (The Women)</option><option value="5">Chapter (5) sūrat l-māidah (The Table spread with Food)</option><option value="6">Chapter (6) sūrat l-anʿām (The Cattle)</option><option value="7">Chapter (7) sūrat l-aʿrāf (The Heights)</option><option value="8">Chapter (8) sūrat l-anfāl (The Spoils of War)</option><option value="9">Chapter (9) sūrat l-tawbah (The Repentance)</option><option value="10">Chapter (10) sūrat yūnus (Jonah)</option><option value="11">Chapter (11) sūrat hūd (Hud)</option><option value="12">Chapter (12) sūrat yūsuf (Joseph)</option><option value="13">Chapter (13) sūrat l-raʿd (The Thunder)</option><option value="14">Chapter (14) sūrat ib'rāhīm (Abraham)</option><option value="15">Chapter (15) sūrat l-ḥij'r (The Rocky Tract)</option><option value="16">Chapter (16) sūrat l-naḥl (The Bees)</option><option value="17">Chapter (17) sūrat l-isrā (The Night Journey)</option><option value="18">Chapter (18) sūrat l-kahf (The Cave)</option><option value="19">Chapter (19) sūrat maryam (Mary)</option><option value="20">Chapter (20) sūrat ṭā hā</option><option value="21">Chapter (21) sūrat l-anbiyāa (The Prophets)</option><option value="22">Chapter (22) sūrat l-ḥaj (The Pilgrimage)</option><option value="23">Chapter (23) sūrat l-mu'minūn (The Believers)</option><option value="24">Chapter (24) sūrat l-nūr (The Light)</option><option value="25">Chapter (25) sūrat l-fur'qān (The Criterion)</option><option value="26">Chapter (26) sūrat l-shuʿarā (The Poets)</option><option value="27">Chapter (27) sūrat l-naml (The Ants)</option><option value="28">Chapter (28) sūrat l-qaṣaṣ (The Stories)</option><option value="29">Chapter (29) sūrat l-ʿankabūt (The Spider)</option><option value="30">Chapter (30) sūrat l-rūm (The Romans)</option><option value="31">Chapter (31) sūrat luq'mān</option><option value="32">Chapter (32) sūrat l-sajdah (The Prostration)</option><option value="33">Chapter (33) sūrat l-aḥzāb (The Combined Forces)</option><option value="34">Chapter (34) sūrat saba (Sheba)</option><option value="35">Chapter (35) sūrat fāṭir (The Originator)</option><option value="36">Chapter (36) sūrat yā sīn</option><option value="37">Chapter (37) sūrat l-ṣāfāt (Those Ranges in Ranks)</option><option value="38">Chapter (38) sūrat ṣād</option><option value="39">Chapter (39) sūrat l-zumar (The Groups)</option><option value="40">Chapter (40) sūrat ghāfir (The Forgiver God)</option><option value="41">Chapter (41) sūrat fuṣṣilat (Explained in Detail)</option><option value="42">Chapter (42) sūrat l-shūrā (Consultation)</option><option value="43">Chapter (43) sūrat l-zukh'ruf (The Gold Adornment)</option><option value="44">Chapter (44) sūrat l-dukhān (The Smoke)</option><option value="45">Chapter (45) sūrat l-jāthiyah (Crouching)</option><option value="46">Chapter (46) sūrat l-aḥqāf (The Curved Sand-hills)</option><option value="47">Chapter (47) sūrat muḥammad</option><option value="48">Chapter (48) sūrat l-fatḥ (The Victory)</option><option value="49">Chapter (49) sūrat l-ḥujurāt (The Dwellings)</option><option value="50">Chapter (50) sūrat qāf</option><option value="51">Chapter (51) sūrat l-dhāriyāt (The Wind that Scatter)</option><option value="52">Chapter (52) sūrat l-ṭūr (The Mount)</option><option value="53">Chapter (53) sūrat l-najm (The Star)</option><option value="54">Chapter (54) sūrat l-qamar (The Moon)</option><option value="55">Chapter (55) sūrat l-raḥmān (The Most Gracious)</option><option value="56">Chapter (56) sūrat l-wāqiʿah (The Event)</option><option value="57">Chapter (57) sūrat l-ḥadīd (The Iron)</option><option value="58">Chapter (58) sūrat l-mujādilah (She That Disputeth)</option><option value="59">Chapter (59) sūrat l-ḥashr (The Gathering)</option><option value="60">Chapter (60) sūrat l-mum'taḥanah (The Woman to be examined)</option><option value="61">Chapter (61) sūrat l-ṣaf (The Row)</option><option value="62">Chapter (62) sūrat l-jumuʿah (Friday)</option><option value="63">Chapter (63) sūrat l-munāfiqūn (The Hypocrites)</option><option value="64">Chapter (64) sūrat l-taghābun (Mutual Loss & Gain)</option><option value="65">Chapter (65) sūrat l-ṭalāq (The Divorce)</option><option value="66">Chapter (66) sūrat l-taḥrīm (The Prohibition)</option><option value="67">Chapter (67) sūrat l-mulk (Dominion)</option><option value="68">Chapter (68) sūrat l-qalam (The Pen)</option><option value="69">Chapter (69) sūrat l-ḥāqah (The Inevitable)</option><option value="70">Chapter (70) sūrat l-maʿārij (The Ways of Ascent)</option><option value="71">Chapter (71) sūrat nūḥ</option><option value="72">Chapter (72) sūrat l-jin (The Jinn)</option><option value="73">Chapter (73) sūrat l-muzamil (The One wrapped in Garments)</option><option value="74">Chapter (74) sūrat l-mudathir (The One Enveloped)</option><option value="75">Chapter (75) sūrat l-qiyāmah (The Resurrection)</option><option value="76">Chapter (76) sūrat l-insān (Man)</option><option value="77">Chapter (77) sūrat l-mur'salāt (Those sent forth)</option><option value="78">Chapter (78) sūrat l-naba (The Great News)</option><option value="79">Chapter (79) sūrat l-nāziʿāt (Those who Pull Out)</option><option value="80">Chapter (80) sūrat ʿabasa (He frowned)</option><option value="81">Chapter (81) sūrat l-takwīr (The Overthrowing)</option><option value="82">Chapter (82) sūrat l-infiṭār (The Cleaving)</option><option value="83">Chapter (83) sūrat l-muṭafifīn (Those Who Deal in Fraud)</option><option value="84">Chapter (84) sūrat l-inshiqāq (The Splitting Asunder)</option><option value="85">Chapter (85) sūrat l-burūj (The Big Stars)</option><option value="86">Chapter (86) sūrat l-ṭāriq (The Night-Comer)</option><option value="87">Chapter (87) sūrat l-aʿlā (The Most High)</option><option value="88">Chapter (88) sūrat l-ghāshiyah (The Overwhelming)</option><option value="89">Chapter (89) sūrat l-fajr (The Dawn)</option><option value="90">Chapter (90) sūrat l-balad (The City)</option><option value="91">Chapter (91) sūrat l-shams (The Sun)</option><option value="92">Chapter (92) sūrat l-layl (The Night)</option><option value="93">Chapter (93) sūrat l-ḍuḥā (The Forenoon)</option><option value="94">Chapter (94) sūrat l-sharḥ (The Opening Forth)</option><option value="95">Chapter (95) sūrat l-tīn (The Fig)</option><option value="96">Chapter (96) sūrat l-ʿalaq (The Clot)</option><option value="97">Chapter (97) sūrat l-qadr (The Night of Decree)</option><option value="98">Chapter (98) sūrat l-bayinah (The Clear Evidence)</option><option value="99">Chapter (99) sūrat l-zalzalah (The Earthquake)</option><option value="100">Chapter (100) sūrat l-ʿādiyāt (Those That Run)</option><option value="101">Chapter (101) sūrat l-qāriʿah (The Striking Hour)</option><option value="102">Chapter (102) sūrat l-takāthur (The piling Up)</option><option selected="selected" value="103">Chapter (103) sūrat l-ʿaṣr (Time)</option><option value="104">Chapter (104) sūrat l-humazah (The Slanderer)</option><option value="105">Chapter (105) sūrat l-fīl (The Elephant)</option><option value="106">Chapter (106) sūrat quraysh</option><option value="107">Chapter (107) sūrat l-māʿūn (Small Kindnesses)</option><option value="108">Chapter (108) sūrat l-kawthar (A River in Paradise)</option><option value="109">Chapter (109) sūrat l-kāfirūn (The Disbelievers)</option><option value="110">Chapter (110) sūrat l-naṣr (The Help)</option><option value="111">Chapter (111) sūrat l-masad (The Palm Fibre)</option><option value="112">Chapter (112) sūrat l-ikhlāṣ (Sincerity)</option><option value="113">Chapter (113) sūrat l-falaq (The Daybreak)</option><option value="114">Chapter (114) sūrat l-nās (Mankind)</option></select></td></tr><tr><td><select name="verseList" id="verseList"><option selected="selected" value="1">Verse (103:1)</option><option value="2">Verse (103:2)</option><option value="3">Verse (103:3)</option></select>&nbsp;<button type="button" onclick="navigateVerse();">Go</button></td></tr></table>
+    <div class="bismi"> <img src="/images/quran-bismi1.png" /> </div>
+    <h3 class="chapterName">Chapter (103) sūrat l-ʿaṣr (Time)</h3>
+    <table class="morphologyTable" border="0" cellpadding="0" cellspacing="0"><tr class="head"><td>Translation</td><td>Arabic word</td><td class="head3">Syntax and morphology</td></tr><tr><td><span class="location">(103:1:1)</span><br/><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">wal-ʿaṣri</a><br/>By the time,</td><td class="ic"><img class="num" src="/images/verses/1.png"/><a href="/wordmorphology.jsp?location=(103:1:1)"><img src="/wordimage?id=77182" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">wa</i> (oath)<br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:2:1)</span><br/><span class="phonetic">inna</span><br/>Indeed,</td><td class="ic"><a name="(103:2:1)" href="/wordmorphology.jsp?location=(103:2:1)"><img src="/wordimage?id=77183" /></a></td><td class="col3"><b class="segPink">ACC</b> &ndash; accusative particle<div class="arabicGrammar">حرف نصب</div></td></tr><tr><td><span class="location">(103:2:2)</span><br/><a href="/qurandictionary.jsp?q=Ans#(103:2:2)">l-insāna</a><br/>mankind</td><td class="ic"><a name="(103:2:2)" href="/wordmorphology.jsp?location=(103:2:2)"><img src="/wordimage?id=77184" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative masculine noun<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:2:3)</span><br/><span class="phonetic">lafī</span><br/>(is) surely, in</td><td class="ic"><a name="(103:2:3)" href="/wordmorphology.jsp?location=(103:2:3)"><img src="/wordimage?id=77185" /></a></td><td class="col3"><b class="segPink">EMPH</b> &ndash; emphatic prefix <i class="ab">lām</i><br/><b class="segRust">P</b> &ndash; preposition<div class="arabicGrammar">اللام لام التوكيد<br/>حرف جر</div></td></tr><tr><td><span class="location">(103:2:4)</span><br/><a href="/qurandictionary.jsp?q=xsr#(103:2:4)">khus'rin</a><br/>loss,</td><td class="ic"><img class="num" src="/images/verses/2.png"/><a name="(103:2:4)" href="/wordmorphology.jsp?location=(103:2:4)"><img src="/wordimage?id=77186" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; genitive masculine indefinite noun<div class="arabicGrammar">اسم مجرور</div></td></tr><tr><td><span class="location">(103:3:1)</span><br/><a href="qurandictionary.jsp?q=%3Cil%7EaA#(103:3:1)">illā</a><br/>Except</td><td class="ic"><a name="(103:3:1)" href="/wordmorphology.jsp?location=(103:3:1)"><img src="/wordimage?id=77187" /></a></td><td class="col3"><b class="segPink">EXP</b> &ndash; exceptive particle<div class="arabicGrammar">أداة استثناء</div></td></tr><tr><td><span class="location">(103:3:2)</span><br/><a href="qurandictionary.jsp?q=%7Bl%7Ea*iY#(103:3:2)">alladhīna</a><br/>those who</td><td class="ic"><a name="(103:3:2)" href="/wordmorphology.jsp?location=(103:3:2)"><img src="/wordimage?id=77188" /></a></td><td class="col3"><b class="segGold">REL</b> &ndash; masculine plural relative pronoun<div class="arabicGrammar">اسم موصول</div></td></tr><tr><td><span class="location">(103:3:3)</span><br/><a href="/qurandictionary.jsp?q=Amn#(103:3:3)">āmanū</a><br/>believe</td><td class="ic"><a name="(103:3:3)" href="/wordmorphology.jsp?location=(103:3:3)"><img src="/wordimage?id=77189" /></a></td><td class="col3"><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form IV) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:4)</span><br/><a href="/qurandictionary.jsp?q=Eml#(103:3:4)">waʿamilū</a><br/>and do</td><td class="ic"><a name="(103:3:4)" href="/wordmorphology.jsp?location=(103:3:4)"><img src="/wordimage?id=77190" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:5)</span><br/><a href="/qurandictionary.jsp?q=SlH#(103:3:5)">l-ṣāliḥāti</a><br/>righteous deeds</td><td class="ic"><a name="(103:3:5)" href="/wordmorphology.jsp?location=(103:3:5)"><img src="/wordimage?id=77191" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative feminine plural active participle<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:3:6)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:6)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:6)" href="/wordmorphology.jsp?location=(103:3:6)"><img src="/wordimage?id=77192" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:7)</span><br/><a href="/qurandictionary.jsp?q=Hqq#(103:3:7)">bil-ḥaqi</a><br/>to the truth</td><td class="ic"><a name="(103:3:7)" href="/wordmorphology.jsp?location=(103:3:7)"><img src="/wordimage?id=77193" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:3:8)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:8)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:8)" href="/wordmorphology.jsp?location=(103:3:8)"><img src="/wordimage?id=77194" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:9)</span><br/><a href="/qurandictionary.jsp?q=Sbr#(103:3:9)">bil-ṣabri</a><br/>to [the] patience.</td><td class="ic"><img class="num" src="/images/verses/3.png"/><a name="(103:3:9)" href="/wordmorphology.jsp?location=(103:3:9)"><img src="/wordimage?id=77195" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr></table>
+    <div id="flashTitle"><a href="/options.jsp?t=1&chapter=103&verse=1&token=1">Quran Recitation by Saad Al-Ghamadi</a></div><div id="flashPlayer"></div>
+    <div class="navigationPane"><a href="?chapter=102&verse=7"><img src="/images/nav-previous.png" /></a> Verse <b>1-3</b> <a href="?chapter=104&verse=1"><img src="/images/nav-next.png" /></a></div>
+	</div>
+		</td>
+	</tr>
+	<tr>
+		<td class="leftfooter">
+			<a href="http://www.comp.leeds.ac.uk/arabic">Language Research Group</a><br/>
+			<a href="http://www.leeds.ac.uk">University of Leeds</a>
+		</td>
+		<td class="pad">__</td>
+		<td class="footer" colspan="2">
+         <p>Copyright &copy; Kais Dukes, 2009-2017. Maintained by the <a href="https://quran.com">quran.com</a> team. This is an open source project.</p>
+		<p>The Quranic Arabic Corpus is available under the <a
+			href="/license.jsp">GNU public license</a> with <a
+			href="/download">terms of use</a>.</p>
+		</td>
+	</tr>
+</table>
+<script type="text/javascript">
+	var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl."
+			: "http://www.");
+	document
+			.write(unescape("%3Cscript src='"
+					+ gaJsHost
+					+ "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+	try {
+		var pageTracker = _gat._getTracker("UA-84585717-1");
+		pageTracker._trackPageview();
+	} catch (err) {
+	}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+<title>The Quranic Arabic Corpus - Word by Word Grammar, Syntax and Morphology of the Holy Quran</title>
+<link href="/css/main.css" type="text/css" rel="stylesheet" />
+<script type="text/javascript">function search() { var e = document.getElementById("searchTextBox");var url = "/search.jsp?t=1&q=" + encodeURIComponent(e.value);document.location.href = url;}</script>
+<script type="text/javascript" src="/javascript/main.js"></script>
+
+    <script type="text/javascript" src="/flash/swfobject.js"></script><script type="text/javascript">var player;var playerItem;function createPlayer() {var so = new SWFObject("/flash/player.swf", "player", "350", "98", "9");so.addParam("allowscriptaccess", "always");so.addParam("wmode", "opaque");so.addVariable("repeat", "list");so.addVariable("playlist", "bottom");so.addVariable("skin", "/flash/simple.swf");so.addVariable("backcolor", "FFFFFF");so.addVariable("frontcolor", "000000");so.addVariable("lightcolor", "79D200");so.addVariable("playlistsize", "78");so.write("flashPlayer");}function onPlayerState(obj) {}function onPlayerItem(obj) {playerItem = obj.index;}function playerReady(obj) {player = window.document[obj.id];player.addModelListener("STATE", "onPlayerState");player.addControllerListener("ITEM", "onPlayerItem");var playList = new Array();playList[0] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103001.mp3",title: "Verse (103:1)",author: "sūrat l-'asr"};playList[1] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103002.mp3",title: "Verse (103:2)",author: "sūrat l-'asr"};playList[2] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103003.mp3",title: "Verse (103:3)",author: "sūrat l-'asr"};player.sendEvent("LOAD", playList);}window.onload = createPlayer;</script>
+	
+</head>
+<body>
+<table border="0" cellpadding="0" cellspacing="0" class="toolbar">
+	<tr>
+		<td class="toolbarLeft">&nbsp;</td>
+		<td class="toolbarRight"><a href="http://www.quran.com">Qur'an</a>
+		| <span>Word by Word</span> | <a href="http://www.quranicaudio.com">Audio</a>
+		| <a href="http://www.waqt.org">Prayer Times</a></td>
+	</tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="pageTemplate">
+	<tr>
+		<td class="logo1" rowspan="2"><a href="/"><img
+			src="/images/logo.png" /></a></td>
+		<td class="pad" rowspan="2">__</td>
+		<td class="userBox"><img src="/images/person2.gif" /> <a href="/login.jsp">Sign In</a></td>
+		<td class="searchBox"><a href="/searchhelp.jsp">Search</a> <input
+			type="text" size="20" id="searchTextBox"
+			onkeypress="if(event.keyCode == 13) { search(); return false; }" />
+		<input type="button" value="Go" onclick="search();" /></td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td class="leedsLogo"><!--  <a
+			href="http://www.comp.leeds.ac.uk/arabic"><img
+			src="/images/leeds.png" /></a>--></td>
+	</tr>
+	<tr>
+		<td class="logoPad"><a href="/"><img src="/images/quran.jpeg"></a></td>
+		<td class="pad">__</td>
+		<td class="title" colspan="2">
+		<h2>Verse (103:1) - Word by Word</h2>
+		</td>
+	</tr>
+	<tr>
+		<td class="menuContainer">
+		<table cellpadding="0" cellspacing="0" border="0" class="menu"><tr><td class="level1 selected"><a href="/wordbyword.jsp?chapter=103&verse=1#(103:1:1)">Word by Word</a></td></tr><tr><td class="level1"><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">Quran Dictionary</a></td></tr><tr><td class="level1"><a href="/translation.jsp?chapter=103&verse=1">English Translation</a></td></tr><tr><td class="level1"><a href="/treebank.jsp?chapter=103&verse=1&token=1">Syntactic Treebank</a></td></tr><tr><td class="level1"><a href="/ontology.jsp">Ontology of Concepts</a></td></tr><tr><td class="level1"><a href="/documentation">Documentation</a></td></tr><tr><td class="level1"><a href="/documentation/grammar.jsp">Quranic Grammar</a></td></tr><tr><td class="level1"><a href="/messageboard.jsp">Message Board</a></td></tr><tr><td class="level1"><a href="/publications.jsp">Resources</a></td></tr><tr><td class="level1"><a href="/feedback.jsp">Feedback</a></td></tr><tr><td class="level1 hideBorder"><a href="/java">Java API</a></td></tr></table>
+		</td>
+		<td class="pad">__</td>
+		<td class="contentCell" colspan="2">
+		<div class="content">
+    <p class="first">
+        Welcome to the <a href="/">Quranic Arabic Corpus</a>, an annotated linguistic resource which shows the Arabic grammar,
+        syntax and morphology for each word in the Holy Quran. Click on an Arabic word
+        below to see details of the word's grammar, or to suggest a correction.
+    </p>
+    <table class="selectChapter" border="0" cellpadding="0" cellspacing="0"><tr><td><select name="chapterList" id="chapterList" onChange="javascript:updateVerses();"><option value="1">Chapter (1) sūrat l-fātiḥah (The Opening)</option><option value="2">Chapter (2) sūrat l-baqarah (The Cow)</option><option value="3">Chapter (3) sūrat āl ʿim'rān (The Family of Imrān)</option><option value="4">Chapter (4) sūrat l-nisāa (The Women)</option><option value="5">Chapter (5) sūrat l-māidah (The Table spread with Food)</option><option value="6">Chapter (6) sūrat l-anʿām (The Cattle)</option><option value="7">Chapter (7) sūrat l-aʿrāf (The Heights)</option><option value="8">Chapter (8) sūrat l-anfāl (The Spoils of War)</option><option value="9">Chapter (9) sūrat l-tawbah (The Repentance)</option><option value="10">Chapter (10) sūrat yūnus (Jonah)</option><option value="11">Chapter (11) sūrat hūd (Hud)</option><option value="12">Chapter (12) sūrat yūsuf (Joseph)</option><option value="13">Chapter (13) sūrat l-raʿd (The Thunder)</option><option value="14">Chapter (14) sūrat ib'rāhīm (Abraham)</option><option value="15">Chapter (15) sūrat l-ḥij'r (The Rocky Tract)</option><option value="16">Chapter (16) sūrat l-naḥl (The Bees)</option><option value="17">Chapter (17) sūrat l-isrā (The Night Journey)</option><option value="18">Chapter (18) sūrat l-kahf (The Cave)</option><option value="19">Chapter (19) sūrat maryam (Mary)</option><option value="20">Chapter (20) sūrat ṭā hā</option><option value="21">Chapter (21) sūrat l-anbiyāa (The Prophets)</option><option value="22">Chapter (22) sūrat l-ḥaj (The Pilgrimage)</option><option value="23">Chapter (23) sūrat l-mu'minūn (The Believers)</option><option value="24">Chapter (24) sūrat l-nūr (The Light)</option><option value="25">Chapter (25) sūrat l-fur'qān (The Criterion)</option><option value="26">Chapter (26) sūrat l-shuʿarā (The Poets)</option><option value="27">Chapter (27) sūrat l-naml (The Ants)</option><option value="28">Chapter (28) sūrat l-qaṣaṣ (The Stories)</option><option value="29">Chapter (29) sūrat l-ʿankabūt (The Spider)</option><option value="30">Chapter (30) sūrat l-rūm (The Romans)</option><option value="31">Chapter (31) sūrat luq'mān</option><option value="32">Chapter (32) sūrat l-sajdah (The Prostration)</option><option value="33">Chapter (33) sūrat l-aḥzāb (The Combined Forces)</option><option value="34">Chapter (34) sūrat saba (Sheba)</option><option value="35">Chapter (35) sūrat fāṭir (The Originator)</option><option value="36">Chapter (36) sūrat yā sīn</option><option value="37">Chapter (37) sūrat l-ṣāfāt (Those Ranges in Ranks)</option><option value="38">Chapter (38) sūrat ṣād</option><option value="39">Chapter (39) sūrat l-zumar (The Groups)</option><option value="40">Chapter (40) sūrat ghāfir (The Forgiver God)</option><option value="41">Chapter (41) sūrat fuṣṣilat (Explained in Detail)</option><option value="42">Chapter (42) sūrat l-shūrā (Consultation)</option><option value="43">Chapter (43) sūrat l-zukh'ruf (The Gold Adornment)</option><option value="44">Chapter (44) sūrat l-dukhān (The Smoke)</option><option value="45">Chapter (45) sūrat l-jāthiyah (Crouching)</option><option value="46">Chapter (46) sūrat l-aḥqāf (The Curved Sand-hills)</option><option value="47">Chapter (47) sūrat muḥammad</option><option value="48">Chapter (48) sūrat l-fatḥ (The Victory)</option><option value="49">Chapter (49) sūrat l-ḥujurāt (The Dwellings)</option><option value="50">Chapter (50) sūrat qāf</option><option value="51">Chapter (51) sūrat l-dhāriyāt (The Wind that Scatter)</option><option value="52">Chapter (52) sūrat l-ṭūr (The Mount)</option><option value="53">Chapter (53) sūrat l-najm (The Star)</option><option value="54">Chapter (54) sūrat l-qamar (The Moon)</option><option value="55">Chapter (55) sūrat l-raḥmān (The Most Gracious)</option><option value="56">Chapter (56) sūrat l-wāqiʿah (The Event)</option><option value="57">Chapter (57) sūrat l-ḥadīd (The Iron)</option><option value="58">Chapter (58) sūrat l-mujādilah (She That Disputeth)</option><option value="59">Chapter (59) sūrat l-ḥashr (The Gathering)</option><option value="60">Chapter (60) sūrat l-mum'taḥanah (The Woman to be examined)</option><option value="61">Chapter (61) sūrat l-ṣaf (The Row)</option><option value="62">Chapter (62) sūrat l-jumuʿah (Friday)</option><option value="63">Chapter (63) sūrat l-munāfiqūn (The Hypocrites)</option><option value="64">Chapter (64) sūrat l-taghābun (Mutual Loss & Gain)</option><option value="65">Chapter (65) sūrat l-ṭalāq (The Divorce)</option><option value="66">Chapter (66) sūrat l-taḥrīm (The Prohibition)</option><option value="67">Chapter (67) sūrat l-mulk (Dominion)</option><option value="68">Chapter (68) sūrat l-qalam (The Pen)</option><option value="69">Chapter (69) sūrat l-ḥāqah (The Inevitable)</option><option value="70">Chapter (70) sūrat l-maʿārij (The Ways of Ascent)</option><option value="71">Chapter (71) sūrat nūḥ</option><option value="72">Chapter (72) sūrat l-jin (The Jinn)</option><option value="73">Chapter (73) sūrat l-muzamil (The One wrapped in Garments)</option><option value="74">Chapter (74) sūrat l-mudathir (The One Enveloped)</option><option value="75">Chapter (75) sūrat l-qiyāmah (The Resurrection)</option><option value="76">Chapter (76) sūrat l-insān (Man)</option><option value="77">Chapter (77) sūrat l-mur'salāt (Those sent forth)</option><option value="78">Chapter (78) sūrat l-naba (The Great News)</option><option value="79">Chapter (79) sūrat l-nāziʿāt (Those who Pull Out)</option><option value="80">Chapter (80) sūrat ʿabasa (He frowned)</option><option value="81">Chapter (81) sūrat l-takwīr (The Overthrowing)</option><option value="82">Chapter (82) sūrat l-infiṭār (The Cleaving)</option><option value="83">Chapter (83) sūrat l-muṭafifīn (Those Who Deal in Fraud)</option><option value="84">Chapter (84) sūrat l-inshiqāq (The Splitting Asunder)</option><option value="85">Chapter (85) sūrat l-burūj (The Big Stars)</option><option value="86">Chapter (86) sūrat l-ṭāriq (The Night-Comer)</option><option value="87">Chapter (87) sūrat l-aʿlā (The Most High)</option><option value="88">Chapter (88) sūrat l-ghāshiyah (The Overwhelming)</option><option value="89">Chapter (89) sūrat l-fajr (The Dawn)</option><option value="90">Chapter (90) sūrat l-balad (The City)</option><option value="91">Chapter (91) sūrat l-shams (The Sun)</option><option value="92">Chapter (92) sūrat l-layl (The Night)</option><option value="93">Chapter (93) sūrat l-ḍuḥā (The Forenoon)</option><option value="94">Chapter (94) sūrat l-sharḥ (The Opening Forth)</option><option value="95">Chapter (95) sūrat l-tīn (The Fig)</option><option value="96">Chapter (96) sūrat l-ʿalaq (The Clot)</option><option value="97">Chapter (97) sūrat l-qadr (The Night of Decree)</option><option value="98">Chapter (98) sūrat l-bayinah (The Clear Evidence)</option><option value="99">Chapter (99) sūrat l-zalzalah (The Earthquake)</option><option value="100">Chapter (100) sūrat l-ʿādiyāt (Those That Run)</option><option value="101">Chapter (101) sūrat l-qāriʿah (The Striking Hour)</option><option value="102">Chapter (102) sūrat l-takāthur (The piling Up)</option><option selected="selected" value="103">Chapter (103) sūrat l-ʿaṣr (Time)</option><option value="104">Chapter (104) sūrat l-humazah (The Slanderer)</option><option value="105">Chapter (105) sūrat l-fīl (The Elephant)</option><option value="106">Chapter (106) sūrat quraysh</option><option value="107">Chapter (107) sūrat l-māʿūn (Small Kindnesses)</option><option value="108">Chapter (108) sūrat l-kawthar (A River in Paradise)</option><option value="109">Chapter (109) sūrat l-kāfirūn (The Disbelievers)</option><option value="110">Chapter (110) sūrat l-naṣr (The Help)</option><option value="111">Chapter (111) sūrat l-masad (The Palm Fibre)</option><option value="112">Chapter (112) sūrat l-ikhlāṣ (Sincerity)</option><option value="113">Chapter (113) sūrat l-falaq (The Daybreak)</option><option value="114">Chapter (114) sūrat l-nās (Mankind)</option></select></td></tr><tr><td><select name="verseList" id="verseList"><option selected="selected" value="1">Verse (103:1)</option><option value="2">Verse (103:2)</option><option value="3">Verse (103:3)</option></select>&nbsp;<button type="button" onclick="navigateVerse();">Go</button></td></tr></table>
+    <div class="bismi"> <img src="/images/quran-bismi1.png" /> </div>
+    <h3 class="chapterName">Chapter (103) sūrat l-ʿaṣr (Time)</h3>
+    <table class="morphologyTable" border="0" cellpadding="0" cellspacing="0"><tr class="head"><td>Translation</td><td>Arabic word</td><td class="head3">Syntax and morphology</td></tr><tr><td><span class="location">(103:1:1)</span><br/><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">wal-ʿaṣri</a><br/>By the time,</td><td class="ic"><img class="num" src="/images/verses/1.png"/><a href="/wordmorphology.jsp?location=(103:1:1)"><img src="/wordimage?id=77182" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">wa</i> (oath)<br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:2:1)</span><br/><span class="phonetic">inna</span><br/>Indeed,</td><td class="ic"><a name="(103:2:1)" href="/wordmorphology.jsp?location=(103:2:1)"><img src="/wordimage?id=77183" /></a></td><td class="col3"><b class="segPink">ACC</b> &ndash; accusative particle<div class="arabicGrammar">حرف نصب</div></td></tr><tr><td><span class="location">(103:2:2)</span><br/><a href="/qurandictionary.jsp?q=Ans#(103:2:2)">l-insāna</a><br/>mankind</td><td class="ic"><a name="(103:2:2)" href="/wordmorphology.jsp?location=(103:2:2)"><img src="/wordimage?id=77184" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative masculine noun<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:2:3)</span><br/><span class="phonetic">lafī</span><br/>(is) surely, in</td><td class="ic"><a name="(103:2:3)" href="/wordmorphology.jsp?location=(103:2:3)"><img src="/wordimage?id=77185" /></a></td><td class="col3"><b class="segPink">EMPH</b> &ndash; emphatic prefix <i class="ab">lām</i><br/><b class="segRust">P</b> &ndash; preposition<div class="arabicGrammar">اللام لام التوكيد<br/>حرف جر</div></td></tr><tr><td><span class="location">(103:2:4)</span><br/><a href="/qurandictionary.jsp?q=xsr#(103:2:4)">khus'rin</a><br/>loss,</td><td class="ic"><img class="num" src="/images/verses/2.png"/><a name="(103:2:4)" href="/wordmorphology.jsp?location=(103:2:4)"><img src="/wordimage?id=77186" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; genitive masculine indefinite noun<div class="arabicGrammar">اسم مجرور</div></td></tr><tr><td><span class="location">(103:3:1)</span><br/><a href="qurandictionary.jsp?q=%3Cil%7EaA#(103:3:1)">illā</a><br/>Except</td><td class="ic"><a name="(103:3:1)" href="/wordmorphology.jsp?location=(103:3:1)"><img src="/wordimage?id=77187" /></a></td><td class="col3"><b class="segPink">EXP</b> &ndash; exceptive particle<div class="arabicGrammar">أداة استثناء</div></td></tr><tr><td><span class="location">(103:3:2)</span><br/><a href="qurandictionary.jsp?q=%7Bl%7Ea*iY#(103:3:2)">alladhīna</a><br/>those who</td><td class="ic"><a name="(103:3:2)" href="/wordmorphology.jsp?location=(103:3:2)"><img src="/wordimage?id=77188" /></a></td><td class="col3"><b class="segGold">REL</b> &ndash; masculine plural relative pronoun<div class="arabicGrammar">اسم موصول</div></td></tr><tr><td><span class="location">(103:3:3)</span><br/><a href="/qurandictionary.jsp?q=Amn#(103:3:3)">āmanū</a><br/>believe</td><td class="ic"><a name="(103:3:3)" href="/wordmorphology.jsp?location=(103:3:3)"><img src="/wordimage?id=77189" /></a></td><td class="col3"><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form IV) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:4)</span><br/><a href="/qurandictionary.jsp?q=Eml#(103:3:4)">waʿamilū</a><br/>and do</td><td class="ic"><a name="(103:3:4)" href="/wordmorphology.jsp?location=(103:3:4)"><img src="/wordimage?id=77190" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:5)</span><br/><a href="/qurandictionary.jsp?q=SlH#(103:3:5)">l-ṣāliḥāti</a><br/>righteous deeds</td><td class="ic"><a name="(103:3:5)" href="/wordmorphology.jsp?location=(103:3:5)"><img src="/wordimage?id=77191" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative feminine plural active participle<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:3:6)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:6)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:6)" href="/wordmorphology.jsp?location=(103:3:6)"><img src="/wordimage?id=77192" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:7)</span><br/><a href="/qurandictionary.jsp?q=Hqq#(103:3:7)">bil-ḥaqi</a><br/>to the truth</td><td class="ic"><a name="(103:3:7)" href="/wordmorphology.jsp?location=(103:3:7)"><img src="/wordimage?id=77193" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:3:8)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:8)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:8)" href="/wordmorphology.jsp?location=(103:3:8)"><img src="/wordimage?id=77194" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:9)</span><br/><a href="/qurandictionary.jsp?q=Sbr#(103:3:9)">bil-ṣabri</a><br/>to [the] patience.</td><td class="ic"><img class="num" src="/images/verses/3.png"/><a name="(103:3:9)" href="/wordmorphology.jsp?location=(103:3:9)"><img src="/wordimage?id=77195" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr></table>
+    <div id="flashTitle"><a href="/options.jsp?t=1&chapter=103&verse=1&token=1">Quran Recitation by Saad Al-Ghamadi</a></div><div id="flashPlayer"></div>
+    <div class="navigationPane"><a href="?chapter=102&verse=7"><img src="/images/nav-previous.png" /></a> Verse <b>1-3</b> <a href="?chapter=104&verse=1"><img src="/images/nav-next.png" /></a></div>
+	</div>
+		</td>
+	</tr>
+	<tr>
+		<td class="leftfooter">
+			<a href="http://www.comp.leeds.ac.uk/arabic">Language Research Group</a><br/>
+			<a href="http://www.leeds.ac.uk">University of Leeds</a>
+		</td>
+		<td class="pad">__</td>
+		<td class="footer" colspan="2">
+         <p>Copyright &copy; Kais Dukes, 2009-2017. Maintained by the <a href="https://quran.com">quran.com</a> team. This is an open source project.</p>
+		<p>The Quranic Arabic Corpus is available under the <a
+			href="/license.jsp">GNU public license</a> with <a
+			href="/download">terms of use</a>.</p>
+		</td>
+	</tr>
+</table>
+<script type="text/javascript">
+	var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl."
+			: "http://www.");
+	document
+			.write(unescape("%3Cscript src='"
+					+ gaJsHost
+					+ "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+	try {
+		var pageTracker = _gat._getTracker("UA-84585717-1");
+		pageTracker._trackPageview();
+	} catch (err) {
+	}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+<title>The Quranic Arabic Corpus - Word by Word Grammar, Syntax and Morphology of the Holy Quran</title>
+<link href="/css/main.css" type="text/css" rel="stylesheet" />
+<script type="text/javascript">function search() { var e = document.getElementById("searchTextBox");var url = "/search.jsp?t=1&q=" + encodeURIComponent(e.value);document.location.href = url;}</script>
+<script type="text/javascript" src="/javascript/main.js"></script>
+
+    <script type="text/javascript" src="/flash/swfobject.js"></script><script type="text/javascript">var player;var playerItem;function createPlayer() {var so = new SWFObject("/flash/player.swf", "player", "350", "98", "9");so.addParam("allowscriptaccess", "always");so.addParam("wmode", "opaque");so.addVariable("repeat", "list");so.addVariable("playlist", "bottom");so.addVariable("skin", "/flash/simple.swf");so.addVariable("backcolor", "FFFFFF");so.addVariable("frontcolor", "000000");so.addVariable("lightcolor", "79D200");so.addVariable("playlistsize", "78");so.write("flashPlayer");}function onPlayerState(obj) {}function onPlayerItem(obj) {playerItem = obj.index;}function playerReady(obj) {player = window.document[obj.id];player.addModelListener("STATE", "onPlayerState");player.addControllerListener("ITEM", "onPlayerItem");var playList = new Array();playList[0] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103001.mp3",title: "Verse (103:1)",author: "sūrat l-'asr"};playList[1] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103002.mp3",title: "Verse (103:2)",author: "sūrat l-'asr"};playList[2] = {file: "http://www.everyayah.com/data/Ghamadi_40kbps/103003.mp3",title: "Verse (103:3)",author: "sūrat l-'asr"};player.sendEvent("LOAD", playList);}window.onload = createPlayer;</script>
+	
+</head>
+<body>
+<table border="0" cellpadding="0" cellspacing="0" class="toolbar">
+	<tr>
+		<td class="toolbarLeft">&nbsp;</td>
+		<td class="toolbarRight"><a href="http://www.quran.com">Qur'an</a>
+		| <span>Word by Word</span> | <a href="http://www.quranicaudio.com">Audio</a>
+		| <a href="http://www.waqt.org">Prayer Times</a></td>
+	</tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="pageTemplate">
+	<tr>
+		<td class="logo1" rowspan="2"><a href="/"><img
+			src="/images/logo.png" /></a></td>
+		<td class="pad" rowspan="2">__</td>
+		<td class="userBox"><img src="/images/person2.gif" /> <a href="/login.jsp">Sign In</a></td>
+		<td class="searchBox"><a href="/searchhelp.jsp">Search</a> <input
+			type="text" size="20" id="searchTextBox"
+			onkeypress="if(event.keyCode == 13) { search(); return false; }" />
+		<input type="button" value="Go" onclick="search();" /></td>
+	</tr>
+	<tr>
+		<td>&nbsp;</td>
+		<td class="leedsLogo"><!--  <a
+			href="http://www.comp.leeds.ac.uk/arabic"><img
+			src="/images/leeds.png" /></a>--></td>
+	</tr>
+	<tr>
+		<td class="logoPad"><a href="/"><img src="/images/quran.jpeg"></a></td>
+		<td class="pad">__</td>
+		<td class="title" colspan="2">
+		<h2>Verse (103:1) - Word by Word</h2>
+		</td>
+	</tr>
+	<tr>
+		<td class="menuContainer">
+		<table cellpadding="0" cellspacing="0" border="0" class="menu"><tr><td class="level1 selected"><a href="/wordbyword.jsp?chapter=103&verse=1#(103:1:1)">Word by Word</a></td></tr><tr><td class="level1"><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">Quran Dictionary</a></td></tr><tr><td class="level1"><a href="/translation.jsp?chapter=103&verse=1">English Translation</a></td></tr><tr><td class="level1"><a href="/treebank.jsp?chapter=103&verse=1&token=1">Syntactic Treebank</a></td></tr><tr><td class="level1"><a href="/ontology.jsp">Ontology of Concepts</a></td></tr><tr><td class="level1"><a href="/documentation">Documentation</a></td></tr><tr><td class="level1"><a href="/documentation/grammar.jsp">Quranic Grammar</a></td></tr><tr><td class="level1"><a href="/messageboard.jsp">Message Board</a></td></tr><tr><td class="level1"><a href="/publications.jsp">Resources</a></td></tr><tr><td class="level1"><a href="/feedback.jsp">Feedback</a></td></tr><tr><td class="level1 hideBorder"><a href="/java">Java API</a></td></tr></table>
+		</td>
+		<td class="pad">__</td>
+		<td class="contentCell" colspan="2">
+		<div class="content">
+    <p class="first">
+        Welcome to the <a href="/">Quranic Arabic Corpus</a>, an annotated linguistic resource which shows the Arabic grammar,
+        syntax and morphology for each word in the Holy Quran. Click on an Arabic word
+        below to see details of the word's grammar, or to suggest a correction.
+    </p>
+    <table class="selectChapter" border="0" cellpadding="0" cellspacing="0"><tr><td><select name="chapterList" id="chapterList" onChange="javascript:updateVerses();"><option value="1">Chapter (1) sūrat l-fātiḥah (The Opening)</option><option value="2">Chapter (2) sūrat l-baqarah (The Cow)</option><option value="3">Chapter (3) sūrat āl ʿim'rān (The Family of Imrān)</option><option value="4">Chapter (4) sūrat l-nisāa (The Women)</option><option value="5">Chapter (5) sūrat l-māidah (The Table spread with Food)</option><option value="6">Chapter (6) sūrat l-anʿām (The Cattle)</option><option value="7">Chapter (7) sūrat l-aʿrāf (The Heights)</option><option value="8">Chapter (8) sūrat l-anfāl (The Spoils of War)</option><option value="9">Chapter (9) sūrat l-tawbah (The Repentance)</option><option value="10">Chapter (10) sūrat yūnus (Jonah)</option><option value="11">Chapter (11) sūrat hūd (Hud)</option><option value="12">Chapter (12) sūrat yūsuf (Joseph)</option><option value="13">Chapter (13) sūrat l-raʿd (The Thunder)</option><option value="14">Chapter (14) sūrat ib'rāhīm (Abraham)</option><option value="15">Chapter (15) sūrat l-ḥij'r (The Rocky Tract)</option><option value="16">Chapter (16) sūrat l-naḥl (The Bees)</option><option value="17">Chapter (17) sūrat l-isrā (The Night Journey)</option><option value="18">Chapter (18) sūrat l-kahf (The Cave)</option><option value="19">Chapter (19) sūrat maryam (Mary)</option><option value="20">Chapter (20) sūrat ṭā hā</option><option value="21">Chapter (21) sūrat l-anbiyāa (The Prophets)</option><option value="22">Chapter (22) sūrat l-ḥaj (The Pilgrimage)</option><option value="23">Chapter (23) sūrat l-mu'minūn (The Believers)</option><option value="24">Chapter (24) sūrat l-nūr (The Light)</option><option value="25">Chapter (25) sūrat l-fur'qān (The Criterion)</option><option value="26">Chapter (26) sūrat l-shuʿarā (The Poets)</option><option value="27">Chapter (27) sūrat l-naml (The Ants)</option><option value="28">Chapter (28) sūrat l-qaṣaṣ (The Stories)</option><option value="29">Chapter (29) sūrat l-ʿankabūt (The Spider)</option><option value="30">Chapter (30) sūrat l-rūm (The Romans)</option><option value="31">Chapter (31) sūrat luq'mān</option><option value="32">Chapter (32) sūrat l-sajdah (The Prostration)</option><option value="33">Chapter (33) sūrat l-aḥzāb (The Combined Forces)</option><option value="34">Chapter (34) sūrat saba (Sheba)</option><option value="35">Chapter (35) sūrat fāṭir (The Originator)</option><option value="36">Chapter (36) sūrat yā sīn</option><option value="37">Chapter (37) sūrat l-ṣāfāt (Those Ranges in Ranks)</option><option value="38">Chapter (38) sūrat ṣād</option><option value="39">Chapter (39) sūrat l-zumar (The Groups)</option><option value="40">Chapter (40) sūrat ghāfir (The Forgiver God)</option><option value="41">Chapter (41) sūrat fuṣṣilat (Explained in Detail)</option><option value="42">Chapter (42) sūrat l-shūrā (Consultation)</option><option value="43">Chapter (43) sūrat l-zukh'ruf (The Gold Adornment)</option><option value="44">Chapter (44) sūrat l-dukhān (The Smoke)</option><option value="45">Chapter (45) sūrat l-jāthiyah (Crouching)</option><option value="46">Chapter (46) sūrat l-aḥqāf (The Curved Sand-hills)</option><option value="47">Chapter (47) sūrat muḥammad</option><option value="48">Chapter (48) sūrat l-fatḥ (The Victory)</option><option value="49">Chapter (49) sūrat l-ḥujurāt (The Dwellings)</option><option value="50">Chapter (50) sūrat qāf</option><option value="51">Chapter (51) sūrat l-dhāriyāt (The Wind that Scatter)</option><option value="52">Chapter (52) sūrat l-ṭūr (The Mount)</option><option value="53">Chapter (53) sūrat l-najm (The Star)</option><option value="54">Chapter (54) sūrat l-qamar (The Moon)</option><option value="55">Chapter (55) sūrat l-raḥmān (The Most Gracious)</option><option value="56">Chapter (56) sūrat l-wāqiʿah (The Event)</option><option value="57">Chapter (57) sūrat l-ḥadīd (The Iron)</option><option value="58">Chapter (58) sūrat l-mujādilah (She That Disputeth)</option><option value="59">Chapter (59) sūrat l-ḥashr (The Gathering)</option><option value="60">Chapter (60) sūrat l-mum'taḥanah (The Woman to be examined)</option><option value="61">Chapter (61) sūrat l-ṣaf (The Row)</option><option value="62">Chapter (62) sūrat l-jumuʿah (Friday)</option><option value="63">Chapter (63) sūrat l-munāfiqūn (The Hypocrites)</option><option value="64">Chapter (64) sūrat l-taghābun (Mutual Loss & Gain)</option><option value="65">Chapter (65) sūrat l-ṭalāq (The Divorce)</option><option value="66">Chapter (66) sūrat l-taḥrīm (The Prohibition)</option><option value="67">Chapter (67) sūrat l-mulk (Dominion)</option><option value="68">Chapter (68) sūrat l-qalam (The Pen)</option><option value="69">Chapter (69) sūrat l-ḥāqah (The Inevitable)</option><option value="70">Chapter (70) sūrat l-maʿārij (The Ways of Ascent)</option><option value="71">Chapter (71) sūrat nūḥ</option><option value="72">Chapter (72) sūrat l-jin (The Jinn)</option><option value="73">Chapter (73) sūrat l-muzamil (The One wrapped in Garments)</option><option value="74">Chapter (74) sūrat l-mudathir (The One Enveloped)</option><option value="75">Chapter (75) sūrat l-qiyāmah (The Resurrection)</option><option value="76">Chapter (76) sūrat l-insān (Man)</option><option value="77">Chapter (77) sūrat l-mur'salāt (Those sent forth)</option><option value="78">Chapter (78) sūrat l-naba (The Great News)</option><option value="79">Chapter (79) sūrat l-nāziʿāt (Those who Pull Out)</option><option value="80">Chapter (80) sūrat ʿabasa (He frowned)</option><option value="81">Chapter (81) sūrat l-takwīr (The Overthrowing)</option><option value="82">Chapter (82) sūrat l-infiṭār (The Cleaving)</option><option value="83">Chapter (83) sūrat l-muṭafifīn (Those Who Deal in Fraud)</option><option value="84">Chapter (84) sūrat l-inshiqāq (The Splitting Asunder)</option><option value="85">Chapter (85) sūrat l-burūj (The Big Stars)</option><option value="86">Chapter (86) sūrat l-ṭāriq (The Night-Comer)</option><option value="87">Chapter (87) sūrat l-aʿlā (The Most High)</option><option value="88">Chapter (88) sūrat l-ghāshiyah (The Overwhelming)</option><option value="89">Chapter (89) sūrat l-fajr (The Dawn)</option><option value="90">Chapter (90) sūrat l-balad (The City)</option><option value="91">Chapter (91) sūrat l-shams (The Sun)</option><option value="92">Chapter (92) sūrat l-layl (The Night)</option><option value="93">Chapter (93) sūrat l-ḍuḥā (The Forenoon)</option><option value="94">Chapter (94) sūrat l-sharḥ (The Opening Forth)</option><option value="95">Chapter (95) sūrat l-tīn (The Fig)</option><option value="96">Chapter (96) sūrat l-ʿalaq (The Clot)</option><option value="97">Chapter (97) sūrat l-qadr (The Night of Decree)</option><option value="98">Chapter (98) sūrat l-bayinah (The Clear Evidence)</option><option value="99">Chapter (99) sūrat l-zalzalah (The Earthquake)</option><option value="100">Chapter (100) sūrat l-ʿādiyāt (Those That Run)</option><option value="101">Chapter (101) sūrat l-qāriʿah (The Striking Hour)</option><option value="102">Chapter (102) sūrat l-takāthur (The piling Up)</option><option selected="selected" value="103">Chapter (103) sūrat l-ʿaṣr (Time)</option><option value="104">Chapter (104) sūrat l-humazah (The Slanderer)</option><option value="105">Chapter (105) sūrat l-fīl (The Elephant)</option><option value="106">Chapter (106) sūrat quraysh</option><option value="107">Chapter (107) sūrat l-māʿūn (Small Kindnesses)</option><option value="108">Chapter (108) sūrat l-kawthar (A River in Paradise)</option><option value="109">Chapter (109) sūrat l-kāfirūn (The Disbelievers)</option><option value="110">Chapter (110) sūrat l-naṣr (The Help)</option><option value="111">Chapter (111) sūrat l-masad (The Palm Fibre)</option><option value="112">Chapter (112) sūrat l-ikhlāṣ (Sincerity)</option><option value="113">Chapter (113) sūrat l-falaq (The Daybreak)</option><option value="114">Chapter (114) sūrat l-nās (Mankind)</option></select></td></tr><tr><td><select name="verseList" id="verseList"><option selected="selected" value="1">Verse (103:1)</option><option value="2">Verse (103:2)</option><option value="3">Verse (103:3)</option></select>&nbsp;<button type="button" onclick="navigateVerse();">Go</button></td></tr></table>
+    <div class="bismi"> <img src="/images/quran-bismi1.png" /> </div>
+    <h3 class="chapterName">Chapter (103) sūrat l-ʿaṣr (Time)</h3>
+    <table class="morphologyTable" border="0" cellpadding="0" cellspacing="0"><tr class="head"><td>Translation</td><td>Arabic word</td><td class="head3">Syntax and morphology</td></tr><tr><td><span class="location">(103:1:1)</span><br/><a href="/qurandictionary.jsp?q=ESr#(103:1:1)">wal-ʿaṣri</a><br/>By the time,</td><td class="ic"><img class="num" src="/images/verses/1.png"/><a href="/wordmorphology.jsp?location=(103:1:1)"><img src="/wordimage?id=77182" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">wa</i> (oath)<br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:2:1)</span><br/><span class="phonetic">inna</span><br/>Indeed,</td><td class="ic"><a name="(103:2:1)" href="/wordmorphology.jsp?location=(103:2:1)"><img src="/wordimage?id=77183" /></a></td><td class="col3"><b class="segPink">ACC</b> &ndash; accusative particle<div class="arabicGrammar">حرف نصب</div></td></tr><tr><td><span class="location">(103:2:2)</span><br/><a href="/qurandictionary.jsp?q=Ans#(103:2:2)">l-insāna</a><br/>mankind</td><td class="ic"><a name="(103:2:2)" href="/wordmorphology.jsp?location=(103:2:2)"><img src="/wordimage?id=77184" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative masculine noun<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:2:3)</span><br/><span class="phonetic">lafī</span><br/>(is) surely, in</td><td class="ic"><a name="(103:2:3)" href="/wordmorphology.jsp?location=(103:2:3)"><img src="/wordimage?id=77185" /></a></td><td class="col3"><b class="segPink">EMPH</b> &ndash; emphatic prefix <i class="ab">lām</i><br/><b class="segRust">P</b> &ndash; preposition<div class="arabicGrammar">اللام لام التوكيد<br/>حرف جر</div></td></tr><tr><td><span class="location">(103:2:4)</span><br/><a href="/qurandictionary.jsp?q=xsr#(103:2:4)">khus'rin</a><br/>loss,</td><td class="ic"><img class="num" src="/images/verses/2.png"/><a name="(103:2:4)" href="/wordmorphology.jsp?location=(103:2:4)"><img src="/wordimage?id=77186" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; genitive masculine indefinite noun<div class="arabicGrammar">اسم مجرور</div></td></tr><tr><td><span class="location">(103:3:1)</span><br/><a href="qurandictionary.jsp?q=%3Cil%7EaA#(103:3:1)">illā</a><br/>Except</td><td class="ic"><a name="(103:3:1)" href="/wordmorphology.jsp?location=(103:3:1)"><img src="/wordimage?id=77187" /></a></td><td class="col3"><b class="segPink">EXP</b> &ndash; exceptive particle<div class="arabicGrammar">أداة استثناء</div></td></tr><tr><td><span class="location">(103:3:2)</span><br/><a href="qurandictionary.jsp?q=%7Bl%7Ea*iY#(103:3:2)">alladhīna</a><br/>those who</td><td class="ic"><a name="(103:3:2)" href="/wordmorphology.jsp?location=(103:3:2)"><img src="/wordimage?id=77188" /></a></td><td class="col3"><b class="segGold">REL</b> &ndash; masculine plural relative pronoun<div class="arabicGrammar">اسم موصول</div></td></tr><tr><td><span class="location">(103:3:3)</span><br/><a href="/qurandictionary.jsp?q=Amn#(103:3:3)">āmanū</a><br/>believe</td><td class="ic"><a name="(103:3:3)" href="/wordmorphology.jsp?location=(103:3:3)"><img src="/wordimage?id=77189" /></a></td><td class="col3"><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form IV) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:4)</span><br/><a href="/qurandictionary.jsp?q=Eml#(103:3:4)">waʿamilū</a><br/>and do</td><td class="ic"><a name="(103:3:4)" href="/wordmorphology.jsp?location=(103:3:4)"><img src="/wordimage?id=77190" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:5)</span><br/><a href="/qurandictionary.jsp?q=SlH#(103:3:5)">l-ṣāliḥāti</a><br/>righteous deeds</td><td class="ic"><a name="(103:3:5)" href="/wordmorphology.jsp?location=(103:3:5)"><img src="/wordimage?id=77191" /></a></td><td class="col3"><b class="segSky">N</b> &ndash; accusative feminine plural active participle<div class="arabicGrammar">اسم منصوب</div></td></tr><tr><td><span class="location">(103:3:6)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:6)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:6)" href="/wordmorphology.jsp?location=(103:3:6)"><img src="/wordimage?id=77192" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:7)</span><br/><a href="/qurandictionary.jsp?q=Hqq#(103:3:7)">bil-ḥaqi</a><br/>to the truth</td><td class="ic"><a name="(103:3:7)" href="/wordmorphology.jsp?location=(103:3:7)"><img src="/wordimage?id=77193" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr><tr><td><span class="location">(103:3:8)</span><br/><a href="/qurandictionary.jsp?q=wSy#(103:3:8)">watawāṣaw</a><br/>and enjoin (each other)</td><td class="ic"><a name="(103:3:8)" href="/wordmorphology.jsp?location=(103:3:8)"><img src="/wordimage?id=77194" /></a></td><td class="col3"><b class="segNavy">CONJ</b> &ndash; prefixed conjunction <i class="ab">wa</i> (and)<br/><b class="segSeagreen">V</b> &ndash; 3rd person masculine plural (form VI) perfect verb<br/><b class="segSky">PRON</b> &ndash; subject pronoun<div class="arabicGrammar">الواو عاطفة<br/>فعل ماض والواو ضمير متصل في محل رفع فاعل</div></td></tr><tr><td><span class="location">(103:3:9)</span><br/><a href="/qurandictionary.jsp?q=Sbr#(103:3:9)">bil-ṣabri</a><br/>to [the] patience.</td><td class="ic"><img class="num" src="/images/verses/3.png"/><a name="(103:3:9)" href="/wordmorphology.jsp?location=(103:3:9)"><img src="/wordimage?id=77195" /></a></td><td class="col3"><b class="segRust">P</b> &ndash; prefixed preposition <i class="ab">bi</i><br/><b class="segSky">N</b> &ndash; genitive masculine noun<div class="arabicGrammar">جار ومجرور</div></td></tr></table>
+    <div id="flashTitle"><a href="/options.jsp?t=1&chapter=103&verse=1&token=1">Quran Recitation by Saad Al-Ghamadi</a></div><div id="flashPlayer"></div>
+    <div class="navigationPane"><a href="?chapter=102&verse=7"><img src="/images/nav-previous.png" /></a> Verse <b>1-3</b> <a href="?chapter=104&verse=1"><img src="/images/nav-next.png" /></a></div>
+	</div>
+		</td>
+	</tr>
+	<tr>
+		<td class="leftfooter">
+			<a href="http://www.comp.leeds.ac.uk/arabic">Language Research Group</a><br/>
+			<a href="http://www.leeds.ac.uk">University of Leeds</a>
+		</td>
+		<td class="pad">__</td>
+		<td class="footer" colspan="2">
+         <p>Copyright &copy; Kais Dukes, 2009-2017. Maintained by the <a href="https://quran.com">quran.com</a> team. This is an open source project.</p>
+		<p>The Quranic Arabic Corpus is available under the <a
+			href="/license.jsp">GNU public license</a> with <a
+			href="/download">terms of use</a>.</p>
+		</td>
+	</tr>
+</table>
+<script type="text/javascript">
+	var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl."
+			: "http://www.");
+	document
+			.write(unescape("%3Cscript src='"
+					+ gaJsHost
+					+ "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+	try {
+		var pageTracker = _gat._getTracker("UA-84585717-1");
+		pageTracker._trackPageview();
+	} catch (err) {
+	}
+</script>
+</body>
+</html>
+
+
