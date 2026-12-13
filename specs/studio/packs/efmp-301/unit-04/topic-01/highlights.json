@@ -3,7 +3,7 @@
   "candidates": [
     {
       "id": "short-01",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Your pupils have one spotlight, and it only lights one thing at a time.",
       "heading": "The gateway: your pupils have one spotlight",
@@ -18,7 +18,7 @@
     },
     {
       "id": "short-02",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Stop telling a noisy class to pay attention. Here is what works instead.",
       "heading": "Captured, not commanded",
@@ -33,7 +33,7 @@
     },
     {
       "id": "short-03",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "\"Copy this while I explain\" gives you neat notes and no understanding.",
       "heading": "The split beam",
@@ -48,7 +48,7 @@
     },
     {
       "id": "short-04",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Myth or fact: some pupils simply cannot concentrate.",
       "heading": "It tires, and the myth of the pupil who cannot concentrate",
@@ -63,7 +63,7 @@
     },
     {
       "id": "short-05",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "\"It's obvious, look\" may be the least useful sentence in teaching.",
       "heading": "Perception: the senses deliver sensations, the mind delivers the world",
@@ -78,7 +78,7 @@
     },
     {
       "id": "short-06",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "Why do the exact same students fail in one room, but succeed in another?",
       "start": 79.78,
@@ -96,7 +96,7 @@
     },
     {
       "id": "short-07",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "The reality?",
       "start": 264.872,
@@ -114,7 +114,7 @@
     },
     {
       "id": "short-08",
-      "approved": false,
+      "approved": true,
       "source": "transcript",
       "hook": "Why?",
       "start": 197.584,
