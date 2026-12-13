@@ -79,18 +79,6 @@
     {
       "locale": "en",
       "status": "checked"
-    },
-    {
-      "locale": "ur",
-      "status": "draft"
-    },
-    {
-      "locale": "hi",
-      "status": "draft"
-    },
-    {
-      "locale": "es",
-      "status": "draft"
     }
   ],
   "audio_tracks": [
@@ -132,6 +120,5 @@
       "end": 408.1,
       "related_video": null
     }
-  ],
-  "uses_elevenlabs": true
+  ]
 }
