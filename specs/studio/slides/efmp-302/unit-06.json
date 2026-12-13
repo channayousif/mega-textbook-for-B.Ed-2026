@@ -1,0 +1,295 @@
+{
+  "course": "EFMP-302",
+  "unit": 6,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Sustaining Professionalism through Continuous Learning",
+    "ur": "مسلسل سیکھنے سے پیشہ واریت برقرار رکھنا"
+  },
+  "subtitle": {
+    "en": "EFMP-302 Teaching Profession, Unit 6",
+    "ur": "EFMP-302 پیشہ تدریس، یونٹ 6"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 6.1: What continuing development is, and why it is not optional",
+        "ur": "موضوع 6.1: مسلسل ترقی کیا ہے، اور یہ اختیاری کیوں نہیں"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Development, not attendance",
+        "ur": "ترقی، حاضری نہیں"
+      },
+      "points": {
+        "en": [
+          "Ongoing process across a whole career, not at its start",
+          "Driven by the practitioner, continuous rather than episodic",
+          "A training course is an event; a qualification certifies a past threshold",
+          "An appraisal requirement produces compliance",
+          "The measure is a change in what you actually do, not attendance"
+        ],
+        "ur": [
+          "پورے کیریئر میں جاری عمل، شروع میں نہیں",
+          "پیشہ ور خود چلاتا ہے، وقتی نہیں مسلسل",
+          "تربیتی کورس ایک تقریب ہے؛ سند گزرے وقت کی حد کی تصدیق ہے",
+          "جائزے کی ضرورت فرماں برداری پیدا کرتی ہے",
+          "پیمانہ اصل کام میں تبدیلی ہے، حاضری نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Why it is obligatory, and what works",
+        "ur": "یہ لازم کیوں ہے، اور کیا کام کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "The knowledge base changes; your pupils change",
+          "Initial preparation cannot be complete by construction",
+          "Unexamined practice drifts toward convenience; it does not stay still",
+          "Development that works is sustained, embedded, focused and collaborative",
+          "It is feedback-supported on real practice and chosen, not assigned"
+        ],
+        "ur": [
+          "علم کی بنیاد بدلتی ہے؛ آپ کے شاگرد بدلتے ہیں",
+          "ابتدائی تیاری اپنی نوعیت ہی کے باعث مکمل نہیں ہو سکتی",
+          "نہ جانچی گئی مشق سہولت کی طرف بہہ جاتی ہے، ایک جیسی نہیں رہتی",
+          "کام کرنے والی ترقی مسلسل، کلاس روم سے جڑی، مرکوز اور باہمی ہے",
+          "یہ اصل مشق پر تاثرات سے سہارا والی اور چنی ہوئی ہے، سونپی گئی نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "The six principles, each naming what it rules out",
+        "ur": "چھ اصول، ہر ایک بتاتا ہے کہ کیا رد کرتا ہے"
+      },
+      "figure": "/img/figures/efmp-302/unit-06/fig-U6-2",
+      "caption": {
+        "en": "Sustained, embedded, focused, collaborative, feedback-supported and chosen.",
+        "ur": "مسلسل، کلاس روم سے جڑی ہوئی، مرکوز، باہمی، تاثرات سے سہارا والی اور چنی ہوئی۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 6.2: The stages of a teaching career",
+        "ur": "موضوع 6.2: تدریسی کیریئر کے مراحل"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Three stages, three different needs",
+        "ur": "تین مراحل، تین الگ ضرورتیں"
+      },
+      "points": {
+        "en": [
+          "Preservice ends when responsibility transfers; everything is new at once",
+          "New teacher begins with an abrupt transition to full responsibility",
+          "The experienced stage is the longest and the least served",
+          "At every stage the support offered tends to mismatch the support needed"
+        ],
+        "ur": [
+          "تربیت سے پہلے کا مرحلہ تب ختم ہوتا ہے جب ذمہ داری منتقل ہوتی ہے؛ سب کچھ ایک ساتھ نیا ہے",
+          "نئے استاد کا مرحلہ ذمہ داری کی مکمل منتقلی سے اچانک شروع ہوتا ہے",
+          "تجربہ کار مرحلہ سب سے لمبا اور سب سے کم خدمت پانے والا ہے",
+          "ہر مرحلے پر فراہم کی جانے والی معاونت اکثر درکار معاونت سے میل نہیں کھاتی"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "What each stage actually needs",
+        "ur": "ہر مرحلے کو اصل میں کیا درکار ہے"
+      },
+      "points": {
+        "en": [
+          "Preservice needs structured practice with feedback, not more content",
+          "New teachers need a mentor, a reduced load and help with what blocks them",
+          "That block is usually classroom management rather than technique",
+          "Experienced teachers need genuine challenge and honest observation"
+        ],
+        "ur": [
+          "تربیت سے پہلے کو تاثرات کے ساتھ منظم مشق درکار ہے، مزید مواد نہیں",
+          "نئے اساتذہ کو سرپرست، کم بوجھ اور اس چیز میں مدد درکار ہے جو راستہ روک رہی ہے",
+          "یہ رکاوٹ عموماً حکمتِ تدریس سے زیادہ جماعتی انتظام ہے",
+          "تجربہ کار اساتذہ کو حقیقی چیلنج اور دیانتدار جائزہ درکار ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 6.3: The ways teachers actually develop",
+        "ur": "موضوع 6.3: وہ راستے جن سے استاد اصل میں ترقی کرتے ہیں"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Five routes, suited to different things",
+        "ur": "پانچ راستے، الگ الگ کاموں کے لیے موزوں"
+      },
+      "figure": "/img/figures/efmp-302/unit-06/fig-U6-5",
+      "caption": {
+        "en": "Cost, reach, principles, what each suits and what each cannot do.",
+        "ur": "لاگت، رسائی، اصول، ہر ایک کس کام کے لیے موزوں ہے اور کیا نہیں کر سکتا۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "What each route can and cannot do",
+        "ur": "ہر راستہ کیا دے سکتا ہے اور کیا نہیں"
+      },
+      "points": {
+        "en": [
+          "A conference buys exposure and contact at the highest cost per teacher",
+          "A workshop transmits a technique to many but cannot produce the practice",
+          "Online platforms buy reach and low marginal cost; outcomes are mixed",
+          "A professional learning community satisfies more principles than any other",
+          "Reflective practice is disciplined examination against evidence, not a diary"
+        ],
+        "ur": [
+          "کانفرنس سب سے زیادہ فی استاد لاگت پر روشناسی اور رابطہ خریدتی ہے",
+          "ورکشاپ تکنیک بہت سے تک پہنچاتی ہے مگر مشق پیدا نہیں کر سکتی",
+          "آن لائن پلیٹ فارم رسائی اور کم اضافی لاگت دیتے ہیں؛ نتائج ملے جلے ہیں",
+          "پیشہ ورانہ تعلمی برادری کسی بھی دوسرے راستے سے زیادہ اصول پورے کرتی ہے",
+          "تاملی مشق شہادت کے ساتھ منظم جائزہ ہے، ڈائری نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Making the routes work",
+        "ur": "راستوں کو کام کرنے والا بنانا"
+      },
+      "points": {
+        "en": [
+          "Decide what to try, agree with a colleague, and decide the evidence",
+          "A community is defeated by becoming administrative, a complaint session, or avoiding the specific",
+          "Journals are cheapest; portfolios make change over time visible",
+          "Peer feedback is the most valuable and the most avoided",
+          "In lesson study, observers watch the pupils rather than the teacher"
+        ],
+        "ur": [
+          "یہ طے کیجیے کہ کیا آزمانا ہے، ساتھی سے اتفاق کیجیے، اور شہادت طے کیجیے",
+          "برادری انتظامی میٹنگ، شکایت کی نشست یا مخصوص سے بچنے سے ہر جاتی ہے",
+          "ڈائریاں سب سے سستی ہیں؛ پورٹ فولیو وقت کے ساتھ تبدیلی نظر آنے لگاتے ہیں",
+          "ہم پیشہ کا تاثر سب سے قیمتی اور سب سے زیادہ گریز کیا جانے والا ہے",
+          "سبق کے مشترکہ مطالعے میں دیکھنے والے استاد کو نہیں شاگردوں کو دیکھتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 6.4: Building a plan that survives the year",
+        "ur": "موضوع 6.4: ایک ایسا منصوبہ بنائیے جو پورا سال چل سکے"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "One page, six blocks",
+        "ur": "ایک صفحہ، چھ خانے"
+      },
+      "figure": "/img/figures/efmp-302/unit-06/fig-U6-7",
+      "caption": {
+        "en": "The gap, its evidence, one goal, the activity, the evidence of change, the review date.",
+        "ur": "خلا، اس کی شہادت، ایک ہدف، سرگرمی، تبدیلی کی شہادت، جائزے کی تاریخ۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "What the plan must contain",
+        "ur": "منصوبے میں کیا ہونا چاہیے"
+      },
+      "points": {
+        "en": [
+          "The gap, stated specifically enough to observe",
+          "The evidence that the gap is real, not a feeling",
+          "One goal, not five",
+          "The activity, chosen against what that route can deliver",
+          "The evidence of change, decided now, and a mid-year review date"
+        ],
+        "ur": [
+          "خلا، مخصوص طور پر، مشاہدے کے قابل حد تک",
+          "اس کے حقیقی ہونے کی شہادت، احساس نہیں",
+          "ایک ہدف، پانچ نہیں",
+          "سرگرمی، اس حساب سے چنی ہوئی کہ وہ راستہ اصل میں کیا دے سکتا ہے",
+          "تبدیلی کی شہادت ابھی طے، اور سال کے بیچ جائزے کی تاریخ"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "What destroys a plan, and the response",
+        "ur": "منصوبہ کیا تباہ کرتا ہے، اور اس کا جواب"
+      },
+      "points": {
+        "en": [
+          "Too many goals; the response is the one-goal rule",
+          "No time made; name what you will stop doing or who helps",
+          "No evidence decided in advance; decide it in September",
+          "No review date; set one in the middle of the year",
+          "Continue, narrow or replace are all legitimate; quiet abandonment is not"
+        ],
+        "ur": [
+          "بہت سارے ہدف؛ جواب ایک ہدف کا اصول ہے",
+          "وقت نہ بنانا؛ نام لیجیے آپ کیا چھوڑیں گے یا کون مدد کرے گا",
+          "شہادت پہلے طے نہ ہو؛ اسے ستمبر میں طے کیجیے",
+          "جائزے کی تاریخ نہ ہو؛ سال کے بیچ میں رکھیے",
+          "جاری رکھنا، ہدف تنگ کرنا یا بدلنا جائز ہیں؛ خاموشی سے چھوڑنا نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What to take from the unit",
+        "ur": "یونٹ سے کیا لیں"
+      },
+      "points": {
+        "en": [
+          "Development is measured by changed practice, not attendance",
+          "Know what each route can and cannot deliver",
+          "One goal, decided evidence, a mid-year review",
+          "The plan is yours, not an appraiser's document"
+        ],
+        "ur": [
+          "ترقی کی پیمائش مشق میں تبدیلی سے ہوتی ہے، حاضری سے نہیں",
+          "جانیے کہ ہر راستہ کیا دے سکتا ہے اور کیا نہیں",
+          "ایک ہدف، پہلے طے کی گئی شہادت، سال کے بیچ جائزہ",
+          "منصوبہ آپ کا ہے، جائزہ لینے والے کا دستاویز نہیں"
+        ]
+      }
+    }
+  ]
+}
