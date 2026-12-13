@@ -1,0 +1,67 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GUHQ-301 Unit 7
+### route: /semester-3/guhq-301/unit-07  pages: 3  placed figures: 4
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T15:59:43.001Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-07/fig-U7-4.webp natural=1600x900 shown=true loading=lazy alt="A trainee teacher in a Sindh high school stands beside five blank cards pinned in a row an"
+   heading order: no skipped levels
+
+-- topic-01: headings=15 imgs=7 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=6 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-07/fig-U7-5.webp natural=1200x675 shown=true loading=lazy alt="After an Islamiat lesson in a Mirpurkhas high school a trainee teacher sits with three Cla"
+   img /img/figures/guhq-301/unit-07/fig-U7-1.svg natural=272x150 shown=true loading=lazy alt="Flowchart showing a five-step study routine for one passage: recite aloud with tajwid, tra"
+   img /img/figures/guhq-301/unit-07/fig-U7-1.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart showing a five-step study routine for one passage: recite aloud with tajwid, tra"
+   img /img/figures/guhq-301/unit-07/fig-U7-2.svg natural=300x131 shown=true loading=lazy alt="Table of a self-check grid for study passages, showing for each passage key vocabulary kno"
+   img /img/figures/guhq-301/unit-07/fig-U7-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of a self-check grid for study passages, showing for each passage key vocabulary kno"
+   img /img/figures/guhq-301/unit-07/fig-U7-3.svg natural=272x150 shown=true loading=lazy alt="Concept map showing the practical application of Quranic teachings across three areas of a"
+   img /img/figures/guhq-301/unit-07/fig-U7-3.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map showing the practical application of Quranic teachings across three areas of a"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.48550/arXiv.2509.00094 | https://doi.org/10.6007/ijarbss/v12-i6/13322 | https://doi.org/10.31185/lark.5636 | http://www.lrec-conf.org/proceedings/lrec2010/pdf/ | https://quran.com | https://corpus.quran.com
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=0 figures=4 spill=0
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=275 scroll=275 scroller=none
+   figure[3] .figure client=275 scroll=275 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-07/fig-U7-4.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=7 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/guhq-301/unit-07/fig-U7-5.webp w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-1.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-2.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-2.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-3.svg w=709 right=754 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-3.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U7-1.light [flowchart] viewBox=780x430 texts=12 wordmark@x=675.7 -> clean
+   fig-U7-1.dark [flowchart] viewBox=780x430 texts=12 wordmark@x=675.7 -> clean
+   fig-U7-2.light [table] viewBox=780x340 texts=37 wordmark@x=675.7 -> clean
+   fig-U7-2.dark [table] viewBox=780x340 texts=37 wordmark@x=675.7 -> clean
+   fig-U7-3.light [concept-map] viewBox=780x430 texts=16 wordmark@x=675.7 -> clean
+   fig-U7-3.dark [concept-map] viewBox=780x430 texts=16 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-13T16:00:13.256Z
+### defects: 0
+
+Artifacts: /home/a2ahs/crew-wt/guhq-301-u07-review_en/specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders
