@@ -16,31 +16,32 @@ links:
   adr: null
   pr: null
 files:
-  - specs/content/geng-301/tasks.md
-  - specs/content/geng-301/reviews/unit-04/G2/20261213T173834221Z-gates.json
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-bloom-bands.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-concept-graph.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-depth-gate.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-docs-sync.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-figures.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-answer-keys.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-em-dash.txt
-  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/validate-content.txt
-  - specs/content/svg-style-baseline.json
-  - static/img/figures/geng-301/unit-04/fig-U4-1.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-1.dark.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-2.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-2.dark.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-3.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-3.dark.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-4.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-4.dark.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-5.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-5.dark.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-6.svg
-  - static/img/figures/geng-301/unit-04/fig-U4-6.dark.svg
+ - history/prompts/geng-301/crew-geng-301-u04-refresh_figures.misc.prompt.md
+ - specs/content/geng-301/reviews/unit-04/G2/20261213T173834221Z-gates.json
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-bloom-bands.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-concept-graph.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-depth-gate.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-docs-sync.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-figures.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-answer-keys.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-em-dash.txt
+ - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/validate-content.txt
+ - specs/content/geng-301/tasks.md
+ - specs/content/svg-style-baseline.json
+ - static/img/figures/geng-301/unit-04/fig-U4-1.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-1.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-2.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-2.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-3.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-3.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-4.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-4.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-5.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-5.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-6.dark.svg
+ - static/img/figures/geng-301/unit-04/fig-U4-6.svg
 tests:
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -80,40 +81,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-301-u04-repair_en, repair_en, agy2) Rendered-page and A4-print evidence was unavailable due to the deployed build lagging HEAD; desktop, 360px viewport, and A4 print verification remain deferred to an authorized browser host.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Redrew GENG-301 Unit 4's six placed SVG schematics (fig-U4-1 to fig-U4-6) to the layered, gridded
-standard, regenerated the dark twins, removed the fig-U4-5 svg-style baseline entry, refreshed the G2
-evidence and appended a ▢ G3 row; `check:content` passes. No Urdu mirror exists for this English-only
-course, so no `.ur.svg` twin was rebuilt.
+Redrew GENG-301 Unit 4's six placed SVG schematics to the layered Feature 032 standard with regenerated dark twins, refreshed G2 evidence, a stale-G3 tracker row and a job PHR; all content gates pass.
 
 ## Outcome
 
-- ✅ Impact: refresh_figures for GENG-301 Unit 4 by claude_crew (attempt 1).
-- 🧪 Tests: `npm run check:content` passed in the job worktree; `measure-figure-text.mjs` exits 0 both
-  normally and with `--ci-fonts`; `check:svg-style` clean.
-- 📁 Files: 15 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: refresh_figures for GENG-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 24 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew GENG-301 Unit 4's six placed SVG schematics (fig-U4-1 to fig-U4-6) to the
-  layered, gridded standard (four layer groups, `node-*`/`edge-*` ids, boilerplate classes, 14px body
-  labels), regenerated dark twins, removed the stale `fig-U4-5.svg` baseline entry, refreshed G2 gate
-  evidence and appended a ▢ G3 row noting the redraw.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not
-  certify anything. No topic MDX, assessment or manifest row was edited; figure ids, alt text and
-  manifest rows are unchanged.
+- Shipped / changed: Redrew GENG-301 Unit 4's six placed SVG schematics to the layered Feature 032 standard with regenerated dark twins, refreshed G2 evidence, a stale-G3 tracker row and a job PHR; all content gates pass.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - GENG-301 is an English-only course (no UR docs, `translation_status: draft`); there are no
-    `.ur.svg` twins and no old `.ur.svg` labels to rebuild from. The Urdu translation job must build
-    `.ur.svg` twins from these new drawings with `scripts/mirror-figure-rtl.mjs`.
-  - The four placed illustrations (fig-U4-7 to fig-U4-10) are raster `.webp` and were left untouched,
-    as the brief requires; they are still absent from the frozen content-spec figure plan (owner ruling).
-  - G3 remains unticked and unsigned (ADR-0019); a fresh independent G3 run is needed, and narrow/A4
-    render inspection is still pending a host with the deployed build.
+  - No Urdu mirror exists for GENG-301 (English-only, draft); the translation job must build `.ur.svg` twins from these new drawings with `scripts/mirror-figure-rtl.mjs`.
+  - fig-U4-7…10 are raster illustrations left untouched per the brief; they are still absent from the frozen content-spec figure plan (owner ruling, spec not edited).
+  - G3 is still unticked/unsigned (ADR-0019) and a fresh independent run plus narrow/A4 render inspection remain pending; the deployed build lags HEAD.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
