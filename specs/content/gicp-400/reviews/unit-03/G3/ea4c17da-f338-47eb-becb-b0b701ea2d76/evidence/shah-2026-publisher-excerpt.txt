@@ -1,0 +1,23 @@
+# Shah (2026) publisher-page check (G3 evidence)
+
+Reviewer: agent:claude-crew
+Run ID: ea4c17da-f338-47eb-becb-b0b701ea2d76
+Date: 2026-12-13
+
+Retrieval: https://www.ips.org.pk/policy-perspectives-volume-23-issue-2-2026/ -> HTTP 200
+(2026-12-13). DOI https://doi.org/10.13169/polipers.23.2.ra4 -> HTTP 403 (ScienceOpen host);
+the publisher page is the obtainable record.
+
+## Publisher summary (verbatim excerpt)
+
+... The Objectives Resolution, passed by Pakistan’s first Constituent Assembly on March 12, 1949, has served as the symbolic core of Pakistan’s constitutional journey. From the Darshan Masih Case to numerous suo moto cases before the courts today, the Objectives Resolution has exerted a profound influence on how fundamental rights are perceived and adjudicated. Despite its central role as a constitutional grundnorm, its impact has received insufficient scholarly attention, resulting in a fragmented and often confusing understanding of its significance. The paper “ The Objectives Resolution – An Unfulfilled Objective? An Analysis of Its Constitutional and Judicial Impact in Pakistan Since 1949 ” seeks to examine the true constitutional importance of the Objectives Resolution, its influence on the jurisprudence of Pakistan’s courts, and its continuing relevance to future constitutional debates and developments in Pakistan. Author: Syed Muaz Shah, LLM International Law, Geneva Graduate Institute, Geneva, Switzerland; Quran Covenant Research Center, Islamabad, Pakistan; Centre for Islamic Law & Human Rights, Karachi, Pakistan. https://doi.org/10.13169/polipers.23.2.ra4 In academic and intellectual discourse, disagreement with scientific theories is not only expected but often encouraged as part of the pursuit of knowledge. However, in certain cultural contexts, such disagreements can take on a personal and confrontational tone, where academics advocating for or against a theory become targets of coercion or ad hominem attacks. ...
+
+## Consequence for unit 3
+
+The unit uses Shah (2026) once, at topic-01.mdx:85, for the reading that the Objectives
+Resolution served as a constitutional compass / continuing constitutional reference point.
+The publisher summary supports that reading. The unit's dates, preambles and Article 2A
+claims are checked against the bound 1973 Constitution text and the parliamentary
+history, not against Shah. The full article text was not obtainable from this host, and
+the unit's sources file discloses the DOI failure under Consultation limits rather than
+under ## Unverifiable sources. The reliance is within the publisher summary's scope.
