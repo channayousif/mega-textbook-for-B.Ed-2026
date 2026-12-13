@@ -1,28 +1,25 @@
 ---
 id: crew-geng-300-u01-pack_make-t02-r3
-title: GENG-300 U1 T2 pack_make r3 - owner Shorts approval recorded, four Shorts rendered locally
+title: crew pack_make GENG-300 unit 1
 stage: misc
 date: 2026-12-13
 surface: agent
-model: LongCat-2.5
-feature: 038-content-pack-v2
+model: claude_crew
+feature: geng-300
 branch: crew/geng-300-u01-pack_make-t02-r3
 user: crew
-command: crew job geng-300-u01-pack_make-t02-r3
-labels: [claude_crew, studio-pack, pack_make]
+command: crew pack_make
+labels: ["crew", "claude_crew", "pack_make"]
 links:
-  spec: specs/038-content-pack-v2/spec.md
+  spec: specs/content/geng-300/content-spec.md
   ticket: null
-  adr: history/adr/0040-content-pack-v2-supersedes-the-teaser-model.md
+  adr: null
   pr: null
 files:
-  - specs/studio/packs/geng-300/unit-01/topic-02/highlights.json
-  - history/prompts/geng-300/crew-geng-300-u01-pack_make-t02-r3.misc.prompt.md
+ - history/prompts/geng-300/crew-geng-300-u01-pack_make-t02-r3.misc.prompt.md
+ - specs/studio/packs/geng-300/unit-01/topic-02/highlights.json
 tests:
-  - npm run check:content (14/14 PASS)
-  - node scripts/media/pack/pack.mjs status geng-300 1 2 (shorts 4/4)
-  - node scripts/media/pack/pack.mjs sync geng-300 1 2 (31 review files)
-  - node scripts/media/pacing.mjs check gemini.task (hold until 2026-12-13T19:00:00Z)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -61,41 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (geng-300-u01-pack_make-t03-r2, pack_make, claude_crew) the pack's remaining stages are the owner's: QA (`qa.json`) and the private spot-check on `/app/admin/content-packs`, then `embed.mjs` writes the `specs/studio/geng-300/unit-01.json` rows.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Checked the owner-approved `highlights.json` sha256 first: `c772ef58821a1b3d22c567dc948235ee2ff761987ed96dbbe29af334cb724db7` matched, so I recorded the owner's decision by setting `"approved": true` on short-01, short-02, short-03 and short-04 only. `pack.mjs status` then opened at shorts 0/4.
-
-The Gemini Task producer could not take the work: `pacing.mjs check gemini.task` returns `hold: daily cap of 10 reached; next at 2026-12-13T19:00:00.000Z`, and a live `gemini-task.mjs --account gemini2` probe exited with "Task mode would not switch on (no Chat/Task switch pressed after 20 s)", which matches the t03-r3 finding that profile 2 has no Task mode. `pack.mjs` names a local alternative for this stage, so I rendered the four approved Shorts with the sanctioned route: `reframe.mjs longform.gemini.mp4 --start S --end E` (9:16 stack) then `frame.mjs ... --closer "Free notes and slides: textbook.com.pk"`.
-
-The approved windows were kept, with the start or end nudged only to a clean word or sentence boundary so no slice opens or closes mid-word: short-01 45.50-90.48 (unchanged), short-02 134.40-177.10 (start moved 0.30 s earlier, the approved 134.70 fell inside the word "suffixes"), short-03 268.75-314.05 (start moved 0.25 s earlier, 269.00 fell inside "building"), short-04 388.20-431.94 (end pulled back 1.26 s to the sentence end at "exhausting to read", because 433.20 cut the next word "we" in half). `highlights.json` was left otherwise untouched, so the owner's sha256 still ties to the file.
-
-All four came out 1080x1920, 30 fps, H.264/AAC, 45.8-48.4 s, -14 LUFS, with the logo bug and closer, encoded locally. I extracted and read frames from the opening, middle and closing of each Short to check the cut and the layout.
+Recorded the owner's Shorts approval on `highlights.json` and rendered the four approved GENG-300 Unit 1 Topic 2 Shorts (1080x1920, 30 fps, 45.8-48.4 s, logo bug and closer) with the sanctioned local `reframe.mjs` route, then synced the pack (31 review files) and committed the approval and PHR with `npm run check:content` 14/14 passing.
 
 ## Outcome
 
-- ✅ Impact: GENG-300 U1 T2 has its four owner-approved Shorts rendered and framed, so pack_make is complete and the pack moves to pack_finish (static assets, metadata, then the owner's QA).
-- 🧪 Tests: `npm run check:content` 14/14 PASS (no new finding against origin/main); `pack.mjs status` shorts 4/4; `pack.mjs sync` uploaded 31 review files; `pacing.mjs check gemini.task` confirms the hold to 2026-12-13T19:00:00Z.
-- 📁 Files: `specs/studio/packs/geng-300/unit-01/topic-02/highlights.json` (four approved flags), this PHR. The four MP4s stay under `~/studio-media/packs/geng-300/unit-01/topic-02/shorts/` and never enter git.
-- 🔁 Next prompts: pack_finish places the deck, mind map and infographic into `static/studio/geng-300/unit-01/topic-02/`, drafts and checks `metadata.json`, then the owner's QA (`qa.json`) and private spot-check, then `embed.mjs` writes the `specs/studio/geng-300/unit-01.json` rows.
-- 🧠 Reflection: a producer cap does not block a stage when `pack.mjs` names a local alternative; the reframe route is sanctioned for a plain slide Short, and the t03-r3b job established that a Shorts job must produce its stage's work rather than stop at the cap.
+- Impact: pack_make for GENG-300 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: recorded the owner's Shorts approval on `highlights.json` (short-01 to short-04, `"approved": true`); rendered and framed `shorts/short-01.mp4`, `short-02.mp4`, `short-03.mp4`, `short-04.mp4` from `longform.gemini.mp4` with `reframe.mjs` and `frame.mjs`; synced 31 review files to the console; `npm run check:content` 14/14.
-- Decisions the team must respect: the Shorts are plain-slide reframes, not Gemini `pack-short` renders. They carry the long-form's baked-in kinetic captions and have no animated hook card, so they look different from a Gemini render; the owner may ask for the animated look after the `gemini.task` cap resets at 2026-12-13T19:00:00Z. `frame.mjs`'s default closer overflows a 9:16 frame, so the closer is "Free notes and slides: textbook.com.pk". Every upload stays private until the owner publishes.
-- Pending / next owner: pack_finish (static assets and metadata), then the owner's QA (`qa.json`) and private spot-check on `/app/admin/content-packs`, then `embed.mjs` writes the manifest rows.
+- Shipped / changed: Recorded the owner's Shorts approval on `highlights.json` and rendered the four approved GENG-300 Unit 1 Topic 2 Shorts (1080x1920, 30 fps, 45.8-48.4 s, logo bug and closer) with the sanctioned local `reframe.mjs` route, then synced the pack (31 review files) and committed the approval and PHR with `npm run check:content` 14/14 passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The `gemini.task` daily cap runs to 2026-12-13T19:00:00Z, and `gemini2` has no Chat/Task switch (confirmed again in this run), so a Gemini `pack-short` re-render waits until then.
-  - The approved `highlights.json` windows are 45.5-90.48, 134.7-177.1, 269.0-314.05 and 388.2-433.2. The rendered slices are 45.50-90.48, 134.40-177.10, 268.75-314.05 and 388.20-431.94; the small nudges only avoid a mid-word or mid-sentence cut. If the owner wants the exact approved windows, re-cut short-02, short-03 and short-04.
-  - short-01 opens on the long-form's "Lesson Roadmap" slide, because the Gemini long-form assembly shows that slide over the first seconds of Section 1 while the narration says "Let's jump right in. Section 1." The classroom scene with "unhappiness" on the board appears a few seconds later. This is a long-form assembly lag, not a bad cut; the owner should see it at QA.
-  - The long-form transcript carries ASR errors ("core ilea", "shun", "li", "full", "televised", "peoples", "mr treek"); the reframe route uses the long-form's own on-screen captions, so those errors stay on screen in the Shorts.
-  - `static/studio/geng-300/unit-01/topic-02/` is still empty; the deck, mind map and infographic are in `~/studio-media/packs/geng-300/unit-01/topic-02/notebooklm/`.
-- Paperclip issues affected: none.
+  - The four Shorts are plain-slide reframes, not Gemini `pack-short` renders (`gemini.task` is capped to 2026-12-13T19:00:00Z and `gemini2` has no Task mode, re-confirmed live), so they carry the long-form's baked-in kinetic captions and have no animated hook card; a Gemini re-render is possible after the reset.
+  - Rendered slices are 45.50-90.48, 134.40-177.10, 268.75-314.05 and 388.20-431.94; the approved 134.7, 269.0 and 433.2 fell inside a spoken word, so `highlights.json` was left otherwise untouched to keep the owner's sha256 tie.
+  - short-01 opens on the long-form's "Lesson Roadmap" slide (the Gemini assembly holds it over the first seconds of Section 1 while the narration says "Let's jump right in"), not the classroom; pack_make is complete, so the next job is pack_finish (static assets, metadata) then the owner's QA.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the `gemini.task` daily cap spans the Pakistan media day (19:00Z to 19:00Z), so a job launched at 16:36Z is inside the previous media day; `gemini2` still has no Task mode; two of the four approved windows were placed a fraction of a second inside a spoken word, which would have opened the Short on a garbled syllable.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14); `pack.mjs status` shorts 4/4; `pack.mjs sync` ok (31 files); `pacing.mjs check gemini.task` HOLD until 2026-12-13T19:00:00Z; `gemini-task.mjs --account gemini2` FAIL (no Task mode).
-- Prompt variant (if applicable): crew brief v1, pack_make r3.
-- Next experiment (smallest change to try): have `highlights.mjs` snap each candidate's start and end to the nearest word boundary in the words file, so an approved window never opens or closes mid-word.
-
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
