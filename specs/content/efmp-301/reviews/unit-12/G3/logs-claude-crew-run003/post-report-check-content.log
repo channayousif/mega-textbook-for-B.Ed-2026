@@ -1,0 +1,22 @@
+
+> bed-mega-textbook@0.1.0 check:content
+> node scripts/run-gates.mjs content
+
+Running 14 content gates
+
+  validate:content        PASS  2.5s
+  check:pipeline-gate     PASS  69.6s
+  check:depth-gate        PASS  1.1s
+  check:figures           PASS  4.0s
+  check:svg-style         PASS  1.3s
+  check:no-em-dash        PASS  1.8s
+  check:no-answer-keys    PASS  1.5s
+  check:concept-graph     PASS  1.0s
+  check:bloom-bands       PASS  0.5s
+  check:source-floor      PASS  0.5s
+  check:licence           PASS  0.8s
+  licence:map:check       PASS  0.6s
+  check:content-status    PASS  1.6s
+  check:docs-sync         PASS  0.3s
+
+All content gates passed.
