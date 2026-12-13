@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "GICP-400",
+  "unit_no": 4,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/gicp-400/unit-04",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U4-1",
+    "fig-U4-2",
+    "fig-U4-3",
+    "fig-U4-4",
+    "fig-U4-5",
+    "fig-U4-6"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/gicp-400/unit-04/fig-U4-2.svg",
+    "topic-02: visible image did not load: /img/figures/gicp-400/unit-04/fig-U4-4.svg",
+    "topic-03: visible image did not load: /img/figures/gicp-400/unit-04/fig-U4-6.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-13T14:17:36.955Z"
+}
