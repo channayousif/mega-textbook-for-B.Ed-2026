@@ -3,7 +3,9 @@
 > **Scope**: Document decision clusters, not individual technology choices. Group related decisions that work together (e.g., "Frontend Stack" not separate ADRs for framework, styling, deployment).
 
 - **Status:** Accepted by owner instruction on 2026-10-26 ("start the work on plan", approving the
-  video-studio integration plan of 2026-10-25)
+  video-studio integration plan of 2026-10-25); amended by [ADR-0040](0040-content-pack-v2-supersedes-the-teaser-model.md)
+  (2026-11-28) so the Remotion project and Kaggle render job also serve pack compositions in any
+  locale
 - **Date:** 2026-10-26
 - **Feature:** 027-video-studio (detailed specs VS-001 to VS-004 under `video-studio/specs/`)
 - **Context:** Most of the audience finds content on YouTube, Instagram, Facebook and TikTok, not
