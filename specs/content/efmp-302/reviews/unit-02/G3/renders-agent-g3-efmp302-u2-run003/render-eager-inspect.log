@@ -1,0 +1,67 @@
+### render-eager-inspect  EFMP-302 Unit 2 (G3 run003)
+### base: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T09:03:26.710Z
+### method: every .figure img forced loading=eager and scrolled into view, then naturalWidth measured;
+###         this removes the lazy-load false positive that makes scripts/render-inspect.mjs exit 1 here.
+
+===== A. DESKTOP 1280x900 (eager) =====
+
+-- index: imgs=0 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- topic-01: imgs=5 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-302/unit-02/fig-U2-10.webp natural=1376x768 shown=true alt="A mathematics teacher reads test marks aloud to a Class 8 girls' class"
+   img /img/figures/efmp-302/unit-02/fig-U2-1.svg natural=244x150 shown=true alt="Table comparing personal morality, the law and professional ethics by "
+   img /img/figures/efmp-302/unit-02/fig-U2-1.dark.svg natural=244x150 shown=false alt="Table comparing personal morality, the law and professional ethics by "
+   img /img/figures/efmp-302/unit-02/fig-U2-2.svg natural=234x150 shown=true alt="Concept map with trust at the centre and four branches showing what pu"
+   img /img/figures/efmp-302/unit-02/fig-U2-2.dark.svg natural=234x150 shown=false alt="Concept map with trust at the centre and four branches showing what pu"
+   heading order: no skipped levels
+
+-- topic-02: imgs=5 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-302/unit-02/fig-U2-11.webp natural=1376x768 shown=true alt="A biology teacher stands at the centre of four small scenes showing th"
+   img /img/figures/efmp-302/unit-02/fig-U2-3.svg natural=244x150 shown=true alt="Table of the four domains of a teacher's code of conduct - students, p"
+   img /img/figures/efmp-302/unit-02/fig-U2-3.dark.svg natural=244x150 shown=false alt="Table of the four domains of a teacher's code of conduct - students, p"
+   img /img/figures/efmp-302/unit-02/fig-U2-4.svg natural=234x150 shown=true alt="Four nested circles showing personal values inside school policy insid"
+   img /img/figures/efmp-302/unit-02/fig-U2-4.dark.svg natural=234x150 shown=false alt="Four nested circles showing personal values inside school policy insid"
+   heading order: no skipped levels
+
+-- topic-03: imgs=5 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-302/unit-02/fig-U2-12.webp natural=1376x768 shown=true alt="In a busy school corridor, a group of boys crowd a smaller boy whose b"
+   img /img/figures/efmp-302/unit-02/fig-U2-5.svg natural=254x150 shown=true alt="Flowchart of Rest's four components - sensitivity, judgement, motivati"
+   img /img/figures/efmp-302/unit-02/fig-U2-5.dark.svg natural=254x150 shown=false alt="Flowchart of Rest's four components - sensitivity, judgement, motivati"
+   img /img/figures/efmp-302/unit-02/fig-U2-6.svg natural=266x150 shown=true alt="Flowchart of the four-step ethical decision framework drawn as a loop "
+   img /img/figures/efmp-302/unit-02/fig-U2-6.dark.svg natural=266x150 shown=false alt="Flowchart of the four-step ethical decision framework drawn as a loop "
+   heading order: no skipped levels
+
+-- topic-04: imgs=5 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-302/unit-02/fig-U2-13.webp natural=1376x768 shown=true alt="A teacher sits alone at her desk after school, comparing a pupil's ess"
+   img /img/figures/efmp-302/unit-02/fig-U2-7.svg natural=244x150 shown=true alt="Table of four classroom dilemma types - grading fairness, confidential"
+   img /img/figures/efmp-302/unit-02/fig-U2-7.dark.svg natural=244x150 shown=false alt="Table of four classroom dilemma types - grading fairness, confidential"
+   img /img/figures/efmp-302/unit-02/fig-U2-8.svg natural=244x150 shown=true alt="Diagram of one plagiarism dilemma worked through the four steps - Empa"
+   img /img/figures/efmp-302/unit-02/fig-U2-8.dark.svg natural=244x150 shown=false alt="Diagram of one plagiarism dilemma worked through the four steps - Empa"
+   heading order: no skipped levels
+
+-- unit-assessment: imgs=0 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: imgs=0 visibleBroken=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== C. A4 PRINT 680x960 (eager) =====
+
+-- index @print: figureImgs=0 clipped=0 answerHeadings=[]
+
+-- topic-01 @print: figureImgs=5 clipped=0 answerHeadings=[]
+
+-- topic-02 @print: figureImgs=5 clipped=0 answerHeadings=[]
+
+-- topic-03 @print: figureImgs=5 clipped=0 answerHeadings=[]
+
+-- topic-04 @print: figureImgs=5 clipped=0 answerHeadings=[]
+
+-- unit-assessment @print: figureImgs=0 clipped=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: figureImgs=0 clipped=0 answerHeadings=["Marking the unit assessment​"]
+
+### finished: 2026-12-13T09:04:26.529Z
+### defects: 0

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "base": "https://textbook.com.pk",
+  "viewport": "1280x900",
+  "generated_at": "2026-12-13T08:53:49.161Z",
+  "note": "layout-shift entries with hadRecentInput=false; PerformanceObserver installed before navigation; networkidle + 2.5s; no scrolling",
+  "pages": [
+    {
+      "page": "index",
+      "shifts": [
+        {
+          "v": 0.000229,
+          "t": 181,
+          "src": ":"
+        },
+        {
+          "v": 0.000102,
+          "t": 214,
+          "src": "DIV:theme-layout-navbar-right navbar__items "
+        },
+        {
+          "v": 0.036756,
+          "t": 840,
+          "src": "FOOTER:theme-layout-footer footer footer--dark"
+        },
+        {
+          "v": 0.001748,
+          "t": 903,
+          "src": "DIV:theme-layout-navbar-right navbar__items "
+        }
+      ]
+    },
+    {
+      "page": "topic-01",
+      "shifts": [
+        {
+          "v": 0.00073,
+          "t": 181,
+          "src": "DIV:root_RQp6"
+        },
+        {
+          "v": 0.001748,
+          "t": 552,
+          "src": "DIV:theme-layout-navbar-right navbar__items "
+        }
+      ]
+    }
+  ]
+}
