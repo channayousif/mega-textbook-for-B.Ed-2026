@@ -1,0 +1,5 @@
+deployed SHA: 74233ba533ac6e68d5d5240a7cb154158864d294
+HEAD: 7dceeac73f4ae2ab4fcdcb9aff26179b2f380267
+command: git diff --quiet "$(cat ~/deploy/deployed-sha)" HEAD -- docs/semester-1/gqur-300/unit-06 static/img/figures/gqur-300/unit-06/
+diff exit: 0
+conclusion: empty diff, so the production build at the deployed SHA is the rendered input for this unit
