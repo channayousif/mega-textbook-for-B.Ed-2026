@@ -3,7 +3,7 @@
   "candidates": [
     {
       "id": "short-01",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "\"Unhappiness\" has three parts. Here is how a Class 7 pupil broke it open.",
       "heading": "English builds its words from parts",
@@ -19,7 +19,7 @@
     },
     {
       "id": "short-02",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Four processes build English words. Here is each one in one line.",
       "heading": "The four word-formation processes",
@@ -35,7 +35,7 @@
     },
     {
       "id": "short-03",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Four sentence structures, and the test for each one takes five seconds.",
       "heading": "The four sentence structures",
@@ -51,7 +51,7 @@
     },
     {
       "id": "short-04",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Myth or fact? Longer sentences are better sentences.",
       "heading": "The misconception: longer is not better",
