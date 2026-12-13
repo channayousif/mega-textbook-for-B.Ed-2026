@@ -274,17 +274,17 @@ export async function postVideo(platform, file, { caption, title = '', vertical 
  */
 /**
  * Paced per platform (scripts/media/pacing.mjs, D-2026-0100): media hours (never 09:00-15:00 PKT), a gap of about two
- * hours and three posts a day per platform. A hold throws with its reset time; publishPost keeps
+ * hours and three posts a day per platform, plus one slot kept for the daily update card (D-2026-0112). A hold throws with its reset time; publishPost keeps
  * that platform as failed and the next run retries it. Drafts post nothing public and are not paced.
  */
-export async function paceSocial(platform, { pace: paceFn = pace, record = paceRecord } = {}) {
+export async function paceSocial(platform, { pace: paceFn = pace, record = paceRecord, slot = null } = {}) {
   const channel = `social.${platform}`;
-  await paceFn(channel, 1);
-  record(channel, 1);
+  const d = await paceFn(channel, 1, slot ? { slot } : {});
+  record(channel, 1, d?.slot ? { slot: d.slot } : {});
 }
 
-export async function postImage(platform, { file, imageUrl, caption, altText }) {
-  await paceSocial(platform);
+export async function postImage(platform, { file, imageUrl, caption, altText, slot = null }) {
+  await paceSocial(platform, { slot });
   if (platform === 'facebook') {
     const m = token('meta');
     const r = (await call(`https://graph.facebook.com/${GRAPH}/${m.page_id}/photos`, { method: 'POST', body: facebookPhotoForm(imageUrl, caption, m.page_token) })).body;
