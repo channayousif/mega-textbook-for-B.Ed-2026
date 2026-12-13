@@ -16,12 +16,12 @@ links:
   adr: null
   pr: null
 files:
-  - history/prompts/032-textbook-visuals/20261442-giss-401-u01-flashcards.green.prompt.md
-  - history/prompts/giss-401/crew-giss-401-u01-flashcards.misc.prompt.md
-  - specs/studio/flashcards-needed.json
-  - specs/studio/flashcards/giss-401/unit-01.json
+ - history/prompts/032-textbook-visuals/20261442-giss-401-u01-flashcards.green.prompt.md
+ - history/prompts/giss-401/crew-giss-401-u01-flashcards.misc.prompt.md
+ - specs/studio/flashcards-needed.json
+ - specs/studio/flashcards/giss-401/unit-01.json
 tests:
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -59,10 +59,10 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (giss-401-u01-illustrate, illustrate, agy) When quota resets, rerun scripts/generate-illustration.mjs for GISS-401 1 (scenes and --banner), inspect and place images, then run prepare-gate-evidence and repoint tasks.md.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the 19-card bilingual GISS-401 Unit 1 flashcard deck and regenerated flashcards-needed.json, all 14
-content gates green, committed on the branch.
+Authored and committed the 19-card bilingual GISS-401 Unit 1 flashcard deck and removed `giss-401/1` from `specs/studio/flashcards-needed.json`, with all 14 content gates green.
 
 ## Outcome
 
@@ -74,16 +74,13 @@ content gates green, committed on the branch.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the 19-card bilingual GISS-401 Unit 1 flashcard deck and regenerated
-  flashcards-needed.json, all 14 content gates green, committed on the branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything.
+- Shipped / changed: Authored and committed the 19-card bilingual GISS-401 Unit 1 flashcard deck and removed `giss-401/1` from `specs/studio/flashcards-needed.json`, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 1 G3 is an advisory pass but open and unsigned, and G4 ur-translation and G5 ur-review are open.
-    The illustration manifests remain at prompt-only and the Urdu topic files still carry the English
-    FIGURE markers for fig-U1-6/7; the illustrate job must mirror the `<Figure>` into Urdu and translate the
-    alt text.
+  - Unit 1 G3 is an advisory pass but open and unsigned, and G4 ur-translation and G5 ur-review are open; the deck certifies nothing.
+  - Illustration manifests are still `prompt-only` and the Urdu topics still carry the English FIGURE markers for fig-U1-6/7, so the illustrate job must mirror the `<Figure>` into Urdu and translate the alt text.
+  - Topic 1.2 has more than ten bold terms; Aqaid, Iman, Iman-e-Mujmal and Iman-e-Mufassal were left out under the 10-card cap and are the candidates if a later job raises it.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
