@@ -1,0 +1,94 @@
+{
+ "course": "GICT-300",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Operating system", "definition": "The software that manages the computer's hardware resources, provides the user-interface components and provides the platform on which applications run." },
+    { "term": "Manages resources", "definition": "The operating system's work of dividing the processor, memory and other resources among programs, and policing the boundary so one program cannot walk over another's work." },
+    { "term": "Time sharing", "definition": "Running one process, then stopping it and running another, so that one processor creates the illusion of many; the technique behind every desktop that juggles several programs at once." },
+    { "term": "Batch", "definition": "An operating system that runs collected jobs one after another without user interaction, the historical pattern of early business computing such as a day's payroll." },
+    { "term": "Real-time", "definition": "An operating system that must respond within a strict time limit, such as a patient monitor or a car's engine controller, which cannot wait for a convenient turn." },
+    { "term": "Distributed", "definition": "An operating system that spreads its work across several connected machines, as a university's records system may run on several servers at once." },
+    { "term": "Mobile", "definition": "An operating system designed around touch, a small screen and a battery that must last the day, such as Android or iOS." },
+    { "term": "Virtualisation", "definition": "The underlying trick by which the operating system creates the illusion of many processors when there is only one, by running one process and then another." }
+   ],
+   "ur": [
+    { "term": "آپریٹنگ سسٹم", "definition": "وہ سافٹ ویئر جو کمپیوٹر کے ہارڈ ویئر وسائل کا انتظام کرتا ہے، صارف انٹرفیس کے حصے فراہم کرتا ہے اور ایپلیکیشنوں کے چلنے کا پلیٹ فارم دیتا ہے۔" },
+    { "term": "وسائل کا انتظام", "definition": "آپریٹنگ سسٹم کا وہ کام جو پروسیسر، میموری اور دیگر وسائل کو پروگراموں میں بانٹتا ہے اور سرحد کی نگرانی کرتا ہے تاکہ کوئی پروگرام کسی دوسرے کے کام پر نہ چڑھ سکے۔" },
+    { "term": "ٹائم شیئرنگ", "definition": "ایک پروسیس چلا کر اسے روک کر دوسرا چلانا، جس سے ایک پروسیسر ایک سے زیادہ پروسیسرز کا وہم پیدا کرتا ہے؛ یہی تکنیک ہر ایسے ڈیسک ٹاپ کے پیچھے ہے جو ایک ساتھ کئی پروگرام سنبھالتا ہے۔" },
+    { "term": "بیچ", "definition": "ایک آپریٹنگ سسٹم جو اکٹھے کیے گئے کاموں کو صارف کی مداخلت کے بغیر ایک کے بعد ایک چلاتا ہے، جیسے ابتدائی کاروباری کمپیوٹنگ میں دن بھر کے تنخواہوں کے حساب کا کام۔" },
+    { "term": "ریئل ٹائم", "definition": "ایک آپریٹنگ سسٹم جسے سخت وقت کی حد کے اندر جواب دینا ضروری ہوتا ہے، جیسے مریض کی نگرانی والی مشین یا گاڑی کا انجن کنٹرولر، جو مناسب باری کا انتظار نہیں کر سکتا۔" },
+    { "term": "ڈسٹریبیوٹڈ", "definition": "ایک آپریٹنگ سسٹم جو اپنا کام کئی جڑی ہوئی مشینوں پر پھیلا دیتا ہے، جیسے کسی یونیورسٹی کا ریکارڈ نظام کئی سروروں پر ایک ساتھ چل سکتا ہے۔" },
+    { "term": "موبائل", "definition": "ایک آپریٹنگ سسٹم جو ٹچ، چھوٹی اسکرین اور اس بیٹری کے گرد ڈیزائن کیا جاتا ہے جسے پورا دن چلنا ہوتا ہے، جیسے اینڈرائیڈ یا iOS۔" },
+    { "term": "ورچوئلائزیشن", "definition": "وہ بنیادی تکنیک جس سے آپریٹنگ سسٹم ایک پروسیسر ہوتے ہوئے بھی کئی پروسیسرز کا وہم پیدا کرتا ہے، یعنی ایک پروسیس چلا کر اسے روک کر دوسرا چلانا۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "File", "definition": "A named collection of data stored by the operating system, such as a document, a photo, a spreadsheet or a program." },
+    { "term": "Name and extension", "definition": "The two parts of a file's name: what it is called and, from its extension, usually what kind of thing it is, as '.xlsx' marks a spreadsheet and '.pdf' a document ready to print." },
+    { "term": "Folder path", "definition": "Where a file lives, expressed as the folders that contain it, such as a file inside 'Records', inside 'Exams', inside 'Term-1'." },
+    { "term": "Metadata", "definition": "The information the operating system keeps about a file: its size, when it was created, when it was last changed and who may open it." },
+    { "term": "File management", "definition": "The operating system's services for creating, naming, renaming, moving, copying and deleting files, keeping the folder tree and tracking where each file's bytes sit on the disk." },
+    { "term": "Process", "definition": "A program in execution, a running program with its address space, its registers and the list of files it currently has open." },
+    { "term": "Address space", "definition": "The memory a process can use, holding its instructions, its data and its stack." },
+    { "term": "Running", "definition": "The process state in which the process is executing instructions on the processor." },
+    { "term": "Ready", "definition": "The process state in which the process could run, but the operating system has chosen someone else for the moment." },
+    { "term": "Blocked", "definition": "The process state in which the process has started an operation, such as reading from a disk, and cannot usefully continue until it finishes." }
+   ],
+   "ur": [
+    { "term": "فائل", "definition": "ڈیٹا کا ایک نام والا مجموعہ جو آپریٹنگ سسٹم محفوظ کرتا ہے، جیسے کوئی دستاویز، تصویر، اسپریڈ شیٹ یا پروگرام۔" },
+    { "term": "نام اور ایکسٹینشن", "definition": "فائل کے نام کے دو حصے: اسے کیا کہا جاتا ہے، اور ایکسٹینشن سے عام طور پر یہ کس قسم کی چیز ہے، جیسے '.xlsx' اسپریڈ شیٹ کی علامت ہے اور '.pdf' پرنٹ کے لیے تیار دستاویز۔" },
+    { "term": "فولڈر کا راستہ", "definition": "فائل کہاں رہتی ہے، ان فولڈروں کی صورت میں جو اسے آپس میں رکھتے ہیں، جیسے 'Records' کے اندر، 'Exams' کے اندر، 'Term-1' کے اندر۔" },
+    { "term": "میٹا ڈیٹا", "definition": "وہ معلومات جو آپریٹنگ سسٹم فائل کے بارے میں رکھتا ہے: اس کا سائز، کب بنی، کب آخری بار بدلی، اور اسے کون کھول سکتا ہے۔" },
+    { "term": "فائل مینجمنٹ", "definition": "آپریٹنگ سسٹم کی وہ خدمات جو فائلیں بنانا، نام دینا، نام بدلنا، منتقل کرنا، کاپی کرنا اور ڈیلیٹ کرنا، فولڈر کا درخت قائم رکھنا، اور ہر فائل کے بائٹس ڈسک پر کہاں بیٹھے ہیں اس کا ریکارڈ رکھنا۔" },
+    { "term": "پروسیس", "definition": "چلتا ہوا پروگرام، یعنی ایک ایسا پروگرام جو عمل میں ہو، اپنے ایڈریس اسپیس، اپنے رجسٹرز اور اُس وقت کھلی فائلوں کی فہرست کے ساتھ۔" },
+    { "term": "ایڈریس اسپیس", "definition": "وہ میموری جو کوئی پروسیس استعمال کر سکتی ہے، جس میں اس کے احکام، اس کا ڈیٹا اور اس کا اسٹیک شامل ہیں۔" },
+    { "term": "چلتی", "definition": "پروسیس کی وہ حالت جس میں پروسیس پروسیسر پر احکام چلا رہی ہوتی ہے۔" },
+    { "term": "تیار", "definition": "پروسیس کی وہ حالت جس میں پروسیس چل سکتی ہے، مگر آپریٹنگ سسٹم نے اس وقت کسی اور کو چنا ہے۔" },
+    { "term": "بلاک", "definition": "پروسیس کی وہ حالت جس میں پروسیس نے کوئی عمل شروع کیا ہے، مثلاً ڈسک سے پڑھنا، اور جب تک وہ مکمل نہ ہو اس کا کوئی کام آگے نہیں بڑھ سکتا۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Device driver", "definition": "A small piece of system software written for one specific device that translates an application's request into that device's own commands." },
+    { "term": "Buffer", "definition": "A small holding area in memory where the operating system parks data in transit, so the first part of a print job can sit there while the application moves on and the slow printer catches up." },
+    { "term": "Spooling", "definition": "The same holding idea at larger scale: print jobs queue up one after another, so several people can click Print at once and the pages still come out in order." },
+    { "term": "Application", "definition": "A program that asks the operating system for an ordinary service, such as printing a page, and never addresses the device directly." },
+    { "term": "Diagnostic ladder", "definition": "The input/output chain used to place a fault: is it the device, the driver or the application? Naming the rung turns a shrug into a plan." }
+   ],
+   "ur": [
+    { "term": "ڈیوائس ڈرائیور", "definition": "سسٹم سافٹ ویئر کا ایک چھوٹا ٹکڑا جو کسی ایک مخصوص ڈیوائس کے لیے لکھا جاتا ہے اور ایپلیکیشن کی درخواست کو اسی ڈیوائس کے اپنے احکام میں بدل دیتا ہے۔" },
+    { "term": "بفر", "definition": "میموری میں ڈیٹا عارضی طور پر رکھنے کی چھوٹی جگہ جہاں آپریٹنگ سسٹم سفر کے دوران ڈیٹا رکھ دیتا ہے، تاکہ پرنٹ کے کام کا پہلا حصہ وہاں بیٹھ کر ایپلیکیشن آگے بڑھ سکے اور سست پرنٹر اپنا کام پورا کرے۔" },
+    { "term": "اسپولنگ", "definition": "یہی خیال بڑے پیمانے پر: پرنٹ کے کام ایک کے بعد ایک قطار میں لگ جاتے ہیں، اسی لیے کئی لوگ ایک ساتھ پرنٹ دبا سکتے ہیں اور صفحات پھر بھی ترتیب سے نکلتے ہیں۔" },
+    { "term": "ایپلیکیشن", "definition": "وہ پروگرام جو آپریٹنگ سسٹم سے کوئی عام خدمت مانگتی ہے، جیسے کوئی صفحہ پرنٹ کروانا، اور کبھی براہ راست ڈیوائس کو پتہ نہیں بھیجتی۔" },
+    { "term": "تشخیص کی سیڑھی", "definition": "ان پٹ آؤٹ پٹ زنجیر کا وہ استعمال جو خرابی کی جگہ طے کرتا ہے: مسئلہ ڈیوائس میں ہے، ڈرائیور میں ہے، یا ایپلیکیشن میں؟ کڑی پہچاننے سے لاعلمی کے بجائے حل کا منصوبہ بنتا ہے۔" }
+   ]
+  },
+  "4": {
+   "en": [
+    { "term": "Kernel", "definition": "The core of the operating system: the first major program the machine loads after the start-up instructions, and the part that never stops running." },
+    { "term": "Hardware", "definition": "The processor, memory, disk and devices, which sit at the bottom of the system's layers." },
+    { "term": "Applications", "definition": "The programs you use, which sit at the top of the system's layers." },
+    { "term": "Shell and utilities", "definition": "The parts of the operating system you see and click, such as the desktop, the file window and the settings screens, which sit between the applications and the kernel." },
+    { "term": "Scheduling", "definition": "The kernel's work of deciding which process runs next and for how long." },
+    { "term": "Memory management", "definition": "The kernel's work of handing each process its address space and keeping processes out of one another's way, so one crashing program does not take the machine with it." },
+    { "term": "Device control", "definition": "The kernel's supervision of every driver, through which all device traffic passes." },
+    { "term": "System call", "definition": "One of the small, well-guarded doorways through which an application requests a service, such as opening a file, instead of touching hardware itself." },
+    { "term": "Operating system", "definition": "The whole package of kernel plus shell plus utilities; the kernel is the essential core within it, and the familiar desktops built on Linux bundle that kernel with shells and utilities to make a complete operating system." }
+   ],
+   "ur": [
+    { "term": "کرنل", "definition": "آپریٹنگ سسٹم کا مرکز: وہ پہلا بڑا پروگرام جو مشین شروع ہونے کے احکامات کے بعد لوڈ کرتی ہے، اور وہ حصہ جو کبھی چلنا نہیں چھوڑتا۔" },
+    { "term": "ہارڈ ویئر", "definition": "پروسیسر، میموری، ڈسک اور ڈیوائسیں، جو نظام کی تہوں میں سب سے نیچے بیٹھے ہوتے ہیں۔" },
+    { "term": "ایپلیکیشنیں", "definition": "وہ پروگرام جو آپ استعمال کرتے ہیں، جو نظام کی تہوں میں سب سے اوپر ہوتے ہیں۔" },
+    { "term": "شیل اور یوٹیلیٹیز", "definition": "آپریٹنگ سسٹم کے وہ حصے جو آپ دیکھتے اور دباتے ہیں، جیسے ڈیسک ٹاپ، فائل ونڈو اور سیٹنگز کی اسکرینیں، جو ایپلیکیشنوں اور کرنل کے درمیان ہوتے ہیں۔" },
+    { "term": "شیڈولنگ", "definition": "کرنل کا وہ کام جو طے کرتا ہے کہ اگلا کون سا پروسیس چلے گا اور کتنی دیر تک۔" },
+    { "term": "میموری کا انتظام", "definition": "کرنل کا وہ کام جو ہر پروسیس کو اس کا ایڈریس اسپیس دیتا ہے اور پروسیسیں ایک دوسرے کے راستے سے دور رکھتا ہے، تاکہ کریش ہونے والا کوئی ایک پروگرام پوری مشین کو بند نہ کر دے۔" },
+    { "term": "ڈیوائسوں کا انتظام", "definition": "کرنل کی وہ نگرانی جو ہر ڈرائیور پر ہوتی ہے اور جس سے ساری ڈیوائس ٹریفک گزرتی ہے۔" },
+    { "term": "سسٹم کال", "definition": "چھوٹے، خوب پہرے والے دروازوں میں سے ایک جن سے ایپلیکیشن کوئی خدمت مانگتی ہے، جیسے فائل کھولنا، اس کے بجائے کہ خود ہارڈ ویئر کو چھوئے۔" },
+    { "term": "آپریٹنگ سسٹم", "definition": "کرنل، شیل اور یوٹیلیٹیز ملا کر پورا پیکج؛ کرنل اس کے اندر کا لازمی مرکز ہے، اور لینکس پر بنے واقف ڈیسک ٹاپ اس کرنل کو شیلوں اور یوٹیلیٹیز کے ساتھ ملا کر مکمل آپریٹنگ سسٹم بناتے ہیں۔" }
+   ]
+  }
+ }
+}
