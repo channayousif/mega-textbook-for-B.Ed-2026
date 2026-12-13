@@ -26,19 +26,26 @@ test('lanes run in parallel: a busy lane blocks only its own stages', () => {
 });
 
 test('illustrate takes the first free image lane with quota and budget, pinned to its producer', () => {
-  assert.deepEqual(IMAGE_LANES, ['agy', 'agy2', 'flow', 'flow2', 'codex', 'meta']);
+  assert.deepEqual(IMAGE_LANES, ['gemini', 'gemini2', 'agy', 'agy2', 'flow', 'flow2', 'codex', 'meta']);
   const j = { stage: 'illustrate' };
-  assert.deepEqual(pickLane(j, open), { lane: 'agy', producer: 'agy' });
-  assert.deepEqual(pickLane(j, { ...open, busy: new Set(['agy']) }), { lane: 'agy2', producer: 'agy2' });
-  assert.deepEqual(pickLane(j, { ...open, busy: new Set(['agy', 'agy2']) }), { lane: 'flow', producer: 'gflow' });
-  assert.deepEqual(pickLane(j, { ...open, producerOk: (l) => !l.startsWith('agy') }), { lane: 'flow', producer: 'gflow' });
+  assert.deepEqual(pickLane(j, open), { lane: 'gemini', producer: 'gemini' });
+  assert.deepEqual(pickLane(j, { ...open, busy: new Set(['gemini']) }), { lane: 'gemini2', producer: 'gemini2' });
+  assert.deepEqual(laneChannels('illustrate', 'gemini'), ['gemini.image']);
+  assert.deepEqual(laneChannels('illustrate', 'gemini2'), ['gemini2.image']);
+  // With both Gemini lanes taken, the older order holds.
+  const G = ['gemini', 'gemini2'];
+  const busy = (...l) => new Set([...G, ...l]);
+  assert.deepEqual(pickLane(j, { ...open, busy: busy() }), { lane: 'agy', producer: 'agy' });
+  assert.deepEqual(pickLane(j, { ...open, busy: busy('agy') }), { lane: 'agy2', producer: 'agy2' });
+  assert.deepEqual(pickLane(j, { ...open, busy: busy('agy', 'agy2') }), { lane: 'flow', producer: 'gflow' });
+  assert.deepEqual(pickLane(j, { ...open, producerOk: (l) => !l.startsWith('agy') && !l.startsWith('gemini') }), { lane: 'flow', producer: 'gflow' });
   assert.deepEqual(pickLane(j, { ...open, room: (ch) => ch === 'agy2.image' }), { lane: 'agy2', producer: 'agy2' });
   assert.deepEqual(pickLane(j, { ...open, room: (ch) => ch === 'codex.image' }), { lane: 'codex', producer: 'codex' });
-  assert.deepEqual(pickLane(j, { ...open, busy: new Set(['agy', 'agy2', 'flow']) }), { lane: 'flow2', producer: 'gflow2' });
-  assert.deepEqual(pickLane(j, { ...open, busy: new Set(['agy', 'agy2', 'flow', 'flow2', 'codex']) }), { lane: 'meta', producer: 'meta' });
+  assert.deepEqual(pickLane(j, { ...open, busy: busy('agy', 'agy2', 'flow') }), { lane: 'flow2', producer: 'gflow2' });
+  assert.deepEqual(pickLane(j, { ...open, busy: busy('agy', 'agy2', 'flow', 'flow2', 'codex') }), { lane: 'meta', producer: 'meta' });
   assert.deepEqual(laneChannels('illustrate', 'meta'), ['meta.image']);
-  const none = pickLane(j, { ...open, busy: new Set(['agy', 'agy2', 'flow', 'flow2', 'codex', 'meta']) });
-  assert.match(none.wait, /agy busy, agy2 busy, flow busy, flow2 busy, codex busy, meta busy/);
+  const none = pickLane(j, { ...open, busy: busy('agy', 'agy2', 'flow', 'flow2', 'codex', 'meta') });
+  assert.match(none.wait, /gemini busy, gemini2 busy, agy busy, agy2 busy, flow busy, flow2 busy, codex busy, meta busy/);
 });
 
 test('outside media hours no lane takes a job', () => {
@@ -88,7 +95,7 @@ test('jobs writing one ledger are kept apart; a running job holds its lane', () 
   assert.equal(ledgerOf({ stage: 'pack_finish', course: 'GENG-300', unit: 1, topic: 1 }), 'packs');
   assert.equal(ledgerOf({ stage: 'illustrate', course: 'A', unit: 1 }), null);
   assert.equal(laneOf({ stage: 'illustrate', lane: 'codex' }), 'codex');
-  assert.equal(laneOf({ stage: 'illustrate' }), 'agy'); // launched before lanes existed
+  assert.equal(laneOf({ stage: 'illustrate' }), 'gemini'); // launched before lanes existed: the first image lane
   assert.equal(laneOf({ stage: 'author' }), null);
 });
 

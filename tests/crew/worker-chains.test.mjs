@@ -27,7 +27,7 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'repair_en': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'figures': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'plan_illustrations': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    'illustrate': ['agy', 'codex'],
+    'illustrate': ['agy', 'codex', 'claude_crew'],
     'review_en': ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
     'translate': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
     'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'],
@@ -38,7 +38,7 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
     // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
-    'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
+    'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
     'teaser_clips': ['claude', 'claude_crew', 'qwen'],
     'media_assemble': ['claude', 'claude_crew', 'qwen'],
     'media_publish': ['claude', 'claude_crew', 'qwen'],
@@ -81,7 +81,7 @@ test('Feature 034: agy2 follows agy and agy2_claude follows agy_claude, never in
     if (chain.includes('agy') && stage !== 'illustrate') assert.equal(chain[chain.indexOf('agy') + 1], 'agy2', stage);
     if (chain.includes('agy_claude')) assert.equal(chain[chain.indexOf('agy_claude') + 1], 'agy2_claude', stage);
   }
-  assert.deepEqual(STAGES.illustrate.chain, ['agy', 'codex']);
+  assert.deepEqual(STAGES.illustrate.chain, ['agy', 'codex', 'claude_crew']);
 });
 
 test('agy2 stands in for agy when agy is cooling', () => {

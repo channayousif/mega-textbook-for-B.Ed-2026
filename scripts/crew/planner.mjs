@@ -121,7 +121,7 @@ export function figureBacklog(rows) {
 }
 
 /**
- * One illustrate job per image producer lane (agy, agy2, gflow, gflow2, codex, meta; resources.mjs IMAGE_LANES):
+ * One illustrate job per image producer lane (gemini, gemini2, agy, agy2, gflow, gflow2, codex, meta; resources.mjs IMAGE_LANES):
  * each job is pinned to one producer at launch, so up to six units' images are made at once (owner,
  * 2026-11-25: "different media producers in parallel, each producer max one slot").
  */
