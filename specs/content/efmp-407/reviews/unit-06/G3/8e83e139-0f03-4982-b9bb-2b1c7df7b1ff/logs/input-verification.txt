@@ -1,0 +1,7 @@
+Input verification for EFMP-407 Unit 6 G3 English review
+Reviewer agent: agent:claude
+Reviewer run ID: 8e83e139-0f03-4982-b9bb-2b1c7df7b1ff
+Prepared manifest: specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/manifest.json
+Bound inputs: 102
+Re-prepared manifest matches exactly: true
+All bound input paths and normalized SHA-256 digests reproduce from the committed index.
