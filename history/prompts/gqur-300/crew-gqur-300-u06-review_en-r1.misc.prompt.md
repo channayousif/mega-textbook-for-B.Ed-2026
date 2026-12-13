@@ -17,30 +17,24 @@ links:
   pr: null
 files:
  - history/prompts/gqur-300/crew-gqur-300-u06-review_en-r1.misc.prompt.md
- - specs/content/gqur-300/tasks.md
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/report.json
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/commands.json
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/summary.md
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/manifest.json
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/write-report.mjs
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/prepare.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/accept-provisional.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/assessment-independent-solve.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/build-content-status.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-content.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-depth-gate.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-docs-sync.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-figures.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-answer-keys.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-em-dash.txt
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/input-verification.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text-ci-fonts.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/prepare.txt
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/render-inspect.txt
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/rendered-input-identity.txt
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/validate-content.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-depth-gate.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-figures.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-em-dash.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-answer-keys.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-docs-sync.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-content.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/build-content-status.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text-ci-fonts.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/render-inspect.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/assessment-independent-solve.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/accept-provisional.txt
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/render-inspect.log
- - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/render-inspect.json
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/manifest.json
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/desktop-index.png
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/desktop-topic-01.png
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/desktop-topic-02.png
@@ -53,10 +47,14 @@ files:
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/narrow360-topic-03.png
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/narrow360-unit-assessment.png
  - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/narrow360-unit-teacher-notes.png
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/render-inspect.json
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/render-inspect.log
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/report.json
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/summary.md
+ - specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/write-report.mjs
+ - specs/content/gqur-300/tasks.md
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate report.json
- - acceptProvisionalReport(report.json)
 ---
 
 ## Prompt
@@ -87,34 +85,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Recorded an independent advisory G3 cycle-2 pass for GQUR-300 Unit 6 (report, logs, render PNGs, PHR and advisory tracker row committed). All prior blocking findings verified resolved against current bytes; 25/25 assessment items recomputed; render-inspect 0 defects at desktop, 360px and A4; report validates and passes the read-only provisional-acceptance checks.
+Recorded an independent advisory G3 cycle-2 pass for GQUR-300 Unit 6 (report, logs, render PNGs, PHR and tracker row committed) after verifying every prior blocking finding resolved, recomputing all 25 assessment items, and running a clean production render inspection.
 
 ## Outcome
 
 - Impact: review_en for GQUR-300 Unit 6 by claude_crew (attempt 1).
-- Tests: npm run check:content passed all 14 gates in the job worktree; report validation and acceptProvisionalReport both exit 0.
-- Files: 38 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 37 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: independent advisory G3 cycle-2 pass for GQUR-300 Unit 6 at `specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5.json`, with the advisory tracker row appended to `specs/content/gqur-300/tasks.md`.
-- Decisions the team must respect: G3/G5 stay advisory until protected qualification and a signed acceptance; nothing here certifies, signs, ticks G3 or publishes. The report passes `acceptProvisionalReport` read-only, which supports Art. VII.7 provisional publication under a "Final Review Pending" notice if the owner chooses it.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path); owner for the advisory residuals.
+- Shipped / changed: Recorded an independent advisory G3 cycle-2 pass for GQUR-300 Unit 6 (report, logs, render PNGs, PHR and tracker row committed) after verifying every prior blocking finding resolved, recomputing all 25 assessment items, and running a clean production render inspection.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - N1: `glossary.json` has no Markup, Discount or Evidence entry; content-spec still declares them as key terms.
-  - N2: `sources/texts/pbs.md` is outside the bound manifest (`citedKeysFor()` only binds keys with a 4-digit year); engineering owner should widen the derivation.
-  - N3: approved content-spec Figure plan for fig-U6-1 still uses the pre-repair order; owner reconcile (protected file).
-  - N6/N7: fig-U6-6 uses an 80/20 class-size example while the prose uses 60/20; teacher-notes labels MCQ-02 as the takings-is-profit trap (it is MCQ-01).
-  - N8: the prior desk report `20261122T175629Z-g3-desk-a4fe2886.json` binds `topic-03.mdx` to the original authoring commit, not the current bytes.
+  - N1 `glossary.json` still lacks Markup/Discount/Evidence; N2 `sources/texts/pbs.md` is outside the bound manifest because `citedKeysFor()` only binds keys with a 4-digit year; N3 the approved content-spec fig-U6-1 Figure plan still uses the pre-repair order (protected file, owner reconcile).
+  - N6 fig-U6-6 teaches an 80/20 class-size example while the prose uses 60/20; N7 teacher-notes labels MCQ-02 as the takings-is-profit trap (it is MCQ-01); N8 the prior desk report `20261122T175629Z-g3-desk-a4fe2886.json` binds `topic-03.mdx` to the original authoring commit, not the current bytes.
+  - G3 stays open (`▢`) and advisory; the report passing `acceptProvisionalReport` supports Art. VII.7 provisional publication under a "Final Review Pending" notice, never certification.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); review-evidence validate PASS; acceptProvisionalReport PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
