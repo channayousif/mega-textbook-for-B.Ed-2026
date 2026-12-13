@@ -1,10 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { mkdtempSync, mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
-import { gateJsonEntries } from '../../scripts/crew/review-facts.mjs';
+import { fileURLToPath } from 'node:url';
+import { gateJsonEntries, g3UnitChanges } from '../../scripts/crew/review-facts.mjs';
 import { pickLatestReport } from '../../scripts/crew/planner.mjs';
+
+// 2026-W50 M1: `g3UnitChanges` used to return [] for every disposition except `pass`, so a
+// `revise` whose unit files changed after the report was written still queued a repair job that
+// re-verified findings a later commit had already fixed (dailies 2026-12-08 C3, 2026-11-24 C4).
+const REPORT = 'specs/content/efmp-407/reviews/unit-01/G3/20261127T192818Z-g3-desk-4cebdc22.json';
+const REPO_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 // 2026-W46 M5: EFMP-407 Units 5 and 8 had their crew G3 reports one folder down, so the planner
 // saw none and spent the last ADR-0019 cycle on a second review of unchanged inputs.
@@ -62,4 +69,26 @@ test('a flat-only directory gives the same result as the old flat listing', (t) 
 test('a missing gate directory gives no entries', () => {
   assert.deepEqual(gateJsonEntries(join(tmpdir(), 'review-facts-missing-dir', 'G3')), []);
   assert.equal(pickLatestReport([]), null);
+});
+
+test('g3UnitChanges diffs any disposition, not only a pass (2026-W50 M1)', () => {
+  // EFMP-407 Unit 1's latest report is a real `revise` whose own manifest is already stale, so
+  // the diff is non-empty for a revise, an escalate and a pass alike. Before 2026-W50 M1 only
+  // the pass returned it, and a changed revise still queued `repair_en`.
+  const report = JSON.parse(readFileSync(join(REPO_ROOT, REPORT), 'utf8'));
+  assert.ok(report.input_manifest, 'fixture report binds inputs');
+  for (const disposition of ['revise', 'escalate', 'pass']) {
+    const changes = g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, { disposition, input_manifest: report.input_manifest });
+    assert.ok(changes.length > 0, `${disposition} sees the changed unit inputs`);
+    assert.ok(changes.every((p) => p.includes('unit-01')), `${disposition} diff is unit-scoped`);
+  }
+  // A report with no bound manifest, or none at all, is reported as unchanged; the desk flags it.
+  assert.deepEqual(g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, { disposition: 'revise' }), []);
+  assert.deepEqual(g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, null), []);
+  // A digest changed in a shared input only (a gate script) is not this unit's change.
+  const sharedOnly = { disposition: 'revise', input_manifest: { ...report.input_manifest, 'scripts/lib/gates.mjs': '0'.repeat(64) } };
+  assert.ok(!g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, sharedOnly).includes('scripts/lib/gates.mjs'));
+  // An unrelated unit's file is not this unit's change either.
+  const otherUnit = { disposition: 'revise', input_manifest: { ...report.input_manifest, 'docs/semester-3/efmp-407/unit-02/index.mdx': '0'.repeat(64) } };
+  assert.deepEqual(g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, otherUnit), g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, { disposition: 'revise', input_manifest: report.input_manifest }));
 });

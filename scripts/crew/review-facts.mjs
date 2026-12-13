@@ -1,7 +1,8 @@
 /**
- * Filesystem facts the planner's illustration and stale-pass rules need (scripts/crew/planner.mjs:
- * needsIllustrationPlan, illustrationsPending, unitScopedChanges). Shared by crew.mjs (what the
- * crew plans) and build-g3-desk.mjs (what the desk offers), so both see the same unit state.
+ * Filesystem facts the planner's illustration and stale-report rules need (scripts/crew/planner.mjs:
+ * needsIllustrationPlan, illustrationsPending, unitInputsChanged, unitScopedChanges). Shared by
+ * crew.mjs (what the crew plans) and build-g3-desk.mjs (what the desk offers), so both see the
+ * same unit state.
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -49,12 +50,20 @@ export function illustrationFacts(root, course, unit) {
 }
 
 /**
- * The unit's own bound inputs that changed since a `pass` report was written, or [] for any
- * other disposition (only a pass is re-reviewed on change). A unit whose inputs cannot be bound
- * is reported as unchanged here; the desk flags it separately.
+ * The unit's own bound inputs that changed since a report was written: the `unitScopedChanges`
+ * diff between the report's `input_manifest` and the current one, for ANY disposition that binds
+ * inputs. A unit whose inputs cannot be bound is reported as unchanged here; the desk flags it
+ * separately.
+ *
+ * 2026-W50 M1 (dailies 2026-12-08 C3, 2026-11-24 C4 and 2026-11-29 C2): the guard used to admit
+ * only a `pass`, because only a pass was re-reviewed on change. So a `revise` whose unit files
+ * changed after the report was written still queued `repair_en`, and the repair job re-verified
+ * findings a later commit had already fixed (eleven handoffs across eight courses: GENG-301 U4,
+ * GQUR-301 U15, EFPC-411 U3, EFPG-402 U7, GCCE-400 U5, GENT-401 U7 and others). The diff is now
+ * disposition-independent; `stagesFor` decides what to do with it.
  */
 export function g3UnitChanges(root, course, unit, report) {
-  if (report?.disposition !== 'pass' || !report.input_manifest) return [];
+  if (!report?.input_manifest) return [];
   try {
     return unitScopedChanges(report.input_manifest, inputManifest(root, course, unit, 'G3'), unit);
   } catch {
