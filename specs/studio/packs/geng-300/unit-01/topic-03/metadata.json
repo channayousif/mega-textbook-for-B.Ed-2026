@@ -79,6 +79,18 @@
     {
       "locale": "en",
       "status": "checked"
+    },
+    {
+      "locale": "ur",
+      "status": "draft"
+    },
+    {
+      "locale": "hi",
+      "status": "draft"
+    },
+    {
+      "locale": "es",
+      "status": "draft"
     }
   ],
   "audio_tracks": [
