@@ -145,10 +145,16 @@ describe('metadata', () => {
     expect(d).toContain('- Spielman et al. (2020) Psychology 2e');
     expect(d.endsWith(DISCLOSURE)).toBe(true);
     const y = youtubeArgs(GOOD);
-    expect(y.upload_video.privacy_status).toBe('private');
+    // 2026-W50 M2: the youtube-uploader MCP's real field names, matching teaser.mjs:274-275.
+    expect(y.upload_video.status).toBe('private');
+    expect(y.upload_video.video_language).toBe('en');
+    expect(y.upload_video.tags).toBe('teacher education,B.Ed,teaching,attention,perception');
     expect(y.update_video.contains_synthetic_media).toBe(true);
     expect(y.update_video.playlist_id).toBe('PLBPGR4jAnhh4');
-    expect(youtubeArgs(GOOD, { kind: 'short', shortId: 'short-01' }).upload_video.privacy_status).toBe('private');
+    const short = youtubeArgs(GOOD, { kind: 'short', shortId: 'short-01' });
+    expect(short.upload_video.status).toBe('private');
+    expect(short.upload_video.video_language).toBe('en');
+    expect(short.upload_video.tags).toBe(y.upload_video.tags);
   });
 
   test('chapters come from script blocks, timed against the transcript', () => {

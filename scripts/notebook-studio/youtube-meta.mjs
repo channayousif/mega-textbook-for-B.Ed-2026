@@ -58,11 +58,14 @@ export function buildMeta(item, { course, unit, route, topicTitle, playlistId, f
   const make = (level) => [...head, ...(facts ? [moreAbout(facts, { videos, lesson, playlistUrl, level })] : []), ...tail].map(tidy).join('\n\n');
   const { description } = fitDescription(make);
   if (Buffer.byteLength(description) > 5000) throw new Error('description over 5000 bytes');
+  // 2026-W50 M2: the youtube-uploader MCP takes `status`, `video_language` and a comma-joined
+  // `tags` string, not `privacy_status`, `default_language` and an array (digests 2026-12-09 C3
+  // and 2026-11-28 C8; the ledger course-case fix is 2026-12-09 C4). Mirrors teaser.mjs:274-275.
   return {
     upload_video: {
       title, description,
-      tags: ['B.Ed', 'teacher education', code, 'textbook.com.pk', ur ? 'Urdu' : 'English'],
-      category_id: '27', default_language: item.locale, privacy_status: 'private', made_for_kids: false,
+      tags: ['B.Ed', 'teacher education', code, 'textbook.com.pk', ur ? 'Urdu' : 'English'].join(','),
+      category_id: '27', video_language: item.locale, status: 'private', made_for_kids: false,
     },
     update_video: { ...(playlistId ? { playlist_id: playlistId } : {}), thumbnail_file: item.thumbnail_file, contains_synthetic_media: true },
     lesson_url: url,

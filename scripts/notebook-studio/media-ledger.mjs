@@ -48,8 +48,10 @@ const REQUIRES = {
 const DOC_REQUIRES = { placed: ['asset_path'] };
 
 export const itemKey = (i) => `t${i.topic}-${i.locale}-${i.kind}${i.part ? `-p${i.part}` : ''}`;
+// 2026-W50 M2: normalise the course so `status GENG-300 1` and `status geng-300 1` load the same
+// ledger (digest 2026-12-09 C4). Saved ledgers are already lowercase (media-ledger.schema.json).
 export const ledgerPath = (course, unit, root = ROOT) =>
-  join(root, 'specs', 'studio', course, `media-unit-${String(unit).padStart(2, '0')}.json`);
+  join(root, 'specs', 'studio', String(course).toLowerCase(), `media-unit-${String(unit).padStart(2, '0')}.json`);
 
 export function loadLedger(course, unit, root = ROOT) {
   const p = ledgerPath(course, unit, root);

@@ -3,7 +3,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, cpSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { planItem, advance, block, uploadsOn, spotCheckSheet, itemKey, DAILY_UPLOAD_LIMIT } from '../../scripts/notebook-studio/media-ledger.mjs';
+import { planItem, advance, block, uploadsOn, spotCheckSheet, itemKey, ledgerPath, loadLedger, DAILY_UPLOAD_LIMIT } from '../../scripts/notebook-studio/media-ledger.mjs';
 import { parseProbe, parseEbur128, parseSilences, parseBlack, evaluate } from '../../scripts/notebook-studio/media-qa.mjs';
 import { buildMeta, routeFromIndex } from '../../scripts/notebook-studio/youtube-meta.mjs';
 import { wrap, cardSvg } from '../../scripts/notebook-studio/audio-to-video.mjs';
@@ -179,14 +179,32 @@ describe('YouTube metadata', () => {
   });
   it('builds private-first metadata with disclosure, lesson link and limits', () => {
     const m = buildMeta({ ...item, title: `${'Long title '.repeat(12)}\u2014 <b>` }, { course: 'efmp-301', unit: 4, route: '/semester-1/efmp-301/unit-04/topic-01', playlistId: 'PLx' });
-    expect(m.upload_video.privacy_status).toBe('private');
+    // 2026-W50 M2: the youtube-uploader MCP's real field names, matching teaser.mjs:274-275.
+    expect(m.upload_video.status).toBe('private');
+    expect(m.upload_video.video_language).toBe('en');
+    expect(m.upload_video.tags).toBe('B.Ed,teacher education,EFMP-301,textbook.com.pk,English');
     expect(m.upload_video.title.length).toBeLessThanOrEqual(100);
     expect(m.upload_video.title).not.toMatch(/[\u2014<>]/);
     expect(m.upload_video.description).toContain('https://textbook.com.pk/semester-1/efmp-301/unit-04/topic-01');
     expect(m.upload_video.description).toMatch(/AI-generated/);
     expect(m.update_video).toEqual({ playlist_id: 'PLx', thumbnail_file: '~/studio-media/t.jpg', contains_synthetic_media: true });
     const ur = buildMeta({ ...item, locale: 'ur' }, { course: 'efmp-301', unit: 4, route: '/semester-1/efmp-301/unit-04/topic-01' });
+    expect(ur.upload_video.video_language).toBe('ur');
+    expect(ur.upload_video.tags).toContain('Urdu');
     expect(ur.lesson_url).toBe('https://textbook.com.pk/ur/semester-1/efmp-301/unit-04/topic-01');
+  });
+});
+
+describe('ledger course case (2026-W50 M2)', () => {
+  it('loads the same ledger for an upper and a lower case course code', () => {
+    const root = mkdtempSync(join(tmpdir(), 'studio-ledger-'));
+    mkdirSync(join(root, 'specs', 'studio', 'geng-300'), { recursive: true });
+    const ledger = { course: 'geng-300', unit: 1, items: [{ key: 't1-en-audio-p1', topic: 1, locale: 'en', kind: 'audio', part: 1, title: 'Brief', prompt_ref: 'specs/studio/prompts/audio.md v2', state: 'planned', gates: {}, history: [] }] };
+    writeFileSync(join(root, 'specs', 'studio', 'geng-300', 'media-unit-01.json'), JSON.stringify(ledger));
+    expect(ledgerPath('GENG-300', 1, root)).toBe(ledgerPath('geng-300', 1, root));
+    expect(loadLedger('GENG-300', 1, root)).toEqual(loadLedger('geng-300', 1, root));
+    expect(loadLedger('GENG-300', 1, root).items).toHaveLength(1);
+    expect(loadLedger('GENG-300', 1, root).course).toBe('geng-300');
   });
 });
 
