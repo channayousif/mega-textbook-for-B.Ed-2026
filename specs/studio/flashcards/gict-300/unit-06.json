@@ -1,0 +1,90 @@
+{
+ "course": "GICT-300",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Web browser", "definition": "The application that asks for, receives and displays web pages, such as Chrome, Firefox, Safari or Edge." },
+    { "term": "Search engine", "definition": "Itself a website that has read enormous parts of the web in advance and keeps an index, so it can offer pages matching the words you type." },
+    { "term": "Index", "definition": "The record a search engine keeps of the web it has read in advance, so it can offer pages that match the words you type." },
+    { "term": "Email", "definition": "Formal and keeps records: anything a school might need to prove later belongs there." },
+    { "term": "Instant messaging and chat", "definition": "Fast and informal, excellent for announcements and quick questions, poor for records and unsuitable for anything confidential." },
+    { "term": "Video meetings", "definition": "Carry live teaching and meetings across distance, at the cost of bandwidth." },
+    { "term": "Discussion forums", "definition": "Support extended written discussion where every voice can be heard, not just the loudest." },
+    { "term": "Learning platforms", "definition": "Bundle materials, assignments and tracking into one place, the school's structured online home." }
+   ],
+   "ur": [
+    { "term": "ویب براؤزر", "definition": "وہ ایپلیکیشن جو ویب صفحات مانگتی، واپس لیتی اور دکھاتی ہے، جیسے کروم، فائر فاکس، سفاری یا ایج۔" },
+    { "term": "سرچ انجن", "definition": "خود ایک ویب سائٹ ہے جس نے ویب کے بہت بڑے حصے پہلے سے پڑھ رکھے ہیں اور ایک اشاریہ رکھتی ہے، تاکہ آپ کے لکھے الفاظ کے مطابق صفحات تجویز کر سکے۔" },
+    { "term": "اشاریہ", "definition": "وہ ریکارڈ جو سرچ انجن اس ویب کا پہلے سے پڑھ رکھتا ہے، تاکہ آپ کے لکھے الفاظ کے مطابق صفحات تجویز کر سکے۔" },
+    { "term": "ای میل", "definition": "باقاعدہ ہے اور ریکارڈ رکھتا ہے: جو کچھ اسکول کو بعد میں ثابت کرنے کی ضرورت پڑ سکتی ہے وہیں ہونا چاہیے۔" },
+    { "term": "فوری پیغام رسانی اور چیٹ", "definition": "تیز اور غیر رسمی ہے، اعلانات اور فوری سوالوں کے لیے بہترین، ریکارڈ کے لیے کمزور، اور رازدارانہ معاملات کے لیے بالکل نامناسب۔" },
+    { "term": "ویڈیو میٹنگز", "definition": "فاصلے کے پار زندہ تدریس اور میٹنگیں لے جاتی ہیں، بینڈ وتھ کی قیمت پر۔" },
+    { "term": "فورمز", "definition": "طویل تحریری گفتگو کو سہارا دیتے ہیں جہاں ہر آواز سنی جا سکے، صرف سب سے بلند نہیں۔" },
+    { "term": "لرننگ پلیٹ فارمز", "definition": "مواد، اسائنمنٹس اور پیش رفت کی نگرانی کو ایک جگہ سمیٹ دیتے ہیں، اسکول کا باقاعدہ آن لائن گھر۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Domain name", "definition": "The part of a web address that identifies the site: the words just before the first single slash." },
+    { "term": "Padlock", "definition": "The sign that the connection to the site is encrypted, so nobody in between can read it; it does not mean the site is honest." },
+    { "term": "Encrypted connection", "definition": "A connection hidden from anyone in between, so nobody between you and the site can read it." },
+    { "term": "Known address", "definition": "An address you type yourself or open from your own bookmark, used for accounts and payments instead of a link from a message." },
+    { "term": "Browser update", "definition": "Keeping the browser current, because its warnings about dangerous sites are maintained by the update." },
+    { "term": "Scepticism toward perfection", "definition": "Distrust of a page that looks too good, because a dangerous page often looks better than the real one; design is free, the domain is not." }
+   ],
+   "ur": [
+    { "term": "ڈومین", "definition": "ویب پتے کا وہ حصہ جو سائٹ کی شناخت کرتا ہے: پہلے واحد سلیش سے ٹھیک پہلے کے الفاظ۔" },
+    { "term": "پیڈ لاک", "definition": "وہ نشان جس سے معلوم ہوتا ہے کہ سائٹ تک کنکشن خفیہ کردہ ہے، اس لیے بیچ کا کوئی شخص اسے نہیں پڑھ سکتا؛ اس کا یہ مطلب نہیں کہ سائٹ ایماندار ہے۔" },
+    { "term": "خفیہ کردہ کنکشن", "definition": "وہ کنکشن جو بیچ کے کسی شخص کے لیے پوشیدہ رہتا ہے، اس لیے سائٹ تک کنکشن کے بیچ کا کوئی شخص اسے نہیں پڑھ سکتا۔" },
+    { "term": "جانا پہچانا پتہ", "definition": "وہ پتہ جو آپ خود لکھیں یا اپنے بک مارک سے کھولیں، اکاؤنٹ یا ادائیگی کے معاملے میں پیغام کے لنک کے بجائے۔" },
+    { "term": "براؤزر اپ ڈیٹ", "definition": "براؤزر کو تازہ رکھنا، کیونکہ اس کی خطرناک سائٹوں سے خبردار کرنے والی تنبیہات اپ ڈیٹ ہی تازہ رکھتا ہے۔" },
+    { "term": "کمال پر شک", "definition": "اس صفحے پر شک کرنا جو بہت خوب دکھتا ہے، کیونکہ خطرناک صفحہ اکثر اصل سے بہتر دکھتا ہے؛ ڈیزائن مفت ہے، ڈومین نہیں۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Artificial intelligence", "definition": "The field of building systems that perform tasks which normally need human intelligence, such as recognising speech and images, translating languages, answering questions and drafting text." },
+    { "term": "Pattern learning", "definition": "Learning patterns from very large amounts of example data, so the system can label new images or produce fluent sentences." },
+    { "term": "Adaptive learning apps", "definition": "Apps that adjust difficulty to the learner." },
+    { "term": "Internet of Things", "definition": "The family of ordinary objects given sensors, small processors and a network connection, so they can measure and report without a human typing anything." },
+    { "term": "Biometric data", "definition": "Data from body measures such as a fingerprint; it is sensitive personal data under any standard." },
+    { "term": "The four questions", "definition": "Why, where, who and how long: the questions to ask about collected data, applied to a fingerprint reader as they are to an app vendor." },
+    { "term": "Default password", "definition": "The password a device ships with; a device that keeps it is an open door on the school's network." },
+    { "term": "Human accountability", "definition": "UNESCO's framing that AI's outcomes must be governed by human accountability, enhancing rather than replacing human capacity." }
+   ],
+   "ur": [
+    { "term": "مصنوعی ذہانت", "definition": "اُن نظاموں کو بنانے کا شعبہ جو ایسے کام کریں جو عام طور پر انسانی ذہانت مانگتے ہیں، جیسے گفتگو اور تصاویر پہچاننا، زبانیں ترجمہ کرنا، سوالوں کے جواب دینا اور متن کا مسودہ تیار کرنا۔" },
+    { "term": "نمونے سیکھنا", "definition": "بہت زیادہ مقدار میں مثال کے ڈیٹا سے نمونے سیکھنا، تاکہ نظام نئی تصاویر پر لیبل لگا سکے یا رواں جملے بنا سکے۔" },
+    { "term": "ایڈاپٹو لرننگ ایپس", "definition": "ایسی ایپس جو مشکل کی سطح سیکھنے والے کے مطابق بدلتی ہیں۔" },
+    { "term": "انٹرنیٹ آف تھنگز", "definition": "عام چیزوں کا وہ خاندان جنہیں سینسر، چھوٹے پروسیسر اور نیٹ ورک کنکشن دیا گیا ہے، تاکہ وہ کسی انسان کے ٹائپ کیے بغیر ناپ اور اطلاع دے سکیں۔" },
+    { "term": "بائیو میٹرک ڈیٹا", "definition": "جسمانی پیمائشوں سے حاصل ڈیٹا، جیسے فنگر پرنٹ؛ یہ ہر معیار کے تحت حساس ذاتی ڈیٹا ہے۔" },
+    { "term": "چار سوال", "definition": "کیوں، کہاں، کون اور کتنی دیر: جمع کیے گئے ڈیٹا کے بارے میں پوچھے جانے والے سوال، جو فنگر پرنٹ ریڈر پر بھی اُسی طرح لاگو ہوتے ہیں جیسے ایپ وینڈر پر۔" },
+    { "term": "ڈیفالٹ پاس ورڈ", "definition": "وہ پاس ورڈ جو ڈیوائس اس کے ساتھ آتی ہے؛ جو ڈیوائس اسے ویسے ہی رکھتی ہے وہ اسکول کے نیٹ ورک پر کھلا دروازہ ہے۔" },
+    { "term": "انسانی جوابدہی", "definition": "یونیسکو کا اصول کہ مصنوعی ذہانت کے نتائج کی جوابدہی انسان کے ذمے ہو، اور یہ انسانی صلاحیت کو بڑھائے نہ کہ اساتذہ کی جگہ لے۔" }
+   ]
+  },
+  "4": {
+   "en": [
+    { "term": "Blockchain", "definition": "A record-keeping design in which entries are grouped into blocks, and each block carries a mathematical seal derived from the previous block's contents." },
+    { "term": "Distributed ledger", "definition": "A ledger kept in many copies with no single silent editor, so altering an old entry breaks the link to every later block and the break is visible." },
+    { "term": "Cryptocurrency", "definition": "A blockchain application such as Bitcoin; it is one use of the design, not the design itself." },
+    { "term": "Trust question", "definition": "Whether a record needs a blockchain depends on whose trust problem it has: whether many parties who do not fully trust each other must share it." },
+    { "term": "Virtual reality", "definition": "Replaces the world: a headset covers the eyes and ears, and the wearer stands inside a computer-generated environment." },
+    { "term": "Augmented reality", "definition": "Adds to the world: the learner looks through a phone or special glasses at the real classroom, and digital objects appear within it." },
+    { "term": "Headset", "definition": "The device a VR wearer uses to cover the eyes and ears; a class set of headsets costs more than a class set of phones." },
+    { "term": "Learning gain", "definition": "Improvement in learning beyond engagement; reviews find engagement gains, but evidence of learning gain is still maturing." }
+   ],
+   "ur": [
+    { "term": "بلاک چین", "definition": "ریکارڈ رکھنے کا ایک ڈیزائن جس میں اندراج بلاکس میں گروہ بند ہوتے ہیں، اور ہر بلاک پچھلے بلاک کے مواد سے نکلی ایک ریاضیاتی مہر اٹھاتا ہے۔" },
+    { "term": "تقسیم شدہ لیجر", "definition": "بہت سی کاپیوں میں رکھا لیجر، جس میں کوئی واحد خاموش ایڈیٹر نہیں؛ پرانا اندراج بدلنے سے ہر بعد کے بلاک سے رابطہ ٹوٹ جاتا ہے اور یہ ٹوٹاؤ سب کو نظر آتا ہے۔" },
+    { "term": "کرپٹو کرنسی", "definition": "بلاک چین کی ایک ایپلیکیشن، جیسے بٹ کوائن؛ یہ ڈیزائن کا ایک استعمال ہے، خود ڈیزائن نہیں۔" },
+    { "term": "اعتماد کا سوال", "definition": "کیا کسی ریکارڈ کو بلاک چین کی ضرورت ہے، یہ اس بات پر منحصر ہے کہ ریکارڈ کا اعتماد کس کا مسئلہ ہے: کیا ایک دوسرے پر مکمل اعتماد نہ رکھنے والے بہت سے فریق اسے شیئر کرنا چاہتے ہیں۔" },
+    { "term": "ورچوئل ریئلٹی", "definition": "دنیا کو بدل دیتی ہے: ہیڈ سیٹ آنکھوں اور کانوں کو ڈھانپ لیتا ہے اور پہننے والا کمپیوٹر کے بنائے ہوئے ماحول کے اندر کھڑا ہوتا ہے۔" },
+    { "term": "آگمنٹڈ ریئلٹی", "definition": "دنیا میں اضافہ کرتی ہے: سیکھنے والا فون یا خاص چشمے سے حقیقی جماعت کو دیکھتا ہے اور اس کے اندر ڈیجیٹل چیزیں نمودار ہوتی ہیں۔" },
+    { "term": "ہیڈ سیٹ", "definition": "وہ ڈیوائس جو VR پہننے والا آنکھوں اور کانوں کو ڈھانپنے کے لیے استعمال کرتا ہے؛ ہیڈ سیٹوں کا جماعتی سیٹ فونوں کے جماعتی سیٹ سے مہنگا ہے۔" },
+    { "term": "سیکھنے میں اضافہ", "definition": "دلچسپی سے آگے سیکھنے میں اضافہ؛ جائزے دلچسپی میں اضافہ پاتے ہیں، مگر سیکھنے میں اضافے کا ثبوت ابھی پختہ ہو رہا ہے۔" }
+   ]
+  }
+ }
+}
