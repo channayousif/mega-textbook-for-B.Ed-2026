@@ -5635,7 +5635,7 @@
    "id": "gent-401",
    "locale": "ur",
    "kind": "short",
-   "state": "qa3-pass",
+   "state": "public",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -5664,6 +5664,12 @@
      "by": "claude",
      "date": "2026-12-13",
      "notes": "list_videos: private, on channel, title and description intact; custom thumbnail and teaser playlist PLCJn7gAoYIJs applied; youtube_id 6XWiT5M1-B4"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-13",
+     "note": "crew publish via web"
     }
    },
    "clips": [
@@ -5933,13 +5939,22 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-12T20:37:18.821Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-13T10:21:10.608Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-13T10:21:35.868Z"
     }
    ],
    "script_sha256": "9f015381894734c55fcb442733be8366b9b0bbb9e6008dc7cdf594b9e33efaf3",
    "encoded_file": "/home/a2ahs/studio-media/teasers/gent-401/ur/teaser.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/teasers/gent-401/ur/teaser.thumb.jpg",
    "youtube_id": "6XWiT5M1-B4",
-   "uploaded_at": "2026-12-12T20:34:30.000Z"
+   "uploaded_at": "2026-12-12T20:34:30.000Z",
+   "published_at": "2026-12-13T10:21:35.652Z"
   }
  ]
 }
