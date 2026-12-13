@@ -1,0 +1,44 @@
+### render-verify  EFMP-301 Unit 3 (scroll follow-up)
+### host: https://textbook.com.pk/semester-1/efmp-301/unit-03   browser: chromium 149.0.7827.0
+### started: 2026-12-13T07:36:45.466Z
+
+-- index: imgs=1 figures=1 visibleUnloaded=0 scrollHeight=3485
+   img /img/figures/efmp-301/unit-03/fig-U3-10.webp natural=1376x768 complete=true shown=true box=860x481
+
+-- topic-01: imgs=7 figures=4 visibleUnloaded=0 scrollHeight=11579
+   img /img/figures/efmp-301/unit-03/fig-U3-11.webp natural=1376x768 complete=true shown=true box=807x451
+   img /img/figures/efmp-301/unit-03/fig-U3-1.svg natural=225x150 complete=true shown=true box=807x539
+   img /img/figures/efmp-301/unit-03/fig-U3-1.dark.svg natural=0x0 complete=false shown=false box=0x0
+   img /img/figures/efmp-301/unit-03/fig-U3-2.svg natural=202x150 complete=true shown=true box=860x640
+   img /img/figures/efmp-301/unit-03/fig-U3-2.dark.svg natural=0x0 complete=false shown=false box=0x0
+   img /img/figures/efmp-301/unit-03/fig-U3-3.svg natural=195x150 complete=true shown=true box=860x662
+   img /img/figures/efmp-301/unit-03/fig-U3-3.dark.svg natural=0x0 complete=false shown=false box=0x0
+
+-- topic-02: imgs=5 figures=3 visibleUnloaded=0 scrollHeight=10207
+   img /img/figures/efmp-301/unit-03/fig-U3-12.webp natural=1376x768 complete=true shown=true box=807x451
+   img /img/figures/efmp-301/unit-03/fig-U3-4.svg natural=225x150 complete=true shown=true box=807x539
+   img /img/figures/efmp-301/unit-03/fig-U3-4.dark.svg natural=0x0 complete=false shown=false box=0x0
+   img /img/figures/efmp-301/unit-03/fig-U3-5.svg natural=244x150 complete=true shown=true box=860x530
+   img /img/figures/efmp-301/unit-03/fig-U3-5.dark.svg natural=0x0 complete=false shown=false box=0x0
+
+-- topic-03: imgs=5 figures=3 visibleUnloaded=0 scrollHeight=9471
+   img /img/figures/efmp-301/unit-03/fig-U3-13.webp natural=1376x768 complete=true shown=true box=807x451
+   img /img/figures/efmp-301/unit-03/fig-U3-6.svg natural=254x150 complete=true shown=true box=807x477
+   img /img/figures/efmp-301/unit-03/fig-U3-6.dark.svg natural=0x0 complete=false shown=false box=0x0
+   img /img/figures/efmp-301/unit-03/fig-U3-7.svg natural=186x150 complete=true shown=true box=860x695
+   img /img/figures/efmp-301/unit-03/fig-U3-7.dark.svg natural=0x0 complete=false shown=false box=0x0
+
+-- topic-04: imgs=5 figures=3 visibleUnloaded=0 scrollHeight=9874
+   img /img/figures/efmp-301/unit-03/fig-U3-14.webp natural=1376x768 complete=true shown=true box=807x451
+   img /img/figures/efmp-301/unit-03/fig-U3-8.svg natural=217x150 complete=true shown=true box=807x559
+   img /img/figures/efmp-301/unit-03/fig-U3-8.dark.svg natural=0x0 complete=false shown=false box=0x0
+   img /img/figures/efmp-301/unit-03/fig-U3-9.svg natural=244x150 complete=true shown=true box=860x530
+   img /img/figures/efmp-301/unit-03/fig-U3-9.dark.svg natural=0x0 complete=false shown=false box=0x0
+
+-- unit-assessment: imgs=0 figures=0 visibleUnloaded=0 scrollHeight=11459
+
+-- unit-teacher-notes: imgs=0 figures=0 visibleUnloaded=0 scrollHeight=4313
+
+### finished: 2026-12-13T07:37:26.821Z
+### all visible images loaded after scroll: true
+### exit_code: 0
