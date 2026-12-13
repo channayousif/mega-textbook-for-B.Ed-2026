@@ -9,17 +9,17 @@ feature: crew-intelligence
 branch: crew/intel-2026-12-13-distill
 user: crew
 command: crew intel_distill
-labels: ["claude_crew", "intel_distill"]
+labels: ["crew", "claude_crew", "intel_distill"]
 links:
   spec: specs/intelligence/registry.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/crew-intelligence/crew-intel-2026-12-13-distill.misc.prompt.md
  - specs/intelligence/daily/2026-12-13.md
 tests:
  - npm run check:content
- - node --test tests/crew/intel.test.mjs tests/crew/envelope.test.mjs
 ---
 
 ## Prompt
@@ -186,41 +186,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Wrote `specs/intelligence/daily/2026-12-13.md` with 8 candidates. The strongest is that
-`mergeTrackerRows` still returns null when two concurrent unit jobs append different rows to a course
-tracker, which cost GUHQ-400 Units 3 and 4 five merge-fix jobs in one evening. It also records a media
-hold that leaves no MEDIA-HOLD line being scored as a PHR-only failure, a 6-shot teaser that cannot
-fit the 5-clips-an-hour gflow cap, QG3 asking `list_videos` for processing state it cannot report, a
-publish brief that still names `update_video`, and two repeats (the social ledger resolver and the
-flashcards coverage proof).
+Added `specs/intelligence/daily/2026-12-13.md` with 8 intelligence candidates (strongest: `mergeTrackerRows` null on two-unit tracker appends, reproduced from the GUHQ-400 merge-fix jobs) plus its PHR, all 14 content gates green.
 
 ## Outcome
 
-- ✅ Impact: intel_distill for INTEL Unit 0 by claude_crew (attempt 1).
-- 🧪 Tests: `npm run check:content` 14/14 PASS; `node --test tests/crew/intel.test.mjs` 19 PASS and
-  `tests/crew/envelope.test.mjs` 4 PASS.
-- 📁 Files: 1 file, `specs/intelligence/daily/2026-12-13.md`.
-- 🔁 Next prompts: the weekly maintenance survey promotes a candidate; the lead reviews the PR.
-- 🧠 Reflection: the strongest finding is a reproduced code defect (tracker merge), not a log
-  inference; the rest are confirmed from the board history and job logs.
+- Impact: intel_distill for INTEL Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/intelligence/daily/2026-12-13.md` (8 candidates, strongest first), on
-  `crew/intel-2026-12-13-distill`, not pushed and no PR opened.
-- Decisions the team must respect: this note proposes only. No skill, gate, script, registry or ADR
-  was changed; promotion is the weekly survey's job. C1 would change `mergeTrackerRows`, which is
-  protected (scripts), so it goes to the owner.
-- Pending / next owner: crew lead to push and open the PR. Two earlier notes still stand: GUHQ-301
-  Units 2 to 5 are at the ADR-0019 two-cycle limit with escalates (owner ruling needed), and
-  C1 and 2026-12-11 C2 both need the owner-run quiz re-import (service key).
-- Paperclip issues affected: none.
+- Shipped / changed: Added `specs/intelligence/daily/2026-12-13.md` with 8 intelligence candidates (strongest: `mergeTrackerRows` null on two-unit tracker appends, reproduced from the GUHQ-400 merge-fix jobs) plus its PHR, all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `efmp-302-u01-studio_media-r9` and `maint-2026-w50-m4` are queued with `avoid: [claude_crew]` and old PHR-only feedback; the lead should clear the avoid list and feedback before re-queueing, or they will keep skipping claude_crew.
+  - C1 proposes changing `mergeTrackerRows` (protected `scripts/`), so that PR goes to the owner; C6 and C8 repeat unadopted proposals (2026-12-12 C5, 2026-12-02 C3).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none. No em dash, no protected path touched.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); tests/crew/intel.test.mjs PASS
-  (19/19); tests/crew/envelope.test.mjs PASS (4/4).
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): add a regression test for the two-units-in-flight tracker
-  shape so a future `mergeTrackerRows` change is measured against it.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
