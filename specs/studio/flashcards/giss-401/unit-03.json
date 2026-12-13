@@ -1,0 +1,56 @@
+{
+ "course": "GISS-401",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Ibadat", "definition": "Conscious, willing submission and servitude to Allah out of reverence, love and obedience. In Islamic jurisprudence it denotes the pillars of practical devotion, Salat, Saum, Zakat and Hajj; broadly it covers every righteous deed done sincerely for God's pleasure." },
+    { "term": "Salat", "definition": "The primary practical pillar of Islam, performed five times daily (Fajr, Zuhr, Asr, Maghrib, Isha) after ritual ablution. Through recitation, bowing and prostration it keeps the believer in constant remembrance of Allah and, in congregation, teaches social equality." },
+    { "term": "Saum", "definition": "Complete abstinence from food, drink and marital relations from true dawn until sunset throughout the month of Ramadan. Its central objective is taqwa, an active consciousness of God that builds self-restraint, willpower and patience and fosters empathy with the poor." },
+    { "term": "Zakat", "definition": "A compulsory annual levy of 2.5% on surplus wealth held for one full lunar year above the nisab. An act of worship that purifies the payer's remaining wealth, curbs hoarding and greed, and gives the poor a recognized right in the surplus of the wealthy." },
+    { "term": "Hajj", "definition": "The pilgrimage to the sacred sanctuary of Makkah, required once in a lifetime for every adult Muslim who has the health and financial means (istita'ah). During Dhu al-Hijjah it re-enacts the devotion of Ibrahim, Hajar and Ismail and demonstrates universal human brotherhood." },
+    { "term": "Taqwa", "definition": "An active, protective consciousness of God that restrains a person from disobedience. It is the central objective of fasting and the spiritual awareness that turns worship into moral self-restraint." },
+    { "term": "Nisab", "definition": "The specified minimum threshold of wealth that makes Zakat obligatory. Surplus wealth must remain in a person's possession for one full lunar year and exceed this threshold before the 2.5% levy is calculated." },
+    { "term": "Sadaqah", "definition": "Voluntary charity (nafl) with no minimum threshold, fixed percentage or annual restriction, which may be given to anyone in need. It also includes non-material acts of kindness, such as a kind word or removing a hazard from a public path." },
+    { "term": "Ihram", "definition": "The sacred state a pilgrim enters for Hajj, shedding tailored garments, status markers and adornments to wear two unstitched white sheets. It signifies the equality and humility of all believers before God." }
+   ],
+   "ur": [
+    { "term": "عبادات", "definition": "عقیدت، محبت اور اطاعت کے جذبے سے اللہ کے سامنے شعوری اور رضاکارانہ سرِ تسلیم خم کرنا اور اس کی بندگی۔ اسلامی فقہ میں عملی بندگی کے وہ بنیادی ارکان یعنی نماز، صوم، زکوٰۃ اور حج؛ اوسیع معنوی میں ہر نیک عمل جو خلوص کے ساتھ اللہ کی رضا کے لیے کیا جائے۔" },
+    { "term": "نماز", "definition": "اسلام کا بنیادی عملی رکن جو روزانہ پانچ بار (فجر، ظہر، عصر، مغرب، عشا) وضو کے بعد ادا کی جاتی ہے۔ تلاوت، رکوع اور سجدے کے ذریعے یہ مومن کو اللہ کی مسلسل یاد میں رکھتی ہے اور جماعت میں سماجی مساوات سکھاتی ہے۔" },
+    { "term": "صوم", "definition": "رمضان کے پورے مہینے صبحِ صادق سے غروبِ آفتاب تک کھانے، پینے اور ازدواجی تعلق سے مکمل پرہیز۔ اس کا مرکزی مقصد تقویٰ ہے جو ضبطِ نفس، قوتِ ارادی اور صبر پیدا کرتا ہے اور غریبوں کے ساتھ ہمدردی جنم دیتا ہے۔" },
+    { "term": "زکوٰۃ", "definition": "ایک لازمی سالانہ مالی حق جو نصاب سے زائد اور پورا قمری سال کسی کی ملکیت میں رہے زائد مال پر 2.5% کی شرح سے لگتا ہے۔ یہ عبادت ہے جو باقی مال کو پاک کرتی، ذخیرہ اندوزی اور لالچ کو روکتی ہے اور محتاجوں کو مال داروں کے زائد مال میں فطری حق دیتی ہے۔" },
+    { "term": "حج", "definition": "مکہ کے مقدس حرم کی زیارت جو ہر اس بالغ مسلمان پر مع استطاعت زندگی میں ایک بار لازم ہے۔ ذوالحجہ میں ادا ہو کر یہ ابراہیم، ہاجرہ اور اسماعیل علیہم السلام کی بندگی کو دہراتی اور عالمگیر انسانی اخوت کا مظاہرہ کرتی ہے۔" },
+    { "term": "تقویٰ", "definition": "اللہ کا ایسا فعال اور حفاظتی احساس جو انسان کو نافرمانی سے روکتا ہے۔ روزے کا مرکزی مقصد یہی ہے اور یہ وہ روحانی بیداری ہے جو عبادت کو اخلاقی خود انضباطی میں بدل دیتی ہے۔" },
+    { "term": "نصاب", "definition": "وہ مقررہ کم از کم حد مال جو زکوٰۃ کو لازم بناتی ہے۔ زائد مال کو ایک پورا قمری سال شخص کی ملکیت میں رہنا چاہیے اور وہ اس حد سے زیادہ ہو تو 2.5% کا حساب لگتا ہے۔" },
+    { "term": "صدقہ", "definition": "مکمل رضاکارانہ خیرات (نفل) جس کی نہ کوئی کم از کم حد ہے، نہ مقررہ فیصد اور نہ سالانہ وقت کی پابندی اور جو ہر ضرورت مند کو دی جا سکتی ہے۔ اس میں مسکرانا، تسلی کا لفظ اور راستے سے خطرناک پتھر ہٹانا جیسے غیر مادی کام بھی شامل ہیں۔" },
+    { "term": "احرام", "definition": "وہ مقدس حالت جو حاجی حج کے لیے داخل ہوتا ہے، میں سلے ہوئے کپڑے، حیثیت کی علامتیں اور آرائش اتار کر دو بن سلی سفید چادریں پہنتا ہے۔ یہ اللہ کے سامنے تمام مومنوں کی برابری اور عاجزی کی علامت ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Akhlaq", "definition": "The plural of khuluq, an internal state of the soul or deeply ingrained disposition from which actions proceed naturally and without strain. Rooted in revelation, Taqwa and accountability in the Hereafter, it is the visible fruit of faith and worship." },
+    { "term": "Sidq", "definition": "Total conformity between reality, the convictions of the heart, the words of the tongue and outward actions. It is the bedrock of all virtue, and in school life demands honest attendance, authentic grades and the humility to admit what one does not know." },
+    { "term": "Adl", "definition": "Placing everything in its rightful place and giving every person their exact due without partiality, prejudice or personal bias. It transcends kinship, class and religious difference, and in teaching requires equitable time, transparent assessment and impartial listening." },
+    { "term": "Amanah", "definition": "The faithful safeguarding of every duty, right, resource or confidence entrusted to a person by Allah or by others; its opposite is betrayal (khiyanah). For a teacher, pupils, examination records and school resources are all a sacred trust." },
+    { "term": "Sabr", "definition": "An active virtue of steadfast endurance, emotional self-regulation and determined perseverance in doing good while restraining the soul from panic, despair and wrongdoing. It covers patience in obedience, in refraining from sin and during adversity." },
+    { "term": "Taqwa", "definition": "Reverent consciousness of God that grounds Islamic morality. Together with revelation (Wahi) and accountability in the Hereafter (Akhirat), it makes good and evil objective and absolute rather than matters of convenience or gain." },
+    { "term": "Ilm", "definition": "The cognitive stage of character building, in which learners acquire knowledge of ethical principles, understand why certain actions are good and others evil, and learn to identify moral dilemmas in real life." },
+    { "term": "Amal", "definition": "The behavioural stage of character building, in which values are enacted through deliberate, repeated choices in authentic social contexts. Knowledge and feeling remain dormant unless they are translated into action." },
+    { "term": "Istiqamah", "definition": "The formed habit and steadfastness stage, when continuous practice and reinforcement across diverse school routines make virtuous conduct second nature (khuluq) as cognitive resistance diminishes." },
+    { "term": "Qudwah hasanah", "definition": "Role modelling, the paramount element of character building. Children form moral habits chiefly by observing how trusted adults behave when the stakes are high, so a teacher's consistent fairness, patience and kindness become living norms." }
+   ],
+   "ur": [
+    { "term": "اخلاق", "definition": "خُلق کی جمع ہے، یعنی نفس کی وہ باطنی حالت یا گہری راسخ کیفیت جس سے اعمال فطری طور پر اور آسانی سے صادر ہوتے ہیں۔ وحی، تقویٰ اور آخرت کی جواب دہی پر مبنی یہ ایمان اور عبادت کا ظاہری پھل ہے۔" },
+    { "term": "صدق", "definition": "حقیقت، دل کے یقین، زبان کے الفاظ اور ظاہری اعمال میں مکمل مطابقت۔ یہ تمام خوبیوں کی بنیاد ہے اور اسکولی زندگی میں درست حاضری، اصل نمبر اور علمی عاجزی کا اعتراف طلب کرتی ہے۔" },
+    { "term": "عدل", "definition": "ہر چیز کو اس کی صحیح جگہ پر رکھنا اور ہر شخص کو جانب داری، تعصب یا ذاتی میلان کے بغیر اس کا پورا حق دینا۔ یہ قبائلی رشتے، طبقے اور مذہبی اختلافات سے بالاتر ہے اور تدریس میں مساواتی وقت، شفاف تشخیص اور غیر جانب دارانہ سماعت طلب کرتا ہے۔" },
+    { "term": "امانت", "definition": "ہر اس فرض، حق، وسیلے یا راز کی وفادارانہ حفاظت جو اللہ یا ساتھی انسانوں نے کسی کے سپرد کیا ہو؛ اس کی ضد خیانت ہے۔ استاد کے لیے شاگرد، امتحانی ریکارڈ اور اسکولی وسائل سب مقدس امانت ہیں۔" },
+    { "term": "صبر", "definition": "ثابت قدمی سے برداشت، جذباتی خود انضباطی اور نیکی کرنے میں پُرعزم استقامت کی فعال خوبی، جبکہ نفس کو گھبراہٹ، مایوسی اور برائی سے روکا جائے۔ اس میں اطاعت پر صبر، گناہ سے رکنے پر صبر اور مصیبت میں صبر شامل ہیں۔" },
+    { "term": "تقویٰ", "definition": "اللہ کے خوف بھرا احساس جو اسلامی اخلاق کی بنیاد ہے۔ وحی اور آخرت کی جواب دہی کے ساتھ مل کر یہ نیکی اور برائی کو معروضی اور مطلق بناتا ہے، مصلحت یا فائدے پر مشروط نہیں۔" },
+    { "term": "علم", "definition": "کردار سازی کا ادراکی مرحلہ جس میں طلبہ اخلاقی اصولوں کا علم حاصل کرتے، یہ سمجھتے کہ بعض اعمال اچھے اور بعض برے کیوں ہیں، اور حقیقی زندگی میں اخلاقی مخمصے پہچاننا سیکھتے ہیں۔" },
+    { "term": "عمل", "definition": "کردار سازی کا طرزِ عمل کا مرحلہ جس میں اقدار حقیقی سماجی حالات میں بامقصد اور بار بار کے انتخاب سے عملی شکل پاتی ہیں۔ علم اور احساس عمل میں نہ ڈھلیں تو خوابیدہ رہتے ہیں۔" },
+    { "term": "استقامت", "definition": "پختہ عادت اور ثابت قدمی کا مرحلہ جب اسکول کے مختلف معمولات میں مسلسل مشق اور تقویت سے نیک طرزِ عمل عادت بن جاتا ہے اور ذہنی مزاحمت کم ہو کر خوبی دوسری فطرت بن جاتی ہے۔" },
+    { "term": "قدوۂ حسنہ", "definition": "عملی نمونہ، کردار سازی کا سرفہرست عنصر۔ بچے اخلاقی عادتیں بنیادی طور پر یہ دیکھ کر بناتے ہیں کہ معاملہ سنگین ہو تو قابلِ اعتماد بڑے کیسا برتاؤ کرتے ہیں، اس لیے استاد کا مسلسل انصاف، صبر اور مہربانی پسندیدہ اصول بن جاتی ہے۔" }
+   ]
+  }
+ }
+}
