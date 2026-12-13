@@ -1,0 +1,132 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+{
+  "base": "https://textbook.com.pk",
+  "route": "/semester-2/efmp-304/unit-02",
+  "viewport": "360x780",
+  "results": [
+    {
+      "slug": "index",
+      "docOverflow": 0,
+      "scrollers": []
+    },
+    {
+      "slug": "topic-01",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 275,
+          "scroll": 820,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-1"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 328,
+          "scroll": 780,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-2"
+        }
+      ]
+    },
+    {
+      "slug": "topic-02",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 275,
+          "scroll": 820,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-3"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 328,
+          "scroll": 900,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-4"
+        }
+      ]
+    },
+    {
+      "slug": "topic-03",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 275,
+          "scroll": 880,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-5"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 328,
+          "scroll": 900,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-6"
+        }
+      ]
+    },
+    {
+      "slug": "topic-04",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 275,
+          "scroll": 820,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-7"
+        },
+        {
+          "tag": "FIGURE",
+          "cls": "figure",
+          "client": 328,
+          "scroll": 900,
+          "scrollable": "true",
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable figure, scroll sideways to see the whole diagram",
+          "id": "fig-U2-8"
+        }
+      ]
+    },
+    {
+      "slug": "unit-assessment",
+      "docOverflow": 0,
+      "scrollers": []
+    }
+  ]
+}
+
+scrollingWithoutTabindex=0
