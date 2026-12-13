@@ -4,7 +4,7 @@ title: crew refresh_figures GQUR-301 unit 6
 stage: misc
 date: 2026-12-13
 surface: agent
-model: claude-crew
+model: claude_crew
 feature: gqur-301
 branch: crew/gqur-301-u06-refresh_figures
 user: crew
@@ -54,7 +54,6 @@ files:
  - static/img/figures/gqur-301/unit-06/fig-U6-6.ur.svg
 tests:
  - npm run check:content
- - scripts/measure-figure-text.mjs (24 SVGs, normal and --ci-fonts)
 ---
 
 ## Prompt
@@ -94,28 +93,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gqur-301-u06-repair_en-r1, repair_en, opencode) The 20261108 desk report carries findings identical to the 20261102 report against the same post-repair files, so treat it as a carry-forward rather than a fresh review.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Redrew GQUR-301 Unit 6's six placed SVG schematics into the layered Feature 032 standard, rebuilt and RTL-mirrored six fresh Urdu twins (the unit has no old `.ur.svg`), derived 12 dark variants, refreshed the G2 evidence, and passed all 14 content gates.
+Redrew GQUR-301 Unit 6's six placed SVG schematics to the Feature 032 layered standard, built and RTL-mirrored six fresh Urdu twins, derived 12 dark variants, refreshed G2 evidence and left all 14 content gates green.
 
 ## Outcome
 
 - Impact: refresh_figures for GQUR-301 Unit 6 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree; measure-figure-text exit 0 in normal and --ci-fonts modes.
-- Files: 38 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 36 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Redrew GQUR-301 Unit 6's six placed SVG schematics into the layered Feature 032 standard, rebuilt and RTL-mirrored six fresh Urdu twins, derived 12 dark variants, refreshed the G2 evidence, and passed all 14 content gates.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Redrew GQUR-301 Unit 6's six placed SVG schematics to the Feature 032 layered standard, built and RTL-mirrored six fresh Urdu twins, derived 12 dark variants, refreshed G2 evidence and left all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The four rasters fig-U6-7 to fig-U6-10 are complex scenes and were left untouched per D-2026-0098; the owner schedules them.
-  - fig-U6-1 and fig-U6-5 keep left-to-right number-line axes in Urdu (only free text and the wordmark were mirrored), so a reviewer comparing axis direction should not flag them.
-  - Unit 6 has no Urdu topic mirror yet, so the six new `.ur.svg` files are unwired; the G4 translate job must add the UR `<Figure>` elements and reuse each `.ur.svg` `<desc>` as the UR page alt (style guide v4.6).
-  - A fresh G3 run is needed (the latest row predates the redraw); the Urdu labels are fresh, so G5 should check them.
+  - Unit 6 has no Urdu topic mirror, so the six new `.ur.svg` files are unwired; G4 must add the UR `<Figure>` elements and reuse each `.ur.svg` `<desc>` as the UR page alt (style guide v4.6).
+  - fig-U6-1 and fig-U6-5 keep LTR number-line axes in Urdu (only free text and the wordmark mirrored); their Urdu labels are fresh, so G5 should check them.
+  - The four rasters fig-U6-7 to fig-U6-10 are complex scenes left untouched per D-2026-0098, and a fresh G3 run is needed because the latest desk review predates the redraw.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
