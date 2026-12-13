@@ -21,7 +21,6 @@ files:
  - specs/studio/flashcards/gict-300/unit-04.json
 tests:
  - npm run check:content
- - node scripts/build-studio-index.mjs --coverage
 ---
 
 ## Prompt
@@ -62,29 +61,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored and committed the 32-card bilingual GICT-300 Unit 4 flashcard deck plus its regenerated coverage list, with all content gates passing.
+Authored and committed the 32-card bilingual GICT-300 Unit 4 flashcard deck (`specs/studio/flashcards/gict-300/unit-04.json`) plus its regenerated `flashcards-needed.json`, with all content gates passing and a PHR recorded.
 
 ## Outcome
 
 - Impact: flashcards for GICT-300 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree; build-studio-index --coverage reported no skipped topic for gict-300/4 and the unit left flashcards-needed.json.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored and committed the 32-card bilingual GICT-300 Unit 4 flashcard deck plus its regenerated coverage list, with all content gates passing.
-- Decisions the team must respect: decks stay outside review evidence; this job does not touch specs/content, glossary.json, terminology.csv or topic MDX, and certifies nothing.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Authored and committed the 32-card bilingual GICT-300 Unit 4 flashcard deck (`specs/studio/flashcards/gict-300/unit-04.json`) plus its regenerated `flashcards-needed.json`, with all content gates passing and a PHR recorded.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `build-studio-index.mjs --coverage` rewrites 25 foreign glossary-derived decks under `static/studio/flashcards/`; revert those so a flashcards branch stays unit-scoped (the gict-300/4 deck itself is git-ignored there).
-  - Earlier notes: Unit 4 illustrations remain at prompt-only and G3 independent review is unticked; unrelated to this deck.
+  - `node scripts/build-studio-index.mjs --coverage` rewrites 25 foreign glossary-derived decks under the git-ignored-but-tracked `static/studio/flashcards/`; I reverted those so this branch stays unit-scoped, but a future run on this branch should revert them again before committing.
+  - GICT-300 Unit 4 still has illustration manifests at `prompt-only` and G3 unticked from earlier jobs; this deck touches neither.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; build-studio-index --coverage PASS (no skip for gict-300/4)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
