@@ -1,10 +1,10 @@
 ---
 id: crew-efmp-407-u04-review_en-r1
-title: crew review_en r1 EFMP-407 unit 4
+title: crew review_en EFMP-407 unit 4
 stage: misc
 date: 2026-12-13
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-407
 branch: crew/efmp-407-u04-review_en-r1
 user: crew
@@ -18,31 +18,41 @@ links:
 files:
  - history/prompts/efmp-407/crew-efmp-407-u04-review_en-r1.misc.prompt.md
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d.json
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/manifest.json
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/summary.md
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/commands.json
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/prepare.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/input-verification.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/assessment-independent-solve.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-content.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/build-content-status.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-content-after-tracker.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/validate-content.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-content.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-depth-gate.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-figures.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-no-em-dash.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-no-answer-keys.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-docs-sync.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/measure-figure-text.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-figures.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-no-answer-keys.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/check-no-em-dash.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/input-verification.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/measure-figure-text-ci-fonts.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/measure-figure-text.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/prepare.txt
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/render-inspect.txt
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/render-inspect.log
- - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/render-inspect.json
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/logs/validate-content.txt
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/manifest.json
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-index.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-topic-01.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-topic-02.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-topic-03.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-unit-assessment.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/desktop-unit-teacher-notes.png
  - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-index.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-topic-01.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-topic-02.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-topic-03.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-unit-assessment.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/narrow360-unit-teacher-notes.png
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/render-inspect.json
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/renders-12ddd020/render-inspect.log
+ - specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d/summary.md
  - specs/content/efmp-407/tasks.md
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d.json
 ---
 
 ## Prompt
@@ -73,32 +83,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Recorded an independent advisory G3 cycle-2 escalation for EFMP-407 Unit 4 with a validated report, real render evidence from the production build, an independent assessment solve and an open advisory tracker row.
+Recorded an independent advisory G3 cycle-2 escalation for EFMP-407 Unit 4 (report, logs, render PNGs, PHR and tracker row committed), carrying the unresolved excerpt-binding and provenance findings.
 
 ## Outcome
 
-- Impact: review_en r1 for EFMP-407 Unit 4 by claude_crew (cycle 2, ADR-0019).
-- Tests: `npm run check:content` passed all 14 gates; `node scripts/review-evidence.mjs validate` returned structurally valid (escalate); `render-inspect` exited 0 with 0 defects; `measure-figure-text.mjs` exited 0 with default and `--ci-fonts` faces.
-- Files: 30 file(s), listed above.
+- Impact: review_en for EFMP-407 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 35 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: independent advisory G3 cycle-2 escalation report at `specs/content/efmp-407/reviews/unit-04/G3/12ddd020-91d0-4153-8339-19d3830b6b3d.json`, with summary, commands, logs and 12 rendered PNGs; one advisory Unit 4 G3 tracker row added to `specs/content/efmp-407/tasks.md`.
-- Decisions the team must respect: G3 stays advisory and open; nothing is ticked, signed or certified. The report disposition is `escalate` because F1 and F3 remain unresolved uncertain findings.
-- Pending / next owner: engineering owner must fix `citedKeysFor()` (or the source keys) so `lim-allan-2016-futures.md` and `unesco-2017-esd-objectives.md` bind to Unit 4 before the evidence can support acceptance; owner/orchestrator must supply conversation-level run provenance.
+- Shipped / changed: Recorded an independent advisory G3 cycle-2 escalation for EFMP-407 Unit 4 (report, logs, render PNGs, PHR and tracker row committed), carrying the unresolved excerpt-binding and provenance findings.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - F2 is resolved: render inspection ran at production (deployed SHA `7e160cd0d`, equal to `HEAD`, empty unit diff), 0 defects, 12 PNGs; A4 print-media measurements show no clipping; no PDF was emitted because the brief specifies `--no-pdf`.
-  - F4 is resolved: MCQ answers were derived before reading the key and match it exactly; RRQ/ERQ responses match the model points.
-  - F5 advisory: the unit's key technical terms are defined inline but are absent from `glossary.json`; `concepts/unit-04.md` already flags this for a glossary maintainer.
-- Paperclip issues affected: none (work tracked by the crew board).
+  - F1 is the single evidence blocker: engineering owner must fix `citedKeysFor()` (or the source keys) so both cited excerpts bind before this evidence can support acceptance.
+  - F3 remains for the owner/orchestrator: supply conversation-level author identity and exact model build; the parent handoff is the crew brief, not a digest-bearing bundle.
+  - No print PDF was emitted because the brief specifies `--no-pdf`; A4 print-media DOM measurements were taken instead and show no clipping.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); review-evidence validate PASS; render-inspect PASS (0 defects); measure-figure-text PASS (default and ci-fonts)
-- Prompt variant (if applicable): crew brief v1, cycle 2
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
