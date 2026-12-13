@@ -1,0 +1,3 @@
+$ npm run -s check:source-floor   (repo HEAD 74233ba53, 2026-12-13T14:56:15Z)
+✓ Open-access source floor met (152 unit(s) across 23 course(s) declaring a floor).
+exit_code=0

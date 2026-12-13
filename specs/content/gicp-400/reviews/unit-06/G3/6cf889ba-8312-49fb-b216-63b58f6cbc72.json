@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "course_code": "GICP-400",
+  "unit_no": 6,
+  "stage": "G3",
+  "disposition": "pass",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "crew-job:gicp-400-u06-author",
+  "reviewer_run_id": "crew-gicp-400-u06-review_en-r1",
+  "model": "LongCat-2.5",
+  "started_at": "2026-12-13T14:45:00Z",
+  "completed_at": "2026-12-13T15:26:57.625Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "37ef2085bd3cfce1d47db8ee24ef8a0d1859ed7670eb6a689d4221f6bcd6c264",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-3/gicp-400/course-overview.mdx": "a50b5ea88cd222d473cdc9570c2155d33a85856b7987da5cbfa487df69892cbe",
+    "docs/semester-3/gicp-400/unit-06/index.mdx": "d783db414f64f2456a6502b0571137e5493e737a1de965e5cc372cd019d18bda",
+    "docs/semester-3/gicp-400/unit-06/topic-01.mdx": "ca133ec9ae02b0de82686b371fa01d83a86c7684b1c8642480e1fa6556324399",
+    "docs/semester-3/gicp-400/unit-06/topic-02.mdx": "5422f29ddfbddcf3865b7af39c94982b52c1c364a604af872601552681079d5f",
+    "docs/semester-3/gicp-400/unit-06/unit-assessment.mdx": "c6e2c82c9c8ad68766cc8f2e4471cf31e1c59e8f0499c1b23b86c412c59cd3f3",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gicp-400/concepts/unit-06.md": "3d230e08e55510d54955c15d9c664354960879000c6688cf80dcc5648cdacda8",
+    "specs/content/gicp-400/content-spec.md": "7f9d385f1d0efa77b33ce84a7adc5f43d1a034643c439d5476905587068327dd",
+    "specs/content/gicp-400/coverage/unit-06.md": "5c4a514f9d4f67665245f9fafeea644cccdc1eb77fe14c793f853177c10e5331",
+    "specs/content/gicp-400/figures/unit-06.banner.md": "4557fe69044ee4adde5aecd482a1c9bda2ea1627412830b0a83326d6598defc5",
+    "specs/content/gicp-400/figures/unit-06.md": "dec5edae35b3e75c755a8fef2677fd530adaf7cd9210a82713093993dbc34a36",
+    "specs/content/gicp-400/sources/texts/pak-18th-amendment-2010.md": "a831d383dbad659f4b9e5006ee361354145af612662510d1695a9a2d780c44dc",
+    "specs/content/gicp-400/sources/texts/pak-19th-amendment-2010.md": "8a45f6eaf94655ab63f4891dc72d41261d607587a56986605324baa19a6d52e7",
+    "specs/content/gicp-400/sources/texts/pak-25th-amendment-2018.md": "e2e0aa65c34630ac073a07463d8a3c464a07964ee5686d33bfabece3fb8f8181",
+    "specs/content/gicp-400/sources/texts/pak-constitution-1973.md": "173c30b9d848f115316010aea7adbd52df6e79e1e77962e619f17715a6fff2b9",
+    "specs/content/gicp-400/sources/texts/pak-constitution-amended-2025.md": "ef54afeee32ce2edd024ac574dc0c0d155fec5199cf1a954778a33e22b3a909a",
+    "specs/content/gicp-400/sources/unit-06.md": "c8cb5db0adba8aff6d037f9ffd310f3da3a04aabf2881a799b6cfd1282e1b98a",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gicp-400/unit-06/fig-U6-1.dark.svg": "3e504491cccb8f76e2d0145ec9e5c6a968f30c1567811316f15746eb5bbd97ff",
+    "static/img/figures/gicp-400/unit-06/fig-U6-1.svg": "4bd53dcd7c9eb0b86c345eb6e0876b8b973cdc580d2e5487bee62fc576531bcb",
+    "static/img/figures/gicp-400/unit-06/fig-U6-2.dark.svg": "f86d4b78910dac4927d2340b36511b110ac2d762b625fe547701fa511320ab9f",
+    "static/img/figures/gicp-400/unit-06/fig-U6-2.svg": "f740fb357fde350aa7aa28a69ab1e5ccef34db8bb69d25250aa65469771f832b",
+    "static/img/figures/gicp-400/unit-06/fig-U6-3.dark.svg": "1125b552642ac47e8136239f9809352e068069419d85d447a7d7969959efcc64",
+    "static/img/figures/gicp-400/unit-06/fig-U6-3.svg": "d1ddaa1fcdebac1204e7e4a8181bfcf9cfa8cb3c0f146ec0e18f99e260cca279",
+    "static/img/figures/gicp-400/unit-06/fig-U6-4.dark.svg": "f3da554828b89d915a40c13b573d0f2c0793e14881311c1cbca9a34c3e99aea9",
+    "static/img/figures/gicp-400/unit-06/fig-U6-4.svg": "ece65a896f7eaf17c7f3bac6a035415c9c31f93360f121ff836b9be5afd5484b",
+    "static/img/figures/gicp-400/unit-06/fig-U6-5.webp": "d49d242c0818defe47de6b40e65099d32f75ff9afc2d0fbd0839dc3376018215"
+  },
+  "required_criteria": [
+    "authority",
+    "sources",
+    "coverage",
+    "assessment",
+    "accessibility",
+    "readability",
+    "pedagogy"
+  ],
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/3rd 2026.txt:632-639 allots Week 13 (Legislature, Executive, Judiciary) and Week 14 (Procedure of amendments, Major amendments 18th/19th/25th, Impact on federalism) to Unit 6.",
+        "specs/content/gicp-400/content-spec.md:317-361 approves the six-leaf checklist U6-01 to U6-06 and the two topics.",
+        "specs/content/gicp-400/coverage/unit-06.md:5-27 maps every leaf to an exact Explanation heading and a source.",
+        "docs/semester-3/gicp-400/unit-06/topic-01.mdx:32-123 (Legislature, Executive, Judiciary); topic-02.mdx:32-110 (Procedure of amendments, Major amendments, Impact on federalism)."
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "pass",
+      "evidence": [
+        "source-verification.md: retrieval record and claim-by-claim check against the retrieved primary texts.",
+        "specs/content/gicp-400/sources/unit-06.md: citation table, consultation limits and the ## Unverifiable sources declaration.",
+        "Retrieved and read 2026-12-13: pakistani.org constitution chapters (Articles 50, 51, 59, 68, 90, 91, 92, 95, 97, 99, 101, 106, 142, 143, 154, 160, 172, 175, 175A, 175B, 175E, 175F, 175H, 175I, 179, 185, 189, 192, 199, 203, 203D, 209, 232, 239, 246, 247).",
+        "Retrieved and read: Eighteenth Amendment Act 2010, Nineteenth Amendment Act 2010, Twenty-fifth Amendment Bill 2018 (Senate), Hussain and Kokab (2012), LUMS Nadeem Ahmed case note, FAFEN factsheet 27 May 2018 (Wayback 2025-03-21).",
+        "hamid-khan-const: declared under ## Unverifiable sources; no taught claim rests on it (sources/unit-06.md:21-23)."
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/coverage/unit-06.md: U6-01 to U6-06 each mapped to a taught heading.",
+        "docs/semester-3/gicp-400/unit-06/topic-01.mdx:32,63,95; topic-02.mdx:32,57,90.",
+        "docs/semester-3/gicp-400/unit-06/unit-assessment.mdx:30-102 carries 10 MCQs, 10 RRQs and 5 ERQs; ERQ 5 is the required integrative mock Parliament plan.",
+        "check:depth-gate exit 0; check:concept-graph exit 0."
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "pass",
+      "evidence": [
+        "assessment-solutions.md: all 10 MCQs, 10 RRQs and 5 ERQs solved independently before the key was compared; derived MCQ key matches 10/10.",
+        "docs/semester-3/gicp-400/unit-06/unit-assessment.mdx:104-181 key and rubrics bounded to the final ## Answers and marking guidance section; check:no-answer-keys exit 0.",
+        "check:bloom-bands exit 0; ERQ 5 is Create-level and ERQ 1-4 Analyze/Evaluate, matching the blueprint."
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "logs/render-review.txt: render-inspect, render-probe and render-probe-360 against https://textbook.com.pk at deployed SHA 74233ba533ac6e68d5d5240a7cb154158864d294 (git diff --quiet against HEAD for the unit English dir and figures exits 0).",
+        "renders/desktop-index.png; renders/desktop-topic-01.png; renders/desktop-topic-02.png; renders/desktop-unit-assessment.png; renders/narrow360-index.png; renders/narrow360-topic-01.png; renders/narrow360-topic-02.png; renders/narrow360-unit-assessment.png; renders/probe-topic-01-fig-U6-1.png; renders/probe-topic-01-fig-U6-2.png; renders/probe-topic-02-fig-U6-3.png; renders/probe-topic-02-fig-U6-4.png.",
+        "logs/measure-figure-text.txt and logs/measure-figure-text-ci-fonts.txt exit 0 for all sixteen EN and UR schematics.",
+        "logs/production-asset-hashes.txt: all nine production figure assets SHA-256 identical to the committed files."
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/gicp-400/unit-06/topic-01.mdx:30-125 and topic-02.mdx:30-110 define terms at first use (Majlis-e-Shoora, Head of State versus chief executive, acting on advice, total membership, Constitutional amendment).",
+        "Reading budget 49 minutes (index 3, topics 15 and 15, assessment 16), inside the approved 40-55 band; check:depth-gate exit 0.",
+        "check:no-em-dash exit 0; check:docs-sync exit 0."
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/gicp-400/unit-06/topic-01.mdx:20-24,127-134,154-175 and topic-02.mdx:20-26,114-121,142-162: Sindh classroom opening, card-sorting and amendment-tribunal activities, retrieval, practicum and a rubric-based summative task.",
+        "topic-01.mdx:71-81,109; topic-02.mdx:43,73,110: named misconceptions corrected (President runs the government, any law can change the Constitution, the 18th only renamed a province, every amendment increases provincial power).",
+        "Activities use paper cards and group discussion, feasible in the stated Pakistani/Sindhi classroom context."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior cycle-1 uncertain finding (no narrow-screen or A4 render inspection) resolved: render-review exit 0 on deployed SHA 74233ba533ac6e68d5d5240a7cb154158864d294 with desktop 1280x900, narrow 360x780, A4 794 print and SVG geometry. The single render-inspect flag (topic-01 fig-U6-2.svg natural=0x0) is a lazy-load timing artifact; the probe scrolled it into view and it reported complete=true with natural width 268. Production figure bytes match the committed files."
+    },
+    {
+      "id": "F2",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior cycle-1 uncertain finding (sources unverified from the bundle) resolved in substance: the Constitution chapters, the Eighteenth and Nineteenth Amendment Acts, the Twenty-fifth Amendment Bill, Hussain and Kokab (2012), the LUMS case note and the FAFEN factsheet were retrieved and read; every checked claim matches. Hamid Khan is declared and no taught claim rests on it."
+    },
+    {
+      "id": "F3",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior cycle-1 uncertain finding (author run identity reconstructed) resolved for this run: author crew-job:gicp-400-u06-author (commit c1ab4c6ab235990e4a44e21251e261d96234b161), reviewer run crew-gicp-400-u06-review_en-r1, model LongCat-2.5; a 97-input manifest was prepared over a clean tree and recomputed with no missing, extra or changed file. The identity is reconstructed from the committed job, not independently attested."
+    },
+    {
+      "id": "F4",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Manifest limitation: the hussain-kokab-2012-18th, sahsol-nadeem-ahmed and fafen-2018-kp-fata notes are outside the prepared input_manifest because citedKeysFor truncates hyphenated keys at the year. The notes were read from the course tree and the underlying texts retrieved directly, so a later edit to those notes alone would not invalidate this report."
+    },
+    {
+      "id": "A1",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "The official Constitution (Twenty-fifth Amendment) Act, 2018 (Act 37 of 2018) PDF remains unretrieved (Ministry of Law and National Assembly candidate URLs return 404 or fail). The unit substantive 25th Amendment claims are carried by the Senate bill, which was read and matches; the Act number and 31 May 2018 date come from the transcription notes, as sources/unit-06.md:17 discloses."
+    },
+    {
+      "id": "A2",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "The ## Unverifiable sources declaration for hamid-khan-const is honest and no taught claim rests on it, but it does not inline the retrieval date and failed routes the way the EFMP-302 declarations do. A later authoring pass could add them."
+    },
+    {
+      "id": "A3",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "The ## Further reading blocks use bare URLs as link text (topic-01.mdx:179-181, topic-02.mdx:166-172). render-review flags this as advisory only; the surrounding citation makes the purpose recoverable and it is a course-wide convention."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/validate_content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-review.txt"
+    },
+    {
+      "name": "build:content-status",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/build-content-status.txt"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check-content.txt"
+    },
+    {
+      "name": "check:concept-graph",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_concept-graph.txt"
+    },
+    {
+      "name": "check:bloom-bands",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_bloom-bands.txt"
+    },
+    {
+      "name": "check:source-floor",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_source-floor.txt"
+    },
+    {
+      "name": "check:svg-style",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_svg-style.txt"
+    },
+    {
+      "name": "figures:variants:check",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/figures_variants_check.txt"
+    },
+    {
+      "name": "check:pipeline-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_pipeline-gate.txt"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/measure-figure-text.txt"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/measure-figure-text-ci-fonts.txt"
+    },
+    {
+      "name": "input-verification",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/input-verification.txt"
+    },
+    {
+      "name": "render-inspect",
+      "exit_code": 1,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-inspect.txt"
+    },
+    {
+      "name": "render-probe",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-probe.txt"
+    },
+    {
+      "name": "render-probe-360",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-probe-360.txt"
+    },
+    {
+      "name": "production-asset-hashes",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/production-asset-hashes.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/advisory-tracker-row.md": "64c70a2ff853d00452d6ef47eac596c9496d3f69f1aa896c9a6f33b0f449264b",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/assessment-solutions.md": "e4a4ac5a420b6383d095162a6a2cfdf6562f05a2f7f2979a7bc32d8cc9ebf0aa",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/bundle/manifest.json": "1b508fb262da22c26ccb7cb97c973d3445ece05b7156c0358ca7500f7dbc779d",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/build-content-status.txt": "fb65950343ce8a44bd28ff8c14f70a59ccdec215a61d424d7e5d0976b66fda96",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check-content.txt": "047b037022d5e37efd4eda7ea758a4be3484fecf9c69d77aad90a4be2342bb7a",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_bloom-bands.txt": "1cccfb5f898c0fd2f55d111a292f110e4056d8916a2e48ed845a7c18a8e1980a",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_concept-graph.txt": "5263fa515865c67ef0df4b82af1622a0d048ebb758f6461ee2e758f31f538d5b",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_depth-gate.txt": "daee4e523d5d90a27e49e0d53dd0fe079672cb5fe9f8b2fa60c3ba134b445d3f",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_docs-sync.txt": "1a7dc21fc6249f829e8bea1e2b4446d1eef010ab127d797303ef4fd4e4bfb51e",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_figures.txt": "f230006453ffba679d2e916faa21fe89022c283f47d30eaf759beabc8c3519c3",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_no-answer-keys.txt": "dab595f711e962be98ffcd4903bd1ac0798d0a0171648ed1d0cb60d424d554ab",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_no-em-dash.txt": "31ab03934067e120f8baf7c21f31d3b730064872c40d48eeb0b4da8ab86829b6",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_pipeline-gate.txt": "053cd5c3d0e4a49d274628857d5ae1f02a77b1d79d542763f20ed5249e7362ca",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_source-floor.txt": "c032c2cee584b8cd4bea53070ec524901d28d1e214801b107c96ff2f055eb19d",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/check_svg-style.txt": "3f41b8dbb7315dbfa5427873dd18c03dc57f003a39c99569595e0aacb118ce2d",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/figures_variants_check.txt": "fecd1706ad5b451a0d5043458cd78b57d501395c0254fd0fd36bede013b982da",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/input-verification.txt": "c9cf5034ce29f896b780fa36c5c0bbfe0da82ce35da2a1bd7bec771609dae6ce",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/measure-figure-text-ci-fonts.txt": "df4d7f31a906e7e4cdb8ce982a1acbbf5394c6f00a026627b3b2010404b970aa",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/measure-figure-text.txt": "fb73bf11503d75844524a98ab4b64e8986a987b3c6431d83ace922c77eb37a20",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/production-asset-hashes.txt": "9d2b2625158df6a8cab0cee3b243f479cd1d8177641dd6c8ece3348021c64677",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-inspect.txt": "f377f0546816332836c2106c9b6d9ad467478635c620c4a2e7c26797ce5b2765",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-probe-360.txt": "b912bfd785cb088b53b867305b99e87a05d1af99ddd1c9932bbb3a0fcc13c294",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-probe.txt": "29a7a201e22b1d243ae5b4f34dd296f9d5d7e1ea08f290ba8d5041dc65b0f23b",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/render-review.txt": "775d0178906222deb7599e879e75122e885b66c5a1c2727ffe0f9cacfa5c8de3",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/logs/validate_content.txt": "87612a94b9732134a446dd11664f018b877c2d689c2e9bb1052e0c4a04c62791",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/prior-findings.md": "5b6cf9e33cfc910bbb057de6440ab3212a3cc55e81ae60578f68b88148ed6651",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/render-probe-360.mjs": "43d9ab94ed977149264ba28baeb93827cd9000d66b8a431284e1395ee4abe183",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/render-probe.mjs": "ae1965ac1a28a23daec6800da58f69773bc4a1fe96b1019d122cea6518517607",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/render-review.mjs": "14e23209629571a1fdfbd82f848c70be070471404c6ff12614da8b012d2529e4",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/desktop-index.png": "4b5cc4da05211cb113f96f6fec6d06e10a1372f052b003b579551901c89b1913",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/desktop-topic-01.png": "34def34ab44ff4a0947d5ac9b9276bd6934c90b5d04c5c7769c85c8bc3208a3b",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/desktop-topic-02.png": "1e9a96b0da601941aa0b52410ddd530972993fa5c74f5623e390b1913e7c224e",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/desktop-unit-assessment.png": "dcd32459ddfbf65a3f49793e439d1b77d9a3c042eec5c5e665eae983da5c32b1",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/narrow360-index.png": "ea3f6545d1bf1a3403e7b40eb864407003ca993d18f0a747151c60ec3d7d383a",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/narrow360-topic-01.png": "87cabb087cf02beebfe420f9fb0bdafb5c07e18652283cd5de6a6778a53215e9",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/narrow360-topic-02.png": "a8f27b916b31f86b25e78645897cbe04b94deb80ac998da2b041b685362358ca",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/narrow360-unit-assessment.png": "7e7e46de63f15b94fc509e73b82c55fe7b99c5c1641f8e58609856c392a53274",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/probe-topic-01-fig-U6-1.png": "99ccc8303a7ece39dec8ffd6d4bf5221f7049fedbb1cfffd75559e4b48e110b0",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/probe-topic-01-fig-U6-2.png": "047114a85687979a3bb88530d96a71979e592924d4e0110ff09cb50bb6df2f8c",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/probe-topic-02-fig-U6-3.png": "069422fdf43796be79db32120ea5920315a6115562b8ec95282bf05bd5498329",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/probe-topic-02-fig-U6-4.png": "67350b6aa7985823a3cd66b8725cf59f08824a4149ad691b2c87c8851ecb5978",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/render-inspect.json": "ca60274566c1260d9f478a6b620f239114dc169b7df7ffbf20eb416bc08b5f31",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders/render-inspect.log": "d32bc062a6587da28e0a58586dbd1b9ff46679f2d7ff7f669665d37adc680b3d",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/source-verification.md": "6367ab0ef21015dbc72018286d98f33273fef949544d92d69d2f27658837f0d3",
+    "specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/summary.md": "a216a9586dad9b006612aeef349d22cad8adeecef54fd04aa9b8c1b9afcc51c9"
+  },
+  "reviewed_commit": "74233ba533ac6e68d5d5240a7cb154158864d294",
+  "supersedes": [
+    "specs/content/gicp-400/reviews/unit-06/G3/fcfc9788-9bcf-40ed-8d5e-73e82260e6d1.json"
+  ],
+  "limitations": [
+    "Advisory only: G3 is not ticked, no reviewer initials, no signature, no tracker gate status changed, no content edited.",
+    "A1: the official Twenty-fifth Amendment Act PDF is unretrieved; the unit claims are carried by the verified Senate bill and the limit is disclosed in sources/unit-06.md:17.",
+    "F4: three unit-06 source notes are not bound into the prepared input_manifest because citedKeysFor truncates hyphenated keys at the year; they were read from disk and the underlying texts retrieved directly.",
+    "The author and reviewer run identities are reconstructed from the committed job and this run, not independently attested by a coordinator."
+  ]
+}

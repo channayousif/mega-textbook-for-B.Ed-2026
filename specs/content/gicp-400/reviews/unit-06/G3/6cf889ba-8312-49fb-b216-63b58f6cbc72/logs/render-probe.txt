@@ -1,0 +1,82 @@
+$ node specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/render-probe.mjs   (2026-12-13T15:05:55Z)
+{
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/gicp-400/unit-06",
+  "results": [
+    {
+      "slug": "index",
+      "before": [],
+      "after": []
+    },
+    {
+      "slug": "topic-01",
+      "before": [
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-1.svg",
+          "natural": "249x150",
+          "top": 714,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-2.svg",
+          "natural": "0x0",
+          "top": 5594,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-1.svg",
+          "natural": "249x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-2.svg",
+          "natural": "268x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "topic-02",
+      "before": [
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-3.svg",
+          "natural": "183x150",
+          "top": 745,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-4.svg",
+          "natural": "300x129",
+          "top": 3622,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-3.svg",
+          "natural": "183x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-06/fig-U6-4.svg",
+          "natural": "300x129",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "unit-assessment",
+      "before": [],
+      "after": []
+    }
+  ]
+}
+
+unresolvedNotLoaded=0
+exit_code=0
