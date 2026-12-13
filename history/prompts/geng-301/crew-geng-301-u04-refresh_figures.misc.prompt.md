@@ -17,6 +17,15 @@ links:
   pr: null
 files:
   - specs/content/geng-301/tasks.md
+  - specs/content/geng-301/reviews/unit-04/G2/20261213T173834221Z-gates.json
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-bloom-bands.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-concept-graph.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-depth-gate.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-docs-sync.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-figures.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-answer-keys.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/check-no-em-dash.txt
+  - specs/content/geng-301/reviews/unit-04/G2/logs-20261213T173834221Z/validate-content.txt
   - specs/content/svg-style-baseline.json
   - static/img/figures/geng-301/unit-04/fig-U4-1.svg
   - static/img/figures/geng-301/unit-04/fig-U4-1.dark.svg
