@@ -3,7 +3,7 @@
   "candidates": [
     {
       "id": "short-01",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "English has 44 sounds and 26 letters. That gap is the whole lesson.",
       "heading": "The English sound system: more sounds than letters",
@@ -19,23 +19,23 @@
     },
     {
       "id": "short-02",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Pupils say \"tink\" for \"think\". It is not laziness; the sound is missing in Urdu.",
       "heading": "Sounds that do not exist in Urdu",
-      "start": 108.6,
-      "end": 137.3,
-      "duration": 28.7,
+      "start": 113.68,
+      "end": 137.32,
+      "duration": 23.64,
       "score": 0,
       "reasons": [
         "planned in the script",
         "placed by hand from the narration timings"
       ],
-      "text": "So how does this theoretical gap actually look in a real classroom? The source introduces us to Miss Hina, who teaches class 6 English in a government school in Islamabad. When she asks her people, to pronounce the word think, a bunch of them say tink. When she asks them to say this, they say dis, and vet turns into wet. Now, these students aren't just making random mistakes, right? They're automatically swapping out unfamiliar English sounds for the closest familiar sound they know from their native language."
+      "text": "The source introduces us to Miss Hina, who teaches class 6 English in a government school in Islamabad. When she asks her pupils to pronounce the word think, a bunch of them say tink. When she asks them to say this, they say dis, and vet turns into wet. Now, these students aren't just making random mistakes, right? They're automatically swapping out unfamiliar English sounds for the closest familiar sound they know from their native language."
     },
     {
       "id": "short-03",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Ship or sheep? If both words sound the same to you, that is the lesson.",
       "heading": "Vowel length and the pairs that trip",
@@ -51,7 +51,7 @@
     },
     {
       "id": "short-04",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Stress and intonation carry meaning. Sounds alone do not.",
       "heading": "Stress and intonation carry meaning",
@@ -67,7 +67,7 @@
     },
     {
       "id": "short-05",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "\"Desks\" becomes \"deskes\" when a final cluster is new. Here is the fix.",
       "heading": "Final clusters, and the goal is clarity",
