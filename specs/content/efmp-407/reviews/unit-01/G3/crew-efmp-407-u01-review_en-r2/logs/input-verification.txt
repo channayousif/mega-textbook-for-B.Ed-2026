@@ -1,0 +1,18 @@
+{
+  "prepared": 106,
+  "fresh": 106,
+  "missing": [],
+  "extra": [],
+  "changed": [],
+  "dirty": [],
+  "skill_digest_match": true,
+  "required_criteria": [
+    "authority",
+    "sources",
+    "coverage",
+    "assessment",
+    "accessibility",
+    "readability",
+    "pedagogy"
+  ]
+}
