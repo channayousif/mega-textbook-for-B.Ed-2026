@@ -1,0 +1,107 @@
+### render-inspect  EFMP-407 Unit 4
+### route: /semester-3/efmp-407/unit-04  pages: 6  placed figures: 6
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T12:26:37.966Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-04/fig-U4-7.webp natural=1376x768 shown=true loading=lazy alt="Pupils and a teacher in a Sindh classroom investigate how to reuse clean paper while keepi"
+   heading order: no skipped levels
+
+-- topic-01: headings=13 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-04/fig-U4-1.svg natural=265x150 shown=true loading=lazy alt="Flowchart showing question, plan, investigate, act, share and reflect, with reflection inf"
+   img /img/figures/efmp-407/unit-04/fig-U4-1.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart showing question, plan, investigate, act, share and reflect, with reflection inf"
+   img /img/figures/efmp-407/unit-04/fig-U4-2.svg natural=229x150 shown=true loading=lazy alt="Comparison of projects and inquiry by starting question, immediate purpose, teacher suppor"
+   img /img/figures/efmp-407/unit-04/fig-U4-2.dark.svg natural=0x0 shown=false loading=lazy alt="Comparison of projects and inquiry by starting question, immediate purpose, teacher suppor"
+   heading order: no skipped levels
+
+-- topic-02: headings=13 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-04/fig-U4-3.svg natural=221x150 shown=true loading=lazy alt="A proposed reinforcing loop links uncollected plastic to more clean-up work, less time for"
+   img /img/figures/efmp-407/unit-04/fig-U4-3.dark.svg natural=0x0 shown=false loading=lazy alt="A proposed reinforcing loop links uncollected plastic to more clean-up work, less time for"
+   img /img/figures/efmp-407/unit-04/fig-U4-4.svg natural=272x150 shown=true loading=lazy alt="Three lenses compare a probable future of recurring litter, possible reliable collection a"
+   img /img/figures/efmp-407/unit-04/fig-U4-4.dark.svg natural=0x0 shown=false loading=lazy alt="Three lenses compare a probable future of recurring litter, possible reliable collection a"
+   heading order: no skipped levels
+
+-- topic-03: headings=12 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-04/fig-U4-5.svg natural=265x150 shown=true loading=lazy alt="Lesson planning moves through outcome, hook, activity, SDG link, assessment and reflection"
+   img /img/figures/efmp-407/unit-04/fig-U4-5.dark.svg natural=0x0 shown=false loading=lazy alt="Lesson planning moves through outcome, hook, activity, SDG link, assessment and reflection"
+   img /img/figures/efmp-407/unit-04/fig-U4-6.svg natural=175x150 shown=true loading=lazy alt="A Grade 6 paper-use lesson totals 35 minutes: hook 4, model 5, group inquiry 12, discussio"
+   img /img/figures/efmp-407/unit-04/fig-U4-6.dark.svg natural=0x0 shown=false loading=lazy alt="A Grade 6 paper-use lesson totals 35 minutes: hook 4, model 5, group inquiry 12, discussio"
+   heading order: no skipped levels
+
+-- unit-assessment: headings=10 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=3 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=2 spill=8
+   table[0] client=328 scroll=501 fits=false lastHeader="2 marks" scroller=TABLE. (client=328 scroll=501 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=2 spill=8
+   table[0] client=328 scroll=518 fits=false lastHeader="2 marks" scroller=TABLE. (client=328 scroll=518 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=2 figures=2 spill=8
+   table[0] client=328 scroll=361 fits=false lastHeader="Evidence and support" scroller=TABLE. (client=328 scroll=361 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=524 fits=false lastHeader="2 marks" scroller=TABLE. (client=328 scroll=524 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=0 figures=0 spill=0
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/efmp-407/unit-04/fig-U4-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-407/unit-04/fig-U4-1.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-2.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-407/unit-04/fig-U4-3.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-4.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-407/unit-04/fig-U4-5.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-6.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-04/fig-U4-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​","MCQ answer key​","RRQ model answers and mark schemes​","ERQ rubrics​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U4-1.light [flowchart] viewBox=760x430 texts=10 wordmark@x=655.7 -> clean
+   fig-U4-1.dark [flowchart] viewBox=760x430 texts=10 wordmark@x=655.7 -> clean
+   fig-U4-2.light [table] viewBox=760x497 texts=25 wordmark@x=655.7 -> clean
+   fig-U4-2.dark [table] viewBox=760x497 texts=25 wordmark@x=655.7 -> clean
+   fig-U4-3.light [diagram] viewBox=760x515 texts=12 wordmark@x=655.7 -> clean
+   fig-U4-3.dark [diagram] viewBox=760x515 texts=12 wordmark@x=655.7 -> clean
+   fig-U4-4.light [table] viewBox=760x419 texts=21 wordmark@x=655.7 -> clean
+   fig-U4-4.dark [table] viewBox=760x419 texts=21 wordmark@x=655.7 -> clean
+   fig-U4-5.light [flowchart] viewBox=760x430 texts=10 wordmark@x=655.7 -> clean
+   fig-U4-5.dark [flowchart] viewBox=760x430 texts=10 wordmark@x=655.7 -> clean
+   fig-U4-6.light [table] viewBox=760x653 texts=32 wordmark@x=655.7 -> clean
+   fig-U4-6.dark [table] viewBox=760x653 texts=32 wordmark@x=655.7 -> clean
+
+### finished: 2026-12-13T12:27:27.006Z
+### defects: 0
+### exit_code: 0

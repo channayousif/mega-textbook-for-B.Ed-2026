@@ -28,21 +28,29 @@ function ReviewersContent(): React.ReactElement {
   const load = useCallback(async () => {
     const db = await getSupabase();
     if (!db) return;
-    const [p, a, g, u] = await Promise.all([
+    const [p, a, g] = await Promise.all([
       // Paged: live profiles passed PostgREST's 1000-row cap, which silently dropped every
       // account sorting after row 1000 (unnamed ones sort last) from the Account picker.
       // `id` breaks full_name ties so pages never overlap or skip.
       fetchAllPages<Omit<Profile, 'email'>>((from, to) => db.from('profiles').select('id,full_name,role,status,deleted_at').is('deleted_at', null).order('full_name').order('id').range(from, to)),
       db.from('reviewer_applications').select('*').order('created_at', { ascending: false }),
       db.from('reviewer_grants').select('*').order('granted_at', { ascending: false }),
-      db.functions.invoke('admin-list-users', { method: 'GET' }),
     ]);
     const failure = p.error || a.error || g.error;
     if (failure) { setError(failure.message); return; }
-    const emails = new Map(((u.data as { users?: Profile[] })?.users ?? []).map(x => [x.id, x.email]));
-    setProfiles(((p.data ?? []) as Profile[]).map(x => ({ ...x, email: emails.get(x.id) ?? null })));
+    setProfiles((p.data ?? []) as Profile[]);
     setApplications((a.data ?? []) as Application[]);
     setGrants((g.data ?? []) as Grant[]);
+    // Emails are only labels on this page, but admin-list-users pages through every
+    // auth user server-side. Awaiting it here held the whole table hostage for as
+    // long as that call took, and under CI load it outran the 60s test timeout
+    // (run 49114503884): the Applications table stayed empty, the reviewer e2e
+    // timed out, and its leaked fixture then collided with the retry. Resolve the
+    // labels after the tables render so a slow lookup cannot blank the page.
+    void db.functions.invoke('admin-list-users', { method: 'GET' }).then(u => {
+      const emails = new Map(((u.data as { users?: Profile[] })?.users ?? []).map(x => [x.id, x.email]));
+      setProfiles(prev => prev.map(x => ({ ...x, email: emails.get(x.id) ?? null })));
+    }).catch(() => {});
   }, []);
 
   useEffect(() => { void load(); void fetchCatalog().then(setCatalog).catch(() => setError('Could not load course catalog.')); }, [load]);
