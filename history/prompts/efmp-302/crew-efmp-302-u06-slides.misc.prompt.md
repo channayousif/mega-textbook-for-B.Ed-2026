@@ -59,27 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-302-u06-repair_en-r1, repair_en, opencode) S3 full-text source verification remains uncertain; no Unit 6 source excerpt is bound under `specs/content/efmp-302/sources/texts/`.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the bilingual 16-slide EFMP-302 Unit 6 slide outline with English and Urdu PowerPoint decks, and recorded its PHR.
+Added the bilingual 16-slide EFMP-302 Unit 6 slide outline with English and Urdu PowerPoint decks and its PHR, all committed on `crew/efmp-302-u06-slides`.
 
 ## Outcome
 
 - Impact: slides for EFMP-302 Unit 6 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual 16-slide EFMP-302 Unit 6 slide outline with English and Urdu PowerPoint decks, and recorded its PHR.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Added the bilingual 16-slide EFMP-302 Unit 6 slide outline with English and Urdu PowerPoint decks and its PHR, all committed on `crew/efmp-302-u06-slides`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The brief's 10-to-16 slide band caps the deck at 16, so only three figure slides were used: fig-U6-2 (6.1), fig-U6-5 (6.3) and fig-U6-7 (6.4). Topic 6.2's timeline (fig-U6-3) was left out; add it only if the cap is relaxed, which makes 17.
-  - build-studio-index.mjs rewrites many tracked static/studio/flashcards/ files; they were restored with git restore before committing.
-  - Unit 6's G3 en-review remains stale and a fresh independent G3 needs owner authorisation under ADR-0019; this deck is outside review evidence.
+  - The 16-slide cap allowed only three figure slides (fig-U6-2, fig-U6-5, fig-U6-7); topic 6.2's timeline fig-U6-3 was left out, and adding it makes 17.
+  - `build-studio-index.mjs` rewrites many tracked `static/studio/flashcards/` files; they were restored before committing, so a future run must do the same.
+  - Unit 6's fresh independent G3 still needs owner authorisation (ADR-0019); this deck is outside review evidence.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
