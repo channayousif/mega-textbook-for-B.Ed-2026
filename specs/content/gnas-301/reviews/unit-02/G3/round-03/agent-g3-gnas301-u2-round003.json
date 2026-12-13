@@ -422,6 +422,7 @@
     "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-pdf.json": "b6d5306253c9826bb3048408405d9ea23013ff814c814811b289b86c18897a6e",
     "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-pdf.log": "f82b233c2a912594985e84141f2af5d8e4c1c2422b548cec98a7cacf4b98e87e",
     "specs/content/gnas-301/reviews/unit-02/G3/round-03/summary.md": "a76c6518f0a6c70192acb9498474857f5c883e6c070a59d22a7c207d023cabf2",
-    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-content-postcommit.log": "e63d5eb54a38d598be4d7d35c7f5496ec20efc72a844f8c32bb146852405e857"
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-content-postcommit.log": "e63d5eb54a38d598be4d7d35c7f5496ec20efc72a844f8c32bb146852405e857",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-content-final.log": "78b7d531709130d271d74ce0f8831f52c379017ebce878e96b8606d1b61bf8e7"
   }
 }
