@@ -16,12 +16,12 @@ links:
   adr: null
   pr: null
 files:
-  - history/prompts/032-textbook-visuals/20261443-giss-401-u03-flashcards.green.prompt.md
-  - history/prompts/giss-401/crew-giss-401-u03-flashcards.misc.prompt.md
-  - specs/studio/flashcards-needed.json
-  - specs/studio/flashcards/giss-401/unit-03.json
+ - history/prompts/032-textbook-visuals/20261443-giss-401-u03-flashcards.green.prompt.md
+ - history/prompts/giss-401/crew-giss-401-u03-flashcards.misc.prompt.md
+ - specs/studio/flashcards-needed.json
+ - specs/studio/flashcards/giss-401/unit-03.json
 tests:
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -59,31 +59,26 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (giss-401-u03-illustrate, illustrate, agy) When quota resets, rerun scripts/heavy.sh node scripts/generate-illustration.mjs GISS-401 3 (scenes and --banner), inspect and place images, then run prepare-gate-evidence and repoint tasks.md.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the 19-card bilingual GISS-401 Unit 3 flashcard deck and regenerated flashcards-needed.json, all 14
-content gates green, committed on the branch.
+Authored and committed the 19-card bilingual GISS-401 Unit 3 flashcard deck (9 cards for topic 3.1, 10 for topic 3.2) plus the regenerated flashcards-needed.json, with all 14 content gates green.
 
 ## Outcome
 
 - Impact: flashcards for GISS-401 Unit 3 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14/14).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the 19-card bilingual GISS-401 Unit 3 flashcard deck and regenerated
-  flashcards-needed.json, all 14 content gates green, committed on the branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify
-  anything.
+- Shipped / changed: Authored and committed the 19-card bilingual GISS-401 Unit 3 flashcard deck (9 cards for topic 3.1, 10 for topic 3.2) plus the regenerated flashcards-needed.json, with all 14 content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Unit 3 G3 is an advisory pass but open and unsigned, and G4 ur-translation and G5 ur-review are open.
-    The illustration manifests remain at prompt-only and the Urdu topic files still carry the English
-    FIGURE markers for fig-U3-6 and fig-U3-7; the illustrate job must mirror the `<Figure>` into Urdu and
-    translate the alt text.
+  - The Unit 3 illustration manifests are still at prompt-only and the Urdu topic files still carry the English FIGURE markers for fig-U3-6 and fig-U3-7; the illustrate job must mirror the `<Figure>` into Urdu, translate the alt text, and check the prayer-hall scene (fig-U3-6) for Qur'anic script, calligraphy or patterned mats before marking it placed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
