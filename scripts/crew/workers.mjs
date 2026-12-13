@@ -171,7 +171,10 @@ export const STAGES = {
   figures:    { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Claude owns raster prompts and alt text (ADR-0024); the skill reference is named in the task.
   plan_illustrations: { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
-  illustrate: { chain: ['agy', 'codex'], skill: 'generate-figures' },
+  // The worker only runs generate-illustration.mjs pinned to its lane's producer and inspects the result;
+  // Claude may produce through Gemini (ADR-0029). claude_crew joins so a Gemini lane has a worker while
+  // agy is retired and codex cools (owner, 2026-12-13).
+  illustrate: { chain: ['agy', 'codex', 'claude_crew'], skill: 'generate-figures' },
   // claude_crew joins the three Feature 032 chains (owner, 2026-12-12): with claude paused, codex and
   // qwen cooling and agy retired, nothing else could run them.
   // Feature 032 phase D: redraw a unit's placed schematics to the improved SVG standard (owner switch `crew refresh on`).
@@ -190,7 +193,9 @@ export const STAGES = {
   // uploader's sign-in is one shared working_dir, which the youtube lane's one-job limit keeps safe); a
   // script draft needs none. claude_crew stands in when claude is cooling, so one cooling worker no
   // longer stalls media (2026-11-25), and qwen takes the job when both are (2026-11-30).
-  teaser_script:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'studio-teaser' },
+  // claude_crew joins (2026-12-13): a queued script with no live worker held the one teaser ledger, so an
+  // approved publish could not queue behind it. The owner still approves every script before credits.
+  teaser_script:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   teaser_clips:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   media_assemble: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   media_publish:  { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },

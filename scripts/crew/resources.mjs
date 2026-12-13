@@ -13,12 +13,13 @@
  */
 
 /** Lanes, one running job each. `meta` is the Meta AI image producer (spec 033, D-2026-0102). */
-export const LANES = ['notebook', 'notebook2', 'flow', 'flow2', 'agy', 'agy2', 'codex', 'meta', 'youtube', 'social'];
+export const LANES = ['notebook', 'notebook2', 'flow', 'flow2', 'gemini', 'gemini2', 'agy', 'agy2', 'codex', 'meta', 'youtube', 'social'];
 
 /** Image lanes, in the producer order of ADR-0029 (owner ruling 2026-11-18), and the
- * generate-illustration.mjs `--producer` name of each. */
-export const IMAGE_LANES = ['agy', 'agy2', 'flow', 'flow2', 'codex', 'meta'];
-export const LANE_PRODUCER = { agy: 'agy', agy2: 'agy2', flow: 'gflow', flow2: 'gflow2', codex: 'codex', meta: 'meta' };
+ * generate-illustration.mjs `--producer` name of each. The Gemini app leads (D-2026-0105; owner,
+ * 2026-12-13: illustrations stuck behind retired agy and cooling codex move to Gemini). */
+export const IMAGE_LANES = ['gemini', 'gemini2', 'agy', 'agy2', 'flow', 'flow2', 'codex', 'meta'];
+export const LANE_PRODUCER = { gemini: 'gemini', gemini2: 'gemini2', agy: 'agy', agy2: 'agy2', flow: 'gflow', flow2: 'gflow2', codex: 'codex', meta: 'meta' };
 /** The nlm profile a notebook lane uses (Feature 036): `notebook2` is the second Google account. */
 export const LANE_NLM_PROFILE = { notebook: 'default', notebook2: 'second' };
 
@@ -51,6 +52,8 @@ export function laneChannels(stage, lane, step = null) {
   // Clips try the first account, then the second (producers/index.mjs REGISTRY.clip): either has room.
   if (lane === 'flow') return stage === 'teaser_clips' ? ['gflow.video', 'gflow2.video'] : ['gflow.image'];
   if (lane === 'flow2') return ['gflow2.image'];
+  if (lane === 'gemini') return ['gemini.image'];
+  if (lane === 'gemini2') return ['gemini2.image'];
   if (lane === 'agy') return ['agy.image'];
   if (lane === 'agy2') return ['agy2.image'];
   if (lane === 'codex') return ['codex.image'];
