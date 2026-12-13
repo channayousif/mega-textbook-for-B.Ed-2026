@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { envelopeOf, outside, envelopeWhy } from '../../scripts/crew/envelope.mjs';
+import { envelopeOf, outside, envelopeWhy, ownWork } from '../../scripts/crew/envelope.mjs';
 
 const PHR = 'history/prompts/030-media-studio/1-x.green.prompt.md';
 
@@ -37,8 +37,20 @@ test('corpus stages are observed, not enforced; open stages are unchecked', () =
 test('finishSuccess enforces before pushing and only logs observed files', () => {
   const src = readFileSync(new URL('../../scripts/crew/crew.mjs', import.meta.url), 'utf8');
   const fn = src.slice(src.indexOf('function finishSuccess('));
-  const at = fn.indexOf('envelopeOutside(j, produced)');
+  const at = fn.indexOf('envelopeOutside(j, ownWork(produced, branchDiff))');
   assert.ok(at > 0 && at < fn.indexOf('crewPush('), 'the envelope runs before the push');
   assert.match(fn, /env\.mode === 'enforce' && env\.files\.length\) return \{ ok: false, why: envelopeWhy/);
   assert.match(fn, /env\.mode === 'observe' && env\.files\.length\) log\(board, j/);
+});
+
+test('main merged into a job branch is not the job\'s own work', () => {
+  const own = ['docs/semester-3/guhq-301/unit-07/index.mdx', 'static/img/figures/guhq-301/unit-07/fig-U7-4.webp'];
+  const fromMain = ['.claude/skills/studio-pack/SKILL.md', 'specs/content/efmp-304/reviews/unit-02/G3/summary.md'];
+  const j = { stage: 'illustrate', course: 'GUHQ-301', unit: 7 };
+  assert.deepEqual(ownWork([...own, ...fromMain], [...own, '']), own);
+  assert.deepEqual(outside(j, ownWork([...own, ...fromMain], own)).files, []);
+  // A real stray file stays visible: it differs from main on the branch too.
+  assert.deepEqual(outside(j, ownWork([...own, 'scripts/crew/crew.mjs'], [...own, 'scripts/crew/crew.mjs'])).files, ['scripts/crew/crew.mjs']);
+  // No branch diff to compare (git failed): fall back to everything produced.
+  assert.deepEqual(ownWork(fromMain, ['']), fromMain);
 });
