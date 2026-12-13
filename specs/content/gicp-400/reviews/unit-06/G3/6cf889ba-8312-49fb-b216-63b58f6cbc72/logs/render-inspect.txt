@@ -1,0 +1,92 @@
+$ scripts/heavy.sh node scripts/render-inspect.mjs GICP-400 6 --base https://textbook.com.pk --no-pdf --out specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders   (repo HEAD 74233ba53, 2026-12-13T14:58:54Z)
+deployed SHA: 74233ba533ac6e68d5d5240a7cb154158864d294
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GICP-400 Unit 6
+### route: /semester-3/gicp-400/unit-06  pages: 4  placed figures: 4
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T14:59:25.679Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-06/fig-U6-5.webp natural=1376x768 shown=true loading=lazy alt="Pupils in a Sindh classroom hold a mock Parliament, one speaking and others raising hands "
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=4 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-06/fig-U6-1.svg natural=249x150 shown=true loading=lazy alt="Diagram of the federal government as three organs. The legislature makes federal law and i"
+   img /img/figures/gicp-400/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of the federal government as three organs. The legislature makes federal law and i"
+   img /img/figures/gicp-400/unit-06/fig-U6-2.svg natural=0x0 shown=true loading=lazy alt="Table comparing the legislature, the executive and the judiciary. The legislature is the P"
+   img /img/figures/gicp-400/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing the legislature, the executive and the judiciary. The legislature is the P"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/gicp-400/unit-06/fig-U6-2.svg
+   advisory bare-URL link text: https://www.pakistani.org/pakistan/constitution/ | https://doi.org/10.5539/ass.v8n1p81
+
+-- topic-02: headings=14 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=7 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-06/fig-U6-3.svg natural=183x150 shown=true loading=lazy alt="Flowchart of a constitutional amendment under Article 239. A Bill starts in either House a"
+   img /img/figures/gicp-400/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart of a constitutional amendment under Article 239. A Bill starts in either House a"
+   img /img/figures/gicp-400/unit-06/fig-U6-4.svg natural=300x129 shown=true loading=lazy alt="Table comparing the 18th, 19th and 25th Amendments by year, main change and effect on fede"
+   img /img/figures/gicp-400/unit-06/fig-U6-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing the 18th, 19th and 25th Amendments by year, main change and effect on fede"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://www.pakistani.org/pakistan/constitution/ | https://doi.org/10.5539/ass.v8n1p81 | https://www.pakistani.org/pakistan/constitution/am | https://www.pakistani.org/pakistan/constitution/am | https://www.senate.gov.pk/uploads/documents/152834 | https://sahsol.lums.edu.pk/sites/default/files/202 | https://fafen.org/kp-assembly-passes-constitutiona
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=1
+   figure[0] .figure client=328 scroll=1376 scroller=FIGURE.figure
+
+-- topic-01: docHorizontalOverflow=0px tables=4 figures=2 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="Senate" scroller=NONE
+   table[1] client=328 scroll=362 fits=false lastHeader="What it means" scroller=TABLE. (client=328 scroll=362 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=386 fits=false lastHeader="Articles" scroller=TABLE. (client=328 scroll=386 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=289 scroll=436 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=436 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=4 figures=2 spill=8
+   table[0] client=328 scroll=374 fits=false lastHeader="Constitution Amendment B" scroller=TABLE. (client=328 scroll=374 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=328 fits=true lastHeader="Examples" scroller=NONE
+   table[2] client=328 scroll=539 fits=false lastHeader="25th Amendment" scroller=TABLE. (client=328 scroll=539 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=289 scroll=455 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=455 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-06/fig-U6-5.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-06/fig-U6-1.svg w=709 right=754 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-2.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-06/fig-U6-3.svg w=709 right=754 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-4.svg w=762 right=778 fits
+   printfig /img/figures/gicp-400/unit-06/fig-U6-4.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U6-1.light [diagram] viewBox=780x470 texts=28 wordmark@x=675.7 -> clean
+   fig-U6-1.dark [diagram] viewBox=780x470 texts=28 wordmark@x=675.7 -> clean
+   fig-U6-2.light [table] viewBox=780x437 texts=39 wordmark@x=675.7 -> clean
+   fig-U6-2.dark [table] viewBox=780x437 texts=39 wordmark@x=675.7 -> clean
+   fig-U6-3.light [flowchart] viewBox=780x640 texts=30 wordmark@x=675.6 -> clean
+   fig-U6-3.dark [flowchart] viewBox=780x640 texts=30 wordmark@x=675.6 -> clean
+   fig-U6-4.light [table] viewBox=780x335 texts=29 wordmark@x=675.7 -> clean
+   fig-U6-4.dark [table] viewBox=780x335 texts=29 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-13T14:59:56.195Z
+### defects: 1
+###   topic-01: visible image did not load: /img/figures/gicp-400/unit-06/fig-U6-2.svg
+
+Artifacts: /home/a2ahs/crew-wt/gicp-400-u06-review_en-r1/specs/content/gicp-400/reviews/unit-06/G3/6cf889ba-8312-49fb-b216-63b58f6cbc72/renders
+exit_code=1
