@@ -1,0 +1,173 @@
+### render-review command: scripts/heavy.sh node render-review.mjs
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-review: canonical render-inspect (unchanged) + scroll confirmation
+### started: 2026-12-13T07:07:51.960Z
+### render-inspect  EFMP-301 Unit 2
+### route: /semester-1/efmp-301/unit-02  pages: 7  placed figures: 12
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T07:07:52.781Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-301/unit-02/fig-U2-9.webp natural=1376x768 shown=true loading=lazy alt="A Sindh government primary school classroom during a morning lesson: a teacher watches a b"
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-301/unit-02/fig-U2-10.webp natural=1376x768 shown=true loading=lazy alt="A teacher leans over a boy's desk in a Sindh government school classroom, watching him cop"
+   img /img/figures/efmp-301/unit-02/fig-U2-1.svg natural=234x150 shown=true loading=lazy alt="A concept map with development at the centre, linked to three drivers - maturation, which "
+   img /img/figures/efmp-301/unit-02/fig-U2-1.dark.svg natural=0x0 shown=false loading=lazy alt="A concept map with development at the centre, linked to three drivers - maturation, which "
+   img /img/figures/efmp-301/unit-02/fig-U2-2.svg natural=300x146 shown=true loading=lazy alt="A table comparing the three engines of development - growth, maturation and learning - aga"
+   img /img/figures/efmp-301/unit-02/fig-U2-2.dark.svg natural=0x0 shown=false loading=lazy alt="A table comparing the three engines of development - growth, maturation and learning - aga"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://open.umn.edu/opentextbooks/textbooks/educa | https://eric.ed.gov/?id=ED455955
+
+-- topic-02: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-301/unit-02/fig-U2-11.webp natural=1376x768 shown=true loading=lazy alt="Two small girls in a Sindh government school stretch on tiptoe to reach a too-high blackbo"
+   img /img/figures/efmp-301/unit-02/fig-U2-3.svg natural=189x150 shown=true loading=lazy alt="A growth curve of height by age showing two steep phases in early childhood and adolescenc"
+   img /img/figures/efmp-301/unit-02/fig-U2-3.dark.svg natural=0x0 shown=false loading=lazy alt="A growth curve of height by age showing two steep phases in early childhood and adolescenc"
+   img /img/figures/efmp-301/unit-02/fig-U2-4.svg natural=205x150 shown=true loading=lazy alt="A table of four phases of physical development from early childhood to later adolescence, "
+   img /img/figures/efmp-301/unit-02/fig-U2-4.dark.svg natural=0x0 shown=false loading=lazy alt="A table of four phases of physical development from early childhood to later adolescence, "
+   heading order: no skipped levels
+   advisory bare-URL link text: https://open.umn.edu/opentextbooks/textbooks/educa
+
+-- topic-03: headings=14 imgs=5 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-301/unit-02/fig-U2-12.webp natural=1376x768 shown=true loading=lazy alt="A teacher sits across from a young pupil in a Sindh school classroom with two differently "
+   img /img/figures/efmp-301/unit-02/fig-U2-5.svg natural=198x150 shown=true loading=lazy alt="A concept map of the developing pupil with three domain branches - cognitive, emotional an"
+   img /img/figures/efmp-301/unit-02/fig-U2-5.dark.svg natural=0x0 shown=false loading=lazy alt="A concept map of the developing pupil with three domain branches - cognitive, emotional an"
+   img /img/figures/efmp-301/unit-02/fig-U2-6.svg natural=0x0 shown=true loading=lazy alt="A table comparing the four developmental domains - cognitive, emotional, social and physic"
+   img /img/figures/efmp-301/unit-02/fig-U2-6.dark.svg natural=0x0 shown=false loading=lazy alt="A table comparing the four developmental domains - cognitive, emotional, social and physic"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/efmp-301/unit-02/fig-U2-6.svg
+   advisory bare-URL link text: https://open.umn.edu/opentextbooks/textbooks/educa | https://eric.ed.gov/?id=ED455955
+
+-- topic-04: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-301/unit-02/fig-U2-13.webp natural=1376x768 shown=true loading=lazy alt="Four girls in a Sukkur primary school hold pieces of broken roti at their desk, comparing "
+   img /img/figures/efmp-301/unit-02/fig-U2-7.svg natural=260x150 shown=true loading=lazy alt="A left-to-right timeline of four developmental stage bands from early primary to later ado"
+   img /img/figures/efmp-301/unit-02/fig-U2-7.dark.svg natural=0x0 shown=false loading=lazy alt="A left-to-right timeline of four developmental stage bands from early primary to later ado"
+   img /img/figures/efmp-301/unit-02/fig-U2-8.svg natural=213x150 shown=true loading=lazy alt="A table of five common classroom observations, each with the developmental reading that ex"
+   img /img/figures/efmp-301/unit-02/fig-U2-8.dark.svg natural=0x0 shown=false loading=lazy alt="A table of five common classroom observations, each with the developmental reading that ex"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://open.umn.edu/opentextbooks/textbooks/educa
+
+-- unit-assessment: headings=10 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong answer sho" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=294 fits=false lastHeader="What a strong answer sho" scroller=TABLE. (client=289 scroll=294 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=291 fits=false lastHeader="What a strong answer sho" scroller=TABLE. (client=289 scroll=291 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-04: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong answer sho" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=5 figures=0 spill=4
+   table[0] client=328 scroll=328 fits=true lastHeader="Marks" scroller=NONE
+   table[1] client=328 scroll=328 fits=true lastHeader="Marks" scroller=NONE
+   table[2] client=328 scroll=328 fits=true lastHeader="Marks" scroller=NONE
+   table[3] client=328 scroll=328 fits=true lastHeader="Marks" scroller=NONE
+   table[4] client=328 scroll=328 fits=true lastHeader="Marks" scroller=NONE
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=1 figures=0 spill=8
+   table[0] client=328 scroll=386 fits=false lastHeader="Leave time for" scroller=TABLE. (client=328 scroll=386 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/efmp-301/unit-02/fig-U2-9.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/efmp-301/unit-02/fig-U2-10.webp w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-1.svg w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-2.svg w=762 right=778 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/efmp-301/unit-02/fig-U2-11.webp w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-3.svg w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-4.svg w=762 right=778 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/efmp-301/unit-02/fig-U2-12.webp w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-5.svg w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-6.svg w=2 right=398 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-6.dark.svg w=0 right=0 fits
+
+-- topic-04 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/efmp-301/unit-02/fig-U2-13.webp w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-7.svg w=709 right=754 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-7.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-8.svg w=762 right=778 fits
+   printfig /img/figures/efmp-301/unit-02/fig-U2-8.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​","MCQ answer key​","RRQ model answers and mark schemes​","ERQ rubrics​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U2-1.light [concept-map] viewBox=780x500 texts=21 wordmark@x=675.7 -> clean
+   fig-U2-1.dark [concept-map] viewBox=780x500 texts=21 wordmark@x=675.7 -> clean
+   fig-U2-2.light [table] viewBox=780x380 texts=34 wordmark@x=675.7 -> clean
+   fig-U2-2.dark [table] viewBox=780x380 texts=34 wordmark@x=675.7 -> clean
+   fig-U2-3.light [diagram] viewBox=780x620 texts=22 wordmark@x=675.7 -> clean
+   fig-U2-3.dark [diagram] viewBox=780x620 texts=22 wordmark@x=675.7 -> clean
+   fig-U2-4.light [table] viewBox=780x570 texts=48 wordmark@x=675.7 -> clean
+   fig-U2-4.dark [table] viewBox=780x570 texts=48 wordmark@x=675.7 -> clean
+   fig-U2-5.light [concept-map] viewBox=780x590 texts=27 wordmark@x=675.7 -> clean
+   fig-U2-5.dark [concept-map] viewBox=780x590 texts=27 wordmark@x=675.7 -> clean
+   fig-U2-6.light [table] viewBox=780x470 texts=40 wordmark@x=675.7 -> clean
+   fig-U2-6.dark [table] viewBox=780x470 texts=40 wordmark@x=675.7 -> clean
+   fig-U2-7.light [timeline] viewBox=780x450 texts=46 wordmark@x=675.7 -> clean
+   fig-U2-7.dark [timeline] viewBox=780x450 texts=46 wordmark@x=675.7 -> clean
+   fig-U2-8.light [table] viewBox=780x550 texts=36 wordmark@x=675.6 -> clean
+   fig-U2-8.dark [table] viewBox=780x550 texts=36 wordmark@x=675.6 -> clean
+
+### finished: 2026-12-13T07:08:44.446Z
+### defects: 1
+###   topic-03: visible image did not load: /img/figures/efmp-301/unit-02/fig-U2-6.svg
+
+Artifacts: /home/a2ahs/crew-wt/efmp-301-u02-review_en-r1/specs/content/efmp-301/reviews/unit-02/G3/crew-cycle2-20261213/renders
+
+### render-inspect exit code: 1
+-- index: imgs=1 visibleBroken=0
+-- topic-01: imgs=5 visibleBroken=0
+-- topic-02: imgs=5 visibleBroken=0
+-- topic-03: imgs=5 visibleBroken=0
+-- topic-04: imgs=5 visibleBroken=0
+-- unit-assessment: imgs=0 visibleBroken=0
+-- unit-teacher-notes: imgs=0 visibleBroken=0
+
+scroll-check clean: every visible figure loaded after scrolling
+
+### scroll-check exit code: 0
+### render-review verdict: clean
+### finished: 2026-12-13T07:09:01.336Z
+exit=0

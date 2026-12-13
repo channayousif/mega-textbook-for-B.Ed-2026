@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "GNAS-301",
+  "unit_no": 2,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-1/gnas-301/unit-02",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U2-1",
+    "fig-U2-2",
+    "fig-U2-3",
+    "fig-U2-4",
+    "fig-U2-5",
+    "fig-U2-6",
+    "fig-U2-8",
+    "fig-U2-9",
+    "fig-U2-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-13T06:01:11.458Z"
+}

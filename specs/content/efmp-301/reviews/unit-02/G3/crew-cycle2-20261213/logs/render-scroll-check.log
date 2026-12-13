@@ -1,0 +1,12 @@
+### render-scroll-check 2026-12-13T07:05:16Z
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+-- index: imgs=1 visibleBroken=0
+-- topic-01: imgs=5 visibleBroken=0
+-- topic-02: imgs=5 visibleBroken=0
+-- topic-03: imgs=5 visibleBroken=0
+-- topic-04: imgs=5 visibleBroken=0
+-- unit-assessment: imgs=0 visibleBroken=0
+-- unit-teacher-notes: imgs=0 visibleBroken=0
+
+scroll-check clean: every visible figure loaded after scrolling
+exit=0
