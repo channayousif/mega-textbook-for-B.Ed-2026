@@ -1,0 +1,45 @@
+# Abbas (2023) full-text retrieval and scope check (G3 evidence)
+
+Reviewer: agent:claude-crew
+Run ID: ea4c17da-f338-47eb-becb-b0b701ea2d76
+Date: 2026-12-13
+
+Retrieval: https://doi.org/10.52337/pjia.v6i2.842 -> HTTP 200 at
+https://pjia.com.pk/index.php/pjia/article/view/842 ; full text
+https://pjia.com.pk/index.php/pjia/article/download/842/588 -> HTTP 200,
+application/pdf, 11 pages. Retrieved 2026-12-13.
+
+Article: Nasir Abbas, 'Constitutional Crisis of Pakistan: A Historical Study',
+Pakistan Journal of International Affairs 6(2), 752-762.
+
+## Scope observed in the full text
+
+The article treats 1947-1956: the 1935 Act as interim framework, the Objectives
+Resolution (12 March 1949), the 1954 dissolution of the first Constituent Assembly,
+the second Assembly, and the 1956 Constitution. Its only post-1956 historical
+sentence is the abstract-level note that martial law was imposed in 1958 and the
+1956 Constitution abrogated by Ayub Khan. Search of the full text: '1962' occurs
+0 times; 'Basic Democracies' 0 times; 'Ayub' 3 times (1958 context); '1969'
+appears only in the reference list (Sayeed, 1969).
+
+## Passages
+
+Abstract (p. 752): '... Finally, on 29 February 1956 Pakistan's first constitution
+was adopted, which was enforced on 23 March 1956.'
+
+Body (p. 758-759): 'Facing so many problems, eventually Pakistan reached its first
+Constitution after 9 year's continuous struggle. This Constitution was finally
+implemented in the country on 23rd March 1956. But misfortune for the country
+started when Martial Law was imposed in the country in 1958 and the Constitution
+of 1956 which was gained for a long struggle got abrogated by Ayub Khan, declaring
+emergency in the country.'
+
+## Consequence for unit 3
+
+The unit's sources table and coverage matrix map abbas-2023-constitutional-crisis
+to U3-02, U3-03, U3-04, U3-05 and U3-06, and topic-02.mdx:63 and :83 cite it for
+the 1962 Constitution's internal contradictions, its collapse and the end of the
+1962 experiment in 1969. The full text does not discuss the 1962 Constitution, the
+Basic Democracies system or the 1969 abrogation. Those citations are unsupported
+by the source. The pre-1956 citation at topic-01.mdx (the 1954 dissolution) is
+supported.

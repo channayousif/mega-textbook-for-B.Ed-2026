@@ -1,0 +1,18 @@
+# Render input identity (G3 evidence)
+
+Reviewer: agent:claude-crew
+Run ID: ea4c17da-f338-47eb-becb-b0b701ea2d76
+Date: 2026-12-13
+
+Deployed SHA file: ~/deploy/deployed-sha
+Deployed SHA: 7e160cd0dd2c63b32bb8f2b8e430e7be6ebd0f46
+HEAD: 74233ba533ac6e68d5d5240a7cb154158864d294
+
+Command: git diff --quiet 7e160cd0dd2c63b32bb8f2b8e430e7be6ebd0f46 HEAD -- docs/semester-3/gicp-400/unit-03/ static/img/figures/gicp-400/unit-03/
+Exit code: 0
+Result: the unit's English directory and figure assets are identical between the deployed SHA and HEAD, so the production build at https://textbook.com.pk is the rendered input.
+
+Render command: scripts/heavy.sh node scripts/render-inspect.mjs GICP-400 3 --base https://textbook.com.pk --no-pdf --out specs/content/gicp-400/reviews/unit-03/G3/ea4c17da-f338-47eb-becb-b0b701ea2d76/renders
+Rendered input identity: deployed SHA 7e160cd0dd2c63b32bb8f2b8e430e7be6ebd0f46 (https://textbook.com.pk, chromium 149.0.7827.0)
+Pages inspected: index, topic-01, topic-02, unit-assessment (4).
+Figures probed: fig-U3-1..fig-U3-4 light and dark; fig-U3-5 raster fetched by the notServed check.
