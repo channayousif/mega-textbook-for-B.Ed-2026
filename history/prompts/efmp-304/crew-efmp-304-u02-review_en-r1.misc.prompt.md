@@ -1,34 +1,71 @@
 ---
 id: crew-efmp-304-u02-review_en-r1
-title: crew review_en EFMP-304 unit 2 (G3 cycle 2)
+title: crew review_en EFMP-304 unit 2
 stage: misc
 date: 2026-12-13
 surface: agent
-model: LongCat-2.5
+model: claude_crew
 feature: efmp-304
 branch: crew/efmp-304-u02-review_en-r1
 user: crew
 command: crew review_en
-labels: ["crew", "claude", "review_en"]
+labels: ["crew", "claude_crew", "review_en"]
 links:
   spec: specs/content/efmp-304/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - history/prompts/efmp-304/crew-efmp-304-u02-review_en-r1.misc.prompt.md
-  - specs/content/efmp-304/reviews/unit-02/G3/agent-g3-efmp304-u02-crew-run001.json
-  - specs/content/efmp-304/reviews/unit-02/G3/crew-run001/advisory-tracker-row.md
-  - specs/content/efmp-304/reviews/unit-02/G3/crew-run001/summary.md
-  - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/
-  - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/
+ - history/prompts/efmp-304/crew-efmp-304-u02-review_en-r1.misc.prompt.md
+ - specs/content/efmp-304/reviews/unit-02/G3/agent-g3-efmp304-u02-crew-run001.json
+ - specs/content/efmp-304/reviews/unit-02/G3/crew-run001/advisory-tracker-row.md
+ - specs/content/efmp-304/reviews/unit-02/G3/crew-run001/summary.md
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/blind-derivation.md
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/build-content-status.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--bloom-bands.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--concept-graph.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--depth-gate.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--docs-sync.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--figures.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--no-answer-keys.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--no-em-dash.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--source-floor.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check--svg-style.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/check-content.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/figures--variants--check.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/make-report.mjs
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/manifest-verification.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/manifest.json
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/measure-figure-text-ci-fonts.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/measure-figure-text.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/prepare.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe-360.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe-360.mjs
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe.mjs
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-review.log
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/repair-recheck.md
+ - specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/validate--content.log
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-index.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-topic-01.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-topic-02.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-topic-03.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-topic-04.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/desktop-unit-assessment.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-index.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-topic-01.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-topic-02.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-topic-03.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-topic-04.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/narrow360-unit-assessment.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/probe-topic-02-fig-U2-3.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/probe-topic-02-fig-U2-4.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/probe-topic-04-fig-U2-7.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/probe-topic-04-fig-U2-8.png
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/render-inspect.json
+ - specs/content/efmp-304/reviews/unit-02/G3/renders-claude-crew-run001/render-inspect.log
 tests:
-  - npm run check:content (14/14 gates pass)
-  - scripts/heavy.sh node scripts/measure-figure-text.mjs (16 SVGs, default and --ci-fonts, exit 0)
-  - scripts/heavy.sh node scripts/render-inspect.mjs EFMP-304 2 --base https://textbook.com.pk --no-pdf (exit 1, two lazy-load flags)
-  - scripts/heavy.sh node specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe.mjs (exit 0)
-  - scripts/heavy.sh node specs/content/efmp-304/reviews/unit-02/G3/logs-claude-crew-run001/render-probe-360.mjs (exit 0)
-  - node scripts/review-evidence.mjs validate specs/content/efmp-304/reviews/unit-02/G3/agent-g3-efmp304-u02-crew-run001.json (exit 0)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -59,52 +96,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Completed the independent G3 English cycle-2 review of EFMP-304 Unit 2 and produced a
-validated `pass` evidence report, `agent-g3-efmp304-u02-crew-run001.json`, with the
-advisory tracker row, summary, blind assessment derivation, repair recheck, command logs
-and rendered-page/print artifacts.
+Produced and committed the independent G3 cycle-2 pass report, advisory tracker row, blind assessment derivation, repair recheck, gate logs and production render/print evidence for EFMP-304 Unit 2, changing no unit content or tracker state.
 
 ## Outcome
 
-- Impact: all nine blocking findings and both in-scope advisories of the latest desk report
-  (`20261122T175629Z-g3-desk-7249f67a.json`) verified resolved against HEAD; no new
-  blocking or uncertain content defect found.
-- Tests: all 14 content gates pass; measure-figure-text exits 0 in both font modes; the
-  report validates; the rendered input is the production build at deployed SHA
-  `029228026eff3f92d4f12032ec6a2fa2aa0dc6b` (diff against HEAD empty).
-- Files: report JSON, advisory tracker row, summary, blind derivation, repair recheck,
-  16 command logs, 16 rendered PNGs and 4 figure element screenshots.
-- Next prompts: the crew planner derives the unit's next stage from main after merge; the
-  course owner still owes the course-overview 60/40 versus 30/70 weighting fix.
-- Reflection: render-inspect's two "visible image did not load" flags were lazy-load timing
-  artifacts (both figures below the fold, both load after scroll), so a targeted probe was
-  needed before the accessibility criterion could honestly pass.
+- Impact: review_en for EFMP-304 Unit 2 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 48 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: independent G3 cycle-2 review evidence for EFMP-304 Unit 2, advisory
-  only. No unit prose, figures, tracker rows, registry, rubrics or publication state were
-  changed. The report grants no certification.
-- Decisions the team must respect: the report is unsigned and unregistered, so G3 stays open
-  and unticked (ADR-0019). The reviewer run identity is
-  `1f1d2ec5-4a82-4a61-9b02-757f52a4f2a5`; the reviewed state is bound as
-  `commit:245ed1349b4010c06f2fabf575be43a924e50537`. Do not treat the `pass` disposition as
-  a gate transition.
-- Pending / next owner: course owner to correct `course-overview.mdx` (60/40 to the guide's
-  30/70); optional wording fix in `sources/unit-02.md` (verified malone2003/qin2016 sit
-  under the "Unverifiable sources" heading); a trusted signer and tracker transition before
-  any G3 certification; dependent G5 still pending.
-- Paperclip issues affected: none.
+- Shipped / changed: Produced and committed the independent G3 cycle-2 pass report, advisory tracker row, blind assessment derivation, repair recheck, gate logs and production render/print evidence for EFMP-304 Unit 2, changing no unit content or tracker state.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Course owner still owes the `course-overview.mdx` weighting fix (60/40 vs the guide's 30/70); `sources/unit-02.md` puts verified malone2003/qin2016 under the "Unverifiable sources" heading. G3 stays open and unticked (ADR-0019); a trusted signer/tracker transition and dependent G5 are still pending.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: render-inspect's immediate naturalWidth check flags below-fold
-  `loading="lazy"` figures as broken; a scroll-and-remeasure probe resolves the class.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); measure-figure-text PASS
-  (both faces); render-probe PASS; render-probe-360 PASS; review-evidence validate PASS;
-  render-inspect FAIL (two lazy-load flags, resolved by probe).
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none; the tool flag is a known timing artifact
-  and the probe is committed as the resolution pattern.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
