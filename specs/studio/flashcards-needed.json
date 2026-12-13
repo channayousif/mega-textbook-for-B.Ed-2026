@@ -2,8 +2,6 @@
  "note": "Units with no flashcard deck: the crew flashcards stage authors specs/studio/flashcards/<course>/unit-NN.json for them. Regenerate: node scripts/build-studio-index.mjs --coverage",
  "units": [
   "efmp-408/4",
-  "gict-300/2",
-  "gict-300/3",
   "gict-300/4",
   "gict-300/6",
   "giss-401/1",
@@ -34,6 +32,7 @@
   "guhq-301/7",
   "guhq-400/1",
   "guhq-400/2",
+  "guhq-400/3",
   "guhq-400/4"
  ]
 }
