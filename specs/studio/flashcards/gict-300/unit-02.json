@@ -1,0 +1,302 @@
+{
+ "course": "GICT-300",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Input device",
+     "definition": "A device that puts data into the computer, such as a keyboard, mouse, scanner, microphone or webcam."
+    },
+    {
+     "term": "Output device",
+     "definition": "A device that brings results out of the computer in a form a person can use, such as a monitor, projector, speakers or printer."
+    },
+    {
+     "term": "Storage device",
+     "definition": "A device that keeps data whether or not the power is on, such as a hard disk, solid state drive, flash drive or DVD."
+    },
+    {
+     "term": "Peripheral",
+     "definition": "Any device attached to the computer rather than built into it, such as a keyboard, printer or flash drive."
+    },
+    {
+     "term": "Scanner",
+     "definition": "An input device that turns a printed page into an image."
+    },
+    {
+     "term": "Touchscreen",
+     "definition": "A device that is both an input device, taking your taps, and an output device, the display itself, so its family depends on the job being done at the moment."
+    },
+    {
+     "term": "Solid state drive (SSD)",
+     "definition": "A storage device that does the same job as a hard disk with no moving parts, which makes it faster and more tolerant of being carried around."
+    },
+    {
+     "term": "Non-volatile storage",
+     "definition": "Storage, such as a hard disk, whose data survives when the computer is switched off."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ان پٹ ڈیوائس",
+     "definition": "وہ ڈیوائس جو کمپیوٹر میں ڈیٹا داخل کرتی ہے، جیسے کی بورڈ، ماؤس، اسکینر، مائیکروفون یا ویب کیم۔"
+    },
+    {
+     "term": "آؤٹ پٹ ڈیوائس",
+     "definition": "وہ ڈیوائس جو کمپیوٹر کے نتائج کو ایسی شکل میں باہر لاتی ہے جو انسان استعمال کر سکے، جیسے مانیٹر، پروجیکٹر، اسپیکر یا پرنٹر۔"
+    },
+    {
+     "term": "اسٹوریج ڈیوائس",
+     "definition": "وہ ڈیوائس جو بجلی چالو ہو یا بند ڈیٹا بعد کے لیے رکھتی ہے، جیسے ہارڈ ڈسک، سولڈ اسٹیٹ ڈرائیو، فلیش ڈرائیو یا ڈی وی ڈی۔"
+    },
+    {
+     "term": "پیریفرل",
+     "definition": "وہ ڈیوائس جو کمپیوٹر سے جڑی ہو، اندر بنی ہوئی نہیں، جیسے کی بورڈ، پرنٹر یا فلیش ڈرائیو۔"
+    },
+    {
+     "term": "اسکینر",
+     "definition": "ایک ان پٹ ڈیوائس جو چھپے ہوئے صفحے کو تصویر بنا دیتا ہے۔"
+    },
+    {
+     "term": "ٹچ اسکرین",
+     "definition": "ایک ڈیوائس جو بیک وقت ان پٹ ڈیوائس ہے، آپ کے ٹیپ لیتی ہے، اور آؤٹ پٹ ڈیوائس، خود ڈسپلے، اس لیے اس کا گروہ اُس وقت ہو رہے کام کے مطابق بدلتا ہے۔"
+    },
+    {
+     "term": "سولڈ اسٹیٹ ڈرائیو (ایس ایس ڈی)",
+     "definition": "ایک اسٹوریج ڈیوائس جو ہارڈ ڈسک جیسا ہی کام کوئی حرکت کرنے والے حصے کے بغیر کرتی ہے، جس سے یہ تیز ہوتی ہے اور ادھر اُدھر لے جانے کی زیادہ برداشت رکھتی ہے۔"
+    },
+    {
+     "term": "غیر عارضی اسٹوریج",
+     "definition": "وہ اسٹوریج، جیسے ہارڈ ڈسک، جس کا ڈیٹا کمپیوٹر بند ہونے پر بھی محفوظ رہتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Primary memory",
+     "definition": "The memory the computer uses while it works; its two main forms are RAM and ROM."
+    },
+    {
+     "term": "RAM",
+     "definition": "Random Access Memory: the computer's fast, volatile working memory, which holds programs and data while in use and loses them at power off."
+    },
+    {
+     "term": "ROM",
+     "definition": "Read Only Memory: the other form of primary memory, holding the small, permanent instructions the computer needs to start itself; it is non-volatile and normally not rewritten in everyday use."
+    },
+    {
+     "term": "Secondary storage",
+     "definition": "Memory that keeps data across power cuts: the hard disk, solid state drive, flash drive, DVD or memory card where saved files live."
+    },
+    {
+     "term": "Volatile",
+     "definition": "Losing its contents when the power goes off, which is why RAM cannot keep unsaved work."
+    },
+    {
+     "term": "Non-volatile",
+     "definition": "Keeping its contents when the power goes off, which is why a hard disk or ROM holds data across a power cut."
+    },
+    {
+     "term": "Storage hierarchy",
+     "definition": "The ladder of memory from the processor's fast registers through RAM and the disk to remote network storage, where each step down buys more space for less money at the cost of speed."
+    },
+    {
+     "term": "SSD",
+     "definition": "A storage device that performs the hard disk's job with no moving parts, making it faster, lighter and more reliable at a higher price for the same capacity."
+    }
+   ],
+   "ur": [
+    {
+     "term": "پرائمری میموری",
+     "definition": "وہ میموری جو کمپیوٹر کام کے دوران استعمال کرتا ہے؛ اس کی دو بنیادی شکلیں ریم اور روم ہیں۔"
+    },
+    {
+     "term": "ریم (رینڈم ایکسیس میموری)",
+     "definition": "کمپیوٹر کی تیز اور عارضی ورکنگ میموری، جو استعمال کے وقت پروگرام اور ڈیٹا رکھتی ہے اور بجلی چلی جانے پر اس کا مواد ضائع ہو جاتا ہے۔"
+    },
+    {
+     "term": "روم (ریڈ اونلی میموری)",
+     "definition": "پرائمری میموری جس میں وہ چھوٹی، مستقل ہدایات ہوتی ہیں جو کمپیوٹر کو خود کو چالو کرنے کے لیے درکار ہوتی ہیں؛ یہ غیر عارضی ہے اور عام استعمال میں اسے بدل کر دوبارہ لکھا جاتا نہیں۔"
+    },
+    {
+     "term": "سیکنڈری اسٹوریج",
+     "definition": "وہ میموری جو بجلی بند ہونے کے باوجود ڈیٹا رکھتی ہے: ہارڈ ڈسک، سولڈ اسٹیٹ ڈرائیو، فلیش ڈرائیو، ڈی وی ڈی یا میموری کارڈ، جہاں محفوظ فائلیں رہتی ہیں۔"
+    },
+    {
+     "term": "عارضی",
+     "definition": "بجلی چلی جانے پر اپنا مواد کھو دینا، اسی لیے ریم غیر محفوظ کام نہیں رکھ سکتی۔"
+    },
+    {
+     "term": "غیر عارضی",
+     "definition": "بجلی بند ہونے پر بھی اپنا مواد قائم رکھنا، اسی لیے ہارڈ ڈسک یا روم بجلی کٹنے کے باوجود ڈیٹا رکھتے ہیں۔"
+    },
+    {
+     "term": "اسٹوریج کی درجہ بندی",
+     "definition": "میموری کی سیڑھی پروسیسر کے تیز رجسٹر سے ریم اور ڈسک کے راستے دور کے نیٹ ورک اسٹوریج تک، جس میں ہر قدم نیچے رفتار کے بدلے کم پیسوں میں زیادہ جگہ ملتی ہے۔"
+    },
+    {
+     "term": "ایس ایس ڈی",
+     "definition": "ایک اسٹوریج ڈیوائس جو ہارڈ ڈسک جیسا ہی کام کوئی حرکت کرنے والے حصے کے بغیر کرتی ہے، جس سے یہ تیز، ہلکی اور زیادہ قابلِ بھروسہ ہوتی ہے، اسی گنجائش پر زیادہ قیمت پر۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "System software",
+     "definition": "The software that runs the machine itself: the operating system plus utilities such as antivirus and backup tools."
+    },
+    {
+     "term": "Operating system",
+     "definition": "The system software that manages the computer's hardware resources, provides the user interface, and hosts every application, such as Windows, Linux or Android."
+    },
+    {
+     "term": "Utility software",
+     "definition": "Small system programs that fix, check or tune the machine, such as the antivirus scanner, disk cleanup tool or backup program."
+    },
+    {
+     "term": "Application software",
+     "definition": "The software you run to get tasks done, such as a word processor, spreadsheet, browser or photo editor."
+    },
+    {
+     "term": "Productivity tools",
+     "definition": "The application family a teacher leans on most: word processing, spreadsheet and presentation software, usually bought together as a suite."
+    },
+    {
+     "term": "Killer application",
+     "definition": "An application so useful that people bought the machine just to run it; the spreadsheet was the personal computer's first."
+    },
+    {
+     "term": "Boot sequence",
+     "definition": "The start-up order from pressing the power button, through ROM instructions and the operating system loading into RAM, to the desktop appearing and the user opening an application."
+    },
+    {
+     "term": "Open source",
+     "definition": "Software, such as Linux, whose code individual developers are allowed to modify."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سسٹم سافٹ ویئر",
+     "definition": "وہ سافٹ ویئر جو خود مشین کو چلاتا ہے: آپریٹنگ سسٹم اور اس کے ساتھ یوٹیلیٹیز جیسے اینٹی وائرس اور بیک اپ ٹولز۔"
+    },
+    {
+     "term": "آپریٹنگ سسٹم (او ایس)",
+     "definition": "وہ سسٹم سافٹ ویئر جو کمپیوٹر کے ہارڈ ویئر وسائل کا انتظام کرتا ہے، صارف انٹرفیس فراہم کرتا ہے اور ہر ایپلیکیشن کو جگہ دیتا ہے، جیسے ونڈوز، لینکس یا اینڈرائیڈ۔"
+    },
+    {
+     "term": "یوٹیلیٹی سافٹ ویئر",
+     "definition": "چھوٹے سسٹم پروگرام جو مشین کو درست، جانچنے یا بہتر کرتے ہیں، جیسے اینٹی وائرس اسکینر، ڈسک صفائی ٹول یا بیک اپ پروگرام۔"
+    },
+    {
+     "term": "ایپلیکیشن سافٹ ویئر",
+     "definition": "وہ سافٹ ویئر جو آپ کوئی کام کرنے کے لیے چلاتے ہیں، جیسے ورڈ پروسیسر، اسپریڈ شیٹ، براؤزر یا فوٹو ایڈیٹر۔"
+    },
+    {
+     "term": "پروڈکٹیویٹی ٹولز",
+     "definition": "وہ ایپلیکیشن گروہ جس پر استاد سب سے زیادہ بھروسہ کرتا ہے: ورڈ پروسیسنگ، اسپریڈ شیٹ اور پریزنٹیشن سافٹ ویئر، عموماً ایک سوٹ کی شکل میں مل کر خریدے جاتے ہیں۔"
+    },
+    {
+     "term": "انتہائی مقبول ایپلیکیشن",
+     "definition": "ایسی ایپلیکیشن جو اتنی مفید ہو کہ لوگ صرف اسی کو چلانے کے لیے مشین خرید لیتے ہیں؛ اسپریڈ شیٹ پرسنل کمپیوٹر کی پہلی ایسی ایپ تھی۔"
+    },
+    {
+     "term": "بوٹ کا سلسلہ",
+     "definition": "چالو ہونے کی ترتیب: پاور بٹن دبانا، روم کی ہدایات چلنا، آپریٹنگ سسٹم کا ریم میں لوڈ ہونا، ڈیسک ٹاپ کا ظاہر ہونا، اور صارف کا ایپلیکیشن کھولنا۔"
+    },
+    {
+     "term": "اوپن سورس",
+     "definition": "وہ سافٹ ویئر، جیسے لینکس، جس کا کوڈ انفرادی ڈویلپرز بدلنے کی اجازت رکھتے ہیں۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Computer network",
+     "definition": "A set of computers and devices connected so they can share resources such as files, a printer or an internet connection."
+    },
+    {
+     "term": "Network interface",
+     "definition": "The hardware built into every modern computer and phone that is each machine's doorway onto the network."
+    },
+    {
+     "term": "Switch",
+     "definition": "A network device that connects machines in one place and forwards each message only to the machine it is addressed to."
+    },
+    {
+     "term": "Router",
+     "definition": "The network device that connects one network to another, such as a school network to the internet line."
+    },
+    {
+     "term": "Medium",
+     "definition": "The part that carries the signal: a copper cable across the room, fibre for longer distances, or radio for Wi-Fi."
+    },
+    {
+     "term": "Wi-Fi",
+     "definition": "Wireless networking that takes an internet signal and converts it into radio waves, letting devices connect without cables."
+    },
+    {
+     "term": "Protocol",
+     "definition": "A set of rules that governs how communication takes place on a network; machines can only talk when both follow the same rules."
+    },
+    {
+     "term": "IP address",
+     "definition": "The unique identifying number assigned to every device on a network."
+    },
+    {
+     "term": "Domain name",
+     "definition": "A human-friendly name that the DNS system translates to a device's IP address."
+    },
+    {
+     "term": "DNS",
+     "definition": "The system that acts as the directory of the internet, translating a domain name to its IP address."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کمپیوٹر نیٹ ورک",
+     "definition": "کمپیوٹروں اور ڈیوائسوں کا ایسا مجموعہ جو آپس میں جڑا ہو تاکہ وسائل شیئر کر سکے: فائلیں، کوئی پرنٹر، انٹرنیٹ کنکشن۔"
+    },
+    {
+     "term": "نیٹ ورک انٹرفیس",
+     "definition": "وہ ہارڈ ویئر جو ہر جدید کمپیوٹر اور فون میں اندر بنا ہوتا ہے اور ہر مشین کا نیٹ ورک میں جانے کا دروازہ ہے۔"
+    },
+    {
+     "term": "سوئچ",
+     "definition": "نیٹ ورک ڈیوائس جو ایک جگہ کی کئی مشینوں کو جوڑتی ہے اور ہر پیغام صرف اُسی مشین تک بھیجتی ہے جس کے نام کا ہے۔"
+    },
+    {
+     "term": "روٹر",
+     "definition": "وہ نیٹ ورک ڈیوائس جو ایک نیٹ ورک کو دوسرے سے جوڑتا ہے، جیسے اسکول کے نیٹ ورک کو انٹرنیٹ لائن سے۔"
+    },
+    {
+     "term": "میڈیم",
+     "definition": "وہ حصہ جو سگنل لے جاتا ہے: کمرے کے پار تانبے کی کیبل، لمبے فاصلوں کے لیے فائبر، یا وائی فائی کے لیے ریڈیو۔"
+    },
+    {
+     "term": "وائی فائی",
+     "definition": "وائرلیس نیٹ ورکنگ جو انٹرنیٹ سگنل لے کر اسے ریڈیو لہروں میں بدل دیتی ہے، جس سے ڈیوائسیں بغیر کیبل جڑ سکتی ہیں۔"
+    },
+    {
+     "term": "پروٹوکول",
+     "definition": "قواعد کا وہ مجموعہ جو نیٹ ورک پر مواصلات کے طریقے کو متعین کرتا ہے؛ مشینیں صرف اُسی وقت بات کر سکتی ہیں جب دونوں ایک ہی قواعد مانیں۔"
+    },
+    {
+     "term": "آئی پی ایڈریس",
+     "definition": "وہ انوکھا شناختی نمبر جو نیٹ ورک کی ہر ڈیوائس کو دیا جاتا ہے۔"
+    },
+    {
+     "term": "ڈومین نام",
+     "definition": "وہ انسان کے لیے آسان نام جو ڈی این ایس سسٹم ڈیوائس کے آئی پی ایڈریس میں بدل دیتا ہے۔"
+    },
+    {
+     "term": "ڈی این ایس",
+     "definition": "وہ نظام جو انٹرنیٹ کی ڈائریکٹری کا کام کرتا ہے اور ڈومین نام کو اس کے آئی پی ایڈریس میں بدل دیتا ہے۔"
+    }
+   ]
+  }
+ }
+}
