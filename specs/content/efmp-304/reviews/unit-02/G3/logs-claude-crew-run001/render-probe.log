@@ -1,0 +1,71 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+{
+  "base": "https://textbook.com.pk",
+  "route": "/semester-2/efmp-304/unit-02",
+  "results": [
+    {
+      "slug": "topic-02",
+      "before": [
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-3.svg",
+          "natural": "262x150",
+          "top": 956,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-4.svg",
+          "natural": "0x0",
+          "top": 3912,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-3.svg",
+          "natural": "262x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-4.svg",
+          "natural": "287x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "topic-04",
+      "before": [
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-7.svg",
+          "natural": "237x150",
+          "top": 862,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-8.svg",
+          "natural": "0x0",
+          "top": 5259,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-7.svg",
+          "natural": "237x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/efmp-304/unit-02/fig-U2-8.svg",
+          "natural": "287x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    }
+  ]
+}
+
+unresolvedNotLoaded=0
