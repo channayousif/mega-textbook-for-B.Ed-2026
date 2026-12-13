@@ -1,0 +1,655 @@
+{
+  "static/img/figures/efmp-301/unit-12/fig-U12-3.svg": {
+    "viewBox": [
+      780,
+      460
+    ],
+    "textCount": 30,
+    "overprints": [],
+    "texts": [
+      {
+        "node": "node-head-duty",
+        "s": "the duty",
+        "cls": "h",
+        "fs": 16,
+        "x1": 53.8,
+        "x2": 130.2,
+        "y1": 36.2,
+        "y2": 50.6,
+        "cy": 43.4
+      },
+      {
+        "node": "node-head-dilemma",
+        "s": "the dilemma it can raise",
+        "cls": "h",
+        "fs": 16,
+        "x1": 196.6,
+        "x2": 415.4,
+        "y1": 36.2,
+        "y2": 50.6,
+        "cy": 43.4
+      },
+      {
+        "node": "node-head-line",
+        "s": "the professional line",
+        "cls": "h",
+        "fs": 16,
+        "x1": 511.3,
+        "x2": 696.7,
+        "y1": 36.2,
+        "y2": 50.6,
+        "cy": 43.4
+      },
+      {
+        "node": "node-fairness-duty",
+        "s": "fairness",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 60.3,
+        "x2": 123.7,
+        "y1": 102.8,
+        "y2": 115.4,
+        "cy": 109.1
+      },
+      {
+        "node": "node-fairness-dilemma",
+        "s": "the patron's child, the",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 326.8,
+        "y1": 93.5,
+        "y2": 105.2,
+        "cy": 99.4
+      },
+      {
+        "node": "node-fairness-dilemma",
+        "s": "colleague's request",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 310.6,
+        "y1": 113.5,
+        "y2": 125.2,
+        "cy": 119.4
+      },
+      {
+        "node": "node-fairness-line",
+        "s": "marks reflect the work,",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 602.9,
+        "y1": 93.5,
+        "y2": 105.2,
+        "cy": 99.4
+      },
+      {
+        "node": "node-fairness-line",
+        "s": "not the relationship",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 579.2,
+        "y1": 113.5,
+        "y2": 125.2,
+        "cy": 119.4
+      },
+      {
+        "node": "node-confidentiality-duty",
+        "s": "confidentiality",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 35,
+        "x2": 149.1,
+        "y1": 172.8,
+        "y2": 185.4,
+        "cy": 179.1
+      },
+      {
+        "node": "node-confidentiality-dilemma",
+        "s": "the disclosure that",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 305.3,
+        "y1": 163.5,
+        "y2": 175.2,
+        "cy": 169.4
+      },
+      {
+        "node": "node-confidentiality-dilemma",
+        "s": "must be escalated",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 304,
+        "y1": 183.5,
+        "y2": 195.2,
+        "cy": 189.4
+      },
+      {
+        "node": "node-confidentiality-line",
+        "s": "never promised absolutely;",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 629.5,
+        "y1": 163.5,
+        "y2": 175.2,
+        "cy": 169.4
+      },
+      {
+        "node": "node-confidentiality-line",
+        "s": "safety outranks secrecy",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 607.2,
+        "y1": 183.5,
+        "y2": 195.2,
+        "cy": 189.4
+      },
+      {
+        "node": "node-boundaries-duty",
+        "s": "boundaries",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 47.7,
+        "x2": 136.3,
+        "y1": 242.8,
+        "y2": 255.4,
+        "cy": 249.1
+      },
+      {
+        "node": "node-boundaries-dilemma",
+        "s": "the pupil who wants to",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 332.3,
+        "y1": 233.5,
+        "y2": 245.2,
+        "cy": 239.4
+      },
+      {
+        "node": "node-boundaries-dilemma",
+        "s": "keep talking daily",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 298.9,
+        "y1": 253.5,
+        "y2": 265.2,
+        "cy": 259.4
+      },
+      {
+        "node": "node-boundaries-line",
+        "s": "the referral exists; the role is",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 639.9,
+        "y1": 233.5,
+        "y2": 245.2,
+        "cy": 239.4
+      },
+      {
+        "node": "node-boundaries-line",
+        "s": "not a friendship or a clinic",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 621.3,
+        "y1": 253.5,
+        "y2": 265.2,
+        "cy": 259.4
+      },
+      {
+        "node": "node-reporting-duty",
+        "s": "honest reporting",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 25.4,
+        "x2": 158.6,
+        "y1": 312.8,
+        "y2": 325.4,
+        "cy": 319.1
+      },
+      {
+        "node": "node-reporting-dilemma",
+        "s": "the pressure to adjust,",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 330.9,
+        "y1": 303.5,
+        "y2": 315.2,
+        "cy": 309.4
+      },
+      {
+        "node": "node-reporting-dilemma",
+        "s": "the easy number",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 294.9,
+        "y1": 323.5,
+        "y2": 335.2,
+        "cy": 329.4
+      },
+      {
+        "node": "node-reporting-line",
+        "s": "what is written is",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 563,
+        "y1": 303.5,
+        "y2": 315.2,
+        "cy": 309.4
+      },
+      {
+        "node": "node-reporting-line",
+        "s": "what happened",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 553.2,
+        "y1": 323.5,
+        "y2": 335.2,
+        "cy": 329.4
+      },
+      {
+        "node": "node-welfare-duty",
+        "s": "pupil welfare",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 40.2,
+        "x2": 143.8,
+        "y1": 372.8,
+        "y2": 385.4,
+        "cy": 379.1
+      },
+      {
+        "node": "node-welfare-duty",
+        "s": "first",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 75.9,
+        "x2": 108.2,
+        "y1": 392.8,
+        "y2": 405.4,
+        "cy": 399.1
+      },
+      {
+        "node": "node-welfare-dilemma",
+        "s": "welfare against reputation,",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 359.5,
+        "y1": 373.5,
+        "y2": 385.2,
+        "cy": 379.4
+      },
+      {
+        "node": "node-welfare-dilemma",
+        "s": "results, convenience",
+        "cls": "body",
+        "fs": 13,
+        "x1": 184,
+        "x2": 318,
+        "y1": 393.5,
+        "y2": 405.2,
+        "cy": 399.4
+      },
+      {
+        "node": "node-welfare-line",
+        "s": "when duties conflict, the pupil's",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 658.6,
+        "y1": 373.5,
+        "y2": 385.2,
+        "cy": 379.4
+      },
+      {
+        "node": "node-welfare-line",
+        "s": "welfare outranks them",
+        "cls": "body",
+        "fs": 13,
+        "x1": 452,
+        "x2": 599.1,
+        "y1": 393.5,
+        "y2": 405.2,
+        "cy": 399.4
+      },
+      {
+        "node": null,
+        "s": "textbook.com.pk",
+        "cls": "wm",
+        "fs": 11,
+        "x1": 675.7,
+        "x2": 768.4,
+        "y1": 441,
+        "y2": 450.9,
+        "cy": 446
+      }
+    ],
+    "shapes": [
+      {
+        "id": null,
+        "cls": "bg",
+        "x1": 0,
+        "x2": 780,
+        "y1": 0,
+        "y2": 460
+      },
+      {
+        "id": "region-table",
+        "cls": "panel",
+        "x1": 12,
+        "x2": 768,
+        "y1": 14,
+        "y2": 424
+      },
+      {
+        "id": "region-header",
+        "cls": "panel-a",
+        "x1": 12,
+        "x2": 768,
+        "y1": 14,
+        "y2": 74
+      },
+      {
+        "id": "region-grid",
+        "cls": "grid",
+        "x1": 12,
+        "x2": 768,
+        "y1": 14,
+        "y2": 424
+      }
+    ]
+  },
+  "static/img/figures/efmp-301/unit-12/fig-U12-1.svg": {
+    "viewBox": [
+      780,
+      480
+    ],
+    "textCount": 17,
+    "overprints": [],
+    "texts": [
+      {
+        "node": "node-pupil",
+        "s": "the pupil who needs",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 309.9,
+        "x2": 470.1,
+        "y1": 192.8,
+        "y2": 205.4,
+        "cy": 199.1
+      },
+      {
+        "node": "node-pupil",
+        "s": "more than a lesson",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 314.4,
+        "x2": 465.6,
+        "y1": 214.8,
+        "y2": 227.4,
+        "cy": 221.1
+      },
+      {
+        "node": "node-teaching",
+        "s": "teaching",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 355.7,
+        "x2": 424.3,
+        "y1": 54.8,
+        "y2": 67.4,
+        "cy": 61.1
+      },
+      {
+        "node": "node-teaching",
+        "s": "aims at learning:",
+        "cls": "body",
+        "fs": 13,
+        "x1": 335.2,
+        "x2": 444.8,
+        "y1": 79.5,
+        "y2": 91.2,
+        "cy": 85.4
+      },
+      {
+        "node": "node-teaching",
+        "s": "the extra sums",
+        "cls": "body",
+        "fs": 13,
+        "x1": 341.1,
+        "x2": 438.9,
+        "y1": 99.5,
+        "y2": 111.2,
+        "cy": 105.4
+      },
+      {
+        "node": "node-guidance",
+        "s": "guidance",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 94,
+        "x2": 166,
+        "y1": 174.8,
+        "y2": 187.4,
+        "cy": 181.1
+      },
+      {
+        "node": "node-guidance",
+        "s": "aims at direction: information",
+        "cls": "body",
+        "fs": 13,
+        "x1": 33.7,
+        "x2": 226.3,
+        "y1": 199.5,
+        "y2": 211.2,
+        "cy": 205.4
+      },
+      {
+        "node": "node-guidance",
+        "s": "about choices, the next step",
+        "cls": "body",
+        "fs": 13,
+        "x1": 37.4,
+        "x2": 222.6,
+        "y1": 219.5,
+        "y2": 231.2,
+        "cy": 225.4
+      },
+      {
+        "node": "node-teacher",
+        "s": "the teacher",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 604.4,
+        "x2": 696.1,
+        "y1": 174.8,
+        "y2": 187.4,
+        "cy": 181.1
+      },
+      {
+        "node": "node-teacher",
+        "s": "practises the first line",
+        "cls": "body",
+        "fs": 13,
+        "x1": 579.3,
+        "x2": 720.7,
+        "y1": 199.5,
+        "y2": 211.2,
+        "cy": 205.4
+      },
+      {
+        "node": "node-teacher",
+        "s": "of all three, refers the third",
+        "cls": "body",
+        "fs": 13,
+        "x1": 561.9,
+        "x2": 738.1,
+        "y1": 219.5,
+        "y2": 231.2,
+        "cy": 225.4
+      },
+      {
+        "node": "node-counseling",
+        "s": "counseling",
+        "cls": "sh",
+        "fs": 14,
+        "x1": 347.4,
+        "x2": 432.6,
+        "y1": 314.8,
+        "y2": 327.4,
+        "cy": 321.1
+      },
+      {
+        "node": "node-counseling",
+        "s": "aims at understanding: a skilled",
+        "cls": "body",
+        "fs": 13,
+        "x1": 285.7,
+        "x2": 494.3,
+        "y1": 339.5,
+        "y2": 351.2,
+        "cy": 345.4
+      },
+      {
+        "node": "node-counseling",
+        "s": "relationship that listens first",
+        "cls": "body",
+        "fs": 13,
+        "x1": 298.7,
+        "x2": 481.3,
+        "y1": 359.5,
+        "y2": 371.2,
+        "cy": 365.4
+      },
+      {
+        "node": "layer-labels",
+        "s": "often one programme in school",
+        "cls": "small",
+        "fs": 13,
+        "x1": 20,
+        "x2": 223.9,
+        "y1": 389.5,
+        "y2": 401.2,
+        "cy": 395.4
+      },
+      {
+        "node": "layer-labels",
+        "s": "Three disciplines, three aims, one pupil: the teacher holds the first line of each.",
+        "cls": "small",
+        "fs": 13,
+        "x1": 131,
+        "x2": 648.4,
+        "y1": 435.5,
+        "y2": 447.2,
+        "cy": 441.4
+      },
+      {
+        "node": null,
+        "s": "textbook.com.pk",
+        "cls": "wm",
+        "fs": 11,
+        "x1": 675.7,
+        "x2": 768.4,
+        "y1": 461,
+        "y2": 470.9,
+        "cy": 466
+      }
+    ],
+    "shapes": [
+      {
+        "id": null,
+        "cls": "bg",
+        "x1": 0,
+        "x2": 780,
+        "y1": 0,
+        "y2": 480
+      },
+      {
+        "id": "edge-pupil-teaching",
+        "cls": "stroke",
+        "x1": 390,
+        "x2": 390,
+        "y1": 120,
+        "y2": 160
+      },
+      {
+        "id": "edge-pupil-counseling",
+        "cls": "stroke",
+        "x1": 390,
+        "x2": 390,
+        "y1": 260,
+        "y2": 300
+      },
+      {
+        "id": "edge-pupil-guidance",
+        "cls": "stroke",
+        "x1": 240,
+        "x2": 280,
+        "y1": 210,
+        "y2": 210
+      },
+      {
+        "id": "edge-pupil-teacher",
+        "cls": "stroke",
+        "x1": 500,
+        "x2": 540,
+        "y1": 210,
+        "y2": 210
+      },
+      {
+        "id": "edge-guidance-counseling",
+        "cls": "dash",
+        "x1": 130,
+        "x2": 270,
+        "y1": 270,
+        "y2": 360
+      },
+      {
+        "id": null,
+        "cls": "panel",
+        "x1": 270,
+        "x2": 510,
+        "y1": 40,
+        "y2": 120
+      },
+      {
+        "id": null,
+        "cls": "panel",
+        "x1": 20,
+        "x2": 240,
+        "y1": 160,
+        "y2": 270
+      },
+      {
+        "id": null,
+        "cls": "panel",
+        "x1": 540,
+        "x2": 760,
+        "y1": 160,
+        "y2": 270
+      },
+      {
+        "id": null,
+        "cls": "panel",
+        "x1": 270,
+        "x2": 510,
+        "y1": 300,
+        "y2": 410
+      }
+    ]
+  }
+}
