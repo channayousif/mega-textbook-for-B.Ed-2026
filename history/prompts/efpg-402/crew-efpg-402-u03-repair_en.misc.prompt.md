@@ -92,28 +92,33 @@ From `specs/content/efpg-402/reviews/unit-03/G3/crew-job-efpg-402-u03-review_en-
 - (efpg-402-u03-slides, slides, qwen) The deck is 29 slides with only 1 slide of headroom under validateOutline's hard 30 cap; to add any of fig-U3-2/3/5/8/10/12/14 you must first drop a points slide, never a topic's section slide.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Applied the two content advisories from the cycle-2 G3 report for EFPG-402 Unit 3 in English and Urdu: every Further-reading bare URL is now a descriptive Markdown link, and the MCQ key was rebalanced to A2/B3/C2/D3 by reordering options in MCQ 2, 3, 5 and 7 with the keyed answers unchanged. Refreshed the G2 gate evidence, repointed the G2 row, appended the required unticked Unit 3 G3 row, and committed everything with this PHR.
+Applied the two Unit 3 G3 advisories in English and Urdu (descriptive Further-reading links and a rebalanced A2/B3/C2/D3 MCQ key), refreshed the G2 evidence, and recorded the unticked G3 repair row.
 
 ## Outcome
 
-- ✅ Impact: repair_en for EFPG-402 Unit 3 by claude_crew.
-- 🧪 Tests: npm run check:content passed 14/14; MCQ key and option order verified for EN and UR (A2/B3/C2/D3).
-- 📁 Files: 27 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: repair_en for EFPG-402 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 27 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: descriptive Further-reading link text across the seven English topics and their Urdu mirrors; Unit 3 MCQ key rebalanced to A2/B3/C2/D3 in EN and UR with the answer key updated; G2 evidence refreshed (20261213T165915898Z) and the G2 row repointed; unticked Unit 3 G3 row appended.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything. The render-inspect.mjs lazy-load capture artifact on fig-U3-4.svg is a tooling limitation, not a content defect, and was deliberately not repaired.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path). A fresh independent G3 review of the repaired bytes is still open.
-- Paperclip issues affected: none.
+- Shipped / changed: Applied the two Unit 3 G3 advisories in English and Urdu (descriptive Further-reading links and a rebalanced A2/B3/C2/D3 MCQ key), refreshed the G2 evidence, and recorded the unticked G3 repair row.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The frozen review `assessment-solutions.md` still records the old key B,C,C,A,C,B,C,B,C,C; the repaired key is B,D,A,A,D,B,D,B,C,C (A2/B3/C2/D3), so a fresh independent G3 (and G5 Urdu) review is still open.
+  - A fresh render-review on the repaired bytes may still flag the `fig-U3-4.svg` below-fold lazy-load capture artifact; it is a `render-inspect.mjs` tool limitation, not a content defect.
+  - The Urdu mirror stays `translation_status: draft` with no G5 review.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14)
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
