@@ -1,0 +1,56 @@
+{
+ "course": "GISS-401",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Family system", "definition": "The network of relationships through which people provide care, belonging and responsibilities across generations, including spouses, parents, children and relatives. Studying it asks what people owe one another, not merely who lives in one house." },
+    { "term": "Right", "definition": "A claim to treatment or provision that another person ought to respect. A child does not lose the right to care because of behaviour, and an elderly person who cannot help still deserves respectful treatment." },
+    { "term": "Responsibility", "definition": "Something a person ought to do, considered in relation to their capacity. A six-year-old can return a shared pencil, while the adult arranges the classroom so that resources are available and children are safe." },
+    { "term": "Huquq ul-Ibad", "definition": "The rights of people. The term reaches beyond a person's own household, and caring for people can also be part of obedience to Allah." },
+    { "term": "Huquq Allah", "definition": "Duties owed to Allah, such as worship, in the teaching vocabulary of this topic. The distinction organises learning; it does not divide life into two sealed areas." },
+    { "term": "Equality", "definition": "Equal human dignity and fair consideration, rather than higher worth based on family, wealth, ethnicity or sex. Before Allah, righteousness rather than ancestry is the basis of honour." },
+    { "term": "Social justice", "definition": "Fair relationships and arrangements across a community: whose needs are recognised, who receives opportunities, and how unfair treatment is corrected. A decision record makes hidden assumptions easier to inspect." },
+    { "term": "Equity", "definition": "Responding to relevant differences in need so that people can participate fairly. A shared rule supports equality, but a rule applied without attention to barriers can also exclude." },
+    { "term": "Favouritism", "definition": "Treating a relationship as a reason to give someone an advantage, as when a teacher favours a relative or assumes a poorer child must be truthful. Fairness requires evidence as well as good intention." }
+   ],
+   "ur": [
+    { "term": "خاندانی نظام", "definition": "رشتوں کا وہ جال جس کے ذریعے لوگ مختلف نسلوں میں نگہداشت، اپنائیت اور ذمہ داریاں فراہم کرتے ہیں اور اس میں میاں بیوی، والدین، بچے اور رشتہ دار شامل ہیں۔ اس کا مطالعہ صرف اس گھر کے رہنے والوں کی فہرست نہیں بنانا ہے بلکہ یہ پوچھنا ہے کہ لوگوں پر ایک دوسرے کے کیا حق ہیں۔" },
+    { "term": "حق", "definition": "کسی ایسے سلوک یا فراہمی کا استحقاق جس کا دوسرے کو احترام کرنا چاہیے۔ بدتمیزی کرنے سے بچے کا نگہداشت کا حق ختم نہیں ہوتا اور گھر کے کام میں مدد نہ کر سکنے والا بزرگ بھی احترام کا مستحق ہے۔" },
+    { "term": "ذمہ داری", "definition": "وہ کام جو کسی شخص کو کرنا چاہیے اور اس کو استطاعت کے مطابق دیکھنا چاہیے۔ چھ سال کا بچہ مشترک پنسل واپس کر سکتا ہے؛ جماعت کو اس طرح منظم کرنا کہ وسائل دستیاب اور بچے محفوظ ہوں، بالغ کی ذمہ داری ہے۔" },
+    { "term": "حقوق العباد", "definition": "لوگوں کے حقوق۔ یہ شخص کے اپنے گھرانے سے آگے جاتے ہیں اور لوگوں کی نگہداشت بھی اللہ کی اطاعت کا حصہ ہو سکتی ہے۔" },
+    { "term": "حقوق اللہ", "definition": "اللہ کے لیے فرائض، مثلاً عبادت، اس موضوع کی تدریسی اصطلاح میں۔ یہ فرق سیکھنے کو ترتیب دیتا ہے؛ یہ زندگی کو دو بند خانوں میں نہیں بانٹتا۔" },
+    { "term": "مساوات", "definition": "برابر انسانی وقار اور منصفانہ غور، نہ کہ خاندان، دولت، نسلی شناخت یا جنس کی وجہ سے زیادہ قدر۔ اللہ کے سامنے عزت کی بنیاد نسب کے بجائے تقویٰ ہے۔" },
+    { "term": "سماجی انصاف", "definition": "برادری میں منصفانہ تعلقات اور انتظامات: کس کی ضروریات پہچانی جاتی ہیں، مواقع کسے ملتے ہیں اور ناانصافی کیسے درست ہوتی ہے۔ فیصلے کا مختصر ریکارڈ چھپے مفروضے دیکھنا آسان کرتا ہے۔" },
+    { "term": "ضرورت کے مطابق منصفانہ مدد", "definition": "ضروریات کے متعلقہ فرق کا لحاظ ہے تاکہ لوگ انصاف سے حصہ لے سکیں۔ مشترک قاعدہ مساوات میں مدد دے سکتا ہے، مگر رکاوٹوں کو نظر انداز کر کے لگایا ہوا قاعدہ خارج بھی کر سکتا ہے۔" },
+    { "term": "اقربا پروری", "definition": "رشتے کو کسی کو فائدہ دینے کی وجہ بنانا، جیسے استاد کا رشتہ دار کی طرف داری کرنا یا یہ مفروضہ کہ غریب بچہ لازماً سچا ہے۔ انصاف کے لیے نیک نیتی کے ساتھ شواہد بھی چاہییں۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "State", "definition": "The public order through which a community is governed over a territory. A state continues when a government changes." },
+    { "term": "Government", "definition": "The group of institutions and officeholders carrying out public decisions at a particular time. A state continues when a government changes." },
+    { "term": "Islamic state", "definition": "A conception of public authority guided and limited by Islamic principles. The term by itself does not prove that a particular government acts justly." },
+    { "term": "Public trust", "definition": "Authority and resources held for a community must be used responsibly. A school library budget is a trust: an attractive purchase must serve the purpose for which the money was entrusted." },
+    { "term": "Sovereignty", "definition": "Ultimate authority. Affirming Allah's sovereignty places human power within a moral limit, so an officeholder is not the final source of right and wrong." },
+    { "term": "Khilafat", "definition": "Succession and the historical institution of the caliphate; in this introductory discussion it names an idea of entrusted human responsibility rather than personal ownership of public power." },
+    { "term": "Shura", "definition": "Consultation about shared affairs: hearing relevant views before a decision, taking reasons seriously and explaining what follows. It is more than announcing a completed decision." },
+    { "term": "Justice", "definition": "Giving fair consideration and acting on relevant grounds, concerning both the outcome and the process used to reach it. A beneficial result does not by itself establish a fair process." },
+    { "term": "Accountability", "definition": "Being required to explain decisions and face correction when something has gone wrong. It needs a person or body able to ask questions, access to relevant information and some way to respond." },
+    { "term": "Democracy", "definition": "Arrangements through which people participate in selecting and holding public authority to account. A meaningful comparison must specify the feature under discussion, such as participation, elections or majority decision." }
+   ],
+   "ur": [
+    { "term": "ریاست", "definition": "وہ عوامی نظم جس کے ذریعے ایک علاقے میں برادری کا انتظام چلتا ہے۔ حکومت بدلنے پر ریاست جاری رہتی ہے۔" },
+    { "term": "حکومت", "definition": "ان اداروں اور عہدے داروں کا مجموعہ جو کسی خاص وقت میں عوامی فیصلے نافذ کرتے ہیں۔ حکومت بدلنے پر ریاست جاری رہتی ہے۔" },
+    { "term": "اسلامی ریاست", "definition": "عوامی اختیار کا ایسا تصور جس کی رہنمائی اور حدود اسلامی اصول طے کریں۔ صرف یہ نام ثابت نہیں کرتا کہ کوئی خاص حکومت انصاف کرتی ہے۔" },
+    { "term": "عوامی امانت", "definition": "برادری کے لیے حاصل اختیار اور وسائل کا ذمہ داری سے استعمال۔ اسکول کی کتب خانے کی رقم ایک امانت ہے: دل پسند خرید اسی مقصد کی خدمت کرے جس کے لیے رقم سونپی گئی تھی۔" },
+    { "term": "حاکمیت", "definition": "حتمی اختیار۔ اللہ کی حاکمیت کا اقرار انسانی طاقت کو اخلاقی حد میں رکھتا ہے، اس لیے عہدے دار صحیح اور غلط کا آخری سرچشمہ نہیں بن جاتا۔" },
+    { "term": "خلافت", "definition": "جانشینی اور تاریخی ادارۂ خلافت کے لیے استعمال ہو سکتی ہے؛ اس تعارفی گفتگو میں یہ عوامی طاقت کی ذاتی ملکیت کے بجائے سونپی ہوئی انسانی ذمہ داری کا تصور ہے۔" },
+    { "term": "شوریٰ", "definition": "مشترک معاملات میں مشاورت، یعنی فیصلے سے پہلے متعلقہ آرا سننا، وجوہ سنجیدگی سے لینا اور بعد کا عمل سمجھانا۔ یہ مکمل فیصلے کا اعلان کرنے سے بڑھ کر ہے۔" },
+    { "term": "انصاف", "definition": "متعلقہ وجوہ پر عمل اور منصفانہ غور، جس کا تعلق نتیجے اور اسے حاصل کرنے کے طریقے دونوں سے ہے۔ فائدہ مند نتیجہ خود بخود منصفانہ عمل ثابت نہیں کرتا۔" },
+    { "term": "جواب دہی", "definition": "فیصلوں کی وضاحت لازم ہونا اور غلطی پر اصلاح کا سامنا کرنا۔ اس کے لیے سوال پوچھنے والا شخص یا ادارہ، متعلقہ معلومات تک رسائی اور ردِ عمل کا کوئی طریقہ چاہیے۔" },
+    { "term": "جمہوریت", "definition": "وہ انتظامات جن سے لوگ عوامی اختیار کے انتخاب اور اسے جواب دہ ٹھہرانے میں شریک ہوں۔ بامعنی موازنے میں زیرِ بحث پہلو واضح کرنا ضروری ہے، جیسے شرکت، انتخابات یا اکثریتی فیصلہ۔" }
+   ]
+  }
+ }
+}
