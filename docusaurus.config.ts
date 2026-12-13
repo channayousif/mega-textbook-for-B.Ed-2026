@@ -5,6 +5,7 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import rehypeTopicEnhance from './src/rehype/topic-enhance.mjs';
 import rehypeAssessmentCards from './src/rehype/assessment-cards.mjs';
+import remarkWithholdAnswers from './src/remark/withhold-answers.mjs';
 import { textbookSidebarItems } from './sidebarItemsGenerator';
 import { buildFigureAnimationIndex } from './src/lib/figureAnimations';
 
@@ -272,6 +273,10 @@ const config: Config = {
           // Bloom chips) from existing markup, without editing any content file.
           // Feature 034 T021 (#808): question cards on unit assessment pages, same approach.
           rehypePlugins: [rehypeTopicEnhance, rehypeAssessmentCards],
+          // Answer keys and marking guidance stay out of the public build (2026-12-13 review):
+          // the final answers section of each unit assessment and course review is dropped
+          // before MDX compiles, so it reaches neither the HTML, the JS bundle nor the search index.
+          beforeDefaultRemarkPlugins: [remarkWithholdAnswers],
         },
         blog: false,
         theme: {
