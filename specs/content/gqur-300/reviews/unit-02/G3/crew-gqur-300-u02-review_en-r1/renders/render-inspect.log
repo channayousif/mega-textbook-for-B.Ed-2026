@@ -1,0 +1,115 @@
+### render-inspect  GQUR-300 Unit 2
+### route: /semester-1/gqur-300/unit-02  pages: 6  placed figures: 9
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-13T15:23:33.178Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-300/unit-02/fig-U2-7.webp natural=1376x768 shown=true loading=lazy alt="Student teachers in a Sindh college of education work in three groups, measuring cloth aga"
+   heading order: no skipped levels
+
+-- topic-01: headings=12 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-300/unit-02/fig-U2-1.svg natural=249x150 shown=true loading=lazy alt="Diagram of the number system as nested panels: whole numbers sit inside integers, which si"
+   img /img/figures/gqur-300/unit-02/fig-U2-1.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of the number system as nested panels: whole numbers sit inside integers, which si"
+   img /img/figures/gqur-300/unit-02/fig-U2-8.webp natural=1376x768 shown=true loading=lazy alt="In a Karachi cloth shop, a shopkeeper beside his open ledger shows his puzzled young assis"
+   img /img/figures/gqur-300/unit-02/fig-U2-2.svg natural=254x150 shown=true loading=lazy alt="Table of the four operations with one worked metre-example each for fractions and for deci"
+   img /img/figures/gqur-300/unit-02/fig-U2-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of the four operations with one worked metre-example each for fractions and for deci"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://openstax.org/details/books/prealgebra-2e | https://ncc.gov.pk/Detail/ZjgzYzg2MmMtZDc0Zi00NjEz
+
+-- topic-02: headings=12 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-300/unit-02/fig-U2-3.svg natural=249x150 shown=true loading=lazy alt="Triangle diagram linking ratio, proportion and percentage at its corners, each with a one-"
+   img /img/figures/gqur-300/unit-02/fig-U2-3.dark.svg natural=0x0 shown=false loading=lazy alt="Triangle diagram linking ratio, proportion and percentage at its corners, each with a one-"
+   img /img/figures/gqur-300/unit-02/fig-U2-9.webp natural=1376x768 shown=true loading=lazy alt="In a Sindh school kitchen, a cook scales up her tea: beside a small saucepan sit a few hea"
+   img /img/figures/gqur-300/unit-02/fig-U2-4.svg natural=266x150 shown=true loading=lazy alt="Table of four percentage situations with the question each asks and a worked rupee example"
+   img /img/figures/gqur-300/unit-02/fig-U2-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table of four percentage situations with the question each asks and a worked rupee example"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://openstax.org/details/books/prealgebra-2e | https://ncc.gov.pk/Detail/ZjgzYzg2MmMtZDc0Zi00NjEz
+
+-- topic-03: headings=12 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-300/unit-02/fig-U2-5.svg natural=279x150 shown=true loading=lazy alt="Diagram of square numbers 1 to 25 drawn as growing tile grids, with sides 1 to 5 above and"
+   img /img/figures/gqur-300/unit-02/fig-U2-5.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of square numbers 1 to 25 drawn as growing tile grids, with sides 1 to 5 above and"
+   img /img/figures/gqur-300/unit-02/fig-U2-10.webp natural=1376x768 shown=true loading=lazy alt="On a school verandah in Nawabshah, a mason has laid tiles as growing squares of one, four "
+   img /img/figures/gqur-300/unit-02/fig-U2-6.svg natural=249x150 shown=true loading=lazy alt="Flowchart for choosing the operation in a word problem: read the situation, decide between"
+   img /img/figures/gqur-300/unit-02/fig-U2-6.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart for choosing the operation in a word problem: read the situation, decide between"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://openstax.org/details/books/prealgebra-2e | https://doi.org/10.1007/s42330-024-00342-0
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=0 figures=3 spill=0
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=0 figures=3 spill=0
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=0 figures=3 spill=0
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=0 figures=0 spill=3
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gqur-300/unit-02/fig-U2-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-300/unit-02/fig-U2-1.svg w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-8.webp w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-2.svg w=762 right=778 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-300/unit-02/fig-U2-3.svg w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-9.webp w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-4.svg w=762 right=778 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-300/unit-02/fig-U2-5.svg w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-10.webp w=709 right=754 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-6.svg w=762 right=778 fits
+   printfig /img/figures/gqur-300/unit-02/fig-U2-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U2-1.light [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U2-1.dark [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U2-2.light [table] viewBox=780x460 texts=17 wordmark@x=675.7 -> clean
+   fig-U2-2.dark [table] viewBox=780x460 texts=17 wordmark@x=675.7 -> clean
+   fig-U2-3.light [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U2-3.dark [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U2-4.light [table] viewBox=780x440 texts=30 wordmark@x=675.7 -> clean
+   fig-U2-4.dark [table] viewBox=780x440 texts=30 wordmark@x=675.7 -> clean
+   fig-U2-5.light [diagram] viewBox=780x420 texts=18 wordmark@x=675.7 -> clean
+   fig-U2-5.dark [diagram] viewBox=780x420 texts=18 wordmark@x=675.7 -> clean
+   fig-U2-6.light [flowchart] viewBox=780x470 texts=29 wordmark@x=675.7 -> clean
+   fig-U2-6.dark [flowchart] viewBox=780x470 texts=29 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-13T15:24:31.004Z
+### defects: 0
+### exit_code: 0
