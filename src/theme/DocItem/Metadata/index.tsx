@@ -4,6 +4,8 @@ import Head from '@docusaurus/Head';
 import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { SITE_NAME, PUBLISHER, SITE_URL } from '@site/src/lib/brand';
+import { seoDescription } from '@site/src/lib/seoDescription';
+import seoOverrides from '@site/src/data/seo-descriptions.json';
 
 /**
  * Adds schema.org structured data to every doc page (Spec 013, FR-017).
@@ -21,6 +23,12 @@ import { SITE_NAME, PUBLISHER, SITE_URL } from '@site/src/lib/brand';
  * The site is an independent textbook collection and learning platform (not a
  * university), so provider/publisher use `Organization`, not
  * `CollegeOrUniversity` - that type would make a false institutional claim.
+ *
+ * It also shortens the search-result description (SEO audit 2026-12-12). The front-matter text is
+ * bound by G2 evidence, so it is never edited: the `description` and `og:description` tags here
+ * replace Docusaurus's (react-helmet keeps the last tag of a name) with a hand-written override from
+ * src/data/seo-descriptions.json, keyed by permalink, or the automatic cut. The JSON-LD keeps the
+ * full text.
  */
 export default function MetadataWrapper(props: Record<string, unknown>): React.ReactElement {
   const { metadata, frontMatter } = useDoc() as {
@@ -32,6 +40,7 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
 
   const courseCode = typeof frontMatter.course_code === 'string' ? frontMatter.course_code : null;
   const description = typeof frontMatter.description === 'string' ? frontMatter.description : metadata.description;
+  const searchDescription = (seoOverrides as Record<string, string>)[metadata.permalink] ?? seoDescription(description);
   const minutes = typeof frontMatter.est_reading_minutes === 'number' ? frontMatter.est_reading_minutes : null;
 
   const jsonLd = courseCode
@@ -67,6 +76,8 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
     <>
       <Metadata {...props} />
       <Head>
+        {searchDescription && <meta name="description" content={searchDescription} />}
+        {searchDescription && <meta property="og:description" content={searchDescription} />}
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Head>
     </>
