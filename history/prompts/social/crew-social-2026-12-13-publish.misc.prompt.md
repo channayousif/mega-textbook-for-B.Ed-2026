@@ -1,34 +1,28 @@
 ---
 id: crew-social-2026-12-13-publish
-title: Publish 2026-12-13 content post to Facebook and LinkedIn
+title: crew social_roundup SOCIAL unit 12131
 stage: misc
 date: 2026-12-13
 surface: agent
 model: claude_crew
-feature: 031-social-updates
+feature: social
 branch: crew/social-2026-12-13-publish
 user: crew
-command: crew job social-2026-12-13-publish
-labels: [claude_crew, social_roundup]
+command: crew social_roundup
+labels: ["crew", "claude_crew", "social_roundup"]
 links:
-  spec: null
+  spec: specs/content/social/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - specs/social/updates.json
-  - history/prompts/social/crew-social-2026-12-13-publish.misc.prompt.md
+ - history/prompts/social/crew-social-2026-12-13-publish.misc.prompt.md
+ - specs/social/updates.json
 tests:
-  - updates.mjs check 2026-12-13-content: pass
-  - updates.mjs publish 2026-12-13-content: facebook, instagram and linkedin posted
-  - npm run check:content: all 14 content gates pass
+ - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Brief task (verbatim):
 
 # Crew job social-2026-12-13-publish
 
@@ -55,28 +49,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-`show` listed one approved post, 2026-12-13-content. It had already been attempted earlier that day: Instagram was posted, while Facebook and LinkedIn had failed on the ordinary daily pacing cap (next allowed 2026-12-13T19:00Z). The card was already rendered and public; I read the JPEG (nothing clipped, Urdu right to left, the textbook.com.pk address visible). `publish` retried the two failed platforms; both succeeded on the daily update card's own slot (D-2026-0112) and recorded their permalinks, and Instagram reported already posted. The post is now `posted` and no approved post remains. `snapshot` wrote specs/social/updates.json; `npm run check:content` passed all 14 gates.
+Published the approved 2026-12-13-content roundup on Facebook, Instagram and LinkedIn, then committed the ledger snapshot and PHR.
 
 ## Outcome
 
-- Impact: 2026-12-13-content (GUHQ-400 Fehm-e-Quran - II course, 4 units, 4 Urdu units, EFPG-402 Teaching of Science teaser) is live on Facebook, Instagram and LinkedIn.
-- Tests: updates.mjs check pass; publish returned posted for all three platforms; npm run check:content all 14 gates pass.
-- Files: specs/social/updates.json (snapshot), this PHR.
-- Next prompts: none; no post is approved-and-waiting, so the next social job is a roundup.
-- Reflection: the earlier attempt ran before the daily-slot change (76c5fb184) and hit the ordinary cap; the retry used the card's own slot and went through.
+- Impact: social_roundup for SOCIAL Unit 12131 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: published 2026-12-13-content on Facebook, Instagram and LinkedIn; committed the ledger snapshot.
-- Decisions the team must respect: content posts auto-approve, feature posts only the owner approves (`crew post <id>`); the daily update card has its own posting slot (D-2026-0112) besides the three ordinary posts.
-- Pending / next owner: none. No approved post is waiting; the next social job is a roundup.
-- Paperclip issues affected: none
+- Shipped / changed: Published the approved 2026-12-13-content roundup on Facebook, Instagram and LinkedIn, then committed the ledger snapshot and PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The earlier attempt at 15:21 PKT ran before the daily-slot commit 76c5fb184 and hit the ordinary cap; a publish run after that commit retries cleanly, so a held platform is worth one retry before escalating.
+  - No approved post is waiting; the next social job is a roundup.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: a content post attempted before the daily-slot commit hit the ordinary cap and was held to the next day; retrying after the commit succeeded.
-- Graders run and results (PASS/FAIL): updates.mjs check PASS; npm run check:content PASS (14/14)
-- Prompt variant (if applicable): none
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
