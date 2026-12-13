@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-305",
+  "unit_no": 3,
+  "stage": "G3",
+  "disposition": "pass",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "commit:e7597d2975d1a93d72589bb91fa38394eb85b4af",
+  "reviewer_run_id": "crew-efmp-305-u03-review_en-r1",
+  "model": "Claude Code (model identity LongCat-2.5; exact deployment version unavailable)",
+  "started_at": "2026-12-13T09:35:00Z",
+  "completed_at": "2026-12-13T09:59:05.280Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "f8a63a519e4dde8544b03e37006ce38a28b35187b6c9f8edbbaee35634e89560",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/efmp-305/course-overview.mdx": "b1fb607489f58e0763b06c5c3107ad158c1561c9842b953c42d112ade6fae24e",
+    "docs/semester-2/efmp-305/unit-03/index.mdx": "13dd4cb374941232aedab6178607e594279ed7d6182ce3fc1798117674085908",
+    "docs/semester-2/efmp-305/unit-03/topic-01.mdx": "d335c5c7ff13c2ee580176ba7ca6a6a5199f129aa1c64e22228a808c5564d2d4",
+    "docs/semester-2/efmp-305/unit-03/topic-02.mdx": "a20c212b9aa1d6e2500ccd40fe4fa117166d702188f351bfe111eca982084529",
+    "docs/semester-2/efmp-305/unit-03/topic-03.mdx": "ea4cad0b09f58d7f2b147bf83b1971f1deef0996bcd831ed423cab34937d3ab8",
+    "docs/semester-2/efmp-305/unit-03/unit-assessment.mdx": "90827acb0cbbca09ffd81072a537d628b80e9820536d81c020eded6e1ee6abc4",
+    "docs/semester-2/efmp-305/unit-03/unit-teacher-notes.mdx": "fb4f43a21efd38c892f4195e01e047762a6c1f7f109c4fd046d141bed2aec3af",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/efmp-305/concepts/unit-03.md": "6f50676a0794e03d23e33d73566528dd02e5b3cddad74ab1b38244cc82ac59c1",
+    "specs/content/efmp-305/content-spec.md": "53671fbfe709fb2103df6a3d3a75bf8e725933097596150f0006364347b90f65",
+    "specs/content/efmp-305/coverage/unit-03.md": "c89efc3cf49f8ff3098bf67206fa0010b09ff202e8b9d766d36a8cb0b7897a34",
+    "specs/content/efmp-305/figures/unit-03.banner.md": "5d03caf4b19c62ea018844161cd98432ac30fdd2f9ee90b2eb2a7dc1ca316198",
+    "specs/content/efmp-305/figures/unit-03.md": "3ef8b534cf0ca0037d33888d4729e6c914b50b8a608b01c7010e40689d1e5a45",
+    "specs/content/efmp-305/intake-2/evaluation.md": "ef8b57b2d1bf259b32cd5997ec9f99398f77aa917f565456090447e4c6b7ed1d",
+    "specs/content/efmp-305/intake-2/manifest.json": "af0be00cfd25ceb453b336dd3c5869799f7eeb8258403c12b2f57ef596327d7f",
+    "specs/content/efmp-305/intake-3/evaluation.md": "61182bcc8eefb5ef8868fa99f713cac6b00df47e996f4b669c8ac1b8613fc0ce",
+    "specs/content/efmp-305/intake-3/manifest.json": "9358d9b8c268726031c911f09a7e0a46c0cd9b2e4d5e4fce4af1ff8999899fb2",
+    "specs/content/efmp-305/sources/texts/cast2024.md": "df4ddcf82c296eb699e35bbbeb8488b2f462bee1d4fdf31744e75d2f1eed0ea7",
+    "specs/content/efmp-305/sources/texts/serman2026.md": "46b7ea3b7188c8e7d24f8b7ae84591c861b8f49f36992327f7b12df67748431b",
+    "specs/content/efmp-305/sources/texts/subandiyah2025.md": "8b2fe0f099eda68621584db136b51d718be95c53d8c445f547053770938ed1fd",
+    "specs/content/efmp-305/sources/unit-03.md": "39c161248f5e287041128489b2ee90041ab242db0afb308a97b41f3f2d68fc22",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/efmp-305/unit-03/fig-U3-1.dark.svg": "945b095baf249825371f6580c99240972a816d56d45e71e469421a1ce0614088",
+    "static/img/figures/efmp-305/unit-03/fig-U3-1.svg": "622e2370b632cc95208ab2587dd8aaaab7a7abd149c3d34159ea266bd1ed7b6c",
+    "static/img/figures/efmp-305/unit-03/fig-U3-2.dark.svg": "1c63db7548f0bfc20f49be6753327cbfcde66a1d07876589bf34ead59820fd32",
+    "static/img/figures/efmp-305/unit-03/fig-U3-2.svg": "2bea01eaaef547a3a1520af30b124492c96e625b507b8bc4a366735495ca0648",
+    "static/img/figures/efmp-305/unit-03/fig-U3-3.dark.svg": "d0abce995e933aaefc1392696f5a05885d940f5328f9da807158a0436f3500dd",
+    "static/img/figures/efmp-305/unit-03/fig-U3-3.svg": "b9e306a22ae4eb562743da6fdcc5f81c1ed816c76396277d61645d460c39e46c",
+    "static/img/figures/efmp-305/unit-03/fig-U3-4.dark.svg": "705984f147c80f3d600a3f3521bb8312219a76d3af606926c2cd9c1adeb559e4",
+    "static/img/figures/efmp-305/unit-03/fig-U3-4.svg": "abeb8f0e3d706d3017e8b9b7ca098dfe80b496ac9b9ac33046d3747d112c0276",
+    "static/img/figures/efmp-305/unit-03/fig-U3-5.dark.svg": "259e97f17cebdf743cacdd113dbaa628424779f88212c97560d5c7b08ad8d491",
+    "static/img/figures/efmp-305/unit-03/fig-U3-5.svg": "c91c2351a4ec9e5f234075c39d188ed1f342f11c452c7d14698e6d4119904236",
+    "static/img/figures/efmp-305/unit-03/fig-U3-6.dark.svg": "5d45235bea896e143c25db61cbc349e4087bc8e82ee20ff40add2c4d22a79a67",
+    "static/img/figures/efmp-305/unit-03/fig-U3-6.svg": "c846df391b4b9dbfe5f7a78b18f6f99fa8a4a35a5b0537dd754cf7e3ef7535af",
+    "static/img/figures/efmp-305/unit-03/fig-U3-7.webp": "c2cbdf6931e6616b870110e490f0e3f55858b5eb2987ceeaa149189bfc9cd395",
+    "static/img/figures/efmp-305/unit-03/fig-U3-8.webp": "8a0d10e8f9b5df94342b6a67696a5eb3bb69645d35cc0645da154efcb488a951",
+    "static/img/figures/efmp-305/unit-03/fig-U3-9.webp": "6050d7020f9d7024874b5cd26f806e0636251d3cccc01244d49c653ad37e78c8"
+  },
+  "rulings": {
+    "D-2026-0001": "bfd5624024eb20bb942f84aa16e29fdb18bb0afd93455f00a066a8c3878f379d",
+    "D-2026-0053": "0184a477ffbebc5d943a38129d2db9c59f656e468abc89b608aff1d2e93c108c"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/2nd 2026.txt:241-247 allots Week-5 differentiated instruction, Week-6 cooperative learning and Week-7 flexible assessment methods to EFMP-305 Unit 3; Course Outcome 3 at :217 (apply inclusive teaching strategies and classroom adaptations) matches the content-spec SLO traces at specs/content/efmp-305/content-spec.md:382-384.",
+        "specs/content/efmp-305/content-spec.md frontmatter status: approved; the Unit 3 sub-topic checklist (content-spec.md:391-399) decomposes the guide leaves into U3-1..U3-5, with U3-5 derived from CLO 3 per D-2026-0053 item 2.",
+        "specs/content/efmp-305/coverage/unit-03.md:11-21 maps every sub-topic to a heading that exists and teaches it: topic-01.mdx:57,122,211,229; topic-02.mdx:55,159; topic-03.mdx:41,145."
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "pass",
+      "evidence": [
+        "subandiyah2025 at topic-01.mdx:233-246 VERIFIED against sources/texts/subandiyah2025.md: DI in Indonesian language lessons at three junior high schools, gains in learning behaviour and achievement, no attendance effect; the prose scope cautions match.",
+        "serman2026 at topic-02.mdx:88-93 VERIFIED against sources/texts/serman2026.md: STAD in an inclusive Grade 6 classroom, 26 pupils including six slow learners, fraction-addition mastery rising, peer tutoring the weakest observed behaviour; the prose reflects that caution.",
+        "cast2024 at topic-01.mdx:106-120 VERIFIED against sources/texts/cast2024.md: version 3.0 names multiple means of engagement, representation, and action and expression; the per-principle glosses are the author's paraphrase.",
+        "vernon2020 at topic-02.mdx:75-78 and florian2014 at topic-01.mdx:82-86 remain declared under specs/content/efmp-305/sources/unit-03.md:64-74 per D-2026-0001; the declaration states title-and-bibliographic support only, and the prose does not state more than it. See source-verification.md.",
+        "ADVISORY: the declaration does not record the retrieval attempts or their date per key, and sources/texts/serman2026.md:39-41 describes the unit's author form as it was before repair 9fc813113. See findings."
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/efmp-305/coverage/unit-03.md:11-21 maps U3-1..U3-5; the content-spec Topic list (content-spec.md:405-409) partitions the same IDs across the three topic files with none assigned twice and none unmapped.",
+        "Reading minutes: index 5 + topic-01 50 + topic-02 50 + topic-03 45 = 150 across the required files, 176 including the assessment (18) and teacher notes (8), inside the approved 150-180 band (check:depth-gate exit 0, logs/check:depth-gate.log).",
+        "Assessment spread verified against the approved 10/10/5 blueprint: MCQ 1-10, RRQ 1-10, ERQ 1-5, every item Bloom-tagged (check:bloom-bands exit 0).",
+        "specs/content/efmp-305/concepts/unit-03.md maps 18 concepts to item IDs with no orphan or cycle (check:concept-graph exit 0).",
+        "ADVISORY: content-spec.md:422 maps florian2014 to U3-1 and U3-3, while coverage/unit-03.md:19 and sources/unit-03.md:34 map it to U3-1 and U3-4. See findings."
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "pass",
+      "evidence": [
+        "All 10 MCQs solved independently before the supplied key was read; the derived key matches on every letter (1 B, 2 C, 3 A, 4 B, 5 C, 6 B, 7 C, 8 C, 9 B, 10 B) - assessment-solutions.md.",
+        "RRQ 1-10 model answers and mark schemes match my independent answers; every scheme sums to its stated marks (4,4,4,4,6,5,5,5,5,5) and no item carries a conflicting key.",
+        "ERQ 1-5 rubrics each sum to 10 marks across four bands (9-10/7-8/4-6/1-3), each carries an Analyze-or-higher criterion, and none awards marks for an unstated word count (unit-assessment.mdx:288-376).",
+        "The answer key is bounded under the final ## Answers and marking guidance section; check:no-answer-keys exit 0.",
+        "ADVISORY: unit-assessment.mdx:33-34 repeats the Topic 3.2 vignette sum \"four boys did the work of twenty-nine\", which does not reconcile with the vignette. See findings."
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "render-review on the production build at https://textbook.com.pk (deployed SHA 029228026eff3f492d4f12032ec6a2fa2aa0dc6b; git diff over the unit English directory and figure folder exits 0): desktop 1280x900 shows no heading-level skip, no missing alt, no broken image and no document overflow on all 6 pages; narrow 360x780 shows document overflow 0 and the wide tables and figures report themselves as their own scroll containers with tabindex and an aria-label; A4 print 794 shows clippedElems=0 on all 6 pages (renders-20261213T094409Z/render-inspect.log, render-inspect.json).",
+        "render-inspect exited 0 with 0 defects; 12 PNGs recorded (desktop and narrow360 for index, topic-01, topic-02, topic-03, unit-assessment, unit-teacher-notes).",
+        "measure-figure-text exits 0 on all 24 unit SVGs in both the default and --ci-fonts modes (logs/measure-figure-text.log, logs/measure-figure-text-ci-fonts.log).",
+        "All six English schematic SVGs carry role=\"img\", aria-labelledby, <title> and <desc>; the wordmark is aria-hidden.",
+        "ADVISORY: bare-URL link text on the three topic Further reading lists (render-inspect reports bareUrlLinks 3/3/2); a screen-reader host text, course convention elsewhere."
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "All six English files read in full. The register holds for a fresh HSC/intermediate graduate: short single-idea paragraphs, a Hyderabad/Larkana/Sindh classroom vignette before each abstraction, and technical terms defined at first use (differentiated instruction topic-01.mdx:59, content/process/product :129/:158/:186, accommodation and modification :216-221, positive interdependence and individual accountability topic-02.mdx:59-60).",
+        "check:no-em-dash exit 0 (logs/check:no-em-dash.log); validate:content exit 0 (logs/validate:content.log).",
+        "Worked comparisons are shown in figures rather than asserted: the differentiation decision path (fig-U3-1), the four-profile differentiation table (fig-U3-2), the cooperative-learning map (fig-U3-3), the accommodation table (fig-U3-4), the six-decision cycle (fig-U3-5) and the completed plan (fig-U3-6).",
+        "ADVISORY: three numeric inconsistencies (50 vs 51 class size; 25/3 vs 20/5 planning cost; the 4-of-29 vignette sum). See findings."
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "The nine-part learning cycle is intact and ordered in all three topic files (check:depth-gate exit 0); each carries a classroom situation, a named activity with grouping, time and materials, retrieval items, a summary, self-checks, a practicum task, a summative task with a rubric and a further-reading list.",
+        "All five approved misconceptions (content-spec.md:418-420) are named and corrected: a separate lesson for every child (topic-01.mdx:93-95), easier work (topic-01.mdx:96-97), extra work at the point of teaching (:98-100), needs resources we do not have (:101-102), group work equals cooperative learning (topic-02.mdx:46-51), accommodations are unfair (topic-02.mdx:181-189), flexible assessment is easier assessment (topic-02.mdx:247-254), and UDL is only about technology (topic-01.mdx:118-120).",
+        "Activities are feasible in the stated Pakistani/Sindh context (pairs or benches, 20-60 minutes, no specialised materials), and the practicum tasks are realistic for a trainee with no authority. Progression runs classroom situation to explanation, activity, retrieval, reflection and assessment; the vignettes return in the summative tasks and the unit bank."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Carry-forward prior finding (repository-wide gate exit codes): RESOLVED. check:depth-gate and check:figures now exit 0 on the reviewed commit, and the full 14-gate npm run check:content passes (logs/check:depth-gate.log, logs/check:figures.log, logs/check-content.log). The EFMP-305 Unit 6 depth overrun and the EFMP-304 alt-text mismatch reported in 20261122T175629Z-g3-desk-ced68686.json no longer reproduce."
+    },
+    {
+      "severity": "uncertain",
+      "resolved": true,
+      "message": "Carry-forward prior finding (unverifiable source full text): RESOLVED AS REPORTED. sources/unit-03.md:42-62 now binds retrieved excerpts for subandiyah2025, serman2026 and cast2024 (retrieved 2026-11-03), and each excerpt supports the prose as worded. vernon2020 and florian2014 remain declared under ## Unverifiable sources (:64-74) per D-2026-0001; the prose stays inside the declaration, so under the G3 rubric the residual is not a failure. The reported condition (no full text retrieved, no excerpts bound) no longer holds. Residual declaration-detail and stale-note items are recorded as advisories below."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carry-forward prior finding (terminology banking proposal): RESOLVED. The nine EFMP-305 pairs are banked in specs/content/terminology.csv:133-141 with the TEX-80 note, and concepts/unit-03.md:24-37 reaffirms that G4 translators must use the banked labels and the four unit-level phrases. Four unit-level phrases remain unbanked by owner decision (D-2026-0067 precedent), which the note states."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Numeric consistency, three sites. (a) Class size: topic-03.mdx:147,149 and unit-assessment.mdx:45,175 say fifty-one / all 51, while fig-U3-6.svg (title \"Grade 6 photosynthesis: fifty pupils\", caption \"Objective for all 50\"), its alt text at topic-03.mdx:37 and its manifest row at figures/unit-03.md:15 say fifty / all 50; index.mdx:76 also says fifty. (b) Planning cost: topic-01.mdx:255-259 says about 25 minutes first time and about 3 minutes next year, while topic-03.mdx:175-176 and unit-assessment.mdx:47-48,197-199 say 20 minutes first time and about 5 minutes thereafter. (c) Vignette arithmetic: topic-02.mdx:22,27,36 describes 58 pupils in groups of six and five observed benches (30 boys) but concludes \"Four boys did the work of twenty-nine\", repeated at unit-assessment.mdx:33-34; 4 + 29 does not reconcile with either 30 or 58. REPAIR: pick one class size, one costing pair and one worker/rest split, and align the prose, the figure, the manifest and the assessment summary."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Spec metadata drift: specs/content/efmp-305/content-spec.md:422 maps florian2014 to U3-1 and U3-3, while coverage/unit-03.md:19 and sources/unit-03.md:34 map it to U3-1 and U3-4. The taught content is unaffected; the approved spec line and the derived governance tables disagree. REPAIR: correct the Mapped readings line (or the coverage row) so the three agree."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Stale excerpt note: sources/texts/serman2026.md:39-41 says the unit's reference list prints \"Serman, & Ningrum.\" without initials, but topic-02.mdx:88 and :415 now print \"Serman, S., & Ningrum, E. S. C.\" after repair 9fc813113. The note describes a state that no longer holds. REPAIR: update the citation note."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Bare-URL link text in the Further reading lists of topic-01.mdx:410-425, topic-02.mdx:408-422 and topic-03.mdx:356-366 (render-inspect reports bareUrlLinks 3/3/2). Screen-reader users hear the URL as the link name. Course convention elsewhere; descriptive link text would be better."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/validate:content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/render-inspect.log"
+    },
+    {
+      "name": "render-inspect",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/render-inspect.log"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/measure-figure-text.log"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/measure-figure-text-ci-fonts.log"
+    },
+    {
+      "name": "check:concept-graph",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:concept-graph.log"
+    },
+    {
+      "name": "check:bloom-bands",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:bloom-bands.log"
+    },
+    {
+      "name": "check:svg-style",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:svg-style.log"
+    },
+    {
+      "name": "check:source-floor",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:source-floor.log"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check-content.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/advisory-tracker-row.md": "3eb51f19c06ea7baae9cdd7a16ffd35010049c7f9d9bf8555a6e5826e1cbd821",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/assessment-solutions.md": "81a4c9362e1ad15950b857cf597a76e43806cb5ae4d0845b2d4b81f97ed78db9",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/limitations.md": "b697954d4124bb2d3f197358cf37ceb4ef55be4f1935326e62a2966c46d46dc2",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check-content.log": "5146b9e1ee6fe64d9b14758dd506685ddc10a1331fdb998055cfa181ed8742a1",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:bloom-bands.log": "7522f568cba2d25c9f57ec1a0e0a98e967b9a51c1ab27166c41e0a7794e0d573",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:concept-graph.log": "bd6de61d7d85d05044fd845086b54675d78547ab18a05aedfdfe09974de3ef1b",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:depth-gate.log": "7f6ea191cd30e4778412ec67f39f0cf70a7bd340c2ee146004f8d0dc55c0fb13",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:docs-sync.log": "f75eca692be7b8978fb0578b7e72800381a96b16aa96160a90bb664aef178777",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:figures.log": "b93af8ad0410e212b1ec1b45d5492bf67cc2e8d58b214effed59a05e6c6484b6",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:no-answer-keys.log": "72d8202fca2e03986eb7c9ca7e36eb016d1095c1b3f8fdb58d291f82ef707ffe",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:no-em-dash.log": "47576bec2dfa6635ad9eb595652367b11720008e739835f64a05152f4b3a5e42",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:source-floor.log": "40cef8aee77439701c6253925e79b706ee01bab8d421c7590ff4986bf4c3b979",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/check:svg-style.log": "efc6d81e86339fb73d93351ad53a0632601b67b5396a4bac493d2079f0d00053",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/measure-figure-text-ci-fonts.log": "66da5db2ca85b7110bbeb9a8fca6e77d178b3a4ff697b97e03d15bfe4071c487",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/measure-figure-text.log": "66a82a52977eaad81abc1d2499a5736332040def82339dea1c68e3d2b354b785",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/logs/validate:content.log": "c2e8cb6ccae79a06b2876eae3fe536b5f1e9496d43daa1fa9585d911799d633c",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/make-report.mjs": "e125f4861aaf12feda63fabfdced6be57f1f3016cc8c9beab2bd9dc008a9e0b1",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/manifest.json": "a1aa908c1cf9c8e3b6d3a1c1674257b5e85b64c03323de42df1c7b9c35c68cb0",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/source-verification.md": "eabf315c41402ce72d992e239ddebf613d2d2a56620aebb2d483848ade89e7e7",
+    "specs/content/efmp-305/reviews/unit-03/G3/crew-efmp-305-u03-review_en-r1/summary.md": "a23d92e197a49b46106dab69b0fda018443013aa42b135301538975043eed834",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-index.png": "7497ee7a568e85b1d4e4b2c73b8c6e6a57fa99a8392881551ef66f28037963f8",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-topic-01.png": "8d7e6bb3a66b4783dfca991b41927b9cf89a9067e096a0c4deec30952db1d382",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-topic-02.png": "4190e1c2ea8beae507751fde9563c54a2e108b1d17ff3f3f8d1f46bcfe50187e",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-topic-03.png": "d95b9e925b1f6f9844f2c2103cd208d9718168f002bdf6792957c68ae6010200",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-unit-assessment.png": "0a387c86ecec96c56d5a67ed9f3318a9cbf7f0165a6d05d836d4f07ec861d3b3",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/desktop-unit-teacher-notes.png": "e9018935e7c962d86995cb31df4575f315e98b5dfe8607d6a3458de6138b1726",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-index.png": "d7aa267fd2009dfbc44cb277e364a681400f2e90a88376d79700f6ed19b94bce",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-topic-01.png": "2eb3cac282e43fdaa5fb8e6769a91c4b31e9762a6d55e59d6ffa752c9af219c6",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-topic-02.png": "3974746c0504f2f29c7987480845486fe77ca4ccfef3f0a5a77c2022975d790c",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-topic-03.png": "25f715687801595a3a8f889a0930eb86c0068a7f6615f5a97422800286221faa",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-unit-assessment.png": "dab13516eaf7470a0152493387c2861714133c0a50d16849d7bc5471e5e6411f",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/narrow360-unit-teacher-notes.png": "e163307ed55c9e5897b8350c54184323ed0b3d23d71c13152b79a38e7901859c",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/render-inspect.json": "027847e94133a84bec08127fd9edf0a1d2a2e18c077659fd880423aa825cdd66",
+    "specs/content/efmp-305/reviews/unit-03/renders-20261213T094409Z/render-inspect.log": "cef2b52f2f658f7398d1e1042b80140f64f442cceacd028f000dfe54a306299d"
+  },
+  "reviewed_commit": "245ed1349b4010c06f2fabf575be43a924e50537",
+  "limitations": [
+    "No dispatcher-prepared frozen handoff or runtime identities were supplied; the reviewer prepared its own clean-tree manifest with scripts/review-evidence.mjs prepare EFMP-305 3 G3 (107 bound inputs) and verified it against a fresh inputManifest() computation. The preparer and reviewer are the same session, which is the crew job's normal shape; independence rests on the reviewer not having authored or translated the reviewed bytes.",
+    "Author identity is recorded as the authoring commit e7597d297 (PHR 0137-efmp305-unit3-and-stale-worktree, model claude-opus-5); repair 9fc813113 (agy) and figure placement 2ae068146 / 2c71b262f also touched the unit. The exact author model build is not exposed beyond the PHR.",
+    "Rendered input is the production build at https://textbook.com.pk (deployed SHA 029228026eff3f492d4f12032ec6a2fa2aa0dc6b); the unit English directory and figure folder are identical between that SHA and HEAD (git diff exits 0).",
+    "render-inspect exited 0 with 0 defects on this run; the raw render-inspect.json and log are cited as render-review.",
+    "Urdu mirror and .ur.svg variants are G5 scope and were not evaluated against the G3 English rubric.",
+    "No new external retrieval was attempted; source checks are against the bound excerpts in the bundle, and claims not in a bound passage are recorded as advisory rather than refuted.",
+    "Advisory only: this report does not certify the unit, sign anything, append a tracker row, change translation_status, alter the registry, merge, or publish."
+  ]
+}
