@@ -1,15 +1,15 @@
 ---
 id: crew-gnas-301-u04-review_en-r1
-title: crew review_en GNAS-301 unit 4 (r1)
+title: crew review_en GNAS-301 unit 4
 stage: misc
 date: 2026-12-13
 surface: agent
-model: LongCat-2.5
+model: claude_crew
 feature: gnas-301
 branch: crew/gnas-301-u04-review_en-r1
 user: crew
 command: crew review_en
-labels: ["crew", "claude", "review_en"]
+labels: ["crew", "claude_crew", "review_en"]
 links:
   spec: specs/content/gnas-301/content-spec.md
   ticket: null
@@ -19,8 +19,6 @@ files:
  - history/prompts/gnas-301/crew-gnas-301-u04-review_en-r1.misc.prompt.md
  - specs/content/gnas-301/reviews/unit-04/G3/agent-g3-gnas301-u4-run003.json
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/advisory-tracker-row.md
- - specs/content/gnas-301/reviews/unit-04/G3/round-03/manifest.json
- - specs/content/gnas-301/reviews/unit-04/G3/round-03/write-report.mjs
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/check-content.log
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/check_bloom-bands.log
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/check_concept-graph.log
@@ -33,8 +31,7 @@ files:
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/measure-figure-text.log
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/render-review.log
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/logs/validate_content.log
- - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/render-inspect.json
- - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/render-inspect.log
+ - specs/content/gnas-301/reviews/unit-04/G3/round-03/manifest.json
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/desktop-index.png
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/desktop-topic-01.png
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/desktop-topic-02.png
@@ -55,12 +52,11 @@ files:
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/narrow360-topic-07.png
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/narrow360-unit-assessment.png
  - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/narrow360-unit-teacher-notes.png
+ - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/render-inspect.json
+ - specs/content/gnas-301/reviews/unit-04/G3/round-03/renders/render-inspect.log
+ - specs/content/gnas-301/reviews/unit-04/G3/round-03/write-report.mjs
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/gnas-301/reviews/unit-04/G3/agent-g3-gnas301-u4-run003.json
- - scripts/heavy.sh node scripts/measure-figure-text.mjs <56 SVGs> (exit 0)
- - scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <56 SVGs> (exit 0)
- - scripts/heavy.sh node scripts/render-inspect.mjs GNAS-301 4 --base https://textbook.com.pk --no-pdf (exit 0, 0 defects)
 ---
 
 ## Prompt
@@ -91,32 +87,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Completed the independent cycle-3 G3 English review of GNAS-301 Unit 4. Prepared a fresh 129-input manifest, ran the six mandatory gates plus concept/bloom/measure-figure-text, and performed render-review against the production build at the deployed SHA e67f75df (0 defects, 10 pages, 21 figures). Verified every finding of the latest report (20261108T203238Z-g3-desk-6fc6eb05.json): the render uncertain finding is closed, the round-2 blockers and advisories are resolved, and the excerpt-note advisory is carried. Found one new blocking issue: sources/unit-04.md omits the guide-required print reading shilling from both the sources table and Unverifiable sources. Disposition: revise. Report validated with `node scripts/review-evidence.mjs validate`.
+Added the cycle-3 independent G3 review of GNAS-301 Unit 4 (report `agent-g3-gnas301-u4-run003.json` plus 35-file evidence bundle), which verifies the prior repairs, closes the render gap against production, and records one new blocking sources-registration finding on `shilling` with three carried advisories.
 
 ## Outcome
 
-- Impact: cycle-3 G3 English review evidence for GNAS-301 Unit 4, advisory only, G3 stays open.
-- Tests: `npm run check:content` all 14 gates pass; report validates; measure-figure-text exits 0 on all 56 SVG variants with and without `--ci-fonts`; render-inspect exits 0 with 0 defects.
-- Files: 38 evidence files plus this PHR, listed above.
-- Next prompts: crew lead decides whether to repair the shilling registration and gate a further cycle, or overrule.
-- Reflection: the unit's learner-facing content is clean and fully supported; the single blocker is a governance-file registration gap, not a content defect.
+- Impact: review_en for GNAS-301 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 39 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: added `specs/content/gnas-301/reviews/unit-04/G3/agent-g3-gnas301-u4-run003.json` (disposition revise) with 35 hashed evidence files under `round-03/`, and `round-03/advisory-tracker-row.md` for the parent to insert. No tracker row was edited; G3 stays open.
-- Decisions the team must respect: the report is advisory (ADR-0019); no certification, no signer action, no tracker edit. The reviewer identity is `agent:g3-reviewer`; the report is unsigned.
-- Pending / next owner: crew lead. The blocking finding is `sources/unit-04.md` omitting `shilling` (cited in topic-02/03/06 Further reading; mapped at content-spec.md:134 and :669). Repair is to add a `shilling` sources row (guide-required, print, D-2026-0001) and an `## Unverifiable sources` bullet with attempts, date and owner authorisation, then re-prepare the manifest and re-review.
+- Shipped / changed: Added the cycle-3 independent G3 review of GNAS-301 Unit 4 (report `agent-g3-gnas301-u4-run003.json` plus 35-file evidence bundle), which verifies the prior repairs, closes the render gap against production, and records one new blocking sources-registration finding on `shilling` with three carried advisories.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Render input identity: deployed SHA `e67f75df8fcf227d8ba9eb164d724a2d711bc28c`; `git diff e67f75df..HEAD` over `docs/semester-1/gnas-301/unit-04/` and `static/img/figures/gnas-301/unit-04/` is empty, so the live site is the reviewed input.
-  - Carried advisories: `sources/texts/abbasi2022.md:23` and `who-hearing-2026.md:17` still carry Unit-3-scoped headings while `sources/unit-04.md:45-47` claims unit-neutral headings; `topic-07.mdx:48` needs the `2026a` letter to match `2026b` at `:50`; `sources/unit-04.md:20` overstates harrington-gill's Further-reading scope (topic-03 lists Shilling instead).
-  - `static/content-status.json` is git-ignored; regenerate with `npm run build:content-status` before `npm run check:content`.
-- Paperclip issues affected: none.
+  - Render input identity is deployed SHA `e67f75df8fcf227d8ba9eb164d724a2d711bc28c`; `git diff e67f75df..HEAD` over the unit English dir and its figures is empty, and render-inspect (10 pages, 21 figures, 0 defects) closes the Nov 8 uncertain render finding.
+  - The single blocking finding is a governance-registration gap, not learner content: `sources/unit-04.md` omits the guide-required print reading `shilling` (cited in topic-02/03/06 Further reading; mapped at `content-spec.md:134` and `:669`) from both the sources table and `## Unverifiable sources`. Repair is to add a `shilling` row (guide-required, print, D-2026-0001) plus a declaration bullet with attempts/date/owner authorisation, then re-prepare the manifest and re-review.
+  - Carried advisories for the next repair: `sources/texts/abbasi2022.md:23` and `who-hearing-2026.md:17` still carry Unit-3-scoped headings while `sources/unit-04.md:45-47` claims unit-neutral headings; `topic-07.mdx:48` needs the `2026a` letter to match `2026b` at `:50`; `sources/unit-04.md:20` overstates harrington-gill's Further-reading scope (topic-03 lists Shilling instead).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none beyond the recorded blocking finding.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); review-evidence validate PASS; measure-figure-text PASS (56/56, both font modes); render-inspect PASS (0 defects).
-- Prompt variant (if applicable): crew brief v1, r1 branch.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
