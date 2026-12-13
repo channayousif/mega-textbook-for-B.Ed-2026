@@ -1,0 +1,56 @@
+{
+ "course": "GISS-401",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Islam", "definition": "Submission to Allah: accepting His guidance and living by it freely. The word comes from the root letters s-l-m, which carry the ideas of peace, safety and submission." },
+    { "term": "Muslim", "definition": "A person who submits to Allah in this way, accepting His guidance and living by it freely." },
+    { "term": "Islamic Studies", "definition": "The organised study of Islam: its beliefs, its sources, its worship, its moral teaching, its law, its history, and its guidance for family, society, the economy and the state." },
+    { "term": "Scope", "definition": "The range of questions a subject covers. The scope of Islamic Studies is very wide, reaching from the inner life of the heart to the most public questions of law and government." },
+    { "term": "Islamic education", "definition": "Two things: education in Islam, learning its beliefs and teachings, and education in the light of Islam, an Islamic view of why and how all learning should take place." },
+    { "term": "Khalifah", "definition": "A successor or trustee placed on the earth (2:30). A trustee must know what has been entrusted and how to care for it." },
+    { "term": "Din", "definition": "A whole way of life: what a person believes, how they worship, how they behave, and how they deal with others. Its meaning is wider than the English word religion, which many people use for private worship only." },
+    { "term": "Complete code of life", "definition": "Guidance that covers belief, worship, morals, family and society, the economy and the state, not only worship." },
+    { "term": "Sunnah", "definition": "The example of the Prophet Muhammad, peace be upon him. Islamic Studies is studied from the Qur'an and the Sunnah." }
+   ],
+   "ur": [
+    { "term": "اسلام", "definition": "اللہ کی اطاعت: اس کی ہدایت قبول کرنا اور اپنی مرضی سے اس کے مطابق زندگی گزارنا۔ لفظ مادے کے حروف س ل م سے نکلا ہے جن میں امن، سلامتی اور اطاعت کے مفاہیم ہیں۔" },
+    { "term": "مسلمان", "definition": "وہ شخص جو اس طرح اللہ کی اطاعت کرے، یعنی اس کی ہدایت قبول کرے اور اپنی مرضی سے اس کے مطابق زندگی گزارے۔" },
+    { "term": "اسلامیات", "definition": "اسلام کا منظم مطالعہ: اس کے عقائد، ماخذ، عبادات، اخلاقی تعلیم، قانون، تاریخ، اور خاندان، معاشرے، معیشت اور ریاست کے لیے اس کی رہنمائی۔" },
+    { "term": "دائرۂ مطالعہ", "definition": "ان سوالات کی وسعت جو کسی مضمون احاطہ کرتا ہے۔ اسلامیات کا دائرۂ مطالعہ بہت وسیع ہے، جو دل کی اندرونی زندگی سے قانون اور حکومت کے سب سے اجتماعی سوالات تک پہنچتا ہے۔" },
+    { "term": "اسلامی تعلیم", "definition": "دو چیزیں: اسلام کی تعلیم، یعنی اس کے عقائد اور تعلیمات سیکھنا، اور اسلام کی روشنی میں تعلیم، یعنی ہر طرح کے سیکھنے کے مقصد اور طریقے کا اسلامی تصور۔" },
+    { "term": "خلیفہ", "definition": "زمین پر مقرر کیا گیا جانشین یا امانت دار (2:30)۔ امانت دار کو جاننا چاہیے کہ اسے کیا سونپا گیا ہے اور اس کی دیکھ بھال کیسے کرنی ہے۔" },
+    { "term": "دین", "definition": "پوری طرزِ زندگی: انسان کیا عقیدہ رکھتا ہے، عبادت کیسے کرتا ہے، کیسا برتاؤ کرتا ہے اور دوسروں سے کیسے معاملات کرتا ہے۔ اس کا مطلب انگریزی لفظ religion سے زیادہ وسیع ہے جسے بہت سے لوگ صرف نجی عبادت کے لیے استعمال کرتے ہیں۔" },
+    { "term": "مکمل ضابطۂ حیات", "definition": "ایسی رہنمائی جو عقیدہ، عبادت، اخلاق، خاندان اور معاشرہ، معیشت اور ریاست کا احاطہ کرے، صرف عبادت نہیں۔" },
+    { "term": "سنت", "definition": "حضرت محمد صلی اللہ علیہ وسلم کے نمونے۔ اسلامیات کا مطالعہ قرآن اور سنت سے کیا جاتا ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Tauheed", "definition": "The oneness of Allah, the first and central belief of Islam, declared in the first part of the kalimah: La ilaha illallah, there is no god but Allah." },
+    { "term": "Tauheed al-Rububiyyah", "definition": "Oneness in lordship: Allah alone creates, sustains and controls everything, and no one shares this power with Him." },
+    { "term": "Tauheed al-Asma wa al-Sifat", "definition": "Oneness in names and attributes: Allah's qualities, such as knowledge, mercy and power, are perfect and belong to Him alone; nothing in creation is like Him (42:11)." },
+    { "term": "Tauheed al-Uluhiyyah", "definition": "Oneness in worship: only Allah is to be worshipped, obeyed without limit and called upon in prayer." },
+    { "term": "Shirk", "definition": "The opposite of Tauheed: associating partners with Allah in any of its three aspects. The Qur'an calls it a tremendous sin (4:48)." },
+    { "term": "Risalat", "definition": "Prophethood: Allah's sending of human messengers to guide people. A rasul or nabi receives revelation from Allah and conveys it." },
+    { "term": "Khatm-e-Nabuwwat", "definition": "The finality of prophethood: Muhammad (peace be upon him) is the last prophet, no new prophet will come after him, and his guidance is for all people until the end of time." },
+    { "term": "Akhirat", "definition": "The Hereafter: the life that begins after death and does not end, in which all people are raised again, judged on the Day of Judgement, and given reward in Paradise or punishment in Hell." },
+    { "term": "Articles of faith", "definition": "The beliefs every Muslim must hold: Allah, His angels, His books, His messengers, the Last Day, and the divine decree, its good and its evil." },
+    { "term": "Taqdir", "definition": "Divine decree: nothing happens outside Allah's knowledge and will. It does not remove human choice or responsibility, and is never a reason to stop trying." }
+   ],
+   "ur": [
+    { "term": "توحید", "definition": "اللہ کی وحدانیت، اسلام کا پہلا اور مرکزی عقیدہ، جس کا اعلان کلمے کے پہلے حصے میں ہے: لا الٰہ الا اللہ، یعنی اللہ کے سوا کوئی معبود نہیں۔" },
+    { "term": "توحید الربوبیت", "definition": "ربوبیت میں وحدانیت: صرف اللہ سب کچھ پیدا کرتا، رزق دیتا اور چلاتا ہے، اور اس اختیار میں اس کا کوئی شریک نہیں۔" },
+    { "term": "توحید الاسماء والصفات", "definition": "ناموں اور صفات میں وحدانیت: اللہ کی صفات، جیسے علم، رحمت اور قدرت، کامل ہیں اور اسی کے لیے خاص ہیں؛ مخلوق میں کوئی اس جیسا نہیں (42:11)۔" },
+    { "term": "توحید الالوہیت", "definition": "عبادت میں وحدانیت: صرف اللہ کی عبادت، غیر مشروط اطاعت اور دعا کی جائے۔" },
+    { "term": "شرک", "definition": "توحید کی ضد: اس کے تین پہلوؤں میں سے کسی میں بھی اللہ کے ساتھ شریک ٹھہرانا۔ قرآن اسے بہت بڑا گناہ کہتا ہے (4:48)۔" },
+    { "term": "رسالت", "definition": "نبوت: اللہ کا انسانوں کی رہنمائی کے لیے انسانی پیغمبر بھیجنا۔ رسول یا نبی اللہ سے وحی پاتا اور پہنچاتا ہے۔" },
+    { "term": "ختمِ نبوت", "definition": "محمد صلی اللہ علیہ وسلم آخری نبی ہیں، ان کے بعد کوئی نیا نبی نہیں آئے گا، اور ان کی ہدایت قیامت تک سب انسانوں کے لیے ہے۔" },
+    { "term": "آخرت", "definition": "موت کے بعد شروع ہونے والی، کبھی ختم نہ ہونے والی زندگی، جس میں سب انسان دوبارہ اٹھائے جائیں گے، روزِ قیامت ہر شخص کا حساب ہوگا، اور نتیجہ جنت میں انعام یا جہنم میں سزا ہوگا۔" },
+    { "term": "ایمان کے ارکان", "definition": "وہ عقائد جو ہر مسلمان کو ماننے ہیں: اللہ، اس کے فرشتے، اس کی کتابیں، اس کے رسول، آخرت، اور تقدیر، اس کی بھلائی اور برائی۔" },
+    { "term": "تقدیر", "definition": "اللہ کے علم اور مشیت سے باہر کچھ نہیں ہوتا۔ یہ انسانی اختیار یا ذمہ داری ختم نہیں کرتا، اور کوشش چھوڑنے کی وجہ کبھی نہیں بنتا۔" }
+   ]
+  }
+ }
+}
