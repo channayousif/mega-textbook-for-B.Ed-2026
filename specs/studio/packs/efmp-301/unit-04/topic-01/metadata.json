@@ -1,0 +1,164 @@
+{
+  "course": "efmp-301",
+  "unit": 4,
+  "topic": 1,
+  "titles": [
+    "Why Students Stop Paying Attention (and What to Do)",
+    "Attention Is a Design Problem, Not a Pupil Problem",
+    "Stop Saying 'Pay Attention': How Attention Really Works"
+  ],
+  "summary": "Why does a lesson that works in a quiet room fail next to a busy road? This lesson explains attention as a spotlight that is captured, not commanded, costly to divide and quick to tire, and perception as the active work of making sense of what the senses bring. You will leave with practical ways to design lessons that work with your pupils' attention, even in a large, noisy class.",
+  "lesson_url": "https://textbook.com.pk/semester-1/efmp-301/unit-04/topic-01",
+  "chapters": [
+    {
+      "t": "00:00",
+      "title": "Two rooms, one lesson"
+    },
+    {
+      "t": "00:15",
+      "title": "What we will cover"
+    },
+    {
+      "t": "01:31",
+      "title": "The gateway: your pupils have one spotlight"
+    },
+    {
+      "t": "02:27",
+      "title": "Captured, not commanded"
+    },
+    {
+      "t": "02:49",
+      "title": "The split beam"
+    },
+    {
+      "t": "03:00",
+      "title": "It tires, and the myth of the pupil who cannot concentrate"
+    },
+    {
+      "t": "03:41",
+      "title": "A quick check: the gorilla"
+    },
+    {
+      "t": "04:40",
+      "title": "Perception: the senses deliver sensations, the mind delivers the world"
+    },
+    {
+      "t": "06:01",
+      "title": "Perception can be taught"
+    },
+    {
+      "t": "06:25",
+      "title": "Recap"
+    },
+    {
+      "t": "07:29",
+      "title": "Call to action"
+    }
+  ],
+  "tags": [
+    "attention in the classroom",
+    "perception",
+    "educational psychology",
+    "classroom management",
+    "divided attention",
+    "teacher training",
+    "B.Ed"
+  ],
+  "thumbnail_text": [
+    "Stop saying pay attention",
+    "One spotlight only"
+  ],
+  "pinned_comment": "What is the biggest competitor for your pupils' attention, and what one change could you make to your lesson because of it?",
+  "platform_captions": {
+    "youtube": "Attention is captured, not commanded. A practical lesson for teachers on attention and perception, with free notes, slides and a mind map on textbook.com.pk.",
+    "instagram": "Your pupils have one spotlight, and it only lights one thing at a time. Here is how to design for it. #teachers #teachertips #educationalpsychology #classroommanagement #BEd",
+    "tiktok": "Why telling a class to pay attention never works, and what does. #teachertok #teachers #classroom",
+    "facebook": "Why do pupils stop listening? Attention is a spotlight that is captured, not commanded. A free lesson for teachers.",
+    "linkedin": "For teacher educators: a short lesson that treats attention as a design problem rather than a pupil problem, with a large-class example and free reusable slides."
+  },
+  "sources": [
+    "Spielman, R., Jenkins, W., & Lovett, M. (2020). *Psychology 2e* (OpenStax), Sections 5.1 and 8.1. CC BY-NC-SA 4.0. https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+    "Seifert, K., & Sutton, R. (2009). *Educational Psychology* (2nd ed.), Chapter 2. University of Manitoba. CC BY. https://open.umn.edu/opentextbooks/textbooks/educational-psychology"
+  ],
+  "disclosure": "Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.",
+  "subtitles": [
+    {
+      "locale": "en",
+      "status": "checked"
+    },
+    {
+      "locale": "ur",
+      "status": "draft"
+    },
+    {
+      "locale": "hi",
+      "status": "draft"
+    },
+    {
+      "locale": "es",
+      "status": "draft"
+    }
+  ],
+  "audio_tracks": [
+    "en"
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "hook": "Your pupils have one spotlight, and it only lights one thing at a time.",
+      "start": 91.74,
+      "end": 110.44,
+      "related_video": null
+    },
+    {
+      "id": "short-02",
+      "hook": "Stop telling a noisy class to pay attention. Here is what works instead.",
+      "start": 144.124,
+      "end": 169.104,
+      "related_video": null
+    },
+    {
+      "id": "short-03",
+      "hook": "\"Copy this while I explain\" gives you neat notes and no understanding.",
+      "start": 188.384,
+      "end": 213.004,
+      "related_video": null
+    },
+    {
+      "id": "short-04",
+      "hook": "Myth or fact: some pupils simply cannot concentrate.",
+      "start": 255.212,
+      "end": 284.972,
+      "related_video": null
+    },
+    {
+      "id": "short-05",
+      "hook": "\"It's obvious, look\" may be the least useful sentence in teaching.",
+      "start": 318.112,
+      "end": 344.752,
+      "related_video": null
+    },
+    {
+      "id": "short-06",
+      "hook": "Why do the exact same students fail in one room, but succeed in another?",
+      "start": 79.78,
+      "end": 110.9,
+      "related_video": null
+    },
+    {
+      "id": "short-07",
+      "hook": "The reality?",
+      "start": 264.872,
+      "end": 298.852,
+      "related_video": null
+    },
+    {
+      "id": "short-08",
+      "hook": "Why?",
+      "start": 197.584,
+      "end": 226.264,
+      "related_video": null
+    }
+  ],
+  "uses_elevenlabs": true
+}
