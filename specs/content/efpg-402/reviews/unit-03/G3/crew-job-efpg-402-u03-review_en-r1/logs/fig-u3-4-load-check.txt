@@ -1,0 +1,45 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+[
+  {
+    "src": "/img/kit/bilingual-color.svg",
+    "natural": "0x0",
+    "rect": "0x0",
+    "complete": false
+  },
+  {
+    "src": "/img/kit/horizontal-color.svg",
+    "natural": "960x190",
+    "rect": "176x44",
+    "complete": true
+  },
+  {
+    "src": "/img/figures/efpg-402/unit-03/fig-U3-3.svg",
+    "natural": "271x150",
+    "rect": "807x448",
+    "complete": true
+  },
+  {
+    "src": "/img/figures/efpg-402/unit-03/fig-U3-3.dark.svg",
+    "natural": "0x0",
+    "rect": "0x0",
+    "complete": false
+  },
+  {
+    "src": "/img/figures/efpg-402/unit-03/fig-U3-4.svg",
+    "natural": "300x145",
+    "rect": "860x418",
+    "complete": true
+  },
+  {
+    "src": "/img/figures/efpg-402/unit-03/fig-U3-4.dark.svg",
+    "natural": "0x0",
+    "rect": "0x0",
+    "complete": false
+  },
+  {
+    "src": "/img/kit/bilingual-reverse.svg",
+    "natural": "960x240",
+    "rect": "384x96",
+    "complete": true
+  }
+]
