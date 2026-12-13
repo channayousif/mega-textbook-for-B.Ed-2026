@@ -204,6 +204,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-07/G2/20261213T044048851Z-gates.json |
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-06/G3/20261108T203238Z-g3-desk-79674f38.json |
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-07/G3/20261108T203238Z-g3-desk-253d4cd9.json |
+| Unit 7 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-02/G3/20261108T203238Z-g3-desk-e1b082b9.json |
 | Unit 5 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-05/G3/20261108T203238Z-g3-desk-13351a7b.json |
 | Unit 8 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-08/G3/20261108T203238Z-g3-desk-8c860a6f.json |
