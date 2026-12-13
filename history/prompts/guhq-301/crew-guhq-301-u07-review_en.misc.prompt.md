@@ -4,7 +4,7 @@ title: crew review_en GUHQ-301 unit 7
 stage: misc
 date: 2026-12-13
 surface: agent
-model: LongCat-2.5
+model: claude_crew
 feature: guhq-301
 branch: crew/guhq-301-u07-review_en
 user: crew
@@ -21,9 +21,6 @@ files:
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/assessment-solutions.md
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/crew-guhq-301-u07-review_en.json
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/limitations.md
- - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/manifest.json
- - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/source-checks.md
- - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/summary.md
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/check-bloom-bands.txt
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/check-concept-graph.txt
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/check-depth-gate.txt
@@ -38,6 +35,7 @@ files:
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/quran-api-verses.txt
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/render-inspect-run.txt
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/logs-20261213T155501Z/validate-content.txt
+ - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/manifest.json
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/desktop-index.png
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/desktop-topic-01.png
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/desktop-unit-assessment.png
@@ -46,9 +44,10 @@ files:
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/narrow360-unit-assessment.png
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/render-inspect.json
  - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/renders/render-inspect.log
+ - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/source-checks.md
+ - specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/summary.md
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en/crew-guhq-301-u07-review_en.json
 ---
 
 ## Prompt
@@ -79,45 +78,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Completed the independent G3 English review of GUHQ-301 Unit 7, committing a validated advisory
-report with disposition pass (all seven criteria verified and satisfied, all seven required
-commands exit 0 including render-review, no blocking or uncertain finding, nine advisory
-findings) plus full evidence and an unticked advisory tracker row.
+Committed an independent, validated G3 English review of GUHQ-301 Unit 7 (disposition pass, advisory, 9 advisory findings, all gates and render-review green) with full source, assessment and production-render evidence plus an unticked advisory tracker row and PHR.
 
 ## Outcome
 
 - Impact: review_en for GUHQ-301 Unit 7 by claude_crew (attempt 1).
-- Tests: npm run check:content passed all 14 gates in the job worktree; review-evidence validate exit 0.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 30 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: independent G3 English review of GUHQ-301 Unit 7; validated report at
-  specs/content/guhq-301/reviews/unit-07/G3/crew-guhq-301-u07-review_en.json with disposition
-  pass (advisory), nine advisory findings, full source/assessment/render evidence and an
-  unticked advisory tracker row.
-- Decisions the team must respect: G3 stays advisory until a qualified sign-off; this job does
-  not certify, tick G3, add initials or sign. The religious-content check in content-spec
-  drafting note 7 still needs a qualified Islamic Studies scholar.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a
-  protected path). A next author may address the advisories; any recheck needs a fresh
-  manifest and a fresh independent reviewer (ADR-0019 two-cycle limit).
+- Shipped / changed: Committed an independent, validated G3 English review of GUHQ-301 Unit 7 (disposition pass, advisory, 9 advisory findings, all gates and render-review green) with full source, assessment and production-render evidence plus an unticked advisory tracker row and PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - render-review exited 0 against production (deployed SHA 74233ba533ac6e68d5d5240a7cb154158864d294,
-    unit-07 dir and figures identical to HEAD c52fe0100), so no render tool limitation this cycle.
-  - advisories for the next author: sources/unit-07.md verse list and word-count claim; Further
-    reading Lark title/author and Dukes pages; the 2:255 SI edition wording; bare-URL anchors;
-    unlabelled Figure 7.1/7.2/7.3 references; the fay'ul measure; RRQ 7 romanization; the stale
-    fig-U7-5 manifest intro; over-attribution of tajwid details and the tri-literal statistic.
-  - the Urdu mirror and the Urdu figure cells remain subject to G5, which has not run.
+  - G3 is advisory only: not ticked, no initials, no signature; content-spec drafting note 7 still needs a qualified Islamic Studies scholar and the protected acceptance host, and any recheck needs a fresh manifest plus a fresh independent reviewer (ADR-0019 two-cycle limit).
+  - The advisory tracker row is written to `advisory-tracker-row.md` but deliberately not appended to `tasks.md` (the reviewer must not edit tracker rows); the crew lead appends it.
+  - Next author has 9 actionable advisories (F1-F9 in the report); the 2:255 quote matches the quranx "Sahih Intl" edition, not the Quran.com translation 20 text named in `sources/unit-07.md`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); review-evidence validate PASS
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
