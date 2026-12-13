@@ -57,27 +57,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gict-300-u06-translate-r1, translate, agy) Declared key_terms in index.mdx are bound to terminology.csv; all 15 unbanked concept labels from concepts/unit-06.md are documented in reviews/unit-06/G4/translation-handoff.md for curriculum owner review.
 - (gict-300-u06-translate-r1, translate, agy) Advisory G3 review is already passing (agent-g3-gict300-u6-20260923T171945671Z.json); the unit is ready for fresh independent G5 review.
 <<<END DATA earlier notes>>>
+
+
 ## Response snapshot
 
-Authored the 30-card bilingual GICT-300 Unit 6 flashcard deck and removed the unit from flashcards-needed.json, with all content gates green.
+Authored and committed the 30-card bilingual GICT-300 Unit 6 flashcard deck and removed the unit from flashcards-needed.json, with all content gates green.
 
 ## Outcome
 
-- ✅ Impact: flashcards for GICT-300 Unit 6 by claude_crew (attempt 1).
-- 🧪 Tests: npm run check:content passed (14/14 gates).
-- 📁 Files: 3 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: flashcards for GICT-300 Unit 6 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the 30-card bilingual GICT-300 Unit 6 flashcard deck (topics 1-4) and removed gict-300/6 from flashcards-needed.json; build-studio-index --coverage printed no skip for the unit.
-- Decisions the team must respect: no GICT-300 pair exists in specs/content/terminology.csv, so every Urdu term is the one the Urdu topic writes; decks stay outside review evidence and do not touch G3/G5.
-- Pending / next owner: crew lead (auto-merge when CI is green).
+- Shipped / changed: Authored and committed the 30-card bilingual GICT-300 Unit 6 flashcard deck and removed the unit from flashcards-needed.json, with all content gates green.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The coverage builder is not order-stable against main: it rewrote 25 unrelated static/studio/flashcards/*.json decks; they were reverted, so a future flashcards job must revert them or commit them deliberately.
-  - Fresh independent G3/G5 review for GICT-300 Unit 6 remains pending from earlier jobs; this deck does not touch review evidence.
-- Paperclip issues affected: none.
+  - The coverage builder is order-unstable against main: it rewrote 25 unrelated tracked `static/studio/flashcards/*.json` decks, which I reverted; a future flashcards job must revert them again or commit them deliberately.
+  - Fresh independent G3/G5 review for GICT-300 Unit 6 is still pending from earlier jobs; this deck is outside review evidence and certifies nothing.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
