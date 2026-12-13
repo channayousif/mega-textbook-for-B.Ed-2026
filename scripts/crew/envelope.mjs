@@ -61,6 +61,17 @@ export function outside(j, files) {
   return { mode: env.mode, files: bad };
 }
 
+/**
+ * The job's own changes: files it produced since it started that its branch also changes against
+ * main (`origin/main...HEAD`). A worker that merges main in, or a branch rebuilt on a newer base,
+ * otherwise counts every file main changed meanwhile as its own (GUHQ-301 U7, 2026-12-13: 2512
+ * "outside" files for a 19-file diff). With no branch diff (it could not be read) all files count.
+ */
+export function ownWork(produced, branchDiff) {
+  const own = new Set(branchDiff.filter(Boolean));
+  return own.size ? produced.filter((f) => own.has(f)) : produced;
+}
+
 export function envelopeWhy(j, files) {
   return `This ${j.stage} job may change only the files its Scope names (Feature 040 least privilege). Revert these to origin/main and redo the work inside the scope: ${files.slice(0, 20).join(', ')}${files.length > 20 ? ` and ${files.length - 20} more` : ''}`;
 }
