@@ -181,7 +181,7 @@ unit. Units 2-12 are authored under Spec 022 on branch `022-author-efmp-301`.
 | Unit 12 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): labels on dark shapes made visible; the review above predates it; needs a fresh G3 run |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-301/reviews/unit-04/G2/20261123T184024256Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
-| Unit 12 | G3 en-review | ▢ | agent:claude_crew | advisory run003: pass; all 14 run001 findings and all 7 run002 findings rechecked, the two figure findings now visually verified against the deployed SHA 24220b9f; carried advisory: fig-U12-1 dashed-link endpoint and label still unjoined, bare-URL Further Reading link text, stale "device is not a model" label in sources/texts/seifert2009.md, repair-session provenance unverifiable; report reviews/unit-12/G3/agent-g3-efmp301-u12-run003.json |
+| Unit 12 | G3 en-review | ▢ | agent:claude-crew | advisory run003: pass; all 14 run001 findings and all 7 run002 findings rechecked, the two figure findings now visually verified against the deployed SHA 24220b9f; carried advisory: fig-U12-1 dashed-link endpoint and label still unjoined, bare-URL Further Reading link text, stale "device is not a model" label in sources/texts/seifert2009.md, repair-session provenance unverifiable; report reviews/unit-12/G3/agent-g3-efmp301-u12-run003.json |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 
 ## Re-restructure in progress (2026-09-11)
