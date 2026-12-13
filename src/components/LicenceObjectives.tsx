@@ -23,7 +23,11 @@ export default function LicenceObjectives({ heading }: { heading: string }): Rea
   const docs = useAllDocsData().licence?.versions[0]?.docs ?? [];
   const h = (registry.headings as Heading[]).find((x) => x.id === heading);
   const rows = (registry.objectives as Objective[]).filter((o) => o.heading === heading);
-  const groups = [...new Set(rows.map((o) => o.group))];
+  // `Array.from`, NOT `[...new Set(...)]`: the browser build transpiles an array spread to
+  // `[].concat(iterable)`, which appends the Set itself as ONE element. The client then found
+  // no objective in that "group" and emptied the list the server had rendered (2026-12-13
+  // review; same trap as src/lib/assignments.ts).
+  const groups = Array.from(new Set(rows.map((o) => o.group)));
 
   return (
     <>
