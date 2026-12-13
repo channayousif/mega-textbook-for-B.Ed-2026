@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "course_code": "GNAS-301",
+  "unit_no": 2,
+  "stage": "G3",
+  "disposition": "revise",
+  "reviewer_id": "agent:g3-reviewer",
+  "author_run_id": "commit:1bd1008ef (Unit 2 G3 repairs for report 20261102T212207Z-g3-desk-bc87d518; no author-session identity was supplied by the parent)",
+  "reviewer_run_id": "agent-g3-gnas301-u2-round003",
+  "model": "LongCat-2.5",
+  "started_at": "2026-12-13T05:40:00Z",
+  "completed_at": "2026-12-13T06:12:36Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "87318c1e70487fc7666fad1584f37225f12dd490150020e93357ad1d86d8463c",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-1/gnas-301/course-overview.mdx": "41dce7cbd1847a767e780693e7375cb99e4a5e803caef0d7bb54c78b14fbf8ee",
+    "docs/semester-1/gnas-301/unit-02/index.mdx": "8e40e65ef4ef0874c0dc7ebb9656f45f28a967208c00804368d94616193fd412",
+    "docs/semester-1/gnas-301/unit-02/topic-01.mdx": "e2fc63f843e8c130347d29a50341690a9e29d65db222ba520ae079074ac2bcf6",
+    "docs/semester-1/gnas-301/unit-02/topic-02.mdx": "955c2edab72705179aa82ad4ff0928d692b7a18e4f5969a7bb892f3e2736c29c",
+    "docs/semester-1/gnas-301/unit-02/topic-03.mdx": "2a7e75d3746ef3ccefc6ede3281f5e8b1d61b2d94f6579af9ea56ecf0579bbdd",
+    "docs/semester-1/gnas-301/unit-02/unit-assessment.mdx": "11d0476ebec1323923a46eccf7ad06272e80fcd97341a1f0e5e4c9e50752edee",
+    "docs/semester-1/gnas-301/unit-02/unit-teacher-notes.mdx": "5971daae83604e228e0cdfb7e176e28bb191b581fa0a496fc341c1c91a22a9fc",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gnas-301/concepts/unit-02.md": "2c33c12d3d9e163de4328bca198d80113545007a93467b2a071ab6172f2b7f99",
+    "specs/content/gnas-301/content-spec.md": "3b97f2f1d913a917b8e49777a1e7f10ab7f46b7826ba83004709e335039d38c1",
+    "specs/content/gnas-301/coverage/unit-02.md": "6934f7826712148e8d3963daba531bf4ba6311ae1e78b6c962f604d00dee8f44",
+    "specs/content/gnas-301/figures/unit-02.banner.md": "04dda4d5d7f0636f0d4733a40fb0797267a1e8454522db59e74350e54e912127",
+    "specs/content/gnas-301/figures/unit-02.md": "5e89efdc913692d99f6f973b5eb28618b2bb7a6989fa7fb87ae39383a7c7ce37",
+    "specs/content/gnas-301/sources/texts/archer2010.md": "be2393d4e25c083dfcf4bc568e20be4fe0b8013e1c2a574dd5a6594a25367a58",
+    "specs/content/gnas-301/sources/texts/ilmas2026.md": "cd256182773e73727bf1f6858b8dc7ddf4f8d9aa5113a1ef2d0db32ade2a579a",
+    "specs/content/gnas-301/sources/texts/pakepa-neqs-2000.md": "3c7c9c7fe14f2081c060721d310b9601aaa29f030fbb519ba74f9ad27ee44944",
+    "specs/content/gnas-301/sources/texts/samtio2022.md": "feea15bdcda0080bc302061396339075840ae2ed43a5613a728798181f4313a8",
+    "specs/content/gnas-301/sources/texts/usgs-water-2019.md": "cf37f4cceaf18e6cde19572f0626ef5fde143cdcdb789d96a6131fb235590702",
+    "specs/content/gnas-301/sources/texts/who-healthcare-waste-2024.md": "cebb8636fbc1c5b45d2bb8160b82cfa4bcbc1abbbf3bb2ddfd500e4169692304",
+    "specs/content/gnas-301/sources/texts/who-sanitation-2024.md": "82f79b61c82da80d4add1d0399b3db3d6f5767e152e0bda04e48fc95a2cca779",
+    "specs/content/gnas-301/sources/texts/who-water-2023.md": "40333d29fcf90adb66a9305e18a6f3355dbd15f506e3c38682f2c420eb7013ff",
+    "specs/content/gnas-301/sources/unit-02.md": "d4c5bcc3c011f63f22ce8ff4a4d1c96214e5c4f74828b958e8d7721f4fce53fd",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gnas-301/unit-02/fig-U2-1.dark.svg": "457e23fb982a9777eb6f809f8336b7edd799944c317d91aafe771c1229c2beae",
+    "static/img/figures/gnas-301/unit-02/fig-U2-1.svg": "c4f717451a56e26635417e1938826c402b30d624d534ef211a96a7b43da07c54",
+    "static/img/figures/gnas-301/unit-02/fig-U2-10.webp": "b08934593926bb4b14098c33334ea5665e79f658167c548ed0740698d5f920d7",
+    "static/img/figures/gnas-301/unit-02/fig-U2-2.dark.svg": "20361f4070d0b49cc0229d624b790fb5f578de72756f18045de6918dabbaab06",
+    "static/img/figures/gnas-301/unit-02/fig-U2-2.svg": "f257dc86fd5715b3e8bc92ade192d2541edf914e4cc62b424c4fbe33166cdf96",
+    "static/img/figures/gnas-301/unit-02/fig-U2-3.dark.svg": "d6134b1049e71294baa6ece0b0b5a04fecbca23fb516eba9cb6987f417bea851",
+    "static/img/figures/gnas-301/unit-02/fig-U2-3.svg": "08042b2055fcaee4a8effb10ff28d8d527195e13d41732ec3f8fd1323edbab2a",
+    "static/img/figures/gnas-301/unit-02/fig-U2-4.dark.svg": "1d0df1559122452aab962e55a0a458e7438f97aa0872a1ef0f9ad6b18b2f1e60",
+    "static/img/figures/gnas-301/unit-02/fig-U2-4.svg": "ca2d83b633ea3ed7960e02a96e06871b2c9b52b46cab198a2faf0670a3942866",
+    "static/img/figures/gnas-301/unit-02/fig-U2-5.dark.svg": "c30e96363844289701208a2357cf1968c0d469183b74eb5bd6d85a3991b31444",
+    "static/img/figures/gnas-301/unit-02/fig-U2-5.svg": "4c09a544b6446e87594c24b45523a55173c1fca050e818e479bfb6263f5d1a79",
+    "static/img/figures/gnas-301/unit-02/fig-U2-6.dark.svg": "f291331ae8a6289896f938f35070da16d8f4173fe59701720e5e51b85d7ad999",
+    "static/img/figures/gnas-301/unit-02/fig-U2-6.svg": "b7bec8b5d164f74e3bf6d3fb8d8dd2d944ea4874005c9215c57a5361b53ab310",
+    "static/img/figures/gnas-301/unit-02/fig-U2-7.webp": "2875d7fb667baf91cfe8ace672d5d1e1cc3baf3539c5e1f94b64b5520b0763b9",
+    "static/img/figures/gnas-301/unit-02/fig-U2-8.webp": "edd743d5b71e2f2ea0ee4c04996987dd8d41b03622315c3dc4bf3294146dc65a",
+    "static/img/figures/gnas-301/unit-02/fig-U2-9.webp": "edc23ea32029ccd74d78abc896f70f1149447829e3b402f858ad7d2fc30f3912"
+  },
+  "rulings": {
+    "D-2026-0001": "bfd5624024eb20bb942f84aa16e29fdb18bb0afd93455f00a066a8c3878f379d",
+    "D-2026-0098": "5aaee0a7f89b6ec6acda39bd65aca08ea0f29aed4ea91274315f080c740213ff"
+  },
+  "supersedes": [
+    "specs/content/gnas-301/reviews/unit-02/G3/20261108T203238Z-g3-desk-1425bad4.json",
+    "specs/content/gnas-301/reviews/unit-02/G3/20261102T212207Z-g3-desk-bc87d518.json",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-02/agent-g3-gnas301-u2-run002.json",
+    "specs/content/gnas-301/reviews/unit-02/G3/agent-g3-gnas301-u2-run001.json",
+    "specs/content/gnas-301/reviews/unit-02/G3/codex-20261028-reconciliation.json"
+  ],
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Approved content-spec status is `approved` and the Unit 2 subsection (specs/content/gnas-301/content-spec.md:386-490) maps guide sections 3.1-3.3 and 4.1-4.2 (Scheme-and-Course-guides/extracted-text/1st 2026.txt:229-231, 235-236) onto five leaf sub-topics U2-01..U2-05; the intake authority is D-2026-0020 with owner resolutions G-2026-22/G-2026-23 and open-access floor D-2026-0021 (specs/content/gnas-301/tasks.md:24).",
+        "All five leaves are taught under the exact spec `### Topic list` titles: U2-01 -> topic-01.mdx `### Global water distribution, Pakistan's water resources, and water security` (topic-01.mdx:39); U2-02 -> topic-02.mdx `### Water pollution: sources, types, impacts and remedies` (:37); U2-03 -> topic-02.mdx `### Industrial effluents: sources, impacts, treatment and recycling` (:72); U2-04 -> topic-03.mdx `### The principles of municipal solid waste management` (:39); U2-05 -> topic-03.mdx `### Hazardous waste management: hospital and industrial waste` (:71).",
+        "SLO refs match the spec mapping (content-spec.md:390-393): topic-01/02 carry `SLO:GNAS-301-2-1`, topic-03 carries `SLO:GNAS-301-2-2`, and index.mdx:6-8 lists both; the unit's six learning outcomes (index.mdx:29-38) restate the guide leaves.",
+        "Teacher notes follow the guide's teaching-strategy list (1st 2026.txt:320-338: interactive lectures, seminars, group work, case-studies, presentations, guided reading, home study, individual tutorials) and the two-week Weeks 3-4 window (1st 2026.txt:227-237); the recommended books the guide names (1st 2026.txt:352-366) are the two flagged readings declared in sources/unit-02.md:22-23, 30-42.",
+        "This is the third G3 cycle recorded for the unit (run001, round-02/run002, then the desk rounds). ADR-0019 caps repair/review at two cycles per stage per submission; the owner has already adjudicated the cycle question twice (owner sign-off desk 2026-11-08, PHR history/prompts/general/crew-g3-signoff-20261108T204520Z.general.prompt.md:203) and D-2026-0098 authorises re-opened G3 after figure work. Recorded as an uncertain finding, not an authority defect."
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "pass",
+      "evidence": [
+        "Open-access floor 2 (D-2026-0021) cleared and exceeded: samtio2022, ilmas2026 and archer2010 Crossref-verified 2026-09-23; who-water-2023, who-sanitation-2024, usgs-water-2019, who-healthcare-waste-2024 and pakepa-neqs-2000 verified by direct fetch (sources/unit-02.md:7-21).",
+        "Every in-text figure claim re-checked against its bound excerpt this cycle: oceans about 96.5 per cent with about 2.5 per cent fresh and more than two-thirds of fresh in ice (usgs-water-2019.md:13-16 vs topic-01.mdx:41-45); over 2 billion people in water-stressed countries (who-water-2023.md:14 vs topic-01.mdx:70-71); about 505,000 diarrhoeal deaths a year (who-water-2023.md:16 vs topic-02.mdx:50-52); 1.4 million deaths attributable to inadequate water, sanitation and hygiene (who-sanitation-2024.md:15 vs topic-02.mdx:68-69); 44 per cent of household wastewater discharged without safe treatment (who-sanitation-2024.md:14 vs topic-03.mdx:66-67); Lahore about 108 Mt CO2-eq (ilmas2026.md:17-19 vs topic-03.mdx:63-65); Chachro thirty-two samples with physicochemical parameters including TDS exceeding WHO guidelines (samtio2022.md:13-18 vs topic-01.mdx:73-76); Indus basin already highly stressed by withdrawals-to-runoff and per-capita availability and increasingly so with population change (archer2010.md:16-19 vs topic-01.mdx:61-63 and 68-70); 85 per cent general versus 15 per cent hazardous health-care waste (who-healthcare-waste-2024.md:13-15 vs topic-03.mdx:78-81); NEQS chromium 1.0 mg/L in every column and the ban on diluting with fresh water (pakepa-neqs-2000.md:23-26 vs topic-02.mdx:92-97).",
+        "Prior unresolved source findings re-verified as repaired in the current bytes: the earlier advisory on the specific U2-05 handling rules (colour-coded containers, sharps-box specification, licensed handlers, manifests) is resolved because topic-03.mdx:88-90 and :97-99 now state those details are set by provincial law and the facility's own waste plan and defer to local rules rather than asserting them, and who-healthcare-waste-2024.md:51-55 records exactly what the excerpt does not support. SOURCE-01 (NEQS yardstick without a bound primary passage) is resolved: pakepa-neqs-2000 is bound with the S.R.O. 549(I)/2000 preamble, the Annex-I heading and columns, the chromium row and the dilution note (sources/unit-02.md:21; pakepa-neqs-2000.md:15-26).",
+        "holland-oxford and park-park remain declared under `## Unverifiable sources` with the retrieval attempts, the date 2026-09-23 and the owner authorisation (D-2026-0001, confirmed for this course in G-2026-23/D-2026-0021; sources/unit-02.md:30-42). Neither is cited for a specific prose claim: both appear only in `## Further reading` as reference-only entries (topic-01.mdx:163-164, topic-02.mdx:180-181, topic-03.mdx:188-189). The declaration is honest and does not understate what it leaves unchecked, so it does not fail sources.",
+        "One residual advisory remains (the residual qualitative wording in topic-01.mdx:68 and the WHO water-stress sentence at :70-71); it is recorded as a finding, not a failure, because both are approximately true, stated without invented thresholds, and neither rests on a declared-unretrievable source."
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gnas-301/coverage/unit-02.md:10-22 maps all five sub-topics to the exact taught `###` headings and to a source key per row; every row was re-verified against the topic files this cycle and no mapping is stale.",
+        "All five guide leaves are taught and assessed: 3.1 (U2-01) -> topic-01 + MCQ 1/2/3/10, RRQ 1/2/3, ERQ 1; 3.2 (U2-02) -> topic-02 + MCQ 4, RRQ 4/6, ERQ 2; 3.3 (U2-03) -> topic-02 + MCQ 5/6, RRQ 5/7, ERQ 4; 4.1 (U2-04) -> topic-03 + MCQ 7/8, RRQ 8/10, ERQ 5; 4.2 (U2-05) -> topic-03 + MCQ 9, RRQ 9, ERQ 3.",
+        "The spec's unit-end blueprint (content-spec.md:479-482: 10/10/5; >=3 MCQ and >=3 RRQ per topic; one ERQ per topic plus two integrative items; every ERQ an analytic rubric with >=1 Analyze-or-higher band) is met exactly: 2.1 has 4 MCQ/3 RRQ, 2.2 has 3 MCQ/4 RRQ, 2.3 has 3 MCQ/3 RRQ; ERQ 1/2/3 are the per-topic items and ERQ 4 (effluent treatment to water security) and ERQ 5 (school waste plan against the hierarchy) are the two integrative items (unit-assessment.mdx:119-134).",
+        "specs/content/gnas-301/concepts/unit-02.md:16-23 carries 8 concepts covering all five sub-topics with a valid prerequisite DAG and SLO refs drawn from the unit's `clo_refs`; the Urdu labels are correctly flagged for G5 at :25-38. Two derived item links are loose (MCQ-05 under the pollution chain; MCQ-08 under the waste hierarchy) and are carried as an advisory finding."
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "pass",
+      "evidence": [
+        "Solved independently before reading the supplied key. Derived MCQ key: 1-b (about 97 of 100 units are salt), 2-d (reliable access to acceptable quality and quantity), 3-a (parameters including TDS exceeded WHO guidelines), 4-c (nutrients drive eutrophication), 5-b (secondary treatment is the biological stage), 6-d (chromium is a metal needing tertiary treatment), 7-b (reduce, reuse, recycle, recover, dispose), 8-a (mixed waste cannot be cleanly recycled or composted), 9-b (clinical waste in the municipal stream is the most serious failure), 10-c (ice caps, glaciers and groundwater). This matches the supplied key b,d,a,c,b,d,b,a,b,c exactly (unit-assessment.mdx:140-152); option counts are a:2, b:4, c:2, d:2, so the key is not gameable.",
+        "RRQ model answers and mark schemes re-derived: RRQ 2's scheme (unit-assessment.mdx:160-162) allocates 1 mark per resource (4) plus 1 for at least two correct challenges, totalling 5 against the 5-mark item, so a marker can apply it consistently; RRQ 9 (:181-184) gives 1 for three categories and 2 for the full sharps rule, totalling 3. No arithmetic conflicts remain.",
+        "ERQ 3 (unit-assessment.mdx:127-129) performs the blueprint's required Analyze-or-higher comparison of two waste streams for hazards and handling: it demands both streams' contents, which parts of the clinic stream are hazardous and why, and how the handling rules must differ at segregation, storage and disposal; its analytic rubric (:199-202) mirrors the stem and totals 2+3+3+2=10. The blueprint's household-versus-hospital comparison is realised as household-versus-clinic, the unit's established equivalence (topic-03.mdx:78 'Hospital, or clinical, waste').",
+        "Bloom labels re-audited from the thinking actually required rather than the verb: MCQ 3 retrieves a stated study result and is labelled (Remember) at unit-assessment.mdx:51; MCQ 4 (Remember) and MCQ 7 (Remember) are recall; MCQ 6 and MCQ 9 (Apply) require placing a case; RRQ/ERQ labels match the demand described above. One label remains arguable and is carried as an advisory finding.",
+        "The bank's shape and the bounded answers block satisfy the deterministic gates (check:depth-gate exit 0, logs/check-depth-gate.log; check:no-answer-keys exit 0, logs/check-no-answer-keys.log)."
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "Rendered input identity: the unit's English directory and figure assets are byte-identical between the deployed SHA e67f75df8fcf227d8ba9eb164d724a2d711bc28c and HEAD f0b5147c88ea4bd4340735fbcab402ae4830e4c0 (`git diff --quiet` over docs/semester-1/gnas-301/unit-02, i18n Urdu mirror and static/img/figures/gnas-301/unit-02 exits 0), so the production build at https://textbook.com.pk is the reviewed input. No build, dev server or Playwright run was performed; inspection used `scripts/heavy.sh node scripts/render-inspect.mjs GNAS-301 2 --base https://textbook.com.pk` (logs/render-review.log) and the same command without `--no-pdf` for the A4 artefacts (logs/render-review-pdf.log).",
+        "Inspection setup: headless chromium 149.0.7827.0 against the live production host, route /semester-1/gnas-301/unit-02, six pages, at desktop 1280x900, narrow 360x780 and A4 794x1123 print emulation; the harness reports `defects: 0` and exit_code 0 (renders/render-inspect-pdf.json).",
+        "All six pages: zero broken images, zero not-served images, zero missing alt text, zero skipped heading levels, zero document horizontal overflow at 360px and 1280px, zero bare-URL link texts and zero vague link texts. Nine placed figures render, each lazy-loaded, with the dark twin correctly hidden in light mode (renders/render-inspect-pdf.log sections A and B).",
+        "Content tables measured on the table element itself per the G3 rubric, not on the wrapping `div.theme-doc-markdown`: topic-01's table reports clientWidth=289, scrollWidth=338, fits=false and is its own scroll container (`scroller=TABLE.`, `tabindex=0`, `aria-label='Scrollable table, scroll sideways to see all columns'`), so the last column is reachable by swipe and by keyboard after hydration; topic-02 and topic-03 tables fit without scrolling (fits=true). All figure boxes report client=scroll, so no figure spills.",
+        "A4 print: six valid PDFs emitted (print-a4-index.pdf 3 pages, print-a4-topic-01.pdf 9, print-a4-topic-02.pdf 10, print-a4-topic-03.pdf 11, print-a4-unit-assessment.pdf 9, print-a4-unit-teacher-notes.pdf 3; each with a %PDF header and %%EOF). Print emulation reports clippedElems=0 on all six pages and every figure fits the 794px page width; the four answers headings are present and unclipped. Rasterised first pages were inspected directly (renders/derived/print-page-topic-01-1.png, -2.png, print-page-unit-assessment-1.png): the draft banner, headings, body text and the fig-U2-8 illustration all render inside the page with no clipping.",
+        "Answers are recoverable on the narrow view and in print: the answers section renders unclipped at 360px (renders/narrow360-unit-assessment.png) and in print (renders/print-a4-unit-assessment.pdf), and a desktop crop confirms all ten MCQ keys and all ten RRQ mark schemes are visible and readable (renders/derived/inspect-answers-desktop.png).",
+        "SVG text geometry measured, not assumed: `scripts/heavy.sh node scripts/measure-figure-text.mjs` over all twenty unit-02 SVGs exits 0 (logs/measure-figure-text.log), and the CI fallback face (`--ci-fonts`) also exits 0 (logs/measure-figure-text-ci-fonts.log); the harness's own section D repeats the check and reports every light and dark variant clean with no text past the viewBox and no wordmark collision.",
+        "fig-U2-6 inspected directly: the industrial handling-rule cell now reads 'know the waste; minimise; store it contained, labelled; record its route until treated or disposed of' (static/img/figures/gnas-301/unit-02/fig-U2-6.svg), which completes the object the prior report found missing, and the figure's print capture shows the full table with caption and wordmark unclipped (renders/derived/inspect-topic-03-band1.png)."
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "HSC-register prose, short sentences, one idea per paragraph throughout all five learner-facing files; no em dash anywhere in the unit (check:no-em-dash exit 0, logs/check-no-em-dash.log).",
+        "All ten spec key terms (content-spec.md:394-395) are glossary-linked at first use and present in glossary.json with English and Urdu definitions: Water security (topic-01.mdx:31), Water scarcity (:67), Pathogen (topic-02.mdx:49), Eutrophication (:57), Sanitation (:67), Effluent (:74), Municipal solid waste (topic-03.mdx:41), Waste hierarchy (:53), Recycling (:57), Hazardous waste (:73). `validate:content` enforces that every `<Glossary>` term resolves (logs/validate-content.log exit 0).",
+        "Reading minutes sit inside the spec budget: topics 15 + 16 + 16 against per-topic ranges 12-16 / 14-18 / 14-18 (content-spec.md:432-436); the learner-facing unit total is 63 (index 5 + topics 47 + assessment 11) inside the 55-75 depth budget. check:depth-gate exit 0.",
+        "Each topic runs the classroom situation -> explanation with a worked example and a named misconception -> activity -> retrieval -> summary -> self-assessment -> practicum -> summative task with a mini-rubric; the ordering is enforced by check:depth-gate and confirmed in the rendered heading order on all three topic pages."
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "The nine-part topic cycle is present and correctly ordered in all three topic files (check:depth-gate exit 0; heading order confirmed in the render log).",
+        "Activities are feasible in their stated Pakistani/Sindhi classroom context with ordinary materials: 100 counters for the 100-droplet class (topic-01.mdx:90-96), a teacher-supplied sketch map for the drain trace (topic-02.mdx:112-118), and the bin audit, which carries explicit safety handling in the learner-facing text itself - tongs or gloved hands, a spread sheet, a stop-and-tell rule for anything sharp, clinical or unsafe, and a visual-audit fallback (topic-03.mdx:117-125). The learner instructions and the teacher notes now agree (unit-teacher-notes.mdx:58-61), which resolves the prior PED-01 finding.",
+        "The spec's listed misconceptions (content-spec.md:438-441) are each addressed: floods-mean-no-scarcity and climate fatalism (topic-01.mdx:85-88), clear-water-is-safe (topic-02.mdx:104-110), collection-is-all, hospital-waste-like-household and recycling-first (topic-03.mdx:110-113, unit-teacher-notes.mdx:35-45); the sea-is-huge idea is answered by the 100-droplet figure.",
+        "Teacher notes follow the guide's teaching-strategy list and sequence the guide's two-week window; they link the practicum work back to Unit 1 and forward to Units 3 and 5 (unit-teacher-notes.mdx:63-69)."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Prior blocking finding (20261102T212207Z-g3-desk-bc87d518 finding 16, CONTENT-01) is repaired and verified: topic-02.mdx:104-110 no longer says the only clear water you may trust 'was treated or boiled'. It now separates the microbial hazard from the chemical one: boiling or chlorinating kills pathogens but does not remove dissolved metals or nitrate and can concentrate them; only a test shows whether those are present, and only treatment built for that pollutant removes them; clear water is trustworthy only when it comes from a protected source, has been boiled or disinfected against germs, and, where metals or nitrate are suspected, has been tested and treated for them. The Urdu mirror carries the same separation (i18n/ur/.../unit-02/topic-02.mdx:64)."
+    },
+    {
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Prior blocking finding (bc87d518 finding 17, CONTENT-02) is repaired and verified: the unsupported comparative ranking of sweeper, waste picker and nurse is gone. topic-03.mdx:91-93 now attributes the risk statement to the WHO and names only 'waste handlers, and people who scavenge or sort waste by hand', which is what who-healthcare-waste-2024.md:31-34 actually says; no ordering is asserted, and the summary (topic-03.mdx:145) and fig-U2-6 (static/img/figures/gnas-301/unit-02/fig-U2-6.svg, 'The cardinal rule' row) use the same non-ranked wording."
+    },
+    {
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Prior blocking findings on the blueprint and the mark scheme (bc87d518 findings 1 and 2, carried into 1425bad4) are verified retained: ERQ 3 still performs the required Analyze-or-higher household-versus-clinic comparison with a 2+3+3+2=10 analytic rubric (unit-assessment.mdx:127-129, 199-202), and RRQ 2 still allocates 1 mark per resource (4) plus 1 for at least two correct challenges against its 5-mark total (unit-assessment.mdx:160-162)."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 7, SOURCE-01) is repaired and verified: the NEQS yardstick sentence in topic-02.mdx:92-97 now rests on a bound primary legal passage. pakepa-neqs-2000 is declared in sources/unit-02.md:21 with its S.R.O. number and gazette date, and the excerpt (specs/content/gnas-301/sources/texts/pakepa-neqs-2000.md:15-26) carries the Annex-I heading and columns, the chromium 1.0 mg/L row in every column and the note banning dilution with fresh water. The unit's three specifics (per-parameter mg/L limits by receiving water, chromium 1.0 mg/L, no dilution) each match the excerpt."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 18, PED-01) is repaired and verified: the learner-facing bin audit (topic-03.mdx:117-125) now carries the safety exclusions the teacher notes had - no clinical or sharp material, tongs or gloved hands, stop and tell the teacher, and the photographic visual-audit fallback - so a learner is no longer told to avoid touching waste and then to sort residual and soiled waste with no stated protection."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 19, MAP-01) is repaired and verified: the derived concept links no longer mis-assign the two items. CON:GNAS-301-2-4 Water pollution chain keeps RRQ-04 (which asks for the three links and a remedy at each) and ERQ-2 (which analyses the chain); the effluent-treatment concept CON:GNAS-301-2-6 takes MCQ-05 and MCQ-06; and CON:GNAS-301-2-8 Hazardous waste segregation takes MCQ-09 (the burning-heap clinical-waste item), RRQ-09 (risk categories and the sharps rule) and ERQ-3 (the household-versus-clinic comparison). check:concept-graph exit 0."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 21, FIG-01) is repaired and verified: fig-U2-6's industrial handling-rule cell now ends 'record its route until treated or disposed of', a complete instruction with an object, and its Urdu twin reads the same. Glyph geometry passes for all twenty SVGs with and without the CI fallback face (logs/measure-figure-text.log, logs/measure-figure-text-ci-fonts.log, both exit 0), and the print capture shows the cell unclipped (renders/derived/inspect-topic-03-band1.png)."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 9) is verified retained: the park-park declaration (sources/unit-02.md:36-42) now says the WHO fact sheet 'now carries the split, categories and treatment routes' and confines park-park to title-level support, so the stale negative assertion is gone and the declaration no longer claims less verification than exists."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 10) is verified retained: topic-01.mdx:68-70 now says the same river system 'now serves far more people than it served a generation ago' and that researchers describe the resources as already highly stressed by per-capita availability, which is Archer's own wording (archer2010.md:16-19); the numerical doubling and the crossed-from-stress-to-scarcity assertion are gone."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 6) is verified retained: the global split is attributed to the USGS and the bound excerpt supports it (usgs-water-2019.md:13-16); the numeric 1,700/1,000 stress and scarcity thresholds remain removed."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 5) is verified retained: every Further reading entry in all three topic files now uses descriptive link text (publisher title, fact-sheet title or DOI label), never a bare destination URL. The rendered check agrees: bareUrlLinks=0 and vagueLinks=0 on all six pages (renders/render-inspect-pdf.log section A)."
+    },
+    {
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Prior advisory (bc87d518 finding 8) is verified retained: Sanitation is in glossary.json with English and Urdu definitions and is glossary-linked at its first prose use (topic-02.mdx:67)."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Carried from 1425bad4 finding 4 (unresolved): MCQ 3 (unit-assessment.mdx:51) asks what the Chachro study found and is labelled (Remember), which the prior report accepted after the earlier Understand label was challenged. The label is defensible as recall, but the item's distractors ('the water was abundant and safe', 'no measurements could be taken', 'the desert depends only on rain') require the learner to reject three false statements about the study, which is closer to understanding than to pure retrieval. Advisory only: the item is unambiguous, has exactly one correct option and the supplied key is correct, so this is not a defect that blocks. Repair request at the next bank revision: either keep (Remember) and accept the judgement, or reword so the retrieval is unmistakably recall."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Carried from 1425bad4 finding 7 (unresolved, now narrowed): the U2-05 handling-rule specifics are no longer asserted as fact - topic-03.mdx:88-90 and :97-99 defer container colours, sharps-box specification, licensing and manifests to provincial law and the facility's own waste plan - and the bound excerpt states plainly what it does not support (who-healthcare-waste-2024.md:51-55). That resolves the earlier failure. What remains is an authoring judgement, not a defect: the unit teaches the general WHO key elements and tells the learner the detailed rules are local, which is the honest treatment, but a reader who wants the actual Pakistani rules is referred elsewhere. Advisory only; no repair required for correctness."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "New finding (residual qualitative wording): topic-01.mdx:68 says 'the same river system now serves far more people than it served a generation ago'. The bound Archer excerpt supports increasing stress with projected population change but contains no generational comparison, so this specific framing is unsourced. It is approximately true, stated without a number, and the sentence's load-bearing claim (already highly stressed by per-capita availability) is sourced. Advisory only: soften to Archer's wording or bind a demographic source at the next revision."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "New finding (source-scope wording, course-level): the sources table declares who-water-2023 as supporting '2 billion in water-stressed countries' for U2-01 (sources/unit-02.md:17), but the unit's sentence (topic-01.mdx:70-71) says 'over 2 billion people worldwide already live in water-stressed countries' without a date, while the excerpt's key fact is dated 'as of 2021' (who-water-2023.md:14). The figure is the same and the claim is not overstated, but the declaration and the prose both drop the excerpt's date. Advisory only: add 'as of 2021' or align the declaration."
+    },
+    {
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Carried from 1425bad4 finding 19 (unresolved, re-derived and narrowed): two concept rows still map an item whose primary demand is a different concept. CON:GNAS-301-2-4 Water pollution chain lists RRQ-04 and ERQ-02, which do test the chain, so that row is sound; the loose link is CON:GNAS-301-2-8 Hazardous waste segregation, which lists MCQ-09. MCQ-09 asks which failure in the burning-heap example was most serious and keys 'clinical waste had entered the municipal stream'; that is a segregation item, so the mapping is defensible. The genuinely loose link is CON:GNAS-301-2-6 Effluent treatment stages carrying MCQ-05, which asks how secondary treatment works rather than about the staged sequence; MCQ-05 also sits under CON:GNAS-301-2-6 by topic. Advisory only: no item is orphaned and every concept has at least one item, so the graph's coverage gate passes."
+    },
+    {
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "GOV-01 (cycle count and authorisation): this is the third G3 cycle recorded for Unit 2 on this submission - agent run001 (revise), round-02/run002 (pass), then the owner desk rounds (revise). ADR-0019 caps repair/review at two cycles per stage per submission, and the prior reports (1425bad4 finding 12) escalated exactly this. Two owner decisions bear on it: the G3 sign-off desk decision of 2026-11-08 recorded 'revise' for GNAS-301 Unit 2 (history/prompts/general/crew-g3-signoff-20261108T204520Z.general.prompt.md:203), and D-2026-0098 (2026-11-23) authorises re-opened G3 reviews after figure work, which is why this run exists. This report therefore treats the owner's desk decision and D-2026-0098 as the recorded authorisation for the re-opened cycle and records no new cycle claim. The owner/orchestrator should confirm that reading before any further cycle; nothing here certifies the unit."
+    },
+    {
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "EVID-01 (provenance): the parent supplied no prepared bundle and no author-session identity. The bundle used here was prepared in this worktree at HEAD f0b5147c8 over committed inputs (specs/content/gnas-301/reviews/unit-02/G3/round-03/manifest.json, 109 entries, digest-complete and matching a freshly recomputed manifest). author_run_id records the repair commit 1bd1008ef that applied the prior report's findings, not an author session. The reviewer did not author or translate these bytes; independence holds for this session. Commit history is not author-session provenance, so the author identity is recorded as unavailable rather than fabricated."
+    },
+    {
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "RENDER-01 (inspection boundary): the brief forbids building or serving the site, so no local build was inspected. The rendered input is the CI-built production deploy, and its identity was verified against the reviewed bytes with `git diff --quiet` between the deployed SHA e67f75df8fcf227d8ba9eb164d724a2d711bc28c and HEAD f0b5147c88ea4bd4340735fbcab402ae4830e4c0 over the unit's English directory, its Urdu mirror and its figure assets, which exits 0. Inspection ran only through the permitted `scripts/render-inspect.mjs --base https://textbook.com.pk` path, which drives headless chromium against the live host. Changed images can be served stale for up to 30 days; none were found missing or mismatched, and the four raster figures resolve with the exact committed bytes' dimensions (1376x768)."
+    },
+    {
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "ASSESS-01 (blind solve): the MCQ stems were solved independently before the supplied key was read, and the derived key matches exactly. Two of the ten items are recall items whose labels were already adjudicated in an earlier cycle, and the ERQ rubrics were re-derived from the stems. This report does not claim the prior cycles' blind-solve evidence; it records its own."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-docs-sync.log"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-content.log"
+    },
+    {
+      "name": "build:content-status",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/build-content-status.log"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/measure-figure-text.log"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/measure-figure-text-ci-fonts.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/render-review-pdf.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/build-content-status.log": "8bebc6203b3463d85e6233e7b1249ba28b400f5a05c592af668781f9f2ba33c0",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-content.log": "c2dc2e1d10d1991d1cdc323fa5afbc1b9eba30a3730f691c43ed479fdd103b44",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-depth-gate.log": "1ca90e620f2db8b977578d7cda267743f15cb466c30dd7ebae0ca1cf126e7456",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-docs-sync.log": "94227fbba1b58c96f58bf120cb5bb40f07e5ea2cebf0d8ca3e8ad385cfa3918d",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-figures.log": "d30a65896cf9e2804a45523914cf3c86474f9b28a851b88597f4fb3c16928b9e",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-no-answer-keys.log": "b593b1d405c833f416dd1682789f208f975d8d1753a35fb0cb7ee27dd9641ea7",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/check-no-em-dash.log": "6170cbbd4aedc76ca13a89c1c50c38892604e4c187335e0d4b1930874b24e9ce",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/measure-figure-text-ci-fonts.log": "e9130101bf8db28e53bb68ac35a567c7da86188dce58755260e418476628f206",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/measure-figure-text.log": "adb0264e32246fea5285df68f325cc0dc0316033341da712171df1544f7c541d",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/render-review-pdf.log": "b05b802049d22784c610cb093375ff26bad92fcf1750e4fd74977df42fef6d8d",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/render-review.log": "240e59cca27d72900f61b5fd1394e2f9cf1a0f5e1456723da0cd62771f8e454b",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/logs/validate-content.log": "92ac2e52ec00609ca03e16b354d1f6b878812e95ccff4149525c054ed9cc2dc0",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/manifest.json": "800ad105531c05189e6d17dc223084a95d0394e8740e611fae3a0755c9d25d7a",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/inspect-answers-desktop.png": "db9b28ac4adcfb5559764915cd2c20d6fd02b7c2e5240c2794864c05f8db9ab9",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/inspect-topic-03-band0.png": "c62b0573185afbf22afc8616130f7ff985605e6a92624befdaf21e6773afa7ad",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/inspect-topic-03-band1.png": "e166156b2e3216337d03d41dcf70e0e608c37f179ea2ffdac4387febb4182ed0",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/print-page-topic-01-1.png": "2f1954ea2465ae1789645230d7b6ebbfe2ea7b510339cfe8fbae9796209cbcf5",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/print-page-topic-01-2.png": "7f2fa0d729f49cf1c3237fc99f6e9d6f81fd6bb67fc8c9cd3d81c2aa55572a9d",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/print-page-unit-assessment-1.png": "c2a2df95d279a60e663a4912fcafadef747f68120fef96face8886071ceb483e",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/thumb-print-page-topic-01-1.png": "3cd49ccca3024256fd74b272fd31003b21888dbefaf7d857f9cbbefcd18fa2c0",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/thumb-print-page-topic-01-2.png": "b4b6dbf564ee2e1934f6095f5af73015acca2c7761e40278ebd9722fc0d493c4",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/derived/thumb-print-page-unit-assessment-1.png": "a77ab1a7b40e5fc8d2a2d3b08d0c2c437804589bf36e535081ba7ea0164841ea",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-index.png": "5e1f149560a237b861d4c48f55d475f46d0c78ea807ea5bda0fec79a8649498b",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-topic-01.png": "d38aac7898f864ac091f0009874e47d670bf147654004d11950d8c0434805b76",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-topic-02.png": "e8bb5aa7f7a4c5bf08fc792e1be4ec0115fc7695bcfc98d6dbed8610aab6eda4",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-topic-03.png": "157c9241669eb92b4f89183b1e8a1f7062632dc23d334a346b02dcaeb58458ad",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-unit-assessment.png": "c086cfca3a0103e45f97006b0185972ccf64266fe1709312cedf4517f26cd870",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/desktop-unit-teacher-notes.png": "d5c9c49e77d8621f41570d979101cd9fc7c566731ad6a68aba0727a1d76b05c9",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-index.png": "f5e6454d7ee82856c8ff4d0c59f37ac3887c7d9579d9f02f86a04db3c8ff4375",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-topic-01.png": "6eb94eed5ad0ba7a2d99fd8b19c4e925b71721c66efbca6b2a5e2b1af021cbf4",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-topic-02.png": "9738f917a1690f4acc1591b28f5baa1a17c3b404da9760f4dc8e2cda75029cd3",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-topic-03.png": "89147b0d29fe44c2c3a203d4b3744d77e98fe540cc12e527348bd06e2042e92f",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-unit-assessment.png": "bddb44f79c9e3e169be1ff83a7ba683f199b00ca2d6b71badc8dc8f231bc8df3",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/narrow360-unit-teacher-notes.png": "48b42c7fe7941e039ddef390b02f253b05d849335f02c9f2ae21c4343cd221ae",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-index.pdf": "4d5aad5b3eab34e3d56815a1ba37eddfc98c491cb9b952ba595be8d4bdbc51a1",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-topic-01.pdf": "28d94bd230953aab74d72dea1e2a8113695371049d97e64c2901f9d200c9a651",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-topic-02.pdf": "a1db7ad5b13d58d30ded3d94d9e28afa2344e2fbc87276657bab68748304f53a",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-topic-03.pdf": "38d7ca8f183827e3d1f514248682d3f5cbc1a8a5cca20c90997218405a2f9c51",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-unit-assessment.pdf": "0c0c4719ba6342ec641c5c45ec68b404f72ab86ed736b28116361102eab5eab4",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/print-a4-unit-teacher-notes.pdf": "35bfd76533422900b1b227e2e201bcc61dd3aa6efaacd4898cc750fbec3a781a",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-nopdf.json": "ec9c49207f63650cb67023eddcc11aa4bd4214dd92a8e099dc7ec9bfb017db91",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-nopdf.log": "34ded132b541428c3d2e44cd8acc2d4b87d29dffdc502dacf076c98fd17f4146",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-pdf.json": "b6d5306253c9826bb3048408405d9ea23013ff814c814811b289b86c18897a6e",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/renders/render-inspect-pdf.log": "f82b233c2a912594985e84141f2af5d8e4c1c2422b548cec98a7cacf4b98e87e",
+    "specs/content/gnas-301/reviews/unit-02/G3/round-03/summary.md": "a76c6518f0a6c70192acb9498474857f5c883e6c070a59d22a7c207d023cabf2"
+  }
+}
