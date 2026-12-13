@@ -1,0 +1,74 @@
+{
+ "course": "GISS-401",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Qur'an", "definition": "Allah's revelation to the Prophet Muhammad, peace be upon him, and the foundational source of Islamic guidance." },
+    { "term": "Source", "definition": "Where an account or claim comes from. Asking for a source differs from asking who spoke most confidently." },
+    { "term": "Surah", "definition": "A chapter of the Qur'an. A Qur'anic reference gives the surah number followed by the ayah number, so 4:58 means surah 4, ayah 58." },
+    { "term": "Ayah", "definition": "A verse of the Qur'an. In the reference 4:58, ayah 58 is the verse within surah 4." },
+    { "term": "Religious ruling", "definition": "A judgment about what Islamic law requires, permits or forbids in a case. Such judgments may need Arabic knowledge, several texts and knowledge of scholarly interpretation." },
+    { "term": "Hadith", "definition": "Reports of the Prophet's sayings, actions and approvals. A hadith is a report through which we learn about the Sunnah." },
+    { "term": "Sunnah", "definition": "The Prophet's authoritative example or way of life. It explains and demonstrates guidance rather than competing with the Qur'an." },
+    { "term": "Ijma", "definition": "Scholarly consensus: the agreement of qualified Muslim jurists of an era after the Prophet on a religious legal matter, not a classroom or social-media vote." },
+    { "term": "Jurists", "definition": "Scholars trained to understand and reason about law." },
+    { "term": "Qiyas", "definition": "Reasoned analogy in Islamic law: it relates a new case to an established case through a relevant shared cause, which is more careful than noticing that two things look alike." }
+   ],
+   "ur": [
+    { "term": "قرآن", "definition": "اللہ کی وحی جو نبی کریم صلی اللہ علیہ وسلم پر نازل ہوئی، اور اسلامی ہدایت کا بنیادی ماخذ۔" },
+    { "term": "ماخذ", "definition": "وہ جگہ جہاں سے کوئی بیان یا دعویٰ آتا ہے۔ ماخذ مانگنا اس سوال سے مختلف ہے کہ کس نے سب سے پُراعتماد انداز میں کہا۔" },
+    { "term": "سورہ", "definition": "قرآن کا باب۔ قرآنی حوالہ عموماً سورہ کا نمبر اور اس کے بعد آیت کا نمبر دیتا ہے، اس لیے 4:58 کا مطلب ہے سورہ 4، آیت 58۔" },
+    { "term": "آیت", "definition": "قرآن کی آیت۔ حوالہ 4:58 میں آیت 58 سورہ 4 کے اندر آیت ہے۔" },
+    { "term": "شرعی حکم", "definition": "کسی معاملے میں اسلامی قانون کے تقاضے، اجازت یا پابندی کا فیصلہ۔ ایسے فیصلوں کے لیے عربی کا علم، کئی متون اور علماء کی تشریح کا علم درکار ہو سکتا ہے۔" },
+    { "term": "حدیث", "definition": "نبی کریم صلی اللہ علیہ وسلم کے اقوال، افعال اور تقریر کی روایات۔ حدیث وہ روایت ہے جس کے ذریعے ہم سنت کو جانتے ہیں۔" },
+    { "term": "سنت", "definition": "نبی کریم کا معتبر نمونہ یا طریقۂ زندگی۔ یہ ہدایت کی وضاحت اور مظہر کرتی ہے، قرآن سے مقابلہ نہیں کرتی۔" },
+    { "term": "اجماع", "definition": "علماء کا اتفاق: نبی کے بعد کسی عہد کے اہلِ اجتہاد مسلم فقہاء کا دینی قانونی معاملے پر اتفاق، جماعت یا سوشل میڈیا کے ووٹ سے مختلف۔" },
+    { "term": "فقہاء", "definition": "وہ علماء جو قانون کو سمجھنے اور اس پر استدلال کرنے کی تربیت یافتہ ہیں۔" },
+    { "term": "قیاس", "definition": "اسلامی قانون میں منطقی مثال: یہ کسی نئے معاملے کو کسی قائم شدہ معاملے سے ایک متعلقہ مشترک سبب کے ذریعے جوڑتا ہے، یہ دو چیزوں کے ملتے جلتے ہونے کے نوٹس سے زیادہ محتاط ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Surah", "definition": "A chapter of the Qur'an. The Arabic text is arranged into surahs, and the standard sequence has 114, from Al-Fatihah to An-Nas." },
+    { "term": "Ayah", "definition": "A verse. A reference such as 96:1-5 identifies surah 96, ayat 1 through 5; a printed page number alone may make the passage hard to find." },
+    { "term": "Makki", "definition": "Connected with revelation before the Hijrah. Makki passages often emphasise belief, accountability and moral warning." },
+    { "term": "Madani", "definition": "Connected with revelation after the Hijrah. Madani passages often address the life of an established community as well as belief and morals." },
+    { "term": "Hijrah", "definition": "The Prophet's migration from Makkah to Madinah." },
+    { "term": "Translation", "definition": "A translator's account of the Arabic meaning in another language. It is related to tafsir but should not be given the same label." },
+    { "term": "Tafsir", "definition": "Explanation or commentary that helps readers consider meaning, context and connections." },
+    { "term": "Guidance", "definition": "Direction for understanding and action. Qur'an 2:2 introduces the Book as guidance, and reading it asks what it teaches and how it should shape a response." }
+   ],
+   "ur": [
+    { "term": "سورہ", "definition": "قرآن کا باب۔ عربی متن سورہ یعنی ابواب میں مرتب ہے، اور معیاری ترتیب میں 114 سورتیں ہیں، الفاتحہ سے الناس تک۔" },
+    { "term": "آیت", "definition": "قرآن کی آیت۔ 96:1-5 جیسا حوالہ سورہ 96، آیات 1 سے 5 کی نشاندہی کرتا ہے؛ چھپا ہوا صفحہ نمبر اکیلا جگہ تلاش کرنا مشکل بنا سکتا ہے۔" },
+    { "term": "مکی", "definition": "ہجرت سے پہلے نازل ہونے والی وحی سے متعلق۔ مکی حصے عموماً ایمان، جوابدہی اور اخلاقی انتباہ پر زور دیتے ہیں۔" },
+    { "term": "مدني", "definition": "ہجرت کے بعد نازل ہونے والی وحی سے متعلق۔ مدني حصے عموماً قائم شدہ جماعت کی زندگی کے ساتھ ساتھ ایمان اور اخلاق کی وضاحت کرتے ہیں۔" },
+    { "term": "ہجرت", "definition": "نبی کریم کی مکہ سے مدینہ کی ہجرت۔" },
+    { "term": "ترجمہ", "definition": "مترجم کی طرف سے عربی معنی کا کسی دوسری زبان میں بیان۔ یہ تفسیر سے متعلق ہے مگر اسے ایک ہی لیبل نہیں دیا جانا چاہیے۔" },
+    { "term": "تفسیر", "definition": "وضاحت یا تشریح جو قاری کو معنی، سیاق اور تعلقات پر سوچنے میں مدد دیتی ہے۔" },
+    { "term": "ہدایت", "definition": "سمجھ اور عمل کے لیے رہنمائی۔ قرآن 2:2 کتاب کو ہدایت کے طور پر متعارف کراتا ہے، اور ہدایت پڑھنے کے لیے یہ پوچھنا پڑتا ہے کہ یہ کیا سکھاتی ہے اور اس سے جواب کیسے شکل لینی چاہیے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Hadith", "definition": "A report of the Prophet's sayings, actions or approvals. As a field of study, Hadith concerns those reports and their transmission." },
+    { "term": "Sunnah", "definition": "The authoritative Prophetic example. It connects religious knowledge with worship, character and relationships." },
+    { "term": "Isnad", "definition": "The chain of people through whom a report is transmitted, also called sanad. In a full report the chain identifies transmission." },
+    { "term": "Matn", "definition": "The reported text of a hadith. In a full report the matn gives the saying or describes the event." },
+    { "term": "Sahih", "definition": "Sound: the report meets the required standards for a connected, reliable transmission without a disqualifying contradiction or hidden defect." },
+    { "term": "Hasan", "definition": "Good: the report is accepted but may have a lower level of narrator precision." },
+    { "term": "Daif", "definition": "Weak: the report fails one or more acceptance conditions. Weak does not automatically mean deliberately fabricated." }
+   ],
+   "ur": [
+    { "term": "حدیث", "definition": "نبی کریم کے اقوال، افعال یا تقریر کی روایت۔ علمی مضمون کے طور پر حدیث ان روایات اور ان کی روایت سے متعلق ہے۔" },
+    { "term": "سنت", "definition": "معتبر نبوی نمونہ۔ یہ مذہبی علم کو عبادت، کردار اور تعلقات سے جوڑتا ہے۔" },
+    { "term": "اسناد", "definition": "لوگوں کی وہ زنجیر جن کے ذریعے روایت منتقل ہوئی، جسے سند بھی کہتے ہیں۔ مکمل روایت میں زنجیر روایت کی نشاندہی کرتی ہے۔" },
+    { "term": "متن", "definition": "روایت کا متن۔ مکمل روایت میں متن بات دیتا ہے یا واقعہ بیان کرتا ہے۔" },
+    { "term": "صحیح", "definition": "درست: مربوط، قابلِ اعتماد روایت کے لازمی معیار پورے ہوتے ہیں، بغیر کسی نااہل کنندہ تناقض یا پوشیدہ عیب کے۔" },
+    { "term": "حسن", "definition": "اچھی: روایت قبول ہوتی ہے مگر راویوں کی درستگی کی سطح کم ہو سکتی ہے۔" },
+    { "term": "ضعیف", "definition": "کمزور: روایت ایک یا زیادہ قبولیت کے شرائط پر پورا نہیں اترتی۔ کمزور کا مطلب خودکار طور پر جان بوجھ کر گھڑا ہوا نہیں۔" }
+   ]
+  }
+ }
+}
