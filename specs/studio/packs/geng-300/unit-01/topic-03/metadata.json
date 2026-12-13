@@ -1,0 +1,137 @@
+{
+  "course": "geng-300",
+  "unit": 1,
+  "topic": 3,
+  "titles": [
+    "Why Urdu Speakers Say \"Tink\" for \"Think\"",
+    "Sounds of English: Phonemes, Stress and Intonation",
+    "Teaching Pronunciation: Minimal Pairs That Work"
+  ],
+  "summary": "Why do pupils say \"tink\" for \"think\" and \"wet\" for \"vet\"? This lesson explains the English sound system (about 44 phonemes, 26 letters), the sounds that do not exist in Urdu, vowel length, word stress and intonation, and final consonant clusters, with a minimal-pairs activity and a practicum task for each idea. You will leave able to explain the errors and teach pronunciation for clarity, not accent.",
+  "lesson_url": "https://textbook.com.pk/semester-1/geng-300/unit-01/topic-03",
+  "chapters": [
+    {
+      "t": "00:00",
+      "title": "Three words in a Class 6 classroom"
+    },
+    {
+      "t": "00:27",
+      "title": "What we will cover"
+    },
+    {
+      "t": "00:44",
+      "title": "The English sound system: more sounds than letters"
+    },
+    {
+      "t": "01:43",
+      "title": "Sounds that do not exist in Urdu"
+    },
+    {
+      "t": "03:08",
+      "title": "Vowel length and the pairs that trip"
+    },
+    {
+      "t": "04:15",
+      "title": "Stress and intonation carry meaning"
+    },
+    {
+      "t": "06:03",
+      "title": "Final clusters, and the goal is clarity"
+    },
+    {
+      "t": "06:55",
+      "title": "The goal is clarity, not accent"
+    },
+    {
+      "t": "07:44",
+      "title": "Call to action"
+    }
+  ],
+  "tags": [
+    "english pronunciation",
+    "phonemes",
+    "minimal pairs",
+    "word stress",
+    "intonation",
+    "urdu speakers",
+    "english teaching",
+    "teacher training",
+    "B.Ed"
+  ],
+  "thumbnail_text": [
+    "Tink or think?",
+    "Clarity, not accent"
+  ],
+  "pinned_comment": "Which of these sound distinctions do your pupils find hardest: th, v and w, vowel length, or final clusters?",
+  "platform_captions": {
+    "youtube": "Why do Urdu-speaking pupils say \"tink\" for \"think\"? A practical lesson on the English sound system, minimal pairs, word stress and intonation, with free notes, slides and a mind map on textbook.com.pk.",
+    "instagram": "English has 44 sounds and 26 letters. That gap is why \"ship\" and \"sheep\" can sound the same to many pupils. Here is how to teach the difference. #englishteaching #pronunciation #minimalpairs #teachertraining #BEd",
+    "tiktok": "\"Tink\" for \"think\" is not laziness. The sound does not exist in Urdu. Here is the pair contrast that fixes it. #teachertok #pronunciation #englishteacher",
+    "facebook": "Pronunciation is about clarity, not a British or American accent. A free lesson on phonemes, minimal pairs, word stress and intonation, with a classroom activity for each idea.",
+    "linkedin": "For teacher educators: a short lesson on the English sound system and the pronunciation challenges Urdu-speaking pupils face, with a minimal-pairs activity and a practicum task for every idea."
+  },
+  "sources": [
+    "Swan, M. *Practical English Usage.* (guide recommended)",
+    "Azar, B. S. *Understanding and Using English Grammar.* (guide recommended)"
+  ],
+  "disclosure": "Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.",
+  "subtitles": [
+    {
+      "locale": "en",
+      "status": "checked"
+    },
+    {
+      "locale": "ur",
+      "status": "draft"
+    },
+    {
+      "locale": "hi",
+      "status": "draft"
+    },
+    {
+      "locale": "es",
+      "status": "draft"
+    }
+  ],
+  "audio_tracks": [
+    "en"
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "hook": "English has 44 sounds and 26 letters. That gap is the whole lesson.",
+      "start": 47.4,
+      "end": 80.1,
+      "related_video": null
+    },
+    {
+      "id": "short-02",
+      "hook": "Pupils say \"tink\" for \"think\". It is not laziness; the sound is missing in Urdu.",
+      "start": 108.6,
+      "end": 137.3,
+      "related_video": null
+    },
+    {
+      "id": "short-03",
+      "hook": "Ship or sheep? If both words sound the same to you, that is the lesson.",
+      "start": 205.5,
+      "end": 236.9,
+      "related_video": null
+    },
+    {
+      "id": "short-04",
+      "hook": "Stress and intonation carry meaning. Sounds alone do not.",
+      "start": 256.8,
+      "end": 300,
+      "related_video": null
+    },
+    {
+      "id": "short-05",
+      "hook": "\"Desks\" becomes \"deskes\" when a final cluster is new. Here is the fix.",
+      "start": 369.6,
+      "end": 408.1,
+      "related_video": null
+    }
+  ],
+  "uses_elevenlabs": true
+}

@@ -3,7 +3,7 @@
   "candidates": [
     {
       "id": "short-01",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "English has 44 sounds and 26 letters. That gap is the whole lesson.",
       "heading": "The English sound system: more sounds than letters",
@@ -19,7 +19,7 @@
     },
     {
       "id": "short-02",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Pupils say \"tink\" for \"think\". It is not laziness; the sound is missing in Urdu.",
       "heading": "Sounds that do not exist in Urdu",
@@ -35,7 +35,7 @@
     },
     {
       "id": "short-03",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Ship or sheep? If both words sound the same to you, that is the lesson.",
       "heading": "Vowel length and the pairs that trip",
@@ -51,7 +51,7 @@
     },
     {
       "id": "short-04",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "Stress and intonation carry meaning. Sounds alone do not.",
       "heading": "Stress and intonation carry meaning",
@@ -67,7 +67,7 @@
     },
     {
       "id": "short-05",
-      "approved": false,
+      "approved": true,
       "source": "script",
       "hook": "\"Desks\" becomes \"deskes\" when a final cluster is new. Here is the fix.",
       "heading": "Final clusters, and the goal is clarity",
