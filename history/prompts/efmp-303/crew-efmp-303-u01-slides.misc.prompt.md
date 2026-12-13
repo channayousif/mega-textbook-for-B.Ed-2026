@@ -21,10 +21,7 @@ files:
  - static/studio/slides/efmp-303/unit-01.en.pptx
  - static/studio/slides/efmp-303/unit-01.ur.pptx
 tests:
- - npm run check:content (14/14 pass)
- - node scripts/build-studio-index.mjs (no "skipped slides" for efmp-303 unit 1)
- - scripts/heavy.sh node scripts/studio/figure-pngs.mjs (6 PNGs)
- - uv run --with python-pptx python scripts/studio/slides-pptx.py (en and ur, 17 slides each)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -62,27 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-303-u01-illustrate, illustrate, agy) Narrow 360px and A4 print render inspection remains undone (requires a host permitted to run a browser/build).
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Read the four English topic files and their Urdu mirrors for EFMP-303 Unit 1, plus the unit index and the figure manifest. Wrote a 16-slide bilingual outline (4 section slides, 3 figure slides, 8 points slides, 1 summary slide) whose points restate the topic summaries and explanations in plain words, with Urdu points mirroring the Urdu topic wording. Figure slides use the placed schematics that carry each topic's core idea: fig-U1-2 (policy is the what, planning is the how), fig-U1-3 (the education-society-development triangle) and fig-U1-7 (the 1947-2017 milestones timeline). Ran `node scripts/build-studio-index.mjs` with no "skipped slides" warning for this unit, rendered the three figures to PNG with Chromium through `scripts/heavy.sh`, and built the English and Urdu PowerPoint decks with `slides-pptx.py` (17 slides each including the title slide). `npm run check:content` passed 14/14. The 25 tracked `static/studio/flashcards/` files that `build-studio-index.mjs` regenerates were restored before committing, so the diff is only the outline and the two .pptx files.
+Added the bilingual 16-slide EFMP-303 Unit 1 slide outline and its English and Urdu PowerPoint decks, plus the job PHR, all committed on `crew/efmp-303-u01-slides`.
 
 ## Outcome
 
 - Impact: slides for EFMP-303 Unit 1 by claude_crew (attempt 1).
-- Tests: npm run check:content passed 14/14 in the job worktree; build-studio-index reported no skipped slides for this unit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual 16-slide EFMP-303 Unit 1 slide outline with English and Urdu PowerPoint decks and its PHR, all committed on `crew/efmp-303-u01-slides`.
-- Decisions the team must respect: the deck is outside every review manifest; it certifies nothing. Points restate the topic summaries and explanations only, so a future content revision of Unit 1 may leave the deck wording stale.
+- Shipped / changed: Added the bilingual 16-slide EFMP-303 Unit 1 slide outline and its English and Urdu PowerPoint decks, plus the job PHR, all committed on `crew/efmp-303-u01-slides`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The 16-slide cap allowed only three figure slides (fig-U1-2, fig-U1-3, fig-U1-7); topic 1.3's before/after comparison table fig-U1-6 was left out, and adding it makes 17.
-  - `build-studio-index.mjs` rewrites many tracked `static/studio/flashcards/` files; they were restored before committing, so a future run must do the same.
-  - The Urdu course title in the subtitle comes from `catalog/courses.json` (`پاکستان کی تعلیمی پالیسیاں اور منصوبے`); the Urdu course overview page is not translated yet.
+  - The 16-slide cap allowed three figure slides (fig-U1-2, fig-U1-3, fig-U1-7); topic 1.3's before/after table fig-U1-6 was left out, and adding it makes 17.
+  - `build-studio-index.mjs` rewrites 25 tracked `static/studio/flashcards/` files; they were restored before committing, so a future run must restore them again.
+  - The Urdu subtitle uses the catalog course title `پاکستان کی تعلیمی پالیسیاں اور منصوبے`; the Urdu course overview page is still untranslated.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
