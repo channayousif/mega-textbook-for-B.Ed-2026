@@ -5955,6 +5955,46 @@
    "youtube_id": "6XWiT5M1-B4",
    "uploaded_at": "2026-12-12T20:34:30.000Z",
    "published_at": "2026-12-13T10:21:35.652Z"
+  },
+  {
+   "key": "guhq-400-ur",
+   "id": "guhq-400",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-13T17:23:10.853Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-13T17:23:14.413Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-13T17:25:47.159Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-13T17:26:27.625Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-13T17:27:08.529Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "e57eb6dc13dca7ae28a278e56c3eb466254ff8e9d8f849be48cb983441fdc7e3"
   }
  ]
 }
