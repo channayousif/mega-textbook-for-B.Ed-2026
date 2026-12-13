@@ -1,0 +1,68 @@
+EFMP-407 Unit 4 - independent assessment solve (G3 reviewer)
+
+Order of work: the question banks (unit-assessment.mdx lines 29-110) were read first.
+Answers were derived from the topic explanations before the supplied key and model
+answers (lines 112-160) were read. The key was then compared. No bank item was rewritten.
+
+MCQ derived answers (before reading the key)
+1 B - investigation guides the purpose and product.
+2 A - inquiry's immediate purpose is an evidence-based explanation.
+3 C - teacher scaffolds the method while pupils interpret evidence.
+4 D - a short comparison supports a limited observation, not a certain cause.
+5 A - a negative link proposes opposite directions of change.
+6 C - trace the initial change and see whether effects strengthen it.
+7 B - the explicit condition makes the alternative discussable.
+8 D - a pupil's justification using numbers is observable in the lesson.
+9 A - the same brief reasoning requirement can be checked for each pupil.
+10 C - connects resource use with fair access, not decoration or labels.
+
+Comparison: derived set 1B,2A,3C,4D,5A,6C,7B,8D,9A,10C equals the supplied key exactly.
+No conflicting key, ambiguous stem or implausible distractor found. Distractors are
+plausible but each violates a stated condition in the topic explanation.
+
+RRQ derived responses (summary)
+1 Inquiry = justified explanation from a question and evidence; project = investigation
+  linked to a purposeful product or action with reflection; an inquiry into where
+  wrappers gather can guide a bin-placement proposal.
+2 Support A: teacher-prepared invented data table on the board (no photocopies or
+  internet). Support B: modelled tally in existing notebooks (common method).
+3 An attractive product can hide uneven participation; appearance is not evidence of
+  each pupil's interpretation; individual check: each pupil justifies one choice using
+  a recorded observation.
+4 Alternative explanations: lower attendance, or earlier cleaning. Fairer comparison:
+  several similar days at the same place and time with a consistent method, recording
+  relevant changes.
+5 Boundary = the limit of what the model includes for a question (for example the gate
+  during break); outside influence: municipal collection.
+6 More uncollected waste increases clean-up work; more work reduces checking time;
+  less checking tends to increase uncollected waste; the effects return to the initial
+  direction, so the loop reinforces an initial increase.
+7 Probable: paper use stays similar if routines continue. Possible: a scrap-paper tray
+  reduces some new-sheet use if maintained and suitable. Preferable: enough paper to
+  learn while avoidable waste declines. Condition stated for the possible future.
+8 Outcome: given two classroom water-use records, each pupil uses one comparison to
+  justify a feasible change and names one uncertainty. Check: short individual
+  explanation. Adaptation: oral explanation or reading the records aloud, same
+  evidence requirement.
+9 Weakness: five activities do not show whether the intended learning happened.
+  Revision: remove or shorten a duplicating activity and keep a brief individual exit
+  response, then use it to decide whether more modelling is needed.
+10 Difference: Week B used ten fewer new sheets. Limit: the difference alone does not
+  show a paper-saving routine caused it (attendance or tasks may differ). Connection:
+  subtraction compares resource use while asking whether everyone still had needed
+  paper.
+
+Comparison: each derived response matches the supplied model answer's required points
+and mark allocation. No discrepancy found.
+
+ERQ check: the five rubrics each carry five 0-2 analytic criteria (10 marks). Criteria
+distinguish performance (0/1/2) and require application to the case; naming a term
+without applying it is capped at 1. At least one criterion per ERQ demands
+Analyze-or-higher (ERQ-1 Justification/Evaluate, ERQ-2 Tracing/Analyze, ERQ-3
+Evidence-based revision/Create-Analyze, ERQ-4 Systems explanation/Analyze, ERQ-5
+Evaluation of the claim/Evaluate). Blueprint satisfied: 10 MCQ, 10 RRQ, 5 ERQ; topic
+spread 4/3/3 MCQ and 4/3/3 RRQ; ERQ 1-3 sample topics and ERQ 4-5 integrate.
+
+Advisory: this independent solve was performed by the same reviewer session that
+writes this report, before reading the supplied answers. It satisfies the skill's
+"solve before reading" rule but is not a separate blind reviewer's verification.
