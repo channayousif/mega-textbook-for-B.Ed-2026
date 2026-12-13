@@ -1,10 +1,10 @@
 ---
 id: crew-efmp-407-u06-review_en-r1
-title: crew review_en EFMP-407 unit 6 (cycle 2)
+title: crew review_en EFMP-407 unit 6
 stage: misc
 date: 2026-12-13
 surface: agent
-model: LongCat-2.5
+model: claude_crew
 feature: efmp-407
 branch: crew/efmp-407-u06-review_en-r1
 user: crew
@@ -16,20 +16,49 @@ links:
   adr: null
   pr: null
 files:
-  - history/prompts/efmp-407/crew-efmp-407-u06-review_en-r1.misc.prompt.md
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff.json
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/summary.md
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/assessment-solutions.md
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/source-verification.md
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/prior-findings.md
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/manifest.json
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/render-review.mjs
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/render-scroll-check.mjs
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/
-  - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/
-  - specs/content/efmp-407/tasks.md
+ - history/prompts/efmp-407/crew-efmp-407-u06-review_en-r1.misc.prompt.md
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff.json
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/assessment-solutions.md
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/build-content-status.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/check-content.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkbloom-bands.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkconcept-graph.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkdepth-gate.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkdocs-sync.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkfigures.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkno-answer-keys.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checkno-em-dash.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checksource-floor.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/checksvg-style.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/figuresvariants:check.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/input-verification.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/measure-figure-text-ci-fonts.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/measure-figure-text.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/render-review.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/logs/validatecontent.txt
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/manifest.json
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/prior-findings.md
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/render-review.mjs
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/render-scroll-check.mjs
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-index.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-topic-01.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-topic-02.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-topic-03.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-unit-assessment.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/desktop-unit-teacher-notes.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-index.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-topic-01.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-topic-02.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-topic-03.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-unit-assessment.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/narrow360-unit-teacher-notes.png
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/render-inspect.json
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/renders/render-inspect.log
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/source-verification.md
+ - specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/summary.md
+ - specs/content/efmp-407/tasks.md
 tests:
-  - npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -60,33 +89,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Conducted the independent G3 English cycle-2 review of EFMP-407 Unit 6, recorded a validated advisory pass report with render, source and assessment evidence, and appended the advisory tracker row. G3 stays open and unsigned.
+Added the validated advisory G3 pass report, evidence bundle and render inspection for EFMP-407 Unit 6, plus the advisory tracker row and PHR, with F1/F3 carried and G3 left open.
 
 ## Outcome
 
-- ✅ Impact: review_en for EFMP-407 Unit 6 by claude_crew (cycle 2, advisory pass).
-- 🧪 Tests: npm run check:content passed all 14 gates; report validated and provisional acceptance checks pass.
-- 📁 Files: 40 file(s) in the commit, listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: review_en for EFMP-407 Unit 6 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 41 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Independent G3 English cycle-2 review of EFMP-407 Unit 6. Advisory pass (unsigned): all seven criteria pass, live pages render-inspected at deployed SHA 7e160cd0d, assessment solved independently, sources checked against the committed excerpts. Added the evidence report, verification notes, render artifacts and the advisory tracker row.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything and does not tick G3.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the commit touches a protected path).
+- Shipped / changed: Added the validated advisory G3 pass report, evidence bundle and render inspection for EFMP-407 Unit 6, plus the advisory tracker row and PHR, with F1/F3 carried and G3 left open.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - F1: citedKeysFor still truncates citation keys at the year, so 18 Unit 6 excerpts are absent from the prepared input manifest; engineering owner should fix the regex or the keys before qualification relies on them.
-  - F3: the exact author conversation identity is still not recorded; the authoring job identity efmp-407-u06-author is used.
-  - The raw render-inspect exits 1 on a lazy-load measurement artifact (fig-U6-2.svg); the scroll-confirmation pass is clean and the asset is served byte-identical.
-  - Candidate English content in docs/semester-3/efmp-407/unit-06/ remains clean and passed all 14 content gates.
+  - F1 carried: `citedKeysFor` still truncates citation keys at the year, so 18 Unit 6 excerpts are absent from the prepared manifest; engineering owner must fix it before qualification relies on them.
+  - F3 carried: the exact author conversation id is still unrecorded; the authoring job identity `efmp-407-u06-author` is used.
+  - Raw `render-inspect` exits 1 on a lazy-load artifact (`fig-U6-2.svg natural=0x0`); the scroll-confirmation pass is clean and the asset is served byte-identical.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
-- Prompt variant (if applicable): crew brief v1, cycle 2
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
