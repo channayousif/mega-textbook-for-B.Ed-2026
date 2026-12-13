@@ -1,0 +1,13 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/efmp-407/unit-06/fig-U6-1.dark.svg (780x425, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-1.svg (780x425, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-2.dark.svg (780x454, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-2.svg (780x454, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-3.dark.svg (780x425, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-3.svg (780x425, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-4.dark.svg (780x305, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-4.svg (780x305, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-5.dark.svg (780x548, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-5.svg (780x548, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-6.dark.svg (780x485, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-6.svg (780x485, widest text ends at 768.4, wordmark at 675.7)

@@ -30,6 +30,7 @@ The course content-spec is approved; this tracker does not re-evaluate G0 or G1.
 | Unit 4 | G7 publish | ▢ | | No publication, push or PR requested in this job. |
 | Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-407/reviews/unit-06/G2/20261127T223211989Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | agent:agy | Advisory escalation only; G3 remains open. Findings F1-F4 and missing render/provenance evidence: [report](reviews/unit-06/G3/ebbc1750-23d0-4383-b305-07c7fb09db2a.json). No certification. |
+| Unit 6 | G3 en-review | ▢ | agent:claude | advisory: pass (unsigned); all seven criteria pass and the live pages were render-inspected at deployed SHA 7e160cd0d (render-inspect plus scroll confirmation); F1 excerpt binding and F3 author conversation identity carried as advisory; report: specs/content/efmp-407/reviews/unit-06/G3/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff/8e83e139-0f03-4982-b9bb-2b1c7df7b1ff.json; G3 remains open and unsigned |
 | Unit 6 | G4 ur-translation | ▢ | | separate job; English-only draft with untranslated notice |
 | Unit 6 | G5 ur-review | ▢ | | |
 | Unit 6 | G6 assets | ▢ | | six schematic SVGs placed with derived dark variants; browser geometry check not run under the crew brief; banner fig-U6-7 remains prompt-only |
