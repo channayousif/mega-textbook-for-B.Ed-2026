@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "base": "https://textbook.com.pk/semester-1/efmp-301/unit-03",
+  "pages": [
+    {
+      "page": "index",
+      "imgs": [
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-10.webp",
+          "nat": "1376x768",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 481
+        }
+      ],
+      "figures": [
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-10.webp",
+          "w": 860,
+          "h": 523
+        }
+      ],
+      "scrollHeight": 3485,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "topic-01",
+      "imgs": [
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-11.webp",
+          "nat": "1376x768",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 451
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-1.svg",
+          "nat": "225x150",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 539
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-1.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-2.svg",
+          "nat": "202x150",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 640
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-2.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-3.svg",
+          "nat": "195x150",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 662
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-3.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "figures": [
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-11.webp",
+          "w": 807,
+          "h": 493
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-1.svg",
+          "w": 807,
+          "h": 581
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-2.svg",
+          "w": 860,
+          "h": 682
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-3.svg",
+          "w": 860,
+          "h": 704
+        }
+      ],
+      "scrollHeight": 11579,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "topic-02",
+      "imgs": [
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-12.webp",
+          "nat": "1376x768",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 451
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-4.svg",
+          "nat": "225x150",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 539
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-4.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-5.svg",
+          "nat": "244x150",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 530
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-5.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "figures": [
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-12.webp",
+          "w": 807,
+          "h": 493
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-4.svg",
+          "w": 807,
+          "h": 581
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-5.svg",
+          "w": 860,
+          "h": 572
+        }
+      ],
+      "scrollHeight": 10207,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "topic-03",
+      "imgs": [
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-13.webp",
+          "nat": "1376x768",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 451
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-6.svg",
+          "nat": "254x150",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 477
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-6.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-7.svg",
+          "nat": "186x150",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 695
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-7.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "figures": [
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-13.webp",
+          "w": 807,
+          "h": 493
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-6.svg",
+          "w": 807,
+          "h": 519
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-7.svg",
+          "w": 860,
+          "h": 737
+        }
+      ],
+      "scrollHeight": 9471,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "topic-04",
+      "imgs": [
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-14.webp",
+          "nat": "1376x768",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 451
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-8.svg",
+          "nat": "217x150",
+          "complete": true,
+          "shown": true,
+          "w": 807,
+          "h": 559
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-8.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-9.svg",
+          "nat": "244x150",
+          "complete": true,
+          "shown": true,
+          "w": 860,
+          "h": 530
+        },
+        {
+          "src": "/img/figures/efmp-301/unit-03/fig-U3-9.dark.svg",
+          "nat": "0x0",
+          "complete": false,
+          "shown": false,
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "figures": [
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-14.webp",
+          "w": 807,
+          "h": 493
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-8.svg",
+          "w": 807,
+          "h": 601
+        },
+        {
+          "img": "/img/figures/efmp-301/unit-03/fig-U3-9.svg",
+          "w": 860,
+          "h": 572
+        }
+      ],
+      "scrollHeight": 9874,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "unit-assessment",
+      "imgs": [],
+      "figures": [],
+      "scrollHeight": 11459,
+      "visibleUnloaded": 0
+    },
+    {
+      "page": "unit-teacher-notes",
+      "imgs": [],
+      "figures": [],
+      "scrollHeight": 4313,
+      "visibleUnloaded": 0
+    }
+  ],
+  "allVisibleLoaded": true,
+  "generated_at": "2026-12-13T07:37:26.821Z"
+}

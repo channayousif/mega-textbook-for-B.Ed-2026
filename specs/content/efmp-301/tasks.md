@@ -101,7 +101,7 @@ unit. Units 2-12 are authored under Spec 022 on branch `022-author-efmp-301`.
 | Unit 11 | G6 assets | ▢ | | |
 | Unit 11 | G7 publish | ▢ | | |
 | Unit 12 | G1 unit-spec | ✅ | auto:gates | intake D-2026-0044; content-spec status: approved |
-| Unit 12 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-301/reviews/unit-12/G2/20261125T031201865Z-gates.json |
+| Unit 12 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-301/reviews/unit-12/G2/20261213T082341657Z-gates.json |
 | Unit 12 | G3 en-review | ▢ | | advisory run001: revise; repairs applied at 678a6f2d; report reviews/unit-12/G3/agent-g3-efmp301-u12-run001.json |
 | Unit 12 | G3 en-review | ▢ | agent:codex-g3-reviewer | advisory run002: escalate (final cycle); prior repairs checked, current render unavailable, modelling claim and unstated ERQ word limits require owner action; report reviews/unit-12/G3/agent-codex-g3-u12-run002.json |
 | Unit 12 | G4 ur-translation | ✅ | auto:gates | full UR mirror (6 files) committed 2026-09-25; check:pipeline-gate pass; translation_status stays draft pending G5 |
@@ -178,9 +178,11 @@ unit. Units 2-12 are authored under Spec 022 on branch `022-author-efmp-301`.
 | Unit 8 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): fig-U8-1 centre label made visible; Urdu consistency box no longer covered; the review above predates it; needs a fresh G3 run |
 | Unit 9 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): label on a dark shape made visible; the review above predates it; needs a fresh G3 run |
 | Unit 11 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): nine labels on dark shapes in fig-U11-1 made visible; the review above predates it; needs a fresh G3 run |
+| Unit 11 | G3 en-review | ▢ | agent:claude | advisory cycle 2: pass; prior blocking source gap resolved (who2000 binds the observable signs, the lasting/worsening rule, the rapid-change passage and the referral route; sources/unit-11.md maps U11-2/U11-4 to who2000; the unsupported local-frequency, Monday-cluster and sudden-calm claims are removed); prior advisories on bare URLs, the talking-plants-the-idea correction, banked-vs-authored terms, the ERQ word count and the coverage duplicates verified already satisfied in the bound bytes; render-review exit 0 against deployed SHA f0b5147c (0 defects, 10 PNGs); all 14 content gates and measure-figure-text (default and --ci-fonts) pass; advisory only: provenance is a commit not a session ID, second-and-final ADR-0019 cycle, who2026.md U11-2 declaration drift, an uncited superlative at topic-01.mdx:109-111, and the qualified subject/owner confirmation of the clinical and referral interpretation; no certification; report specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213.json |
 | Unit 12 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): labels on dark shapes made visible; the review above predates it; needs a fresh G3 run |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-301/reviews/unit-04/G2/20261123T184024256Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 12 | G3 en-review | ▢ | agent:claude-crew | advisory run003: pass; all 14 run001 findings and all 7 run002 findings rechecked, the two figure findings now visually verified against the deployed SHA 24220b9f; carried advisory: fig-U12-1 dashed-link endpoint and label still unjoined, bare-URL Further Reading link text, stale "device is not a model" label in sources/texts/seifert2009.md, repair-session provenance unverifiable; report reviews/unit-12/G3/agent-g3-efmp301-u12-run003.json |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 
 ## Re-restructure in progress (2026-09-11)
