@@ -89,27 +89,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Produced the validated cycle-2 (final) advisory G3 English review of EFPG-402 Unit 3: all seven criteria pass, all cycle-1 findings re-verified against the current bytes, production render inspected at the deployed SHA, and disposition revise only because render-review exits 1 on one lazy-load capture artifact (fig-U3-4.svg) that a scroll-and-wait check disconfirms. Report, evidence, advisory tracker row and this PHR committed on `crew/efpg-402-u03-review_en-r1`.
+Added the validated cycle-2 advisory G3 English review of EFPG-402 Unit 3 (all seven criteria pass, production render inspected, disposition revise only because render-inspect exits 1 on a disconfirmed lazy-load capture artifact), with evidence, an advisory tracker-row artifact and a PHR, committed on `crew/efpg-402-u03-review_en-r1`.
 
 ## Outcome
 
-- Impact: review_en for EFPG-402 Unit 3 by claude_crew (cycle 2, final).
-- Tests: npm run check:content passed in the job worktree after the evidence was added.
+- Impact: review_en for EFPG-402 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 41 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the validated cycle-2 (final) advisory G3 English review of EFPG-402 Unit 3. All seven criteria pass; every cycle-1 finding was re-verified against the current bytes. The unit's English bytes are unchanged since cycle 1. Disposition is revise, not pass, only because render-review exits 1 on one lazy-load capture artifact (fig-U3-4.svg) that a scroll-and-wait check and HTTP 200 disconfirm. No content defect remains.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this run certifies nothing and does not tick G3. The advisory tracker row is written to `specs/content/efpg-402/reviews/unit-03/G3/crew-job-efpg-402-u03-review_en-r1/advisory-tracker-row.md` for the parent to insert; this run did not edit `tasks.md`.
+- Shipped / changed: Added the validated cycle-2 advisory G3 English review of EFPG-402 Unit 3 (all seven criteria pass, production render inspected, disposition revise only because render-inspect exits 1 on a disconfirmed lazy-load capture artifact), with evidence, an advisory tracker-row artifact and a PHR, committed on `crew/efpg-402-u03-review_en-r1`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The only blocker to a `pass` is the render-inspect.mjs lazy-load capture artifact on fig-U3-4.svg; it is a tooling artifact, not a content defect, so do not repair content for it.
-  - Advisories recorded: Further-reading bare-URL link text on every topic, and MCQ key A1/B3/C6/D0 (D never keyed, C modal at 6 of 10).
-  - The Urdu mirror is G5 scope and stays `translation_status: draft`; no G5 review has run.
+  - The advisory tracker row lives at `specs/content/efpg-402/reviews/unit-03/G3/crew-job-efpg-402-u03-review_en-r1/advisory-tracker-row.md`; this run deliberately did not edit `tasks.md` (review-unit skill forbids it), so the parent must insert it.
+  - The only blocker to a `pass` is the render-inspect lazy-load capture artifact on `fig-U3-4.svg`; it is a tooling artifact (scroll-and-wait confirms the image loads), so do not repair unit content for it.
+  - The Urdu mirror stays `translation_status: draft` and no G5 review has run; the two open advisories (bare-URL Further-reading links, MCQ key D never used) are non-blocking.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
