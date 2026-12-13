@@ -1,0 +1,82 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+{
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/gicp-400/unit-04",
+  "viewport": "360x780",
+  "results": [
+    {
+      "slug": "index",
+      "docOverflow": 0,
+      "scrollers": []
+    },
+    {
+      "slug": "topic-01",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "kind": "table",
+          "tag": "TABLE",
+          "cls": "",
+          "id": null,
+          "client": 328,
+          "scroll": 541,
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "slug": "topic-02",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "kind": "table",
+          "tag": "TABLE",
+          "cls": "",
+          "id": null,
+          "client": 328,
+          "scroll": 578,
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "slug": "topic-03",
+      "docOverflow": 0,
+      "scrollers": [
+        {
+          "kind": "table",
+          "tag": "TABLE",
+          "cls": "",
+          "id": null,
+          "client": 328,
+          "scroll": 586,
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "kind": "table",
+          "tag": "TABLE",
+          "cls": "",
+          "id": null,
+          "client": 328,
+          "scroll": 551,
+          "tabindex": "0",
+          "role": "region",
+          "label": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "slug": "unit-assessment",
+      "docOverflow": 0,
+      "scrollers": []
+    }
+  ]
+}
+
+scrollingWithoutTabindexOrLabel=0

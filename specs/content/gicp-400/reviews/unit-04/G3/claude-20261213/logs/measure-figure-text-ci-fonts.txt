@@ -1,0 +1,13 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/gicp-400/unit-04/fig-U4-1.svg (780x615, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-1.dark.svg (780x615, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-2.svg (780x575, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-2.dark.svg (780x575, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-3.svg (780x675, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-3.dark.svg (780x675, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-4.svg (780x665, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-4.dark.svg (780x665, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-5.svg (780x600, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-5.dark.svg (780x600, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-6.svg (780x600, widest text ends at 766.6, wordmark at 673.8)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-6.dark.svg (780x600, widest text ends at 766.6, wordmark at 673.8)
