@@ -1,0 +1,67 @@
+[
+  {
+    "name": "prepare",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/prepare.txt"
+  },
+  {
+    "name": "input-verification",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/input-verification.txt"
+  },
+  {
+    "name": "rendered-input-identity",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/rendered-input-identity.txt"
+  },
+  {
+    "name": "validate:content",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/validate-content.txt"
+  },
+  {
+    "name": "check:depth-gate",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-depth-gate.txt"
+  },
+  {
+    "name": "check:figures",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-figures.txt"
+  },
+  {
+    "name": "check:no-em-dash",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-em-dash.txt"
+  },
+  {
+    "name": "check:no-answer-keys",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-no-answer-keys.txt"
+  },
+  {
+    "name": "check:docs-sync",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-docs-sync.txt"
+  },
+  {
+    "name": "check:content",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/check-content.txt"
+  },
+  {
+    "name": "measure-figure-text",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text.txt"
+  },
+  {
+    "name": "measure-figure-text-ci-fonts",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/logs/measure-figure-text-ci-fonts.txt"
+  },
+  {
+    "name": "render-review",
+    "exit_code": 0,
+    "log_path": "specs/content/gqur-300/reviews/unit-06/G3/10f3428f-5bfc-4703-a26f-c9f21262a9c5/renders-10f3428f-5bfc-4703-a26f-c9f21262a9c5/render-inspect.log"
+  }
+]

@@ -1,0 +1,67 @@
+GQUR-300 Unit 6 - independent assessment recomputation
+Reviewer: agent:claude-crew, run 10f3428f-5bfc-4703-a26f-c9f21262a9c5
+Date: 2026-12-13
+
+Method and limit. Every bank item was recomputed from the question text before the supplied
+key was compared. The answers section of unit-assessment.mdx was already visible earlier in
+this session during whole-file inspection, so this is an independent recomputation and NOT a
+blind pre-key solve. No bank item was rewritten. Arithmetic was done by hand and re-checked.
+
+MCQs (derived answer, then key)
+1. 7,200 - 5,600 = 1,600 rupees -> d. Key d. agree.
+2. Profit percent base = total costs -> b. Key b. agree.
+3. 10,000 x 0.05 x 3 = 1,500 rupees -> c. Key c. agree.
+4. Savings leave before variable costs, after fixed costs -> a. Key a. agree.
+5. Axis starting at 80 = truncated-axis move -> a. Key a. agree.
+6. "50 percent more" hides the percentage base -> d. Key d. agree.
+7. 12 x 2,000 = 24,000 paid; 4,000 interest on 20,000 = 20 percent -> c. Key c. agree.
+8. A = 225/300 = 75 percent (n=300); B = 54/60 = 90 percent (n=60). Firmer base = A -> c. Key c. agree.
+9. 46.29 percent counts children ages 5 to 16 -> a. Key a. agree.
+10. Loop order = question, evidence, options, trade-offs -> b. Key b. agree.
+
+Derived key: d, b, c, a, a, d, c, c, a, b.
+Supplied key: d, b, c, a, a, d, c, c, a, b (unit-assessment.mdx:152-161). Identical.
+Option distribution: a=3 (4,5,9), b=2 (2,10), c=3 (3,7,8), d=2 (1,6). Balanced; the earlier
+seven-b concentration (finding A3) is gone.
+
+RRQs (derived answer, then model)
+1. Profit = 9,000 - 7,500 = 1,500; 1,500/7,500 = 20 percent. Matches model (1,500; 20 percent).
+2. 15,000 x 0.04 x 5 = 3,000 interest; total 18,000. Matches model.
+3. 25,000 - 12,000 - 3,000 = 10,000 variable allowance; savings first because the residual
+   after spending is usually nothing. Matches model.
+4. 7,200 is takings; profit = 1,600; 1,600/5,600 = 28.6 percent of costs. Matches model.
+5. Base question (how many dentists, chosen how) and source question (who ran and paid for
+   the survey). Matches model.
+6. Total 24,000; 4,000 interest on 20,000 for one year = 20 percent. Matches model.
+7. Construction (question, base, comparison) not calculation carries the misleading. Matches
+   model.
+8. A = 75 percent, B = 90 percent; A's 300-candidate base is steadier (B's 60 moves the rate
+   by more per pupil). Matches model.
+9. Ratio 30 can hide one class of 60 and three of 20: (60 + 3 x 20)/4 = 120/4 = 30. Matches the
+   repaired model; arithmetic is now true (the old 80/20 form gave 35, finding A2).
+10. Question, evidence, options, trade-offs; Unit 1's plan step grew into options and
+    trade-offs. Matches model.
+
+ERQs (derived answer, then rubric)
+1. Machine 3,000 x 12 = 36,000; interest 50,000 x 0.06 x 1 = 3,000; net 33,000 a year. Rubric
+   totals 6 and grades figures, comparison, ignored cost. Consistent.
+2. 80 x 1.30 = 104 grams; questions = survey who-and-how-many and the 30 percent base; honest
+   one-sentence version carries both bases. Rubric totals 6. Consistent.
+3. Two teachers take a 100-pupil school from ratio 50 to 25 (100/4: two teachers become four);
+   the bus moves 40 pupils. Rubric totals 6 and names the population each option serves.
+   Arithmetic true; the 100-pupil count is an explicit "for example" illustration.
+4. Canteen ledger profit with percentage, two-sentence recommendation, evaluation of what the
+   percentage adds. Rubric totals 7. Consistent.
+5. Course reflection on the Unit 1 checklist. Rubric totals 8. Consistent.
+
+Blueprint check (content-spec.md:553-556)
+- 10 MCQ / 10 RRQ / 5 ERQ: yes.
+- >=2 MCQ and >=2 RRQ per topic: 6.1 has MCQ 1-4 and RRQ 1-4; 6.2 has MCQ 5-7 and RRQ 5-7;
+  6.3 has MCQ 8-10 and RRQ 8-10. Yes.
+- MCQ Remember-Understand-Apply: tags present. RRQ Understand-Apply-Analyze: tags present.
+  ERQ Analyze-Evaluate: tags present; every ERQ rubric demands Analyze or higher.
+- Bloom tags read against the thinking required: MCQ-08 and RRQ-08 tag Apply, and both require
+  computing two rates and judging the base, so Apply is defensible; no tag contradicts the task.
+
+Result: 25/25 items recomputed, 25/25 agree with the supplied key and models. No conflicting
+key, no ambiguous distractor found, no arithmetic defect remaining.
