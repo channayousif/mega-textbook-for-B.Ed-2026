@@ -49,7 +49,7 @@ posting is a host action and crew branches merge in batches. Never edit it by ha
   is queued from 15:00 PKT when a dry collect finds deployed work not yet posted (any of claude,
   agy_claude, agy2_claude, claude_crew, codex or qwen may run it; it needs no MCP server). A publish run is
   queued when an approved post waits. Both run only in media hours (15:00-09:00 PKT, never in the owner's 09:00-15:00 office hours), and each
-  platform takes at most three posts a day about two hours apart (media-studio skill, "Pacing").
+  platform takes at most three posts a day (the daily update card has one extra slot of its own, D-2026-0112) about two hours apart (media-studio skill, "Pacing").
 - `crew post <id>` approves a post. The owner's first approved content post ends the pilot, and
   content roundups publish on their own after that. `crew reject-post <id> <note>` rejects one; its
   items return in the next roundup.

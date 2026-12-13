@@ -5495,3 +5495,16 @@ content-improvement loop with no further cycle.
   - Publishing to YouTube is unchanged: private first, then the owner's spot-check.
   - Course playlists are separate work (#1177).
   - No paid plan or new account is involved.
+
+## D-2026-0112 - The daily update card has its own posting slot on each platform
+
+**Date:** 2026-12-13. **Decided by:** the owner ("add a separate slot for daily update only").
+
+**Context:** social posting is capped at three posts a day per platform (D-2026-0100). On 2026-12-13
+two approved cross-posts and an earlier post used all three on Facebook and LinkedIn, so the daily
+update card was held until the next day.
+
+**Decision:** Facebook, Instagram and LinkedIn each get one extra post a day that only the daily update
+card (`kind: content`) may use. Cross-posts and feature posts keep the three. The most on a platform is
+now four posts a day. The two-hour gap, one post an hour and media hours are unchanged and count every
+post. If the dedicated slot is already used, a second card may use a free ordinary slot.

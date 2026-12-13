@@ -7,7 +7,7 @@ import { withinHours, limits as paceLimits } from '../media/pacing.mjs';
 export const SOCIAL_STAGE = 'social_roundup';
 // From the opening of media hours, 15:00 PKT (media hours are every hour except the owner's 09:00-15:00
 // office hours; owner, 2026-11-25), so the day's deployed work is posted that afternoon and evening.
-// Posting itself stays paced: 2 h gaps and 3 posts a day per platform.
+// Posting itself stays paced: 2 h gaps and 3 posts a day per platform, plus one slot for the daily card (D-2026-0112).
 export const ROUNDUP_HOUR_PKT = 15;
 
 /** The Pakistan date and hour of an instant. */

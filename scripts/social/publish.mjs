@@ -13,7 +13,7 @@ import { homedir } from 'node:os';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { update } from '../media/ledger.mjs';
-import { PaceHold } from '../media/pacing.mjs';
+import { PaceHold, DAILY_SLOT } from '../media/pacing.mjs';
 import * as actions from '../media/actions.mjs';
 import { LEDGER, loadLedger, captionFor, altText } from './updates.mjs';
 import { postImage } from '../notebook-studio/social-post.mjs';
@@ -76,7 +76,7 @@ export async function publishPost(id, platforms, { post = postImage, actionsFile
   const results = {};
   for (const platform of platforms) {
     if (p.platforms?.[platform]?.state === 'posted') { results[platform] = 'already posted'; continue; }
-    const args = { file, imageUrl, caption: captionFor(p, platform), altText: altText(p) }; // before the intent: a bad draft throws here, nothing sent
+    const args = { file, imageUrl, caption: captionFor(p, platform), altText: altText(p), ...(p.kind === 'content' ? { slot: DAILY_SLOT } : {}) }; // before the intent: a bad draft throws here, nothing sent
     const a = actions.begin('social.post', actionKey(id, platform), { post: id, platform }, { file: actionsFile });
     if (a.state === 'done') { results[platform] = { ...a.record.outcome, state: 'posted' }; continue; }
     if (a.state === 'unknown') {

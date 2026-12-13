@@ -141,7 +141,7 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
 | `youtube.upload` | 60 min (+0-15 min) | 1 | 4 |
 | `youtube.publish` (private to public) | 40 min (+0-10 min) | 1 | 6 |
 | `youtube.update` (later thumbnail, description or playlist edits) | 3 min (+0-2 min) | 10 | 30 |
-| `social.facebook`, `.instagram`, `.linkedin`, `.tiktok` | 2 h (+0-10 min) | 1 | 3 each |
+| `social.facebook`, `.instagram`, `.linkedin`, `.tiktok` | 2 h (+0-10 min) | 1 | 3 each, plus 1 for the daily update card on Facebook, Instagram and LinkedIn (D-2026-0112) |
 
 - Veo is counted in credits at submission (Flow charges then); everything else counts requests,
   successful or not.

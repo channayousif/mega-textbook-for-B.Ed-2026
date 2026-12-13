@@ -83,13 +83,18 @@ export const DEFAULTS = {
     'youtube.upload': { gapMs: 60 * MIN, jitterMs: 15 * MIN, perHourCount: 1, perDayCount: 4 },
     'youtube.publish': { gapMs: 40 * MIN, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 6 },
     'youtube.update': { gapMs: 3 * MIN, jitterMs: 2 * MIN, perHourCount: 10, perDayCount: 30 },
-    'social.facebook': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
-    'social.instagram': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
-    'social.linkedin': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
+    // dailySlot (D-2026-0112): one extra post a day kept for the daily update card only, so cross-posts
+    // and feature posts cannot use it up. The gap and hourly limits still count every post.
+    'social.facebook': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3, dailySlot: 1 },
+    'social.instagram': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3, dailySlot: 1 },
+    'social.linkedin': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3, dailySlot: 1 },
     'social.tiktok': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
   },
 };
 export const CHANNELS = Object.keys(DEFAULTS.channels);
+
+/** The daily update card's own quota name (D-2026-0112). */
+export const DAILY_SLOT = 'daily';
 
 /** Image producer names (producers/image.mjs) to pacing channels. */
 export const IMAGE_CHANNEL = { gemini: 'gemini.image', gemini2: 'gemini2.image', agy: 'agy.image', agy2: 'agy2.image', gflow: 'gflow.image', gflow2: 'gflow2.image', codex: 'codex.image', meta: 'meta.image' };
@@ -152,7 +157,7 @@ const count = (events, since) => events.filter((e) => e.at >= since).length;
  * Whether `channel` may spend `units` now. Pure: `events` are the channel's `{ at, units }` (ms).
  * Returns { ok: true, waitMs } (sleep that long first) or { ok: false, resetAt, reason }.
  */
-export function decide(channel, { units = 1, events = [], nowMs = Date.now(), lim = limits(), random = Math.random } = {}) {
+export function decide(channel, { units = 1, events = [], nowMs = Date.now(), lim = limits(), random = Math.random, slot = null } = {}) {
   const c = lim.channels[channel];
   if (!c) throw new Error(`unknown pacing channel ${channel}`);
   const iso = (ms) => new Date(ms).toISOString();
@@ -162,8 +167,14 @@ export function decide(channel, { units = 1, events = [], nowMs = Date.now(), li
   }
   const dayStart = pktDayStart(nowMs);
   const tomorrow = nextOpen(dayStart + 24 * HOUR, lim.hours);
-  if (c.perDayCount != null && count(events, dayStart) + 1 > c.perDayCount) {
-    return { ok: false, resetAt: iso(tomorrow), reason: `${channel}: daily cap of ${c.perDayCount} reached` };
+  // Which daily quota this call spends: the dedicated slot first, else the ordinary cap.
+  let used = null;
+  if (c.perDayCount != null) {
+    const today = events.filter((e) => e.at >= dayStart);
+    if (slot === DAILY_SLOT && today.filter((e) => e.slot === DAILY_SLOT).length < (c.dailySlot ?? 0)) used = DAILY_SLOT;
+    else if (today.filter((e) => e.slot !== DAILY_SLOT).length + 1 > c.perDayCount) {
+      return { ok: false, resetAt: iso(tomorrow), reason: `${channel}: daily cap of ${c.perDayCount} reached` };
+    }
   }
   if (c.perDayUnits != null) {
     let cap = c.perDayUnits;
@@ -193,7 +204,7 @@ export function decide(channel, { units = 1, events = [], nowMs = Date.now(), li
   const waitMs = Math.max(0, due - nowMs);
   if (waitMs > MAX_SLEEP_MS) return { ok: false, resetAt: iso(nextOpen(due, lim.hours)), reason: `${channel}: next call allowed at ${iso(due)}` };
   if (!withinHours(nowMs + waitMs, lim.hours)) return { ok: false, resetAt: iso(nextOpen(nowMs + waitMs, lim.hours)), reason: `${channel}: the gap runs past media hours` };
-  return { ok: true, waitMs };
+  return { ok: true, waitMs, ...(used ? { slot: used } : {}) };
 }
 
 // ------------------------------------------------------------------ ledger
@@ -201,27 +212,27 @@ export function decide(channel, { units = 1, events = [], nowMs = Date.now(), li
 function readLedger(file) { return readJson(file, {}); }
 
 export function events(channel, file = LEDGER_FILE()) {
-  return (readLedger(file)[channel] ?? []).map((e) => ({ at: Date.parse(e.at), units: e.units ?? 1 }));
+  return (readLedger(file)[channel] ?? []).map((e) => ({ at: Date.parse(e.at), units: e.units ?? 1, ...(e.slot ? { slot: e.slot } : {}) }));
 }
 
-export function paceRecord(channel, units = 1, { file = LEDGER_FILE(), nowMs = Date.now() } = {}) {
+export function paceRecord(channel, units = 1, { file = LEDGER_FILE(), nowMs = Date.now(), slot = null } = {}) {
   mkdirSync(dirname(file), { recursive: true });
   return withLock(file, () => {
     const all = readLedger(file);
     const keepFrom = nowMs - KEEP_DAYS * 24 * HOUR;
     for (const k of Object.keys(all)) all[k] = (all[k] ?? []).filter((e) => Date.parse(e.at) >= keepFrom);
-    (all[channel] ??= []).push({ at: new Date(nowMs).toISOString(), units });
+    (all[channel] ??= []).push({ at: new Date(nowMs).toISOString(), units, ...(slot ? { slot } : {}) });
     save(file, all);
     return all[channel].length;
   });
 }
 
 /** Check, check the result, sleep a short gap. Throws PaceHold when the call must wait longer. */
-export function paceCheck(channel, { units = 1, file = LEDGER_FILE(), nowMs = Date.now(), lim = limits(), random = Math.random, stops = readStops() } = {}) {
+export function paceCheck(channel, { units = 1, file = LEDGER_FILE(), nowMs = Date.now(), lim = limits(), random = Math.random, stops = readStops(), slot = null } = {}) {
   // An owner stop (Feature 040, #1094) holds the channel; re-checked hourly until "crew start".
   const g = stoppedBy(channel, stops);
   if (g) return { ok: false, resetAt: new Date(nowMs + HOUR).toISOString(), reason: `${channel}: stopped by the owner ("crew start ${g}" lifts it)` };
-  return decide(channel, { units, events: events(channel, file), nowMs, lim, random });
+  return decide(channel, { units, events: events(channel, file), nowMs, lim, random, slot });
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -243,7 +254,7 @@ export function statusLines({ file = LEDGER_FILE(), nowMs = Date.now(), lim = li
     const ev = events(ch, file);
     const c = lim.channels[ch];
     const d = decide(ch, { units: c.perDayUnits ? 10 : 1, events: ev, nowMs, lim, random: () => 0 });
-    const used = c.perDayUnits != null ? `${sum(ev, day)}/${c.perDayUnits} credits today, ${sum(ev, cycleStart(nowMs, lim.cycleDay))}/${c.monthlyPool} this cycle` : `${count(ev, day)}/${c.perDayCount} today`;
+    const used = c.perDayUnits != null ? `${sum(ev, day)}/${c.perDayUnits} credits today, ${sum(ev, cycleStart(nowMs, lim.cycleDay))}/${c.monthlyPool} this cycle` : `${count(ev, day)}/${c.perDayCount + (c.dailySlot ?? 0)} today`;
     return `${ch.padEnd(17)} ${used.padEnd(42)} ${d.ok ? (d.waitMs ? `next in ${Math.round(d.waitMs / 1000)} s` : 'ready') : `held until ${d.resetAt}`}`;
   });
 }

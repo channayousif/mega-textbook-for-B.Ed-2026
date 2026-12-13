@@ -84,7 +84,11 @@ export function dailyRoom(channel, evs, lim, nowMs = Date.now()) {
   const c = lim.channels?.[channel];
   if (!c) return false;
   const today = evs.filter((e) => e.at >= pktDayStart(nowMs));
-  if (c.perDayCount != null && today.length >= c.perDayCount) return false;
+  // A channel with a dedicated daily-update slot (D-2026-0112) has room while either quota does.
+  if (c.perDayCount != null) {
+    const daily = today.filter((e) => e.slot === 'daily').length;
+    if (today.length - daily >= c.perDayCount && daily >= (c.dailySlot ?? 0)) return false;
+  }
   // Veo's monthly pool is left to the producer (pacing.mjs decide), which holds the job if it bites.
   if (c.perDayUnits != null && today.reduce((s, e) => s + (e.units ?? 1), 0) >= c.perDayUnits) return false;
   return true;
@@ -95,7 +99,7 @@ export function dailyUse(channel, evs, lim, nowMs = Date.now()) {
   const c = lim.channels?.[channel] ?? {};
   const today = evs.filter((e) => e.at >= pktDayStart(nowMs));
   if (c.perDayUnits != null) return { used: today.reduce((s, e) => s + (e.units ?? 1), 0), cap: c.perDayUnits, unit: 'credits' };
-  return { used: today.length, cap: c.perDayCount ?? null, unit: 'calls' };
+  return { used: today.length, cap: c.perDayCount != null ? c.perDayCount + (c.dailySlot ?? 0) : null, unit: 'calls' };
 }
 
 /**
