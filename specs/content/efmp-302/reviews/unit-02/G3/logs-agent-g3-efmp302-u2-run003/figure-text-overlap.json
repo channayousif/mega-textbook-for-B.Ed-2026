@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T08:26:09.850Z",
+  "base": "https://textbook.com.pk",
+  "browser": "chromium 149.0.7827.0",
+  "method": "served bytes sha256-matched, inlined at viewBox size, getBBox pairwise, canvas ink-intersection per overlapping pair",
+  "results": [
+    {
+      "label": "fig-U2-1.light.svg",
+      "viewBox": "780x480",
+      "textCount": 34,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-1.dark.svg",
+      "viewBox": "780x480",
+      "textCount": 34,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-2.light.svg",
+      "viewBox": "780x500",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-2.dark.svg",
+      "viewBox": "780x500",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-3.light.svg",
+      "viewBox": "780x480",
+      "textCount": 34,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-3.dark.svg",
+      "viewBox": "780x480",
+      "textCount": 34,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-4.light.svg",
+      "viewBox": "780x500",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [
+        {
+          "a": "Where judgement",
+          "b": "is required",
+          "gap": 1
+        }
+      ],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-4.dark.svg",
+      "viewBox": "780x500",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [
+        {
+          "a": "Where judgement",
+          "b": "is required",
+          "gap": 1
+        }
+      ],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-5.light.svg",
+      "viewBox": "780x460",
+      "textCount": 24,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-5.dark.svg",
+      "viewBox": "780x460",
+      "textCount": 24,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-6.light.svg",
+      "viewBox": "780x440",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-6.dark.svg",
+      "viewBox": "780x440",
+      "textCount": 16,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-7.light.svg",
+      "viewBox": "780x480",
+      "textCount": 35,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-7.dark.svg",
+      "viewBox": "780x480",
+      "textCount": 35,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-8.light.svg",
+      "viewBox": "780x480",
+      "textCount": 31,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    },
+    {
+      "label": "fig-U2-8.dark.svg",
+      "viewBox": "780x480",
+      "textCount": 31,
+      "bboxPairs": [],
+      "nearMisses": [],
+      "wmTextOverlaps": [],
+      "wmRectHits": [
+        {
+          "tag": "rect",
+          "cls": "bg",
+          "ix": 93,
+          "iy": 13
+        }
+      ],
+      "collisions": [],
+      "servedMatchesCommitted": true
+    }
+  ],
+  "summary": {
+    "filesChecked": 16,
+    "servedMismatch": 0,
+    "bboxOverlapPairsTotal": 0,
+    "inkCollisionsTotal": 0,
+    "nearMissTotal": 2,
+    "wmTextOverlapsTotal": 0
+  }
+}
