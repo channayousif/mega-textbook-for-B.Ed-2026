@@ -1,0 +1,96 @@
+{
+ "id": "guhq-400",
+ "kind": "course",
+ "recipe": {
+  "name": "teaser",
+  "version": 4
+ },
+ "course_code": "GUHQ-400",
+ "semester": 4,
+ "title": {
+  "en": "Fehm-e-Quran - II (GUHQ-400)",
+  "ur": "فہمِ قرآن - II (GUHQ-400)"
+ },
+ "sources": [
+  "docs/semester-4/guhq-400/course-overview.mdx",
+  "catalog/courses.json",
+  "docs/semester-4/guhq-400/unit-01/topic-01.mdx",
+  "docs/semester-4/guhq-400/unit-01/topic-02.mdx",
+  "docs/semester-4/guhq-400/unit-01/topic-03.mdx",
+  "docs/semester-4/guhq-400/unit-02/topic-02.mdx",
+  "docs/semester-4/guhq-400/unit-02/topic-03.mdx",
+  "docs/semester-4/guhq-400/unit-03/topic-04.mdx"
+ ],
+ "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government degree-college classroom for women: the same woman teacher, the same group of B.Ed student teachers in modest dress with dupattas covering the hair, the same whitewashed walls, one plain green blackboard with no writing, wooden desks. Modest dress throughout. No maps, flags, emblems or national symbols, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; notebooks, papers and screens are plain, unmarked and unreadable. In shots 1 and 7 the on-screen presenter speaks to the camera; in shots 2-6 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+ "narrator": {
+  "name": "presenter and voice-over",
+  "description": "On screen in shots 1 and 7: a confident young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-6: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+ },
+ "shots": [
+  {
+   "n": 1,
+   "beat": "hook",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta covering her hair closes a plain unmarked notebook on her desk and looks up thoughtfully, then turns to the camera with a warm smile; soft and blurred behind her sit B.Ed student teachers in modest dress with dupattas covering their hair at wooden desks; quick push-in to a close-up."
+  },
+  {
+   "n": 2,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a close group of B.Ed student teachers in modest dress with dupattas covering their hair, mouths closed and listening, sit at wooden desks with plain unmarked notebooks; a woman tutor in a cream dupatta, mouth closed, leans in and points with a pencil to one notebook page; every page is blurred and unreadable; smooth dolly shot along the row of desks from the tutor's pencil to the students' faces."
+  },
+  {
+   "n": 3,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a woman tutor in a cream dupatta, mouth closed, stands at the front beside a wooden desk and raises one hand in a clear stop gesture toward a small group of B.Ed student teachers in modest dress with dupattas covering their hair, who nod with mouths closed and settle back to listen; no readable writing anywhere; tracking shot that follows the tutor's raised hand and then pans across the listening faces."
+  },
+  {
+   "n": 4,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a woman tutor in a cream dupatta, mouth closed, holds up two plain unmarked cards side by side, one in each hand, while two B.Ed student teachers in modest dress with dupattas covering their hair at a wooden desk, mouths closed, point to one card and then to the other and look at each other in discussion; all cards are blank and unreadable; slow orbit shot around the tutor's hands and the two cards."
+  },
+  {
+   "n": 5,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a close group of B.Ed student teachers in modest dress with dupattas covering their hair, mouths closed, sit in pairs at wooden desks and arrange small plain unmarked blank cards into two separate piles on the desk, one pile of two cards and a larger pile of several cards, then one student slides a card from the larger pile into the small pile and the pair nods; rising crane shot over the pairs that ends looking down on the two piles of cards."
+  },
+  {
+   "n": 6,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a woman tutor in a cream dupatta, mouth closed, stands beside a wooden desk and gestures with an open hand toward three B.Ed student teachers in modest dress with dupattas covering their hair who sit together, mouths closed, each with a plain unmarked notebook, and the three students speak one after another in turn while the tutor nods; handheld shot that moves in a gentle arc from the tutor to the three students."
+  },
+  {
+   "n": 7,
+   "beat": "value",
+   "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta covering her hair stands at the front desk with a plain unmarked notebook open in one hand, closes it and turns to the camera with a bright inviting smile; soft and blurred behind her B.Ed student teachers in modest dress with dupattas covering their hair raise their hands at wooden desks; gentle push-in to a close-up."
+  }
+ ],
+ "locales": {
+  "ur": {
+   "narration": [
+    "قرآن پڑھ لیا، مگر اسے سمجھنا بھی آتا ہے؟ یہ کورس اسی سوال کا جواب ہے۔",
+    "present tense کا فعل اپنے فاعل کو شروع سے بتاتا ہے، اور آخر کی علامت عدد و جنس۔",
+    "منع کرنے والا لا ہمیشہ نبے۔ لا کے بعد فعل jussive ہو تو وہی منع ہے۔",
+    "مشکل یہ کہ ہر لا منع نہیں۔ لا کے بعد فعل marfūʿ ہو تو وہ صرف نفی ہے۔",
+    "dual کے لیے -ا- اور جمع کے لیے -و- لگتا ہے۔",
+    "آخر میں چار عظیم themes: توحید، نبوت، آخرت اور ادب۔",
+    "چار units، ہر ایک کے ساتھ ترجمے کی مشق۔ چاروں کے امتحانی سوال بھی ملیں گے۔"
+   ],
+   "end_card": {
+    "headline": "فہمِ قرآن - II (GUHQ-400)",
+    "cta": "پورا کورس مفت پڑھیں"
+   },
+   "youtube_title": "قرآن پڑھنا تمہارے لیے کم ہے؟ فہمِ قرآن | GUHQ-400",
+   "keywords": [
+    "Fehm-e-Quran",
+    "فہمِ قرآن",
+    "Quranic Arabic",
+    "قرآنی عربی",
+    "Quranic grammar",
+    "B.Ed notes Urdu",
+    "بی ایڈ",
+    "Arabic present tense",
+    "GUHQ-400"
+   ],
+   "course_summary": "سمسٹر 4 کا یہ کورس Fehm-e-Quran I (GUHQ-301) کے بعد چلتا ہے اور آپ کو قرآن پڑھنے سے آگے بڑھا کر اسے سمجھنے کی طرف لے جاتا ہے۔ آپ present tense گہرائی سے پڑھیں گے، نفی کا فعل، شرطیہ جملے، تفسیری مصدر، دو خاص لامیں، اور passive voice۔ یہ کورس اصل متن کے ساتھ مختصر آیات کے ترجمے کی مشق بھی کرواتا ہے۔"
+  }
+ }
+}
