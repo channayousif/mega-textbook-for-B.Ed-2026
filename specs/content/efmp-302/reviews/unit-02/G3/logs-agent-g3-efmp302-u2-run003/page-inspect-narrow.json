@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "base": "https://textbook.com.pk",
+  "generated_at": "2026-12-13T08:52:11.453Z",
+  "method": "production render, networkidle, no scroll; document scrollWidth - innerWidth; every element whose scrollWidth exceeds clientWidth, with its hydration attributes",
+  "pages": [
+    {
+      "viewport": "390x844",
+      "page": "index",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": []
+    },
+    {
+      "viewport": "390x844",
+      "page": "topic-01",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-1",
+          "cw": 305,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-2",
+          "cw": 358,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": []
+    },
+    {
+      "viewport": "390x844",
+      "page": "topic-02",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-3",
+          "cw": 305,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-4",
+          "cw": 358,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": []
+    },
+    {
+      "viewport": "390x844",
+      "page": "topic-03",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-5",
+          "cw": 305,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-6",
+          "cw": 358,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": [
+        {
+          "cw": 358,
+          "sw": 386,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "page": "topic-04",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-7",
+          "cw": 305,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-8",
+          "cw": 358,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": []
+    },
+    {
+      "viewport": "390x844",
+      "page": "unit-assessment",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": [
+        {
+          "cw": 358,
+          "sw": 533,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 358,
+          "sw": 543,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 358,
+          "sw": 580,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 358,
+          "sw": 532,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 358,
+          "sw": 560,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "page": "unit-teacher-notes",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": []
+    },
+    {
+      "viewport": "320x700",
+      "page": "index",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": []
+    },
+    {
+      "viewport": "320x700",
+      "page": "topic-01",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-1",
+          "cw": 235,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-2",
+          "cw": 288,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": [
+        {
+          "cw": 249,
+          "sw": 270,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "320x700",
+      "page": "topic-02",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-3",
+          "cw": 235,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-4",
+          "cw": 288,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": [
+        {
+          "cw": 249,
+          "sw": 283,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "320x700",
+      "page": "topic-03",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-5",
+          "cw": 235,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-6",
+          "cw": 288,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": [
+        {
+          "cw": 288,
+          "sw": 386,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 249,
+          "sw": 274,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "320x700",
+      "page": "topic-04",
+      "overflow": 0,
+      "figScroll": [
+        {
+          "id": "fig-U2-7",
+          "cw": 235,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        },
+        {
+          "id": "fig-U2-8",
+          "cw": 288,
+          "sw": 780,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable figure, scroll sideways to see the whole diagram"
+        }
+      ],
+      "tblScroll": [
+        {
+          "cw": 249,
+          "sw": 267,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "320x700",
+      "page": "unit-assessment",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": [
+        {
+          "cw": 288,
+          "sw": 533,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 288,
+          "sw": 543,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 288,
+          "sw": 580,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 288,
+          "sw": 532,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        },
+        {
+          "cw": 288,
+          "sw": 560,
+          "tabindex": "0",
+          "role": "region",
+          "aria": "Scrollable table, scroll sideways to see all columns"
+        }
+      ]
+    },
+    {
+      "viewport": "320x700",
+      "page": "unit-teacher-notes",
+      "overflow": 0,
+      "figScroll": [],
+      "tblScroll": []
+    }
+  ]
+}

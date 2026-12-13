@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "base": "https://textbook.com.pk",
+  "viewport": "680x960 print media",
+  "generated_at": "2026-12-13T08:52:47.064Z",
+  "pages": [
+    {
+      "page": "index",
+      "clipped": [],
+      "answerHeadings": []
+    },
+    {
+      "page": "topic-01",
+      "clipped": [],
+      "answerHeadings": []
+    },
+    {
+      "page": "topic-02",
+      "clipped": [],
+      "answerHeadings": []
+    },
+    {
+      "page": "topic-03",
+      "clipped": [],
+      "answerHeadings": []
+    },
+    {
+      "page": "topic-04",
+      "clipped": [],
+      "answerHeadings": []
+    },
+    {
+      "page": "unit-assessment",
+      "clipped": [],
+      "answerHeadings": [
+        "Answers and marking guidance​"
+      ]
+    },
+    {
+      "page": "unit-teacher-notes",
+      "clipped": [],
+      "answerHeadings": [
+        "Marking the unit assessment​"
+      ]
+    }
+  ]
+}
