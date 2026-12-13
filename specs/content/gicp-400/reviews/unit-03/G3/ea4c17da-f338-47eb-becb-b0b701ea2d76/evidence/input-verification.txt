@@ -1,0 +1,25 @@
+# Input verification (G3 evidence)
+
+Reviewer: agent:claude-crew
+Run ID: ea4c17da-f338-47eb-becb-b0b701ea2d76
+Date: 2026-12-13
+
+Bundle: specs/content/gicp-400/reviews/unit-03/G3/ea4c17da-f338-47eb-becb-b0b701ea2d76/bundle/manifest.json
+Preparation: node scripts/review-evidence.mjs prepare GICP-400 3 G3 <bundle>
+Prepared inputs: 95
+Recompute: node -e inputManifest(root,'GICP-400',3,'G3')
+Missing: none; extra: none; changed: none (see manifest-recompute.txt).
+Working tree at preparation: clean (git status --porcelain empty).
+Skill digest: eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b (matches bundle).
+
+Author run identity: crew/gicp-400-u03-author (commit 4a904f85203432f66c7c4069da4a1684f53e3f9b,
+  commit subject 'crew: gicp-400-u03-author (author, codex)').
+Reviewer run identity: ea4c17da-f338-47eb-becb-b0b701ea2d76 (this session).
+Reviewer agent: agent:claude-crew.
+Model: LongCat-2.5.
+Reviewed commit: 74233ba533ac6e68d5d5240a7cb154158864d294 (74233ba533ac6e68d5d5240a7cb154158864d294).
+
+The reviewer did not author or translate this unit. The bundle was prepared locally over
+a clean committed tree because no parent handoff bundle was supplied; the manifest was
+recomputed and matches exactly. The author identity is reconstructed from the committed
+author job and commit, not from a coordinator attestation.

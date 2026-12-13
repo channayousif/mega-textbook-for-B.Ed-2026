@@ -1,0 +1,112 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+{
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/gicp-400/unit-04",
+  "results": [
+    {
+      "slug": "index",
+      "before": [],
+      "after": []
+    },
+    {
+      "slug": "topic-01",
+      "before": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-1.svg",
+          "natural": "190x150",
+          "top": 678,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-2.svg",
+          "natural": "0x0",
+          "top": 4806,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-1.svg",
+          "natural": "190x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-2.svg",
+          "natural": "203x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "topic-02",
+      "before": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-3.svg",
+          "natural": "173x150",
+          "top": 602,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-4.svg",
+          "natural": "0x0",
+          "top": 7229,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-3.svg",
+          "natural": "173x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-4.svg",
+          "natural": "176x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "topic-03",
+      "before": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-5.svg",
+          "natural": "195x150",
+          "top": 678,
+          "vh": 900
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-6.svg",
+          "natural": "0x0",
+          "top": 5628,
+          "vh": 900
+        }
+      ],
+      "after": [
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-5.svg",
+          "natural": "195x150",
+          "complete": true,
+          "shown": true
+        },
+        {
+          "src": "/img/figures/gicp-400/unit-04/fig-U4-6.svg",
+          "natural": "195x150",
+          "complete": true,
+          "shown": true
+        }
+      ]
+    },
+    {
+      "slug": "unit-assessment",
+      "before": [],
+      "after": []
+    }
+  ]
+}
+
+unresolvedNotLoaded=0

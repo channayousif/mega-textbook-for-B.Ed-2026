@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "course_code": "EFPG-402",
+  "unit_no": 3,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-4/efpg-402/unit-03",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "topic-04",
+    "topic-05",
+    "topic-06",
+    "topic-07",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U3-1",
+    "fig-U3-2",
+    "fig-U3-3",
+    "fig-U3-4",
+    "fig-U3-5",
+    "fig-U3-6",
+    "fig-U3-7",
+    "fig-U3-8",
+    "fig-U3-9",
+    "fig-U3-10",
+    "fig-U3-11",
+    "fig-U3-12",
+    "fig-U3-13",
+    "fig-U3-14"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-02: visible image did not load: /img/figures/efpg-402/unit-03/fig-U3-4.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-13T13:14:00.910Z"
+}

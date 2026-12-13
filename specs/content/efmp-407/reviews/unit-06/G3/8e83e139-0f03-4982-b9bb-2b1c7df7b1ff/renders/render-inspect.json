@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-407",
+  "unit_no": 6,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/efmp-407/unit-06",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U6-1",
+    "fig-U6-2",
+    "fig-U6-3",
+    "fig-U6-4",
+    "fig-U6-5",
+    "fig-U6-6"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/efmp-407/unit-06/fig-U6-2.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-13T13:09:51.333Z"
+}

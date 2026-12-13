@@ -1,0 +1,9 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/gicp-400/unit-03/fig-U3-1.svg (780x550, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-2.svg (780x650, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-3.svg (780x750, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-4.svg (780x650, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-1.dark.svg (780x550, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-2.dark.svg (780x650, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-3.dark.svg (780x750, widest text ends at 756.4, wordmark at 663.7)
+✓ static/img/figures/gicp-400/unit-03/fig-U3-4.dark.svg (780x650, widest text ends at 756.4, wordmark at 663.7)
