@@ -4,12 +4,12 @@ title: crew review_en EFMP-301 unit 3
 stage: misc
 date: 2026-12-13
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-301
 branch: crew/efmp-301-u03-review_en-r1
 user: crew
 command: crew review_en
-labels: ["crew", "claude", "review_en"]
+labels: ["crew", "claude_crew", "review_en"]
 links:
   spec: specs/content/efmp-301/content-spec.md
   ticket: null
@@ -18,7 +18,50 @@ links:
 files:
  - history/prompts/efmp-301/crew-efmp-301-u03-review_en-r1.misc.prompt.md
  - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1.json
- - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/advisory-tracker-row.md
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/assessment-solutions.md
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/limitations.md
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/asset-identity.txt
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check-content.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_bloom-bands.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_concept-graph.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_depth-gate.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_docs-sync.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_figures.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_no-answer-keys.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_no-em-dash.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/check_svg-style.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/measure-figure-text-ci-fonts.txt
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/measure-figure-text.txt
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/render-verify.txt
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/svg-accessibility.txt
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/logs/validate_content.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/make-report.mjs
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/manifest.json
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/desktop-index-lastfigure.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/desktop-topic-01-lastfigure.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/desktop-topic-02-lastfigure.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/desktop-topic-03-lastfigure.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/desktop-topic-04-lastfigure.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render-verify/render-verify.json
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-index.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-topic-01.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-topic-02.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-topic-03.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-topic-04.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-unit-assessment.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/desktop-unit-teacher-notes.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-index.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-topic-01.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-topic-02.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-topic-03.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-topic-04.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-unit-assessment.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/narrow360-unit-teacher-notes.png
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/render-inspect.json
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/render/render-inspect.log
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/source-verification.md
+ - specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1/summary.md
 tests:
  - npm run check:content
 ---
@@ -51,32 +94,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Produced an independent G3 advisory review of EFMP-301 Unit 3 with a validated evidence report, a carry-forward audit of the latest report, production render and glyph evidence, and an advisory tracker row. Disposition: escalate.
+Added an independent, evidence-backed G3 advisory review of EFMP-301 Unit 3 (report JSON plus logs, production renders, glyph and asset evidence, and PHR) that confirms the prior blocking repairs, flags the RRQ 10 marking-guidance clause that contradicts the Amjad vignette, and escalates with an advisory tracker row.
 
 ## Outcome
 
-- Impact: review_en for EFMP-301 Unit 3 by claude (attempt r1, second and last cycle).
-- Tests: npm run check:content passed (14/14) in the job worktree; report validated with `node scripts/review-evidence.mjs validate`.
-- Files: 45 file(s), listed above (report JSON, review subfolder with logs, renders, render-verify, source and assessment evidence, and this PHR).
+- Impact: review_en for EFMP-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 46 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Recorded Unit 3's independent G3 advisory review at specs/content/efmp-301/reviews/unit-03/G3/crew-efmp-301-u03-review_en-r1.json with its evidence folder; no unit prose, tracker, registry or publication state was changed.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this branch certifies nothing. The prior round's blocking findings were substantively repaired, but the RRQ 10 repair left a clause that contradicts Topic 3.4's Amjad description; disposition escalate because the ADR-0019 cycle limit is exhausted.
-- Pending / next owner: crew lead / owner (rule on the one-clause RRQ 10 repair or authorise a bounded fix, then a fresh independent review). Render/provenance are now evidenced; the remaining owner items are the RRQ 10 clause and the advisory metadata wording.
+- Shipped / changed: Added an independent, evidence-backed G3 advisory review of EFMP-301 Unit 3 (report JSON plus logs, production renders, glyph and asset evidence, and PHR) that confirms the prior blocking repairs, flags the RRQ 10 marking-guidance clause that contradicts the Amjad vignette, and escalates with an advisory tracker row.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Advisory tracker row is supplied as an artifact for parent insertion (advisory-tracker-row.md).
-  - The production render was inspected at 1280/360/A4; the single render-inspect defect is the known lazy-load false positive (fig-U3-3), cleared by logs/render-verify.txt.
-  - Advisories: sources/unit-03.md preamble overstates the IAE booklet and the seifert-hk equivalence; spiral curriculum and ZPD lack bound passages; the approved "reinforcement is bribes" misconception is not named; bare-URL Further reading links.
+  - Owner ruling needed on the one-clause RRQ 10 repair ("copying" -> "reward for copying", EN+UR at unit-assessment.mdx:226-228 / i18n UR:150), or authorise a bounded fix, then a fresh independent review; the cycle limit is exhausted.
+  - Advisories for the next pass: sources/unit-03.md:7-12 preamble still says the prose rests on the IAE booklet and asserts a seifert-hk Chapter 2 equivalence; spiral curriculum (topic-02.mdx:118-122) and the ZPD definition (topic-04.mdx:69-75) have no bound passage; the approved "reinforcement is bribes" misconception is never named; bare-URL Further reading links.
+  - No dev server was started and none is left running; `static/content-status.json` was regenerated before `check:content` and is git-ignored; branch has exactly one commit and is not pushed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; review-evidence validate PASS (disposition escalate)
-- Prompt variant (if applicable): crew brief v1 (review_en-r1)
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
