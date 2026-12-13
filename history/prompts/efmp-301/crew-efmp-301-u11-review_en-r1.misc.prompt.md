@@ -16,14 +16,11 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-301/crew-efmp-301-u11-review_en-r1.misc.prompt.md
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213.json
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/advisory-tracker-row.md
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/assessment-solutions.md
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/limitations.md
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/make-report.mjs
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/manifest.json
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/prior-findings.md
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/summary.md
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/build-content-status.log
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/check-content.log
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/check:depth-gate.log
@@ -35,8 +32,9 @@ files:
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/measure-figure-text.log
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/render-review.txt
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/logs/validate:content.log
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/render-inspect.json
- - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/render-inspect.log
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/make-report.mjs
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/manifest.json
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/prior-findings.md
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/desktop-index.png
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/desktop-topic-01.png
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/desktop-topic-02.png
@@ -47,6 +45,9 @@ files:
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/narrow360-topic-02.png
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/narrow360-unit-assessment.png
  - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/narrow360-unit-teacher-notes.png
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/render-inspect.json
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/render/render-inspect.log
+ - specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213/summary.md
  - specs/content/efmp-301/tasks.md
 tests:
  - npm run check:content
@@ -83,29 +84,30 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added a fresh advisory G3 cycle-2 review of EFMP-301 Unit 11 with disposition `pass`, verified every finding of the latest report against the current bytes, recorded the production render inspection (0 defects, 10 PNGs), and appended the advisory tracker row.
+Added the independent advisory G3 cycle-2 review of EFMP-301 Unit 11 (disposition pass, 30 hashed evidence artifacts including 10 production render PNGs), verified every prior finding as resolved or stale, and appended the advisory tracker row, all committed as `7ad6cd6e0`.
 
 ## Outcome
 
 - Impact: review_en for EFMP-301 Unit 11 by claude_crew (attempt 1).
-- Tests: `npm run check:content` (14 gates) passed; `measure-figure-text` exited 0 on all 16 SVGs with default and `--ci-fonts`; `render-inspect` exit 0; report `validate` exit 0.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 33 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added `specs/content/efmp-301/reviews/unit-11/G3/crew-cycle2-20261213.json` (disposition `pass`, advisory) with its evidence folder, and appended the advisory Unit 11 G3 row to `specs/content/efmp-301/tasks.md`.
-- Decisions the team must respect: G3 stays advisory and unticked; the reviewer is `agent:claude`; no signature, registration or certification is claimed. The latest prior report (`20261122T175629Z-g3-desk-6dad3d4a.json`) is an invalid owner-desk artifact whose findings were stale against the bytes it bound.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path); owner adjudication of the residual advisories.
+- Shipped / changed: Added the independent advisory G3 cycle-2 review of EFMP-301 Unit 11 (disposition pass, 30 hashed evidence artifacts including 10 production render PNGs), verified every prior finding as resolved or stale, and appended the advisory tracker row, all committed as `7ad6cd6e0`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - This is ADR-0019 cycle 2 of 2; no third cycle. Residual items are owner/qualification handoffs: qualified subject confirmation of the clinical/referral interpretation, the commit-not-session provenance, a `who2026.md` U11-2 declaration drift, an uncited superlative at `topic-01.mdx:109-111`, and the "one-demand rule" wording.
-  - G3 remains open and unsigned; the trusted signing host and owner-labelled qualification are still required before certification.
+  - G3 cycle 2 of 2 is complete and advisory; the prior 20261122 desk report is invalid (missing author_run_id/model/evidence_manifest) and should not be treated as a review of record.
+  - Residual owner items, none blocking: qualified subject confirmation of the clinical/referral interpretation (who2000.md:80-86), commit-not-session author provenance, `who2026.md:25` U11-2 declaration drift, the uncited superlative at `topic-01.mdx:109-111`, and the "one-demand rule" vs "the one demand that matters" wording.
+  - Rendered input identity is current (deployed `f0b5147c…` equals HEAD on the unit English dir and figures); `render-inspect` covers desktop 1280x900, narrow 360x780 and A4 print emulation with `--no-pdf`.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; review-evidence validate PASS; render-inspect 0 defects
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
