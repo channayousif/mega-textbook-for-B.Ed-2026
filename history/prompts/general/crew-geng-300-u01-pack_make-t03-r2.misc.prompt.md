@@ -1,6 +1,6 @@
 ---
 id: crew-geng-300-u01-pack_make-t03-r2
-title: GENG-300 U1 T3 pack_make r2: Shorts approval recorded, 3/5 Shorts rendered, static and metadata done
+title: GENG-300 U1 T3 pack_make r2: Shorts approval recorded, 4/5 Shorts rendered, static and metadata done
 stage: misc
 date: 2026-12-13
 surface: agent
@@ -69,7 +69,9 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 The highlights.json sha256 matched `f0dc7c77...aaedf`, so the owner's approval was recorded: `"approved": true` on exactly short-01..short-05, nothing else.
 
-`pack.mjs status` opened at shorts 0/5 (intake, angle, script, notebooklm 4/4, longform done; flow skipped). Cut all five narration slices from `longform.gemini.mp4` on spoken-word boundaries (short-01 47.36-80.06, short-02 110.74-137.32, short-03 202.92-236.92, short-04 262.78-300.01, short-05 369.60-408.10; each 23-39 s). Rendered short-01, short-02 and short-03 with Gemini Task (Neon, `pack-short` skill, the four cast reference PNGs, cast roles pre-answered in the prompt) and framed each with `frame.mjs --closer "Free notes and slides: textbook.com.pk"`. All three are 1080x1920, 30 fps, H.264/AAC, about -14 LUFS. The fourth Task hit the `gemini.task` hourly cap (3/hour), which holds until 2026-12-13T01:18:34.486Z.
+`pack.mjs status` opened at shorts 0/5 (intake, angle, script, notebooklm 4/4, longform done; flow skipped). Cut all five narration slices from `longform.gemini.mp4` on spoken-word boundaries (short-01 47.36-80.06, short-02 113.68-137.32, short-03 202.92-236.92, short-04 262.78-300.01, short-05 369.60-408.10; each 24-39 s). Rendered short-01, short-03, short-04 and short-05 with Gemini Task (Neon, `pack-short` skill, the four cast reference PNGs, cast roles pre-answered in the prompt) and framed each with `frame.mjs --closer "Free notes and slides: textbook.com.pk"`. All four are 1080x1920, 30 fps, H.264/AAC, about -14 LUFS, 35.8 s to 41.6 s.
+
+short-02's first render was built from a slice that opened on the partial word "gap"; its window was corrected in `highlights.json`, `metadata.json` and the cut plan to 113.68-137.32 ("source" to "language.") and the slice re-cut, but the re-render had not run when the `gemini.task` daily cap of 10 stopped the run at 2026-12-13T01:42:29Z (next 2026-12-13T19:00:00Z). short-02 is the one Short still to render.
 
 Carried the next stages the status names while the cap held. Static: `deck.en.pdf` optimised with ghostscript `/screen` (4.4 MB to 589 KB, 5 pages, all five pages re-read), `mindmap.png` and `infographic.png` converted to WebP q82 at 1600 px wide (49 KB and 209 KB), all three checked against the topic page. Metadata: `metadata.mjs draft --words longform.en.words.json`, then the chapters timed by hand from the word stream (the draft left 6 untimed because the block openings are paraphrased), `lesson_url` set, front-matter quotes unescaped, `uses_elevenlabs: true`, subtitles en checked plus ur/hi/es draft. Subtitles: translated the checked English SRT (128 cues) into Urdu, Hindi and Spanish through the Workers AI text model, same cue numbers and timestamps, marked draft in metadata.
 
@@ -77,27 +79,27 @@ Carried the next stages the status names while the cap held. Static: `deck.en.pd
 
 ## Outcome
 
-- ✅ Impact: GENG-300 Unit 1 Topic 3 now has 3 of its 5 approved Shorts rendered and framed, all three static assets placed, and a metadata pack that passes every check, so the pack's remaining crew work is the last two Shorts and the owner's QA.
-- 🧪 Tests: `npm run check:content` 14/14 pass (no new finding against origin/main); `metadata.mjs check` all pass; `pack.mjs sync` 32 review files; `check-studio-manifest` 4 OK.
-- 📁 Files: `highlights.json` (approved flags), `metadata.json`, `static/studio/geng-300/unit-01/topic-03/{deck.en.pdf,mindmap.en.webp,infographic.en.webp}`, this PHR. Media and subtitle SRTs stay in `~/studio-media/packs/...` (never committed).
-- 🔁 Next prompts: render short-04 and short-05 after 2026-12-13T01:18:34Z, then QA (owner), then pack_finish's site embed.
+- ✅ Impact: GENG-300 Unit 1 Topic 3 now has 4 of its 5 approved Shorts rendered and framed, all three static assets placed, and a metadata pack that passes every check, so the pack's remaining crew work is the last Short (short-02 re-render) and the owner's QA.
+- 🧪 Tests: `npm run check:content` 14/14 pass (no new finding against origin/main); `metadata.mjs check` all pass; `pack.mjs sync` 33 review files; `check-studio-manifest` 4 OK.
+- 📁 Files: `highlights.json` (approved flags, short-02 window corrected), `metadata.json`, `static/studio/geng-300/unit-01/topic-03/{deck.en.pdf,mindmap.en.webp,infographic.en.webp}`, this PHR. Media and subtitle SRTs stay in `~/studio-media/packs/...` (never committed).
+- 🔁 Next prompts: render short-02 from the corrected slice after 2026-12-13T19:00:00Z, then QA (owner), then pack_finish's site embed.
 - 🧠 Reflection: the transcript's ASR errors ("her people" for "her pupils", "descus"/"filmus" for "deskes"/"filmes", spaced hyphens in "spelling -to -sound") were corrected against the topic page before each Task prompt, so the on-screen captions carry the correct words.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: owner Shorts approval recorded on short-01..05; short-01, short-02, short-03 rendered, framed and playable at `~/studio-media/packs/geng-300/unit-01/topic-03/shorts/short-NN.mp4`; static stage 3/3; metadata stage done with all checks passing.
-- Decisions the team must respect: the cut windows are the hand-placed `highlights.json` spans, re-cut on the exact first and last spoken word, so a Short never opens mid-word. Shorts are cut from `longform.gemini.mp4` (no logo bug), not `longform.mp4`. `frame.mjs`'s default closer overflows a 9:16 frame, so every Short uses `--closer "Free notes and slides: textbook.com.pk"`.
-- Pending / next owner: short-04 and short-05 need a `gemini.task` slot (hourly cap of 3, next allowed 2026-12-13T01:18:34.486Z). Then QA (`qa.json`) and the private spot-check are the owner's; then `embed.mjs` writes the manifest rows and `build-studio-index.mjs` places them. The subtitle languages were not picked by the owner, so Urdu, Hindi and Spanish were drafted; swap if the owner names others.
+- Shipped / changed: owner Shorts approval recorded on short-01..05; short-01, short-03, short-04 and short-05 rendered, framed and playable at `~/studio-media/packs/geng-300/unit-01/topic-03/shorts/short-NN.mp4`; static stage 3/3; metadata stage done with all checks passing.
+- Decisions the team must respect: the cut windows are the hand-placed `highlights.json` spans, re-cut on the exact first and last spoken word, so a Short never opens mid-word. Shorts are cut from `longform.gemini.mp4` (no logo bug), not `longform.mp4`. `frame.mjs`'s default closer overflows a 9:16 frame, so every Short uses `--closer "Free notes and slides: textbook.com.pk"`. This pack uses no ElevenLabs audio, so `uses_elevenlabs` is absent from `metadata.json` and the description carries no elevenlabs.io credit line.
+- Pending / next owner: short-02 must be re-rendered from the corrected slice; the `gemini.task` daily cap of 10 stopped the run, next allowed 2026-12-13T19:00:00Z. Then QA (`qa.json`) and the private spot-check are the owner's; then `embed.mjs` writes the manifest rows and `build-studio-index.mjs` places them. The subtitle languages were not picked by the owner, so Urdu, Hindi and Spanish were drafted; swap if the owner names others.
 - Notes for the next job on this unit:
-  - The scratch runner `.crew/render-remaining.sh short-04 short-05` renders the rest and exits 4 with the reset time when the cap holds; `.crew/prompts/short-NN.prompt.txt` and `shorts/work/short-NN.narration.mp4` are ready to reuse, so do not re-cut.
-  - short-02's first cut opened on the partial word "gap"; it was re-cut on the word boundary (113.68-137.32, "source" to "language.") and rendered from that slice.
+  - short-02's first render exists at `shorts/short-02.mp4` but was built from a slice that opened on the partial word "gap". Delete that file before re-rendering, or the runner skips it. The corrected slice is `shorts/work/short-02.narration.mp4` (113.68-137.32, "source" to "language.") and the prompt at `.crew/prompts/short-02.prompt.txt` already carries the corrected text. Run `bash .crew/render-remaining.sh short-02` (it exits 4 with the reset time if the cap still holds).
+  - `.crew/render-remaining.sh` skips a Short whose `shorts/short-NN.mp4` already exists and probes; `.crew/prompts/short-NN.prompt.txt` and `shorts/work/short-NN.narration.mp4` are ready to reuse, so do not re-cut the others.
   - Chapter times were timed by hand from `longform.en.words.json`: 00:00, 00:27, 00:44, 01:43, 03:08, 04:15, 06:03, 06:55, 07:44. The "Recap" block is really the misconception-and-goal passage ("Which brings us to the ultimate purpose"), not a recap of the five blocks; the last block is the closing thought. The transcript from 360 s to 467 s has no sentence punctuation, which is why `highlights.mjs` placed nothing and the windows were hand-placed.
   - Static files are placed but not yet in `specs/studio/geng-300/unit-01.json`; that is the embed stage.
 - Paperclip issues affected: none.
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: a Gemini `pack-short` Task can take 8-11 minutes; the `gemini.task` hourly cap of 3 throttles a five-Short batch to three per window. `metadata.mjs draft` leaves a chapter untimed whenever the block's opening line is a tag or the transcript paraphrases it, so time those by hand. The Workers AI text model drops a cue in about one batch in eight; the translator retries a batch when any cue number is missing from the reply.
-- Graders run and results (PASS/FAIL): check:content PASS (14/14); metadata check PASS; pack.mjs sync ok (32 files); check-studio-manifest PASS (4).
+- Failure modes observed: a Gemini `pack-short` Task can take 7-12 minutes; the `gemini.task` hourly cap of 3 and daily cap of 10 throttle a five-Short batch, and a five-Short batch plus a re-render exceeds one day's cap. `metadata.mjs draft` leaves a chapter untimed whenever the block's opening line is a tag or the transcript paraphrases it, so time those by hand. The Workers AI text model drops a cue in about one batch in eight; the translator retries a batch when any cue number is missing from the reply. A hand-placed `highlights.json` window can start mid-word, so re-cut on the spoken-word boundary and re-render rather than shipping the slice as it is.
+- Graders run and results (PASS/FAIL): check:content PASS (14/14); metadata check PASS; pack.mjs sync ok (33 files); check-studio-manifest PASS (4).
 - Prompt variant (if applicable): crew brief v1 with the owner's Shorts approval carried in; continued past the pack_make boundary into static and metadata because the brief's scope names the static assets and the earlier attempt shipped no trackable file.
-- Next experiment (smallest change to try): have `metadata.mjs draft` fall back to the block's first Narrator line (or the block title) when the opening line is a tag, so chapters time themselves.
+- Next experiment (smallest change to try): have `metadata.mjs draft` fall back to the block's first Narrator line (or the block title) when the opening line is a tag, so chapters time themselves; and have `render-remaining.sh` compare the slice's start against the plan instead of trusting an existing `shorts/short-NN.mp4`.
