@@ -1666,6 +1666,112 @@
      "at": "2026-12-12T10:06:48.944Z"
     }
    }
+  },
+  {
+   "id": "2026-12-13-content",
+   "kind": "content",
+   "date": "2026-12-13",
+   "state": "approved",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "course",
+     "ids": [
+      "course:GUHQ-400"
+     ],
+     "card_en": "New course: GUHQ-400 Fehm-e-Quran - II",
+     "card_ur": "نیا کورس: GUHQ-400 فہمِ قرآن - II",
+     "en": "New course: GUHQ-400 Fehm-e-Quran - II. It is free to read on textbook.com.pk, unit by unit, for anyone training to teach.",
+     "ur": "نیا کورس: GUHQ-400 فہمِ قرآن - II۔ یہ textbook.com.pk پر یونٹ وار مفت پڑھا جا سکتا ہے، ہر اس شخص کے لیے جو تدریس کی تربیت لے رہا ہے۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2026-12-12T13:46:59+05:00"
+    },
+    {
+     "type": "unit",
+     "ids": [
+      "unit:GUHQ-400:4",
+      "unit:GUHQ-400:3",
+      "unit:GUHQ-400:2",
+      "unit:GUHQ-400:1"
+     ],
+     "card_en": "GUHQ-400 Fehm-e-Quran - II: 4 new units",
+     "card_ur": "GUHQ-400 فہمِ قرآن - II: 4 نئے یونٹ",
+     "en": "GUHQ-400 Fehm-e-Quran - II: 4 new units to read for free, on Quranic Arabic Grammar and Advanced Structures, Past Tense and Complex Structures, Advanced Quranic Linguistics and Interpretation and Application, Tafsir and Review.",
+     "ur": "GUHQ-400 فہمِ قرآن - II: 4 نئے یونٹ مفت پڑھنے کے لیے، ان موضوعات پر: قرآنی عربی کی قواعد اور اعلیٰ ساختیں، ماضی اور مشتمل ساختیں، اعلیٰ قرآنی لسانیات اور تفسیر اور عمل، تفسیر اور جائزہ۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2026-12-12T22:16:08+05:00"
+    },
+    {
+     "type": "urdu",
+     "ids": [
+      "urdu:GUHQ-400:3",
+      "urdu:GUHQ-400:4",
+      "urdu:GUHQ-400:2",
+      "urdu:GUHQ-400:1"
+     ],
+     "card_en": "GUHQ-400 Fehm-e-Quran - II: 4 units now in Urdu",
+     "card_ur": "GUHQ-400 فہمِ قرآن - II: 4 یونٹ اب اردو میں",
+     "en": "4 units of GUHQ-400 Fehm-e-Quran - II can now be read in Urdu as well as English.",
+     "ur": "GUHQ-400 فہمِ قرآن - II کے 4 یونٹ اب انگریزی کے ساتھ اردو میں بھی پڑھے جا سکتے ہیں۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2026-12-13T04:14:42+05:00"
+    },
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:efpg-402-ur"
+     ],
+     "card_en": "EFPG-402 Teaching of Science: a 30-second video",
+     "card_ur": "EFPG-402 سائنس کی تدریس: 30 سیکنڈ کی ویڈیو",
+     "en": "A new 30-second video on YouTube, in Urdu, shows what EFPG-402 Teaching of Science is about.",
+     "ur": "یوٹیوب پر اردو میں 30 سیکنڈ کا نیا ویڈیو بتاتا ہے کہ EFPG-402 سائنس کی تدریس کس بارے میں ہے۔",
+     "link": "/",
+     "date": "2026-12-12T10:49:55Z"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "course:GUHQ-400",
+    "unit:GUHQ-400:4",
+    "unit:GUHQ-400:3",
+    "unit:GUHQ-400:2",
+    "unit:GUHQ-400:1",
+    "urdu:GUHQ-400:3",
+    "urdu:GUHQ-400:4",
+    "urdu:GUHQ-400:2",
+    "urdu:GUHQ-400:1",
+    "teaser:efpg-402-ur"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-13T10:20:08.900Z",
+   "since": "2026-12-12T10:05:50.433Z",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-13T10:20:32.592Z"
+   },
+   "card": "~/studio-media/social/2026-12-13-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-13-content.jpg",
+   "platforms": {
+    "facebook": {
+     "state": "failed",
+     "error": "paced: social.facebook: daily cap of 3 reached; next at 2026-12-13T19:00:00.000Z",
+     "at": "2026-12-13T10:21:06.228Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18169301590500948",
+     "url": "https://www.instagram.com/p/Dg4prQCjFvt/",
+     "at": "2026-12-13T10:21:06.228Z"
+    },
+    "linkedin": {
+     "state": "failed",
+     "error": "paced: social.linkedin: daily cap of 3 reached; next at 2026-12-13T19:00:00.000Z",
+     "at": "2026-12-13T10:21:06.228Z"
+    }
+   }
   }
  ]
 }
