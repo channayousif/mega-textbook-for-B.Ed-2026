@@ -68,7 +68,14 @@ export async function shoot(show, out, { cdp = DEFAULT_CDP, locale = 'ur' } = {}
     await ev(`(() => { const s = document.createElement('style'); s.textContent = '[class*="cookie" i],[id*="cookie" i],[class*="announcementBar"]{display:none!important}'; document.head.appendChild(s); return 1; })()`);
     let clip;
     if (show.selector) {
-      const box = await ev(`(() => { const e = document.querySelector(${JSON.stringify(show.selector)}); if (!e) return null; e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; })()`);
+      // Figures mount lazily as the page scrolls: scroll in steps until the selector appears and any
+      // image inside it has finished loading (a half-loaded SVG measures a fraction of its height).
+      let box = null;
+      for (let i = 0; i < 30 && !box; i++) {
+        box = await ev(`(() => { const e = document.querySelector(${JSON.stringify(show.selector)}); if (!e) { scrollBy(0, innerHeight * 0.8); return null; } e.scrollIntoView({ block: 'center' }); const imgs = e.tagName === 'IMG' ? [e] : [...e.querySelectorAll('img')]; if (imgs.some((m) => !m.complete || m.naturalWidth === 0)) return null; const r = e.getBoundingClientRect(); return r.height < 40 ? null : { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; })()`);
+        if (!box) await new Promise((r) => setTimeout(r, 500));
+      }
+      if (box) await new Promise((r) => setTimeout(r, 600));
       if (!box || box.width < 10 || box.height < 10) throw new Error(`selector ${show.selector} not found on ${show.url}`);
       clip = { ...box, scale: 1 };
     } else if (show.crop) clip = { x: show.crop.x, y: show.crop.y, width: show.crop.w, height: show.crop.h, scale: 1 };

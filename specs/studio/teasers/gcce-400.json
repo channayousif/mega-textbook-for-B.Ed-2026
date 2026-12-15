@@ -1,95 +1,133 @@
 {
- "id": "gcce-400",
- "kind": "course",
- "recipe": {
-  "name": "teaser",
-  "version": 4
- },
- "course_code": "GCCE-400",
- "semester": 4,
- "title": {
-  "en": "Civics and Community Engagement (GCCE-400)",
-  "ur": "شہریات اور سماجی شمولیت (GCCE-400)"
- },
- "sources": [
-  "docs/semester-4/gcce-400/course-overview.mdx",
-  "catalog/courses.json",
-  "docs/semester-4/gcce-400/unit-01/topic-02.mdx",
-  "docs/semester-4/gcce-400/unit-03/topic-01.mdx",
-  "docs/semester-4/gcce-400/unit-06/topic-02.mdx",
-  "docs/semester-4/gcce-400/unit-03/topic-02.mdx",
-  "docs/semester-4/gcce-400/unit-04/topic-02.mdx"
- ],
- "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school with whitewashed walls, plain green blackboards with no writing, wooden desks and benches, a shaded courtyard and verandah, pupils aged ten to fourteen in school uniform, girls in white dupattas. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, notebooks, charts and screens are plain, unmarked, blurred and unreadable. In shots 1 and 7 the on-screen presenter speaks to the camera; in shots 2-6 an unseen narrator speaks as a voice-over and nobody on screen speaks.",
- "narrator": {
-  "name": "presenter and voice-over",
-  "description": "On screen in shots 1 and 7: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-6: an unseen Pakistani woman narrator, lively and quick, voice-over only."
- },
- "shots": [
-  {
-   "n": 1,
-   "beat": "hook",
-   "visual": "In a bright government school classroom with a plain green blackboard with no writing, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair stands beside a circle of empty chairs, gestures an open welcome with both hands and turns to the camera; quick push-in to a close-up as pupils in uniform sit at wooden desks behind her."
+  "id": "gcce-400",
+  "kind": "course",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
   },
-  {
-   "n": 2,
-   "beat": "value",
-   "visual": "Smooth dolly shot along small groups of wooden desks where pupils in uniform and girls in white dupattas talk and take turns raising hands in a lively class discussion, while a woman teacher in a modest dupatta listens and nods beside them; every book, paper and notebook on the desks is plain, blurred and unreadable."
+  "course_code": "GCCE-400",
+  "semester": 4,
+  "title": {
+    "en": "Civics and Community Engagement (GCCE-400)",
+    "ur": "شہریات اور سماجی شمولیت (GCCE-400)"
   },
-  {
-   "n": 3,
-   "beat": "value",
-   "visual": "Tracking shot through a shaded school courtyard where pupils in uniform and a woman teacher in a modest dupatta plan a community event together, arranging benches in a circle, setting out plain unmarked clay pots and planting a small sapling; no letters, labels or writing anywhere in the frame."
+  "sources": [
+    "docs/semester-4/gcce-400/course-overview.mdx",
+    "catalog/courses.json",
+    "docs/semester-4/gcce-400/unit-01/topic-02.mdx",
+    "docs/semester-4/gcce-400/unit-03/topic-01.mdx",
+    "docs/semester-4/gcce-400/unit-06/topic-02.mdx",
+    "docs/semester-4/gcce-400/unit-03/topic-02.mdx",
+    "docs/semester-4/gcce-400/unit-04/topic-02.mdx"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a narrow sunlit Karachi lane with whitewashed house walls, and a government school with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded courtyard and corridor, pupils aged ten to fourteen in school uniform, girls in white dupattas. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 3, 8 and 9. Modest dress; women wear dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; books, papers, cards, notebooks and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shots 3 and 8 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1 and 7: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-6: an unseen Pakistani woman narrator, lively and quick, voice-over only."
   },
-  {
-   "n": 4,
-   "beat": "value",
-   "visual": "Rising crane shot over a school verandah where pupils in uniform from different backgrounds sit in one circle sharing plain unmarked craft work and colourful woven cloth, smiling and helping each other, while a woman teacher in a modest dupatta joins them; a warm, cooperative atmosphere of diversity and inclusion."
-  },
-  {
-   "n": 5,
-   "beat": "value",
-   "visual": "Slow crane shot down into a bright government school assembly line where pupils in uniform stand attentively with hands at their sides and a woman teacher in a modest dupatta walks along the row, then a whip-pan to two pupils helping each other carry a stack of blurred notebooks into the corridor; nothing readable on screen."
-  },
-  {
-   "n": 6,
-   "beat": "value",
-   "visual": "Tracking shot down a narrow Karachi lane where adult residents in modest shalwar kameez dig and lay a small concrete drain pipe together, passing buckets of sand hand to hand while two women in dupattas watch from a doorway and a child carries a plastic jug of water; dusty daylight, no readable signage."
-  },
-  {
-   "n": 7,
-   "beat": "value",
-   "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks briskly toward the camera, holds up a phone with a blurred screen and smiles; fast push-in to a close-up as pupils walk past softly in the background."
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A newly laid grey concrete drain pipe in a narrow sunlit Karachi lane, buckets of sand beside it, and the teacher stepping into frame to speak",
+      "visual": "In a narrow sunlit Karachi lane with whitewashed house walls, a newly laid grey concrete drain pipe runs along the ground with plain buckets of sand stacked beside it, and a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair stands beside it, looking straight into the camera and speaking"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Tracking shot down the same narrow Karachi lane where adult residents in modest shalwar kameez dig a trench and lay a concrete drain pipe together, passing plain buckets of sand hand to hand, while two women in dupattas watch from a doorway and children carry small plain buckets"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/semester-4/gcce-400/unit-04/topic-02/",
+        "selector": "#fig-U4-5 img"
+      },
+      "visual": "Slow push-in on a young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Whip-pan from a plain unmarked card lying on a wooden desk to a Class 10 pupil in a white dupatta, then a slow dolly past pupils in uniform discussing with each other while a woman teacher in a modest dupatta listens and nods"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "visual": "Rising crane shot over a school courtyard where three groups of pupils in uniform each do one thing: one group studies a plain blank register, one raises hands to vote in a mock class election, one sits in a circle sharing food, while a woman teacher in a modest dupatta watches"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "visual": "Low-angle push-in on pupils in uniform reading, writing and talking freely in a bright government school classroom with a plain open wooden door behind them, while a woman teacher in a modest dupatta smiles and nods"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "visual": "Tracking shot along a school assembly line where pupils in uniform stand attentively with hands at their sides, then a pan to a pupil crossing at a zebra crossing outside the gate as traffic stops for her and a woman teacher in a modest dupatta waits beside her"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/semester-4/gcce-400/unit-06/topic-02/",
+        "selector": "#fig-U6-3 img"
+      },
+      "visual": "Slow push-in on the same young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred, a plain softly blurred whitewashed wall behind her"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, the confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks briskly toward the camera, smiles, holds up one finger and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "گٹر بنے، بچوں کی اموات 128 سے 37۔ یہ اورنگی ہے، فی ہزار۔",
+        "پہلی بات: 5,479 گلیوں کے لوگوں نے گٹر بنائے، یعنی 98,527 گھر۔",
+        "دوسری بات: گلی کا کام گلی نے کیا۔ بڑے trunk sewers اور plants حکومت کا کام تھے۔",
+        "تو کیا شناختی کارڈ سے آدمی citizen بنتا ہے؟ نہیں۔ کارڈ صرف registration کا ثبوت ہے۔",
+        "Citizenship کے تین حصے: legal status، rights اور duties پر عمل، اور اپنائیت۔",
+        "Fundamental rights عام قانون سے اوپر ہیں۔ Article 8 کے مطابق ان کے خلاف قانون void ہے۔",
+        "Duties: Article 5 وفاداری اور قانون کی پابندی مانگتا ہے۔ آخری duty آپ روز نبھاتے ہیں۔",
+        "Share سے پہلے پانچ checks: source، date، evidence، نقصان، پھر فیصلہ۔",
+        "اورنگی کی گلیاں بتاتی ہیں: citizen وہی جو حصہ لے۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "end_card": {
+        "headline": "شہریات اور سماجی شمولیت (GCCE-400)",
+        "cta": "پورا کورس مفت پڑھیں"
+      },
+      "youtube_title": "گلی والوں نے گٹر بنائے، اموات 128 سے 37 | B.Ed شہریات | GCCE-400",
+      "keywords": [
+        "civics and community engagement",
+        "شہریات اور سماجی شمولیت",
+        "B.Ed notes Urdu",
+        "بی ایڈ",
+        "B.Ed civics notes",
+        "Orangi Pilot Project",
+        "citizenship",
+        "community engagement",
+        "fundamental rights",
+        "cyber ethics",
+        "GCCE-400"
+      ],
+      "course_summary": "سمسٹر 4 کا یہ کورس بتاتا ہے کہ معاشرہ کیسے چلتا ہے اور عام لوگ اس میں کیسے حصہ لیتے ہیں۔ آپ civics، citizenship، state، government اور civil society، حقوق اور ذمہ داریاں، اور لوگوں کے مل کر اپنی برادریاں بہتر بنانے کے طریقے پڑھیں گے۔ بطور مستقبل کے استاد آپ طلبہ کو اپنی برادری کا باخبر، منصف اور فعال رکن بنانے کی تیاری کریں گے۔ کورس میں ایک practical کریڈٹ بھی شامل ہے۔",
+      "narration_roman": [
+        "Gutter banay, *bachon ki amwaat* 128 se 37. Yeh Orangi hai, fi hazar.",
+        "Pehli baat: 5,479 galiyon ke logon ne gutter banaye, yani 98,527 ghar.",
+        "Doosri baat: galli ka kaam galli ne kiya. Barre *trunk sewers* aur plants hukumat ka kaam thay.",
+        "To kya shanakhti card se aadmi *citizen* banta hai? Nahi. Card sirf registration ka saboot hai.",
+        "*Citizenship* ke teen hissay: legal status, rights aur duties par amal, aur apnaiyat.",
+        "*Fundamental rights* aam qanoon se oopar hain. Article 8 ke mutabiq un ke khilaf qanoon void hai.",
+        "Duties: Article 5 wafadari aur qanoon ki pabandi mangta hai. Aakhri duty aap roz nibhate hain.",
+        "*Share* se pehle paanch checks: source, date, evidence, nuqsan, phir faisla.",
+        "Orangi ki galiyan batati hain: *citizen* wahi jo hissa le. Roz ek teacher tip, *subscribe* karein."
+      ],
+      "hook_text": "128 se 37, kaise?",
+      "comment_question": "Aap ki galli ka pehla kaam kya ho: safai ya rasta? Comment karein."
+    }
   }
- ],
- "locales": {
-  "ur": {
-   "narration": [
-    "شناختی کارڈ سے آپ citizen بنتے ہیں؟ یہ صرف registration ہے، citizenship یعنی شہریت اس سے بڑی ہے۔",
-    "Citizenship کے تین حصے ہیں: legal status، rights اور duties پر عمل، اور sense of belonging یعنی اپنائیت۔",
-    "Fundamental rights یعنی بنیادی حقوق ordinary law سے اوپر ہیں: simple majority انہیں بدل نہیں سکتی۔",
-    "Liberty یعنی آزادی law ختم ہونے سے نہیں، rule of law سے ملتی ہے۔",
-    "Duties صرف government servants کی نہیں: Article 5 ہر citizen سے loyalty اور law کی پابندی مانگتا ہے۔",
-    "Community engagement: اورنگی والوں نے خود sewer lines بنائیں، infant mortality 128 سے 37 per thousand رہ گئی۔",
-    "Cyber ethics نئی نہیں، وہی پرانی ethics ہے: share کرنے سے پہلے پانچ checks کریں۔"
-   ],
-   "end_card": {
-    "headline": "شہریات اور سماجی شمولیت (GCCE-400)",
-    "cta": "پورا کورس مفت پڑھیں"
-   },
-   "youtube_title": "معاشرہ کیسے چلتا ہے؟ شہریات اور سماجی شمولیت | GCCE-400",
-   "keywords": [
-    "civics and community engagement",
-    "شہریات اور سماجی شمولیت",
-    "B.Ed notes Urdu",
-    "بی ایڈ",
-    "citizenship",
-    "civil society",
-    "community engagement",
-    "diversity and inclusion",
-    "GCCE-400"
-   ],
-   "course_summary": "سمسٹر 4 کا یہ کورس بتاتا ہے کہ معاشرہ کیسے چلتا ہے اور عام لوگ اس میں کیسے حصہ لیتے ہیں۔ آپ civics، citizenship، state، government اور civil society، حقوق اور ذمہ داریاں، اور لوگوں کے مل کر اپنی برادریاں بہتر بنانے کے طریقے پڑھیں گے۔ بطور مستقبل کے استاد آپ طلبہ کو اپنی برادری کا باخبر، منصف اور فعال رکن بنانے کی تیاری کریں گے۔ کورس میں ایک practical کریڈٹ بھی شامل ہے۔"
-  }
- }
 }
