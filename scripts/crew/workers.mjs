@@ -124,8 +124,11 @@ export const WORKERS = {
   },
   // Feature 034: a second Antigravity account, isolated by HOME (ops/crew/bin/agy2 runs agy with
   // HOME=~/.agy2, which keeps its own ~/.gemini). Its Gemini and Claude quotas are separate from
-  // agy's, so each follows its sibling in every chain and cools down on its own. Not in illustrate:
-  // the image lane calls agy through scripts/generate-illustration.mjs, not this table.
+  // agy's and cool down on their own. LIGHT USE ONLY (owner, 2026-12-16): the primary agy account was
+  // disabled by Google for a ToS violation, so agy2 and agy2_claude appear only in the low-volume
+  // stages review_en, review_ur, intel_distill, maint_review and pr_review, never in authoring,
+  // translation or other continuous loops. Not in illustrate: the image lane calls agy through
+  // scripts/generate-illustration.mjs, not this table.
   agy2: {
     family: 'google',
     maxConcurrent: 1,
@@ -165,12 +168,12 @@ export const WORKERS = {
  * cooling too.
  */
 export const STAGES = {
-  salvage:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: null },
-  author:     { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'author-unit' },
-  repair_en:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'revise-topic' },
-  figures:    { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'generate-figures' },
+  salvage:    { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'], skill: null },
+  author:     { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'], skill: 'author-unit' },
+  repair_en:  { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'], skill: 'revise-topic' },
+  figures:    { chain: ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Claude owns raster prompts and alt text (ADR-0024); the skill reference is named in the task.
-  plan_illustrations: { chain: ['claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
+  plan_illustrations: { chain: ['claude', 'agy_claude', 'qwen'], skill: null },
   // The worker only runs generate-illustration.mjs pinned to its lane's producer and inspects the result;
   // Claude may produce through Gemini (ADR-0029). claude_crew joins so a Gemini lane has a worker while
   // agy is retired and codex cools (owner, 2026-12-13).
@@ -178,15 +181,15 @@ export const STAGES = {
   // claude_crew joins the three Feature 032 chains (owner, 2026-12-12): with claude paused, codex and
   // qwen cooling and agy retired, nothing else could run them.
   // Feature 032 phase D: redraw a unit's placed schematics to the improved SVG standard (owner switch `crew refresh on`).
-  refresh_figures: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: 'generate-figures' },
+  refresh_figures: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Feature 032 phase C: author a unit's flashcard deck in specs/studio/flashcards/ (owner switch `crew flashcards on`).
-  flashcards: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
+  flashcards: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
   review_en:  { chain: ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'review-unit', reviewOf: ['author', 'repair_en'] },
-  translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'translate-unit' },
+  translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew', 'qwen'], skill: 'translate-unit' },
   review_ur:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'], skill: 'review-unit', reviewOf: 'translate' },
-  fix:        { chain: ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: null },
+  fix:        { chain: ['claude_crew', 'codex', 'agy', 'claude', 'agy_claude', 'qwen'], skill: null },
   // Feature 032 phase B: a unit's slide outline, web deck and PowerPoint (owner switch `crew slides on`).
-  slides: { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
+  slides: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'], skill: null },
   // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow,
   // youtube-uploader and gemini-notebook-studio MCP servers, which the claude, claude_crew and qwen
   // workers have (~/.claude-crew/.claude.json and ~/.qwen/settings.json carry the same servers, and the
@@ -195,12 +198,12 @@ export const STAGES = {
   // longer stalls media (2026-11-25), and qwen takes the job when both are (2026-11-30).
   // claude_crew joins (2026-12-13): a queued script with no live worker held the one teaser ledger, so an
   // approved publish could not queue behind it. The owner still approves every script before credits.
-  teaser_script:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
+  teaser_script:  { chain: ['claude', 'agy_claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   teaser_clips:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   media_assemble: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   media_publish:  { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   // The roundup runs scripts and gh only (no MCP), so any worker can carry it.
-  social_roundup: { chain: ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'], skill: 'social-updates' },
+  social_roundup: { chain: ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen'], skill: 'social-updates' },
   studio_media:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   studio_publish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Content packs (Feature 038): MCP-bound (NotebookLM, youtube-uploader) and CDP-bound (Gemini, ElevenLabs on davinci),
@@ -218,11 +221,11 @@ export const STAGES = {
   // distill stall (intel-2026-12-02-distill queued 2026-12-01T22:00Z; pickWorker returned null
   // for all three stages on 2026-12-07). This revisits W45 M1's exclusion of claude_crew.
   intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'], skill: 'intel-distill' },
-  maint_survey:   { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
-  maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'], skill: 'weekly-maintenance' },
-  maint_docs:     { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
-  maint_adr:      { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
-  maint_skill:    { chain: ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
+  maint_survey:   { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
+  maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'claude_crew', 'agy', 'qwen'], skill: 'weekly-maintenance' },
+  maint_docs:     { chain: ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
+  maint_adr:      { chain: ['claude', 'agy_claude', 'codex', 'agy', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
+  maint_skill:    { chain: ['claude', 'agy_claude', 'codex', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
   // `reviewOf: 'parent'`: never the family of the job whose PR is under review.
   maint_review:   { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'], skill: 'weekly-maintenance', reviewOf: 'parent' },
   // Independent review of a non-crew PR for the reviewer account (scripts/crew/reviewer.mjs). Those
