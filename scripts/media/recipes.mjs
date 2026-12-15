@@ -76,9 +76,12 @@ export function brandingOf(recipe) {
 const END_CARD_SECONDS_DEFAULT = 3;
 
 /** Brand speech found in a spoken line, as the matched text (empty when the line is clean). */
-export function brandSpeechIn(recipe, line) {
+export function brandSpeechIn(recipe, line, { last = false } = {}) {
   if (recipe.brand_in_narration !== false) return '';
+  // teaser@5 (D-2026-0113): the subscribe words are allowed in the last shot only.
+  const exempt = last ? new Set(recipe.ask?.allowed_brand_words ?? []) : new Set();
   for (const src of recipe.brand_words ?? []) {
+    if (exempt.has(src)) continue;
     const m = new RegExp(src, 'i').exec(line);
     if (m) return m[0];
   }
@@ -117,7 +120,7 @@ export function recipeFindings(recipe, script) {
     lines.forEach((line, i) => {
       const n = words(line);
       if (n > budget) f.push(`${loc} shot ${i + 1}: ${n} words, over the ${budget}-word budget of ${recipe.name}@${recipe.version}`);
-      const brand = brandSpeechIn(recipe, clean(line));
+      const brand = brandSpeechIn(recipe, clean(line), { last: i === lines.length - 1 });
       if (brand) f.push(`${loc} shot ${i + 1}: says "${brand}" - ${recipe.name}@${recipe.version} teaches in the spoken lines and keeps the site, the price and the subscription to the end card and the pills (about 90% value, 10% brand, D-2026-0107)`);
     });
   }
@@ -130,5 +133,53 @@ export function recipeFindings(recipe, script) {
     const shot = script.shots?.find((s) => s.n === b.shot);
     if (shot && shot.beat !== b.beat) f.push(`shot ${b.shot} must be the ${b.beat} beat for ${recipe.name}@${recipe.version} (has ${shot.beat})`);
   }
+  if (recipe.hook || recipe.pip || recipe.captions || recipe.ask || recipe.comment_question) f.push(...hookFirstFindings(recipe, script, total));
+  return f;
+}
+
+const URDU_SCRIPT = /[\u0600-\u06FF]/;
+const firstSentence = (line) => line.split(/[.!?؟۔]/)[0];
+
+/** teaser@5 (D-2026-0113) rules: the 8-word hook and its on-screen text, Roman Urdu captions, the
+ *  spoken ask in the last shot only, the circle layout limits and the end-card question. */
+export function hookFirstFindings(recipe, script, total) {
+  const f = [];
+  const words = (s) => s.trim().split(/\s+/).filter(Boolean).length;
+  const tag = `${recipe.name}@${recipe.version}`;
+  for (const loc of ['en', 'ur'].filter((l) => script.locales?.[l])) {
+    const L = script.locales[loc];
+    const lines = L.narration ?? [];
+    if (recipe.hook?.max_words && lines[0]) {
+      const n = words(firstSentence(clean(lines[0])));
+      if (n > recipe.hook.max_words) f.push(`${loc} shot 1: the hook sentence is ${n} words, over the ${recipe.hook.max_words}-word limit of ${tag} (open on the scene, no build-up)`);
+    }
+    if (recipe.hook?.text_words) {
+      const [lo, hi] = recipe.hook.text_words;
+      const n = L.hook_text ? words(L.hook_text) : 0;
+      if (n < lo || n > hi) f.push(`${loc} hook_text must be ${lo} to ${hi} words (has ${n}) for ${tag}`);
+    }
+    if (recipe.captions?.script === 'roman') {
+      const r = L.narration_roman;
+      if (!r) f.push(`${loc} narration_roman is required by ${tag} (Roman Urdu word-by-word captions)`);
+      else {
+        if (r.length !== lines.length) f.push(`${loc} narration_roman has ${r.length} lines for ${lines.length} narration lines`);
+        r.forEach((line, i) => { if (URDU_SCRIPT.test(line)) f.push(`${loc} narration_roman line ${i + 1} contains Urdu script (write Roman Urdu)`); });
+      }
+    }
+    if (recipe.comment_question && !L.comment_question) f.push(`${loc} comment_question is required by ${tag}`);
+    if (recipe.ask?.require_in_last_shot && lines.length) {
+      const last = clean(lines.at(-1));
+      if (!(recipe.ask.words ?? []).some((w) => new RegExp(w, 'i').test(last))) f.push(`${loc} shot ${lines.length}: the last line must ask the viewer to subscribe (${tag})`);
+    }
+  }
+  if (recipe.hook && !script.shots?.[0]?.visual_hook) f.push(`shot 1 needs visual_hook (what shows in frame 1 with the sound off) for ${tag}`);
+  const pips = (script.shots ?? []).filter((s) => s.layout === 'pip');
+  if (recipe.pip) {
+    if (pips.length > recipe.pip.max_shots) f.push(`${pips.length} pip shots, ${tag} allows at most ${recipe.pip.max_shots}`);
+    for (const s of pips) {
+      if (s.n === 1 || s.n === total) f.push(`shot ${s.n}: the first and last shots stay full frame`);
+      if (!s.show?.url) f.push(`shot ${s.n}: a pip shot needs show.url`);
+    }
+  } else if (pips.length) f.push(`${tag} has no pip layout`);
   return f;
 }

@@ -5508,3 +5508,35 @@ update card was held until the next day.
 card (`kind: content`) may use. Cross-posts and feature posts keep the three. The most on a platform is
 now four posts a day. The two-hour gap, one post an hour and media hours are unchanged and count every
 post. If the dedicated slot is already used, a second card may use a free ordinary slot.
+
+## D-2026-0113 - Shorts recipe teaser@5: hook first, kinetic Roman Urdu captions, a spoken subscribe ask
+
+**Date:** 2026-12-15. **Decided by:** the owner (board-direct).
+
+**Context:** the 24 public teaser Shorts total 691 views and the channel has 6 subscribers after five
+weeks. YouTube Analytics (enabled by the owner 2026-12-15) shows the best Short losing viewers
+fastest in seconds 5 to 10, where the 8 s talking shot ends, and only 1 of the 6 subscribers came
+from a Short. The owner asked for "more refined shorts creating recipe: the hook in first two seconds
+more impactful, audio and visual effects at key moments, subtitles that animate word by word in roman
+Urdu, English and others, provide value and also ask them to subscribe".
+
+**Decision:**
+1. New recipe `teaser@5` (`specs/studio/recipes/teaser@5.json`), for new Shorts only; published Shorts
+   are not re-cut.
+2. **Length 40 to 60 s** (the owner: "quality matters, the timings may be 40 to 60 seconds"), 8 to 10
+   shots, so 80 to 100 Veo Lite credits a Short. QG1's 60 s ceiling stays.
+3. **Hook:** shot 1's first sentence is at most 8 words, and each locale supplies `hook_text` (3 to 6
+   words) shown on screen from frame 1.
+4. **Captions** are word by word with no box, in Roman Urdu (`narration_roman`, drafted by Claude and
+   read by the owner with the script). The voice stays Urdu.
+5. **Narrator in a circle:** up to four shots may show a screenshot full screen with the presenter in
+   a corner circle. Screenshots are taken on davinci in a fresh signed-out browser context, from
+   textbook.com.pk only unless the owner approves a named official source.
+6. **Spoken subscribe ask in the last shot only.** This supersedes the "no spoken subscription" part of
+   D-2026-0107 for that one shot. The site, the price and the course name stay out of the narration.
+7. Titles, descriptions and the pinned comment carry search words and an A-or-B comment question.
+
+**Limits:** uploads stay private first; pacing, media hours and the public switch are unchanged;
+no new account or paid plan. Success is measured after 7 days on the first 6 Shorts against the
+baseline (retention in seconds 5 to 10, average percentage viewed, subscribers per 1,000 views); the
+sample is small and is reported as such.

@@ -65,6 +65,26 @@
     }
    }
   },
+  "hook": {
+   "type": "object", "additionalProperties": false,
+   "description": "teaser@5: shot 1's first sentence is at most max_words words, and each locale supplies hook_text of text_words [min, max] words shown on screen from frame 1.",
+   "properties": { "max_words": { "type": "integer", "minimum": 2 }, "text_words": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "integer", "minimum": 1 } } }
+  },
+  "pip": {
+   "type": "object", "additionalProperties": false,
+   "description": "teaser@5: shots may set layout pip (screenshot full screen, presenter in a circle); at most max_shots, never shot 1 or the last.",
+   "properties": { "max_shots": { "type": "integer", "minimum": 0, "maximum": 8 } }
+  },
+  "captions": {
+   "type": "object", "additionalProperties": false,
+   "properties": { "style": { "enum": ["box", "kinetic"] }, "script": { "enum": ["native", "roman"], "description": "roman: each locale supplies narration_roman and the captions use it." } }
+  },
+  "ask": {
+   "type": "object", "additionalProperties": false,
+   "description": "teaser@5 (D-2026-0113): a spoken subscribe line allowed in the last shot only. allowed_brand_words are the brand_words sources exempt there.",
+   "properties": { "words": { "type": "array", "items": { "type": "string" } }, "allowed_brand_words": { "type": "array", "items": { "type": "string" } }, "require_in_last_shot": { "type": "boolean" }, "max_words": { "type": "integer", "minimum": 3 } }
+  },
+  "comment_question": { "type": "boolean", "description": "teaser@5: every locale supplies comment_question (an A-or-B question shown on the end card)." },
   "prompt": {
    "type": "object", "additionalProperties": false,
    "required": ["head", "presenter", "voice_over", "tail"],
