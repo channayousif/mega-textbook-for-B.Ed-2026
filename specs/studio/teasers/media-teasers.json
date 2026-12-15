@@ -6005,6 +6005,31 @@
     }
    ],
    "script_sha256": "3f35459b997b4c73ca46e552d65b1a0646d3b9f9bb91e593ec799a8ec85a675b"
+  },
+  {
+   "key": "licence-ur",
+   "id": "licence",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-15T21:08:48.684Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-15T21:08:53.812Z"
+    }
+   ],
+   "script_sha256": "5c86f30a26755318fe4f0830dabc0dec42069941cd545b2df002e38d6f544c37"
   }
  ]
 }
