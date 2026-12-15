@@ -29,8 +29,12 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
 - **teaser@5 (D-2026-0113).** Hook-first recipe for new Shorts: 8 to 10 shots, 40 to 60 s, an
   8-word hook sentence plus `hook_text`, Roman Urdu `narration_roman` for word-by-word captions,
   optional `layout: "pip"` shots with a `show` screenshot, one spoken subscribe line in the last shot
-  only, and a `comment_question`. QG0 enforces all of it; the assembler support follows in later PRs,
-  so keep new scripts on teaser@4 until the recipe is made the default.
+  only, and a `comment_question`. QG0 enforces all of it. The assembler renders the word-by-word
+  Roman Urdu captions (`kinetic-captions.mjs`), the hook text with a flash, punch-in and impact hit,
+  key-word ticks, the end-card question and subscribe button, and cuts the picture at the end of the
+  hook sentence and every 5.5 s. The `pip` circle layout and screenshots are not rendered yet, so
+  keep new scripts on teaser@4 (or teaser@5 without pip) until the owner makes it the default.
+  A local sample: `assemble-teaser.mjs <id> ur <out.mp4> <shots...> --script <file.json>`.
 - **First batch.** One teaser per course (17) plus the licence track.
 
 Owner ruling D-2026-0083 (2026-11-17): **Urdu teasers only for now.** Plan, generate and upload
