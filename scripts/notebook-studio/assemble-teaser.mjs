@@ -13,7 +13,7 @@
 // with the course title, the call to action and the exact page address.
 import { execFileSync, spawnSync } from 'node:child_process';
 import { resolve, join } from 'node:path';
-import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -23,7 +23,10 @@ import { loadScript, teaserRoute } from './teaser.mjs';
 import { recipeFor, brandingOf, shotRange } from '../media/recipes.mjs';
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
-import { BRAND, HOST, brandMark } from '../media/brand.mjs'; // Feature 030: one source of truth for house colours
+import { BRAND, HOST, brandMark } from '../media/brand.mjs';
+import {
+  parseMarked, wordTimes, phrases, firstSentenceEnd, splitSegments, captionStates, stateSvg, hookSvg, concatList, BAND, HOOK_BAND, HOOK_SECONDS,
+} from './kinetic-captions.mjs'; // Feature 030: one source of truth for house colours
 export const END_SECONDS = 3;
 export const PACE = { speed: 1.12, gap: 0.45, keep: 0.12, punch: 1.1, push: 0.0025, bpm: 124 };
 const FPS = 30;
@@ -55,14 +58,14 @@ export function captionSvg(text, locale) {
 }
 
 /** Brand end card: course title, call to action, and the address (split so it never overflows). */
-export function endCardSvg({ title, cta, url, locale, bio = false }) {
+export function endCardSvg({ title, cta, url, locale, bio = false, question = null, subscribe = false }) {
   const ur = locale === 'ur';
-  const titleLines = wrap(ur ? bidiUr(title) : title, ur ? 18 : 20, 3);
+  const titleLines = wrap(ur ? bidiUr(title) : title, ur ? 18 : 20, question || subscribe ? 2 : 3);
   const tSize = ur ? 76 : 84;
   const tLh = ur ? Math.round(tSize * 2.4) : Math.round(tSize * 1.25);
   const host = 'textbook.com.pk';
   const path = url.replace(/^https:\/\/textbook\.com\.pk/, '') || '/';
-  const tTop = 640;
+  const tTop = question || subscribe ? 500 : 640;
   const tt = titleLines.map((l, i) => `<text x="${W / 2}" y="${tTop + i * tLh}" font-size="${tSize}" font-weight="700" fill="${BRAND.paper}" text-anchor="middle"${dirAttr(locale)} font-family="${fontFor(locale)}">${lineText(l, locale)}</text>`).join('');
   const ctaY = tTop + titleLines.length * tLh + (ur ? 90 : 70);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
@@ -70,11 +73,26 @@ export function endCardSvg({ title, cta, url, locale, bio = false }) {
 <rect x="0" y="0" width="${W}" height="24" fill="${BRAND.amber}"/>
 ${tt}
 <text x="${W / 2}" y="${ctaY}" font-size="${ur ? 60 : 56}" fill="${BRAND.amber}" font-weight="700" text-anchor="middle"${dirAttr(locale)} font-family="${fontFor(locale)}">${lineText(ur ? bidiUr(cta) : cta, locale)}</text>
+${question ? questionSvg(question) : ''}${subscribe ? subscribeButtonSvg(ur ? 'سبسکرائب' : 'Subscribe', ur) : ''}
 <rect x="110" y="1380" width="${W - 220}" height="250" rx="36" fill="${BRAND.paper}"/>
 <text x="${W / 2}" y="1480" font-size="72" font-weight="800" fill="${BRAND.teal}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${host}</text>
 ${bio ? `<text x="${W / 2}" y="1578" font-size="${ur ? 46 : 44}" font-weight="700" fill="${BRAND.teal}" text-anchor="middle"${dirAttr(locale)} font-family="${fontFor(locale)}">${lineText(ur ? 'لنک بائیو میں' : 'Link in bio', locale)}</text>`
     : `<text x="${W / 2}" y="1570" font-size="${path.length > 34 ? 34 : 40}" fill="${BRAND.teal}" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace">${esc(path)}</text>`}
 </svg>`;
+}
+
+/** teaser@5 end card: the A-or-B question the Short raised (Roman Urdu or English, drawn left to right). */
+function questionSvg(question) {
+  const lines = wrap(question, 30, 2);
+  return lines.map((l, i) => `<text x="${W / 2}" y="${1150 + i * 62}" font-size="52" font-weight="800" fill="${BRAND.paper}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(l)}</text>`).join('');
+}
+/** teaser@5 end card: a red subscribe button with a bell. */
+function subscribeButtonSvg(label, ur) {
+  const w = 460;
+  const x = (W - w) / 2;
+  return `<rect x="${x}" y="1235" width="${w}" height="104" rx="52" fill="#d62828" stroke="${BRAND.paper}" stroke-width="5"/>
+<g transform="translate(${x + 26} 1253) scale(0.68)">${ICONS.bell('#ffffff')}</g>
+<text x="${x + 262}" y="${ur ? 1305 : 1304}" font-size="${ur ? 50 : 44}" font-weight="800" fill="#ffffff" text-anchor="middle"${dirAttr(ur ? 'ur' : 'en')} font-family="${fontFor(ur ? 'ur' : 'en')}">${esc(label)}</text>`;
 }
 
 /**
@@ -174,10 +192,11 @@ export function speechSegments(stderr, duration, { gap = PACE.gap, keep = PACE.k
  *   [1] the reminder PNG. Outputs [vout] and [aout].
  * `segments` are {shot (0-based), a, b} in play order.
  */
-export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pace = PACE, cta = false } = {}) {
+export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pace = PACE, cta = false, kinetic = null } = {}) {
   if (segments.length < 2) throw new Error('need at least two segments');
   const parts = [];
   const cuts = [];
+  const ticks = [];
   let total = 0;
   const zoom = (z, d = 1) => `scale=${W * 1.2}:${H * 1.2},zoompan=z='${z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=${d}:s=${W}x${H}:fps=${FPS}`;
   segments.forEach((s, k) => {
@@ -187,14 +206,21 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
     const secs = frames / FPS;
     const len = +(s.b - s.a).toFixed(3);
     const z0 = k % 2 ? pace.punch : 1;
+    // teaser@5: the first segment opens with a 6% punch that settles in 0.3 s and a white flash frame.
+    const zStart = kinetic && k === 0 ? `1+0.06*max(0,1-on/9)` : String(z0);
+    const capY = kinetic ? BAND.y : 0;
+    const overlay = kinetic && k === 0 && kinetic.hook
+      ? `[z][1:v]overlay=0:${capY}:shortest=1[zc];[2:v]format=rgba,fade=t=in:st=0:d=0.04:alpha=1,fade=t=out:st=${(HOOK_SECONDS - 0.3).toFixed(2)}:d=0.3:alpha=1[hk];[zc]drawbox=x=0:y=0:w=iw:h=ih:color=white@0.6:t=fill:enable='lt(t,0.07)'[zf];[zf][hk]overlay=0:${HOOK_BAND.y}:shortest=1`
+      : `[z][1:v]overlay=0:${capY}:shortest=1`;
     parts.push([
       `[0:v]trim=0:${len},setpts=(PTS-STARTPTS)/${pace.speed},${pre}scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},` +
-        `${zoom(`${z0}+${pace.push}*on`)},setsar=1,format=yuv420p[z]`,
-      `[z][1:v]overlay=0:0:shortest=1,tpad=stop_mode=clone:stop_duration=1,trim=end_frame=${frames},setpts=PTS-STARTPTS[v]`,
+        `${zoom(`${zStart}+${pace.push}*on`)},setsar=1,format=yuv420p[z]`,
+      `${overlay},tpad=stop_mode=clone:stop_duration=1,trim=end_frame=${frames},setpts=PTS-STARTPTS[v]`,
       `[0:a]atrim=0:${len},asetpts=PTS-STARTPTS,atempo=${pace.speed},aresample=48000,aformat=channel_layouts=stereo,` +
         `afade=t=in:d=0.02,afade=t=out:st=${Math.max(0, secs - 0.05).toFixed(3)}:d=0.03,apad,atrim=end=${secs.toFixed(4)}[a]`,
     ].join(';'));
     cuts.push(total);
+    for (const t of s.keyTimes ?? []) ticks.push(+(total + Math.max(0, (t - s.a) / pace.speed)).toFixed(3));
     total += secs;
   });
   const endPart = [
@@ -231,9 +257,22 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
   const wh = cuts.slice(1).map((t, i) => `anoisesrc=d=0.28:c=pink:a=0.35:r=48000,highpass=f=900,lowpass=f=5000,` +
     `afade=t=in:d=0.18,afade=t=out:st=0.18:d=0.1,aformat=channel_layouts=stereo,adelay=${Math.max(0, Math.round((t - 0.18) * 1000))}:all=1[w${i}]`);
   p.push(...wh);
+  // teaser@5 attention cues, synthesised here: an impact hit under the hook text, a soft tick on each
+  // key word, and a rising pad under the end card.
+  const cues = [];
+  if (kinetic) {
+    p.push(`aevalsrc='0.9*sin(2*PI*58*t*(1+3*exp(-t*18)))*exp(-t*8)+0.35*(random(0)*2-1)*exp(-t*45)':s=48000:d=0.7,aformat=channel_layouts=stereo[hit]`);
+    cues.push('hit');
+    ticks.slice(0, 12).forEach((t, i) => {
+      p.push(`aevalsrc='0.22*sin(2*PI*1760*t)*exp(-t*38)':s=48000:d=0.12,aformat=channel_layouts=stereo,adelay=${Math.round(t * 1000)}:all=1[tk${i}]`);
+      cues.push(`tk${i}`);
+    });
+    p.push(`aevalsrc='0.10*sin(2*PI*(196+60*t/${endSeconds})*t)*min(1,t/0.5)':s=48000:d=${endSeconds},aformat=channel_layouts=stereo,adelay=${Math.round(content * 1000)}:all=1[pad]`);
+    cues.push('pad');
+  }
   p.push('[bed][sc]sidechaincompress=threshold=0.03:ratio=8:attack=15:release=250[duck]');
-  p.push(`[voice][duck]${wh.map((_, i) => `[w${i}]`).join('')}amix=inputs=${2 + wh.length}:normalize=0:duration=first,${AUDIO_OUT}[aout]`);
-  return { parts, endPart, graph: p.join(';'), video: '[vout]', audio: '[aout]', duration: +total.toFixed(3), cuts, windows };
+  p.push(`[voice][duck]${wh.map((_, i) => `[w${i}]`).join('')}${cues.map((c) => `[${c}]`).join('')}amix=inputs=${2 + wh.length + cues.length}:normalize=0:duration=first,${AUDIO_OUT}[aout]`);
+  return { parts, endPart, graph: p.join(';'), video: '[vout]', audio: '[aout]', duration: +total.toFixed(3), cuts, windows, ticks };
 }
 
 /**
@@ -294,26 +333,35 @@ export function lengthCheck(recipe, seconds) {
   return null;
 }
 
-export async function assemble({ id, locale, out, shots, platform = 'youtube', speed }) {
+/** @param script an in-memory script for a local sample; `sample` skips the recipe's shot-count range. */
+export async function assemble({ id, locale, out, shots, platform = 'youtube', speed, script: given = null, sample = false }) {
   if (!PLATFORM_CTA[platform]) throw new Error(`unknown platform ${platform}`);
-  const script = loadScript(id);
+  const script = given ?? loadScript(id);
   const recipe = recipeFor(script);
   const [lo, hi] = shotRange(recipe);
   const n = script.shots.length;
   if (shots.length !== n) throw new Error(`${id}: the script has ${n} shots, got ${shots.length} clip file(s)`);
-  if (n < lo || n > hi) throw new Error(`${id}: ${n} shots is outside the ${lo}-${hi} of ${recipe.name}@${recipe.version}`);
+  if (!sample && (n < lo || n > hi)) throw new Error(`${id}: ${n} shots is outside the ${lo}-${hi} of ${recipe.name}@${recipe.version}`);
   speed ??= recipe.speed;
   const L = script.locales[locale];
   if (!L) throw new Error(`${id} has no ${locale} locale`);
   const url = `https://textbook.com.pk${locale === 'ur' ? '/ur' : ''}${teaserRoute(script)}`;
+  const kineticOn = recipe.captions?.style === 'kinetic';
   const caps = [];
-  for (let i = 0; i < n; i++) {
-    const p = `${out}.cap${i + 1}.png`;
-    await sharp(Buffer.from(captionSvg(L.narration[i], locale))).png().toFile(p);
-    caps.push(p);
+  if (!kineticOn) {
+    for (let i = 0; i < n; i++) {
+      const p = `${out}.cap${i + 1}.png`;
+      await sharp(Buffer.from(captionSvg(L.narration[i], locale))).png().toFile(p);
+      caps.push(p);
+    }
+  } else if (recipe.captions.script === 'roman' && (!L.narration_roman || L.narration_roman.length !== n)) {
+    throw new Error(`${id}: ${recipe.name}@${recipe.version} needs narration_roman with ${n} lines in ${locale}`);
   }
   const end = `${out}.end.png`;
-  await sharp(Buffer.from(endCardSvg({ title: L.end_card.headline, cta: L.end_card.cta, url, locale, bio: PLATFORM_CTA[platform].bio }))).png().toFile(end);
+  await sharp(Buffer.from(endCardSvg({
+    title: L.end_card.headline, cta: L.end_card.cta, url, locale, bio: PLATFORM_CTA[platform].bio,
+    ...(kineticOn ? { question: L.comment_question ?? null, subscribe: true } : {}),
+  }))).png().toFile(end);
   // The recipe decides what the mid-roll layer is: the platform ask (teaser@1-@3) or a small brand
   // shoutout pill with the kit mark (teaser@4, D-2026-0107).
   const brand = brandingOf(recipe);
@@ -323,8 +371,50 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
     ? shoutoutPillSvg({ locale, text: brand.pill.text?.[locale] ?? HOST })
     : ctaSvg(platform, locale))).png().toFile(ctaPng);
   const crops = shots.map(detectCrop);
-  const segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s) => ({ shot, ...s })));
+  let segments;
+  const work = mkdtempSync(join(tmpdir(), 'teaser-'));
+  const inputs = []; // per segment: the ffmpeg args for its caption input
+  let hookPng = null;
+  if (!kineticOn) {
+    segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s) => ({ shot, ...s })));
+  } else {
+    // Word times come from the speech spans of each clip, then the picture is split at the end of the
+    // hook sentence and wherever a piece runs past 5.5 s, so it changes at least every few seconds.
+    const planned = [];
+    const stateFiles = new Map();
+    for (let shot = 0; shot < n; shot++) {
+      const spans = speechSegments(detectSilence(shots[shot]), probeDuration(shots[shot]));
+      const words = wordTimes(parseMarked(L.narration_roman[shot]), spans.map((x) => [x.a, x.b]));
+      const groups = phrases(words);
+      const hookEnd = shot === 0 ? words[firstSentenceEnd(words)].end : null;
+      const pieces = splitSegments(spans, words.map((w) => w.end), { at: hookEnd });
+      for (const piece of pieces) {
+        const states = captionStates(words, groups, piece, speed ?? recipe.speed);
+        const entries = [];
+        for (const st of states) {
+          const fk = `${shot}-${st.key}`;
+          if (!stateFiles.has(fk)) {
+            const f = join(work, `st-${fk}.png`);
+            const svg = st.phrase < 0 ? `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${BAND.h}"/>` : stateSvg(words, groups[st.phrase], st.active, st.pop);
+            await sharp(Buffer.from(svg)).png().toFile(f);
+            stateFiles.set(fk, f);
+          }
+          entries.push({ file: stateFiles.get(fk), dur: st.dur });
+        }
+        const list = join(work, `cap-${planned.length}.txt`);
+        writeFileSync(list, concatList(entries));
+        inputs.push(['-f', 'concat', '-safe', '0', '-i', list]);
+        planned.push({ shot, ...piece, keyTimes: words.filter((w) => w.key && w.start >= piece.a && w.start < piece.b).map((w) => w.start) });
+      }
+    }
+    segments = planned;
+    if (L.hook_text) {
+      hookPng = join(work, 'hook.png');
+      await sharp(Buffer.from(hookSvg(L.hook_text))).png().toFile(hookPng);
+    }
+  }
   const built = buildFilter(segments, {
+    kinetic: kineticOn ? { hook: Boolean(hookPng) } : null,
     crops,
     cta: { at: brand.pill.windows, show: brand.pill.show_seconds, ...(logoPill ? { y: SHOUTOUT_BOX.y } : {}) },
     endSeconds: brand.end_card_seconds,
@@ -332,7 +422,6 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   });
   const { parts, endPart, graph, video, audio, duration } = built;
   // Pass 1: each segment and the end card to a near-lossless intermediate, one ffmpeg at a time.
-  const work = mkdtempSync(join(tmpdir(), 'teaser-'));
   const ff = (args) => execFileSync(bin('ffmpeg'), ['-nostdin', '-hide_banner', '-loglevel', 'error', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
   const MID = ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '10', '-pix_fmt', 'yuv420p', '-r', String(FPS), '-c:a', 'pcm_s16le', '-ar', '48000'];
   const files = [];
@@ -340,7 +429,9 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
     segments.forEach((s, k) => {
       const f = join(work, `part-${String(k).padStart(2, '0')}.mkv`);
       const secs = Math.ceil(((s.b - s.a) / speed) * FPS) / FPS;
-      ff(['-ss', String(s.a), '-t', (s.b - s.a).toFixed(3), '-i', shots[s.shot], '-framerate', '1', '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', caps[s.shot],
+      const capIn = kineticOn ? inputs[k] : ['-framerate', '1', '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', caps[s.shot]];
+      const hookIn = kineticOn && k === 0 && hookPng ? ['-framerate', '1', '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', hookPng] : [];
+      ff(['-ss', String(s.a), '-t', (s.b - s.a).toFixed(3), '-i', shots[s.shot], ...capIn, ...hookIn,
         '-filter_complex', parts[k], '-map', '[v]', '-map', '[a]', ...MID, f]);
       files.push(f);
     });
@@ -379,14 +470,17 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   // The script's recipe sets the voice speed (teaser@1 1.12x, teaser@2 1.25x, teaser@3 1.4x); --speed overrides it.
   const si = argv.indexOf('--speed');
   const speed = si >= 0 ? Number(argv.splice(si, 2)[1]) : undefined;
+  // --script <file.json> assembles an in-memory script (a local sample); it skips the recipe's shot-count range.
+  const sci = argv.indexOf('--script');
+  const scriptFile = sci >= 0 ? argv.splice(sci, 2)[1] : null;
   const [id, locale, out, ...shots] = argv;
   // assemble() compares the count with the script and its recipe; here only the outer bound, so a
   // wrong number of paths fails with the usage line rather than a stack trace.
-  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length < 5 || shots.length > 7 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
+  if (!id || !['en', 'ur'].includes(locale) || !out || shots.length < 5 || shots.length > 10 || !PLATFORM_CTA[platform] || (speed !== undefined && !(speed >= 1 && speed <= 1.5))) {
     console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shotN> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
     process.exit(2);
   }
-  assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed })
+  assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed, ...(scriptFile ? { script: JSON.parse(readFileSync(resolve(scriptFile), 'utf8')), sample: true } : {}) })
     .then((r) => console.log(JSON.stringify(r, null, 1)))
     .catch((e) => { console.error(`assemble-teaser: ${e.message}`); process.exit(1); });
 }
