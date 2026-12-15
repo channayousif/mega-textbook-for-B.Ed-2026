@@ -13,7 +13,7 @@
 // with the course title, the call to action and the exact page address.
 import { execFileSync, spawnSync } from 'node:child_process';
 import { resolve, join } from 'node:path';
-import { mkdtempSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, rmSync, readFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -55,6 +55,24 @@ export function captionSvg(text, locale) {
   const top = 1560 - boxH;
   const t = lines.map((l, i) => `<text x="${W / 2}" y="${top + 30 + (i + 0.8) * lh}" font-size="${size}" font-weight="700" fill="${BRAND.paper}" text-anchor="middle"${dirAttr(locale)} font-family="${fontFor(locale)}">${lineText(l, locale)}</text>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect x="60" y="${top}" width="${W - 120}" height="${boxH}" rx="28" fill="#000" fill-opacity="0.55"/>${t}</svg>`;
+}
+
+/** teaser@5 circle layout: the presenter in a round bubble over the corner of the shown page. */
+export const PIP = { size: 300, x: 60, y: 790, box: { x: 40, y: 340, w: 1000, h: 760 } };
+/** The full-frame picture of a pip shot: the screenshot in a rounded paper frame on the brand teal. */
+export async function pipBackground(png, out, { note = null } = {}) {
+  const { box } = PIP;
+  const meta = await sharp(png).metadata();
+  const scale = Math.min(box.w / meta.width, box.h / meta.height);
+  const w = Math.round(meta.width * scale);
+  const h = Math.round(meta.height * scale);
+  const mask = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><rect width="${w}" height="${h}" rx="28" fill="#fff"/></svg>`);
+  const shot = await sharp(png).resize(w, h).ensureAlpha().composite([{ input: mask, blend: 'dest-in' }]).png().toBuffer();
+  const left = Math.round(box.x + (box.w - w) / 2);
+  const top = Math.round(box.y + (box.h - h) / 2);
+  const frame = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="${BRAND.teal}"/><rect x="${left - 10}" y="${top - 10}" width="${w + 20}" height="${h + 20}" rx="36" fill="${BRAND.paper}"/>${note ? `<text x="${W / 2}" y="${top + h + 62}" font-size="32" font-weight="700" fill="${BRAND.pale}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(note)}</text>` : ''}</svg>`);
+  await sharp(frame).composite([{ input: shot, left, top }]).png().toFile(out);
+  return out;
 }
 
 /** Brand end card: course title, call to action, and the address (split so it never overflows). */
@@ -212,9 +230,20 @@ export function buildFilter(segments, { crops = [], endSeconds = END_SECONDS, pa
     const overlay = kinetic && k === 0 && kinetic.hook
       ? `[z][1:v]overlay=0:${capY}:shortest=1[zc];[2:v]format=rgba,fade=t=in:st=0:d=0.04:alpha=1,fade=t=out:st=${(HOOK_SECONDS - 0.3).toFixed(2)}:d=0.3:alpha=1[hk];[zc]drawbox=x=0:y=0:w=iw:h=ih:color=white@0.6:t=fill:enable='lt(t,0.07)'[zf];[zf][hk]overlay=0:${HOOK_BAND.y}:shortest=1`
       : `[z][1:v]overlay=0:${capY}:shortest=1`;
+    // teaser@5 pip shot: input [2] is the screenshot picture; the presenter (input [0]) becomes a
+    // round bubble with an amber ring, sliding in from the left on the first piece of the shot.
+    const r = PIP.size / 2;
+    const out = `hypot(X-${r},Y-${r})`;
+    const bx = s.pipIn ? `'-${PIP.size}+(${PIP.x}+${PIP.size})*min(1,t/0.25)'` : String(PIP.x);
+    const first = s.pip
+      ? [`[2:v]${zoom(`1+${pace.push}*on`)},setsar=1,format=yuv420p[bg]`,
+        `[0:v]trim=0:${len},setpts=(PTS-STARTPTS)/${pace.speed},${pre}crop=iw:iw:0:(ih-iw)*0.12,scale=${PIP.size}:${PIP.size},fps=${FPS},format=rgba,` +
+          `geq=r='if(gt(${out},${r - 12}),229,r(X,Y))':g='if(gt(${out},${r - 12}),163,g(X,Y))':b='if(gt(${out},${r - 12}),51,b(X,Y))':a='if(lte(${out},${r}),255,0)'[bub]`,
+        `[bg][bub]overlay=x=${bx}:y=${PIP.y}:shortest=1[z]`].join(';')
+      : `[0:v]trim=0:${len},setpts=(PTS-STARTPTS)/${pace.speed},${pre}scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},` +
+        `${zoom(`${zStart}+${pace.push}*on`)},setsar=1,format=yuv420p[z]`;
     parts.push([
-      `[0:v]trim=0:${len},setpts=(PTS-STARTPTS)/${pace.speed},${pre}scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},` +
-        `${zoom(`${zStart}+${pace.push}*on`)},setsar=1,format=yuv420p[z]`,
+      first,
       `${overlay},tpad=stop_mode=clone:stop_duration=1,trim=end_frame=${frames},setpts=PTS-STARTPTS[v]`,
       `[0:a]atrim=0:${len},asetpts=PTS-STARTPTS,atempo=${pace.speed},aresample=48000,aformat=channel_layouts=stereo,` +
         `afade=t=in:d=0.02,afade=t=out:st=${Math.max(0, secs - 0.05).toFixed(3)}:d=0.03,apad,atrim=end=${secs.toFixed(4)}[a]`,
@@ -334,7 +363,7 @@ export function lengthCheck(recipe, seconds) {
 }
 
 /** @param script an in-memory script for a local sample; `sample` skips the recipe's shot-count range. */
-export async function assemble({ id, locale, out, shots, platform = 'youtube', speed, script: given = null, sample = false }) {
+export async function assemble({ id, locale, out, shots, platform = 'youtube', speed, script: given = null, sample = false, pipDir = null }) {
   if (!PLATFORM_CTA[platform]) throw new Error(`unknown platform ${platform}`);
   const script = given ?? loadScript(id);
   const recipe = recipeFor(script);
@@ -375,8 +404,17 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   const work = mkdtempSync(join(tmpdir(), 'teaser-'));
   const inputs = []; // per segment: the ffmpeg args for its caption input
   let hookPng = null;
+  const pipBg = new Map(); // shot index to its composed background
+  for (const sh of script.shots.filter((x) => x.layout === 'pip')) {
+    const src = join(pipDir ?? `${out}.pip`, `pip-${sh.n}.png`);
+    if (!existsSync(src)) throw new Error(`${id}: shot ${sh.n} is a pip shot but ${src} is missing (run scripts/media/screenshot.mjs ${id})`);
+    if (sh.n === 1 || sh.n === script.shots.length) throw new Error(`${id}: shot ${sh.n} cannot be a pip shot`);
+    const bg = join(work, `pip-bg-${sh.n}.png`);
+    await pipBackground(src, bg, { note: sh.show?.source_note ?? null });
+    pipBg.set(sh.n - 1, bg);
+  }
   if (!kineticOn) {
-    segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s) => ({ shot, ...s })));
+    segments = shots.flatMap((f, shot) => speechSegments(detectSilence(f), probeDuration(f)).map((s, i) => ({ shot, ...s, ...(pipBg.has(shot) ? { pip: true, pipIn: i === 0 } : {}) })));
   } else {
     // Word times come from the speech spans of each clip, then the picture is split at the end of the
     // hook sentence and wherever a piece runs past 5.5 s, so it changes at least every few seconds.
@@ -404,7 +442,7 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
         const list = join(work, `cap-${planned.length}.txt`);
         writeFileSync(list, concatList(entries));
         inputs.push(['-f', 'concat', '-safe', '0', '-i', list]);
-        planned.push({ shot, ...piece, keyTimes: words.filter((w) => w.key && w.start >= piece.a && w.start < piece.b).map((w) => w.start) });
+        planned.push({ shot, ...piece, ...(pipBg.has(shot) ? { pip: true, pipIn: piece === pieces[0] } : {}), keyTimes: words.filter((w) => w.key && w.start >= piece.a && w.start < piece.b).map((w) => w.start) });
       }
     }
     segments = planned;
@@ -431,7 +469,8 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
       const secs = Math.ceil(((s.b - s.a) / speed) * FPS) / FPS;
       const capIn = kineticOn ? inputs[k] : ['-framerate', '1', '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', caps[s.shot]];
       const hookIn = kineticOn && k === 0 && hookPng ? ['-framerate', '1', '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', hookPng] : [];
-      ff(['-ss', String(s.a), '-t', (s.b - s.a).toFixed(3), '-i', shots[s.shot], ...capIn, ...hookIn,
+      const pipIn = s.pip ? ['-framerate', String(FPS), '-loop', '1', '-t', (secs + 1).toFixed(3), '-i', pipBg.get(s.shot)] : [];
+      ff(['-ss', String(s.a), '-t', (s.b - s.a).toFixed(3), '-i', shots[s.shot], ...capIn, ...hookIn, ...pipIn,
         '-filter_complex', parts[k], '-map', '[v]', '-map', '[a]', ...MID, f]);
       files.push(f);
     });
@@ -471,6 +510,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const si = argv.indexOf('--speed');
   const speed = si >= 0 ? Number(argv.splice(si, 2)[1]) : undefined;
   // --script <file.json> assembles an in-memory script (a local sample); it skips the recipe's shot-count range.
+  const pdi = argv.indexOf('--pip-dir');
+  const pipDir = pdi >= 0 ? resolve(argv.splice(pdi, 2)[1]) : null;
   const sci = argv.indexOf('--script');
   const scriptFile = sci >= 0 ? argv.splice(sci, 2)[1] : null;
   const [id, locale, out, ...shots] = argv;
@@ -480,7 +521,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.error(`usage: assemble-teaser.mjs <id> <en|ur> <out.mp4> <shot1> ... <shotN> [--platform ${Object.keys(PLATFORM_CTA).join('|')}] [--speed 1-1.5]`);
     process.exit(2);
   }
-  assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed, ...(scriptFile ? { script: JSON.parse(readFileSync(resolve(scriptFile), 'utf8')), sample: true } : {}) })
+  assemble({ id, locale, out: resolve(out), shots: shots.map((s) => resolve(s)), platform, speed, pipDir, ...(scriptFile ? { script: JSON.parse(readFileSync(resolve(scriptFile), 'utf8')), sample: true } : {}) })
     .then((r) => console.log(JSON.stringify(r, null, 1)))
     .catch((e) => { console.error(`assemble-teaser: ${e.message}`); process.exit(1); });
 }

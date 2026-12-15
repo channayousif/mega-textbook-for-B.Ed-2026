@@ -120,7 +120,8 @@
   "head": "Vertical portrait video, 8 seconds, full frame edge to edge, no letterbox or black bars. ",
   "presenter": " The presenter looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and unhurried but lively: \"{line}\"",
   "voice_over": " An unseen woman narrator teaches one idea over the action as a voice-over only, in clear classroom Urdu with a lively, quick delivery; nobody on screen speaks: \"{line}\"",
-  "tail": " Upbeat pace, crisp warm daylight, realistic cinematic look. Modest dress. No camera interface, viewfinder marks, frame guides or recording indicators. No on-screen text, captions, letters, logos or watermarks; any papers or screens are blurred and unreadable."
+  "tail": " Upbeat pace, crisp warm daylight, realistic cinematic look. Modest dress. No camera interface, viewfinder marks, frame guides or recording indicators. No on-screen text, captions, letters, logos or watermarks; any papers or screens are blurred and unreadable.",
+  "pip": " The presenter fills the frame from head and shoulders up, centred, looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and lively: \"{line}\" Behind her only a plain, softly blurred classroom wall."
  },
  "hook": {
   "max_words": 8,

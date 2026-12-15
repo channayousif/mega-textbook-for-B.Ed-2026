@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkScript, loadScript, shortMeta } from '../../scripts/notebook-studio/teaser.mjs';
-import { loadRecipe, brandSpeechIn, shotRange, CURRENT_TEASER_RECIPE } from '../../scripts/media/recipes.mjs';
+import { loadRecipe, brandSpeechIn, shotRange, buildPrompt, CURRENT_TEASER_RECIPE } from '../../scripts/media/recipes.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -34,6 +34,12 @@ describe('teaser@5 recipe', () => {
   });
   it('is not yet the default for new scripts (the assembler lands in step 2)', () => {
     expect(CURRENT_TEASER_RECIPE.version).toBe(4);
+  });
+  it('asks Veo for a head-and-shoulders presenter on a pip shot', () => {
+    const s = v5();
+    s.shots[2].layout = 'pip';
+    expect(buildPrompt(r, s, s.shots[2])).toMatch(/head and shoulders up, centred/);
+    expect(buildPrompt(r, s, s.shots[3])).toMatch(/voice-over only/);
   });
   it('allows the subscribe words in the last shot only', () => {
     expect(brandSpeechIn(r, 'سبسکرائب کریں', { last: true })).toBe('');
@@ -80,7 +86,17 @@ describe('QG0 for teaser@5', () => {
     expect(f).toMatch(/8 pip shots, teaser@5 allows at most 4/);
     expect(f).toMatch(/shot 1: the first and last shots stay full frame/);
     expect(f).toMatch(/shot 8: the first and last shots stay full frame/);
-    expect(f).toMatch(/shot 4: a pip shot needs show.url/);
+    expect(f).toMatch(/shot 4: show.url is missing/);
+  });
+  it('only lets a pip shot show textbook.com.pk, or a named source', () => {
+    const s = v5();
+    s.shots[2].layout = 'pip'; s.shots[2].show = { url: 'https://example.com/a' };
+    s.shots[3].layout = 'pip'; s.shots[3].show = { url: 'https://textbook.com.pk/ur/admin/users' };
+    s.shots[4].layout = 'pip'; s.shots[4].show = { url: 'https://moe.gov.pk/x', source_note: 'Source: MoE' };
+    const f = checkScript(s, ROOT).join('\n');
+    expect(f).toMatch(/shot 3: example.com is not textbook.com.pk/);
+    expect(f).toMatch(/shot 4: .*admin/);
+    expect(f).not.toMatch(/shot 5/);
   });
   it('needs 8 to 10 shots', () => {
     const s = v5();

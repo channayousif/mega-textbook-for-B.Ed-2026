@@ -9,6 +9,7 @@ import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import { clean } from './brand.mjs';
+import { showProblems } from './screenshot-policy.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const DEFAULT_TEASER_RECIPE = { name: 'teaser', version: 1 };
@@ -97,7 +98,9 @@ export function buildPrompt(recipe, script, shot, locale = 'ur') {
   const line = script.locales?.[locale]?.narration?.[shot.n - 1];
   if (!line) throw new Error(`${script.id}: no ${locale} narration for shot ${shot.n}`);
   const total = script.shots?.length ?? shotRange(recipe)[1];
-  const speech = (isPresenterShot(recipe, shot.n, total) ? recipe.prompt.presenter : recipe.prompt.voice_over).replace('{line}', line);
+  const tpl = shot.layout === 'pip' && recipe.prompt.pip ? recipe.prompt.pip
+    : isPresenterShot(recipe, shot.n, total) ? recipe.prompt.presenter : recipe.prompt.voice_over;
+  const speech = tpl.replace('{line}', line);
   return recipe.prompt.head + shot.visual.trim() + speech + recipe.prompt.tail;
 }
 
@@ -178,7 +181,7 @@ export function hookFirstFindings(recipe, script, total) {
     if (pips.length > recipe.pip.max_shots) f.push(`${pips.length} pip shots, ${tag} allows at most ${recipe.pip.max_shots}`);
     for (const s of pips) {
       if (s.n === 1 || s.n === total) f.push(`shot ${s.n}: the first and last shots stay full frame`);
-      if (!s.show?.url) f.push(`shot ${s.n}: a pip shot needs show.url`);
+      for (const p of showProblems(s.show)) f.push(`shot ${s.n}: ${p}`);
     }
   } else if (pips.length) f.push(`${tag} has no pip layout`);
   return f;

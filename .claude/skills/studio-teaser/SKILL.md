@@ -32,8 +32,13 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
   only, and a `comment_question`. QG0 enforces all of it. The assembler renders the word-by-word
   Roman Urdu captions (`kinetic-captions.mjs`), the hook text with a flash, punch-in and impact hit,
   key-word ticks, the end-card question and subscribe button, and cuts the picture at the end of the
-  hook sentence and every 5.5 s. The `pip` circle layout and screenshots are not rendered yet, so
-  keep new scripts on teaser@4 (or teaser@5 without pip) until the owner makes it the default.
+  hook sentence and every 5.5 s. A shot with `layout: "pip"` shows a page screenshot in a framed
+  card with the presenter in an amber-ringed circle (top-left of the card, sliding in); its Veo
+  prompt asks for head and shoulders. Take the screenshots first on davinci with
+  `node scripts/media/screenshot.mjs <id>` (fresh signed-out browser context through the media
+  tunnel, textbook.com.pk only unless the shot has a `source_note`, policy in
+  `scripts/media/screenshot-policy.mjs`), read each against its line, then pass
+  `--pip-dir <dir>` to `assemble-teaser.mjs`. teaser@4 stays the default until the owner says.
   A local sample: `assemble-teaser.mjs <id> ur <out.mp4> <shots...> --script <file.json>`.
 - **First batch.** One teaser per course (17) plus the licence track.
 
