@@ -96,6 +96,12 @@ const MEDIA_SKILLS = new Set(['studio-teaser', 'studio-media', 'studio-pack', 'm
 export const mcpDeny = (stage) => (MEDIA_SKILLS.has(STAGES[stage]?.skill) ? [] : MEDIA_MCP);
 const denyArgs = (stage) => { const d = mcpDeny(stage); return d.length ? ['--disallowedTools', ...d] : []; };
 
+/**
+ * Minimum minutes between two launches on the agy2 account (agy2 and agy2_claude share it), so its
+ * use stays sparse (owner, 2026-12-16: the primary agy account was disabled by Google for a ToS violation).
+ */
+export const AGY2_MIN_GAP_MIN = Number(process.env.CREW_AGY2_MIN_GAP_MIN) || 30;
+
 export const WORKERS = {
   claude: {
     family: 'anthropic',
@@ -132,11 +138,13 @@ export const WORKERS = {
   agy2: {
     family: 'google',
     maxConcurrent: 1,
+    account: 'agy2', minGapMin: AGY2_MIN_GAP_MIN,
     cmd: (prompt) => ['agy2', ['-p', prompt, '--dangerously-skip-permissions', '--print-timeout', '0s']],
   },
   agy2_claude: {
     family: 'anthropic',
     maxConcurrent: 1,
+    account: 'agy2', minGapMin: AGY2_MIN_GAP_MIN,
     cmd: (prompt) => ['agy2', ['-p', prompt, '--model', process.env.CREW_AGY2_CLAUDE_MODEL || process.env.CREW_AGY_CLAUDE_MODEL || 'claude-opus-4-6-thinking', '--dangerously-skip-permissions', '--print-timeout', '0s']],
   },
   claude_crew: {
@@ -382,7 +390,7 @@ export function resetMinutes(text, now = Date.now()) {
  * and not of an excluded family. Returns null when none is eligible, so the job
  * waits while jobs of other stages keep flowing.
  */
-export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [] }) {
+export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {} }) {
   const chain = STAGES[stage]?.chain;
   if (!chain) throw new Error(`unknown stage ${stage}`);
   const now = Date.now();
@@ -393,6 +401,8 @@ export function pickWorker(stage, { health, running, excludeFamilies = [], avoid
     if (h.state === 'cooling' && h.until && Date.parse(h.until) > now) continue;
     if (excludeFamilies.includes(w.family) || avoid.includes(name)) continue;
     if (running.filter((j) => j.worker === name).length >= w.maxConcurrent) continue;
+    // A worker with a minimum gap waits that long after the last launch on its account (shared by siblings).
+    if (w.minGapMin && now - (lastStart[w.account || name] || 0) < w.minGapMin * 60000) continue;
     return name;
   }
   return null;

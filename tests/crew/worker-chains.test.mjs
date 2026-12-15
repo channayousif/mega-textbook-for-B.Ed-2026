@@ -127,3 +127,12 @@ test('qwen carries a job when every ranked worker is cooling', () => {
   const qwenBusy = Object.fromEntries(all.map((w) => [w, { state: 'cooling', until }]));
   assert.equal(pickWorker('author', { health: qwenBusy, running: [{ worker: 'qwen' }] }), null);
 });
+
+test('agy2 and agy2_claude share one minimum gap between launches (light use)', () => {
+  const ok = Object.fromEntries(['agy', 'codex', 'claude_crew', 'claude', 'agy_claude', 'qwen'].map((w) => [w, { state: 'down' }]));
+  const recent = { agy2: Date.now() - 5 * 60000 };
+  assert.equal(pickWorker('review_en', { health: ok, running: [], lastStart: recent }), null);
+  assert.equal(pickWorker('review_en', { health: ok, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2');
+  assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2_claude');
+  assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: recent }), null);
+});

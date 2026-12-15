@@ -947,6 +947,13 @@ function launchQueued(board, health, control, events) {
   const queue = queueOrder(board, control);
   if (resourceHold(control, events, queue.length)) return 0;
   let launched = 0;
+  // Last launch per rate-limited account (workers.mjs minGapMin), from every job that ever started on it.
+  const lastStart = {};
+  for (const j of board.jobs) {
+    const w = WORKERS[j.worker];
+    const at = Date.parse(j.startedAt || 0) || 0;
+    if (w?.minGapMin && at > (lastStart[w.account || j.worker] || 0)) lastStart[w.account || j.worker] = at;
+  }
   // Text and local stages share the CREW_MAX_PARALLEL slots. Media stages run on producer lanes
   // instead (resources.mjs; owner, 2026-11-25): one job per producer, lanes in parallel, only in
   // media hours (D-2026-0100) and only while the lane's paced channel has room today.
@@ -995,10 +1002,10 @@ function launchQueued(board, health, control, events) {
     if (busyUnits.has(unitKey(j)) && j.stage !== 'fix' && !j.parent) { if (onLane) waits[j.id] = 'its unit is busy with another job'; continue; }
     // Children of one parent (a review and a fix) share its worktree: one at a time.
     if (j.parent && running.some((r) => r.parent === j.parent)) continue;
-    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [] });
+    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [], lastStart });
     if (!worker) { if (onLane) waits[j.id] = `no worker free (${STAGES[j.stage].chain.join(', ')} busy or cooling)`; continue; } // waits; other stages keep flowing
     const where = pick ? ` on lane ${pick.lane}${pick.producer ? ` (producer ${pick.producer})` : ''}` : '';
-    if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}${where}`); running.push({ worker, stage: j.stage, lane: pick?.lane }); if (pick) busyLanes.add(pick.lane); continue; }
+    if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}${where}`); running.push({ worker, stage: j.stage, lane: pick?.lane }); if (WORKERS[worker].minGapMin) lastStart[WORKERS[worker].account || worker] = Date.now(); if (pick) busyLanes.add(pick.lane); continue; }
     if (pick) { j.lane = pick.lane; if (pick.producer) j.producer = pick.producer; else delete j.producer; }
     try {
       launch(board, j, worker);
@@ -1013,6 +1020,7 @@ function launchQueued(board, health, control, events) {
     if (where) log(board, j, `media${where}`);
     save('board', board);
     running.push(j);
+    if (WORKERS[worker].minGapMin) lastStart[WORKERS[worker].account || worker] = Date.now();
     busyUnits.add(unitKey(j));
     if (pick) busyLanes.add(pick.lane);
     if (ledgerOf(j)) busyLedgers.add(ledgerOf(j));

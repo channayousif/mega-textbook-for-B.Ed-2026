@@ -19,8 +19,10 @@ files:
   - scripts/crew/workers.mjs
   - tests/crew/worker-chains.test.mjs
   - tests/crew/social-stage.test.mjs
+  - scripts/crew/crew.mjs
+  - scripts/media/pacing.mjs
 tests:
-  - node --test tests/crew/*.test.mjs (352 pass)
+  - node --test tests/crew/*.test.mjs (353 pass)
 ---
 
 ## Prompt
@@ -29,14 +31,16 @@ this is agy account, the agy2 is works again
 
 we should use them but strictly for light use, not the high-volume continous crew loops. we shold change the crew configuration.
 
+Follow-up prompt: there should be some time gap between the requests to agy2 to be on safer side.
+
 ## Response snapshot
 
-The primary agy account was disabled by Google for a ToS violation (appeal pending). agy2 works again. agy2 and agy2_claude were removed from every stage chain except the low-volume ones: review_en, review_ur, intel_distill, maint_review and pr_review. The chain test now asserts the light-use rule.
+The primary agy account was disabled by Google for a ToS violation (appeal pending). agy2 works again. agy2 and agy2_claude were removed from every stage chain except the low-volume ones: review_en, review_ur, intel_distill, maint_review and pr_review. The chain test now asserts the light-use rule. Follow-up: agy2 and agy2_claude share a 30 minute minimum gap between launches (workers.mjs AGY2_MIN_GAP_MIN, env CREW_AGY2_MIN_GAP_MIN; crew.mjs passes lastStart to pickWorker), and the agy2.image channel is paced at 10 min gap, 3 an hour, 10 a day.
 
 ## Outcome
 
 - ✅ Impact: agy2 cannot be picked for authoring, translation, figures, fix, media or social loops.
-- 🧪 Tests: 352 crew tests pass.
+- 🧪 Tests: 353 crew tests pass.
 - 📁 Files: see front matter.
 - 🔁 Next prompts: after merge and ~/crew-system sync, set agy2 and agy2_claude to ok in health.json under tick.lock.
 - 🧠 Reflection: health stays `down` until the chain change is live, or agy2 would re-enter authoring loops.
