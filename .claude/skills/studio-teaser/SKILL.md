@@ -26,6 +26,11 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
   on a 3 s card, so a teaser runs about 35 s (step 7). Superseded on the band (reviewer, 2026-12-02):
   teaser@4 runs 30 to 60 s instead of a hard 30 s cap, and its scripts pick 5 to 7 shots, so a unit
   with more to teach gets more value lines.
+- **teaser@5 (D-2026-0113).** Hook-first recipe for new Shorts: 8 to 10 shots, 40 to 60 s, an
+  8-word hook sentence plus `hook_text`, Roman Urdu `narration_roman` for word-by-word captions,
+  optional `layout: "pip"` shots with a `show` screenshot, one spoken subscribe line in the last shot
+  only, and a `comment_question`. QG0 enforces all of it; the assembler support follows in later PRs,
+  so keep new scripts on teaser@4 until the recipe is made the default.
 - **First batch.** One teaser per course (17) plus the licence track.
 
 Owner ruling D-2026-0083 (2026-11-17): **Urdu teasers only for now.** Plan, generate and upload

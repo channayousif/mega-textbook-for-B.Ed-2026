@@ -1,0 +1,152 @@
+{
+ "name": "teaser",
+ "version": 5,
+ "description": "Recipe v5 (owner 2026-12-15, D-2026-0113): hook-first, built for Shorts retention. Shot 1 opens on a concrete scene with a first sentence of at most 8 words, shown also as big hook text from frame 1; the assembler cuts it after that sentence so the picture changes before second 5. Captions are word-by-word kinetic Roman Urdu with no box (narration_roman). Shots 2 to 9 may show a screenshot or figure full screen with the presenter in a circle (layout pip, at most four). The last shot carries one spoken subscribe line (D-2026-0113 supersedes the no-subscribe-in-narration rule of D-2026-0107 for that shot only); the site, the price and the course name stay out of narration. Each script picks 8 to 10 shots, so a Short costs 80 to 100 Veo Lite credits and runs 40 to 60 s. Presenter in shot 1 and the last shot, an unseen woman narrator between, at most 18 Urdu words a line, Veo Lite at 1.4x.",
+ "shots": [
+  8,
+  10
+ ],
+ "model": "veo_lite",
+ "mode": "t2v",
+ "aspect": "9:16",
+ "word_budget": {
+  "en": 18,
+  "ur": 18
+ },
+ "speed": 1.4,
+ "min_seconds": 40,
+ "max_seconds": 60,
+ "enforce_max_seconds": true,
+ "presenter_shots": [
+  1
+ ],
+ "final_shot_presenter": true,
+ "camera_move_shots": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "beats": [
+  {
+   "shot": 1,
+   "beat": "hook"
+  },
+  {
+   "shot": 2,
+   "beat": "value"
+  },
+  {
+   "shot": 3,
+   "beat": "value"
+  },
+  {
+   "shot": 4,
+   "beat": "value"
+  },
+  {
+   "shot": 5,
+   "beat": "value"
+  },
+  {
+   "shot": 6,
+   "beat": "value"
+  },
+  {
+   "shot": 7,
+   "beat": "value"
+  },
+  {
+   "shot": 8,
+   "beat": "value"
+  },
+  {
+   "shot": 9,
+   "beat": "value"
+  },
+  {
+   "shot": 10,
+   "beat": "value"
+  }
+ ],
+ "brand_in_narration": false,
+ "brand_words": [
+  "\\btextbook\\b",
+  "dot\\s?com",
+  "\\.pk\\b",
+  "\\bsubscribe\\b",
+  "\\bfollow\\b",
+  "link in bio",
+  "free course",
+  "\\bchannel\\b",
+  "\\bsign ?up\\b",
+  "\\benroll\\b",
+  "ٹیکسٹ ?بک",
+  "ڈاٹ ?کام",
+  "ڈاٹ ?پی ?کے",
+  "سبسکرائب",
+  "چینل",
+  "مفت",
+  "فالو",
+  "ویب ?سائٹ",
+  "لنک نیچے"
+ ],
+ "branding": {
+  "end_card_seconds": 3,
+  "pill": {
+   "style": "logo",
+   "text": {
+    "ur": "textbook ڈاٹ کام",
+    "en": "textbook.com.pk"
+   },
+   "windows": [
+    0.15,
+    0.5,
+    0.8
+   ],
+   "show_seconds": 2.2
+  }
+ },
+ "presenter": {
+  "description": "a confident young Pakistani teacher in modest dress",
+  "entity_id": null,
+  "voice": null
+ },
+ "prompt": {
+  "head": "Vertical portrait video, 8 seconds, full frame edge to edge, no letterbox or black bars. ",
+  "presenter": " The presenter looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and unhurried but lively: \"{line}\"",
+  "voice_over": " An unseen woman narrator teaches one idea over the action as a voice-over only, in clear classroom Urdu with a lively, quick delivery; nobody on screen speaks: \"{line}\"",
+  "tail": " Upbeat pace, crisp warm daylight, realistic cinematic look. Modest dress. No camera interface, viewfinder marks, frame guides or recording indicators. No on-screen text, captions, letters, logos or watermarks; any papers or screens are blurred and unreadable."
+ },
+ "hook": {
+  "max_words": 8,
+  "text_words": [
+   3,
+   6
+  ]
+ },
+ "pip": {
+  "max_shots": 4
+ },
+ "captions": {
+  "style": "kinetic",
+  "script": "roman"
+ },
+ "ask": {
+  "words": [
+   "\\bsubscribe\\b",
+   "سبسکرائب"
+  ],
+  "allowed_brand_words": [
+   "\\bsubscribe\\b",
+   "سبسکرائب"
+  ],
+  "require_in_last_shot": true,
+  "max_words": 14
+ },
+ "comment_question": true
+}

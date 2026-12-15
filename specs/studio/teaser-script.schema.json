@@ -24,12 +24,24 @@
       "properties": { "entity_id": { "type": "string" }, "name": { "type": "string" }, "description": { "type": "string" } }
     },
     "shots": {
-      "type": "array", "minItems": 5, "maxItems": 7,
-      "description": "The script's own depth inside its recipe's range: teaser@1-@3 fix five shots, teaser@4 lets each script pick 5 to 7 (reviewer, 2026-12-02). QG0 checks the count against the recipe, so this schema only bounds it.",
+      "type": "array", "minItems": 5, "maxItems": 10,
+      "description": "teaser@5 (D-2026-0113) lets a script pick 8 to 10. The script's own depth inside its recipe's range: teaser@1-@3 fix five shots, teaser@4 lets each script pick 5 to 7 (reviewer, 2026-12-02). QG0 checks the count against the recipe, so this schema only bounds it.",
       "items": {
         "type": "object", "additionalProperties": false, "required": ["n", "beat", "visual"],
         "properties": {
-          "n": { "type": "integer", "minimum": 1, "maximum": 7 },
+          "n": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "layout": { "enum": ["full", "pip"], "description": "teaser@5: pip shows `show` full screen with the presenter in a circle; default full." },
+          "show": {
+            "type": "object", "additionalProperties": false, "required": ["url"],
+            "description": "teaser@5: the page screenshot a pip shot displays (scripts/media/screenshot.mjs). textbook.com.pk only unless source_note names an approved official source.",
+            "properties": {
+              "url": { "type": "string", "pattern": "^https://" },
+              "selector": { "type": "string", "maxLength": 200 },
+              "crop": { "type": "object", "additionalProperties": false, "required": ["x", "y", "w", "h"], "properties": { "x": { "type": "integer", "minimum": 0 }, "y": { "type": "integer", "minimum": 0 }, "w": { "type": "integer", "minimum": 1 }, "h": { "type": "integer", "minimum": 1 } } },
+              "source_note": { "type": "string", "maxLength": 120 }
+            }
+          },
+          "visual_hook": { "type": "string", "minLength": 10, "description": "teaser@5, shot 1: what is visible in frame 1 with the sound off." },
           "beat": { "enum": ["hook", "value", "learn", "why", "cta"], "description": "teaser@4 (D-2026-0107) uses hook then value; learn and why are the syllabus-inventory beats of teaser@1-@3, cta is a spoken call to action." },
           "visual": { "type": "string", "minLength": 20 }
         }
@@ -51,7 +63,10 @@
     "locale": {
       "type": "object", "additionalProperties": false, "required": ["narration", "end_card", "youtube_title"],
       "properties": {
-        "narration": { "type": "array", "minItems": 5, "maxItems": 7, "items": { "type": "string", "minLength": 5 }, "description": "One spoken line per shot; QG0 requires the count to equal the script's shot count, which its recipe bounds (teaser@4: 5 to 7)." },
+        "narration_roman": { "type": "array", "minItems": 5, "maxItems": 10, "items": { "type": "string", "minLength": 3 }, "description": "teaser@5: the narration in Roman Urdu for the kinetic captions, one line per shot, English terms as written; *word* marks the key word." },
+        "hook_text": { "type": "string", "minLength": 3, "maxLength": 60, "description": "teaser@5: 3 to 6 words shown big from frame 1." },
+        "comment_question": { "type": "string", "minLength": 8, "maxLength": 120, "description": "teaser@5: an A-or-B question for the end card and the pinned comment." },
+        "narration": { "type": "array", "minItems": 5, "maxItems": 10, "items": { "type": "string", "minLength": 5 }, "description": "One spoken line per shot; QG0 requires the count to equal the script's shot count, which its recipe bounds (teaser@4: 5 to 7)." },
         "end_card": {
           "type": "object", "additionalProperties": false, "required": ["headline", "cta"],
           "properties": { "headline": { "type": "string", "minLength": 3 }, "cta": { "type": "string", "minLength": 3 } }

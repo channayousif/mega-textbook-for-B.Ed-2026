@@ -267,8 +267,10 @@ export function shortMeta(script, locale, root = ROOT) {
     if ([...tags, t].join(',').length > 480) break;
     if (!tags.includes(t)) tags.push(t);
   }
-  const pinned = ur ? `مکمل کورس یہاں پڑھیں: ${url}\nچینل سبسکرائب کریں: ${SUBSCRIBE_URL}`
-    : `Study the full course here: ${url}\nSubscribe: ${SUBSCRIBE_URL}`;
+  // teaser@5 (D-2026-0113): the A-or-B question the Short raised leads the pinned comment.
+  const q = L.comment_question ? `${L.comment_question}\n\n` : '';
+  const pinned = q + (ur ? `مکمل کورس یہاں پڑھیں: ${url}\nچینل سبسکرائب کریں: ${SUBSCRIBE_URL}`
+    : `Study the full course here: ${url}\nSubscribe: ${SUBSCRIBE_URL}`);
   return {
     upload_video: {
       title, description, tags: tags.join(','),
