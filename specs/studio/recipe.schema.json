@@ -92,6 +92,7 @@
     "head": { "type": "string", "not": { "pattern": "9:16" } },
     "presenter": { "type": "string", "pattern": "\\{line\\}" },
     "voice_over": { "type": "string", "pattern": "\\{line\\}" },
+    "pip": { "type": "string", "pattern": "\\{line\\}", "description": "teaser@5: the presenter prompt of a pip (circle layout) shot: head and shoulders, centred, so the round crop keeps the face." },
     "tail": { "type": "string", "not": { "pattern": "9:16" } }
    }
   }

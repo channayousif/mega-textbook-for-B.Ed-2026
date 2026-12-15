@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   parseMarked, wordTimes, phrases, firstSentenceEnd, splitSegments, captionStates, stateSvg, hookSvg, concatList, BAND,
 } from '../../scripts/notebook-studio/kinetic-captions.mjs';
-import { buildFilter, endCardSvg, PACE } from '../../scripts/notebook-studio/assemble-teaser.mjs';
+import { buildFilter, endCardSvg, PACE, PIP } from '../../scripts/notebook-studio/assemble-teaser.mjs';
 
 const words = (line) => parseMarked(line);
 
@@ -119,5 +119,24 @@ describe('buildFilter with kinetic captions', () => {
     const old = buildFilter(segs, { pace: { ...PACE, speed: 1.4 } });
     expect(old.parts[0]).toContain('[z][1:v]overlay=0:0:shortest=1,tpad');
     expect(old.graph).not.toContain('[hit]');
+  });
+});
+
+describe('buildFilter with a pip shot', () => {
+  const segs = [{ shot: 0, a: 0, b: 3, keyTimes: [] }, { shot: 1, a: 0, b: 3, keyTimes: [], pip: true, pipIn: true }, { shot: 1, a: 3, b: 5, keyTimes: [], pip: true, pipIn: false }];
+  const f = buildFilter(segs, { kinetic: { hook: false }, pace: { ...PACE, speed: 1.4 } });
+  it('draws the presenter as a ringed circle over the screenshot picture', () => {
+    expect(f.parts[1]).toContain('[2:v]');
+    expect(f.parts[1]).toContain('geq=');
+    expect(f.parts[1]).toContain(`scale=${PIP.size}:${PIP.size}`);
+    expect(f.parts[1]).toContain('[bg][bub]overlay');
+  });
+  it('slides the bubble in on the first piece only', () => {
+    expect(f.parts[1]).toContain('min(1,t/0.25)');
+    expect(f.parts[2]).not.toContain('min(1,t/0.25)');
+  });
+  it('keeps the captions on top and a normal shot untouched', () => {
+    expect(f.parts[1]).toContain(`[z][1:v]overlay=0:${BAND.y}`);
+    expect(f.parts[0]).not.toContain('geq=');
   });
 });
