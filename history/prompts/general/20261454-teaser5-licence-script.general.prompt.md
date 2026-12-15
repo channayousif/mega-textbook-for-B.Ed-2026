@@ -16,6 +16,8 @@ links:
   adr: null
   pr: null
 files:
+  - specs/studio/teasers/gcce-400.json
+  - specs/studio/teasers/guhq-400.json
   - specs/studio/teasers/licence.json
   - specs/studio/teasers/media-teasers.json
 tests:
@@ -28,7 +30,18 @@ tests:
 
 both flow acconts are functional now, one has 300 and other has 1050 credits, scripts need some modifications. make more scripts for remaining courses
 
+Follow-up prompt: "i rejected scripts with notes on decisions page. chick there". The rejection notes (crew
+reject, 15 Dec) were: guhq-400-ur "qadam ki jaga step karen, a male teacher should lead the narration at the end
+of each shot, an example will claify the idea, starting with 'jese k ...'"; gcce-400-ur "find some other example
+of citizenship".
+
 ## Response snapshot
+
+Revision after the rejections: guhq-400 now says "step", is led by a male lecturer (presenter and voice-over),
+and every line before the last ends with a "jaise ke" example. gcce-400 swaps the identity-card example for the
+Nawabshah Class 10 pupil who runs her school's cleanliness committee (unit 1 topic 2, card D). The licence
+script also says "step". All three were rehashed and need approval again.
+
 
 Checked the catalog against the ledger: all 26 B.Ed courses with content (semesters 1 to 4) already have a
 teaser script (24 public, 2 scripted), semesters 5 to 8 have no content, so the only unscripted track is the
@@ -49,7 +62,7 @@ site, so no circle shot uses it.
 
 ## Handoff (for CEO and agents)
 
-- Shipped: `licence-ur` script at `scripted`; needs the owner's script approval before any credits are spent.
+- Shipped: `licence-ur` script at `scripted`; `gcce-400-ur` and `guhq-400-ur` revised per the owner's rejection notes (new hashes 30a4fdd8, de6473a6; licence aa6bdb2f). All three need the owner's script approval before any credits are spent.
 - Decisions to respect: teaser@5 for this script; recipe default still teaser@4.
 - Pending, owner: say which changes gcce-400 and guhq-400 need; choose whether to extend the schema to per-unit or per-heading ids (`licence-a` to `licence-e`, or `<course>-uNN`) for more pilot Shorts.
 - Issues affected: none.
