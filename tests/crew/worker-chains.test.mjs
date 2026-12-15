@@ -22,27 +22,27 @@ test('every chain names only known workers', () => {
 
 test('2026-W49 M1: the distill and owner-gated maintenance chains end with claude_crew', () => {
   const expected = {
-    'salvage': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
-    'author': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
-    'repair_en': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
-    'figures': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
-    'plan_illustrations': ['claude', 'agy_claude', 'agy2_claude', 'qwen'],
+    'salvage': ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'],
+    'author': ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'],
+    'repair_en': ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'],
+    'figures': ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew', 'qwen'],
+    'plan_illustrations': ['claude', 'agy_claude', 'qwen'],
     'illustrate': ['agy', 'codex', 'claude_crew'],
     'review_en': ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    'translate': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'qwen'],
+    'translate': ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew', 'qwen'],
     'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'],
-    'fix': ['claude_crew', 'codex', 'agy', 'agy2', 'claude', 'agy_claude', 'agy2_claude', 'qwen'],
-    'refresh_figures': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
-    'flashcards': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
-    'slides': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'claude_crew', 'qwen'],
+    'fix': ['claude_crew', 'codex', 'agy', 'claude', 'agy_claude', 'qwen'],
+    'refresh_figures': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
+    'flashcards': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
+    'slides': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
     'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
     // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
-    'teaser_script': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
+    'teaser_script': ['claude', 'agy_claude', 'claude_crew', 'qwen'],
     'teaser_clips': ['claude', 'claude_crew', 'qwen'],
     'media_assemble': ['claude', 'claude_crew', 'qwen'],
     'media_publish': ['claude', 'claude_crew', 'qwen'],
-    'social_roundup': ['claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'codex', 'qwen'],
+    'social_roundup': ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen'],
     'studio_media': ['claude', 'claude_crew', 'qwen'],
     'studio_publish': ['claude', 'claude_crew', 'qwen'],
     'audio_overview': ['claude', 'claude_crew', 'qwen'],
@@ -50,11 +50,11 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'pack_prep': ['claude', 'claude_crew', 'qwen'],
     'pack_make': ['claude', 'claude_crew', 'qwen'],
     'pack_finish': ['claude', 'claude_crew', 'qwen'],
-    'maint_survey': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'claude_crew', 'qwen'],
-    'maint_refactor': ['codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'agy', 'agy2', 'qwen'],
-    'maint_docs': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'codex', 'claude_crew', 'qwen'],
-    'maint_adr': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'agy', 'agy2', 'qwen', 'claude_crew'],
-    'maint_skill': ['claude', 'agy_claude', 'agy2_claude', 'codex', 'qwen', 'claude_crew'],
+    'maint_survey': ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'],
+    'maint_refactor': ['codex', 'claude', 'agy_claude', 'claude_crew', 'agy', 'qwen'],
+    'maint_docs': ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen'],
+    'maint_adr': ['claude', 'agy_claude', 'codex', 'agy', 'qwen', 'claude_crew'],
+    'maint_skill': ['claude', 'agy_claude', 'codex', 'qwen', 'claude_crew'],
     'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
     // Independent review of non-crew PRs for the reviewer account: never the anthropic family.
     'pr_review': ['agy', 'agy2', 'codex'],
@@ -73,13 +73,14 @@ test('2026-W49 M1: intel_distill falls back to claude_crew when every earlier wo
   assert.equal(pickWorker('intel_distill', { health, running: [] }), 'claude_crew');
 });
 
-test('Feature 034: agy2 follows agy and agy2_claude follows agy_claude, never in illustrate', () => {
+test('agy2 and agy2_claude are light-use only: review, distill and PR-review stages, never authoring loops', () => {
   assert.equal(WORKERS.agy2.family, 'google');
   assert.equal(WORKERS.agy2_claude.family, 'anthropic');
   assert.equal(WORKERS.agy2.cmd('x')[0], 'agy2');
+  const light = ['review_en', 'review_ur', 'intel_distill', 'maint_review', 'pr_review'];
   for (const [stage, { chain }] of Object.entries(STAGES)) {
-    if (chain.includes('agy') && stage !== 'illustrate') assert.equal(chain[chain.indexOf('agy') + 1], 'agy2', stage);
-    if (chain.includes('agy_claude')) assert.equal(chain[chain.indexOf('agy_claude') + 1], 'agy2_claude', stage);
+    const has = chain.includes('agy2') || chain.includes('agy2_claude');
+    if (!light.includes(stage)) assert.ok(!has, `${stage} must not use agy2 (owner light-use ruling 2026-12-16)`);
   }
   assert.deepEqual(STAGES.illustrate.chain, ['agy', 'codex', 'claude_crew']);
 });
@@ -125,4 +126,13 @@ test('qwen carries a job when every ranked worker is cooling', () => {
   assert.equal(pickWorker('author', { health: {}, running: [{ worker: 'qwen' }] }), 'claude');
   const qwenBusy = Object.fromEntries(all.map((w) => [w, { state: 'cooling', until }]));
   assert.equal(pickWorker('author', { health: qwenBusy, running: [{ worker: 'qwen' }] }), null);
+});
+
+test('agy2 and agy2_claude share one minimum gap between launches (light use)', () => {
+  const ok = Object.fromEntries(['agy', 'codex', 'claude_crew', 'claude', 'agy_claude', 'qwen'].map((w) => [w, { state: 'down' }]));
+  const recent = { agy2: Date.now() - 5 * 60000 };
+  assert.equal(pickWorker('review_en', { health: ok, running: [], lastStart: recent }), null);
+  assert.equal(pickWorker('review_en', { health: ok, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2');
+  assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2_claude');
+  assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: recent }), null);
 });

@@ -74,7 +74,8 @@ export const DEFAULTS = {
     'elevenlabs.credits': { gapMs: 30e3, jitterMs: 20e3, perHourCount: 20, perDayUnits: 1500, monthlyPool: 9000, afterPoolPerDay: 0 },
     'gemini2.task': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
     'agy.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
-    'agy2.image': { gapMs: 60e3, jitterMs: 45e3, perHourCount: 15, perDayCount: 50 },
+    // agy2 is light use only (owner, 2026-12-16): sparse, like the Gemini task channel.
+    'agy2.image': { gapMs: 10 * MIN, jitterMs: 2 * MIN, perHourCount: 3, perDayCount: 10 },
     'codex.image': { gapMs: 2 * MIN, jitterMs: 30e3, perHourCount: 6, perDayCount: 15 },
     'nlm.studio': { gapMs: 15 * MIN, jitterMs: 3 * MIN, perHourCount: 2, perDayCount: 6 },
     // YouTube (D-2026-0108): bulk uploads or bulk visibility changes read as a bot. Every upload, every
