@@ -1,0 +1,9 @@
+### render-verify 2026-12-16T07:39:18.142Z browser chromium 149.0.7827.0
+desktop topic-05 fig-U6-10: box=860x475 -> desktop-topic-05-fig-U6-10.png
+desktop topic-04 fig-U6-8: box=860x475 -> desktop-topic-04-fig-U6-8.png
+desktop topic-02 fig-U6-3: box=807x446 -> desktop-topic-02-fig-U6-3.png
+desktop topic-03 fig-U6-6: box=860x486 -> desktop-topic-03-fig-U6-6.png
+desktop topic-01 fig-U6-2: box=860x431 -> desktop-topic-01-fig-U6-2.png
+narrow360 topic-05 fig-U6-10: box=328x182 -> narrow360-topic-05-fig-U6-10.png
+print A4(794px) topic-03: elements past right edge=0 -> print-a4-topic-03.png
+print A4(794px) topic-05: elements past right edge=0 -> print-a4-topic-05.png
