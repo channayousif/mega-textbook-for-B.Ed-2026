@@ -1,0 +1,33 @@
+$ scripts/heavy.sh node .crew/render-verify.mjs specs/content/efmp-408/reviews/unit-05/G3/crew-efmp-408-u05-review_en-r1-c2/render-verify   (script copied to specs/content/efmp-408/reviews/unit-05/G3/crew-efmp-408-u05-review_en-r1-c2/render-verify/render-verify.mjs)
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-verify EFMP-408 Unit 5  host=https://textbook.com.pk/semester-4/efmp-408/unit-05  browser=chromium 149.0.7827.0  started=2026-12-16T07:14:09.950Z
+desktop topic-01 figure 1: {"src":"/img/figures/efmp-408/unit-05/fig-U5-1.svg","w":293,"h":150,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-01-figure-1.png
+desktop topic-01 figure 2: {"src":"/img/figures/efmp-408/unit-05/fig-U5-4.svg","w":300,"h":148,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-01-figure-2.png
+desktop topic-02 figure 1: {"src":"/img/figures/efmp-408/unit-05/fig-U5-2.svg","w":300,"h":127,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-02-figure-1.png
+desktop topic-02 figure 2: {"src":"/img/figures/efmp-408/unit-05/fig-U5-5.svg","w":300,"h":148,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-02-figure-2.png
+desktop topic-03 figure 1: {"src":"/img/figures/efmp-408/unit-05/fig-U5-3.svg","w":300,"h":138,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-03-figure-1.png
+desktop topic-03 figure 2: {"src":"/img/figures/efmp-408/unit-05/fig-U5-6.svg","w":229,"h":150,"complete":true,"caption":"textbook.com.pk View full size"} -> desktop-topic-03-figure-2.png
+narrow360 unit-assessment: viewport=360 doc.scrollWidth=435
+   spill li.crumb_bis4 right=376 width=163 "Unit assessment"
+   spill div.segment_aWyj right=376 width=150 "Unit assessment"
+   spill button.trigger_PEE8 right=376 width=150 "Unit assessment"
+   spill span.caret_LUUw right=367 width=10 ""
+   spill li.aq-card right=435 width=419 "Reporting scale in a Pakistani school: A government elementa"
+   spill p. right=418 width=349 "Reporting scale in a Pakistani school: A government elementa"
+   spill ul. right=418 width=349 "(a) Evaluate whether this change would improve the school's "
+   spill li. right=418 width=317 "(a) Evaluate whether this change would improve the school's "
+   spill li. right=418 width=317 "(b) Justify your judgement by explaining what each scale pre"
+   spill span.bloom-chip bloom-chip--analyze right=394 width=76 "Analyze"
+   spill li.aq-card right=435 width=419 "Two sections, one average: Two sections of Class 7 General M"
+   spill p. right=418 width=349 "Two sections, one average: Two sections of Class 7 General M"
+   spill ul. right=418 width=349 "(a) Analyse what the two standard deviations tell you about "
+   spill li. right=418 width=317 "(a) Analyse what the two standard deviations tell you about "
+   spill li. right=418 width=317 "(b) Propose two concrete adjustments the teacher of Section "
+   ERQ5 table: {"left":11,"right":360,"client":349,"scroll":349,"display":"block","overflowX":"auto","li":true,"tabindex":null,"role":null}
+   -> narrow360-unit-assessment-erq5-table.png
+print topic-01: [{"src":"/img/figures/efmp-408/unit-05/fig-U5-1.svg","w":709,"right":754,"natural":293},{"src":"/img/figures/efmp-408/unit-05/fig-U5-4.svg","w":762,"right":778,"natural":300}]
+   -> print-topic-01.png
+print topic-03: [{"src":"/img/figures/efmp-408/unit-05/fig-U5-3.svg","w":709,"right":754,"natural":300},{"src":"/img/figures/efmp-408/unit-05/fig-U5-6.svg","w":762,"right":778,"natural":229}]
+   -> print-topic-03.png
+### finished 2026-12-16T07:14:32.147Z
+exit=0
