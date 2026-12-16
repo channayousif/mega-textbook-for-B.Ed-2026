@@ -1,0 +1,59 @@
+GENT-401 Unit 7 - independent assessment solving, G3 cycle 2 (2026-12-16 UTC)
+Input: docs/semester-4/gent-401/unit-07/unit-assessment.mdx at HEAD 275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f.
+
+Order of work: the ten MCQs were answered from the topic text before the
+"## Answers and marking guidance" section was read. RRQ 6 and RRQ 7 were drafted
+before reading the model answers; the remaining RRQs and the ERQs were checked for
+demand, expected content and rubric fit after reading their guidance, and that is
+recorded as such rather than as blind solving.
+
+MCQs (reviewer answer / supplied key / basis)
+ 1  B / B  topic-01.mdx:34 definition of leadership
+ 2  A / A  topic-01.mdx:34 definition of team building
+ 3  B / B  topic-01.mdx:38 doing -> arranging, memory -> written routines (stem no longer states a count)
+ 4  D / D  topic-01.mdx:60; OpenStax 10.5 "Developing new markets is a riskier path to growth" (comparison partner implied by the preceding market-penetration section)
+ 5  A / A  topic-01.mdx:67; OpenStax 10.5 cash in and out
+ 6  C / C  topic-01.mdx:79 and fig-U7-2 top-right "act now"
+ 7  C / C  topic-01.mdx:71 economic causes include a new competitor
+ 8  D / D  topic-02.mdx:34
+ 9  C / C  fig-U7-3 order hook, problem, solution, market, model, team, ask and next step
+10  B / B  topic-02.mdx:80
+Key distribution A2 B3 C3 D2 (cycle-1 A1 resolved). No ambiguous distractor found;
+MCQ 9 says "in this topic" on the unit assessment page (advisory wording only).
+
+RRQs
+ 1  Understand. Two definitions; model answer matches. 2 marks, 1 per sentence. OK.
+ 2  Understand. Delegation with routine, example, control of result. 3 marks. OK.
+ 3  Understand. 2 strategies x (benefit+risk); 4 marks = 1 per strategy + 1 per pair. OK.
+ 4  Apply. Strategy + reason from case. 3 marks. OK.
+ 5  Understand. Spending, timing gap, shortage. 3 marks. OK.
+ 6  Understand (relabelled from Analyze; cycle-1 A8 resolved). Reviewer draft before key:
+    rare event, so acting now spends on what may not happen; serious if it does, so
+    prepare/insure/reserve. Matches model.
+ 7  Analyze. Reviewer draft before key: human cause = staff dispute / possible
+    mishandling of stock; replace nightly personal check with a written stock record
+    kept by a named worker and a weekly count. Matches model.
+ 8  Understand. "A pitch has seven parts" consistent with topic-02.mdx:36, :68, :99 and fig-U7-3 (cycle-1 F3 resolved). 4 marks, 1 each. OK.
+ 9  Understand. Hidden ask, reading vs listening, clarity. OK. Note OpenStax 7.3 also says
+    "Usually ten to twenty slides can explain your company", so "usually fails" is the
+    unit's generalisation (advisory A-N10).
+10  Analyze. Listen, answer the question asked, admit gap, say how to close it. 4 marks. OK.
+
+ERQs (demand classified from the thinking required)
+ 1  Analyze + judgement. Task now asks for "a reasoned judgement on whether she should
+    take the chance now" (unit-assessment.mdx:98), matching the rubric criterion
+    "Judgement on taking the chance". Cycle-1 F4 (ERQ 1) resolved.
+ 2  Evaluate. Two strategies, recommend, risk matrix; rubric 4 criteria align.
+ 3  Analyze. Investor presentation + four risks + matrix + reduction; rubric aligns.
+    The "Presentation outline" 1-mark descriptor "A missing or vague presentation"
+    overlaps the 0-mark "None" (advisory A-N3).
+ 4  Evaluate. Analyse failure, rewrite seven-part structure, judge key change; rubric aligns.
+ 5  Create, integrative. Task now asks for "ask and next step" (unit-assessment.mdx:102),
+    matching the rubric (cycle-1 F4 ERQ 5 resolved). The task also asks the learner to
+    integrate "your scaling strategy", but no rubric criterion scores a scaling strategy
+    (advisory A-N3).
+Blueprint: ERQ 1-2 Topic 7.1, ERQ 3-4 Topic 7.2 (ERQ 3 also uses the 7.1 risk matrix),
+ERQ 5 integrative Create item for the course-project pitch (content-spec.md:356 Create item
+present). Cycle-1 A7 resolved.
+
+No conflicting key or criterion found. Assessment criterion: pass, with advisories.

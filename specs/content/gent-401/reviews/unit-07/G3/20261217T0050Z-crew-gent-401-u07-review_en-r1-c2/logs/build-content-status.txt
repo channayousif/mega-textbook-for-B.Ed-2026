@@ -1,0 +1,4 @@
+$ npm run build:content-status
+2026-12-16T19:54:58Z
+✓ Wrote content status for 26 course(s) to static/content-status.json
+exit=0
