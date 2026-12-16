@@ -1,0 +1,4 @@
+$ npm run check:no-answer-keys
+2026-12-16T19:53:53Z
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
+exit=0
