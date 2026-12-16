@@ -1,0 +1,3 @@
+$ npm run check:concept-graph   (2026-12-16T07:10:02Z, HEAD 298372f8736635c8da3823065137348b53b26de3)
+✓ Concept graph is consistent (coverage, no orphans, acyclic, resolvable prerequisites, assessment linkage).
+exit=0

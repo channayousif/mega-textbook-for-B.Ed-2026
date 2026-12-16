@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-408",
+  "unit_no": 5,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-4/efmp-408/unit-05",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U5-1",
+    "fig-U5-4",
+    "fig-U5-2",
+    "fig-U5-5",
+    "fig-U5-3",
+    "fig-U5-6"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/efmp-408/unit-05/fig-U5-4.svg",
+    "topic-03: visible image did not load: /img/figures/efmp-408/unit-05/fig-U5-6.svg",
+    "unit-assessment: document overflows horizontally by 75px at 360px"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-16T07:10:23.171Z"
+}
