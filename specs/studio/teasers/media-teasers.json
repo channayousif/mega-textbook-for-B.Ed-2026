@@ -5631,9 +5631,14 @@
      "state": "scripted",
      "at": "2026-12-15T18:39:24.813Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-15T21:29:05.617Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "4393c0ab8887388c2487ddcfc6338cfe0be3ca86c706b291ec2ece029661da8f"
+   "script_sha256": "30a4fdd823f3d96b52f4ea736dcad34d407e0861123ccc5e7a4dd5fb33d895c5"
   },
   {
    "key": "gent-401-ur",
@@ -6002,9 +6007,44 @@
      "state": "scripted",
      "at": "2026-12-15T18:39:16.249Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-15T21:29:05.978Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "3f35459b997b4c73ca46e552d65b1a0646d3b9f9bb91e593ec799a8ec85a675b"
+   "script_sha256": "de6473a6e8c0647cdb2ffca338f2f27a445382c6e82a888815dbb565b1665acb"
+  },
+  {
+   "key": "licence-ur",
+   "id": "licence",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-15T21:08:48.684Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-15T21:08:53.812Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-15T21:29:06.329Z",
+     "note": "script revised and rehashed"
+    }
+   ],
+   "script_sha256": "aa6bdb2f8b7b66edc217504f73e9b96d76042694b79b3a3294ae97dd2dbf5451"
   }
  ]
 }

@@ -21,47 +21,47 @@
     "docs/semester-4/guhq-400/unit-02/topic-03.mdx",
     "docs/semester-4/guhq-400/unit-03/topic-04.mdx"
   ],
-  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government degree-college classroom for women: the same woman teacher (dark green shalwar kameez, cream dupatta), the same group of B.Ed student teachers in modest dress with dupattas covering the hair, the same whitewashed walls, one plain green blackboard with no writing, wooden desks. Modest dress throughout. No maps, flags, emblems or national symbols, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; notebooks, papers, cards and screens are plain, unmarked and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 8 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government degree-college classroom for women: the same young male lecturer (dark green kurta, cream waistcoat, short neat beard), the same group of B.Ed student teachers in modest dress with dupattas covering the hair, the same whitewashed walls, one plain green blackboard with no writing, wooden desks. Modest dress throughout. No maps, flags, emblems or national symbols, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; notebooks, papers, cards and screens are plain, unmarked and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 8 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
   "narrator": {
     "name": "presenter and voice-over",
-    "description": "On screen in shots 1 and 7: a confident young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-6: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+    "description": "On screen in shots 1, 8 and 9: a confident young Pakistani man, a college lecturer, in a dark green kurta and cream waistcoat with a short neat beard, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-7: an unseen Pakistani man narrator, lively and quick, voice-over only."
   },
   "shots": [
     {
       "n": 1,
       "beat": "hook",
-      "visual_hook": "A woman teacher holds two fingers up to the camera in a sunlit classroom, students leaning in behind her",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a confident young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta holds up two fingers toward the camera and speaks to it, while B.Ed student teachers in modest dress lean forward at their desks behind her"
+      "visual_hook": "A male lecturer holds two fingers up to the camera in a sunlit classroom, students leaning in behind her",
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, a confident young Pakistani male lecturer in a dark green kurta and cream waistcoat with a short neat beard holds up two fingers toward the camera and speaks to it, while B.Ed student teachers in modest dress lean forward at their desks behind her"
     },
     {
       "n": 2,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow push-in on a close group of B.Ed student teachers in modest dress with dupattas, heads together over one plain unmarked notebook, while a woman tutor in a cream dupatta, mouth closed, points to the first and last parts of a line on a blank page"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow push-in on a close group of B.Ed student teachers in modest dress with dupattas, heads together over one plain unmarked notebook, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, points to the first and last parts of a line on a blank page"
     },
     {
       "n": 3,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, rising crane shot over wooden desks where three student teachers in modest dress each lift a plain unmarked card in turn, while a woman tutor in a cream dupatta, mouth closed, nods along the row"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, rising crane shot over wooden desks where three student teachers in modest dress each lift a plain unmarked card in turn, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, nods along the row"
     },
     {
       "n": 4,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, tracking shot along the front desk where a woman tutor in a cream dupatta, mouth closed, holds up a plain red card like a stop sign toward a student who calmly lowers her pen"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, tracking shot along the front desk where a male lecturer in a dark green kurta and cream waistcoat, mouth closed, holds up a plain red card like a stop sign toward a student who calmly lowers her pen"
     },
     {
       "n": 5,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, dolly shot past a student teacher who reads calmly while a woman tutor in a cream dupatta, mouth closed, nods and holds open a plain green card like a statement of fact, and the class relaxes"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, dolly shot past a student teacher who reads calmly while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, nods and holds open a plain green card like a statement of fact, and the class relaxes"
     },
     {
       "n": 6,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow crane shot over five student teachers standing at their desks one after another, one, then two, then groups, while a woman tutor in a cream dupatta, mouth closed, gestures along the row"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow crane shot over five student teachers standing at their desks one after another, one, then two, then groups, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, gestures along the row"
     },
     {
       "n": 7,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, whip-pan from a student teacher raising a plain red card too eagerly to a woman tutor in a cream dupatta, mouth closed, who gently shakes her head and lifts a plain green card instead"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, whip-pan from a student teacher raising a plain red card too eagerly to a male lecturer in a dark green kurta and cream waistcoat, mouth closed, who gently shakes her head and lifts a plain green card instead"
     },
     {
       "n": 8,
@@ -71,26 +71,26 @@
         "url": "https://textbook.com.pk/ur/semester-4/guhq-400/unit-01/topic-03/",
         "selector": "#fig-U1-6 img"
       },
-      "visual": "Slow push-in on the same young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta, head and shoulders centred, a plain softly blurred whitewashed classroom wall behind her"
+      "visual": "Slow push-in on the same young Pakistani male lecturer in a dark green kurta and cream waistcoat with a short neat beard, head and shoulders centred, a plain softly blurred whitewashed classroom wall behind her"
     },
     {
       "n": 9,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, the same young Pakistani woman teacher in a dark green shalwar kameez with a cream dupatta smiles at the camera, holds up one finger and speaks to it, while B.Ed student teachers behind her nod"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, the same young Pakistani male lecturer in a dark green kurta and cream waistcoat with a short neat beard smiles at the camera, holds up one finger and speaks to it, while B.Ed student teachers behind her nod"
     }
   ],
   "locales": {
     "ur": {
       "narration": [
-        "ایک لا، دو مطلب: منع یا نفی؟ یہ ایک عام غلطی ہے۔",
-        "پہلا قدم: present tense فعل کے شروع کی علامت شخص بتاتی ہے، آخر کی علامت عدد اور جنس۔",
-        "دوسرا قدم: تین moods ہیں: marfūʿ، manṣūb اور majzūm۔ آخری حرکت ضمہ، فتحہ یا سکون ہوتی ہے۔",
-        "تیسرا قدم: لا کے بعد فعل majzūm ہو تو منع، نہ کرو۔ اگر marfūʿ ہو؟ آگے بتاتی ہوں۔",
-        "چوتھا قدم: marfūʿ ہو تو صرف نفی ہے۔ اونگھ اسے نہیں آتی، یہ خبر ہے، حکم نہیں۔",
-        "پانچواں قدم: منع پانچ مخاطب کے لیے بدلتی ہے: ایک مرد، ایک عورت، دو، مرد، عورتیں۔",
-        "غلطی یہ کہ ہر لا کو منع سمجھ لیں۔ تب خبر حکم بن جاتی ہے۔",
-        "یاد رکھنے کا طریقہ: لا کے بعد فعل کا mood دیکھیں۔ majzūm ہو تو مت کرو، ورنہ نفی۔",
-        "اب بتائیں، لا کے بعد فعل marfūʿ ہو تو؟ نفی۔ روز ایک tip، سبسکرائب کریں۔"
+        "ایک لا، دو مطلب: منع یا نفی؟ جیسے کہ لا تَفْعَلْ اور لا یَعْلَمُ۔",
+        "پہلا step: فعل کے شروع کا حرف شخص بتاتا ہے، جیسے کہ یَعْلَمُ، وہ جانتا ہے۔",
+        "دوسرا step: تین moods ہیں، آخری حرکت دیکھیں۔ جیسے کہ یَعْلَمُ میں ضمہ ہے، تو marfūʿ۔",
+        "تیسرا step: لا کے بعد majzūm فعل ہو تو منع، جیسے کہ لا تَعْلَمْ۔ marfūʿ ہو تو؟",
+        "چوتھا step: marfūʿ ہو تو نفی، جیسے کہ لا یَعْلَمُ، وہ نہیں جانتا۔ یہ خبر ہے، حکم نہیں۔",
+        "پانچواں step: مخاطب بدلے تو منع بدلتی ہے، جیسے کہ لا تَفْعَلْ، لا تَفْعَلُوا۔",
+        "غلطی: ہر لا کو منع سمجھنا، جیسے کہ لا یَعْلَمُ کو مت جانو کہنا۔ خبر حکم بن گئی۔",
+        "یاد رکھیں: لا کے بعد mood دیکھیں، جیسے کہ سکون ہو تو منع، ضمہ ہو تو نفی۔",
+        "تو لا کے بعد فعل marfūʿ ہو تو؟ نفی۔ روز ایک teacher tip، سبسکرائب کریں۔"
       ],
       "end_card": {
         "headline": "فہمِ قرآن - II (GUHQ-400)",
@@ -111,18 +111,18 @@
       ],
       "course_summary": "سمسٹر 4 کا یہ کورس Fehm-e-Quran I (GUHQ-301) کے بعد چلتا ہے اور آپ کو قرآن پڑھنے سے آگے بڑھا کر اسے سمجھنے کی طرف لے جاتا ہے۔ آپ present tense گہرائی سے پڑھیں گے، نفی کا فعل، شرطیہ جملے، تفسیری مصدر، دو خاص لامیں، اور passive voice۔ یہ کورس اصل متن کے ساتھ مختصر آیات کے ترجمے کی مشق بھی کرواتا ہے۔",
       "narration_roman": [
-        "Ek *laa*, do matlab: mana ya nafi? Yeh ek aam ghalti hai.",
-        "Pehla qadam: *present tense* fel ke shuru ki alamat shakhs batati hai, aakhir ki alamat adad aur jins.",
-        "Doosra qadam: teen *moods* hain: marfu, mansub aur majzum. Aakhri harkat zamma, fatha ya sukoon hoti hai.",
-        "Teesra qadam: *laa* ke baad fel majzum ho to mana, na karo. Agar marfu ho? Aagay batati hoon.",
-        "Chautha qadam: marfu ho to sirf *nafi* hai. Oongh usay nahi aati, yeh khabar hai, hukm nahi.",
-        "Panchwan qadam: mana paanch *mukhatab* ke liye badalti hai: ek mard, ek aurat, do, mard, auratein.",
-        "Ghalti yeh ke har *laa* ko mana samajh len. Tab khabar hukm ban jati hai.",
-        "Yaad rakhne ka tareeqa: *laa* ke baad fel ka mood dekhen. Majzum ho to mat karo, warna nafi.",
-        "Ab batayen, *laa* ke baad fel marfu ho to? Nafi. Roz ek tip, *subscribe* karein."
+        "Ek *laa*, do matlab: mana ya nafi? Jaise ke laa tafal aur laa yalamu.",
+        "Pehla *step*: fel ke shuru ka harf shakhs batata hai, jaise ke yalamu, woh jaanta hai.",
+        "Doosra *step*: teen *moods* hain, aakhri harkat dekhein. Jaise ke yalamu mein zamma hai, to marfu.",
+        "Teesra *step*: laa ke baad *majzum* fel ho to mana, jaise ke laa talam. Marfu ho to?",
+        "Chautha *step*: marfu ho to *nafi*, jaise ke laa yalamu, woh nahi jaanta. Yeh khabar hai, hukm nahi.",
+        "Panchwan *step*: mukhatab badle to mana badalti hai, jaise ke laa tafal, laa tafalu.",
+        "Ghalti: har *laa* ko mana samajhna, jaise ke laa yalamu ko mat jaano kehna. Khabar hukm ban gayi.",
+        "Yaad rakhein: laa ke baad *mood* dekhein, jaise ke sukoon ho to mana, zamma ho to nafi.",
+        "To laa ke baad fel marfu ho to? *Nafi*. Roz ek teacher tip, *subscribe* karein."
       ],
       "hook_text": "Ek laa, do matlab?",
-      "comment_question": "Laa ko pehle mana samajhti thin ya nafi? Comment karein."
+      "comment_question": "Laa dekhte hi mana samajhte hain ya nafi? Comment karein."
     }
   }
 }
