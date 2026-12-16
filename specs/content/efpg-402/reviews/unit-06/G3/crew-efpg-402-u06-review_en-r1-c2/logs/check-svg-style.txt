@@ -1,0 +1,3 @@
+$ npm run check:svg-style
+✓ svg-style: 2069 figure(s) checked, 351 grandfathered.
+exit=0

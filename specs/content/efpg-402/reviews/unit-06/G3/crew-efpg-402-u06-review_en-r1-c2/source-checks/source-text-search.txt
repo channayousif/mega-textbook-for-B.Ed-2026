@@ -1,0 +1,97 @@
+# Source text checks, G3 cycle 2, EFPG-402 Unit 6
+# run: 2026-12-16T07:43:14Z
+
+## Retrieval
+cpsc-niosh-2006: https://www.cdc.gov/niosh/docs/2007-107/pdfs/2007-107.pdf HTTP 200, 1718683 bytes, sha256 ad61492760fd9f4894bcc6b5690f2010c741b0836066da1033b1ac679d2d9435, Pages:           86
+minhas-2025-lab: https://journals.carc.com.pk/index.php/CRISS/article/download/195/135 HTTP 200, 150281 bytes, sha256 c91aa320ce6052850c73ab519ab861687918adabd63113b276a575fe67edb8a8, Pages:           4
+Text extracted with pdftotext -layout. PDFs not committed (kept out of git).
+
+## cpsc-niosh-2006: page location of passages (PDF page numbers)
+"cut-off switches and valves" -> PDF p11
+"Perform regular inventory inspections" -> PDF p12
+"Never block access to exits" -> PDF p15
+"aisle ways" -> PDF p15
+"Each record represents" -> PDF p23
+"COMPATIBILITY" -> PDF p27
+"COMPATIBILITY" -> PDF p62
+"COMPATIBILITY" -> PDF p81
+"detoxification or waste neutralization" -> PDF p34
+"Do not pour chemicals down the drain" -> PDF p37
+"Do not treat hazardous waste on-site" -> PDF p37
+"licensed hazardous waste haulers" -> PDF p37
+"Low Level Hazard" -> PDF p38
+"Flush the eye immediately" -> PDF p60
+"for at least 5 minutes" -> PDF p60
+"for at least 15 minutes" -> PDF p65
+"for at least 15 minutes" -> PDF p70
+
+## cpsc-niosh-2006: whole-text searches for the Topic 6.2 layout standards
+grep -ci 'metre' -> 0
+grep -ci 'meter' -> 2
+grep -ciF '1.5' -> 0 (fixed-string; the regex form matched 8 unrelated strings: 105, 125, 145, and the range 1-5)
+grep -ci 'feet wide' -> 0
+grep -ci 'aisle' -> 1
+grep -ci 'gangway' -> 0
+grep -ci 'two exits' -> 0
+grep -ci 'second exit' -> 0
+grep -ci 'outward' -> 0
+grep -ci 'platform' -> 0
+grep -ci 'pupils per' -> 0
+grep -ci 'students per' -> 0
+grep -ci 'flammable' -> 65
+Lines matching aisle/meter/outward:
+420:     not on the bench tops or in the aisle ways.
+1093:              Mercury thermometers                   Digital and alcohol thermometers
+1094:              Mercury barometer                      Aneroid or digital pressure sensors
+
+## cpsc-niosh-2006: disposal procedure (verbatim, PDF p37)
+
+
+Proper Disposal of Chemical Waste
+The EPA has written a comprehensive set of regulations that govern the man-
+agement of hazardous waste from the point of generation to ultimate disposal
+(www.epa.gov/epaoswer/osw/conserve/clusters/schools/index.htm)
+Generators of hazardous waste are responsible for ensuring proper disposal of
+their hazardous waste and can incur liability for improper disposal of their haz-
+ardous waste.
+
+
+Disposal Procedure
+   ◆ Do not pour chemicals down the drain (unless authorized by local sewer
+     authority).
+   ◆ Do not treat hazardous waste on-site.
+   ◆ Contact professional, licensed hazardous waste haulers/transporters that
+     will ensure appropriate disposal.
+
+
+## cpsc-niosh-2006: waste reduction (verbatim excerpt, PDF p34)
+             − Chemical experiments using smaller quantities of chemicals
+          ◆ Recycle chemicals by performing cyclic experiments where one product of
+            a reaction becomes the starting material of the following experiment.
+          ◆ Consider detoxification or waste neutralization steps.
+          ◆ Use interactive teaching software and demonstration videos in lieu of ex-
+
+## cpsc-niosh-2006: register/condemnation searches (Topic 6.4 U6-06)
+grep -ci 'stock register' -> 0
+grep -ci 'permanent' -> 2
+grep -ci 'consumable' -> 0
+grep -ci 'breakage' -> 1
+grep -ci 'condemn' -> 0
+grep -ci 'accession' -> 0
+grep -ci 'board of survey' -> 0
+
+## minhas-2025-lab: searches
+grep -ci 'Sindh' -> 0
+grep -ci 'mobile' -> 0
+grep -ci 'kit' -> 2
+grep -ci 'demonstration' -> 0
+grep -ci 'outdoor' -> 0
+grep -ci 'low-cost' -> 0
+grep -ci 'alternative' -> 0
+Quoted excerpt lines present:
+25:Dera Ismail Khan, Pakistan. A well-maintained laboratory is vital for effective science instruction, as it provides
+50:maintained, inadequately equipped, or entirely non-functional laboratory environments. In contrast, private schools
+77:found that 65% of public sector schools in Khyber Pakhtunkhwa had incomplete or non-functional science labs.
+117:Public Schools: Only 50% had dedicated labs. Others used general classrooms or outdated lab rooms lacking basic
+135:Public: These items were often absent. None of the observed public labs had visible safety instructions or emergency
+146:schools continue to struggle due to systemic neglect and funding limitations. These disparities not only affect the

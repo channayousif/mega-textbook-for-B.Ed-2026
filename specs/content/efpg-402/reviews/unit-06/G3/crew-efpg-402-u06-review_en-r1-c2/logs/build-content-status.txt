@@ -1,0 +1,3 @@
+$ npm run build:content-status
+✓ Wrote content status for 26 course(s) to static/content-status.json
+exit=0
