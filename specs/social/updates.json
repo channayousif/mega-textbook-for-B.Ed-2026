@@ -1774,6 +1774,105 @@
      "at": "2026-12-13T16:37:17.064Z"
     }
    }
+  },
+  {
+   "id": "2026-12-16-content",
+   "kind": "content",
+   "date": "2026-12-16",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "teaser",
+     "ids": [
+      "teaser:gent-401-ur"
+     ],
+     "card_en": "GENT-401 Entrepreneurship: a short video",
+     "card_ur": "GENT-401 کاروباری صلاحیت: مختصر ویڈیو",
+     "en": "A new short video on YouTube, in Urdu, shows what GENT-401 Entrepreneurship is about.",
+     "ur": "یوٹیوب پر اردو میں ایک نیا مختصر ویڈیو بتاتا ہے کہ GENT-401 کاروباری صلاحیت کس بارے میں ہے۔",
+     "link": "/",
+     "date": "2026-12-13T10:21:35.652Z",
+     "needs_copy": false
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GUHQ-301:7"
+     ],
+     "card_en": "GUHQ-301 Fehm-e-Quran - I: 2 new diagrams",
+     "card_ur": "GUHQ-301 فہمِ قرآن - I: 2 نئے خاکے",
+     "en": "2 new pictures and diagrams in GUHQ-301 Fehm-e-Quran - I make the ideas easier to see and understand.",
+     "ur": "GUHQ-301 فہمِ قرآن - I میں 2 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-3/guhq-301/unit-07/",
+     "date": "2026-12-13T16:22:16+05:00"
+    },
+    {
+     "type": "figures",
+     "ids": [
+      "figures:EFMP-408:4"
+     ],
+     "card_en": "EFMP-408 Educational Assessment and Evaluation: 1 new diagram",
+     "card_ur": "EFMP-408 تعلیمی جانچ اور تشخیص: 1 نیا خاکہ",
+     "en": "A new picture or diagram in EFMP-408 Educational Assessment and Evaluation makes the ideas easier to see and understand.",
+     "ur": "EFMP-408 تعلیمی جانچ اور تشخیص میں 1 نئی تصویر یا خاکہ بات کو دیکھ کر سمجھنا آسان بناتا ہے۔",
+     "link": "/semester-4/efmp-408/unit-04/",
+     "date": "2026-12-13T16:16:54+05:00",
+     "needs_copy": false
+    },
+    {
+     "type": "updated",
+     "ids": [
+      "updated:EFPG-402:3"
+     ],
+     "card_en": "EFPG-402 Teaching of Science: Unit 3 improved",
+     "card_ur": "EFPG-402 سائنس کی تدریس: یونٹ 3 بہتر",
+     "en": "EFPG-402 Teaching of Science, Unit 3: Methods and Approaches of Teaching Science, was revised and improved.",
+     "ur": "EFPG-402 سائنس کی تدریس، یونٹ 3: سائنس پڑھانے کے طریقے اور انداز، میں نظرثانی کر کے اسے بہتر بنایا گیا۔",
+     "link": "/semester-4/efpg-402/unit-03/",
+     "date": "2026-12-13T21:58:59+05:00",
+     "needs_copy": false
+    }
+   ],
+   "more": 0,
+   "items": [
+    "teaser:gent-401-ur",
+    "figures:GUHQ-301:7",
+    "figures:EFMP-408:4",
+    "updated:EFPG-402:3"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-16T18:46:22.788Z",
+   "since": "2026-12-13T10:20:08.900Z",
+   "card": "~/studio-media/social/2026-12-16-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-16-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-16T18:47:19.423Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122118939057545614",
+     "url": "https://www.facebook.com/1404300426106517_122118939057545614",
+     "at": "2026-12-16T18:47:42.071Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18003134189822919",
+     "url": "https://www.instagram.com/p/DhBSBerjTCp/",
+     "at": "2026-12-16T18:47:42.071Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7539038562076241920",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7539038562076241920/",
+     "at": "2026-12-16T18:47:42.071Z"
+    }
+   }
   }
  ]
 }
