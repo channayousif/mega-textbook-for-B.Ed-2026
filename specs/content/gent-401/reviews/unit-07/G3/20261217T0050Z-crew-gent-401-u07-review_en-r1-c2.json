@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "course_code": "GENT-401",
+  "unit_no": 7,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "crew-job:gent-401-u07-author; repairs crew-job:gent-401-u07-repair_en (agy, 71d1df3d0) and crew-job:gent-401-u07-repair_en-r1 (claude_crew, 1f01688bf)",
+  "reviewer_run_id": "crew-job:gent-401-u07-review_en-r1 cycle 2, claude session 231a69a4-a156-4b0f-ab77-21285a77a53d",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-16T19:49:00Z",
+  "completed_at": "2026-12-16T19:57:44Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "3917acc3e4324795319df8407663fffb89b072b38d366e3e375e1f9c50a4975c",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-4/gent-401/course-overview.mdx": "2ea406e264202c0b88d81a52d6c6a94f0217ad4865a0f0a9002c5230ef879deb",
+    "docs/semester-4/gent-401/unit-07/index.mdx": "31d4f605a5a9d6b413613e9db009eb9986c7a66294365588ad1c8c5bcbd4e3a8",
+    "docs/semester-4/gent-401/unit-07/topic-01.mdx": "3b8dbd66b9bdad487da251fce47ae65234b2278f1532b928b6c644fb75eaabaf",
+    "docs/semester-4/gent-401/unit-07/topic-02.mdx": "22a389babdedf9360fe2b46039bd6f89a2226d1f9b5c3cfa282ae689c1814054",
+    "docs/semester-4/gent-401/unit-07/unit-assessment.mdx": "58c323fc86727b0e8ae092a7c34537471aa781c2f471173e5507419ac4b22711",
+    "docs/semester-4/gent-401/unit-07/unit-teacher-notes.mdx": "229f29072109e2b7038d8af48419abaf92e9b68cd5bcf431b822a7f22ee64cd6",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gent-401/concepts/unit-07.md": "80e91d7f46efa7e4588f21608332774ffa14e28542c8eabc606880f6de67d579",
+    "specs/content/gent-401/content-spec.md": "1ef9830ce79e6ab37b5d82fc331f93e1dd367b5c8ce5882ebb73ad96c17cb74c",
+    "specs/content/gent-401/coverage/unit-07.md": "f18831f9f5fb7b839d24914bde2e09f15be02fdd27e623219807d55e66ef804d",
+    "specs/content/gent-401/figures/unit-07.banner.md": "6239fa6b5beec35444392e69190ae458cf824723d5636ba937b5a46cebe8584e",
+    "specs/content/gent-401/figures/unit-07.md": "0fcf00139f480c5eaeed874d162a0660ad24ece8e63cd7612791f59858818a22",
+    "specs/content/gent-401/sources/unit-07.md": "4e20f07178ed7fe25283b761ee245ba06e900f2808296627440b77eef2ad3729",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gent-401/unit-07/fig-U7-1.dark.svg": "ce8a4b93634b442a35c129828c7d40160d045585c4507d38b8deb1985333e016",
+    "static/img/figures/gent-401/unit-07/fig-U7-1.svg": "8363248fd594d576f03e2ee79f717256646402561f75ff188c0e064bb09ecf60",
+    "static/img/figures/gent-401/unit-07/fig-U7-2.dark.svg": "9897bcbe3f4ae74e3ecc2356c80ac62267292eeee233bdee24b93f6ade1d277f",
+    "static/img/figures/gent-401/unit-07/fig-U7-2.svg": "b1d8eda0d6ca105f9430c6fb6067815c87f1670aa06ea954d3338ef71b107354",
+    "static/img/figures/gent-401/unit-07/fig-U7-3.dark.svg": "30a70a90ae12a605ed151daf5f0b63162cf688fb14a353642b182295308ae249",
+    "static/img/figures/gent-401/unit-07/fig-U7-3.svg": "386a547537b3dc456211807cc4e0b3b0686df9ac9a28db3662d78298fe3c05f4",
+    "static/img/figures/gent-401/unit-07/fig-U7-4.dark.svg": "cb35ddc37d0cba8e2638ee8c6e622481d3cc4e30102572cd227c9fe38c9406e7",
+    "static/img/figures/gent-401/unit-07/fig-U7-4.svg": "00f88a68cbaa98a6c0a086889e9117eb736131193eb90e9c2d06bf8bf94fb1cb",
+    "static/img/figures/gent-401/unit-07/fig-U7-5.webp": "db861fc8da399b4fcf9fbe0e1f54e2ce6b01284f91ff9c15dd6e6faa6f0d27d7"
+  },
+  "reviewed_commit": "275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f",
+  "rendered_input": "https://textbook.com.pk built from main 275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f (~/deploy/deployed-sha); git diff --quiet 275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f HEAD over docs/semester-4/gent-401/unit-07/ and static/img/figures/gent-401/unit-07/ exited 0",
+  "supersedes": [
+    "specs/content/gent-401/reviews/unit-07/G3/20261202T210304Z-g3-desk-b20848c7.json",
+    "specs/content/gent-401/reviews/unit-07/G3/20261127T192818Z-g3-desk-ccff9884.json",
+    "specs/content/gent-401/reviews/unit-07/G3/crew-gent-401-u07-review_en-r1.json"
+  ],
+  "review_cycle": "2 of 2 (ADR-0019); repair limit reached, so the unresolved blocking finding N1 is escalated to the owner rather than returned for a third repair",
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt:380-387 Weeks 14-15 leaves match specs/content/gent-401/content-spec.md:363-368 U7-01..U7-06",
+        "specs/content/gent-401/content-spec.md:356 blueprint Create item present as unit-assessment ERQ 5",
+        "docs/semester-4/gent-401/unit-07/index.mdx clo_refs SLO:GENT-401-7-1, 7-2"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-4/gent-401/unit-07/topic-01.mdx ### Leadership and team building, ### Scaling strategies, ### Managing risks teach U7-01..U7-03 with worked examples",
+        "docs/semester-4/gent-401/unit-07/topic-02.mdx ### How to pitch a business idea, ### Investor presentations, ### Communication skills teach U7-04..U7-06",
+        "specs/content/gent-401/coverage/unit-07.md (A5 remainder advisory)"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "N1 docs/semester-4/gent-401/unit-07/topic-02.mdx:36 Blair (2021) claim not in the abstract (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md)",
+        "OpenStax 10.5, 12.2, 13.7 and 7.3 passages re-read live 2026-12-16 and match docs/semester-4/gent-401/unit-07/topic-01.mdx:36,38,50,56,60,62,67,71,84 and docs/semester-4/gent-401/unit-07/topic-02.mdx:34,36,50,52,56,60,66,72,79 (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md)",
+        "N2 docs/semester-4/gent-401/unit-07/topic-01.mdx:71 Yuwono overstatement (advisory); N8 mellor-2009 declaration incomplete (advisory)"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-4/gent-401/unit-07/topic-01.mdx and docs/semester-4/gent-401/unit-07/topic-02.mdx: plain HSC-level prose, key terms defined in bold on first use, worked examples tied to Rukhsar and Hira cases",
+        "A2 and A3 repaired; N6 advisory"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-4/gent-401/unit-07/topic-01.mdx:40-50, :65 and docs/semester-4/gent-401/unit-07/topic-02.mdx:38-50, :68, :86 worked examples now numerically and structurally consistent (F1-F3 resolved)",
+        "Activities feasible in a Pakistani classroom with no special materials (topic-01 ## Activity, topic-02 ## Activity, teacher-notes pitch competition)",
+        "N4, N5, N9 advisory"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/assessment-solve.txt: all ten MCQs solved before reading the key, all agree; RRQ and ERQ guidance checked against tasks",
+        "docs/semester-4/gent-401/unit-07/unit-assessment.mdx:98 and :102 tasks now match their rubrics (F4); docs/semester-4/gent-401/unit-07/unit-assessment.mdx:42 MCQ 3 stem fixed (F5)",
+        "N3 advisory (ERQ 5 scaling strategy unscored; ERQ 3 descriptor overlap)"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review.txt: live site https://textbook.com.pk at deployed 275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f; headings no skipped levels on all five pages; all images have alt; narrow 360 px: no document overflow, rubric tables scroll inside themselves with tabindex=0 and aria-label; A4 print 794 px: clippedElems=0 on all pages",
+        "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review-figures.txt and specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/*.png: all four SVG figures load when scrolled into view and fit at 1280, 360 and A4 print width",
+        "fig-U7-1..4 alt text and desc match the rendered content; N7 tooling advisory, N4 advisory"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "F1 (from specs/content/gent-401/reviews/unit-07/G3/20261202T210304Z-g3-desk-b20848c7.json) resolved: docs/semester-4/gent-401/unit-07/topic-02.mdx:40-48 row times now total 180 s (20+25+35+25+25+20+30); market row has four willing head teachers; the ask of 24,000 rupees equals four sponsor shares of 6,000 from the model row (18,000 per corner, schools 12,000).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F2 resolved: static/img/figures/gent-401/unit-07/fig-U7-2.svg places the delivery accident at (200,350), the low-likelihood, low-impact quadrant; docs/semester-4/gent-401/unit-07/topic-01.mdx:79-82 gives guidance for all four quadrants and matches the figure labels and caption; confirmed on the live render (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-01-figure2.png).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F3 resolved: seven parts used consistently (fig-U7-3 title, docs/semester-4/gent-401/unit-07/topic-02.mdx:36, :68, :93, :99, worked table with seven rows ending \"Ask and next step\", docs/semester-4/gent-401/unit-07/unit-assessment.mdx:92 RRQ 8, ERQ 4 rubric).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F4 resolved: ERQ 1 now asks for \"a reasoned judgement on whether she should take the chance now\" (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:98) and ERQ 5 asks for \"ask and next step\" (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:102), matching their rubric criteria.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F5 resolved: MCQ 3 stem (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:42) no longer states a count of shifts; MCQ 4 rationale no longer uses \"market penetration\".",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F6 resolved: docs/semester-4/gent-401/unit-07/topic-01.mdx:50 now quotes OpenStax 10.5 exactly, \"manage cash, delegate tasks to others, and ensure the right people and systems are in place\" (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, openstax-10-5).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F7 resolved: docs/semester-4/gent-401/unit-07/topic-02.mdx:66 no longer attributes \"admit what it still has to learn\" to OpenStax; the attributed claims (investors want team, market, value proposition, return; investor critique is valuable experience) are in OpenStax 7.3 (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, openstax-7-3).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F8 resolved: fig-U7-4.svg now has a Skill column for each of the five rows, matching the alt text (docs/semester-4/gent-401/unit-07/topic-02.mdx:84) and the lead-in (docs/semester-4/gent-401/unit-07/topic-02.mdx:82); confirmed on the live render (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-02-figure2.png). See advisory N4 on the skill names.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "F9 resolved: OpenStax 12.2 \"Make a List, Check It Twice\" reads \"leaders go through the same process of identifying tasks and the skills necessary to accomplish those tasks and then searching for people with those skills\"; docs/semester-4/gent-401/unit-07/topic-01.mdx:38 is supported (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, openstax-12-2).",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "F10 resolved: deployed SHA 275f71dbbb28830d5fc2e917fe1ee6f0dd6b754f equals HEAD for this unit (git diff --quiet exit 0 over the unit dir and figure dir), so render-inspect ran on https://textbook.com.pk; see accessibility evidence and advisory N7.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A1 resolved: MCQ key distribution now A2/B3/C3/D2.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A2 resolved: docs/semester-4/gent-401/unit-07/topic-02.mdx:80 reads \"An honest\" and \"an invented figure\".",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A3 resolved: the natural/economic/human grouping appears once (docs/semester-4/gent-401/unit-07/topic-01.mdx:71).",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A4 resolved: docs/semester-4/gent-401/unit-07/topic-02.mdx:36 now says the parts are backed by the OpenStax pitch-deck elements including risk mitigation, and both bound notes call the seven-part structure the author's device. The repair introduced a new unsupported Blair (2021) claim in the same paragraph: see N1.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A5 partly resolved: sme-risk-review is now cited in Managing risks (docs/semester-4/gent-401/unit-07/topic-01.mdx:71), pitch-competition in How to pitch (docs/semester-4/gent-401/unit-07/topic-02.mdx:36), and the teacher notes no longer say \"teach the lifecycle\". Still open: specs/content/gent-401/coverage/unit-07.md maps U7-06 Communication skills to pitch-competition, but that section (docs/semester-4/gent-401/unit-07/topic-02.mdx:70-86) does not cite Blair; U7-01 maps to mellor-2009, which the prose cites only in Further reading.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A6 resolved: fig-U7-2 has an arrowhead at the high end of each axis, no stray origin arrowhead, and low/high labels on both axes.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A7 resolved: ERQ 1-2 on Topic 7.1, ERQ 3-4 on Topic 7.2, ERQ 5 integrative Create item. See N3 on the ERQ 5 rubric.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A8 resolved: RRQ 6 is labelled Understand (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:90).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "N1 sources: docs/semester-4/gent-401/unit-07/topic-02.mdx:36 states \"Blair (2021) finds that practising pitches in teams builds student confidence in structuring ideas and handling critique.\" The Blair abstract (the only text read, per sources/texts/pitch-competition.md) reports a 25-student end-of-semester survey rating the team pitch assignment as fun, helpful and satisfying, and students being likely to take similar courses; it reports no measure of confidence, structuring ideas or handling critique (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, Blair section). Bound notes 1-3 record the same. The sentence was added by repair commit 71d1df3d0. Repair: restate only what the abstract reports (for example, students who pitched in teams to real small-business owners rated the assignment enjoyable and helpful) or remove the sentence.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N2 sources: docs/semester-4/gent-401/unit-07/topic-01.mdx:71 says the Yuwono & Rachmawati (2024) review \"confirms that identifying and assessing risks early is what improves operational effectiveness\". The abstract says effective risk management \"significantly enhances SME operations by allowing businesses to identify, assess, and mitigate potential risks\"; it says nothing about doing so early and does not single out identification and assessment (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, Yuwono section). Repair: drop \"early\" and \"is what\", and include mitigation.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N3 assessment: ERQ 5 (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:102) asks the learner to integrate \"your scaling strategy\", but no ERQ 5 rubric criterion scores a scaling strategy (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:174-181), so the item's integration with Topic 7.1 is only partly assessed. ERQ 3 rubric \"Presentation outline\" (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:162) gives 1 mark for \"A missing or vague presentation\", which overlaps the 0-mark \"None\".",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N4 accessibility/pedagogy: fig-U7-4 names its skills \"Engaging opening\", \"Clarity of ask\", \"Non-verbal poise\", \"Honest listening\" and \"Time discipline\", while docs/semester-4/gent-401/unit-07/topic-02.mdx:72-80 teaches four skills: verbal communication, non-verbal communication, listening and handling questions. A learner told the table \"links each do and don't to the skill behind it\" (docs/semester-4/gent-401/unit-07/topic-02.mdx:82) cannot map three of the five labels to a taught skill. Repair: use the taught skill names or say the labels are habits under those skills (EN and .ur.svg).",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N5 pedagogy: fig-U7-3 caption says \"Spend most of the time on the problem and the solution\", but the worked example gives them 60 of 180 seconds (docs/semester-4/gent-401/unit-07/topic-02.mdx:43-44) and the prose says \"Spend the first part\" (docs/semester-4/gent-401/unit-07/topic-02.mdx:36). Align the caption with the prose.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N6 readability: docs/semester-4/gent-401/unit-07/topic-02.mdx:123 and docs/semester-4/gent-401/unit-07/unit-assessment.mdx:102 refer to a course-project venture \"built across Units 2 to 7\"; the course project first appears in Unit 4 (docs/semester-4/gent-401/unit-04/topic-01.mdx:118) and Units 2-3 do not mention it.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N7 accessibility tooling: render-inspect reported two \"visible image did not load\" defects (fig-U7-2, fig-U7-4) because it reads naturalWidth on lazy images below the fold without scrolling. The reviewer's scroll-into-view check (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review-figures.txt) shows all four figures load at 1280 and 360 px and fit A4 print width, and the served SVG bytes match HEAD (sha256 b1d8eda0... and 00f88a68...). Not a content defect. At 360 px fig-U7-1 and fig-U7-3 render 275 px wide with small text; the \"View full size\" link is present.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N8 sources: specs/content/gent-401/sources/unit-07.md \"## Unverifiable sources\" declares mellor-2009 without the retrieval attempts, date and owner authorisation that the G3 rubric expects of a declaration. No prose claim relies on the book (Further reading only), so this does not fail sources, but the declaration is incomplete and coverage still maps U7-01 to it.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N9 pedagogy: docs/semester-4/gent-401/unit-07/unit-teacher-notes.mdx:25 asks trainees to list \"the checks Rukhsar keeps, such as the weekly total and the page sample\"; the topic gives her a page sample and a weekly paper limit (docs/semester-4/gent-401/unit-07/topic-01.mdx:44-46) but no weekly total (that example belongs to the canteen in RRQ 2).",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N10 sources: CYU 3 (docs/semester-4/gent-401/unit-07/topic-02.mdx:101) and RRQ 9 (docs/semester-4/gent-401/unit-07/unit-assessment.mdx:93) say a twenty-slide pitch \"usually fails\". OpenStax 7.3 supports a ten-slide core deck but also says \"Usually ten to twenty slides can explain your company\" (specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md, openstax-7-3). Consider \"a twenty-slide pitch read aloud\" or similar. docs/semester-4/gent-401/unit-07/topic-02.mdx:56 and :66 also repeat the same OpenStax list of investor interests.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 1,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review.txt"
+    },
+    {
+      "name": "render-review-figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review-figures.txt"
+    },
+    {
+      "name": "build:content-status",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/build-content-status.txt"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-content.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/assessment-solve.txt": "3cffe8c0eed03ef7c69cd3f921b4d54c45402d6c9660f8f796bf926ad5d1c0ac",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/build-content-status.txt": "3bfcdd174b572b58b4ca8c1b72047d3da2552a37b86cb9d5098c11bb7a52a18c",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-content.txt": "076eb885f03b4085c016e7c571423423ffb63af8fbbc578cba2ef0f2d10beb42",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-depth-gate.txt": "7afc94da83d1a7ee1d6a1bf97bd72fd9567126b6165f8ebfb37e1890c67d1671",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-docs-sync.txt": "9a7b7a4de2611133bb81436fda7c8447e36e11d99ab1201fc613bc05e95acd3d",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-figures.txt": "01dd49e3ef61d6a2ce7f1aa295caf05780c83c0280f444a51f9ec88c9981dbca",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-no-answer-keys.txt": "99d95f0ba6d2bf59470dcba9c4a74cba17057979058f6ec9021a23f127e31a99",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/check-no-em-dash.txt": "70c244152f680d5c8583f9d051467cfd5dd3eb1c2d83efa0622dff1d6f434023",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/figure-scroll-check.mjs": "7e30458c9785f8c97d8d3fa21a3cc0538d6df3977f7d6a0f4d41e9a359b65677",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review-figures.txt": "0cc9b23f3c6b87527a4f31e39a874a241c7776020606f08044d6a84602444a98",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/render-review.txt": "5dada22b5cca43363575e1e9f64e64ce2430a25d930fb69242b421dfd06d8593",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/logs/validate-content.txt": "bd38b06970441e39f77ba7b0edaf08067ae774a3068bc8494816a32d4805d542",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/manifest.json": "7b8b3363592e591870f93f632b0b8e6e165466c83fb11c0aa340542bbe9e889b",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-01-figure1.png": "a0180038aa9dcceaf5677cddb20b5005341aeb3ef2d3e24ac83b05c823658cce",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-01-figure2.png": "595883fc1550b927779e0a9c747244e541337f165daa676157c12b3ba3694228",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-02-figure1.png": "a5c372755cfabb7ca78c5bba6cd368ceae83fa2a2ebf500770c89759cf5f363b",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-02-figure2.png": "e31c1d74511afbe8e639e2ce828165f90e4baa4d2689ded495e1592b06367d1f",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-01-figure1.png": "2d1aafaeaea6caa052e9e2dd3179d4afcf0ef526143374b902f565c668ba6240",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-01-figure2.png": "59173e791270db34a97629a41fe5d2989b4b52e7fed532ad931509b57df76401",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-02-figure1.png": "4bea4a82d85624b8e930d686d7c9543174be5bbd5cb970f1b115c74395c3dde7",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-02-figure2.png": "466466b0b470b283fb09795e4170da10cb5e1813a704c3d269ea5d287efc9cce",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/desktop-index.png": "3fa4509b399927fec35b6e3698a90b73cd8ad7efa479bec3fa08d600813c131e",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/desktop-topic-01.png": "67f17d1edd63a101a9f969164202a5ce9f86d5b5b6891ae2b12d52c2da0d98ba",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/desktop-topic-02.png": "a39793b70ddca5da340ca1df954262387066f104a94d823c0234e163071b9aad",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/desktop-unit-assessment.png": "3018c862d8be3cf0a789c2a76fe3157d45d47966f4f61c19ea8f163400cb9ec9",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/desktop-unit-teacher-notes.png": "cfdedf993b9932378e8dd6b67102dd4f2f89632d97d2b30d3880b57076d090a8",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/narrow360-index.png": "4d9c4ba1a4ffefa281a94c336900da45b31179e434768bda2a3e69a9d25e0446",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/narrow360-topic-01.png": "7b740f0f23f38f33b4e9418f856becd09d236ecc524466cf21e27d6688113c10",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/narrow360-topic-02.png": "e48ba07c63a9d17905fae3b0fe70a096753de1ad732e42bb85fecba2223fd7ea",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/narrow360-unit-assessment.png": "c3be748ea08395c70732d4c5e0cb1698fcab39c77c478b944a5b1156cb4eb7f3",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/narrow360-unit-teacher-notes.png": "97d546d90a8ce63c7c2573e8e5c0a6c160058b4fbeeedb0fcbafc93b32b59e82",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/render-inspect.json": "6444034ceeb5cabdbe98638d8d417956959f489a5c4e0a31b083bb287ad7a8d8",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders/render-inspect.log": "d0d85ea5b9fc1737f6dadeb2eb75ece92b2f48d3936b4d5f74b71910a887d540",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/sources/excerpts.md": "0a51a2af0874ccd8ed57c074826030d88e56bbe2853b56709f04bd517ba586cf",
+    "specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/summary.md": "64b501c1078db11cbd9bb080478a08df57414e3c1af30d8636166bfd6c9b76aa"
+  },
+  "limitations": [
+    "Advisory only: unsigned, reviewer not registered or qualified; this is not a G3 certification and no tracker gate was ticked.",
+    "Source text read live on 2026-12-16 for OpenStax 7.2, 7.3, 7.4, 10.5, 12.2 and 13.7 and for the Blair and Yuwono abstracts; neither journal full text was read, matching the bound notes. Excerpts are in sources/excerpts.md with em dashes normalised.",
+    "Full verbatim source captures were not committed because they contain em dashes, which the repository forbids; only the excerpts file is kept.",
+    "Author and repair runs used Claude and agy models; this reviewer drafted none of the reviewed bytes, but the claude_crew repair run shares this model family.",
+    "render-inspect exited 1 on two lazy-loading artifacts (N7); the reviewer's supplementary scroll check (logs/figure-scroll-check.mjs) exited 0. PDF emission was skipped (--no-pdf); print checks used print-media emulation at 794 px.",
+    "The Urdu mirror was not reviewed (G5 scope)."
+  ]
+}

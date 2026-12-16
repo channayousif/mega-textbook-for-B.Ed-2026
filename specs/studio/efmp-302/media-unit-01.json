@@ -698,7 +698,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-02/mindmap.en.json"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -740,6 +740,12 @@
      "date": "2026-11-28",
      "notes": "Faithful to the Urdu topic: the fractions lesson stopped to read pupils' thinking, the industrial model as factory with cover/control/comply, syllabus coverage as the only measure of success, inquiry-based professionalism as notice/adjust on evidence, and Hargreaves' four ages; ends on a practicum action. Hooks kept in English as ruled.",
      "urdu_flag": "Transcript came back in Devanagari, so exact Urdu wording was not checked; listen for register."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-16",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U and the EFMP-302 Urdu course playlist PLGWWZPfXDmec. Embed not browser-checked (no local build in crew jobs)."
     }
    },
    "history": [
@@ -766,6 +772,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T02:07:50.973Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-16T19:19:39.641Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-16T19:23:17.479Z"
     }
    ],
    "topic": 2,
@@ -781,7 +795,9 @@
    "file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-02/t2-ur-audio-p1.m4a",
    "sha256": "f712e26c80cf0dcf9ebafab5d12cb4af9a6001bb9a3a61599ed4663d30749be2",
    "encoded_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-02/t2-ur-audio-p1.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-02/t2-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-02/t2-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "8nGVTN-n8cA",
+   "uploaded_at": "2026-12-16T19:19:39Z"
   },
   {
    "state": "qa2-pass",

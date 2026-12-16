@@ -1,0 +1,16 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### figure-scroll-check chromium 149.0.7827.0 started 2026-12-16T19:52:33.384Z
+desktop topic-01 figure1 /img/figures/gent-401/unit-07/fig-U7-1.svg natural=217x150 shown=807px right=875/1280 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-01-figure1.png
+desktop topic-01 figure2 /img/figures/gent-401/unit-07/fig-U7-2.svg natural=209x150 shown=860px right=899/1280 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-01-figure2.png
+desktop topic-02 figure1 /img/figures/gent-401/unit-07/fig-U7-3.svg natural=177x150 shown=807px right=875/1280 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-02-figure1.png
+desktop topic-02 figure2 /img/figures/gent-401/unit-07/fig-U7-4.svg natural=225x150 shown=860px right=899/1280 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/desktop-topic-02-figure2.png
+narrow360 topic-01 figure1 /img/figures/gent-401/unit-07/fig-U7-1.svg natural=217x150 shown=275px right=320/360 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-01-figure1.png
+narrow360 topic-01 figure2 /img/figures/gent-401/unit-07/fig-U7-2.svg natural=209x150 shown=328px right=344/360 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-01-figure2.png
+narrow360 topic-02 figure1 /img/figures/gent-401/unit-07/fig-U7-3.svg natural=177x150 shown=275px right=320/360 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-02-figure1.png
+narrow360 topic-02 figure2 /img/figures/gent-401/unit-07/fig-U7-4.svg natural=225x150 shown=328px right=344/360 loaded=true caption="textbook.com.pk View full size" -> specs/content/gent-401/reviews/unit-07/G3/20261217T0050Z-crew-gent-401-u07-review_en-r1-c2/renders-figures/narrow360-topic-02-figure2.png
+print794 topic-01 /img/figures/gent-401/unit-07/fig-U7-1.svg natural=217 shown=709px right=754/794 fits
+print794 topic-01 /img/figures/gent-401/unit-07/fig-U7-2.svg natural=209 shown=762px right=778/794 fits
+print794 topic-02 /img/figures/gent-401/unit-07/fig-U7-3.svg natural=177 shown=709px right=754/794 fits
+print794 topic-02 /img/figures/gent-401/unit-07/fig-U7-4.svg natural=225 shown=762px right=778/794 fits
+### finished 2026-12-16T19:52:45.584Z
+exit=0

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "course_code": "GENT-401",
+  "unit_no": 7,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-4/gent-401/unit-07",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U7-1",
+    "fig-U7-2",
+    "fig-U7-3",
+    "fig-U7-4"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/gent-401/unit-07/fig-U7-2.svg",
+    "topic-02: visible image did not load: /img/figures/gent-401/unit-07/fig-U7-4.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-16T19:51:18.406Z"
+}

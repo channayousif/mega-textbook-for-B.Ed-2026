@@ -1,0 +1,4 @@
+$ npm run check:depth-gate
+# 2026-12-16T19:36:37Z HEAD a08df18fc9475a625301b5afee7b3c84660d941b
+✓ Depth gate passed (concept coverage, required blocks, formative floor, reading-minutes band, coverage↔sources consistency).
+exit=0

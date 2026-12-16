@@ -1,0 +1,4 @@
+$ npm run validate:content
+2026-12-16T19:53:44Z
+✓ Content validation passed.
+exit=0
