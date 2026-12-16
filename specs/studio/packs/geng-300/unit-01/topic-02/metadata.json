@@ -1,0 +1,131 @@
+{
+  "course": "geng-300",
+  "unit": 1,
+  "topic": 2,
+  "titles": [
+    "How English Builds Words and Sentences",
+    "Affixation, Compounding, Clipping and Back Formation",
+    "The Four Sentence Structures: Simple to Compound-Complex"
+  ],
+  "summary": "Why does \"unhappiness\" break into three parts, and why is a long sentence not always a better one? This lesson explains the four word-formation processes (affixation, compounding, clipping, back formation) and the four sentence structures (simple, compound, complex, compound-complex), with a classroom move and the common mistake for each idea. You will leave able to decode unfamiliar words and to name the structure of any sentence your pupils write.",
+  "lesson_url": "https://textbook.com.pk/semester-1/geng-300/unit-01/topic-02",
+  "chapters": [
+    {
+      "t": "00:00",
+      "title": "English builds its words from parts"
+    },
+    {
+      "t": "00:33",
+      "title": "What we will cover"
+    },
+    {
+      "t": "00:45",
+      "title": "One word on the board"
+    },
+    {
+      "t": "01:36",
+      "title": "The four word-formation processes"
+    },
+    {
+      "t": "04:05",
+      "title": "Quick check: three words, three processes"
+    },
+    {
+      "t": "04:25",
+      "title": "The four sentence structures"
+    },
+    {
+      "t": "06:27",
+      "title": "The misconception: longer is not better"
+    },
+    {
+      "t": "07:21",
+      "title": "Recap"
+    },
+    {
+      "t": "07:44",
+      "title": "Call to action"
+    }
+  ],
+  "tags": [
+    "word formation",
+    "affixation",
+    "compounding",
+    "clipping",
+    "back formation",
+    "sentence structures",
+    "simple compound complex sentences",
+    "English grammar",
+    "teacher training",
+    "B.Ed"
+  ],
+  "thumbnail_text": [
+    "Unhappiness has 3 parts",
+    "Four structures, one lesson"
+  ],
+  "pinned_comment": "Which of the four word-formation processes do your pupils meet most, and which of the four sentence structures do they find hardest to spot?",
+  "platform_captions": {
+    "youtube": "Most English words are built from a small set of parts. A practical lesson on the four word-formation processes and the four sentence structures for teachers, with free notes, slides and a mind map on textbook.com.pk.",
+    "instagram": "\"Unhappiness\" is three parts: un, happy, ness. Here is how English builds words, and how the four sentence structures actually work. #englishteaching #grammar #wordformation #teachertraining #BEd",
+    "tiktok": "\"Edit\" came from \"editor\", not the other way round. That is back formation, and it is a great lesson hook. #teachertok #grammar #englishteacher",
+    "facebook": "Why is a long sentence not always a better sentence? A free lesson on word formation and the four sentence structures, with a classroom move for each idea.",
+    "linkedin": "For teacher educators: a short lesson on word-formation processes and sentence structures, built from a real Class 7 classroom, with a common mistake and a classroom move for every idea."
+  },
+  "sources": [
+    "Swan, M. *Practical English Usage.* (guide recommended)",
+    "Azar, B. S. *Understanding and Using English Grammar.* (guide recommended)"
+  ],
+  "disclosure": "Created with AI-assisted tools; written and reviewed by textbook.com.pk teacher-education faculty.",
+  "subtitles": [
+    {
+      "locale": "en",
+      "status": "checked"
+    },
+    {
+      "locale": "ur",
+      "status": "draft"
+    },
+    {
+      "locale": "hi",
+      "status": "draft"
+    },
+    {
+      "locale": "es",
+      "status": "draft"
+    }
+  ],
+  "audio_tracks": [
+    "en"
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "hook": "\"Unhappiness\" has three parts. Here is how a Class 7 pupil broke it open.",
+      "start": 45.5,
+      "end": 90.48,
+      "related_video": null
+    },
+    {
+      "id": "short-02",
+      "hook": "Four processes build English words. Here is each one in one line.",
+      "start": 134.7,
+      "end": 177.1,
+      "related_video": null
+    },
+    {
+      "id": "short-03",
+      "hook": "Four sentence structures, and the test for each one takes five seconds.",
+      "start": 269,
+      "end": 314.05,
+      "related_video": null
+    },
+    {
+      "id": "short-04",
+      "hook": "Myth or fact? Longer sentences are better sentences.",
+      "start": 388.2,
+      "end": 433.2,
+      "related_video": null
+    }
+  ],
+  "uses_elevenlabs": true
+}
