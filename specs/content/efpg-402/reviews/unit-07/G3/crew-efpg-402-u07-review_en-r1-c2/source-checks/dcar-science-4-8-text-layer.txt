@@ -1,0 +1,37 @@
+Source text check: dcar-science-4-8 (Directorate of Curriculum, Assessment and Research, Sindh, National curriculum for General Science, Grades IV-VIII)
+Date: 2026-12-16T19:39:25Z
+
+$ curl -sS -L -m 60 -o .crew/src/dcar.pdf -w "%{http_code} %{size_download}" "https://dcar.gos.pk/National_Curriculum/General%20Science%20Grades%20IV-VIII.pdf"
+200 31354866
+$ sha256sum .crew/src/dcar.pdf
+a2329ae9c38ae7e88923d9b247674d5fc2a242716755f688d6ef0884418c8e23  .crew/src/dcar.pdf
+$ pdfinfo .crew/src/dcar.pdf
+Title:           New Final General Science.cdr
+Author:          ABC
+Creator:         CorelDRAW Version 12.0
+Producer:        Corel PDF Engine Version 1.0.0.536
+CreationDate:    Sat Sep 15 15:09:25 2007 +05
+ModDate:         Sat Sep 15 15:09:25 2007 +05
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           92
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       31354866 bytes
+Optimized:       no
+PDF version:     1.3
+$ pdftotext .crew/src/dcar.pdf .crew/src/dcar.txt && wc -w .crew/src/dcar.txt
+0 .crew/src/dcar.txt
+$ pdffonts .crew/src/dcar.pdf | head
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+$ command -v tesseract
+(not installed)
+
+Result: the PDF is retrievable (HTTP 200, 92 pages) but has no text layer (CorelDRAW 12 export, 0 extractable words), and no OCR engine is installed on this host. Its text could not be read in this review, so topic-03's co-citation of DCAR for the techniques-and-tools account remains unverified, as specs/content/efpg-402/sources/unit-07.md already declares. The declaration says only 'bound excerpt not committed on this host'; it does not record that the file is image-only.

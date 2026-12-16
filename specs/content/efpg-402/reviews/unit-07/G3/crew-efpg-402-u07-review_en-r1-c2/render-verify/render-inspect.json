@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "course_code": "EFPG-402",
+  "unit_no": 7,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-4/efpg-402/unit-07",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "topic-04",
+    "topic-05",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U7-1",
+    "fig-U7-2",
+    "fig-U7-3",
+    "fig-U7-4",
+    "fig-U7-5",
+    "fig-U7-6",
+    "fig-U7-7",
+    "fig-U7-8",
+    "fig-U7-9",
+    "fig-U7-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-16T19:34:45.369Z"
+}
