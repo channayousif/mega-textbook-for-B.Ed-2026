@@ -767,6 +767,8 @@
 ## D-2026-0019 - GENG-300 intake: identity, partition, coverage, outcomes, readings, blueprint, structure, no decision residue
 
 - **Status:** pending-owner-review
+- **Superseded in part:** the three-unit partition (Scope and items 2 to 4) is replaced by the
+  four-unit partition in `D-2026-0114` (owner, 2026-12-16). The rest of this entry is unchanged.
 - **Gate:** G0 intake / G1 unit-spec
 - **Scope:** GENG-300 only. Settles identity, the three-unit partition, the sub-topic coverage of all
   three checklists, the CLO traces, the reading list, the assessment blueprints, structural
@@ -5540,3 +5542,20 @@ Urdu, English and others, provide value and also ask them to subscribe".
 no new account or paid plan. Success is measured after 7 days on the first 6 Shorts against the
 baseline (retention in seconds 5 to 10, average percentage viewed, subscribers per 1,000 views); the
 sample is small and is reported as such.
+
+## D-2026-0114 - GENG-300 has four units
+
+**Date:** 2026-12-16. **Decided by:** the owner (board-direct).
+
+**Context:** `D-2026-0019` records three units, one per numbered section of the course guide
+(`Scheme-and-Course-guides/extracted-text/1st 2026.txt`). The intake evaluation escalated a four-unit
+partition for owner confirmation, citing the placeholder `D-2026-00XX`, and the content spec, tracker
+and published course use four. A G3 review (cycle 2) raised the conflict. The review also called the
+entry a duplicate; it is not, `D-2026-0019` appears once.
+
+**Decision:** the owner confirmed: "confirm 4 units". GENG-300 is: Unit 1 Foundations of Functional
+English; Unit 2 Comprehension and Analysis; Unit 3 Effective Communication; Unit 4 Professional
+Writing and Intercultural Communication. The partition stays a derived one under `D-2026-0012`: the
+guide numbers three sections and Unit 4 is split from the third.
+
+**Scope:** the partition only. It approves no unit content and marks no gate done.
