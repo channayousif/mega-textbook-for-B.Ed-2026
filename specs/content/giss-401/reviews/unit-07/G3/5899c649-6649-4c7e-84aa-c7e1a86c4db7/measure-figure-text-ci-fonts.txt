@@ -1,0 +1,7 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/giss-401/unit-07/fig-U7-1.svg (780x540, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/giss-401/unit-07/fig-U7-1.dark.svg (780x540, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/giss-401/unit-07/fig-U7-2.svg (780x470, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/giss-401/unit-07/fig-U7-2.dark.svg (780x470, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/giss-401/unit-07/fig-U7-3.svg (780x370, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/giss-401/unit-07/fig-U7-3.dark.svg (780x370, widest text ends at 768.4, wordmark at 675.7)
