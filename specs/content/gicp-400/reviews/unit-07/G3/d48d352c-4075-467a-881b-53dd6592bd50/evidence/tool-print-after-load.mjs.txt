@@ -1,0 +1,22 @@
+import { chromium } from 'playwright';
+const out = process.argv[2];
+const base = 'https://textbook.com.pk/semester-3/gicp-400/unit-07/';
+const browser = await chromium.launch();
+for (const slug of ['topic-01/', 'unit-assessment/']) {
+  const page = await browser.newPage({ viewport: { width: 794, height: 1123 } });
+  await page.goto(base + slug, { waitUntil: 'networkidle' });
+  for (const img of await page.locator('article img').all()) { await img.scrollIntoViewIfNeeded().catch(() => {}); }
+  await page.waitForTimeout(2000);
+  await page.emulateMedia({ media: 'print' });
+  await page.waitForTimeout(800);
+  const r = await page.evaluate(() => {
+    const vw = document.documentElement.clientWidth;
+    const imgs = [...document.querySelectorAll('article img')].filter((i) => getComputedStyle(i).display !== 'none' && i.offsetParent !== null).map((i) => { const b = i.getBoundingClientRect(); return `${i.getAttribute('src').split('/').pop()} natural=${i.naturalWidth} w=${Math.round(b.width)} right=${Math.round(b.right)} fits=${b.right <= vw + 1}`; });
+    const tables = [...document.querySelectorAll('article table')].map((t, k) => `table[${k}] client=${t.clientWidth} scroll=${t.scrollWidth} fits=${t.scrollWidth <= t.clientWidth + 1}`);
+    return { vw, imgs, tables };
+  });
+  console.log(`== print ${slug} viewport=794 vw=${r.vw}`); r.imgs.forEach((x) => console.log('  img ' + x)); r.tables.forEach((x) => console.log('  ' + x));
+  await page.screenshot({ path: `${out}/print794-${slug.replace('/', '')}.png`, fullPage: true });
+  await page.close();
+}
+await browser.close();

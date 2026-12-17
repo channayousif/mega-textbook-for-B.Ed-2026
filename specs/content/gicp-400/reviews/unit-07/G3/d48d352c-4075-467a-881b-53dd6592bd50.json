@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "course_code": "GICP-400",
+  "unit_no": 7,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "crew/gicp-400-u07-author+crew/gicp-400-u07-repair_en+commit:5743138d8+commit:66da7342f",
+  "reviewer_run_id": "d48d352c-4075-467a-881b-53dd6592bd50",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-17T18:48:00Z",
+  "completed_at": "2026-12-17T19:07:07.583Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "37ef2085bd3cfce1d47db8ee24ef8a0d1859ed7670eb6a689d4221f6bcd6c264",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-3/gicp-400/course-overview.mdx": "a50b5ea88cd222d473cdc9570c2155d33a85856b7987da5cbfa487df69892cbe",
+    "docs/semester-3/gicp-400/unit-07/index.mdx": "0b81fb83b7ddc29ae525c2d640ad0317270ec400a7d6a6b407202f259461ff04",
+    "docs/semester-3/gicp-400/unit-07/topic-01.mdx": "5c58393f5a3e3b57239d24c24eadf0c60671aea9b82e3ac4bffd7eca35082d10",
+    "docs/semester-3/gicp-400/unit-07/unit-assessment.mdx": "2b120f5d293a289c4dac3c5dc2d931946db58fb900c61c82d539bb657edd0847",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gicp-400/concepts/unit-07.md": "a3a61c33b65a8b26f9bba57e97a7c9e7ecd01449462b57ea9e52006e6902b002",
+    "specs/content/gicp-400/content-spec.md": "d3c35687f6f5e8f789d2a844270c5eb9c4e13123e28d1cd263bea443aab94877",
+    "specs/content/gicp-400/coverage/unit-07.md": "71c373754d257383a66abf7a6a6c33e002a0af38ab777e9fb1cea804c6f66574",
+    "specs/content/gicp-400/figures/unit-07.banner.md": "649094c37e3200031854a6d7e5c8c33e8a8762ae10bbd67efbfc6420bca0a865",
+    "specs/content/gicp-400/figures/unit-07.md": "31a1ebbbed962a07da892d0577cdbb8951d091385d846840c836a00d58d39e99",
+    "specs/content/gicp-400/sources/texts/pak-constitution-1973.md": "173c30b9d848f115316010aea7adbd52df6e79e1e77962e619f17715a6fff2b9",
+    "specs/content/gicp-400/sources/unit-07.md": "d5da6caa360219889b51ebb4b9e128e8f04266e2f351ce87883b3b090dc4433e",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gicp-400/unit-07/fig-U7-1.dark.svg": "9fc3cefa22ed59fe0e8c69b716c271ec7554d6f4a758214461f92b4bbb36aa84",
+    "static/img/figures/gicp-400/unit-07/fig-U7-1.svg": "aac5f3661e1ba941cc7e01d1a842970bbd6f52804027e3dea4353334fc9220c6",
+    "static/img/figures/gicp-400/unit-07/fig-U7-2.dark.svg": "2308c4af4c55c1a87d1c67e3f43a039ef3320737e51e4c4f93da50f65ac1c7e3",
+    "static/img/figures/gicp-400/unit-07/fig-U7-2.svg": "8f07c8f2193ef1653ea737048cdcb0308a5a8fb440e78960d55e6f8fb09dc57a",
+    "static/img/figures/gicp-400/unit-07/fig-U7-3.dark.svg": "5d7cafece2ef3562b9ca1bc38c17ac471b92d70739f6d8e03989c3a63c4ba1b1",
+    "static/img/figures/gicp-400/unit-07/fig-U7-3.svg": "5563cf58cfcacfd5ac1ba4e7349db28aff46063a98f80f5896046530ea242310",
+    "static/img/figures/gicp-400/unit-07/fig-U7-4.webp": "0577c0c58949b606b65fa57c4fbf13f4452a16c81988dd430145f906faad24b0"
+  },
+  "required_criteria": [
+    "authority",
+    "sources",
+    "coverage",
+    "assessment",
+    "accessibility",
+    "readability",
+    "pedagogy"
+  ],
+  "reviewed_commit": "47c3088a8ad5cb2ecc02d0b7d64e6ca62b376d5a",
+  "rendered_input": {
+    "deployed_sha": "47c3088a8ad5cb2ecc02d0b7d64e6ca62b376d5a",
+    "head": "47c3088a8ad5cb2ecc02d0b7d64e6ca62b376d5a",
+    "host": "https://textbook.com.pk",
+    "viewports": [
+      "desktop 1280x900",
+      "narrow 360x780",
+      "A4 print emulation 794px"
+    ],
+    "browser": "chromium 149.0.7827.0 (playwright, via scripts/heavy.sh)"
+  },
+  "review_cycle": "ADR-0019 cycle 2 of 2 (final); prior report verified: specs/content/gicp-400/reviews/unit-07/G3/20261127T192818Z-g3-desk-8c240516.json",
+  "superseded_reports": [
+    "specs/content/gicp-400/reviews/unit-07/G3/20261127T192818Z-g3-desk-8c240516.json"
+  ],
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "unverified",
+      "evidence": [
+        "specs/decisions/log.md D-2026-0078 (G0/G1 approved by owner 2026-11-02)",
+        "specs/content/gicp-400/content-spec.md:363-399 (Unit 7 spec)",
+        "Scheme-and-Course-guides/extracted-text/3rd 2026.txt:575-582, :640-643",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:32 (ideology question posed, not taught)",
+        "prior F11: no owner ruling in specs/decisions/log.md"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/sources.md",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:40 (N1, Dean 'exclusionary')",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:38, :64, :66, :68, :84, :86, :92 (supported)",
+        "specs/content/gicp-400/sources/unit-07.md",
+        "specs/content/gicp-400/sources/texts/dean-2005-citizenship.md, kennedy-2012-civic.md, berry-1997-acculturation.md"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/content-spec.md:374-378 (U7-01..U7-03)",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:34-58 (civic education), :60-78 (national integration), :80-98 (responsibilities of teachers)",
+        "specs/content/gicp-400/coverage/unit-07.md (trace consistent)",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:102-106 (constitutional values defined)",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-depth-gate.txt"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/assessment-derived-before-key.md (10/10 MCQ keys agree; RRQ/ERQ guidance consistent with derivations)",
+        "docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:154 (N2, ERQ 2 rubric)",
+        "docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:32-102 (blueprint 10/10/5, bands met)",
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:140-157 (Create task and rubric)"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-review.txt",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-lazyload.txt",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-print.txt",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-fig-U7-1.png",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-topic-01.png",
+        "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/print794-topic-01.png",
+        "alt text on fig-U7-1..4; heading order clean on 3 pages; rubric table scrolls at 360px with tabindex=0 and aria-label"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:22-98 (plain HSC-level prose; terms defined before use; worked examples)",
+        "docs/semester-3/gicp-400/unit-07/index.mdx:18-49"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-3/gicp-400/unit-07/topic-01.mdx:24-26 (coherent anchor scenario), :48, :72, :90 (misconceptions corrected), :50-58, :74-76, :92-94 (worked examples), :100-117 (feasible pair activity), :119-157 (retrieval, reflection, practicum, summative)"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "prior F1 (sources, Dean's three dimensions): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:40 now gives Dean's own formulation (a body of knowledge; relevant skills, values and dispositions; first-hand experience), confirmed in the full text, and discloses the three-part grouping at :42-44 as the unit's. MCQ 2 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:37) and its key (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:111) now match the paper.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F2 (sources, 'put it clearly' and 'primary agents'): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:84 quotes only 'essential to the reconceptualization of education for democratic citizenship' and a supported paraphrase of strategies in which students 'work with and for each other'; the non-indoctrination sentence is marked 'In this unit's view'. The memorised-content list is gone.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F3 (sources, bound excerpt files): resolved. specs/content/gicp-400/sources/texts/dean-2005-citizenship.md and kennedy-2012-civic.md now summarise what the papers say (checked against the full texts this run), and sources/unit-07.md claims only supported points.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F4 (sources, national integration): resolved. Berry (1997) is bound (sources/unit-07.md, sources/texts/berry-1997-acculturation.md) and docs/semester-3/gicp-400/unit-07/topic-01.mdx:64 matches his definitions, his open-society condition and his outcome finding ('integration is usually the most successful'). The 1971 causal claim and 'forced assimilation breeds resentment' are removed; the coverage matrix maps U7-02 to Berry and the Constitution.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F5 (Article 251): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:66, :72, :98, :127 teach 251(3) as permissive and add Article 28; MCQ 5 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:52), RRQ 5 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:89, model :127) and the fig-U7-3 Languages node ('language rights: Article 28 / provincial measures: Art. 251(3)', production render) are corrected.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F6 (Article 5(2)): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:86 and :92 cite Article 4 and Article 10A for due process and keep Article 5(2) to obedience to law, matching the transcription.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F7 (ERQ 2 and ERQ 3 rubric-stem mismatch): resolved. ERQ 2 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:99) now asks for 'at least one constitutional article' and ERQ 3 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:100) asks for the article and a reflection question, so every rubric row has a matching demand. A new defect in the ERQ 2 rubric is recorded separately (N2).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F8 (anchor scenario): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:24 sets a government high school in Khairpur with Zainab as a Class 9 pupil; the return at :98 is coherent.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F9 (constitutional values undefined): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:102-106 define the term and map each offered value to Articles 25, 4 and 10A, 28 and 33, 25A and 37(b).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "prior F10 (fig-U7-1 overprint): resolved. In the production render (renders/desktop-fig-U7-1.png) 'practice feeds the value' sits clear of the dashed return path, and render-inspect's SVG text geometry pass reports all six unit SVGs clean (evidence/render-review.txt, section D).",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "prior F11 carried, owner ruling still needed (authority): the guide's Week 15 title is 'Role of Education in Strengthening Ideology and Constitution' and the course description names 'strengthening national ideology'. docs/semester-3/gicp-400/unit-07/topic-01.mdx:32 still asks what education has to do with 'the ideology and the Constitution' and then teaches only the constitutional side: the Objectives Resolution, Article 2A and Article 31 never appear, and Dean's central finding that curriculum and textbooks do not distinguish Islamic education from citizenship education is still omitted. No ruling is recorded in specs/decisions/log.md, and the 2026-11-10 repair PHR (history/prompts/general/20261188-repair-gicp400-unit-seven-g3.general.prompt.md) also lists it as pending. The three leaf sub-topics are taught, so this is not ruled a coverage failure, but how far a teacher-education text should treat the ideology strand is an owner judgement.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "prior F12 (Kennedy lesson for schools): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:38 now says 'Kennedy writes about strategies for nation states, not about individual schools. This unit draws its own lesson', matching the abstract ('the key responsibility for citizenship continues to rest with nation states').",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "prior F13 (no browser, narrow or print inspection): resolved. The deployed SHA equals HEAD for the unit and its figures, so the production site was inspected at 1280x900, 360x780 and A4 794px print emulation (evidence/render-review.txt, render-followup-*.txt, renders/*.png). render-inspect exited 1 because fig-U7-2 and fig-U7-3 had natural size 0x0: they are lazy-loaded below the fold. Scrolled into view they load at both widths (complete=true, rendered 860x596 and 860x574 desktop), and the served bytes equal the repository bytes for all six SVGs, so this is a tool artifact, not a defect.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "prior F14 carried in part (procedure and independence): the crew brief supplied no prepared manifest, frozen checkout or author run identity, so this session prepared the manifest itself at commit 47c3088a8 (bundle/manifest.json, 90 inputs) and records the author and repair runs from git and PHRs. This session (Claude Code session d48d352c-4075-467a-881b-53dd6592bd50, claude-opus-5-5) did not draft, translate or repair these bytes; the author was opencode (crew/gicp-400-u07-author), the 2026-11-10 repair agy (gemini-3.8-flash, crew/gicp-400-u07-repair_en), the 2026-11-23 repair commit 5743138d8 carries no model attribution, and the 2026-12-11 figure redraw 66da7342f was co-authored by Claude Sonnet 5.5. Independence is not externally attested. The blind-solve gap is resolved: every item was solved before the guidance was read (evidence/assessment-derived-before-key.md).",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "prior F15 (Principles of Policy non-justiciable): resolved. docs/semester-3/gicp-400/unit-07/topic-01.mdx:68 teaches Article 30(2) and Article 29; docs/semester-3/gicp-400/unit-07/topic-01.mdx:86 adds 'in such manner as may be determined by law' and the Sindh 2013 Act; RRQ 7's model (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:129) notes non-justiciability.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "prior F16 carried in part (assessment demand): MCQ 5 and 9 are now labelled Remember, MCQ 6 and 10 use new scenarios, the RRQ 2 scheme adds up and RRQ 5's model has three sentences. Still open: the MCQ key is 7 B, 3 A, 0 C, 0 D; the keyed option is the longest, fully worded option in MCQs 1, 2, 3 and 9; distractors in MCQs 4 (C, D), 5 (A, C, D), 7 (B, C, D) and 8 (C, D) are implausible. Required bands are met.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "prior F17 (dignity, consistency, Balochistan): resolved. The dispute example at docs/semester-3/gicp-400/unit-07/topic-01.mdx:92 is about shared materials with no named pupil accused; :94 no longer contradicts itself; :76 includes Balochistan.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "prior F18 (coverage trace): resolved. specs/content/gicp-400/coverage/unit-07.md lists each item once and its closing paragraph agrees with the per-outcome evidence lines.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "prior F19 (figures): resolved in effect. specs/content/gicp-400/figures/unit-07.banner.md exists; fig-U7-3 arrowheads meet box edges in the production render. Figures still appear in id order U7-1, U7-3, U7-2, but no figure number is shown to learners.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "N1 (sources, misrepresented scholarship): docs/semester-3/gicp-400/unit-07/topic-01.mdx:40 says the transmission model 'produced what she identified as exclusionary and passive citizenship', and the next clause glosses it as pupils who repeat information without skills or dispositions. Dean attributes 'exclusionary and passive citizenship' to the curriculum and textbooks, which 'do not distinguish between Islamic education and citizenship education', and her policy analysis uses 'exclusionary' for excluding non-Muslim Pakistanis and women from equal citizenship. The unit moves the term to a different cause and gives it a meaning she does not use. The passive-learning half is supported. Repair: remove 'exclusionary' here, or attribute exclusionary and passive citizenship to the curriculum and textbooks and say what Dean means by exclusionary. How to present that finding is part of the owner ruling in prior F11.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N2 (assessment, conflicting rubric): the ERQ 2 'Constitutional grounding' row (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:154) gives 1 mark for 'Absent' and 2 for 'Mentions an article', while the shared descriptor at docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:136 says 0 means absent. An answer with no article therefore earns 1 of 3, and the 0 cell ('None') duplicates the 1 cell. Repair, for example: 3 an article used accurately to support the judgement; 2 a relevant article with a thin link; 1 an article named with an error; 0 none.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A1 (sources, quotation fidelity): the Article 28 quotation at docs/semester-3/gicp-400/unit-07/topic-01.mdx:66 begins 'any section of citizens' and drops the opening 'Subject to Article 251' without an ellipsis, although the unit teaches the 28/251 balance; docs/semester-3/gicp-400/unit-07/topic-01.mdx:86 cites Article 37(b) as 'free secondary education' where the text says 'free and compulsory secondary education within minimum possible period'. Kennedy's 'a component of the school curriculum in all nation states' becomes 'an established component' at :38.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A2 (assessment wording): RRQ 1's scheme (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:123) still awards '1 for one dimension' though the unit now speaks of components; Check 1 (docs/semester-3/gicp-400/unit-07/topic-01.mdx:121) counts participatory experience as a component while RRQ 2 (docs/semester-3/gicp-400/unit-07/unit-assessment.mdx:86, model :124) credits only knowledge, skills and values.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A3 (figure wording): fig-U7-3's Regions node reads 'four provinces / one federation / equal citizenship / across both'; 'across both' has no clear referent (production render renders/desktop-fig-U7-3.png).",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A4 (accessibility, links): Further reading at docs/semester-3/gicp-400/unit-07/topic-01.mdx:161-164 uses four bare URLs as link text (render-inspect advisory), which screen readers read out character by character.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A5 (inspection limits): the answers body of unit-assessment is not served to anonymous visitors (served HTML has the heading only), so the MCQ key, RRQ models and ERQ rubric tables were checked in source, not in a render; the same Markdown table pattern on topic-01 scrolls inside its own container at 360px with tabindex=0 and an aria-label. Emulating prefers-color-scheme did not switch the site theme, so the dark SVG twins were checked only as served bytes (hashes match the repository), not visually.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 1,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-review.txt"
+    },
+    {
+      "name": "render-review-lazyload-followup",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-lazyload.txt"
+    },
+    {
+      "name": "render-review-print-followup",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-print.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/bundle/manifest.json": "fcbd43756acb264d3a415d750c6a4d5589f2b9986efa03d698d2ceadf1508466",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/assessment-derived-before-key.md": "c0455795255558b223f867dc3e0b0cd3f6162e1cb02b46a1204bb5a281293085",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-depth-gate.txt": "d2639359d84004c4b6399848f30aa9a4c10712f566d1ae506eb6fa486c3f87bf",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-docs-sync.txt": "6120a42b9d291dc58ff07c39415a3b7f00a2a4d27d4ee8ef6933aaa088dc92b8",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-figures.txt": "8d2ade92db01ef2264219b7646323a554d9b53196b12ec6a57b89fe008c7019d",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-no-answer-keys.txt": "e940ee78280dd68842993b143452d967124ba43aaa5df928a3a564c25dff1bb8",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/check-no-em-dash.txt": "2df268d05f824b5ec572d24926e8eae8a861e47b6eceb6495e660e33bfc59832",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-lazyload.txt": "92573d5a068491e66abc167ed70e98f89c9ec87cf74f5ce6f685b283f4c05ee4",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-followup-print.txt": "8742c9072d15b329c3a7b14f7eeb3abf69e7f714fc1a5329bf92bc2c3af56f23",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/render-review.txt": "1bb15f2cdc87e3574c5831b2046b11dfaf75b897f996985fe8104748cb0b41d4",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/sources.md": "238bbb11603c9c2a6fece0199974e7f03fea59bdf97937f11faa9014824e88ed",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/tool-fig-scroll-check.mjs.txt": "c5df5388a9a2f3e186ad6b798a3142963e0321daa9b48b2a261914a004af15a1",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/tool-print-after-load.mjs.txt": "a173eaf3cf7ba2e6452e3a8bba69ba4d7e60545cfdf0cef314dd336c258924db",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/evidence/validate-content.txt": "28e818b18c810445029214014d5a4d687991eb152ea066221389e5a2d0c4fc81",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-fig-U7-1.png": "5734a26603aded6c59c862e1b4ff0a95c868af5a06a9ccb7b25b28c03f5dc0d2",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-fig-U7-2.png": "423406104087e8841e7bf0bbb69bcc77e2d4e811b3659bc8921aa55fd7232104",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-fig-U7-3.png": "e982375435bfd04d82e5a13e559daa6b0317a702e70672ad4a1006b42deea0d5",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-index.png": "0c193bef937c16161df3defd932f51a0d8f60c05aca4d5d779c9dfa76ca08278",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-topic-01.png": "3835b635244e567774c8f285c802cf1b60722ab44e8c6a3d54ee6c1180ecb643",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/desktop-unit-assessment.png": "cc97ee545917571226db464496f6cfb504546bab4d8a3d703952639996fa9a0f",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-fig-U7-1.png": "b4834d8e1c97010801f0a4ae3024e5687b3008c9a6c9f9c3e25b423e02627142",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-fig-U7-2.png": "a8b4cb10e0509b560ed9ecc6abeae888ce2f4f0fd93875a0160f912c701d9f74",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-fig-U7-3.png": "9df5f2cf2f2335a7f6eae46594bbd1369c630bf09cb1ec44b70e4074bcdf467e",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-index.png": "f2b976338828fef8263a238051b6a818698f336170bdfbdbb31a403f73612532",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-topic-01.png": "e43491fdfabf6e85355c59f754dacad3a5520bfdca08e77d1411fe9232115935",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/narrow360-unit-assessment.png": "1efac2de6ab14a01900132ec215a9378cf57379aad6f9b6ff3d658c0718fb68b",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/print794-topic-01.png": "138d624f42afc472fa2773734406f5f7c938f3eb0be9040c6da20aea0bb8b48e",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/print794-unit-assessment.png": "58dc55ee2483bfbe21cbf35b7b2254e6ccdef0dbf1d6daa26068e85cf486646c",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/render-inspect.json": "3bf02a2f37b29718d95ad334307936eb4c4adbf11ee27a052c11bde3ba90adf9",
+    "specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders/render-inspect.log": "17071b2091e4f5f1538f827acbec4c306bb0e3a356505c86cdc22ef3b8b11dad"
+  },
+  "limitations": [
+    "render-review exit 1 is render-inspect flagging two lazy-loaded figures as not loaded; the follow-up shows they load and match the repository bytes (prior F13 text).",
+    "Answers body is not public, so marking guidance was inspected in source only; dark theme not toggled visually (A5).",
+    "The run folder was created as g3-r1-20261217 and renamed to the session id before hashing; renders/render-inspect.log and render-inspect.json keep the original path in their text.",
+    "ADR-0019 repair limit reached: this is cycle 2 of 2, so unresolved blocking findings go to the owner, not to another repair/review cycle without authorisation in specs/decisions/log.md."
+  ]
+}
