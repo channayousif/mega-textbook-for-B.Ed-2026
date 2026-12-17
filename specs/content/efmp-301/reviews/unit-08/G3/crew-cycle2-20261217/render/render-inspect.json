@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-301",
+  "unit_no": 8,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-1/efmp-301/unit-08",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U8-1",
+    "fig-U8-2",
+    "fig-U8-3",
+    "fig-U8-4",
+    "fig-U8-5",
+    "fig-U8-6",
+    "fig-U8-8",
+    "fig-U8-9",
+    "fig-U8-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-17T00:19:50.697Z"
+}
