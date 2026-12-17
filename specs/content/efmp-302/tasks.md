@@ -112,6 +112,7 @@ register pass; `translation_status: reviewed` on all EN and UR unit-01 files;
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-302/reviews/unit-06/G3/20261122T175629Z-g3-desk-9433170e.json |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 6 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 6 | G3 en-review | ▣ | | advisory: pass (reviews/unit-06/G3/agy2-efmp302-u6-r2.json, 2026-12-17, agent:g3-reviewer, Gemini 4 Hydrogen (Medium), run 01cf9450-8201-4d5e-aa36-4d36eb15ecab). All 7 criteria pass under D-2026-0001/D-2026-0002/D-2026-0004: S1/S2/S4/P3/P4/P5/P6/ERQ-3/RRQ-4 repairs verified in current bytes; 25/25 assessment items derived blind and matching; 32/32 SVGs pass measure-figure-text + --ci-fonts; production render at deployed SHA 4dffdd2afb64ff0ab359aa8d474e7ff0098b70ff (byte-identical to HEAD 1b4e30812) 0 overflow and 0 print clipping. S3 source-text limitation (D-2026-0001/G-2026-64) and X1 platform scroll-region names remain open advisories. Row stays open: agent evidence cannot close it (ADR-0019). |
 
 ## Note - Unit 3's revoked provisional tier
 
