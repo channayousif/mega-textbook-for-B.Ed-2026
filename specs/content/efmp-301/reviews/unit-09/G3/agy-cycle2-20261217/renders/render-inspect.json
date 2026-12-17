@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-301",
+  "unit_no": 9,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-1/efmp-301/unit-09",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U9-1",
+    "fig-U9-2",
+    "fig-U9-3",
+    "fig-U9-4",
+    "fig-U9-5",
+    "fig-U9-6",
+    "fig-U9-8",
+    "fig-U9-9",
+    "fig-U9-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-17T01:06:36.602Z"
+}
