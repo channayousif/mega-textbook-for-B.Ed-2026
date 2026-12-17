@@ -21,6 +21,7 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 | Unit 4 | G6 assets | ▢ | | Six EN schematic SVGs placed with dark variants; banner remains prompt-only. Browser geometry check not run under the crew brief's browser prohibition |
 | Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-02/G2/20261106T230323831Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | agent:codex-g3 | Advisory escalation only: specs/content/gicp-400/reviews/unit-02/G3/codex-20261106.json; partial source verification, missing run provenance and prohibited browser/A4 inspection. All 25 assessment items checked; G3 remains open and unsigned. |
+| Unit 2 | G3 en-review | ▢ | agent:agy-g3 | Cycle-2 advisory escalation: specs/content/gicp-400/reviews/unit-02/G3/agy-20261217.json; all 13 sources, coverage, pedagogy, readability, and 25 assessment items verified; render-inspect exited 1 on below-the-fold lazy-loaded fig-U2-2.svg and fig-U2-4.svg (both HTTP 200 and measure-figure-text clean). G3 remains open and unsigned. |
 | Unit 2 | G4 ur-translation | ▢ | | Separate job; no Urdu mirror authored here |
 | Unit 2 | G5 ur-review | ▢ | | Separate independent review after translation |
 | Unit 2 | G6 assets | ▢ | | Four English schematic SVGs and dark twins placed; browser geometry check blocked by crew prohibition; Urdu and banner are separate jobs |
