@@ -1,0 +1,66 @@
+### render-inspect  GICP-400 Unit 7
+### route: /semester-3/gicp-400/unit-07  pages: 3  placed figures: 3
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-17T18:51:21.770Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-07/fig-U7-4.webp natural=1376x768 shown=true loading=lazy alt="A teacher and pupils in a Sindh classroom collaborate on a shared project, experiencing na"
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=6 visibleBroken=2 notServed=0 missingAlt=0 bareUrlLinks=4 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-07/fig-U7-1.svg natural=177x150 shown=true loading=lazy alt="Flowchart showing how a constitutional value travels into the classroom through a lesson, "
+   img /img/figures/gicp-400/unit-07/fig-U7-1.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart showing how a constitutional value travels into the classroom through a lesson, "
+   img /img/figures/gicp-400/unit-07/fig-U7-3.svg natural=0x0 shown=true loading=lazy alt="Concept map of national integration. The central idea is unity in diversity, fed by shared"
+   img /img/figures/gicp-400/unit-07/fig-U7-3.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map of national integration. The central idea is unity in diversity, fed by shared"
+   img /img/figures/gicp-400/unit-07/fig-U7-2.svg natural=0x0 shown=true loading=lazy alt="Table of five teacher responsibilities for civic education, each with its meaning and a cl"
+   img /img/figures/gicp-400/unit-07/fig-U7-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of five teacher responsibilities for civic education, each with its meaning and a cl"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/gicp-400/unit-07/fig-U7-3.svg, /img/figures/gicp-400/unit-07/fig-U7-2.svg
+   advisory bare-URL link text: https://doi.org/10.3390/educsci2030121 | https://doi.org/10.1111/j.1464-0597.1997.tb01087.x | https://ecommons.aku.edu/pakistan_ied_pdck/30/ | https://www.pakistani.org/pakistan/constitution/
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=2 figures=3 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="The active lesson" scroller=NONE
+   table[1] client=289 scroll=493 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=493 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-07/fig-U7-4.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=6 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-07/fig-U7-1.svg w=709 right=754 fits
+   printfig /img/figures/gicp-400/unit-07/fig-U7-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-07/fig-U7-3.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-07/fig-U7-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-07/fig-U7-2.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-07/fig-U7-2.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U7-1.light [flowchart] viewBox=780x660 texts=14 wordmark@x=675.7 -> clean
+   fig-U7-1.dark [flowchart] viewBox=780x660 texts=14 wordmark@x=675.7 -> clean
+   fig-U7-2.light [table] viewBox=780x540 texts=35 wordmark@x=675.7 -> clean
+   fig-U7-2.dark [table] viewBox=780x540 texts=35 wordmark@x=675.7 -> clean
+   fig-U7-3.light [concept-map] viewBox=780x520 texts=23 wordmark@x=675.7 -> clean
+   fig-U7-3.dark [concept-map] viewBox=780x520 texts=23 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-17T18:51:49.077Z
+### defects: 1
+###   topic-01: visible image did not load: /img/figures/gicp-400/unit-07/fig-U7-3.svg, /img/figures/gicp-400/unit-07/fig-U7-2.svg
+### exit_code: 1

@@ -1,0 +1,26 @@
+import { chromium } from 'playwright';
+const out = process.argv[2];
+const url = 'https://textbook.com.pk/semester-3/gicp-400/unit-07/topic-01/';
+const browser = await chromium.launch();
+for (const [label, vp] of [['desktop', { width: 1280, height: 900 }], ['narrow360', { width: 360, height: 780 }]]) {
+  const page = await browser.newPage({ viewport: vp });
+  await page.goto(url, { waitUntil: 'networkidle' });
+  console.log(`== ${label} ${url} title="${await page.title()}"`);
+  for (const id of ['fig-U7-1', 'fig-U7-3', 'fig-U7-2']) {
+    const img = page.locator(`img[src$="/${id}.svg"]`).first();
+    await img.scrollIntoViewIfNeeded();
+    await page.waitForTimeout(1500);
+    const info = await img.evaluate((el) => ({ complete: el.complete, nw: el.naturalWidth, nh: el.naturalHeight, w: Math.round(el.getBoundingClientRect().width), h: Math.round(el.getBoundingClientRect().height) }));
+    const fig = img.locator('xpath=ancestor::figure[1]');
+    const cap = (await fig.count()) ? (await fig.innerText()).replace(/\s+/g, ' ').slice(0, 160) : '(no figure ancestor)';
+    console.log(`${id}: complete=${info.complete} natural=${info.nw}x${info.nh} shown=${info.w}x${info.h} caption="${cap}"`);
+    const target = (await fig.count()) ? fig : img;
+    await target.screenshot({ path: `${out}/${label}-${id}.png` });
+  }
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.waitForTimeout(800);
+  const dark = await page.evaluate(() => [...document.querySelectorAll('img[src*="unit-07/fig-U7-"]')].map((i) => `${i.getAttribute('src').split('/').pop()} visible=${i.offsetParent !== null && getComputedStyle(i).display !== 'none'}`));
+  console.log(`dark-scheme visibility: ${dark.join('; ')}`);
+  await page.close();
+}
+await browser.close();
