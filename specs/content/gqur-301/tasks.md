@@ -52,6 +52,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 6 | G1 unit-spec | ▢ | | guide Chapter 6; intake re-evaluation advised (D-2026-0070) |
 | Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-06/G2/20261213T020215053Z-gates.json |
 | Unit 6 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory escalation: specs/content/gqur-301/reviews/unit-06/G3/01a16060-0dfb-7512-a36b-afc1aeed712a.json; precision and real-data assessment repairs requested; G1, provenance and narrow/A4 render evidence unresolved. G3 remains open and unsigned. |
+| Unit 6 | G3 en-review | ▣ | agent:agy-g3-reviewer | Advisory escalation (cycle 2): specs/content/gqur-301/reviews/unit-06/G3/39c56faa-bd0d-452c-878a-2efd47bde56c.json; all cycle 1 content, source, assessment, pedagogy, and live render findings (F3-F8) verified resolved; G1 intake re-evaluation (F1) and author session provenance (F2) remain open for owner/evaluator resolution. G3 remains open and unsigned. |
 | Unit 6 | G4 ur-translation | ▢ | | Blocked by unresolved English precision and assessment defects under translate-unit prerequisite; see reviews/unit-06/translation-validation/handoff.md. No translation or completion claim; translation_status remains draft. |
 | Unit 6 | G5 ur-review | ▢ | | |
 | Unit 6 | G6 assets | ▢ | | |
@@ -237,3 +238,4 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 6 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 5 | G3 en-review | ▣ | agent:agy2-g3-reviewer | Advisory escalation (cycle 2): specs/content/gqur-301/reviews/unit-05/G3/4b29c7ba-1202-4644-bde3-2b9cf56f6466.json; prior RRQ 6, RRQ 7, Topic 5.1 Lane Chapter 3, solve-before-key, and live render inspection (SHA 988f5feec059889177b22f43863d87fffa0f5e85, 0 defects) verified resolved; coverage, assessment, accessibility, readability, pedagogy pass; escalated on open G1 under D-2026-0070, missing bound openstax-stats Sections 2.5-2.6 excerpt in sources/texts/, and unsupplied author_run_id. G3 remains open and unsigned. |
