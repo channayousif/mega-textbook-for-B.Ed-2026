@@ -14,7 +14,7 @@ with a `concept-map` and two `timeline`s as the Art. III.10 schematics. G1 unit-
 |---|---|---|---|---|
 | Unit 1 | G1 unit-spec | ▢ | | G0/G1 intake approved under D-2026-0063 (owner-confirmed 2026-10-10; specs/content/efmp-303/intake-3/evaluation.md) and content-spec.md is status: approved; tick awaits CurriculumOwner formalization |
 | Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-303/reviews/unit-01/G2/20261103T112239754Z-gates.json |
-| Unit 1 | G3 en-review | ▢ | | Stale since the figure-geometry repair; needs a fresh G3 run |
+| Unit 1 | G3 en-review | ▣ | | Advisory revise (agent:agy, Cycle 2, 2026-12-17): specs/content/efmp-303/reviews/unit-01/G3/agy-g3-48de56e3.json (production render-inspect & fig-U1-8 clean; blocking: 1913 Calcutta University Commission date error in topic-03.mdx and fig-U1-5; row stays open, ADR-0019) |
 | Unit 1 | G4 ur-translation | ▣ | | complete 7-file UR mirror verified against EN baseline (2026-10-18): 8 .ur.svg/.ur.dark.svg variants wired; structural parity, figure parity, and key_terms clean under temporary reviewed flip (reverted); translation_status stays draft pending fresh independent G5 |
 | Unit 1 | G5 ur-review | ▢ | | |
 | Unit 1 | G6 assets | ✅ | auto:gates | 8 schematics placed |
