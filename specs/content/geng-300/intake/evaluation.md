@@ -28,7 +28,7 @@ for owner confirmation:
 - Unit 3 (weeks 9-12): Effective Communication
 - Unit 4 (weeks 13-16): Professional Writing and Intercultural Communication
 
-This is a derived partition per D-2026-0012. Owner confirmation recorded under D-2026-00XX.
+This is a derived partition per D-2026-0012. Owner confirmation recorded under D-2026-0114 (2026-12-16).
 
 ### 3. Coverage - PASS
 
