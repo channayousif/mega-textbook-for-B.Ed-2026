@@ -184,6 +184,7 @@ unit. Units 2-12 are authored under Spec 022 on branch `022-author-efmp-301`.
 | Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 12 | G3 en-review | ▢ | agent:claude-crew | advisory run003: pass; all 14 run001 findings and all 7 run002 findings rechecked, the two figure findings now visually verified against the deployed SHA 24220b9f; carried advisory: fig-U12-1 dashed-link endpoint and label still unjoined, bare-URL Further Reading link text, stale "device is not a model" label in sources/texts/seifert2009.md, repair-session provenance unverifiable; report reviews/unit-12/G3/agent-g3-efmp301-u12-run003.json |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 8 | G3 en-review | ▢ | agent:agy2 | advisory cycle2: pass (unsigned under ADR-0019); all prior blocking/advisory findings verified resolved (RRQ-10 3/4/3, ERQ 400-500 word limit, MCQ key balance, source/synthesis scope, figure prompt tagline); production render-inspect (deployed SHA 624d699e) 0 defects; report specs/content/efmp-301/reviews/unit-08/G3/crew-cycle2-20261217.json |
 
 ## Re-restructure in progress (2026-09-11)
 
