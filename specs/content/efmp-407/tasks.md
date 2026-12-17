@@ -115,3 +115,4 @@ Reading estimates use final visible text at 180 words per minute: index 4, Topic
 | Unit 8 | G3 en-review | ▢ | agent:qwen | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 2 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-407/reviews/unit-02/G3/20261202T210304Z-g3-desk-591da2d8.json |
 | Unit 2 | G3 en-review | ▢ | agent:claude | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 2 | G3 en-review | ▢ | | advisory: pass (unsigned, cycle 2, ADR-0019); all seven criteria pass; live render-inspect at deployed SHA 23b16426d exited 0 with 0 defects across 6 pages, 360px narrow, A4 print, and 12 SVGs; prior findings verified resolved; report: specs/content/efmp-407/reviews/unit-02/G3/267dd92c-1165-4a27-9a57-f8985867177c.json; G3 remains open and unsigned |
