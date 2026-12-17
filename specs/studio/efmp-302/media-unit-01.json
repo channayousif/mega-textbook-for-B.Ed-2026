@@ -800,7 +800,7 @@
    "uploaded_at": "2026-12-16T19:19:39Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -841,6 +841,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-28",
      "notes": "Faithful to topic-03.mdx: the science teacher joining an association, the four dimensions, pedagogical content knowledge with the Class 3 multi-grade spoken-drill example, the accountability/autonomy/collegiality balance with what each excess does, the dress-and-punctuality misconception, and the practicum code-of-conduct task. No quiz answers. Transcript renders the K-A-B-B hook as 'no act balance belong' and says 'erdo' for Urdu."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-17",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc and the EFMP-302 English course playlist PLWzZl5eAh0kA. Embed not browser-checked (no local build in crew jobs)."
     }
    },
    "history": [
@@ -867,6 +873,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T02:52:58.205Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-17T18:31:37.312Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-17T18:36:15.828Z"
     }
    ],
    "topic": 3,
@@ -882,7 +896,9 @@
    "file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-en-audio-p1.m4a",
    "sha256": "9e71d6bca7199fede6f660fe7623685f4ad45b6a8a5c7e0c1ef79c1798799cba",
    "encoded_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-en-audio-p1.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "8B6KIPS0dMY",
+   "uploaded_at": "2026-12-17T18:31:37Z"
   },
   {
    "state": "placed",
