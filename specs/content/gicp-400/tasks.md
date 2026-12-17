@@ -81,3 +81,4 @@ Unit 6 owner flag: the reading-list note for pak-constitution-1973 names only th
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gicp-400/reviews/unit-07/G3/20261127T192818Z-g3-desk-8c240516.json |
 
 | Unit 7 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 5 | G3 en-review | ▢ | | Advisory escalation (cycle 2, final) by agent:agy; report at specs/content/gicp-400/reviews/unit-05/G3/d615df90-b8db-4dbb-b56a-9a838e723c87.json; authority, coverage, assessment, readability and pedagogy pass; blind solve 10/10 MCQs, 10/10 RRQs, 5/5 ERQs; prior F1-F3, F7, F8 resolved; sources and accessibility unverified (27th Amendment PDF SSL issuer error, Sindh Act HTTP 403, LUMS timeout; render-inspect exit 1 on 4 lazy-loaded SVGs despite HTTP 200 and clean figure geometry on deployed SHA e688a57da); G3 remains open and unsigned |
