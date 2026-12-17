@@ -1,0 +1,122 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GQUR-301 Unit 5
+### route: /semester-2/gqur-301/unit-05  pages: 6  placed figures: 9
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-17T09:07:32.843Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-05/fig-U5-7.webp natural=1344x756 shown=true loading=lazy alt="Student teachers in a Sindh college of education study a row of paper slips bunched at one"
+   heading order: no skipped levels
+
+-- topic-01: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-05/fig-U5-8.webp natural=1200x675 shown=true loading=lazy alt="In a Sukkur school courtyard pupils stand in five groups by favourite subject, one group m"
+   img /img/figures/gqur-301/unit-05/fig-U5-1.svg natural=249x150 shown=true loading=lazy alt="Left: a bar chart of favourite subjects in a class of 30 with the Maths bar highlighted as"
+   img /img/figures/gqur-301/unit-05/fig-U5-1.dark.svg natural=0x0 shown=false loading=lazy alt="Left: a bar chart of favourite subjects in a class of 30 with the Maths bar highlighted as"
+   img /img/figures/gqur-301/unit-05/fig-U5-2.svg natural=249x150 shown=true loading=lazy alt="A table showing how to find the mode for unordered categories (Maths), ungrouped numbers ("
+   img /img/figures/gqur-301/unit-05/fig-U5-2.dark.svg natural=0x0 shown=false loading=lazy alt="A table showing how to find the mode for unordered categories (Maths), ungrouped numbers ("
+   heading order: no skipped levels
+   advisory bare-URL link text: https://onlinestatbook.com/2/summarizing_distribut | https://openstax.org/books/introductory-statistics
+
+-- topic-02: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-05/fig-U5-9.webp natural=1344x756 shown=true loading=lazy alt="In a Karachi B.Ed class twelve student teachers holding paper slips stand in order along a"
+   img /img/figures/gqur-301/unit-05/fig-U5-3.svg natural=249x150 shown=true loading=lazy alt="Three single-peaked distributions: symmetric with mean, median and mode together at the ce"
+   img /img/figures/gqur-301/unit-05/fig-U5-3.dark.svg natural=0x0 shown=false loading=lazy alt="Three single-peaked distributions: symmetric with mean, median and mode together at the ce"
+   img /img/figures/gqur-301/unit-05/fig-U5-4.svg natural=249x150 shown=true loading=lazy alt="A table comparing mean, median and mode on five properties: uses every value, pulled by ou"
+   img /img/figures/gqur-301/unit-05/fig-U5-4.dark.svg natural=0x0 shown=false loading=lazy alt="A table comparing mean, median and mode on five properties: uses every value, pulled by ou"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://openstax.org/books/introductory-statistics | https://onlinestatbook.com/2/summarizing_distribut
+
+-- topic-03: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-05/fig-U5-10.webp natural=1344x756 shown=true loading=lazy alt="In a Larkana head teacher's office the head teacher holds up three fingers to a new teache"
+   img /img/figures/gqur-301/unit-05/fig-U5-5.svg natural=249x150 shown=true loading=lazy alt="A flowchart for choosing a measure of central tendency: unordered categories lead to the m"
+   img /img/figures/gqur-301/unit-05/fig-U5-5.dark.svg natural=0x0 shown=false loading=lazy alt="A flowchart for choosing a measure of central tendency: unordered categories lead to the m"
+   img /img/figures/gqur-301/unit-05/fig-U5-6.svg natural=249x150 shown=true loading=lazy alt="Table comparing when to use mean, median and mode by data type and distribution shape, wit"
+   img /img/figures/gqur-301/unit-05/fig-U5-6.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing when to use mean, median and mode by data type and distribution shape, wit"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://onlinestatbook.com/2/summarizing_distribut | https://openstax.org/books/introductory-statistics
+
+-- unit-assessment: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=11 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=275 scroll=780 scroller=FIGURE.figure
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=275 scroll=780 scroller=FIGURE.figure
+
+-- topic-03: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=275 scroll=780 scroller=FIGURE.figure
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=2 figures=0 spill=8
+   table[0] client=328 scroll=349 fits=false lastHeader="Focus" scroller=TABLE. (client=328 scroll=349 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=328 fits=true lastHeader="How to address" scroller=NONE
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-05/fig-U5-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-05/fig-U5-8.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-1.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-2.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-05/fig-U5-9.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-3.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-4.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-05/fig-U5-10.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-5.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-6.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-05/fig-U5-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U5-1.light [diagram] viewBox=780x470 texts=27 wordmark@x=667.7 -> clean
+   fig-U5-1.dark [diagram] viewBox=780x470 texts=27 wordmark@x=667.7 -> clean
+   fig-U5-2.light [table] viewBox=780x470 texts=25 wordmark@x=667.7 -> clean
+   fig-U5-2.dark [table] viewBox=780x470 texts=25 wordmark@x=667.7 -> clean
+   fig-U5-3.light [diagram] viewBox=780x470 texts=20 wordmark@x=667.7 -> clean
+   fig-U5-3.dark [diagram] viewBox=780x470 texts=20 wordmark@x=667.7 -> clean
+   fig-U5-4.light [table] viewBox=780x470 texts=30 wordmark@x=667.7 -> clean
+   fig-U5-4.dark [table] viewBox=780x470 texts=30 wordmark@x=667.7 -> clean
+   fig-U5-5.light [flowchart] viewBox=780x470 texts=21 wordmark@x=667.7 -> clean
+   fig-U5-5.dark [flowchart] viewBox=780x470 texts=21 wordmark@x=667.7 -> clean
+   fig-U5-6.light [table] viewBox=780x470 texts=35 wordmark@x=667.7 -> clean
+   fig-U5-6.dark [table] viewBox=780x470 texts=35 wordmark@x=667.7 -> clean
+
+### finished: 2026-12-17T09:08:11.628Z
+### defects: 0
+
+Artifacts: /home/a2ahs/crew-wt/gqur-301-u05-review_en-r1/specs/content/gqur-301/reviews/unit-05/G3/agy2-4b29c7ba/renders
