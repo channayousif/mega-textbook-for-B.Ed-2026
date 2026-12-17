@@ -1,0 +1,14 @@
+# Follow-up: A4 print media (794px) measured after all figures loaded
+$ scripts/heavy.sh node .crew/tools/print-after-load.mjs specs/content/gicp-400/reviews/unit-07/G3/d48d352c-4075-467a-881b-53dd6592bd50/renders
+
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+== print topic-01/ viewport=794 vw=794
+  img fig-U7-1.svg natural=177 w=709 right=754 fits=true
+  img fig-U7-3.svg natural=225 w=762 right=778 fits=true
+  img fig-U7-2.svg natural=217 w=762 right=778 fits=true
+  table[0] client=762 scroll=762 fits=true
+  table[1] client=723 scroll=723 fits=true
+== print unit-assessment/ viewport=794 vw=794
+exit=0
+
+# Answers body: the served HTML of /semester-3/gicp-400/unit-07/unit-assessment/ contains the heading "Answers and marking guidance" (4 matches) and no "MCQ answer key" or "ERQ rubrics" text, so the body is not served to anonymous visitors.

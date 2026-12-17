@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "course_code": "GICP-400",
+  "unit_no": 7,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/gicp-400/unit-07",
+  "pages": [
+    "index",
+    "topic-01",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U7-1",
+    "fig-U7-2",
+    "fig-U7-3"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/gicp-400/unit-07/fig-U7-3.svg, /img/figures/gicp-400/unit-07/fig-U7-2.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-17T18:51:49.078Z"
+}
