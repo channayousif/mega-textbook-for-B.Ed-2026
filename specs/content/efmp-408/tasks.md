@@ -47,7 +47,7 @@ English-only authoring from the approved content-spec subsections for Units 1, 2
 | Unit 3 | G6 assets | ▣ | | Eight English and eight Urdu schematic SVGs placed with derived dark variants; measure-figure-text verified clean; banner fig-U3-9 prompt-only |
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-408/reviews/unit-04/G2/20261213T112153910Z-gates.json |
-| Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
+| Unit 4 | G3 en-review | ▢ | | Advisory G3 report (escalate): `specs/content/efmp-408/reviews/unit-04/G3/6117d85b-4be3-43c6-893f-7738aa7150da.json`; all content criteria pass; accessibility unverified because `fig-U4-7.svg` had `natural=0x0` (`loading=lazy`) in `render-inspect.mjs` |
 | Unit 4 | G4 ur-translation | ▢ | | Complete six-page draft Urdu mirror and six localized SVG pairs (with derived dark variants) prepared from English 5c29a31db; see reviews/unit-04/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 4 | G5 ur-review | ▢ | | Pending independent English review and Urdu translation |
 | Unit 4 | G6 assets | ▣ | | Six English schematic SVGs (fig-U4-1 to fig-U4-3, fig-U4-5 to fig-U4-7) and six Urdu schematic SVGs placed with derived dark variants; measure-figure-text verified clean; banner fig-U4-4 prompt-only |
