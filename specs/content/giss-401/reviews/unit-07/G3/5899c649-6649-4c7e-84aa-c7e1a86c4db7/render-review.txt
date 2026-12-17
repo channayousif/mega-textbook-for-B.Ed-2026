@@ -1,0 +1,74 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GISS-401 Unit 7
+### route: /semester-3/giss-401/unit-07  pages: 3  placed figures: 4
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-17T07:34:37.494Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/giss-401/unit-07/fig-U7-4.webp natural=1376x768 shown=true loading=lazy alt="In a Sindh high school staffroom before the first bell, a head teacher consults his staff "
+   heading order: no skipped levels
+
+-- topic-01: headings=28 imgs=7 visibleBroken=2 notServed=0 missingAlt=0 bareUrlLinks=4 vagueLinks=0 hOverflow=false
+   img /img/figures/giss-401/unit-07/fig-U7-5.webp natural=1376x768 shown=true loading=lazy alt="In a Larkana boys' high school staffroom, a B.Ed trainee watches uneasily from a corner de"
+   img /img/figures/giss-401/unit-07/fig-U7-1.svg natural=217x150 shown=true loading=lazy alt="Concept map with the teacher's amanah at the centre, linked to four groups the teacher is "
+   img /img/figures/giss-401/unit-07/fig-U7-1.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map with the teacher's amanah at the centre, linked to four groups the teacher is "
+   img /img/figures/giss-401/unit-07/fig-U7-2.svg natural=0x0 shown=true loading=lazy alt="Table of five Islamic values in school leadership, justice, consultation, trustworthiness,"
+   img /img/figures/giss-401/unit-07/fig-U7-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of five Islamic values in school leadership, justice, consultation, trustworthiness,"
+   img /img/figures/giss-401/unit-07/fig-U7-3.svg natural=0x0 shown=true loading=lazy alt="Flowchart of an ethical decision in school in five steps: identify the issue and who is af"
+   img /img/figures/giss-401/unit-07/fig-U7-3.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart of an ethical decision in school in five steps: identify the issue and who is af"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/giss-401/unit-07/fig-U7-2.svg, /img/figures/giss-401/unit-07/fig-U7-3.svg
+   advisory bare-URL link text: https://quran.com | https://doi.org/10.21831/cp.v39i1.26001 | https://sunnah.com/bukhari:33 | https://sunnah.com/bukhari:893
+
+-- unit-assessment: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=5 figures=4 spill=8
+   table[0] client=328 scroll=399 fits=false lastHeader="A Qur'anic or hadith anc" scroller=TABLE. (client=328 scroll=399 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=473 fits=false lastHeader="What keeping the amanah " scroller=TABLE. (client=328 scroll=473 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=403 fits=false lastHeader="The roster made with Isl" scroller=TABLE. (client=328 scroll=403 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=328 scroll=335 fits=false lastHeader="What the pupils learn" scroller=TABLE. (client=328 scroll=335 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[4] client=289 scroll=461 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=461 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+   figure[3] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/giss-401/unit-07/fig-U7-4.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=7 answerHeadings=[]
+   printfig /img/figures/giss-401/unit-07/fig-U7-5.webp w=709 right=754 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-1.svg w=762 right=778 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-2.svg w=2 right=398 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-2.dark.svg w=0 right=0 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-3.svg w=2 right=398 fits
+   printfig /img/figures/giss-401/unit-07/fig-U7-3.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U7-1.light [concept-map] viewBox=780x540 texts=12 wordmark@x=675.7 -> clean
+   fig-U7-1.dark [concept-map] viewBox=780x540 texts=12 wordmark@x=675.7 -> clean
+   fig-U7-2.light [table] viewBox=780x470 texts=21 wordmark@x=675.7 -> clean
+   fig-U7-2.dark [table] viewBox=780x470 texts=21 wordmark@x=675.7 -> clean
+   fig-U7-3.light [flowchart] viewBox=780x370 texts=14 wordmark@x=675.7 -> clean
+   fig-U7-3.dark [flowchart] viewBox=780x370 texts=14 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-17T07:35:13.072Z
+### defects: 1
+###   topic-01: visible image did not load: /img/figures/giss-401/unit-07/fig-U7-2.svg, /img/figures/giss-401/unit-07/fig-U7-3.svg
+
+Artifacts: /home/a2ahs/crew-wt/giss-401-u07-review_en-r1/specs/content/giss-401/reviews/unit-07/G3/5899c649-6649-4c7e-84aa-c7e1a86c4db7/renders

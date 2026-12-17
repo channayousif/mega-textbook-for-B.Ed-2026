@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "course_code": "GISS-401",
+  "unit_no": 7,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-3/giss-401/unit-07",
+  "pages": [
+    "index",
+    "topic-01",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U7-1",
+    "fig-U7-2",
+    "fig-U7-3",
+    "fig-U7-5"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/giss-401/unit-07/fig-U7-2.svg, /img/figures/giss-401/unit-07/fig-U7-3.svg"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-17T07:35:13.072Z"
+}

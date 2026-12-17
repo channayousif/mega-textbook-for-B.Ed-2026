@@ -1,0 +1,118 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GICP-400 Unit 5
+### route: /semester-3/gicp-400/unit-05  pages: 5  placed figures: 6
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-17T06:48:47.418Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-05/fig-U5-7.webp natural=1376x768 shown=true loading=lazy alt="A trainee teacher in Sindh goes through an open book with parents and teachers on a school"
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=4 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=4 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-05/fig-U5-1.svg natural=177x150 shown=true loading=lazy alt="Diagram of the federation. The Constitution at the top divides law-making power between tw"
+   img /img/figures/gicp-400/unit-05/fig-U5-1.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of the federation. The Constitution at the top divides law-making power between tw"
+   img /img/figures/gicp-400/unit-05/fig-U5-2.svg natural=0x0 shown=true loading=lazy alt="Concept map of separation of powers. The legislature, the executive and the judiciary each"
+   img /img/figures/gicp-400/unit-05/fig-U5-2.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map of separation of powers. The legislature, the executive and the judiciary each"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-2.svg
+   advisory bare-URL link text: https://www.pakistani.org/pakistan/constitution/ | https://na.gov.pk/uploads/documents/1333523681_951 | https://doi.org/10.5539/ass.v8n1p81 | https://www.sindheducation.gov.pk/Contents/Menu/Si
+
+-- topic-02: headings=14 imgs=4 visibleBroken=2 notServed=0 missingAlt=0 bareUrlLinks=5 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-05/fig-U5-3.svg natural=0x0 shown=true loading=lazy alt="Table of nine selected Fundamental Rights, each with its article and a school-life example"
+   img /img/figures/gicp-400/unit-05/fig-U5-3.dark.svg natural=0x0 shown=false loading=lazy alt="Table of nine selected Fundamental Rights, each with its article and a school-life example"
+   img /img/figures/gicp-400/unit-05/fig-U5-4.svg natural=0x0 shown=true loading=lazy alt="Flowchart of seeking enforcement of a Fundamental Right. A person who believes a public bo"
+   img /img/figures/gicp-400/unit-05/fig-U5-4.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart of seeking enforcement of a Fundamental Right. A person who believes a public bo"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-3.svg, /img/figures/gicp-400/unit-05/fig-U5-4.svg
+   advisory bare-URL link text: https://www.pakistani.org/pakistan/constitution/ | https://www.na.gov.pk/uploads/documents/691ec19a6a | https://doi.org/10.5539/ass.v8n1p81 | https://sahsol.lums.edu.pk/node/18857 | https://www.sindheducation.gov.pk/Contents/Menu/Si
+
+-- topic-03: headings=14 imgs=4 visibleBroken=1 notServed=0 missingAlt=0 bareUrlLinks=3 vagueLinks=0 hOverflow=false
+   img /img/figures/gicp-400/unit-05/fig-U5-6.svg natural=201x150 shown=true loading=lazy alt="Diagram linking three Principles of Policy to State duties. The Islamic way of life (Artic"
+   img /img/figures/gicp-400/unit-05/fig-U5-6.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram linking three Principles of Policy to State duties. The Islamic way of life (Artic"
+   img /img/figures/gicp-400/unit-05/fig-U5-5.svg natural=0x0 shown=true loading=lazy alt="Table comparing Fundamental Rights and Principles of Policy across eight rows. Fundamental"
+   img /img/figures/gicp-400/unit-05/fig-U5-5.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing Fundamental Rights and Principles of Policy across eight rows. Fundamental"
+   heading order: no skipped levels
+   DEFECT visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-5.svg
+   advisory bare-URL link text: https://www.pakistani.org/pakistan/constitution/ | https://doi.org/10.5539/ass.v8n1p81 | https://www.sindheducation.gov.pk/Contents/Menu/Si
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=4 figures=2 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="The question it answers" scroller=NONE
+   table[1] client=328 scroll=355 fits=false lastHeader="Result" scroller=TABLE. (client=328 scroll=355 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=345 fits=false lastHeader="Article" scroller=TABLE. (client=328 scroll=345 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=289 scroll=469 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=469 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=328 scroll=328 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=3 figures=2 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="Example" scroller=NONE
+   table[1] client=328 scroll=360 fits=false lastHeader="Rights in brief" scroller=TABLE. (client=328 scroll=360 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=289 scroll=451 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=451 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=328 scroll=328 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=4 figures=2 spill=8
+   table[0] client=328 scroll=344 fits=false lastHeader="In plain words" scroller=TABLE. (client=328 scroll=344 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=361 fits=false lastHeader="A Sindh example" scroller=TABLE. (client=328 scroll=361 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[2] client=328 scroll=364 fits=false lastHeader="Article 37(b)" scroller=TABLE. (client=328 scroll=364 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[3] client=289 scroll=438 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=438 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=328 scroll=328 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-05/fig-U5-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-05/fig-U5-1.svg w=762 right=778 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-2.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-05/fig-U5-3.svg w=762 right=778 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-4.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/gicp-400/unit-05/fig-U5-6.svg w=762 right=778 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-6.dark.svg w=0 right=0 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-5.svg w=2 right=398 fits
+   printfig /img/figures/gicp-400/unit-05/fig-U5-5.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U5-1.light [diagram] viewBox=780x662 texts=25 wordmark@x=675.7 -> clean
+   fig-U5-1.dark [diagram] viewBox=780x662 texts=25 wordmark@x=675.7 -> clean
+   fig-U5-2.light [concept-map] viewBox=780x732 texts=39 wordmark@x=675.7 -> clean
+   fig-U5-2.dark [concept-map] viewBox=780x732 texts=39 wordmark@x=675.7 -> clean
+   fig-U5-3.light [table] viewBox=780x718 texts=50 wordmark@x=675.7 -> clean
+   fig-U5-3.dark [table] viewBox=780x718 texts=50 wordmark@x=675.7 -> clean
+   fig-U5-4.light [flowchart] viewBox=780x836 texts=31 wordmark@x=675.7 -> clean
+   fig-U5-4.dark [flowchart] viewBox=780x836 texts=31 wordmark@x=675.7 -> clean
+   fig-U5-5.light [table] viewBox=780x694 texts=44 wordmark@x=675.7 -> clean
+   fig-U5-5.dark [table] viewBox=780x694 texts=44 wordmark@x=675.7 -> clean
+   fig-U5-6.light [diagram] viewBox=780x582 texts=24 wordmark@x=675.7 -> clean
+   fig-U5-6.dark [diagram] viewBox=780x582 texts=24 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-17T06:49:29.748Z
+### defects: 3
+###   topic-01: visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-2.svg
+###   topic-02: visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-3.svg, /img/figures/gicp-400/unit-05/fig-U5-4.svg
+###   topic-03: visible image did not load: /img/figures/gicp-400/unit-05/fig-U5-5.svg
+
+Artifacts: /home/a2ahs/crew-wt/gicp-400-u05-review_en-r1/specs/content/gicp-400/reviews/unit-05/G3/d615df90-b8db-4dbb-b56a-9a838e723c87/render
