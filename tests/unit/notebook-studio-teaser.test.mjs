@@ -224,6 +224,10 @@ describe('teaser links and YouTube metadata', () => {
     expect(teaserRoute(base(), ROOT)).toBe('/semester-1/efmp-301/course-overview/');
     expect(teaserRoute({ kind: 'licence' }, ROOT)).toBe('/licence/');
   });
+  it('links a licence heading Short to that heading page and rejects an unknown heading', () => {
+    expect(teaserRoute({ kind: 'licence', heading: 'c' }, ROOT)).toBe('/licence/pedagogy/c-classroom-management/');
+    expect(() => teaserRoute({ kind: 'licence', heading: 'z' }, ROOT)).toThrow(/no licence heading page/);
+  });
   it('builds private Shorts metadata with the locale link, #Shorts, AI disclosure and a pinned comment', () => {
     const m = shortMeta(base(), 'ur', ROOT);
     expect(m.upload_video.status).toBe('private');

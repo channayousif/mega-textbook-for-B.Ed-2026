@@ -32,8 +32,8 @@ describe('teaser@5 recipe', () => {
     expect(r.max_seconds).toBe(60);
     expect(r.beats).toHaveLength(10);
   });
-  it('is not yet the default for new scripts (the assembler lands in step 2)', () => {
-    expect(CURRENT_TEASER_RECIPE.version).toBe(4);
+  it('is the default for new scripts (owner, 2026-12-18, D-2026-0115)', () => {
+    expect(CURRENT_TEASER_RECIPE.version).toBe(5);
   });
   it('asks Veo for a head-and-shoulders presenter on a pip shot', () => {
     const s = v5();

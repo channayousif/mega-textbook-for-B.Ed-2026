@@ -191,6 +191,12 @@ reached only through SSH.
   `~/.config/tigervnc/owner-pass.txt` on davinci. Windows reserves 5901 and 15901 on the owner's PC.
 - **Re-login:** see the media-studio skill ("gflow route"). NotebookLM for `nlm`:
   `nlm login --provider openclaw --cdp-url http://127.0.0.1:18802` on the production host.
+- **Short screenshots (teaser@5):** `node scripts/media/screenshot.mjs <script-id>` on the production
+  host drives the davinci workspace Chrome through the 18802 tunnel with a fresh signed-out browser
+  context per shot (no profile account, avatar or tab can appear; the page only, not the window).
+  Allowed: textbook.com.pk, plus an external page only when the script names it with a `source_note`
+  (`scripts/media/screenshot-policy.mjs`). Output goes to `~/studio-media/teasers/<id>/shots/`, never
+  into git. If the tunnel is down the command fails; restart `media-tunnel` before retrying.
 - **Memory:** the two Chromes and gflow's warm session use about 4-5 GB on davinci, leaving about
   5 GB; remote builds are capped at 5 GiB, so a build during a heavy Business Suite session can be
   slow. Close Business Suite tabs when idle.

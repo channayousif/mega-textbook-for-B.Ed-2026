@@ -1,0 +1,122 @@
+{
+  "id": "licence-e",
+  "kind": "licence",
+  "heading": "e",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
+  },
+  "title": {
+    "en": "Licence Part II heading E: School, Community and the Teacher",
+    "ur": "ٹیچنگ لائسنس: اسکول، کمیونٹی اور استاد"
+  },
+  "sources": [
+    "licence/pedagogy/e-school-community-teacher/index.mdx",
+    "licence/pedagogy/e-school-community-teacher/school-and-community.mdx",
+    "catalog/licence-objectives.json"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school in Sindh with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded corridor, and a quiet examination room with rows of plain wooden desks. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 7 and 9; the other people are young adults preparing to be teachers, modest dress, women in dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; exam papers, notebooks, folders and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 7 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1, 7 and 9: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. The other shots: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  },
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A teacher stands alone in a bright empty school courtyard looking toward a gate where a few parents wait outside",
+      "visual": "In a bright empty courtyard of a Sindh government school with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair looks toward the school gate where a few parents in plain village dress wait outside, then turns to the camera and speaks"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Slow push-in on a mother in a plain shawl at a doorway of a village home with a plain workbasket beside her, glancing toward a distant school building, early morning light"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "visual": "Tracking shot along a father in plain village dress walking beside a field path with a plain tool on his shoulder, a distant school building visible across the fields"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Dolly shot toward a young woman teacher in a modest dupatta walking up a village lane to a modest home, a mother at the door stepping forward with a warm shy smile"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "visual": "Whip-pan from a small plain notebook in a child's hands to a grandfather in plain village dress sitting on a charpai who listens as the child reads aloud to him, soft evening light"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "visual": "Rising crane shot over a school ground in the afternoon where mothers in plain shawls sit in a circle on a mat with a young woman teacher in a modest dupatta, a plain small shelf of books beside them"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/licence/pedagogy/e-school-community-teacher/school-and-community/",
+        "selector": "#fig-E06-1 img"
+      },
+      "visual": "Slow push-in on a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "visual": "Tracking shot along a school gate and wall where a young woman teacher in a modest dupatta greets parents arriving, a plain health worker's bag on a table in the courtyard behind them"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks toward the camera, smiles, holds up ten fingers and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "والدین اسکول کیوں نہیں آتے؟ چار عام وجوہات معلوم ہوں تو حل نکلتا ہے۔",
+        "ایک: والدین خود کم پڑھے ہیں۔ دو: ان کے کام کے اوقات اسکول سے ٹکراتے ہیں۔",
+        "تین: آنے جانے کا خرچ۔ چار: اسکول انہیں صرف تب بلاتا ہے جب بچہ مشکل میں ہو۔",
+        "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے۔ کون سا؟ آخر میں بتاتا ہوں۔",
+        "NPSTP Standard 8 کہتا ہے، پہل استاد کرے۔ والدین سمجھتے ہیں کہ یہ ماہرین کا کام ہے۔",
+        "اسکول کو hub بنائیں: دوپہر میں ماؤں کی خواندگی کلاس، صحت کی آگاہی، اور چھوٹی لائبریری۔",
+        "اثر دونوں طرف ہے: اسکول کمیونٹی پر، کمیونٹی اسکول پر۔ امریکی تحقیق: ساتھ کام سے بچے بہتر۔",
+        "Epstein نے شرکت کو چھ قسموں میں بانٹا: parenting، communicating، volunteering، learning at home، decision making، collaborating۔",
+        "جواب: روز دس منٹ، بچہ گھر میں کسی کو پڑھ کر سنائے۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "narration_roman": [
+        "Walidain school kyun nahi aate? Chaar aam wajoohat maloom hon to hal nikalta hai.",
+        "Ek: walidain khud kam parhe hain. Do: un ke kaam ke auqaat school se takrate hain.",
+        "Teen: aane jaane ka kharch. Chaar: school unhein sirf tab bulata hai jab bachcha mushkil mein ho.",
+        "Ek chhota sa kaam walidain ko ghar mein ustad bana deta hai. Kaun sa? Aakhir mein batata hoon.",
+        "*NPSTP Standard 8* kehta hai, pehal ustad kare. Walidain samajhte hain ke yeh mahireen ka kaam hai.",
+        "School ko *hub* banayein: dopehar mein maaon ki khwandagi class, sehat ki aagahi, aur chhoti library.",
+        "Asar donon taraf hai: school *community* par, *community* school par. Amreeki tehqeeq: sath kaam se bachche behtar karte hain.",
+        "*Epstein* ne shirkat ko chhe qismon mein banta: *parenting*, *communicating*, *volunteering*, *learning at home*, *decision making*, *collaborating*.",
+        "Jawab: roz das minute, bachcha ghar mein kisi ko parh kar sunaye. Roz ek *teacher tip*, *subscribe* karein."
+      ],
+      "hook_text": "Walidain school kyun nahi aate?",
+      "comment_question": "Aap ke school mein walidain kab zyada aate hain: result wale din ya meeting mein? Comment karein.",
+      "end_card": {
+        "headline": "ٹیچنگ لائسنس: اسکول، کمیونٹی اور استاد",
+        "cta": "ہر مقصد کا صفحہ مفت پڑھیں"
+      },
+      "youtube_title": "والدین اسکول کیوں نہیں آتے | ٹیچنگ لائسنس Part II اسکول اور کمیونٹی",
+      "keywords": [
+        "Sindh teaching licence",
+        "parent involvement school",
+        "school and community teaching licence",
+        "Epstein parental involvement",
+        "NPSTP Standard 8",
+        "ٹیچنگ لائسنس",
+        "والدین کی شمولیت",
+        "اسکول اور کمیونٹی",
+        "B.Ed notes Urdu",
+        "بی ایڈ"
+      ],
+      "course_summary": "یہ صفحات سندھ ٹیچنگ لائسنس ٹیسٹ کے حصہ دوم کے heading E کی تیاری کراتے ہیں: معاشرتی ادارے، ثقافت، اسکول اور کمیونٹی کا تعلق، والدین کی شمولیت اور استاد کا کام کا ماحول۔ ہر مقصد کا ایک صفحہ، مشقی سوالات اور marking rubric موجود ہے۔"
+    }
+  }
+}

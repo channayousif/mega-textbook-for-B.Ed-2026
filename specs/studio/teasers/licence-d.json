@@ -1,0 +1,122 @@
+{
+  "id": "licence-d",
+  "kind": "licence",
+  "heading": "d",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
+  },
+  "title": {
+    "en": "Licence Part II heading D: Assessment and Test Development",
+    "ur": "ٹیچنگ لائسنس: تشخیص اور ٹیسٹ سازی"
+  },
+  "sources": [
+    "licence/pedagogy/d-assessment-and-test-dev/index.mdx",
+    "licence/pedagogy/d-assessment-and-test-dev/rubrics.mdx",
+    "catalog/licence-objectives.json"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school in Sindh with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded corridor, and a quiet examination room with rows of plain wooden desks. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 6 and 9; the other people are young adults preparing to be teachers, modest dress, women in dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; exam papers, notebooks, folders and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 6 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1, 6 and 9: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. The other shots: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  },
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A teacher fans out a stack of plain unmarked pupil essays on a desk, then lays one plain blank grid sheet over them",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair holds up a stack of plain unmarked pupil essays in one hand and a plain blank grid sheet in the other toward the camera and speaks to the camera"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Slow push-in on a young woman teacher in a modest dupatta at a desk in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks reading a plain unmarked pupil essay with a plain grid sheet beside it, her pen resting on the grid rather than on the essay"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "visual": "Tracking shot along a desk where a young woman teacher in a modest dupatta lays four plain blank cards in a row from left to right and then three plain blank strips down the side, building a grid in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Dolly shot toward two plain stacks of marked pupil scripts on a teacher's desk in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks: one stack with plain sticky notes on every page, one stack with a single plain tick at the top, a young woman teacher in a modest dupatta between them"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "visual": "Whip-pan from a plain grid sheet with coloured plain cells on a desk to a pupil in uniform reading her returned essay with plain sticky notes on it and nodding, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/licence/pedagogy/d-assessment-and-test-dev/rubrics/",
+        "selector": "article table"
+      },
+      "visual": "Slow push-in on a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "visual": "Rising crane shot over a large pile of plain unmarked pupil scripts on a table in a quiet staffroom as the young woman teacher in a modest dupatta quickly sorts them into four plain piles"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "visual": "Tracking shot along three pupils in uniform at wooden desks in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks, each writing a paragraph on a plain unmarked sheet, the young woman teacher in a modest dupatta behind them holding a plain grid sheet"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks toward the camera, smiles, holds up two fingers and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "مضمون کو نمبر کیسے دیں؟ رائے سے نہیں، rubric سے۔ ہر level کی وضاحت لکھی ہوتی ہے۔",
+        "Rubric کے چار حصے: criteria، performance levels، descriptors اور scoring rule۔",
+        "Criteria قطاریں ہیں: کام کی وہ خوبیاں جو مقصد سے آتی ہیں۔ Levels عموماً تین سے پانچ۔",
+        "Rubric کی دو قسمیں ہیں۔ ایک تیز ہے، دوسری بتاتی ہے کیا بہتر کریں۔ کون سی؟",
+        "Analytic rubric ہر criterion کو الگ نمبر دیتی ہے، پھر جمع کرتی ہے۔ تفصیلی feedback ملتا ہے۔",
+        "Holistic rubric پورے کام پر ایک فیصلہ دیتی ہے۔ تیز ہے، مگر کمزور حصہ چھپا دیتی ہے۔",
+        "مثال: چھٹی جماعت کا 80 سے 100 لفظ کا paragraph۔ criteria ہیں ideas، organisation اور language accuracy۔",
+        "ہر criterion کے چار levels، 4 سے 1۔ ہر خانے میں وہی لکھا ہے جو نظر آئے۔",
+        "بچے کو بہتری بتانی ہو تو analytic، تیز فیصلہ ہو تو holistic۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "narration_roman": [
+        "Mazmoon ko number kaise dein? Raaye se nahi, *rubric* se. Har *level* ki wazahat likhi hoti hai.",
+        "*Rubric* ke chaar hisse: *criteria*, *performance levels*, *descriptors* aur *scoring rule*.",
+        "*Criteria* qataarein hain: kaam ki woh khubiyan jo maqsad se aati hain. *Levels* umooman teen se paanch.",
+        "*Rubric* ki do qismein hain. Ek tez hai, dusri batati hai kya behtar karein. Kaun si?",
+        "*Analytic rubric* har *criterion* ko alag number deti hai, phir jama karti hai. Tafseeli *feedback* milta hai.",
+        "*Holistic rubric* poore kaam par ek faisla deti hai. Tez hai, magar kamzor hissa chhupa deti hai.",
+        "Misaal: chhati jamaat ka 80 se 100 lafz ka *paragraph*. *Criteria* hain *ideas*, *organisation* aur *language accuracy*.",
+        "Har *criterion* ke chaar *levels* hain, 4 se 1 tak. Har khane mein woh likha hai jo nazar aana chahiye.",
+        "Bachche ko behtari batani ho to *analytic*, tez faisla ho to *holistic*. Roz ek *teacher tip*, *subscribe* karein."
+      ],
+      "hook_text": "Essay ko number kaise dein?",
+      "comment_question": "Aap ke school mein number analytic dete hain ya holistic? Comment karein.",
+      "end_card": {
+        "headline": "ٹیچنگ لائسنس: تشخیص اور ٹیسٹ سازی",
+        "cta": "ہر مقصد کا صفحہ مفت پڑھیں"
+      },
+      "youtube_title": "مضمون کو نمبر کیسے دیں: rubric کی دو قسمیں | ٹیچنگ لائسنس Part II",
+      "keywords": [
+        "Sindh teaching licence",
+        "rubric analytic holistic",
+        "assessment teaching licence",
+        "how to grade an essay",
+        "STEDA licence test",
+        "ٹیچنگ لائسنس",
+        "روبرک",
+        "تشخیص اور ٹیسٹ سازی",
+        "B.Ed notes Urdu",
+        "بی ایڈ"
+      ],
+      "course_summary": "یہ صفحات سندھ ٹیچنگ لائسنس ٹیسٹ کے حصہ دوم کے heading D کی تیاری کراتے ہیں: تشخیص کے اصول، ٹیسٹ سازی، rubrics، validity اور reliability، اور feedback۔ ہر مقصد کا ایک صفحہ، مشقی سوالات اور marking rubric موجود ہے۔"
+    }
+  }
+}

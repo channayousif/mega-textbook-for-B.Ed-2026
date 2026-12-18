@@ -69,11 +69,21 @@ export async function shoot(show, out, { cdp = DEFAULT_CDP, locale = 'ur' } = {}
     let clip;
     if (show.selector) {
       // Figures mount lazily as the page scrolls: scroll in steps until the selector appears and any
-      // image inside it has finished loading (a half-loaded SVG measures a fraction of its height).
+      // image inside it has finished loading (a half-loaded SVG measures a fraction of its height). Only visible images count: a figure
+      // also carries a hidden dark-theme image that never loads.
+      const measure = `(() => { const e = document.querySelector(${JSON.stringify(show.selector)}); if (!e) { scrollBy(0, innerHeight * 0.8); return null; } e.scrollIntoView({ block: 'center' }); const imgs = e.tagName === 'IMG' ? [e] : [...e.querySelectorAll('img')]; if (imgs.filter((m) => m.getClientRects().length).some((m) => !m.complete || m.naturalWidth === 0)) return null; const r = e.getBoundingClientRect(); return r.height < 40 ? null : { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; })()`;
       let box = null;
       for (let i = 0; i < 30 && !box; i++) {
-        box = await ev(`(() => { const e = document.querySelector(${JSON.stringify(show.selector)}); if (!e) { scrollBy(0, innerHeight * 0.8); return null; } e.scrollIntoView({ block: 'center' }); const imgs = e.tagName === 'IMG' ? [e] : [...e.querySelectorAll('img')]; if (imgs.some((m) => !m.complete || m.naturalWidth === 0)) return null; const r = e.getBoundingClientRect(); return r.height < 40 ? null : { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; })()`);
+        box = await ev(measure);
         if (!box) await new Promise((r) => setTimeout(r, 500));
+      }
+      // A wide figure (a 780 px diagram, a wide table) overflows the phone-width layout and is cut off by its
+      // container. Re-lay the page out at a width that holds it and measure again; the Short frames the picture.
+      if (box && box.width > VIEWPORT.width - 8) {
+        const W = Math.min(1400, Math.ceil(box.width / 0.85));
+        await S('Emulation.setDeviceMetricsOverride', { width: W, height: VIEWPORT.height, deviceScaleFactor: 2, mobile: true });
+        await new Promise((r) => setTimeout(r, 800));
+        box = await ev(measure) ?? box;
       }
       if (box) await new Promise((r) => setTimeout(r, 600));
       if (!box || box.width < 10 || box.height < 10) throw new Error(`selector ${show.selector} not found on ${show.url}`);

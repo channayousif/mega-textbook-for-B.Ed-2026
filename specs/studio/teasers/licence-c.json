@@ -1,0 +1,122 @@
+{
+  "id": "licence-c",
+  "kind": "licence",
+  "heading": "c",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
+  },
+  "title": {
+    "en": "Licence Part II heading C: Classroom Management",
+    "ur": "ٹیچنگ لائسنس: کلاس روم مینجمنٹ"
+  },
+  "sources": [
+    "licence/pedagogy/c-classroom-management/index.mdx",
+    "licence/pedagogy/c-classroom-management/routines-schedules-time.mdx",
+    "catalog/licence-objectives.json"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school in Sindh with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded corridor, and a quiet examination room with rows of plain wooden desks. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 6 and 9; the other people are young adults preparing to be teachers, modest dress, women in dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; exam papers, notebooks, folders and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 6 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1, 6 and 9: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. The other shots: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  },
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A teacher raises one hand and a whole class of pupils falls silent and sits up straight in one smooth motion",
+      "visual": "In a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair raises one hand toward the camera as pupils in uniform behind her go quiet and sit up straight, then lowers it and speaks to the camera"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Slow push-in on pupils in uniform in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks who pass plain notebooks hand to hand to the front of the room in an orderly line of movement while a young woman teacher in a modest dupatta watches and nods"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "visual": "Tracking shot along a line of pupils in uniform walking out calmly to the school ground, each one stopping at the same plain painted mark on the floor, in a shaded corridor with whitewashed walls"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Dolly shot toward a young woman teacher in a modest dupatta who speaks to a restless class that is half out of its seats with plain bags and notebooks on the floor, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "visual": "Whip-pan from the teacher in a modest dupatta showing a pupil how to hand out plain notebooks to the pupil practising the same movement with the teacher watching and nodding, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/licence/pedagogy/c-classroom-management/routines-schedules-time/",
+        "selector": "#fig-C06-1 img"
+      },
+      "visual": "Slow push-in on a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "visual": "Rising crane shot over a classroom where the teacher in a modest dupatta claps once softly, pupils put down their plain notebooks, and rows of pupils turn their desks toward the next activity in a calm orderly wave, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "visual": "Tracking shot along the back of a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks at a quiet calm lesson: pupils in uniform working in pairs, the young teacher in a modest dupatta free to kneel beside one pair and help"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks toward the camera, smiles, holds up one finger and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "پہلے دو ہفتے اتنے اہم کیوں ہیں؟ پوری کلاس انہی میں بنتی ہے۔",
+        "Rule بتاتا ہے کیا جائز ہے۔ Procedure کام کا step بہ step طریقہ ہے، جیسے کاپیاں جمع کرنا۔",
+        "Routine وہ procedure ہے جس کی اتنی مشق ہو کہ بچے بغیر کہے کر لیں۔",
+        "ایک غلطی routine کو صرف خواہش بنا دیتی ہے۔ کون سی؟ آخر میں بتاتا ہوں۔",
+        "Routine کو سکھائیں، کر کے دکھائیں، feedback کے ساتھ مشق کروائیں، اور دوبارہ سکھائیں۔",
+        "ایک استاد، دو جماعتیں: group A خود کام کرے، group B کے ساتھ استاد۔ پھر بدل لیں۔",
+        "Transition کے تین حصے: ختم کا signal، بدلنے کا وقت، اور اگلا کام شروع کرانے والا prompt۔",
+        "Routine کلاس کو سخت نہیں بناتی۔ وہ ہر حرکت پر بحث ختم کرتی ہے، تاکہ استاد لچکدار رہے۔",
+        "جو routine صرف اعلان ہو اور مشق نہ ہو، وہ خواہش ہے۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "narration_roman": [
+        "Pehle do hafte itne aham kyun hain? Poori class inhi mein banti hai.",
+        "*Rule* batata hai kya jaaiz hai. *Procedure* kisi kaam ka *step* ba *step* tareeqa hai, jaise copiyan jama karna.",
+        "*Routine* woh *procedure* hai jis ki itni mashq ho ke bachche baghair kahe kar lein.",
+        "Ek ghalti *routine* ko sirf khwahish bana deti hai. Kaun si? Aakhir mein batata hoon.",
+        "*Routine* ko sikhayein, kar ke dikhayein, *feedback* ke sath mashq karwayein, aur dobara sikhayein.",
+        "Ek ustad, do jamaaten: *group A* khud kaam karta hai, *group B* ke sath ustad. Phir donon badal jaate hain.",
+        "*Transition* ke teen hisse: khatam ka *signal*, badalne ka waqt, aur agla kaam shuru karane wala *prompt*.",
+        "*Routine* class ko sakht nahi banati. Woh har harkat par bahas khatam karti hai, taake ustad lachakdaar rahe.",
+        "Jo *routine* sirf elaan ho aur mashq na ho, woh khwahish hai. Roz ek *teacher tip*, *subscribe* karein."
+      ],
+      "hook_text": "Pehle do hafte",
+      "comment_question": "Pehle hafte kaun si routine pehle sikhayein: line banana ya copy jama karna? Comment karein.",
+      "end_card": {
+        "headline": "ٹیچنگ لائسنس: کلاس روم مینجمنٹ",
+        "cta": "ہر مقصد کا صفحہ مفت پڑھیں"
+      },
+      "youtube_title": "اسکول کے پہلے دو ہفتے اتنے اہم کیوں | ٹیچنگ لائسنس Part II کلاس مینجمنٹ",
+      "keywords": [
+        "Sindh teaching licence",
+        "classroom management teaching licence",
+        "classroom routines and procedures",
+        "multigrade classroom",
+        "STEDA licence test",
+        "ٹیچنگ لائسنس",
+        "کلاس روم مینجمنٹ",
+        "کلاس کے اصول",
+        "B.Ed notes Urdu",
+        "بی ایڈ"
+      ],
+      "course_summary": "یہ صفحات سندھ ٹیچنگ لائسنس ٹیسٹ کے حصہ دوم کے heading C کی تیاری کراتے ہیں: کلاس کا ماحول، اصول اور routines، وقت کی ترتیب، رویے کا انتظام اور مشاہدہ۔ ہر مقصد کا ایک صفحہ، مشقی سوالات اور marking rubric موجود ہے۔"
+    }
+  }
+}

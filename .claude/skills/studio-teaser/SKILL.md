@@ -1,8 +1,8 @@
 ---
 name: studio-teaser
 description: >-
-  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@4,
-  D-2026-0094, D-2026-0107): write a 5-to-7 shot script, 30 to 60 s once assembled, per course from its course overview, take the owner's script approval, generate
+  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@5,
+  D-2026-0094, D-2026-0107, D-2026-0113, D-2026-0115): write an 8-to-10 shot script, 40 to 60 s once assembled (teaser@4: 5 to 7 shots, 30 to 60 s), per course from its course overview, take the owner's script approval, generate
   each shot with Google Flow (Veo, narration spoken per language) through the gflow-cli MCP on davinci
   (the owner's Windows PC is the fallback), check every take, assemble the Short with captions and a link end card, upload
   it private to the textbook.com.pk channel, take the owner's spot-check and publish. Use when asked
@@ -38,7 +38,9 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
   `node scripts/media/screenshot.mjs <id>` (fresh signed-out browser context through the media
   tunnel, textbook.com.pk only unless the shot has a `source_note`, policy in
   `scripts/media/screenshot-policy.mjs`), read each against its line, then pass
-  `--pip-dir <dir>` to `assemble-teaser.mjs`. teaser@4 stays the default until the owner says.
+  `--pip-dir <dir>` to `assemble-teaser.mjs`. teaser@5 is the default for new scripts (owner,
+  2026-12-18, D-2026-0115); the crew brief covers the screenshot step. The licence track has a Short
+  per syllabus heading (`licence-a` to `licence-e`, `"heading"` in the script).
   A local sample: `assemble-teaser.mjs <id> ur <out.mp4> <shots...> --script <file.json>`.
 - **First batch.** One teaser per course (17) plus the licence track.
 
@@ -82,7 +84,7 @@ States: `planned → scripted → script-approved → clips-generated → clips-
 1. **Script (Claude).** Read the course's `docs/semester-N/<code>/course-overview.mdx` (or
    `licence/index.mdx`), `catalog/courses.json` and the unit pages that hold the teaching itself.
    Write `specs/studio/teasers/<id>.json` with
-   `"recipe": { "name": "teaser", "version": 4 }` (`specs/studio/recipes/teaser@4.json`, teaser@3 with the value-first beats):
+   `"recipe": { "name": "teaser", "version": 5 }` (`specs/studio/recipes/teaser@5.json`; teaser@4 is `teaser@4.json`, teaser@3 with the value-first beats):
    - **Shots.** 5 to 7, with beats hook → value → value → ... (D-2026-0107, about 90% teaching
      and 10% brand, the rule the content packs follow; the range is the reviewer's direction of
      2026-12-02). Pick the depth the unit earns: each extra shot is one extra paid Veo clip
