@@ -213,3 +213,30 @@ test('the licence track is a teaser target when licence/index.mdx exists, and wa
   const r2 = teaserNeeds({ courses: t, items: { 'gqur-300-ur': item('public', { key: 'gqur-300-ur', id: 'gqur-300' }) }, shaOf });
   assert.deepEqual(r2.jobs.map((j) => `${j.course} ${j.stage} ${j.key}`), ['LICENCE teaser_script licence-ur']);
 });
+
+test('licence heading scripts are teaser targets only when their script file exists', () => {
+  const root = '/repo';
+  const files = new Set([join(root, 'licence', 'index.mdx'), join(root, 'specs', 'studio', 'teasers', 'licence-b.json'), join(root, 'specs', 'studio', 'teasers', 'licence-d.json')]);
+  const t = teaserTargets([{ code: 'GQUR-300' }], root, (p) => files.has(p));
+  assert.deepEqual(t.map((c) => c.code), ['GQUR-300', 'LICENCE', 'LICENCE-B', 'LICENCE-D']);
+  assert.deepEqual(teaserTargets(t, root, (p) => files.has(p)).map((c) => c.code), ['GQUR-300', 'LICENCE', 'LICENCE-B', 'LICENCE-D']);
+  const r = teaserNeeds({ courses: t, items: { 'licence-b-ur': item('scripted', { key: 'licence-b-ur', id: 'licence-b' }) }, shaOf: () => 'a'.repeat(64) });
+  assert.ok(r.owner.scripts.includes('licence-b-ur'));
+});
+
+test('the draft brief follows the current recipe (teaser@5) and the assemble brief covers pip screenshots', () => {
+  const draft = mediaTask({ stage: 'teaser_script', course: 'LICENCE-C' });
+  assert.match(draft, /teaser@5/);
+  assert.match(draft, /8 to 10 shots/);
+  assert.match(draft, /narration_roman/);
+  assert.match(draft, /subscribe line/);
+  assert.match(draft, /"heading": "c"/);
+  assert.match(draft, /licence-c\.json/);
+  assert.doesNotMatch(draft, /5, 6 or 7 shots/);
+  const asm = mediaTask({ stage: 'media_assemble', course: 'GQUR-300' });
+  assert.match(asm, /scripts\/media\/screenshot\.mjs gqur-300/);
+  assert.match(asm, /--pip-dir ~\/studio-media\/teasers\/gqur-300\/shots/);
+  assert.match(asm, /8 to 10 for teaser@5/);
+  // a course draft carries no licence-heading text
+  assert.doesNotMatch(mediaTask({ stage: 'teaser_script', course: 'GQUR-300' }), /"heading"/);
+});

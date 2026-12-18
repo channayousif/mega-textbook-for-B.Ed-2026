@@ -5559,3 +5559,27 @@ Writing and Intercultural Communication. The partition stays a derived one under
 guide numbers three sections and Unit 4 is split from the third.
 
 **Scope:** the partition only. It approves no unit content and marks no gate done.
+
+## D-2026-0115 - teaser@5 is the default Shorts recipe; the pilot adds the licence headings
+
+**Date:** 2026-12-18. **Decided by:** the owner (board-direct).
+
+**Context:** `D-2026-0113` built the hook-first recipe teaser@5 but left teaser@4 as the default for new
+scripts until the owner said otherwise. Only three teaser@5 scripts exist (GCCE-400, GUHQ-400, the
+licence overview), because every other course already has a public Short, and the plan measures six
+new Shorts against the 24 older ones. The owner was asked how to reach six and when to switch the
+default, and answered "Licence headings" and "Switch now".
+
+**Decision:**
+- `CURRENT_TEASER_RECIPE` is teaser@5. New and rewritten scripts follow it: 8 to 10 shots, 40 to 60 s,
+  80 to 100 Veo Lite credits a Short. Scripts that name teaser@4 or older still assemble as before (a
+  used recipe is never edited).
+- The pilot adds one Short per licence syllabus heading: `licence-a` to `licence-e` (kind `licence`,
+  `heading` a to e, linking to that heading's page), beside the three existing scripts.
+- The crew drafts new scripts from the teaser@5 brief and, for a script with circle shots, takes the
+  davinci screenshots before assembling.
+
+**Scope:** the default recipe, the licence heading Shorts and the crew briefs. It changes no pacing,
+upload cap, media hours or public switch, and no script is approved or credit spent by this entry:
+script approval before Veo credits stays with the owner, and check `gflow_get_credits` (floor 100 a
+Flow account) before approving a batch.

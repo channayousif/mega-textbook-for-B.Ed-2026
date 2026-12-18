@@ -7,8 +7,9 @@
   "additionalProperties": false,
   "required": ["id", "kind", "title", "sources", "visual_style", "shots", "locales"],
   "properties": {
-    "id": { "type": "string", "pattern": "^([a-z]{2,6}-[0-9]{3}|licence)$" },
+    "id": { "type": "string", "pattern": "^([a-z]{2,6}-[0-9]{3}|licence(-[a-e])?)$" },
     "kind": { "enum": ["course", "licence"] },
+    "heading": { "enum": ["a", "b", "c", "d", "e"], "description": "Licence track only: the syllabus heading this Short is about (id licence-<heading>). Without it the Short is the licence overview." },
     "recipe": {
       "type": "object", "additionalProperties": false, "required": ["name", "version"],
       "description": "Feature 030 (FR-009): the versioned recipe in specs/studio/recipes/<name>@<version>.json that sets the prompts, word budget, pace and length. A script without it is teaser@1.",

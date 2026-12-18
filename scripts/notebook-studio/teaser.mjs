@@ -64,12 +64,21 @@ export const loadScript = (id, root = ROOT) => JSON.parse(readFileSync(scriptPat
 /** sha256 of the script file as committed (what `sha256sum` prints): the identity the owner approves. */
 export const scriptSha = (id, root = ROOT) => createHash('sha256').update(readFileSync(scriptPath(id, root))).digest('hex');
 
+function licenceHeadingDirs(root) {
+  const p = join(root, 'catalog', 'licence-objectives.json');
+  return existsSync(p) ? Object.fromEntries(JSON.parse(readFileSync(p, 'utf8')).headings.map((h) => [h.id, h.dir])) : {};
+}
+
 /** Course teasers link to the course overview; the licence teaser links to /licence/. Trailing slash
  *  included: the live site 301-redirects the bare path, and a video link should land directly. */
 export function teaserRoute(script, root = ROOT) {
   if (script.kind === 'licence') {
     if (!existsSync(join(root, 'licence', 'index.mdx'))) throw new Error('licence/index.mdx not found');
-    return '/licence/';
+    if (!script.heading) return '/licence/';
+    // A heading Short links to that syllabus heading's page (catalog/licence-objectives.json names the directory).
+    const dir = licenceHeadingDirs(root)[script.heading];
+    if (!dir || !existsSync(join(root, 'licence', 'pedagogy', dir, 'index.mdx'))) throw new Error(`no licence heading page for "${script.heading}"`);
+    return `/licence/pedagogy/${dir}/`;
   }
   const code = script.course_code.toLowerCase();
   const file = join(root, 'docs', `semester-${script.semester}`, code, 'course-overview.mdx');
