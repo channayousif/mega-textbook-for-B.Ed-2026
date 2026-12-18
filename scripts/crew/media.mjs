@@ -16,6 +16,8 @@
  * (resources.mjs ledgerOf). Each runs on its producer lane (resources.mjs). Teasers are off until
  * the owner turns them on (`crew media on`); Study Studio has its own switch (`crew studio on`).
  */
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { logDecision, rejectedBefore, AUTO_VIA, RULING, RAMP } from './gate-ramp.mjs';
 import { ledgerOf } from './resources.mjs';
 
@@ -31,6 +33,18 @@ export const MAX_AWAITING_SCRIPTS = 6;
 const PRIORITY = ['media_publish', 'studio_publish', 'media_assemble', 'teaser_clips', 'pack_finish', 'pack_make', 'studio_media', 'audio_overview', 'pack_prep', 'teaser_script'];
 
 export const teaserKey = (code) => `${code.toLowerCase()}-ur`;
+
+/**
+ * The teaser targets: every course with a course overview under docs/, plus the licence track as one
+ * target when licence/index.mdx exists (script kind "licence", id "licence", key "licence-ur"; its
+ * Short links to /licence/). The licence track has no course code or overview, so the course walk
+ * never finds it and, before this, its script could not reach the owner's decisions or the clip stage.
+ */
+export function teaserTargets(courses, root, exists = existsSync) {
+  const out = courses.map((c) => ({ code: c.code }));
+  if (exists(join(root, 'licence', 'index.mdx')) && !out.some((c) => c.code.toLowerCase() === 'licence')) out.push({ code: 'LICENCE' });
+  return out;
+}
 const newer = (a, b) => Date.parse(a ?? 0) > Date.parse(b ?? 0);
 
 /**

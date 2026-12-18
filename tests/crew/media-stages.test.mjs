@@ -6,7 +6,7 @@ import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import {
-  teaserNeeds, limitMedia, clipsAllowed, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, mediaTask, mediaHold,
+  teaserNeeds, teaserTargets, limitMedia, clipsAllowed, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, mediaTask, mediaHold,
   isMediaStage, MAX_AWAITING_SCRIPTS, MEDIA_STAGES, ownerLine,
 } from '../../scripts/crew/media.mjs';
 import { isCorpusStage } from '../../scripts/crew/planner.mjs';
@@ -196,4 +196,20 @@ test('limitMedia: pack script drafts run side by side, pack video phases one at 
   assert.equal(limitMedia([make('GENG-300', 1), make('GENG-300', 3)], []).length, 1);
   assert.equal(limitMedia([make('GENG-300', 1)], [make('EFMP-301', 1)]).length, 0);
   assert.equal(limitMedia([prep(3)], [make('EFMP-301', 1)]).length, 1);
+});
+
+test('the licence track is a teaser target when licence/index.mdx exists, and waits for the owner like a course', () => {
+  const root = '/repo';
+  const has = (p) => p === join(root, 'licence', 'index.mdx');
+  const t = teaserTargets([{ code: 'GQUR-300' }], root, has);
+  assert.deepEqual(t.map((c) => c.code), ['GQUR-300', 'LICENCE']);
+  // not added twice, and not added without the licence index
+  assert.deepEqual(teaserTargets(t, root, has).map((c) => c.code), ['GQUR-300', 'LICENCE']);
+  assert.deepEqual(teaserTargets([{ code: 'GQUR-300' }], root, () => false).map((c) => c.code), ['GQUR-300']);
+  const shaOf = () => 'a'.repeat(64);
+  const r = teaserNeeds({ courses: t, items: { 'licence-ur': item('scripted', { key: 'licence-ur', id: 'licence' }), 'gqur-300-ur': item('public', { key: 'gqur-300-ur', id: 'gqur-300' }) }, shaOf });
+  assert.deepEqual(r.owner.scripts, ['licence-ur']);
+  // with no ledger item it is drafted like any course
+  const r2 = teaserNeeds({ courses: t, items: { 'gqur-300-ur': item('public', { key: 'gqur-300-ur', id: 'gqur-300' }) }, shaOf });
+  assert.deepEqual(r2.jobs.map((j) => `${j.course} ${j.stage} ${j.key}`), ['LICENCE teaser_script licence-ur']);
 });
