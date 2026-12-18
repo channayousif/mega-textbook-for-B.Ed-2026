@@ -1,0 +1,195 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GNAS-301 Unit 6
+### route: /semester-1/gnas-301/unit-06  pages: 9  placed figures: 18
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-18T15:19:55.361Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-13.webp natural=1376x768 shown=true loading=lazy alt="From a school rooftop in lower Sindh a teacher shows her pupils a cotton field being spray"
+   heading order: no skipped levels
+
+-- topic-01: headings=12 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-14.webp natural=1376x768 shown=true loading=lazy alt="A trainee teacher at a village health day near Tharparkar holds up a pesticide bottle and "
+   img /img/figures/gnas-301/unit-06/fig-U6-1.svg natural=244x150 shown=true loading=lazy alt="Concept map of toxicology four questions, the agent, the route, the effect and the dose, b"
+   img /img/figures/gnas-301/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map of toxicology four questions, the agent, the route, the effect and the dose, b"
+   img /img/figures/gnas-301/unit-06/fig-U6-2.svg natural=205x150 shown=true loading=lazy alt="Table of six classes of toxic substances with examples, origin and one property that matte"
+   img /img/figures/gnas-301/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of six classes of toxic substances with examples, origin and one property that matte"
+   heading order: no skipped levels
+
+-- topic-02: headings=11 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-15.webp natural=1376x768 shown=true loading=lazy alt="In a Sindh district hospital ward a nurse explains to a trainee teacher the difference bet"
+   img /img/figures/gnas-301/unit-06/fig-U6-3.svg natural=167x150 shown=true loading=lazy alt="Table of the effect classes of toxic substances with definition, one example and detection"
+   img /img/figures/gnas-301/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false loading=lazy alt="Table of the effect classes of toxic substances with definition, one example and detection"
+   img /img/figures/gnas-301/unit-06/fig-U6-4.svg natural=260x150 shown=true loading=lazy alt="Diagram of two dose-response curves, one with a threshold and safe zone, one without a kno"
+   img /img/figures/gnas-301/unit-06/fig-U6-4.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of two dose-response curves, one with a threshold and safe zone, one without a kno"
+   heading order: no skipped levels
+
+-- topic-03: headings=13 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-16.webp natural=1376x768 shown=true loading=lazy alt="On the shore of Keenjhar Lake a guide crouches and draws a food chain in the dust, water p"
+   img /img/figures/gnas-301/unit-06/fig-U6-5.svg natural=234x150 shown=true loading=lazy alt="Flowchart of the routes of absorption, inhalation, ingestion and skin contact, leading thr"
+   img /img/figures/gnas-301/unit-06/fig-U6-5.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart of the routes of absorption, inhalation, ingestion and skin contact, leading thr"
+   img /img/figures/gnas-301/unit-06/fig-U6-6.svg natural=234x150 shown=true loading=lazy alt="Diagram of bioaccumulation and bio-magnification up a four-step lake food chain, plankton,"
+   img /img/figures/gnas-301/unit-06/fig-U6-6.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of bioaccumulation and bio-magnification up a four-step lake food chain, plankton,"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.3390/atmos4040445
+
+-- topic-04: headings=11 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-17.webp natural=1376x768 shown=true loading=lazy alt="In a Sindh classroom on a winter morning a teacher rests his hand on a sunlit window pane,"
+   img /img/figures/gnas-301/unit-06/fig-U6-7.svg natural=239x150 shown=true loading=lazy alt="Diagram of the greenhouse effect, shortwave sunlight in, longwave heat out, greenhouse gas"
+   img /img/figures/gnas-301/unit-06/fig-U6-7.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of the greenhouse effect, shortwave sunlight in, longwave heat out, greenhouse gas"
+   img /img/figures/gnas-301/unit-06/fig-U6-8.svg natural=244x150 shown=true loading=lazy alt="Table of the main greenhouse gases with main sources and role in warming for each"
+   img /img/figures/gnas-301/unit-06/fig-U6-8.dark.svg natural=0x0 shown=false loading=lazy alt="Table of the main greenhouse gases with main sources and role in warming for each"
+   heading order: no skipped levels
+
+-- topic-05: headings=11 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-18.webp natural=1376x768 shown=true loading=lazy alt="A school assembly held indoors on a November morning while thick grey-brown smog hides the"
+   img /img/figures/gnas-301/unit-06/fig-U6-9.svg natural=260x150 shown=true loading=lazy alt="Diagram of smog formation, two panels, winter sulfurous smog under an inversion with coal "
+   img /img/figures/gnas-301/unit-06/fig-U6-9.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of smog formation, two panels, winter sulfurous smog under an inversion with coal "
+   img /img/figures/gnas-301/unit-06/fig-U6-10.svg natural=300x142 shown=true loading=lazy alt="Table comparing sulfurous and photochemical smog with causes, health effects and control m"
+   img /img/figures/gnas-301/unit-06/fig-U6-10.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing sulfurous and photochemical smog with causes, health effects and control m"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.1186/s40068-026-00484-0
+
+-- topic-06: headings=11 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/gnas-301/unit-06/fig-U6-19.webp natural=1376x768 shown=true loading=lazy alt="In a Hyderabad college corridor students stand before two framed photographs, a heatwave s"
+   img /img/figures/gnas-301/unit-06/fig-U6-11.svg natural=229x150 shown=true loading=lazy alt="Concept map of climate change, causes on the left feeding a central node, effects on the r"
+   img /img/figures/gnas-301/unit-06/fig-U6-11.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map of climate change, causes on the left feeding a central node, effects on the r"
+   img /img/figures/gnas-301/unit-06/fig-U6-12.svg natural=300x142 shown=true loading=lazy alt="Table comparing mitigation and adaptation with what each answers, Pakistani examples and t"
+   img /img/figures/gnas-301/unit-06/fig-U6-12.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing mitigation and adaptation with what each answers, Pakistani examples and t"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.1016/j.envc.2024.100887
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=6 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong response d" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong response d" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-03: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=290 fits=true lastHeader="What a strong response d" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-04: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong response d" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-05: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=294 fits=false lastHeader="What a strong response d" scroller=TABLE. (client=289 scroll=294 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-06: docHorizontalOverflow=0px tables=1 figures=3 spill=0
+   table[0] client=289 scroll=289 fits=true lastHeader="What a strong response d" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=0 figures=0 spill=0
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-13.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-14.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-1.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-2.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-15.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-3.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-4.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-16.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-5.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-6.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-6.dark.svg w=0 right=0 fits
+
+-- topic-04 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-17.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-7.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-7.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-8.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-8.dark.svg w=0 right=0 fits
+
+-- topic-05 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-18.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-9.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-9.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-10.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-10.dark.svg w=0 right=0 fits
+
+-- topic-06 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gnas-301/unit-06/fig-U6-19.webp w=709 right=754 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-11.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-11.dark.svg w=0 right=0 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-12.svg w=762 right=778 fits
+   printfig /img/figures/gnas-301/unit-06/fig-U6-12.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U6-1.light [concept-map] viewBox=780x480 texts=15 wordmark@x=675.7 -> clean
+   fig-U6-1.dark [concept-map] viewBox=780x480 texts=15 wordmark@x=675.7 -> clean
+   fig-U6-2.light [table] viewBox=780x570 texts=36 wordmark@x=675.7 -> clean
+   fig-U6-2.dark [table] viewBox=780x570 texts=36 wordmark@x=675.7 -> clean
+   fig-U6-3.light [table] viewBox=780x700 texts=50 wordmark@x=675.7 -> clean
+   fig-U6-3.dark [table] viewBox=780x700 texts=50 wordmark@x=675.7 -> clean
+   fig-U6-4.light [diagram] viewBox=780x450 texts=15 wordmark@x=675.7 -> clean
+   fig-U6-4.dark [diagram] viewBox=780x450 texts=15 wordmark@x=675.7 -> clean
+   fig-U6-5.light [flowchart] viewBox=780x500 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-5.dark [flowchart] viewBox=780x500 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-6.light [diagram] viewBox=780x500 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-6.dark [diagram] viewBox=780x500 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-7.light [diagram] viewBox=780x490 texts=18 wordmark@x=675.7 -> clean
+   fig-U6-7.dark [diagram] viewBox=780x490 texts=18 wordmark@x=675.7 -> clean
+   fig-U6-8.light [table] viewBox=780x480 texts=24 wordmark@x=675.7 -> clean
+   fig-U6-8.dark [table] viewBox=780x480 texts=24 wordmark@x=675.7 -> clean
+   fig-U6-9.light [diagram] viewBox=780x450 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-9.dark [diagram] viewBox=780x450 texts=17 wordmark@x=675.7 -> clean
+   fig-U6-10.light [table] viewBox=780x370 texts=25 wordmark@x=675.7 -> clean
+   fig-U6-10.dark [table] viewBox=780x370 texts=25 wordmark@x=675.7 -> clean
+   fig-U6-11.light [concept-map] viewBox=780x510 texts=19 wordmark@x=675.7 -> clean
+   fig-U6-11.dark [concept-map] viewBox=780x510 texts=19 wordmark@x=675.7 -> clean
+   fig-U6-12.light [table] viewBox=780x370 texts=23 wordmark@x=675.7 -> clean
+   fig-U6-12.dark [table] viewBox=780x370 texts=23 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-18T15:21:00.323Z
+### defects: 0
+
+Artifacts: /home/a2ahs/crew-wt/gnas-301-u06-review_en-r1/specs/content/gnas-301/reviews/unit-06/renders-20261218T151954Z
