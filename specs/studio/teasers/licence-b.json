@@ -1,0 +1,123 @@
+{
+  "id": "licence-b",
+  "kind": "licence",
+  "heading": "b",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
+  },
+  "title": {
+    "en": "Licence Part II heading B: Child Development and Educational Psychology",
+    "ur": "ٹیچنگ لائسنس: بچوں کی نشوونما اور تعلیمی نفسیات"
+  },
+  "sources": [
+    "licence/pedagogy/b-child-dev-and-ed-psych/index.mdx",
+    "licence/pedagogy/b-child-dev-and-ed-psych/motivation-in-context.mdx",
+    "licence/pedagogy/b-child-dev-and-ed-psych/developmental-stages.mdx",
+    "catalog/licence-objectives.json"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school in Sindh with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded corridor, and a quiet examination room with rows of plain wooden desks. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 5 and 9; the other people are young adults preparing to be teachers, modest dress, women in dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; exam papers, notebooks, folders and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 5 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1, 5 and 9: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. The other shots: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  },
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A pupil pushes a plain blank notebook across a desk toward the camera while shrugging, a teacher watching in the background",
+      "visual": "In a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair holds up a plain blank notebook toward the camera, shrugs once as a pupil would, then looks straight into the camera and speaks"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Slow push-in on a Class 8 boy in uniform in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks who leans back with crossed arms and a shrug while classmates behind him bend over plain unmarked test papers"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "visual": "Whip-pan from a girl who turns a returned plain test paper over to look at the back to a classmate beside her who smiles and sets the paper down, then pulls out a plain notebook to try again, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Dolly shot toward the boy with crossed arms as the young woman teacher in a modest dupatta crouches beside his desk and looks at him thoughtfully, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/licence/pedagogy/b-child-dev-and-ed-psych/motivation-in-context/",
+        "selector": "article ul:nth-of-type(2)"
+      },
+      "visual": "Slow push-in on a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "visual": "Rising crane shot over a pupil in uniform who has put her head down on a plain desk with a plain unmarked paper pushed aside while the class works quietly around her, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "visual": "Tracking shot along three pupils in uniform at wooden desks in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks: one leans forward eagerly over a plain notebook, one hides behind a raised plain book, one rests his head on his arms"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "visual": "Low-angle tracking shot as a pupil in uniform pushes a plain unmarked paper to the corner of his desk, looks at the clock and starts sharpening a plain pencil, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks toward the camera, smiles, taps her chest once and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "بچہ کہتا ہے، مجھے پروا نہیں۔ اور خالی کاپی جمع کراتا ہے۔ کیا وہ واقعی لاپروا ہے؟",
+        "Covington کی self-worth theory: بچے اپنی صلاحیت کی عزت بچاتے ہیں۔ اسکول اسے نمبروں سے ناپتا ہے۔",
+        "اس سے تین قسم کے بچے بنتے ہیں: success seeker، failure avoider اور failure accepter۔",
+        "ان میں ایک قسم سست لگتی ہے مگر سست نہیں ہوتی۔ کون سی؟ آخر میں بتاتا ہوں۔",
+        "Success seeker محنت اور طریقے کو وجہ مانتا ہے، اور ناکامی کو معلومات سمجھتا ہے۔",
+        "Failure accepter مان چکا ہے کہ مجھ میں صلاحیت نہیں۔ اس نے تقریباً کوشش چھوڑ دی ہے۔",
+        "سات سے گیارہ سال میں industry بمقابلہ inferiority کا مرحلہ ہے۔ موازنہ نہیں، مکمل کام پر شاباش دیں۔",
+        "Failure avoider کہتا ہے، پڑھا ہی نہیں تو گنتی نہیں۔ وہ بہانے کرتا اور کام ٹالتا ہے۔",
+        "پروا نہیں کہنے والا failure avoider ہے، سست نہیں۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "narration_roman": [
+        "Bachcha kehta hai, mujhe parwah nahi. Aur khali copy jama karata hai. Kya woh waqai laparwah hai?",
+        "*Covington* ki *self-worth theory*: bachche apni salahiyat ki izzat bachate hain, aur school salahiyat ko numbron se naapta hai.",
+        "Is se teen qism ke bachche bante hain: *success seeker*, *failure avoider* aur *failure accepter*.",
+        "In mein ek qism sust lagti hai magar sust nahi hoti. Kaun si? Aakhir mein batata hoon.",
+        "*Success seeker* mehnat aur tareeqe ko wajah manta hai, aur nakami ko maloomat samajhta hai.",
+        "*Failure accepter* maan chuka hai ke mujh mein salahiyat nahi. Is ne taqreeban koshish chhor di hai.",
+        "Saat se gyarah saal ki umar mein *industry* muqabla *inferiority* ka marhala hai. Muazna nahi, kaam mukammal karne par shabash dein.",
+        "*Failure avoider* kehta hai, main ne parha hi nahi to ginti nahi. Woh bahane karta hai aur kaam taalta hai.",
+        "Parwah nahi kehne wala *failure avoider* hai, sust nahi. Roz ek *teacher tip*, *subscribe* karein."
+      ],
+      "hook_text": "Mujhe parwah nahi",
+      "comment_question": "Aap ki class ka 'parwah nahi' wala bachcha kaun sa hai: avoider ya accepter? Comment karein.",
+      "end_card": {
+        "headline": "ٹیچنگ لائسنس: بچوں کی نشوونما اور نفسیات",
+        "cta": "ہر مقصد کا صفحہ مفت پڑھیں"
+      },
+      "youtube_title": "بچہ کہے مجھے پروا نہیں تو اصل وجہ | ٹیچنگ لائسنس Part II نفسیات",
+      "keywords": [
+        "Sindh teaching licence",
+        "educational psychology teaching licence",
+        "self-worth theory Covington",
+        "failure avoider student",
+        "Erikson industry vs inferiority",
+        "ٹیچنگ لائسنس",
+        "تعلیمی نفسیات",
+        "بچوں کی نشوونما",
+        "B.Ed notes Urdu",
+        "بی ایڈ"
+      ],
+      "course_summary": "یہ صفحات سندھ ٹیچنگ لائسنس ٹیسٹ کے حصہ دوم کے heading B کی تیاری کراتے ہیں: بچوں کی نشوونما کے مراحل، سیکھنے کے نظریات، تحریک اور انفرادی فرق۔ ہر مقصد کا ایک صفحہ، مشقی سوالات اور marking rubric موجود ہے۔"
+    }
+  }
+}

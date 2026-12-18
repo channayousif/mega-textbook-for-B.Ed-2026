@@ -1,0 +1,123 @@
+{
+  "id": "licence-a",
+  "kind": "licence",
+  "heading": "a",
+  "recipe": {
+    "name": "teaser",
+    "version": 5
+  },
+  "title": {
+    "en": "Licence Part II heading A: Methods of Teaching",
+    "ur": "ٹیچنگ لائسنس: تدریسی طریقے اور تعلیم کی بنیادیں"
+  },
+  "sources": [
+    "licence/pedagogy/a-methods-and-foundations/index.mdx",
+    "licence/pedagogy/a-methods-and-foundations/questioning-strategy.mdx",
+    "licence/pedagogy/a-methods-and-foundations/blooms-taxonomy.mdx",
+    "catalog/licence-objectives.json"
+  ],
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. Pakistani settings: a government school in Sindh with whitewashed walls, plain green blackboards with no writing, wooden desks, a shaded corridor, and a quiet examination room with rows of plain wooden desks. The same young woman teacher (teal shalwar kameez, white dupatta covering her hair) appears in shots 1, 6 and 9; the other people are young adults preparing to be teachers, modest dress, women in dupattas covering the hair. No maps, globes, flags or emblems, no calligraphy, scripture or sacred figures. No on-screen text, letters, labels, captions, logos or watermarks anywhere in the frame; exam papers, notebooks, folders and screens are plain, unmarked, blurred and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 6 the presenter speaks head and shoulders in the frame; in the other shots an unseen narrator speaks as a voice-over and nobody on screen speaks.",
+  "narrator": {
+    "name": "presenter and voice-over",
+    "description": "On screen in shots 1, 6 and 9: a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. The other shots: an unseen Pakistani woman narrator, lively and quick, voice-over only."
+  },
+  "shots": [
+    {
+      "n": 1,
+      "beat": "hook",
+      "visual_hook": "A teacher lifts a plain stopwatch toward the camera with one finger raised, a classroom of pupils softly blurred behind her",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair holds a plain stopwatch toward the camera with one finger raised, pupils in uniform softly blurred behind her, and speaks to the camera"
+    },
+    {
+      "n": 2,
+      "beat": "value",
+      "visual": "Slow push-in on a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks: a young woman teacher in a modest dupatta asks the class a question, then stays silent and counts on her fingers, one, two, three, looking round the room as pupil hands rise one by one"
+    },
+    {
+      "n": 3,
+      "beat": "value",
+      "visual": "Tracking shot along rows of pupils in uniform in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks: the teacher holds up a calm open palm, pupils think quietly with eyes lowered, two pupils turn to whisper to a partner, a plain wall clock behind them"
+    },
+    {
+      "n": 4,
+      "beat": "value",
+      "visual": "Dolly shot toward a pupil in uniform answering at length while the young woman teacher in a modest dupatta waits with a calm nod, and a classmate in the next row lifts a hand to add a point, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 5,
+      "beat": "value",
+      "visual": "Whip-pan from a plain blackboard with nothing written on it to the teacher in a modest dupatta fanning six plain coloured cards in her hand like steps, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 6,
+      "beat": "value",
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/licence/pedagogy/a-methods-and-foundations/blooms-taxonomy/",
+        "selector": "article table"
+      },
+      "visual": "Slow push-in on a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair, head and shoulders centred in a bright whitewashed school corridor, softly blurred behind her"
+    },
+    {
+      "n": 7,
+      "beat": "value",
+      "visual": "Rising crane shot over groups of pupils in uniform each building a small plain paper model on their desks while a young woman teacher in a modest dupatta walks between the desks, in a bright Sindh government school classroom with whitewashed walls, a plain green blackboard with nothing written on it and wooden desks"
+    },
+    {
+      "n": 8,
+      "beat": "value",
+      "visual": "Dolly shot along a desk where a young woman candidate in a modest dupatta writes on a plain unmarked sheet, crosses out one word with a pen and writes a different word above it, a plain stopwatch beside her hand"
+    },
+    {
+      "n": 9,
+      "beat": "value",
+      "visual": "In a sunlit school corridor with whitewashed walls, a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair walks toward the camera, smiles, holds up three fingers and speaks to the camera"
+    }
+  ],
+  "locales": {
+    "ur": {
+      "narration": [
+        "سوال پوچھ کر آپ کتنی دیر رکتے ہیں؟ تحقیق کے مطابق اکثر اساتذہ ایک سیکنڈ بھی نہیں رکتے۔",
+        "پہلا step: Rowe کی تحقیق۔ تین سیکنڈ رکیں تو جواب لمبے آتے ہیں، زیادہ بچے بولتے ہیں۔",
+        "مشکل سوال پر کہیں، پہلے سوچیں، ہاتھ نہیں۔ پھر دس سیکنڈ دیں، یا partner سے بات کروائیں۔",
+        "Bloom کے objective میں ایک لفظ لکھنے پر licence میں نمبر کٹتے ہیں۔ کون سا لفظ؟ آخر میں۔",
+        "2001 کے revised Bloom میں چھ levels ہیں: remember، understand، apply، analyse، evaluate اور create۔",
+        "سب سے اوپر اب create ہے، synthesis نہیں۔ اور وہ evaluate سے بھی اوپر آ گیا۔",
+        "Objective ایسا لکھیں جو نظر آئے: name کریں، explain کریں، compare کریں، design کریں۔",
+        "وہ لفظ ہے understand۔ سمجھنا نظر نہیں آتا۔ اس کی جگہ explain لکھیں۔",
+        "سوال کے بعد تین سیکنڈ، اور objective میں نظر آنے والا فعل۔ روز ایک teacher tip، سبسکرائب کریں۔"
+      ],
+      "narration_roman": [
+        "Sawal poochh kar aap kitni der rukte hain? Tehqeeq ke mutabiq aksar asatza ek *second* bhi nahi rukte.",
+        "Pehla *step*: Rowe ki tehqeeq. Teen *second* rukein to jawab lambe aate hain, zyada bachche bolte hain.",
+        "Mushkil sawal par kahein, pehle sochein, haath nahi. Phir das *second* dein, ya *partner* se baat karwayein.",
+        "*Bloom* ke *objective* mein ek lafz likhne par *licence* mein number katte hain. Kaun sa lafz? Aakhir mein.",
+        "2001 ke *revised* *Bloom* mein chhe *levels* hain: *remember*, *understand*, *apply*, *analyse*, *evaluate* aur *create*.",
+        "Sab se oopar ab *create* hai, *synthesis* nahi. Aur woh *evaluate* se bhi oopar aa gaya.",
+        "*Objective* aisa likhein jo nazar aaye: *name* karein, *explain* karein, *compare* karein, *design* karein.",
+        "Woh lafz hai *understand*. Samajhna nazar nahi aata. Is ki jagah *explain* likhein.",
+        "Sawal ke baad teen *second*, aur *objective* mein nazar aane wala fail. Roz ek *teacher tip*, *subscribe* karein."
+      ],
+      "hook_text": "Sawal ke baad kitni der?",
+      "comment_question": "Aap sawal ke baad kitni der rukte hain: ek second ya teen? Comment karein.",
+      "end_card": {
+        "headline": "ٹیچنگ لائسنس: تدریسی طریقے اور بنیادیں",
+        "cta": "ہر مقصد کا صفحہ مفت پڑھیں"
+      },
+      "youtube_title": "سوال کے بعد تین سیکنڈ کا وقفہ | ٹیچنگ لائسنس Part II تدریسی طریقے",
+      "keywords": [
+        "Sindh teaching licence",
+        "teaching licence methods of teaching",
+        "Bloom taxonomy revised",
+        "wait time questioning",
+        "STEDA licence test",
+        "ٹیچنگ لائسنس",
+        "بلوم ٹیکسانومی",
+        "تدریسی طریقے",
+        "B.Ed notes Urdu",
+        "بی ایڈ"
+      ],
+      "course_summary": "یہ صفحات سندھ ٹیچنگ لائسنس ٹیسٹ کے حصہ دوم کے heading A کی تیاری کراتے ہیں: سوال پوچھنے کی حکمتِ عملی، Bloom taxonomy، cooperative learning اور تعلیم کی بنیادیں۔ ہر مقصد کا ایک صفحہ، مشقی سوالات اور marking rubric موجود ہے۔"
+    }
+  }
+}

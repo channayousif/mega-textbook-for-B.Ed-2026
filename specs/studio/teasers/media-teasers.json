@@ -6045,6 +6045,131 @@
     }
    ],
    "script_sha256": "aa6bdb2f8b7b66edc217504f73e9b96d76042694b79b3a3294ae97dd2dbf5451"
+  },
+  {
+   "key": "licence-a-ur",
+   "id": "licence-a",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-18T05:15:30.992Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-18T05:15:31.167Z"
+    }
+   ],
+   "script_sha256": "366fa95fd8e5b7621ac585133468351266d591613cbd935515f52e2372dc0bd3"
+  },
+  {
+   "key": "licence-b-ur",
+   "id": "licence-b",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-18T05:15:31.349Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-18T05:15:31.509Z"
+    }
+   ],
+   "script_sha256": "5f3bb1fdf7ea5dec2d858174dd02b7837aff32b9355b2c1d6ee33f0431089125"
+  },
+  {
+   "key": "licence-c-ur",
+   "id": "licence-c",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-18T05:15:31.684Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-18T05:15:31.873Z"
+    }
+   ],
+   "script_sha256": "90d6b997856a12dc9bbb1e002c809db8287fa52c3a20814a5ebac15ee0a186c0"
+  },
+  {
+   "key": "licence-d-ur",
+   "id": "licence-d",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-18T05:15:32.045Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-18T05:15:32.333Z"
+    }
+   ],
+   "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b"
+  },
+  {
+   "key": "licence-e-ur",
+   "id": "licence-e",
+   "locale": "ur",
+   "kind": "short",
+   "state": "scripted",
+   "gates": {
+    "qg0": {
+     "verdict": "pass",
+     "by": "teaser.mjs"
+    }
+   },
+   "clips": [],
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-18T05:15:32.494Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-18T05:15:32.681Z"
+    }
+   ],
+   "script_sha256": "df3cd8a3ce2bbb87ec4475efb186a8fbd3f6969804c9b6bbb5d2ccf7ea8174b7"
   }
  ]
 }
