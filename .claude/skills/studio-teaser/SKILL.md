@@ -160,6 +160,11 @@ States: `planned → scripted → script-approved → clips-generated → clips-
     `node scripts/notebook-studio/teaser-stats.mjs` and commit `specs/studio/teaser-stats.json`
     in the same PR: the home page's "Courses in 30 seconds" shows the two most watched and the two
     newest public teasers (`pickHomeTeasers` in `scripts/build-studio-index.mjs`).
+    To compare recipes (teaser@5 against older ones) run `node scripts/notebook-studio/teaser-analytics.mjs`
+    seven days after a batch is public: it reads YouTube Analytics for each Short's first week and
+    prints views, engaged views, average viewed, subscribers per 1,000 views and retention at 10% and
+    25%, per recipe. It writes only to `~/.cache/mega-book/teaser-analytics/` and refuses any path
+    inside the repository, which is public: quote a short summary in a PHR, never the figures file.
 11. **Cross-post (D-2026-0084).** Only after step 10. Render one variant per platform (the follow
     reminder and end card differ: TikTok and Instagram say "link in bio"):
     `scripts/heavy.sh node scripts/notebook-studio/assemble-teaser.mjs <id> ur <dir>/teaser.<platform>.mp4 <shots> --platform <platform>`,
