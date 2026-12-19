@@ -10,7 +10,7 @@ phases as issues, keep the CTA label and fix the CSS). Numbered 039 because 035-
 | 2 | Stage 2 - Quick fixes | CTA overflow, measured banner reservation, search interim, signup and reset affordances, font preloads, tap targets and small text |
 | 3 | Stage 3 - Landing and navbar | CTA hierarchy, benefit-led headline and ticker placement, homepage weight budget, RTL completion, mobile drawer, partner strip |
 | 4 | Stage 4 - Learning features | Self-check affordance split, structured-data gaps, signup meta and scope claim |
-| 5 | Stage 5 - Carried-over engineering | Search ADR and design, shard build, Worker, client wiring and fallback, monitoring, contact page |
+| 5 | Stage 5 - Carried-over engineering | Search ADR amendment, Pagefind build, client wiring (Worker dropped), monitoring, contact page |
 | 6 | Stage 6 - Owner and infrastructure | Behavioural research programme and assistive-tech pass (owner-blocked) |
 
 Stage 0/1 (this PR): spec, plan, tasks, the seven new labels, and the issues created from `tasks.md`
@@ -34,29 +34,24 @@ results. There is no swizzled search component today (`src/theme/` has none), so
 `@easyops-cn/docusaurus-search-local` SearchBar swizzle or a suggestions layer beside it. The waiting
 state must say what is happening, in English and Urdu.
 
-**Permanent (Stage 5, T016-T019).** Owner direction: a Cloudflare Worker over a sharded index.
+**Permanent (Stage 5, T016, T017, T019).** Owner ruling D-2026-0116 (19 Dec): Pagefind, static and
+chunked, replaces the Cloudflare Worker route; the Worker (T018) is dropped.
 
 1. **ADR first (T016, owner-blocked).** ADR-0002 decides local search and Spec 001 FR-006/SC-004
-   promise offline bilingual search. The amendment records the Worker route, the offline fallback,
-   the free-plan caps and the Urdu tokenizer requirement. No ADR is written without the owner's
-   consent, so the task waits on that ruling.
-2. **Shard build (T017).** A `scripts/build-search-shards.mjs` step produces per-course (or
-   per-locale) shards plus a small manifest, following the existing `static/*.json` convention used
-   by `build-content-index.mjs` and `build-studio-index.mjs`. Shards are static assets on the current
-   origin, cached by Cloudflare, so no new hosting and no OCI resource.
-3. **Worker (T018).** A query endpoint fetches only the shards a query needs, ranks and returns
-   top-N JSON. The script cannot contain the index (free-plan script size is far below 12.5MB).
-   Record the free-plan request and CPU caps before deploying; the Workers Paid plan stays forbidden
-   (Feature 037 FR-001). Deployment credentials stay host-local, never in git. Feature 037 only calls
-   Workers AI by REST from the host, so there is no wrangler pipeline to reuse: this is new
-   infrastructure and needs its own deploy step and rollback.
-4. **Client (T019).** Query the Worker, keep the local index as the offline and failure fallback, and
-   measure p95 time-to-first-result on 3G. Urdu queries must work; today `language: ['en']`.
+   promise bilingual search with no backend. The amendment records the Pagefind route, the language
+   handling, the Cloudflare free-plan limits (20,000 files, 25 MiB a file) and the rollback. No ADR is
+   written without the owner's consent.
+2. **Build (T017).** `postbuild` runs `pagefind --site build` (config `pagefind.yml`: root selector,
+   excluded selectors, `max_fragments` 1000 per language). The index lands in `build/pagefind/`, so the
+   production deploy carries it with no extra step. Measured on the live site: 1,390 files, 21 MiB.
+3. **Client (T019).** A swizzled `SearchBar` and a `/search` page load Pagefind lazily on first focus,
+   normalise the Arabic-script kaf and yeh before searching, and say plainly when the index fails to
+   load. Measure p95 time-to-first-result on 3G.
 
 ## Dependencies
 
-- T003 (interim) is independent and ships first; it is not undone by T019, it becomes the fallback.
-- T017, T018 and T019 are blocked by T016 (the ADR ruling).
+- T003 (interim) and T018 (Worker) are superseded by D-2026-0116; the permanent fix ships first.
+- T017 and T019 are blocked by T016 (the ADR ruling).
 - T007 and T008 (CTA hierarchy, headline) should land before the A/B in T023.
 - T022 (moderated baseline) should run before T003/T019 ship, so the search failure is captured.
 - T020 (monitoring) is what makes the FR-007 and metric claims observable; land it early enough to

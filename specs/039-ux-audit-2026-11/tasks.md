@@ -17,7 +17,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 2 | Area: landing | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W2; `HomeCtaBanner.tsx:51`, `HomeCtaBanner.module.css:118-123` (76/100/128px)
   - Done when: the reserved space equals the banner's measured height (ResizeObserver into a CSS custom property) at 320, 360, 390, 768 and 1440px, the partner strip and footer are fully visible without dismissing the banner, and the decision on mid-viewport occlusion (inline on first paint, or appear after scroll intent) is recorded in the PR with a screenshot at 360x800.
-- [ ] T003 Search interim: instant title suggestions, lazy full index, honest waiting state (#989)
+- [ ] T003 SUPERSEDED by D-2026-0116 (Pagefind loads lazily, so no interim layer): Search interim: instant title suggestions, lazy full index, honest waiting state (#989)
   - Stage: 2 | Area: search | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W1; `docusaurus.config.ts:365-377`, `scripts/build-content-index.mjs:41,128`
   - Done when: typing a query renders a first suggestion in under 500ms on a fast connection and under 2s on slow-3G from the minified `static/content-index.json`; the multi-MB plugin index is fetched only on "See all results"; the waiting state explains itself in English and Urdu; measured before and after numbers are in the PR; no swizzled search component exists today, so the swizzle or suggestions layer is added with a test.
@@ -82,22 +82,22 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 5: carried-over engineering
 
-- [ ] T016 ADR and design for Worker-backed search (#1003)
+- [ ] T016 ADR amendment for Pagefind search (#1003)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: yes
-  - Source: UX audit 2026-11-30 W1; owner direction 2026-11-30 (Worker + sharded index); ADR-0002 decides local search; Spec 001 FR-006/SC-004 promise offline bilingual search
-  - Done when: the owner consents to an ADR amendment recording the Worker route, the shard layout, the offline fallback, the Urdu tokenizer requirement, the free-plan request and CPU caps and the rollback path; the design names where shards live (static assets on the current origin, no new OCI resource, no Workers Paid plan per Feature 037 FR-001). Blocks T017, T018 and T019.
-- [ ] T017 Build the search shards and manifest (#1004)
+  - Source: UX audit 2026-11-30 W1; D-2026-0116 (owner chose Pagefind, 19 Dec); ADR-0002 decides local search; Spec 001 FR-006/SC-004
+  - Done when: the owner consents to an ADR amendment recording the Pagefind route, the static chunked index, the language handling (each `<html lang>` its own index; Urdu exact-word matching with kaf and yeh normalised in the client), the Cloudflare free-plan limits (20,000 files, 25 MiB a file), and the rollback (revert the PR). Blocks T017 and T019.
+- [ ] T017 Build the Pagefind index after the site build (#1004)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: no
-  - Source: Feature 039 plan (search, permanent, step 2); convention from `scripts/build-content-index.mjs` and `scripts/build-studio-index.mjs`
-  - Done when: a build step writes per-course or per-locale shards plus a manifest into `static/`, the total is small enough to cache, Urdu content is included and tokenized, a unit test covers the shard layout and the manifest, and the build is wired into the existing prestart or build hook without slowing the content gates. Blocked by T016.
-- [ ] T018 Deploy the query Worker within the free plan (#1005)
+  - Source: D-2026-0116; spike on the live site (1,390 files, 21 MiB, 45 s, 0.9 GB peak at `max_fragments` 1000)
+  - Done when: `postbuild` writes `build/pagefind/` with `max_fragments` set, English and Urdu are indexed, the build adds under 2,000 files and no search file is over 1 MB, the indexed page set matches the old Lunr index, and the plugin and its two large indexes are gone. Blocked by T016.
+- [ ] T018 SUPERSEDED by D-2026-0116: no query Worker is built (#1005)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: yes
-  - Source: Feature 039 plan (search, permanent, step 3); Feature 037 FR-001 forbids the Workers Paid plan
-  - Done when: a Worker answers a query by fetching only the shards it needs and returns ranked top-N JSON; the script stays inside the free-plan size limit (the index is not in the script); request and CPU caps are recorded before deploy; deployment credentials are host-local and never committed; a deploy step and a rollback exist; the owner has approved the Cloudflare token scope. Blocked by T016.
-- [ ] T019 Wire the client to the Worker with an offline fallback (#1006)
+  - Source: D-2026-0116
+  - Done when: nothing is built; the issue is closed as superseded. No Worker, no Cloudflare token.
+- [ ] T019 Wire the client to Pagefind (#1006)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: no
-  - Source: Feature 039 plan (search, permanent, step 4); Spec 001 FR-006/SC-004
-  - Done when: search queries the Worker, falls back to the local index when offline or when the Worker fails (and says so), Urdu queries return Urdu results, p95 time-to-first-result is under 300ms on 3G, no multi-MB download occurs on a normal query, and the before and after measurements are in the PR. Blocked by T016, T017 and T018.
+  - Source: D-2026-0116; Spec 001 FR-006/SC-004
+  - Done when: a swizzled SearchBar and a `/search` page load Pagefind lazily and show results in English and Urdu (RTL, dark mode, Urdu placeholder and aria labels), a failed load says so, Urdu queries return Urdu results, p95 time-to-first-result is under 300ms on 3G, no multi-MB download occurs on a normal query, and the before and after measurements are in the PR. Blocked by T016 and T017.
 - [ ] T020 Continuous performance and accessibility monitoring (#1007)
   - Stage: 5 | Area: ops | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 action 3.6; `.lighthouserc.json` exists

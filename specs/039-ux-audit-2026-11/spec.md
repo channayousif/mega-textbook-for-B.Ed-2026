@@ -52,10 +52,12 @@ answer key reaching the client (quiz banks stay RLS-protected and `verified_teac
 - **FR-001 Search, interim.** First suggestion renders in under 500ms on a fast connection and under
   2s on slow-3G, from a lightweight title index; the multi-MB index is fetched only when the reader
   asks for all results; the waiting state says what is happening in English and Urdu.
-- **FR-002 Search, permanent.** A Cloudflare Worker over a sharded index answers queries; p95
-  time-to-first-result under 300ms on 3G; no multi-MB client download; Urdu queries work (today
-  `language: ['en']`, `docusaurus.config.ts:374`); the local index remains as an offline fallback so
-  Spec 001 FR-006/SC-004 and ADR-0002's offline guarantee are not lost.
+- **FR-002 Search, permanent.** (D-2026-0116 replaces the Worker route.) A static Pagefind index built
+  after the site build answers queries in the browser; p95 time-to-first-result under 300ms on 3G; no
+  multi-MB client download; Urdu queries work (the Urdu pages are indexed as their own language, today
+  the plugin has `language: ['en']`, `docusaurus.config.ts:374`); the index is static and local, so
+  Spec 001 FR-006/SC-004 and ADR-0002's no-backend guarantee are kept. No file in the build exceeds
+  25 MiB and the build stays under 20,000 files (Cloudflare free plan).
 - **FR-003 No clipped controls.** At 320, 360 and 390px, in English and Urdu, no primary CTA is
   clipped and no interactive element is under 24px (WCAG 2.2 AA target size).
 - **FR-004 Banner geometry.** The reserved space equals the measured banner height at every
@@ -88,7 +90,7 @@ answer key reaching the client (quiz banks stay RLS-protected and `verified_teac
 - Tasks live in a new feature, not appended to Feature 034. **Numbered 039**: 035 (owner decisions),
   036 (second-account producers), 037 (Workers AI media) and 038 (content pack v2) already exist on
   main, so the "035" discussed in the session was based on a stale checkout.
-- Permanent search direction: **Cloudflare Worker over a sharded index**, not a self-hosted engine
+- Permanent search direction (superseded by D-2026-0116, Pagefind): ~~Cloudflare Worker over a sharded index~~, not a self-hosted engine
   (the OCI host is at its Always Free limits) and not a third-party SaaS index.
 - **All three audit phases become issues**, including the owner-blocked research items, so nothing
   from the audit is lost and the board shows what is unresolved.
