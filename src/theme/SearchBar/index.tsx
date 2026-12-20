@@ -113,8 +113,7 @@ export default function SearchBar(): React.ReactElement {
           className={styles.input}
           placeholder={searchText.placeholder()}
           aria-label={label}
-          aria-controls="site-search-results"
-          aria-expanded={showPanel}
+          aria-controls={showPanel ? "site-search-results" : undefined}
           autoComplete="off"
           enterKeyHint="search"
           value={query}
