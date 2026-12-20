@@ -23,7 +23,8 @@ loadEnv({ path: '.env.local' });
  * Bilingual Content Platform (FR-001..FR-006).
  * - i18n: en (default, LTR) + ur (RTL) with a per-page locale dropdown.
  * - Docs at site root (routeBasePath '/') so the catalog is the home (SC-003).
- * - Offline bilingual local search via @easyops-cn/docusaurus-search-local.
+ * - Bilingual static search: Pagefind, built after the site build by scripts/build-search-index.mjs (D-2026-0116);
+ *   the navbar box is the swizzled src/theme/SearchBar and the full page is src/pages/search.tsx.
  * Verify version-sensitive keys against current Docusaurus v3 docs (Context7).
  */
 /**
@@ -361,24 +362,6 @@ const config: Config = {
           // Feature 034 T012 (#799): the admin guide moved into the admin console (admins only).
           { from: '/guides/admin-guide', to: '/app/admin/guide' },
         ],
-      },
-    ],
-  ],
-
-  themes: [
-    [
-      '@easyops-cn/docusaurus-search-local',
-      /** Bilingual offline search (FR-006, SC-004). 'ur' added to `language` once
-       *  the Urdu tokenizer is verified against SC-004 (research R5 / T025).
-       *  `docsRouteBasePath` indexes the `guides` instance (Spec 004, T001) and
-       *  the `licence` track (Feature 015, T025) alongside the curriculum
-       *  instance at `/`. Article X-bis discoverability for the licence track is
-       *  met by search plus its own navbar entry, not by the semester sidebar. */
-      {
-        hashed: true,
-        language: ['en'],
-        indexBlog: false,
-        docsRouteBasePath: ['/', '/guides', '/licence'],
       },
     ],
   ],

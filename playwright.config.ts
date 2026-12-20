@@ -66,8 +66,8 @@ export default defineConfig({
     // `/ur/...` RTL assertion silently see English content instead of
     // failing loudly (see the file-level comment above). `serve --build`
     // builds then serves in one step, matching Docusaurus's documented
-    // self-hosting pattern. Override with PW_WEBSERVER if needed.
-    command: process.env.PW_WEBSERVER || 'npm run serve -- --build --port 3000 --no-open',
+    // self-hosting pattern. `npm run build` (not `serve --build`) so the postbuild Pagefind index exists. Override with PW_WEBSERVER if needed.
+    command: process.env.PW_WEBSERVER || 'npm run build && npm run serve -- --port 3000 --no-open',
     url: 'http://localhost:3000',
     reuseExistingServer: !process.env.CI,
     timeout: 300_000,
