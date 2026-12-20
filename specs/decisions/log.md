@@ -5583,3 +5583,32 @@ default, and answered "Licence headings" and "Switch now".
 upload cap, media hours or public switch, and no script is approved or credit spent by this entry:
 script approval before Veo credits stays with the owner, and check `gflow_get_credits` (floor 100 a
 Flow account) before approving a batch.
+
+## D-2026-0116 - Search moves to Pagefind (static, chunked); the Worker plan is dropped
+
+**Context:** the Cloudflare free-plan check of the live site (19 Dec) found 14,962 files (limit 20,000)
+but two files over the 25 MiB per-file limit: `search-index.json` (42.6 MiB, 10.7 MiB gzipped) and
+`ur/search-index.json` (36.5 MiB, 8.7 MiB gzipped), the Lunr index of `@easyops-cn/docusaurus-search-local`.
+Spec 039 had recorded a Cloudflare Worker over a sharded index (owner direction, 2026-11-30). The owner
+was asked which route to take and whether a Cloudflare move is planned, and answered "Pagefind, static"
+and "Yes, planned".
+
+**Decision:**
+- Search uses Pagefind: a static index built after `npm run build`, fetched in small pieces by the browser
+  from the current origin. No Worker, no Cloudflare token, no new OCI resource; the Workers Paid plan
+  stays forbidden. The plugin and its two large indexes are removed.
+- Because the Cloudflare move is planned, the permanent fix goes before the interim one: T003 (#989,
+  interim title suggestions) and T018 (#1005, the Worker) are superseded; T016 becomes the ADR
+  amendment, T017 the Pagefind build, T019 the client wiring.
+- Measured on the live site before the decision was recorded (read-only, output outside the repo):
+  2,216 pages in 45 s at 0.9 GB peak, 1,390 files and 21 MiB of output at `max_fragments` 1000 (largest file
+  184 KB), first query about 150 KB, later queries 26 to 140 KB, Urdu indexed as its own language,
+  and the indexed page set matches the old index (none missing, six extra top-level pages).
+- Urdu is matched by exact word (Pagefind has no Urdu stemming). The client normalises the Arabic-script
+  letters kaf and yeh to their Urdu forms before searching, because "كلاس" (Arabic kaf)
+  found nothing where the Urdu spelling found 304 pages.
+
+**Scope:** site search only. It amends ADR-0002 ("Docusaurus and local search") and spec 039 FR-002; the
+ADR amendment itself still needs the owner's consent (`/sp.adr`) and is not written here. Spec 001
+FR-006 and SC-004 (search in both languages, placeholders excluded, 95% of searches find the page) still
+apply and are checked in the PR.
