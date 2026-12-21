@@ -69,6 +69,40 @@ const root = resolve(process.env.CONTENT_ROOT || '.');
  */
 export const probeFigures = (figures) => figures.filter((f) => f.kind !== 'illustration');
 
+/**
+ * Make lazy images fetch before section A reads `naturalWidth` (2026-W51 M1;
+ * digests 2026-12-17 C1, 2026-12-18 C2 and 2026-12-19 C1). An image below the fold
+ * with `loading="lazy"` has a layout width but no bytes after `networkidle` at
+ * scroll position 0, so healthy images were reported as broken. Each image with a
+ * layout width is scrolled into view and given until `load`, `error` or the timeout;
+ * images with no width (the hidden theme variant) are left alone. This only waits:
+ * the verdict stays with `brokenImages`. The callback runs inside the page, so it
+ * must not use anything from this module.
+ */
+export const loadLazyImages = (page, { timeoutMs = 5000 } = {}) => page.evaluate(async (ms) => {
+  for (const img of document.querySelectorAll('main img')) {
+    if (!(img.getBoundingClientRect().width > 0)) continue;
+    // `instant`, so a smooth-scrolling stylesheet cannot leave the image off screen.
+    img.scrollIntoView({ block: 'center', behavior: 'instant' });
+    if (img.complete && img.naturalWidth > 0) continue;
+    await new Promise((done) => {
+      const finish = () => {
+        clearTimeout(timer);
+        img.removeEventListener('load', finish);
+        img.removeEventListener('error', finish);
+        done();
+      };
+      const timer = setTimeout(finish, ms);
+      img.addEventListener('load', finish);
+      img.addEventListener('error', finish);
+    });
+  }
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+}, timeoutMs);
+
+/** Visible images that did not load. A hidden one is never fetched, so it is skipped. */
+export const brokenImages = (imgs) => imgs.filter((i) => i.shown && (!i.w || !i.h));
+
 /** Positionals are the args that are neither a flag nor a flag's value. */
 const VALUE_FLAGS = new Set(['--out', '--base', '--locale', '--port']);
 const positional = (argv) => {
@@ -190,6 +224,7 @@ async function main(argv) {
     const name = label(slug);
     const response = await pg.goto(url(slug), { waitUntil: 'networkidle' });
     if (!response?.ok()) { say(`\n-- ${name}: HTTP ${response?.status()}`); defect(name, `page did not load (HTTP ${response?.status()})`); continue; }
+    await loadLazyImages(pg);
     const d = await pg.evaluate(() => {
       const hs = [...document.querySelectorAll('main h1,main h2,main h3,main h4')]
         .map((h) => ({ level: +h.tagName[1], text: h.textContent.trim().slice(0, 60) }));
@@ -211,7 +246,7 @@ async function main(argv) {
     // script. Loading is judged on the VISIBLE image; existence is judged by
     // fetching every distinct src, which catches a genuinely missing dark
     // variant without depending on whether it was painted.
-    const broken = d.imgs.filter((i) => i.shown && (!i.w || !i.h));
+    const broken = brokenImages(d.imgs);
     const missing = [];
     for (const src of [...new Set(d.imgs.map((i) => i.src))]) {
       const target = src.startsWith('http') ? src : `${base}${src}`;
