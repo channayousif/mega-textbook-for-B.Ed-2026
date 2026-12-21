@@ -67,7 +67,7 @@ test('the queue lists every kind the owner decides, from the crew view', () => {
   assert.ok(sh.details.notes.some((n) => n.includes('QG2 0.714')));
   const st = q['studio:EFMP-301#4'];
   assert.deepEqual(st.details.items.map((i) => i.url), ['https://youtu.be/egOH0dxmmw4', 'https://youtu.be/vWa7LGS1xjs']);
-  assert.deepEqual(q['studio-progress:GENG-300#1'].actions, []);
+  assert.deepEqual(q['studio-progress:GENG-300#1'].actions, ['remake']);
   assert.deepEqual(q.g3.actions, []);
   assert.equal(q['crew-q:C-040'].links[0].url.endsWith('/pull/930'), true);
 });
@@ -98,6 +98,19 @@ test('a Short lists its scenes, and scene comments join the reject note', () => 
   const payload = { scenes: [{ n: 2, comment: 'face is\n soft' }, { n: 9, comment: 'no such shot' }, { n: 1, comment: ' ' }] };
   assert.equal(commandFor({ action: 'reject', note: 'Comments on shot 2.', payload }, short), 'crew reject efmp-406-ur Comments on shot 2. | Shot 2: face is soft');
   assert.equal(commandFor({ action: 'reject', note: 'redo', payload: {} }, q['teaser-script:giss-401-ur']), 'crew reject giss-401-ur redo');
+});
+
+test('each commented Study Studio item becomes its own reject, finished unit or not', () => {
+  const q = byKey(buildOwnerQueue(readers()));
+  const remakes = [{ key: 't1-en-audio-p1', comment: 'wrong\n term' }];
+  assert.equal(commandFor({ action: 'remake', note: 'Remake requested.', payload: { remakes } }, q['studio-progress:GENG-300#1']), 'crew reject-studio GENG-300 1 t1-en-audio-p1 wrong term');
+  const two = [{ key: 't2-ur-video', comment: 'too formal' }, { key: 't3-en-audio-p1', comment: 'clipped end' }];
+  assert.deepEqual(commandFor({ action: 'remake', note: 'Remake requested.', payload: { remakes: two } }, q['studio:EFMP-301#4']).split('\n'),
+    ['crew reject-studio EFMP-301 4 t2-ur-video too formal', 'crew reject-studio EFMP-301 4 t3-en-audio-p1 clipped end']);
+  assert.throws(() => commandFor({ action: 'remake', note: 'Remake requested.', payload: { remakes: [{ key: 'nope', comment: 'abc' }] } }, q['studio:EFMP-301#4']), /which item/);
+  const asked = byKey(buildOwnerQueue(readers({ studioAsked: (k) => (k === 'EFMP-301#4' ? { 't2-ur-video': 'too formal' } : {}) })));
+  assert.equal(asked['studio:EFMP-301#4'].details.items[0].asked, 'too formal');
+  assert.notEqual(asked['studio:EFMP-301#4'].digest, q['studio:EFMP-301#4'].digest);
 });
 
 test('commandFor refuses decisions that do not fit the item', () => {

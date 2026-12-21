@@ -26,7 +26,7 @@ export const ACTIONS = {
   crosspost: ['post', 'reject'],
   pack_gate: ['approve', 'reject'],
   crew_question: ['answer'],
-  studio_progress: [],
+  studio_progress: ['remake'],
   g3: [],
 };
 /** Actions that need a note saying what must change. */
@@ -83,30 +83,31 @@ function shortItem(key, { teaserItem, script }) {
   };
 }
 
-const studioRow = (i) => ({
-  key: i.key, title: i.title ?? i.key, topic: i.topic ?? null, locale: i.locale ?? null, kind: i.kind ?? null,
+const studioRow = (i, asked = {}) => ({
+  asked: asked[i.key] ?? null, key: i.key, title: i.title ?? i.key, topic: i.topic ?? null, locale: i.locale ?? null, kind: i.kind ?? null,
   state: i.state, youtube_id: i.youtube_id ?? null, url: i.youtube_id ? videoUrl(i.youtube_id) : null,
   qa2: i.gates?.qa2?.notes ?? null, urdu_flag: i.gates?.qa2?.urdu_flag ?? null,
 });
 
-function studioUnitItem(watchKey, { studioLedger }) {
+function studioUnitItem(watchKey, { studioLedger, studioAsked }) {
   const [C, u] = watchKey.split('#');
   const unit = Number(u);
   const items = (studioLedger(C, unit)?.items ?? []).filter((i) => i.state === 'qa3-pass' && !i.blocked);
+  const asked = studioAsked(watchKey);
   return {
     item_key: `studio:${C}#${unit}`, kind: 'studio_unit',
     title: `Study Studio: ${C} Unit ${unit}`,
-    summary: `Watch ${items.length} private item(s). Approve the unit (optionally keeping some private), or have one remade with a note.`,
-    details: { course: C, unit, items: items.map(studioRow) },
+    summary: `Watch ${items.length} private item(s). Approve the unit (optionally keeping some private), or comment on any item to have it remade.`,
+    details: { course: C, unit, items: items.map((i) => studioRow(i, asked)) },
     links: [],
     actions: ACTIONS.studio_unit,
-    digest: sha(items.map((i) => [i.key, i.youtube_id ?? ''])),
+    digest: sha(items.map((i) => [i.key, i.youtube_id ?? '', asked[i.key] ?? ''])),
     waiting_since: items.map((i) => i.uploaded_at).filter(Boolean).sort().at(-1) ?? null,
   };
 }
 
 /** Units with private items whose other items are still being made: shown, not decided yet. */
-function studioProgressItems(ledgers, watch) {
+function studioProgressItems(ledgers, watch, studioAsked) {
   const out = [];
   for (const L of ledgers) {
     const key = `${L.course.toUpperCase()}#${Number(L.unit)}`;
@@ -114,13 +115,15 @@ function studioProgressItems(ledgers, watch) {
     const live = (L.items ?? []).filter((i) => !i.blocked);
     const ready = live.filter((i) => i.state === 'qa3-pass');
     const making = live.filter((i) => !['qa3-pass', 'approved', 'public', 'placed'].includes(i.state));
-    if (!ready.length || !making.length) continue;
+    const asked = studioAsked(key);
+    // A finished unit with a remake pending left the watch list; keep it on the page until it is redone.
+    if (!ready.length || (!making.length && !ready.some((i) => asked[i.key]))) continue;
     out.push({
       item_key: `studio-progress:${key}`, kind: 'studio_progress',
       title: `Study Studio: ${L.course.toUpperCase()} Unit ${Number(L.unit)} (in progress)`,
-      summary: `${ready.length} item(s) are private and ready to watch; ${making.length} still being made. You approve the unit once all are ready.`,
-      details: { course: L.course.toUpperCase(), unit: Number(L.unit), items: ready.map(studioRow), making: making.map((i) => ({ key: i.key, state: i.state })) },
-      links: [], actions: [], digest: sha(ready.map((i) => i.key)), waiting_since: null,
+      summary: `${ready.length} item(s) are private and ready to watch; ${making.length} still being made. Comment on any item now; you approve the unit once all are ready.`,
+      details: { course: L.course.toUpperCase(), unit: Number(L.unit), items: ready.map((i) => studioRow(i, asked)), making: making.map((i) => ({ key: i.key, state: i.state })) },
+      links: [], actions: ACTIONS.studio_progress, digest: sha(ready.map((i) => [i.key, asked[i.key] ?? ''])), waiting_since: null,
     });
   }
   return out;
@@ -209,15 +212,16 @@ function g3Item(units) {
  * @param {(course: string, unit: number) => object|undefined} p.studioLedger
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
+ * @param {(unitKey: string) => Record<string, string>} [p.studioAsked]  remake notes not yet done, by item key
  */
-export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [] }) {
+export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}) }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
     ...(owner.scripts ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf })),
     ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem, script })),
-    ...watch.map((k) => studioUnitItem(k, { studioLedger })),
-    ...studioProgressItems(studioLedgers, watch),
+    ...watch.map((k) => studioUnitItem(k, { studioLedger, studioAsked })),
+    ...studioProgressItems(studioLedgers, watch, studioAsked),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
     ...(decisions?.items ?? []).filter((d) => d.status === 'open').map(questionItem),
     ...(board?.packs?.gates ?? []).filter((g) => g.sha).map(packGateItem),
@@ -260,6 +264,7 @@ export function commandFor(decision, item) {
       if (action === 'approve') return `crew approve-script ${d.key}`;
       if (action === 'publish') return `crew publish ${d.key}`;
       return `crew reject ${d.key} ${withScenes(note, payload, d)}`;
+    case 'studio_progress':
     case 'studio_unit': {
       const keys = new Set(d.items.map((i) => i.key));
       if (action === 'approve') {
@@ -269,8 +274,14 @@ export function commandFor(decision, item) {
         if (except.length >= keys.size) throw new Error('keeping every item private is not an approval; remake them instead');
         return `crew approve-studio ${d.course} ${d.unit}${except.length ? ` except ${except.join(' ')}` : ''}`;
       }
-      if (!keys.has(payload.key)) throw new Error('choose which item to remake');
-      return `crew reject-studio ${d.course} ${d.unit} ${payload.key} ${note}`;
+      // One command per commented item; `payload.key` is the earlier one-item form of the page.
+      const asked = Array.isArray(payload.remakes) ? payload.remakes : [{ key: payload.key, comment: note }];
+      if (!asked.length) throw new Error('choose which item to remake');
+      return asked.map((r) => {
+        if (!keys.has(r?.key)) throw new Error('choose which item to remake');
+        if (oneLine(r.comment).length < 3) throw new Error(`remake needs a note saying what must change (${r.key})`);
+        return `crew reject-studio ${d.course} ${d.unit} ${r.key} ${oneLine(r.comment)}`;
+      }).join('\n');
     }
     case 'social_post':
       if (!/^[\w-]+$/.test(d.id)) throw new Error(`bad post id ${d.id}`);

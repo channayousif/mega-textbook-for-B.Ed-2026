@@ -194,7 +194,10 @@ export function studioNeeds(units, { candidates = [], approvals = {} } = {}) {
     const ok = new Set(studio[key]?.keys ?? []);
     const kept = new Set(studio[key]?.except ?? []);
     const left = live.filter((i) => before(i.state, 'qa3-pass')).length;
-    if (left) mid.push({ course: u.course, unit: u.unit, left, progress: studioProgress(u.items) });
+    // A remake the owner asked for needs a job even when the unit is finished: the job takes the notes
+    // at launch, so without one they would wait forever.
+    const asked = Object.keys(approvals.studioRejects?.[key] ?? {}).length;
+    if (left || asked) mid.push({ course: u.course, unit: u.unit, left: left || asked, progress: studioProgress(u.items) });
     else if (live.some((i) => i.state === 'qa3-pass' && !ok.has(i.key) && !kept.has(i.key))) owner.watch.push(key);
     if (live.some((i) => ['approved', 'public'].includes(i.state) || (i.state === 'qa3-pass' && ok.has(i.key)))) {
       jobs.push({ course: u.course, unit: u.unit, stage: 'studio_publish' });

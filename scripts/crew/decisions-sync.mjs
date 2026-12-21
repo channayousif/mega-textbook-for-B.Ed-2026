@@ -24,6 +24,7 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { buildOwnerQueue, commandFor } from './owner-queue.mjs';
+import { studioKey } from './media.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
@@ -48,8 +49,17 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
   }
   const posts = readJson(SOCIAL_LEDGER, { posts: [] }).posts ?? [];
   const crossposts = Object.values(readJson(process.env.CROSSPOSTS_FILE ?? join(homedir(), 'studio-media', 'social', 'crossposts.json'), { items: {} }).items ?? {});
+  const board = readJson(join(stateDir, 'board.json'), {});
+  const media = readJson(join(stateDir, 'media.json'), {});
+  /** Remake notes not yet done: waiting for a job, or carried by one whose work has not merged. */
+  const studioAsked = (unitKey) => {
+    const jobs = (board.jobs ?? []).filter((j) => j.rejects && !['merged', 'closed'].includes(j.status) && studioKey(j.course, j.unit) === unitKey);
+    const all = Object.assign({}, ...jobs.map((j) => j.rejects), media.approvals?.studioRejects?.[unitKey]);
+    return Object.fromEntries(Object.entries(all).map(([k, r]) => [k, r.note]));
+  };
   return {
-    board: readJson(join(stateDir, 'board.json'), {}),
+    board,
+    studioAsked,
     decisions: readJson(join(stateDir, 'decisions.json'), { items: [] }),
     teaserItem: (key) => teasers.find((i) => i.key === key),
     script: (id) => readJson(scriptFile(id), undefined),
@@ -114,10 +124,11 @@ async function main() {
     let result = plan.refuse;
     if (plan.command) {
       if (DRY) { process.stdout.write(`[dry-run] ${d.item_key} ${d.action}: would run "${plan.command}"\n`); continue; }
-      const r = runCommand(plan.command, IN_TICK);
-      status = r.ok ? 'applied' : 'refused';
-      result = r.reply;
-      changed ||= r.ok;
+      // A remake of several items is one command per item.
+      const replies = plan.command.split('\n').map((c) => runCommand(c, IN_TICK));
+      status = replies.every((r) => r.ok) ? 'applied' : 'refused';
+      result = replies.map((r) => r.reply).join('; ');
+      changed ||= replies.some((r) => r.ok);
     } else if (DRY) { process.stdout.write(`[dry-run] ${d.item_key} ${d.action}: would refuse: ${plan.refuse}\n`); continue; }
     const { error } = await db.rpc('mark_owner_decision', { p_id: d.id, p_status: status, p_result: result, p_command: plan.command ?? null });
     if (error) process.stderr.write(`decisions-sync: could not mark ${d.id}: ${error.message}\n`);

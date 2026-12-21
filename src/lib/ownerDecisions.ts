@@ -46,8 +46,8 @@ export type DecisionRow = {
 export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'teaser_script', title: 'Teaser scripts', lead: 'No Veo credits are spent until you approve a script.' },
   { kind: 'short', title: 'Private Shorts', lead: 'Watch each private Short on YouTube, then publish it or hold it with a note.' },
-  { kind: 'studio_unit', title: 'Study Studio units', lead: 'Watch the private audio and video of a unit, then approve it or have one item remade.' },
-  { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch; the unit is approved once everything is ready.' },
+  { kind: 'studio_unit', title: 'Study Studio units', lead: 'Watch the private audio and video of a unit, comment on any item to have it remade, or approve the unit.' },
+  { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch and comment on; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
   { kind: 'crosspost', title: 'Cross-posts', lead: 'Public YouTube videos for Instagram, Facebook, TikTok and LinkedIn. Approved ones go out one platform at a time, at least 5 hours apart.' },
   { kind: 'crew_question', title: 'Crew questions', lead: 'The crew stopped and asked you.' },
@@ -55,14 +55,15 @@ export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
 ];
 
-/** What the owner has typed on a card. `scenes` is keyed by shot number. */
-export type FormState = { note: string; except?: string[]; remakeKey?: string; answer?: string; scenes?: Record<number, string> };
+/** What the owner has typed on a card. `scenes` is keyed by shot number, `items` by Study Studio item key. */
+export type FormState = { note: string; except?: string[]; answer?: string; scenes?: Record<number, string>; items?: Record<string, string> };
+export type Remake = { key: string; comment: string };
 export type SceneComment = { n: number; comment: string };
 
 export const ACTION_LABEL: Record<Action, string> = {
-  approve: 'Approve', reject: 'Reject', publish: 'Publish', remake: 'Remake one item', post: 'Post', answer: 'Answer',
+  approve: 'Approve', reject: 'Reject', publish: 'Publish', remake: 'Send for remake', post: 'Post', answer: 'Answer',
 };
-export const NOTE_ACTIONS: Action[] = ['reject', 'remake'];
+export const NOTE_ACTIONS: Action[] = ['reject'];
 
 /** Minutes since the crew last pushed the queue; the page warns after STALE_MINUTES. */
 export const STALE_MINUTES = 30;
@@ -111,8 +112,17 @@ export function sceneComments(form: FormState, item: QueueItem): SceneComment[] 
     .filter((s: SceneComment) => s.comment);
 }
 
+/** The comments typed on this unit's Study Studio items, in list order. Each one asks for a remake. */
+export function itemComments(form: FormState, item: QueueItem): Remake[] {
+  if (item.kind !== 'studio_unit' && item.kind !== 'studio_progress') return [];
+  return (item.details.items ?? [])
+    .map((i: any) => ({ key: i.key as string, comment: oneLine(form.items?.[i.key]) }))
+    .filter((r: Remake) => r.comment);
+}
+
 /** The note stored with a decision. A rejection by scene comments alone still needs one. */
 export function noteFor(action: Action, form: FormState, item: QueueItem): string {
+  if (action === 'remake') return `Remake requested: ${itemComments(form, item).map((r) => r.key).join(', ')}.`;
   const note = form.note.trim();
   const scenes = action === 'reject' ? sceneComments(form, item) : [];
   if (!scenes.length || note.length >= 3) return note;
@@ -124,8 +134,10 @@ export function actionReady(action: Action, form: FormState, item: QueueItem): b
   const scenes = sceneComments(form, item);
   // Approving or publishing would drop the comments without a word, so it is not offered.
   if (scenes.length && action !== 'reject') return false;
+  const remakes = itemComments(form, item);
+  if (action === 'remake') return remakes.length > 0 && remakes.every((r) => r.comment.length >= 3);
+  if (remakes.length) return false;
   if (NOTE_ACTIONS.includes(action) && form.note.trim().length < 3 && !scenes.some((s) => s.comment.length >= 3)) return false;
-  if (action === 'remake' && !form.remakeKey) return false;
   if (action === 'answer' && !(item.details.options ?? []).includes(form.answer)) return false;
   if (action === 'approve' && item.kind === 'studio_unit' && (form.except?.length ?? 0) >= (item.details.items ?? []).length) return false;
   return true;
@@ -136,7 +148,7 @@ export function payloadFor(action: Action, form: FormState, item: QueueItem): Re
   const scenes = action === 'reject' ? sceneComments(form, item) : [];
   if (scenes.length) return { scenes };
   if (item.kind === 'studio_unit' && action === 'approve') return { except: form.except ?? [] };
-  if (action === 'remake') return { key: form.remakeKey };
+  if (action === 'remake') return { remakes: itemComments(form, item) };
   if (action === 'answer') return { answer: form.answer };
   return {};
 }
@@ -152,8 +164,9 @@ export function commandPreview(action: Action, form: FormState, item: QueueItem)
       if (action === 'approve') return `crew approve-script ${d.key}`;
       if (action === 'publish') return `crew publish ${d.key}`;
       return `crew reject ${d.key} ${withScenes}`;
+    case 'studio_progress':
     case 'studio_unit':
-      if (action === 'remake') return `crew reject-studio ${d.course} ${d.unit} ${form.remakeKey ?? '<item key>'} ${note}`;
+      if (action === 'remake') return itemComments(form, item).map((r) => `crew reject-studio ${d.course} ${d.unit} ${r.key} ${r.comment}`).join('\n') || `crew reject-studio ${d.course} ${d.unit} <item key> <what must change>`;
       return `crew approve-studio ${d.course} ${d.unit}${form.except?.length ? ` except ${form.except.join(' ')}` : ''}`;
     case 'social_post':
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
