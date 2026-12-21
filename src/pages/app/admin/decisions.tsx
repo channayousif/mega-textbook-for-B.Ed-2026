@@ -18,22 +18,23 @@ function ExtLink({ href, children }: { href: string; children: React.ReactNode }
   return <a href={href} target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>{children}</a>;
 }
 
-/** The scenes of a teaser, each with a comment box under it while a decision can be taken. */
-function SceneTable({ item, form, setForm, canComment }: { item: QueueItem; form: Form; setForm: (f: Form) => void; canComment: boolean }): React.ReactElement | null {
+/**
+ * The scenes of a teaser, each with a comment box under it while a decision can be taken. Stacked
+ * blocks, not a table: on a phone a table cut off the spoken line and the comment boxes.
+ */
+function SceneList({ item, form, setForm, canComment }: { item: QueueItem; form: Form; setForm: (f: Form) => void; canComment: boolean }): React.ReactElement | null {
   const d = item.details;
   const locale = d.locale === 'en' ? 'en' : 'ur';
   if (!d.shots?.length) return null;
-  return <div className="table-scroll" tabIndex={0} role="region" aria-label="Scenes table"><table>
-    <thead><tr><th>Shot</th><th>What we see</th><th>Spoken line ({locale})</th></tr></thead>
-    <tbody>{d.shots.map((s: any) => <React.Fragment key={s.n}>
-      <tr><td>{s.n} {s.beat}</td><td>{s.visual}</td><td dir={locale === 'ur' ? 'rtl' : 'ltr'} lang={locale}>{s.line}</td></tr>
-      {canComment && <tr><td colSpan={3}>
-        <label style={{ display: 'block' }}>Comment on shot {s.n}
-          <textarea className="input" style={{ width: '100%' }} rows={1} maxLength={300} dir="auto" value={form.scenes[s.n] ?? ''}
-            onChange={(e) => setForm({ ...form, scenes: { ...form.scenes, [s.n]: e.target.value } })} /></label>
-      </td></tr>}
-    </React.Fragment>)}</tbody>
-  </table></div>;
+  return <ol style={{ listStyle: 'none', padding: 0 }} aria-label="Scenes">{d.shots.map((s: any) => <li key={s.n} className="margin-bottom--md" style={{ borderTop: '1px solid var(--ifm-color-emphasis-300)', paddingTop: '0.5rem' }}>
+    <strong>Shot {s.n} {s.beat}</strong>
+    <div>What we see: {s.visual}</div>
+    <div>Spoken line ({locale}):</div>
+    <p className="margin-bottom--sm" dir={locale === 'ur' ? 'rtl' : 'ltr'} lang={locale}>{s.line}</p>
+    {canComment && <label style={{ display: 'block' }}>Comment on shot {s.n}
+      <textarea className="input" style={{ display: 'block', width: '100%' }} rows={2} maxLength={300} dir="auto" value={form.scenes[s.n] ?? ''}
+        onChange={(e) => setForm({ ...form, scenes: { ...form.scenes, [s.n]: e.target.value } })} /></label>}
+  </li>)}</ol>;
 }
 
 /** The scene comments stored with a decision. */
@@ -47,13 +48,13 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
   const d = item.details;
   if (item.kind === 'teaser_script') return <>
     <p className="margin-bottom--sm">Recipe {d.recipe ?? 'unknown'}; QG0 {d.qg0 ?? 'not run'}.</p>
-    <SceneTable item={item} form={form} setForm={setForm} canComment={canComment} />
+    <SceneList item={item} form={form} setForm={setForm} canComment={canComment} />
     {d.sources?.length > 0 && <p>Sources: {d.sources.map((s: string) => <code key={s}>{s}</code>).reduce((a: React.ReactNode[], c: React.ReactNode, i: number) => (i ? [...a, ', ', c] : [c]), [])}</p>}
   </>;
   if (item.kind === 'short') return <>
     {d.notes?.length > 0 ? <><p><strong>Review notes</strong></p><ul>{d.notes.map((n: string, i: number) => <li key={i}>{n}</li>)}</ul></> : <p>No review notes.</p>}
     {d.qa1 && <p>QG1: {d.qa1}</p>}
-    <SceneTable item={item} form={form} setForm={setForm} canComment={canComment} />
+    <SceneList item={item} form={form} setForm={setForm} canComment={canComment} />
   </>;
   if (item.kind === 'studio_unit' || item.kind === 'studio_progress') {
     const decide = item.kind === 'studio_unit';
