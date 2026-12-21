@@ -32,12 +32,17 @@ export const ACTIONS = {
 /** Actions that need a note saying what must change. */
 export const NOTE_ACTIONS = ['reject', 'remake'];
 
+/** One row per scene of a teaser script, as the page lists them and the owner comments on them. */
+function shotRows(s, locale) {
+  const narration = s?.locales?.[locale]?.narration ?? [];
+  return (s?.shots ?? []).map((sh, i) => ({ n: sh.n, beat: sh.beat, visual: sh.visual, line: narration[i] ?? '' }));
+}
+
 function teaserScriptItem(key, { teaserItem, script, shaOf }) {
   const item = teaserItem(key);
   const id = key.replace(/-(ur|en)$/, '');
   const s = script(id);
   const locale = item?.locale ?? 'ur';
-  const narration = s?.locales?.[locale]?.narration ?? [];
   return {
     item_key: `teaser-script:${key}`, kind: 'teaser_script',
     title: `Teaser script: ${s?.title?.en ?? course(key)}`,
@@ -45,7 +50,7 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
     details: {
       key, locale, recipe: s?.recipe ? `${s.recipe.name}@${s.recipe.version}` : null,
       qg0: item?.gates?.qg0?.verdict ?? null,
-      shots: (s?.shots ?? []).map((sh, i) => ({ n: sh.n, beat: sh.beat, visual: sh.visual, line: narration[i] ?? '' })),
+      shots: shotRows(s, locale),
       end_card: s?.locales?.[locale]?.end_card ?? null,
       sources: s?.sources ?? [],
     },
@@ -56,15 +61,17 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
   };
 }
 
-function shortItem(key, { teaserItem }) {
+function shortItem(key, { teaserItem, script }) {
   const item = teaserItem(key);
   const id = item?.youtube_id;
+  const locale = item?.locale ?? 'ur';
   return {
     item_key: `short:${key}`, kind: 'short',
-    title: `Private Short: ${course(key)} (${item?.locale ?? 'ur'})`,
+    title: `Private Short: ${course(key)} (${locale})`,
     summary: 'Watch the private Short, then publish it or hold it with a note.',
     details: {
-      key, youtube_id: id ?? null,
+      key, youtube_id: id ?? null, locale,
+      shots: shotRows(script?.(key.replace(/-(ur|en)$/, '')), locale),
       notes: item ? teaserNotes(item) : [],
       qa1: item?.gates?.qa1?.notes ?? null,
       qa3: item?.gates?.qa3?.notes ?? null,
@@ -208,7 +215,7 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
     ...(owner.scripts ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf })),
-    ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem })),
+    ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem, script })),
     ...watch.map((k) => studioUnitItem(k, { studioLedger })),
     ...studioProgressItems(studioLedgers, watch),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
@@ -222,6 +229,15 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
 }
 
 const oneLine = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
+
+/** The note a rejected teaser carries: the general note, then each commented scene of this item. */
+function withScenes(note, payload, details) {
+  const shots = new Set((details.shots ?? []).map((sh) => sh.n));
+  const scenes = (Array.isArray(payload.scenes) ? payload.scenes : [])
+    .filter((x) => shots.has(x?.n) && oneLine(x.comment))
+    .map((x) => `Shot ${x.n}: ${oneLine(x.comment)}`);
+  return [note, ...scenes].join(' | ');
+}
 
 /**
  * The crew command a decision runs (`crew.mjs cmd`), or throws when the decision does not fit the
@@ -243,7 +259,7 @@ export function commandFor(decision, item) {
       if (!KEY_RE.test(d.key)) throw new Error(`bad key ${d.key}`);
       if (action === 'approve') return `crew approve-script ${d.key}`;
       if (action === 'publish') return `crew publish ${d.key}`;
-      return `crew reject ${d.key} ${note}`;
+      return `crew reject ${d.key} ${withScenes(note, payload, d)}`;
     case 'studio_unit': {
       const keys = new Set(d.items.map((i) => i.key));
       if (action === 'approve') {
