@@ -6067,6 +6067,159 @@
       "by": "claude",
       "notes": "Blank cards, no text or interface, modest dress. Whisper heard yalamu mein as ya uloomon mein, likely the words run together: listen at spot-check. Lecturer face differs slightly from shots 1 and 2."
      }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-12-21T17:05:13.997Z",
+     "artifact_id": "ad5f7c8f-fe9a-4be7-af8d-c9796d4b740c",
+     "media_id": "ad5f7c8f-fe9a-4be7-af8d-c9796d4b740c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-1-t2.mp4",
+     "sha256": "faa3019ee4b9eb9be0e7ae4f48486a2751a87a8701fb62807f193b9fb95f351e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک لا دو مطلب منع یا نفی جیسے کہ لا تفعول اور لا یعلوم",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blackboard is blank, no text or interface, speech matches the line. Owner to check at spot-check: back-row students are bare-headed and one or two read as young men in a womens college classroom."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-21T17:11:39.537Z",
+     "artifact_id": "8205cd26-3123-43c2-822e-7bc19abf9c8f",
+     "media_id": "8205cd26-3123-43c2-822e-7bc19abf9c8f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-4-t1.mp4",
+     "sha256": "e677f204d52839f6ef1c1f9931979de50cf1cdd51d05813613444d3bff44fc24",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تیسرا سٹیپ لا کے بعد مجزم فیل ہو تو منع جیسے کہ لا تو عالم مرفع ہو تو",
+      "missing": [
+       "تعلم"
+      ],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable STOP lettering on the red card held by the lecturer. Lecturer also differs (older, moustache, no beard). Speech matches apart from a likely run-together talam."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-21T17:18:20.823Z",
+     "artifact_id": "f7e085dd-0445-49bd-a6bd-6ef7eee74260",
+     "media_id": "f7e085dd-0445-49bd-a6bd-6ef7eee74260",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-5-t1.mp4",
+     "sha256": "068ed6fb906b246e83c2614a5a723db7e087e2442f1cbb2ffe86848489ceaa88",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا سٹیپ مرفو ہو تو نفی جیسے کہ لا یعلمو وہ نہیں جانتا یہ خبر ہے حکم نہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blank card and board, no text or interface, modest dress, speech matches. Lecturer is clean-shaven and older than in shot 1: owner to check identity drift."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-21T17:24:56.012Z",
+     "artifact_id": "a4b290e1-4b52-478d-92f1-2181300768e9",
+     "media_id": "a4b290e1-4b52-478d-92f1-2181300768e9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-6-t1.mp4",
+     "sha256": "5010fec1aee51508f294ad11fde61aabb5674fa880222c0d0e7a79c2db8d9157",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پانچوں سٹیپ مخاطب بدلے تو منع بدلتی ہے جیسے کہ لا تفعول لا تفعولو",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder overlay (record dot, lettering, corner brackets); replaced by take 2, an 82 percent crop."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-21T17:33:45.801Z",
+     "artifact_id": "c094f748-4adb-452a-91b0-f65073b62f5b",
+     "media_id": "c094f748-4adb-452a-91b0-f65073b62f5b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-7-t1.mp4",
+     "sha256": "c0be115723e585034c45fd99807179ff8a3f24edd23de1aa0cf1f6933e9b0ad9",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی ہر لا کو منع سمجھنا جیسے کہ لا یعلوم کو مت جانو کہنا خبر حکم بن گئی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blank cards and board, no text or interface, modest dress, speech matches. Lecturer is grey-haired, unlike shot 1: owner to check identity drift."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2026-12-21T17:37:50.203Z",
+     "artifact_id": "crop-of-t1",
+     "model": "veo_lite (t1 cropped 82% to remove a drawn viewfinder overlay)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-6-t2.mp4",
+     "sha256": "78e44cf1899365d83f489ec322660d546f8151a62cfc14d95c709ff22b5309dc",
+     "source": "crop",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "82 percent crop of take 1: overlay gone, blank board, no text, QG1 pass, audio copied from take 1 whose transcript matches. Several students are bare-headed."
+     }
     }
    ],
    "history": [
