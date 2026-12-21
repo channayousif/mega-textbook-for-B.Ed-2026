@@ -55,6 +55,10 @@ export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
 ];
 
+/** What the owner has typed on a card. `scenes` is keyed by shot number. */
+export type FormState = { note: string; except?: string[]; remakeKey?: string; answer?: string; scenes?: Record<number, string> };
+export type SceneComment = { n: number; comment: string };
+
 export const ACTION_LABEL: Record<Action, string> = {
   approve: 'Approve', reject: 'Reject', publish: 'Publish', remake: 'Remake one item', post: 'Post', answer: 'Answer',
 };
@@ -97,9 +101,30 @@ export function groupCards(items: QueueItem[], rows: DecisionRow[]): { kind: Ite
   })).filter((g) => g.cards.length > 0);
 }
 
+const oneLine = (s: string | undefined) => (s ?? '').replace(/\s+/g, ' ').trim();
+
+/** The scene comments typed on this item's scenes, in shot order. */
+export function sceneComments(form: FormState, item: QueueItem): SceneComment[] {
+  if (item.kind !== 'teaser_script' && item.kind !== 'short') return [];
+  return (item.details.shots ?? [])
+    .map((s: any) => ({ n: s.n as number, comment: oneLine(form.scenes?.[s.n]) }))
+    .filter((s: SceneComment) => s.comment);
+}
+
+/** The note stored with a decision. A rejection by scene comments alone still needs one. */
+export function noteFor(action: Action, form: FormState, item: QueueItem): string {
+  const note = form.note.trim();
+  const scenes = action === 'reject' ? sceneComments(form, item) : [];
+  if (!scenes.length || note.length >= 3) return note;
+  return `${note} Comments on shot ${scenes.map((s) => s.n).join(', ')}.`.trim();
+}
+
 /** Whether a button may be pressed with the current form state. */
-export function actionReady(action: Action, form: { note: string; except?: string[]; remakeKey?: string; answer?: string }, item: QueueItem): boolean {
-  if (NOTE_ACTIONS.includes(action) && form.note.trim().length < 3) return false;
+export function actionReady(action: Action, form: FormState, item: QueueItem): boolean {
+  const scenes = sceneComments(form, item);
+  // Approving or publishing would drop the comments without a word, so it is not offered.
+  if (scenes.length && action !== 'reject') return false;
+  if (NOTE_ACTIONS.includes(action) && form.note.trim().length < 3 && !scenes.some((s) => s.comment.length >= 3)) return false;
   if (action === 'remake' && !form.remakeKey) return false;
   if (action === 'answer' && !(item.details.options ?? []).includes(form.answer)) return false;
   if (action === 'approve' && item.kind === 'studio_unit' && (form.except?.length ?? 0) >= (item.details.items ?? []).length) return false;
@@ -107,25 +132,26 @@ export function actionReady(action: Action, form: { note: string; except?: strin
 }
 
 /** The payload record_owner_decision stores for an action. */
-export function payloadFor(action: Action, form: { except?: string[]; remakeKey?: string; answer?: string }, item: QueueItem): Record<string, unknown> {
+export function payloadFor(action: Action, form: FormState, item: QueueItem): Record<string, unknown> {
+  const scenes = action === 'reject' ? sceneComments(form, item) : [];
+  if (scenes.length) return { scenes };
   if (item.kind === 'studio_unit' && action === 'approve') return { except: form.except ?? [] };
   if (action === 'remake') return { key: form.remakeKey };
   if (action === 'answer') return { answer: form.answer };
   return {};
 }
 
-const oneLine = (s: string | undefined) => (s ?? '').replace(/\s+/g, ' ').trim();
-
 /** Preview of the crew command (mirror of owner-queue.mjs commandFor), for the copy fallback. */
-export function commandPreview(action: Action, form: { note: string; except?: string[]; remakeKey?: string; answer?: string }, item: QueueItem): string {
+export function commandPreview(action: Action, form: FormState, item: QueueItem): string {
   const d = item.details;
-  const note = oneLine(form.note) || '<what must change>';
+  const note = oneLine(noteFor(action, form, item)) || '<what must change>';
+  const withScenes = [note, ...sceneComments(form, item).map((s) => `Shot ${s.n}: ${s.comment}`)].join(' | ');
   switch (item.kind) {
     case 'teaser_script':
     case 'short':
       if (action === 'approve') return `crew approve-script ${d.key}`;
       if (action === 'publish') return `crew publish ${d.key}`;
-      return `crew reject ${d.key} ${note}`;
+      return `crew reject ${d.key} ${withScenes}`;
     case 'studio_unit':
       if (action === 'remake') return `crew reject-studio ${d.course} ${d.unit} ${form.remakeKey ?? '<item key>'} ${note}`;
       return `crew approve-studio ${d.course} ${d.unit}${form.except?.length ? ` except ${form.except.join(' ')}` : ''}`;

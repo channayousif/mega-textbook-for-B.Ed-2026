@@ -3,7 +3,7 @@
  * payloads and the copy-command preview (mirror of scripts/crew/owner-queue.mjs commandFor).
  */
 import { describe, it, expect } from 'vitest';
-import { groupCards, actionReady, payloadFor, commandPreview, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
+import { groupCards, actionReady, payloadFor, commandPreview, noteFor, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
 
 const item = (over) => ({
   item_key: 'short:efmp-406-ur', kind: 'short', title: 'Private Short: EFMP-406 (ur)', summary: null,
@@ -68,6 +68,28 @@ describe('commandPreview', () => {
     expect(commandPreview('approve', f({ except: ['t3-en-audio-p1'] }), studio)).toBe('crew approve-studio EFMP-301 4 except t3-en-audio-p1');
     expect(commandPreview('remake', f({ note: 'register', remakeKey: 't2-ur-video' }), studio)).toBe('crew reject-studio EFMP-301 4 t2-ur-video register');
     expect(commandPreview('answer', f({ answer: 'hold' }), question)).toBe('C-040 hold');
+  });
+});
+
+describe('scene comments', () => {
+  const short = item({ details: { key: 'efmp-406-ur', shots: [{ n: 1 }, { n: 2 }, { n: 4 }] } });
+  const f = (over = {}) => ({ note: '', except: [], remakeKey: '', answer: '', scenes: {}, ...over });
+  const typed = f({ scenes: { 4: ' wrong\nbook ', 2: 'line is too long', 3: '  ' } });
+
+  it('a scene comment is enough to reject, and blocks publishing', () => {
+    expect(actionReady('reject', typed, short)).toBe(true);
+    expect(actionReady('publish', typed, short)).toBe(false);
+    expect(actionReady('reject', f({ scenes: { 2: 'x' } }), short)).toBe(false);
+    expect(actionReady('publish', f({ scenes: { 2: '  ' } }), short)).toBe(true);
+  });
+  it('stores the comments in shot order with a note the database accepts', () => {
+    expect(payloadFor('reject', typed, short)).toEqual({ scenes: [{ n: 2, comment: 'line is too long' }, { n: 4, comment: 'wrong book' }] });
+    expect(noteFor('reject', typed, short)).toBe('Comments on shot 2, 4.');
+    expect(noteFor('reject', f({ note: 'redo the ending', scenes: typed.scenes }), short)).toBe('redo the ending');
+    expect(payloadFor('reject', f({ note: 'too dark' }), short)).toEqual({});
+  });
+  it('previews the command the crew will run', () => {
+    expect(commandPreview('reject', typed, short)).toBe('crew reject efmp-406-ur Comments on shot 2, 4. | Shot 2: line is too long | Shot 4: wrong book');
   });
 });
 

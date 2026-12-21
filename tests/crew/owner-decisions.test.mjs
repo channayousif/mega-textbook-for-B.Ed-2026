@@ -88,6 +88,18 @@ test('commandFor builds the exact crew command', () => {
   assert.equal(commandFor({ action: 'answer', payload: { answer: 'merge' } }, q['crew-q:C-040']), 'C-040 merge');
 });
 
+test('a Short lists its scenes, and scene comments join the reject note', () => {
+  const script = (id) => (id === 'efmp-406' ? { shots: [{ n: 1, beat: 'hook', visual: 'v1' }, { n: 2, beat: 'beat', visual: 'v2' }], locales: { ur: { narration: ['ایک', 'دو'] } } } : SCRIPT);
+  const q = byKey(buildOwnerQueue(readers({ script })));
+  const short = q['short:efmp-406-ur'];
+  assert.deepEqual(short.details.shots[1], { n: 2, beat: 'beat', visual: 'v2', line: 'دو' });
+  assert.equal(short.details.locale, 'ur');
+  assert.equal(short.digest, 'DQxspPM4QmE');
+  const payload = { scenes: [{ n: 2, comment: 'face is\n soft' }, { n: 9, comment: 'no such shot' }, { n: 1, comment: ' ' }] };
+  assert.equal(commandFor({ action: 'reject', note: 'Comments on shot 2.', payload }, short), 'crew reject efmp-406-ur Comments on shot 2. | Shot 2: face is soft');
+  assert.equal(commandFor({ action: 'reject', note: 'redo', payload: {} }, q['teaser-script:giss-401-ur']), 'crew reject giss-401-ur redo');
+});
+
 test('commandFor refuses decisions that do not fit the item', () => {
   const q = byKey(buildOwnerQueue(readers()));
   assert.throws(() => commandFor({ action: 'reject', note: '' }, q['short:efmp-406-ur']), /needs a note/);

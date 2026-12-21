@@ -6,34 +6,55 @@ import AppDashboardShell from '@site/src/components/AppDashboardShell';
 import { PageHeader } from '@site/src/components/ui';
 import { getSupabase } from '@site/src/lib/supabase';
 import {
-  ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, actionReady, commandPreview, groupCards, minutesSince, payloadFor,
-  type Action, type Card, type DecisionRow, type QueueItem,
+  ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, actionReady, commandPreview, groupCards, minutesSince, noteFor, payloadFor,
+  type Action, type Card, type DecisionRow, type QueueItem, type SceneComment,
 } from '@site/src/lib/ownerDecisions';
 
-type Form = { note: string; except: string[]; remakeKey: string; answer: string };
-const emptyForm = (): Form => ({ note: '', except: [], remakeKey: '', answer: '' });
+type Form = { note: string; except: string[]; remakeKey: string; answer: string; scenes: Record<number, string> };
+const emptyForm = (): Form => ({ note: '', except: [], remakeKey: '', answer: '', scenes: {} });
 
 // Underlined so a link inside crew-written text is not told apart by colour alone (axe link-in-text-block).
 function ExtLink({ href, children }: { href: string; children: React.ReactNode }): React.ReactElement {
   return <a href={href} target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>{children}</a>;
 }
 
+/**
+ * The scenes of a teaser, each with a comment box under it while a decision can be taken. Stacked
+ * blocks, not a table: on a phone a table cut off the spoken line and the comment boxes.
+ */
+function SceneList({ item, form, setForm, canComment }: { item: QueueItem; form: Form; setForm: (f: Form) => void; canComment: boolean }): React.ReactElement | null {
+  const d = item.details;
+  const locale = d.locale === 'en' ? 'en' : 'ur';
+  if (!d.shots?.length) return null;
+  return <ol style={{ listStyle: 'none', padding: 0 }} aria-label="Scenes">{d.shots.map((s: any) => <li key={s.n} className="margin-bottom--md" style={{ borderTop: '1px solid var(--ifm-color-emphasis-300)', paddingTop: '0.5rem' }}>
+    <strong>Shot {s.n} {s.beat}</strong>
+    <div>What we see: {s.visual}</div>
+    <div>Spoken line ({locale}):</div>
+    <p className="margin-bottom--sm" dir={locale === 'ur' ? 'rtl' : 'ltr'} lang={locale}>{s.line}</p>
+    {canComment && <label style={{ display: 'block' }}>Comment on shot {s.n}
+      <textarea className="input" style={{ display: 'block', width: '100%' }} rows={2} maxLength={300} dir="auto" value={form.scenes[s.n] ?? ''}
+        onChange={(e) => setForm({ ...form, scenes: { ...form.scenes, [s.n]: e.target.value } })} /></label>}
+  </li>)}</ol>;
+}
+
+/** The scene comments stored with a decision. */
+function SceneNotes({ scenes }: { scenes?: SceneComment[] }): React.ReactElement | null {
+  if (!scenes?.length) return null;
+  return <ul>{scenes.map((s) => <li key={s.n} dir="auto">Shot {s.n}: {s.comment}</li>)}</ul>;
+}
+
 /** What the owner needs to see to decide, per kind. */
-function Details({ item, form, setForm }: { item: QueueItem; form: Form; setForm: (f: Form) => void }): React.ReactElement | null {
+function Details({ item, form, setForm, canComment }: { item: QueueItem; form: Form; setForm: (f: Form) => void; canComment: boolean }): React.ReactElement | null {
   const d = item.details;
   if (item.kind === 'teaser_script') return <>
     <p className="margin-bottom--sm">Recipe {d.recipe ?? 'unknown'}; QG0 {d.qg0 ?? 'not run'}.</p>
-    <div className="table-scroll" tabIndex={0} role="region" aria-label="Details table"><table>
-      <thead><tr><th>Shot</th><th>What we see</th><th>Spoken line ({d.locale})</th></tr></thead>
-      <tbody>{(d.shots ?? []).map((s: any) => <tr key={s.n}>
-        <td>{s.n} {s.beat}</td><td>{s.visual}</td><td dir={d.locale === 'ur' ? 'rtl' : 'ltr'} lang={d.locale}>{s.line}</td>
-      </tr>)}</tbody>
-    </table></div>
+    <SceneList item={item} form={form} setForm={setForm} canComment={canComment} />
     {d.sources?.length > 0 && <p>Sources: {d.sources.map((s: string) => <code key={s}>{s}</code>).reduce((a: React.ReactNode[], c: React.ReactNode, i: number) => (i ? [...a, ', ', c] : [c]), [])}</p>}
   </>;
   if (item.kind === 'short') return <>
     {d.notes?.length > 0 ? <><p><strong>Review notes</strong></p><ul>{d.notes.map((n: string, i: number) => <li key={i}>{n}</li>)}</ul></> : <p>No review notes.</p>}
     {d.qa1 && <p>QG1: {d.qa1}</p>}
+    <SceneList item={item} form={form} setForm={setForm} canComment={canComment} />
   </>;
   if (item.kind === 'studio_unit' || item.kind === 'studio_progress') {
     const decide = item.kind === 'studio_unit';
@@ -83,6 +104,7 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
   const [form, setForm] = useState<Form>(emptyForm);
   const [copied, setCopied] = useState('');
   const needsNote = item.actions.some((a) => a === 'reject' || a === 'remake');
+  const hasShots = (item.kind === 'teaser_script' || item.kind === 'short') && (item.details.shots?.length ?? 0) > 0;
   const previewAction = item.actions.find((a) => actionReady(a, form, item)) ?? item.actions[0];
   async function copy(): Promise<void> {
     const text = previewAction ? commandPreview(previewAction, form, item) : '';
@@ -92,17 +114,19 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
     <h3>{item.title}</h3>
     {item.summary && <p>{item.summary}</p>}
     {item.links.length > 0 && <p>{item.links.map((l) => <span key={l.url} className="margin-right--md"><ExtLink href={l.url}>{l.label}</ExtLink></span>)}</p>}
-    <Details item={item} form={form} setForm={setForm} />
+    <Details item={item} form={form} setForm={setForm} canComment={canDecide} />
     {decision && <div className={`alert alert--${decision.status === 'refused' ? 'danger' : decision.status === 'applied' ? 'success' : 'info'}`} role="status">
       <strong>{ACTION_LABEL[decision.action]}</strong>{decision.note ? `: ${decision.note}` : ''}. {STATUS_TEXT[decision.status]}
+      <SceneNotes scenes={decision.payload?.scenes} />
       {decision.result && <><br /><span>Crew: {decision.result}</span></>}
       {decision.status === 'queued' && <><br /><button className="button button--sm button--secondary margin-top--sm" disabled={busy} onClick={() => void onWithdraw(decision.id)}>Withdraw</button></>}
     </div>}
     {canDecide && item.kind !== 'pack_gate' && <div className="work-form">
-      {needsNote && <label htmlFor={`note-${item.item_key}`}>Note (needed to reject or remake: what must change)
+      {needsNote && <label htmlFor={`note-${item.item_key}`}>{hasShots ? 'General note (to reject, write here or under a scene)' : 'Note (needed to reject or remake: what must change)'}
         <textarea className="input" id={`note-${item.item_key}`} rows={2} maxLength={1000} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>}
       {item.kind === 'crew_question' && <label htmlFor={`note-${item.item_key}`}>Note (optional)
         <input className="input" id={`note-${item.item_key}`} maxLength={1000} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>}
+      {hasShots && Object.values(form.scenes).some((c) => c.trim()) && <p>Reject sends your scene comments. To approve or publish, clear them first.</p>}
       <div>
         {item.actions.map((a) => <button key={a} className={`button button--sm margin-right--sm ${a === 'reject' || a === 'remake' ? 'button--secondary' : 'button--primary'}`}
           disabled={busy || !actionReady(a, form, item)}
@@ -140,7 +164,7 @@ function Decisions(): React.ReactElement {
     const db = await getSupabase(); if (!db) return false;
     setBusy(true); setError(''); setNotice('');
     const { error: e } = await db.rpc('record_owner_decision', {
-      p_item_key: item.item_key, p_action: action, p_note: form.note.trim() || null, p_payload: payloadFor(action, form, item),
+      p_item_key: item.item_key, p_action: action, p_note: noteFor(action, form, item) || null, p_payload: payloadFor(action, form, item),
     });
     setBusy(false);
     if (e) { setError(e.message); return false; }
@@ -182,7 +206,7 @@ function Decisions(): React.ReactElement {
         <thead><tr><th>When</th><th>Item</th><th>Decision</th><th>Result</th></tr></thead>
         <tbody>{recent.map((r) => <tr key={r.id}>
           <td>{new Date(r.decided_at).toLocaleString()}</td><td>{r.title ?? r.item_key}</td>
-          <td>{ACTION_LABEL[r.action]}{r.note ? `: ${r.note}` : ''}</td><td>{r.status}{r.result ? `: ${r.result}` : ''}</td>
+          <td>{ACTION_LABEL[r.action]}{r.note ? `: ${r.note}` : ''}<SceneNotes scenes={r.payload?.scenes} /></td><td>{r.status}{r.result ? `: ${r.result}` : ''}</td>
         </tr>)}</tbody>
       </table></div>
     </section>}
