@@ -5971,14 +5971,104 @@
    "id": "guhq-400",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-17",
+     "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-21T15:49:31.928Z",
+     "artifact_id": "bea87edd-d52a-45b2-baa3-6219d73b4c5d",
+     "media_id": "bea87edd-d52a-45b2-baa3-6219d73b4c5d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-1-t1.mp4",
+     "sha256": "0f9079165fca6f81fca39524f6b7d34e9f6c95cf3a817833700be683f1236be7",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک لا دو مطلب منع یا نفی جیسے کہ لا تفعول اور لا یعلوم",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable writing on the blackboard (B.ED plus Arabic-style script) behind the presenter; speech, dress and setting are otherwise good."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-21T15:55:42.196Z",
+     "artifact_id": "b6227806-8b54-487a-8776-cd2e99de8eb9",
+     "media_id": "b6227806-8b54-487a-8776-cd2e99de8eb9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-2-t1.mp4",
+     "sha256": "2d03e244ab9025e0f7723f8d133d47c2035742861acf8afd15b56276aacc85d8",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پہلا سٹیپ فیل کے شروع کا حرف شخص بتاتا ہے جیسے کہ یہ علم وہ جانتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Blank notebooks, no text or interface, modest dress, lecturer mouth closed; transcript matches the line."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-21T16:03:09.171Z",
+     "artifact_id": "0cb09110-b8f8-482a-9ae2-14b7b99ababd",
+     "media_id": "0cb09110-b8f8-482a-9ae2-14b7b99ababd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-3-t1.mp4",
+     "sha256": "af7cacae87d36d98ac569f2bda5a2f8652a2868b27a8225cd8aadb13266391ba",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "دوسرا سٹیپ تین موڈز ہیں آخری حرکت دیکھیں جیسے کہ یہ علوموں میں ذمہ ہے تو مرفو",
+      "missing": [
+       "یعلم"
+      ],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blank cards, no text or interface, modest dress. Whisper heard yalamu mein as ya uloomon mein, likely the words run together: listen at spot-check. Lecturer face differs slightly from shots 1 and 2."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6012,6 +6102,10 @@
      "state": "scripted",
      "at": "2026-12-15T21:29:05.978Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-21T15:31:14.265Z"
     }
    ],
    "script_sha256": "de6473a6e8c0647cdb2ffca338f2f27a445382c6e82a888815dbb565b1665acb"
