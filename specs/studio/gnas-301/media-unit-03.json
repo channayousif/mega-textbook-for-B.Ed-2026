@@ -1213,7 +1213,8 @@
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
    "youtube_id": "fP-E-FjaIOc",
    "uploaded_at": "2026-11-28T20:09:39Z",
-   "published_at": "2026-12-10T01:33:18Z"
+   "published_at": "2026-12-10T01:33:18Z",
+   "blocked": "Follow new instructions debranding and our four character cast"
   },
   {
    "state": "placed",
@@ -1484,6 +1485,30 @@
    "file": "~/studio-media/gnas-301/unit-03/topic-01/t1-ur-studyguide.md",
    "sha256": "c4be9fab154742d50cf721301fd7cc418372d54eadf0097cc0c2fca3136876f6",
    "asset_path": "/studio/gnas-301/unit-03/topic-01/studyguide.ur.md"
+  },
+  {
+   "state": "generated",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-21T19:50:11.063Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-21T19:50:11.118Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "part": 2,
+   "title": "ہوا، شور اور ماحولیاتی خطرات: یونٹ کا جائزہ",
+   "alt": "یونٹ کا جائزہ: ہوا کی آلودگی، شور کی آلودگی، خطرات اور خطرے کا انتظام ایک دوسرے سے کیسے جڑتے ہیں۔",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
+   "key": "t1-ur-video-p2",
+   "artifact_id": "85e18343-2f13-41e2-9f23-230c8e6d4072"
   }
  ]
 }
