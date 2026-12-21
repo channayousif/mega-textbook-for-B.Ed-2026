@@ -38,6 +38,8 @@ Env loading: `.env.local` supplies `DOCUSAURUS_SUPABASE_URL`, `DOCUSAURUS_SUPABA
 
 Commands:
 - `npm start` / `npm run build` - run prestart hooks (`build-content-index`, `report-content-status`) automatically
+  `npm run build` also writes the Pagefind search index to `build/pagefind/` (postbuild, `scripts/build-search-index.mjs`);
+  search works only on a built site (`npm run serve`), not under `npm start`
 - `npm test` - vitest unit tests (`npm test -- <file>` for a focused run)
 - `npm run test:rls` - RLS tests; needs live Supabase + service-role key; config refuses to run unconfigured (no silent skip)
 - `npm run test:e2e` - Playwright; needs build + browsers

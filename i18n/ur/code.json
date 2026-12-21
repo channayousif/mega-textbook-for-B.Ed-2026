@@ -487,5 +487,32 @@
   "nav.profileOf": {
     "message": "آپ کی پروفائل: {name}",
     "description": "Mobile navbar avatar link label (Feature 034 T014)"
+  },
+  "search.placeholder": {
+    "message": "کتاب میں تلاش کریں"
+  },
+  "search.label": {
+    "message": "تلاش"
+  },
+  "search.loading": {
+    "message": "تلاش ہو رہی ہے..."
+  },
+  "search.none": {
+    "message": "کوئی نتیجہ نہیں ملا"
+  },
+  "search.failed": {
+    "message": "تلاش لوڈ نہیں ہو سکی۔ اپنا انٹرنیٹ دیکھیں اور دوبارہ کوشش کریں۔"
+  },
+  "search.retry": {
+    "message": "دوبارہ کوشش کریں"
+  },
+  "search.seeAll": {
+    "message": "تمام نتائج دیکھیں"
+  },
+  "search.resultsCount": {
+    "message": "{count} نتائج دکھائے گئے"
+  },
+  "search.pageTitle": {
+    "message": "کتاب میں تلاش کریں"
   }
 }
