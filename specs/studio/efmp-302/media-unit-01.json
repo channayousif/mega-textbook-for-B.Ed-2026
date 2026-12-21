@@ -946,7 +946,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-03/mindmap.en.json"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -988,6 +988,12 @@
      "date": "2026-11-28",
      "notes": "Faithful to the Urdu topic: the Hyderabad science teacher reading a professional journal, the dress-and-punctuality misconception, the four dimensions, pedagogical content knowledge with the spoken-drill example, the accountability/autonomy/collegiality balance, and the practicum code-of-conduct or association-membership task. Hooks kept in English as ruled.",
      "urdu_flag": "Transcript came back in Devanagari, so exact Urdu wording was not checked; listen for register."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-21",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U and the EFMP-302 Urdu course playlist PLGWWZPfXDmec. Embed not browser-checked (no local build in crew jobs)."
     }
    },
    "history": [
@@ -1014,6 +1020,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-28T03:08:20.799Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-21T16:19:38.154Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-21T16:23:33.643Z"
     }
    ],
    "topic": 3,
@@ -1029,7 +1043,9 @@
    "file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-ur-audio-p1.m4a",
    "sha256": "e43613226ebe3bd80cc41788303c9c388d23431522ad53773915522f968efbcf",
    "encoded_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-ur-audio-p1.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-03/t3-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "CBogVQgu9sA",
+   "uploaded_at": "2026-12-21T16:19:38Z"
   },
   {
    "state": "qa2-pass",
