@@ -240,3 +240,12 @@ test('the draft brief follows the current recipe (teaser@5) and the assemble bri
   // a course draft carries no licence-heading text
   assert.doesNotMatch(mediaTask({ stage: 'teaser_script', course: 'GQUR-300' }), /"heading"/);
 });
+
+test('a remake asked on a finished unit still gets a job', async () => {
+  const { studioNeeds } = await import('../../scripts/crew/media.mjs');
+  const units = [{ course: 'EFMP-301', unit: 4, items: [{ key: 'a', state: 'qa3-pass', kind: 'video' }] }];
+  assert.equal(studioNeeds(units).jobs.filter((j) => j.stage === 'studio_media').length, 0);
+  const { jobs, owner } = studioNeeds(units, { approvals: { studioRejects: { 'EFMP-301#4': { a: { note: 'redo' } } } } });
+  assert.deepEqual(jobs.map((j) => [j.course, j.unit, j.stage]), [['EFMP-301', 4, 'studio_media']]);
+  assert.deepEqual(owner.watch, []);
+});

@@ -3,7 +3,7 @@
  * payloads and the copy-command preview (mirror of scripts/crew/owner-queue.mjs commandFor).
  */
 import { describe, it, expect } from 'vitest';
-import { groupCards, actionReady, payloadFor, commandPreview, noteFor, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
+import { groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
 
 const item = (over) => ({
   item_key: 'short:efmp-406-ur', kind: 'short', title: 'Private Short: EFMP-406 (ur)', summary: null,
@@ -42,11 +42,12 @@ describe('groupCards', () => {
 
 describe('actionReady and payloadFor', () => {
   const f = (over = {}) => ({ note: '', except: [], remakeKey: '', answer: '', ...over });
-  it('reject and remake need a note; remake needs an item', () => {
+  it('reject needs a note; remake needs a comment on an item', () => {
     expect(actionReady('reject', f(), item({}))).toBe(false);
     expect(actionReady('reject', f({ note: 'too dark' }), item({}))).toBe(true);
     expect(actionReady('remake', f({ note: 'redo it' }), studio)).toBe(false);
-    expect(actionReady('remake', f({ note: 'redo it', remakeKey: 't2-ur-video' }), studio)).toBe(true);
+    expect(actionReady('remake', f({ items: { 't2-ur-video': 'redo it' } }), studio)).toBe(true);
+    expect(actionReady('remake', f({ items: { 't2-ur-video': 'x' } }), studio)).toBe(false);
   });
   it('approving a unit cannot keep every item private', () => {
     expect(actionReady('approve', f({ except: ['t2-ur-video', 't3-en-audio-p1'] }), studio)).toBe(false);
@@ -66,7 +67,7 @@ describe('commandPreview', () => {
     expect(commandPreview('publish', f(), item({}))).toBe('crew publish efmp-406-ur');
     expect(commandPreview('reject', f({ note: 'soft\nface' }), item({}))).toBe('crew reject efmp-406-ur soft face');
     expect(commandPreview('approve', f({ except: ['t3-en-audio-p1'] }), studio)).toBe('crew approve-studio EFMP-301 4 except t3-en-audio-p1');
-    expect(commandPreview('remake', f({ note: 'register', remakeKey: 't2-ur-video' }), studio)).toBe('crew reject-studio EFMP-301 4 t2-ur-video register');
+    expect(commandPreview('remake', f({ items: { 't2-ur-video': 'register' } }), studio)).toBe('crew reject-studio EFMP-301 4 t2-ur-video register');
     expect(commandPreview('answer', f({ answer: 'hold' }), question)).toBe('C-040 hold');
   });
 });
@@ -90,6 +91,22 @@ describe('scene comments', () => {
   });
   it('previews the command the crew will run', () => {
     expect(commandPreview('reject', typed, short)).toBe('crew reject efmp-406-ur Comments on shot 2, 4. | Shot 2: line is too long | Shot 4: wrong book');
+  });
+});
+
+describe('Study Studio item comments', () => {
+  const progress = item({ item_key: 'studio-progress:EFMP-302#1', kind: 'studio_progress', actions: ['remake'], details: { course: 'EFMP-302', unit: 1, items: [{ key: 'a' }, { key: 'b' }] } });
+  const typed = { note: '', except: [], items: { b: ' music too loud ', a: 'wrong\nterm', gone: 'x' } };
+
+  it('sends every commented item of a unit still being made', () => {
+    expect(itemComments(typed, progress)).toEqual([{ key: 'a', comment: 'wrong term' }, { key: 'b', comment: 'music too loud' }]);
+    expect(actionReady('remake', typed, progress)).toBe(true);
+    expect(payloadFor('remake', typed, progress)).toEqual({ remakes: [{ key: 'a', comment: 'wrong term' }, { key: 'b', comment: 'music too loud' }] });
+    expect(noteFor('remake', typed, progress)).toBe('Remake requested: a, b.');
+    expect(commandPreview('remake', typed, progress).split('\n')).toHaveLength(2);
+  });
+  it('does not offer approval while comments are typed', () => {
+    expect(actionReady('approve', { note: '', except: [], items: { 't2-ur-video': 'redo' } }, studio)).toBe(false);
   });
 });
 
