@@ -1,0 +1,28 @@
+{
+ "course": "GISS-401",
+ "unit": 7,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Professional ethics", "definition": "The set of standards of right conduct for the members of a profession while they do their work, such as how a teacher treats pupils. For a Muslim teacher it is akhlaq at work." },
+    { "term": "Ethics", "definition": "The study of right and wrong conduct. Professional ethics applies standards of right conduct to the work of a profession." },
+    { "term": "Amanah", "definition": "A trust: something placed in a person's care, which they must look after and hand back as it is due. The word also names the quality of being trustworthy." },
+    { "term": "Akhlaq", "definition": "The moral character Islam builds, including truthfulness, justice, honesty and patience. Professional ethics, for a Muslim teacher, is akhlaq at work." },
+    { "term": "Educational leadership", "definition": "Guiding the people and work of a school, or of a part of it, towards good learning. It is guided by justice, consultation, trustworthiness, mercy and accountability." },
+    { "term": "Consultation (shura)", "definition": "A value of Islamic leadership: the leader hears the people who will carry out a decision, as the Qur'an praises believers whose affair is determined by consultation (42:38)." },
+    { "term": "Role model", "definition": "A person whose conduct others copy. Every teacher is a role model, whether they intend to be or not." },
+    { "term": "Accountability", "definition": "A value of Islamic leadership: a leader answers for the people in their care, to Allah and to the people themselves, and admits and puts right a mistake." }
+   ],
+   "ur": [
+    { "term": "پیشہ ورانہ اخلاقیات", "definition": "درست طرزِ عمل کے ان معیارات کا مجموعہ جو کسی پیشے کے افراد کے لیے ان کے کام کے دوران ہوتے ہیں، جیسے استاد شاگردوں سے کیسا سلوک کرے۔ مسلمان استاد کے لیے یہی کام کے دوران اخلاق ہے۔" },
+    { "term": "اخلاقیات", "definition": "درست اور غلط طرزِ عمل کا مطالعہ۔ پیشہ ورانہ اخلاقیات درست طرزِ عمل کے معیارات کو پیشے کے کام پر لاگو کرتی ہیں۔" },
+    { "term": "امانت", "definition": "بھروسے پر سونپی ہوئی چیز: وہ چیز جو کسی شخص کی نگہداشت میں دی جائے، جس کی وہ حفاظت کرے اور جسے حق کے مطابق واپس کرے۔ یہ لفظ قابلِ بھروسا ہونے کی خوبی کا نام بھی ہے۔" },
+    { "term": "اخلاق", "definition": "وہ اخلاقی کردار جو اسلام بناتا ہے، جن میں سچائی، عدل، دیانت اور صبر شامل ہیں۔ مسلمان استاد کے لیے پیشہ ورانہ اخلاقیات کام کے دوران اخلاق ہی ہے۔" },
+    { "term": "تعلیمی قیادت", "definition": "اسکول یا اس کے کسی حصے کے لوگوں اور کام کی اچھے سیکھنے کی طرف رہنمائی کرنا۔ اس کی رہنمائی عدل، مشاورت، امانت داری، رحم اور جواب دہی کرتی ہے۔" },
+    { "term": "مشاورت (شوریٰ)", "definition": "اسلامی قیادت کی اقدار میں سے ایک: قائد ان لوگوں کی بات سنتا ہے جو فیصلے پر عمل کریں گے، جیسا کہ قرآن ان ایمان والوں کی تعریف کرتا ہے جن کا معاملہ آپس کے مشورے سے طے ہوتا ہے (42:38)۔" },
+    { "term": "عملی نمونہ", "definition": "وہ شخص جس کے طرزِ عمل کی دوسرے پیروی کریں۔ ہر استاد عملی نمونہ ہے، چاہے اس کا ارادہ ہو یا نہ ہو۔" },
+    { "term": "جواب دہی", "definition": "اسلامی قیادت کی ایک قدر: قائد اپنی نگہداشت کے لوگوں کے بارے میں اللہ کے سامنے اور خود ان لوگوں کے سامنے جواب دہ ہے، اور غلطی مان کر اسے درست کرتا ہے۔" }
+   ]
+  }
+ }
+}
