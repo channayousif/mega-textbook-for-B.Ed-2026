@@ -1,0 +1,62 @@
+{
+ "course": "GQUR-300",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Whole number", "definition": "The counting numbers together with zero: 0, 1, 2, 3, and so on. They answer \"how many?\" when the answer cannot be negative, as in 240 pupils or 5 books." },
+    { "term": "Integer", "definition": "A whole number extended below zero: ..., -3, -2, -1, 0, 1, 2, 3, ... . The negative side is bookkeeping made honest: a debt of 3,500 rupees is written -3,500." },
+    { "term": "Fraction", "definition": "A number that names a part of a whole or a share of a group: three quarters means 3 of 4 equal parts." },
+    { "term": "Decimal", "definition": "The same part-of-a-whole idea written in place value: 0.75 says 7 tenths and 5 hundredths, the same quantity as three quarters of a metre." },
+    { "term": "Denominator", "definition": "The bottom number of a fraction. It counts the equal parts." },
+    { "term": "Numerator", "definition": "The top number of a fraction. It counts the parts taken." }
+   ],
+   "ur": [
+    { "term": "تمام اعداد", "definition": "گنتی کے اعداد اور صفر: 0، 1، 2، 3 اور آگے۔ یہ \"کتنے؟\" کا جواب تب دیتے ہیں جب جواب منفی نہ ہو سکے، جیسے 240 طلبہ یا 5 کتابیں۔" },
+    { "term": "صحيح اعداد", "definition": "وہ تمام اعداد جو صفر سے نیچے تک پھیلے ہوں: ...، منفی 3، منفی 2، منفی 1، 0، 1، 2، 3، ...۔ منفی طرف دیانتدار حساب کتاب ہے: 3,500 روپے کا قرض منفی 3,500 لکھا جاتا ہے۔" },
+    { "term": "کسر", "definition": "وہ عدد جو کسی پورے کے حصے یا گروہ کے حصے کا نام ہو: تین چوتھائی کا مطلب 4 برابر حصوں میں سے 3۔" },
+    { "term": "اعشاریہ", "definition": "وہی پورے کے حصے کا خیال مقامی قیمت میں لکھا ہوا: 0.75 کا مطلب 7 دسویں اور 5 سویں؛ تین چوتھائی میٹر اور 0.75 ایک ہی مقدار ہیں۔" },
+    { "term": "نسب نما", "definition": "کسر کا نچلا عدد؛ یہ برابر حصوں کی تعداد بتاتا ہے۔" },
+    { "term": "شمار کنندہ", "definition": "کسر کا اوپر والا عدد؛ یہ لیے گئے حصوں کی تعداد بتاتا ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Ratio", "definition": "A comparison of two quantities of the same kind: 6 spoons of sugar to 4 spoons of tea leaves, or 40 girls to 20 boys." },
+    { "term": "Proportion", "definition": "A statement that two ratios are equal: 6 to 4 equals 18 to 12, because both simplify to 3 to 2." },
+    { "term": "Percentage", "definition": "A ratio expressed out of 100; \"per cent\" literally means \"by the hundred\"." },
+    { "term": "Cross-products check", "definition": "A way to verify a proportion by multiplying across: 6 x 12 = 72 and 4 x 18 = 72, so the proportion holds without trusting the eye." },
+    { "term": "Multiplier", "definition": "The factor that tells how many times larger one situation is than another. Every quantity is scaled by it: 3 for 60 people from 20, 2.5 for 50." },
+    { "term": "Discount", "definition": "An amount taken off a price. A 25 percent discount on a 640-rupee atlas is 160 rupees, so the sale price is 480 rupees." }
+   ],
+   "ur": [
+    { "term": "نسبت", "definition": "ایک جیسی دو مقداروں کا موازنہ: 6 چمچ چینی بہ 4 چمچ پتی، یا اسکول میں 40 لڑکیاں بہ 20 لڑکے۔" },
+    { "term": "تناسب", "definition": "وہ بیان کہ دو نسبتیں برابر ہیں: 6 بہ 4 برابر ہے 18 بہ 12، کیونکہ دونوں سادہ ہو کر 3 بہ 2 بنتی ہیں۔" },
+    { "term": "فیصد", "definition": "سو میں سے ظاہر کی گئی نسبت؛ \"فیصد\" کا لفظی مطلب ہے \"سو میں سے\"۔" },
+    { "term": "ضربدری جانچ", "definition": "تناسب کو ضرب دے کر جانچنے کا طریقہ: 6 ضرب 12 = 72 اور 4 ضرب 18 = 72، پس تناسب درست ہے، آنکھ پر بھروسے کے بغیر۔" },
+    { "term": "ضربی عنصر", "definition": "وہ عنصر جو بتاتا ہے کہ ایک صورت حال دوسری سے کتنی گنا بڑی ہے۔ ہر مقدار اسی سے اسکیل ہوتی ہے: 20 سے 60 لوگوں کے لیے 3، اور 50 کے لیے 2.5۔" },
+    { "term": "رعایت", "definition": "قیمت سے کم کی گئی رقم۔ 640 روپے والے ایٹلس پر 25 فیصد رعایت 160 روپے ہے، پس فروخت کی قیمت 480 روپے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Power", "definition": "A short way to write repeated multiplication of a base by itself: 8 squared, written 8^2, means 8 x 8 = 64." },
+    { "term": "Base", "definition": "The number that is multiplied in a power: in 2^3 the base is 2." },
+    { "term": "Exponent", "definition": "The small raised number in a power. In a positive integer power it counts how many times the base appears as a factor." },
+    { "term": "Square number", "definition": "The second power of a number, which is genuinely a square: a square floor 8 tiles on a side holds exactly 8 x 8 = 64 tiles." },
+    { "term": "Square root", "definition": "The side of the square that holds a given number of tiles: the square root of 64, written sqrt(64), is 8." },
+    { "term": "Factor", "definition": "A number that is multiplied in a product: 8 squared has two factors of 8, and 2^3 has three factors of 2." },
+    { "term": "Rate", "definition": "A quantity per one of another, such as rupees per notebook. A rate multiplies a count to give a total: 80 rupees per notebook x 100 notebooks = 8,000 rupees." }
+   ],
+   "ur": [
+    { "term": "قوت", "definition": "کسی اساس کو اپنے آپ سے بار بار ضرب دینے کو ظاہر کرنے کا مختصر طریقہ: 8 کا مربع، لکھا جاتا ہے 8^2، کا مطلب 8 ضرب 8 = 64۔" },
+    { "term": "اساس", "definition": "وہ عدد جو کسی قوت میں ضرب دیا جاتا ہے: 2^3 میں اساس 2 ہے۔" },
+    { "term": "وسیع", "definition": "قوت میں چھوٹا اوپر والا عدد۔ مثبت صحیح قوت میں یہ بتاتا ہے کہ اساس کتنی بار بطور عامل آتی ہے۔" },
+    { "term": "مربع عدد", "definition": "کسی عدد کی دوسری قوت، جو واقعی مربع ہے: 8 ٹائل چوڑا مربع فرش بالکل 8 ضرب 8 = 64 ٹائل سمیٹتا ہے۔" },
+    { "term": "جذر", "definition": "اُس مربع کا ضلع جو دی گئی تعداد کی ٹائلیں سمیٹے: 64 کا جذر، لکھا جاتا ہے sqrt(64)، 8 ہے۔" },
+    { "term": "عامل", "definition": "وہ عدد جو کسی حاصل ضرب میں ضرب دیا جاتا ہے: 8 کے مربع میں 8 کے دو عوامل ہیں، اور 2^3 میں 2 کے تین عوامل۔" },
+    { "term": "شرح", "definition": "ایک شے کے فی ایک دوسری مقدار، مثلاً فی کاپی روپے۔ شرح تعداد پر ضرب دیتی ہے تو کل ملتا ہے: 80 روپے فی کاپی ضرب 100 کاپیاں = 8,000 روپے۔" }
+   ]
+  }
+ }
+}
