@@ -4,30 +4,26 @@ title: crew flashcards GQUR-300 unit 6
 stage: misc
 date: 2026-12-22
 surface: agent
-model: opencode
+model: opencode_subq
 feature: gqur-300
 branch: crew/gqur-300-u06-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "opencode", "flashcards"]
+labels: ["crew", "opencode_subq", "flashcards"]
 links:
   spec: specs/content/gqur-300/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - specs/studio/flashcards/gqur-300/unit-06.json
- - specs/studio/flashcards-needed.json
  - history/prompts/gqur-300/crew-gqur-300-u06-flashcards.misc.prompt.md
+ - specs/studio/flashcards-needed.json
+ - specs/studio/flashcards/gqur-300/unit-06.json
 tests:
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief (`.crew/brief.md`) verbatim:
 
 # Crew job gqur-300-u06-flashcards
 
@@ -62,26 +58,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gqur-300-u06-refresh_figures, refresh_figures, claude_crew) the four placed rasters fig-U6-7 to fig-U6-10 are complex scenes and were left untouched per D-2026-0098.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored GQUR-300 Unit 6's bilingual flashcard deck: topic 1 has 10 cards, topic 2 has 7, topic 3 has 8, each English card paired with its Urdu card in the same order. Terms are taken from each topic's own text (its bold or defined terms); terminology.csv has no pair for any of them, so Urdu terms follow the Urdu topic wording. The coverage run removed gqur-300/6 from flashcards-needed.json and printed no "skipped" line for the unit; the regenerated tracked static decks of other courses were reverted, as they are build output outside this job.
+Authored GQUR-300 Unit 6's bilingual flashcard deck (10/7/8 cards for topics 1 to 3) from the English topics and their Urdu mirrors, and dropped the unit from flashcards-needed.json.
 
 ## Outcome
 
-- Impact: flashcards for GQUR-300 Unit 6 by opencode (attempt 1).
-- Tests: npm run check:content passed (14 content gates) in the job worktree.
+- Impact: flashcards for GQUR-300 Unit 6 by opencode_subq (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/flashcards/gqur-300/unit-06.json (10/7/8 cards per topic, en and ur) and the flashcards-needed.json update that drops gqur-300/6.
-- Decisions the team must respect: the deck is derived only from the topic text; no glossary.json, terminology.csv, topic MDX or specs/content file was touched, so no review evidence changes.
+- Shipped / changed: Authored GQUR-300 Unit 6's bilingual flashcard deck (10/7/8 cards for topics 1 to 3) from the English topics and their Urdu mirrors, and dropped the unit from flashcards-needed.json.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Urdu card terms follow the Urdu topic wording because terminology.csv has no GQUR-300 Unit 6 pairs; the coverage run rewrites other tracked static decks, which were reverted.
-  - glossary.json still lacks Markup/Discount/Evidence (earlier review note N1); this deck defines them from the topic text instead.
+  - terminology.csv has no GQUR-300 Unit 6 pairs, so every Urdu card term follows the Urdu topic wording (منافع, سودِ سادہ, کٹا ہوا محور, مفاد و نقصان, ...); if pairs are added later, regenerate the ur terms.
+  - the `--coverage` run rewrites tracked static/studio/flashcards decks of other courses; those were reverted, only specs/studio files are committed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
