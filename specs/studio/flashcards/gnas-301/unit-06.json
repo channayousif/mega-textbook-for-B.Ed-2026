@@ -1,0 +1,434 @@
+{
+  "course": "GNAS-301",
+  "unit": 6,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Toxicology",
+          "definition": "The study of the adverse effects of chemicals on living organisms. It asks four questions about any substance: what is it, how does it enter, what does it do, and how much does it take?"
+        },
+        {
+          "term": "Dose",
+          "definition": "The amount of a substance that reaches a sensitive site. For most substances the harm depends on the dose, although some agents have no safe level at all."
+        },
+        {
+          "term": "Toxic substance",
+          "definition": "A chemical classified usefully along three axes: by origin, by use, and by the effect it produces. Its key behaviours are solubility, where it parks, and how long it stays."
+        },
+        {
+          "term": "Anthropogenic",
+          "definition": "A poison made or concentrated by people, such as pesticides, industrial solvents and lead in paint. Its controls differ from natural poisons because it can be banned or replaced."
+        },
+        {
+          "term": "Natural poison",
+          "definition": "A poison made by living things or geology, such as snake venom, plant alkaloids, or arsenic dissolved from rock into groundwater. It can only be managed, tested, treated and avoided."
+        },
+        {
+          "term": "Dose makes the poison",
+          "definition": "Toxicology's first law and first caveat: for most substances harm depends on the dose, but some agents such as lead and the genotoxic class carry no safe level at all."
+        },
+        {
+          "term": "Agent",
+          "definition": "One of the four toxicology questions: what the substance is. In the worked example, the agent is sodium chloride, essential to life."
+        },
+        {
+          "term": "Route",
+          "definition": "One of the four toxicology questions: how a substance enters the body. The kitchen salt enters by mouth, in food and water."
+        }
+      ],
+      "ur": [
+        {
+          "term": "زہریات",
+          "definition": "وہ علم جو کیمیکلوں کے جانداروں پر منفی اثرات کا مطالعہ کرتا ہے۔ یہ کسی بھی مادے کے بارے میں چار سوال پوچھتا ہے: یہ کیا ہے، کیسے داخل ہوتا ہے، کیا کرتا ہے، اور کتنا چاہیے؟"
+        },
+        {
+          "term": "خوراک",
+          "definition": "وہ مقدار جو حساس جگہ تک پہنچتی ہے۔ زیادہ تر مادوں کے لیے نقصان اسی پر منحصر ہے، اگرچہ کچھ عناصر کے لیے کوئی بھی محفوظ سطح نہیں ہوتی۔"
+        },
+        {
+          "term": "زہری مادے",
+          "definition": "وہ کیمیکل جن کی کارآمد درجہ بندی تین محوروں پر ہوتی ہے: اصل، استعمال، اور پیدا ہونے والا اثر۔ اہم خصوصیات حل پذیری، وہ کہاں ٹھہرتا ہے، اور کتنی دیر رہتا ہے۔"
+        },
+        {
+          "term": "انسانی ساختہ",
+          "definition": "وہ زہر جو لوگوں نے بنایا یا مرتکز کیا، جیسے کیڑے مار ادویات، صنعتی سالوینٹ اور پینٹ میں سیسہ۔ قدرتی زہروں سے اس کا قابو اس لیے الگ ہے کہ اس پر پابندی لگائی یا اسے بدلا جا سکتا ہے۔"
+        },
+        {
+          "term": "قدرتی زہر",
+          "definition": "وہ زہر جو جانداروں یا ارضیات نے بنایا، جیسے سانپ کا زہر، پودوں کے الکلائیڈ، یا چٹان سے گھل کر زیرِ زمین پانی میں آنے والا آرسینک۔ اسے صرف سنبھالا جا سکتا ہے، جانچا جا سکتا ہے، علاج کیا جا سکتا ہے اور اس سے بچا جا سکتا ہے۔"
+        },
+        {
+          "term": "خوراک زہر بناتی ہے",
+          "definition": "زہریات کا پہلا قانون اور پہلی روک: زیادہ تر مادوں کے لیے نقصان خوراک پر منحصر ہے، مگر سیسہ اور جین پر اثر والی قسم جیسے کچھ عناصر کے لیے کوئی محفوظ سطح نہیں ہوتی۔"
+        },
+        {
+          "term": "عنصر",
+          "definition": "زہریات کے چار سوالوں میں سے ایک: مادہ کیا ہے۔ حل شدہ مثال میں عنصر سوڈیم کلورائیڈ ہے، جو زندگی کے لیے ضروری ہے۔"
+        },
+        {
+          "term": "راستہ",
+          "definition": "زہریات کے چار سوالوں میں سے ایک: مادہ جسم میں کیسے داخل ہوتا ہے۔ باورچی خانے کا نمک منہ سے، کھانے اور پانی میں داخل ہوتا ہے۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Acute effect",
+          "definition": "An effect that appears quickly after a single or short exposure, such as the sprayer carried in an hour after spraying. Acute poisoning is an emergency with an antidote clock."
+        },
+        {
+          "term": "Chronic effect",
+          "definition": "An effect that develops slowly over long, often low-level exposure, such as the thirty-year well. Chronic disease is a public-health programme with a testing clock."
+        },
+        {
+          "term": "Genotoxic agent",
+          "definition": "An agent that damages DNA, the cell's instruction manual, and the damage can then be copied forward. This class is regulated with no known safe threshold."
+        },
+        {
+          "term": "Mutagen",
+          "definition": "An agent that causes mutations, changes in the DNA sequence. Most mutagens are genotoxic, and the effect may wait a lifetime to appear."
+        },
+        {
+          "term": "Teratogen",
+          "definition": "An agent that harms the developing unborn child and causes birth defects. The timing of exposure, not only the dose, decides the harm."
+        },
+        {
+          "term": "Carcinogen",
+          "definition": "An agent that causes cancer, the uncontrolled growth that begins with one damaged cell. Asbestos and tobacco smoke are the classic examples."
+        },
+        {
+          "term": "Sensitizer",
+          "definition": "An agent that trains the immune system to overreact: the first exposure teaches and later ones attack, which is why a rash can appear after years of safe use."
+        },
+        {
+          "term": "Dose-response",
+          "definition": "The relationship linking dose to harm. For most effects harm rises from a threshold, a dose below which the body's repair handles the exposure, but the genotoxic-carcinogenic class has no known safe threshold."
+        },
+        {
+          "term": "Threshold",
+          "definition": "A dose below which the body's repair handles the exposure. Most effects have such a threshold, but the genotoxic-carcinogenic class is drawn without one."
+        }
+      ],
+      "ur": [
+        {
+          "term": "حاد اثر",
+          "definition": "وہ اثر جو ایک یا مختصر واقفیت کے بعد جلد ظاہر ہوتا ہے، جیسے سپرے کرنے کے ایک گھنٹے بعد لایا گیا کاشتکار۔ حاد زہر تریاق کی گھڑی والی ایمرجنسی ہے۔"
+        },
+        {
+          "term": "دائمی اثر",
+          "definition": "وہ اثر جو طویل، اکثر کم سطح والی واقفیت پر آہستہ بنتا ہے، جیسے تیس سال کا کنواں۔ دائمی بیماری جانچ کی گھڑی والا عوامی صحت پروگرام ہے۔"
+        },
+        {
+          "term": "جین پر اثر عناصر",
+          "definition": "وہ عناصر جو ڈی این اے، خلیے کی ہدایات کی کتاب، کو نقصان دیتے ہیں، اور نقصان پھر آگے نقل ہو سکتا ہے۔ اس قسم کو بغیر کسی معلوم محفوظ آستانے کے ریگولیٹ کیا جاتا ہے۔"
+        },
+        {
+          "term": "میوٹاجن",
+          "definition": "وہ میوٹیشن پیدا کرتے ہیں، یعنی ڈی این اے کی ترتیب میں تبدیلیاں۔ زیادہ تر میوٹاجن جین پر اثر رکھتے ہیں، اور اثر ایک عمر بعد ظاہر ہو سکتا ہے۔"
+        },
+        {
+          "term": "ٹیراٹوجن",
+          "definition": "وہ ترقی پاتے نا پیدا ہونے والے بچے کو نقصان دیتے ہیں اور پیدائشی نقصان پیدا کرتے ہیں۔ نقصان خوراک کے ساتھ ساتھ واقفیت کے وقت سے بھی طے ہوتا ہے۔"
+        },
+        {
+          "term": "کینسر پیدا کرنے والے",
+          "definition": "وہ کینسر پیدا کرتے ہیں، یعنی وہ بے قابو نشوونما جو ایک خراب خلیے سے شروع ہوتی ہے۔ ایسبیسٹوس اور تمباکو کا دھواں کلاسیکہ مثالیں ہیں۔"
+        },
+        {
+          "term": "حساس بنانے والے",
+          "definition": "وہ مدافعتی نظام کو حد سے زیادہ ردعمل سکھاتے ہیں: پہلی واقفیت سکھاتی ہے اور بعد والی حملہ کرتی ہیں، اسی لیے سالوں کے محفوظ استعمال کے بعد جلن ظاہر ہو سکتی ہے۔"
+        },
+        {
+          "term": "خوراک-جواب",
+          "definition": "خوراک کو نقصان سے جوڑنے والا رشتہ۔ زیادہ تر اثرات میں نقصان ایک آستانے سے اٹھتا ہے، جس کے نیچے جسم کی مرمت واقفیت سنبھال لیتی ہے، مگر جین پر اثر کینسر قسم کا کوئی معلوم محفوظ آستانہ نہیں۔"
+        },
+        {
+          "term": "آستانہ",
+          "definition": "وہ خوراک جس کے نیچے جسم کی مرمت واقفیت سنبھال لیتی ہے۔ زیادہ تر اثرات میں ایسا آستانہ ہوتا ہے، مگر جین پر اثر کینسر قسم اس کے بغیر بنائی جاتی ہے۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Bio-magnification",
+          "definition": "The rise in concentration up a food chain: each predator eats many prey and inherits what they accumulated, so the concentration climbs step by step toward the top."
+        },
+        {
+          "term": "Organic pollutant",
+          "definition": "A carbon-based pollutant such as pesticides, solvents and dioxins. It tends to dissolve in fat, which makes it slow to leave and prone to accumulate."
+        },
+        {
+          "term": "Inorganic pollutant",
+          "definition": "A metal or mineral pollutant such as lead, mercury, arsenic or cadmium. It does not break down at all; the body can store it in bone and tissue, and some bind the body's working parts."
+        },
+        {
+          "term": "Essentiality",
+          "definition": "The property of a substance, such as iron, zinc, copper or small amounts of fluoride, that is required for life. The same substances poison at higher dose, so essentiality and toxicity sit on one ladder."
+        },
+        {
+          "term": "Routes of absorption",
+          "definition": "The three doors by which a substance enters the body: the lung (fastest, the air pollutants' door), the gut (food and water, arsenic's door) and the skin (the sprayer's door)."
+        },
+        {
+          "term": "Bioaccumulation",
+          "definition": "The build-up of a substance within one organism: it enters faster than it leaves and collects over time in the organism's fat or bone."
+        },
+        {
+          "term": "Top predator",
+          "definition": "The species at the top of a food chain, such as big fish or birds of prey, which receives the whole chain's collections and serves as a monitoring station of environmental poisoning."
+        }
+      ],
+      "ur": [
+        {
+          "term": "حیاتیاتی بڑھوتری",
+          "definition": "غذائی زنجیر پر ارتکاز کا بڑھنا: ہر شکاری کئی شکار کھاتا ہے اور ان کے جمع کا وارث بن جاتا ہے، اس لیے ارتکاز قدم بہ قدم اوپر کی طرف بڑھتا ہے۔"
+        },
+        {
+          "term": "نامیاتی آلودگیاں",
+          "definition": "کاربن پر بنی آلودگی، جیسے کیڑے مار، سالوینٹ اور ڈائی آکسین۔ یہ چربی میں گھلنے کی رجحان رکھتی ہے جو اسے نکلنے میں سست اور جمع کی طرف مائل بناتا ہے۔"
+        },
+        {
+          "term": "غیر نامیاتی آلودگیاں",
+          "definition": "دھاتی یا معدنی آلودگی، جیسے سیسہ، پارہ، آرسینک یا کیڈمیم۔ یہ بالکل نہیں ٹوٹتی؛ جسم اسے ہڈی اور بافت میں رکھ سکتا ہے، اور کچھ جسم کے اپنے کام کرنے والے حصوں سے جڑ جاتی ہیں۔"
+        },
+        {
+          "term": "ضروریت",
+          "definition": "کسی مادے کی وہ خاصیت، جیسے لوہا، زنک، تانبا یا تھوڑی مقدار میں فلورائیڈ، جو زندگی کے لیے مطلوب ہے۔ وہی مادے زیادہ خوراک پر زہر دیتے ہیں، اس لیے ضروریت اور زہریت ایک سیڑھی پر ہیں۔"
+        },
+        {
+          "term": "جذب کے راستے",
+          "definition": "تین دروازے جن سے مادہ جسم میں داخل ہوتا ہے: پھیپھڑے (سب سے تیز، ہوا کی آلودگیوں کا دروازہ)، آنت (کھانا اور پانی، آرسینک کا دروازہ) اور جلد (سپرے والے کا دروازہ)۔"
+        },
+        {
+          "term": "حیاتیاتی جمع",
+          "definition": "ایک جاندار کے اندر مادے کا جمع ہونا: یہ نکلنے سے تیز داخل ہوتا ہے اور وقت کے ساتھ جاندار کی چربی یا ہڈی میں جمع ہوتا ہے۔"
+        },
+        {
+          "term": "سب سے اوپر شکاری",
+          "definition": "غذائی زنجیر کے سب سے اوپر کی نوع، جیسے بڑی مچھلی یا شکاری پرندے، جو پوری زنجیر کی جمع وصول کرتی ہے اور ماحولیاتی زہر کے نگرانی اسٹیشن کا کام دیتی ہے۔"
+        }
+      ]
+    },
+    "4": {
+      "en": [
+        {
+          "term": "Greenhouse effect",
+          "definition": "The natural process in which greenhouse gases let short-wave sunlight through but absorb part of the outgoing long-wave heat and return some downward, warming the lower atmosphere."
+        },
+        {
+          "term": "Greenhouse gas",
+          "definition": "A gas such as water vapour, carbon dioxide or methane that lets short-wave sunlight through but absorbs part of the outgoing long-wave heat. Without them the Earth would average far below freezing."
+        },
+        {
+          "term": "Global warming",
+          "definition": "The drive caused by thickening the gas layer with carbon dioxide and methane faster than natural sinks absorb them. Observed results include about one degree Celsius of surface warming since the late nineteenth century."
+        },
+        {
+          "term": "Enhancement",
+          "definition": "The human thickening of the gas layer by burning coal, oil and gas, clearing forests and raising livestock. The greenhouse effect is natural; the enhancement is the problem."
+        },
+        {
+          "term": "Short-wave energy",
+          "definition": "The form in which sunlight arrives and warms the Earth's surface. Greenhouse gases let it through to the surface."
+        },
+        {
+          "term": "Long-wave heat",
+          "definition": "The form in which the warm Earth radiates energy back. Greenhouse gases absorb part of it and return some downward."
+        },
+        {
+          "term": "Carbon dioxide",
+          "definition": "A greenhouse gas added by burning coal, oil and gas, clearing forests and raising livestock. It has increased about 250 times faster than the natural rises after the last ice age."
+        },
+        {
+          "term": "Methane",
+          "definition": "A greenhouse gas that, with carbon dioxide, is added by burning coal, oil and gas, clearing forests and raising livestock, thickening the gas layer faster than natural sinks absorb it."
+        }
+      ],
+      "ur": [
+        {
+          "term": "گرین ہاؤس اثر",
+          "definition": "وہ قدرتی عمل جس میں گرین ہاؤس گیسیں مختصر لہر کی سورج کی روشنی گزار دیتی ہیں مگر باہر جانے والی طویل لہر کی حرارت کا حصہ جذب کر لیتی ہیں اور اس کا کچھ حصہ نیچے لوٹا دیتی ہیں، جس سے نچلی فضا گرم ہوتی ہے۔"
+        },
+        {
+          "term": "گرین ہاؤس گیس",
+          "definition": "ایسی گیس، جیسے آبی بخارات، کاربن ڈائی آکسائیڈ یا میتھین، جو مختصر لہر کی سورج کی روشنی گزار دیتی ہے مگر باہر جانے والی طویل لہر کی حرارت کا حصہ جذب کر لیتی ہے۔ ان کے بغیر زمین کا اوسط درجہ حرارت جمائن سے کافی نیچے ہوتا۔"
+        },
+        {
+          "term": "عالمی گرمی",
+          "definition": "گیس کی تہہ کو کاربن ڈائی آکسائیڈ اور میتھین سے قدرتی جذب کرنے والوں سے تیز موٹا کرنے سے پیدا ہونے والی رجحان۔ مشاہدہ شدہ نتائج میں انیسویں صدی کے آخر سے سطح کا تقریباً ایک ڈگری سیلسیس گرم ہونا شامل ہے۔"
+        },
+        {
+          "term": "بڑھوتری",
+          "definition": "فضا میں گیسی تہہ کو انسانی طور پر موٹا کرنا، کوئلہ، تیل اور گیس جلانے، جنگلات صاف کرنے اور مویشی پالنے سے۔ گرین ہاؤس اثر قدرتی ہے؛ بڑھوتری مسئلہ ہے۔"
+        },
+        {
+          "term": "مختصر لہر کی توانائی",
+          "definition": "وہ شکل جس میں سورج کی روشنی آتی ہے اور زمین کی سطح کو گرم کرتی ہے۔ گرین ہاؤس گیسیں اسے سطح تک گزار دیتی ہیں۔"
+        },
+        {
+          "term": "طویل لہر کی حرارت",
+          "definition": "وہ شکل جس میں گرم زمین توانائی واپس بھیجتی ہے۔ گرین ہاؤس گیسیں اس کا حصہ جذب کر لیتی ہیں اور کچھ نیچے لوٹا دیتی ہیں۔"
+        },
+        {
+          "term": "کاربن ڈائی آکسائیڈ",
+          "definition": "ایک گرین ہاؤس گیس جو کوئلہ، تیل اور گیس جلانے، جنگلات صاف کرنے اور مویشی پالنے سے شامل ہوتی ہے۔ یہ آخری برفانی دور کے بعد کی قدرتی بڑھوتری سے تقریباً 250 گنا تیز بڑھی ہے۔"
+        },
+        {
+          "term": "میتھین",
+          "definition": "ایک گرین ہاؤس گیس جو کاربن ڈائی آکسائیڈ کے ساتھ کوئلہ، تیل اور گیس جلانے، جنگلات صاف کرنے اور مویشی پالنے سے شامل ہوتی ہے اور گیسی تہہ کو قدرتی جذب کرنے والوں سے تیز موٹی کرتی ہے۔"
+        }
+      ]
+    },
+    "5": {
+      "en": [
+        {
+          "term": "Smog",
+          "definition": "Polluted fog, or more precisely a visible mixture of pollutants held near the ground. It comes in two types, sulfurous in winter and photochemical in summer."
+        },
+        {
+          "term": "Sulfurous smog",
+          "definition": "The winter kind of smog, formed when sulfur dioxide and particles from coal and waste burning mix with fog under a temperature inversion."
+        },
+        {
+          "term": "Photochemical smog",
+          "definition": "The summer kind of smog, formed when traffic and industrial emissions cook in sunlight into ozone and a haze of secondary pollutants, worst on hot, still afternoons."
+        },
+        {
+          "term": "Temperature inversion",
+          "definition": "The cold-air lid under which sulfurous smog forms. While it sits, little can be done at the pathway link to clean a city's winter air."
+        },
+        {
+          "term": "Ozone",
+          "definition": "A pollutant formed when traffic and industrial emissions cook in sunlight. With PM2.5 it inflames airways and worsens asthma and heart disease."
+        },
+        {
+          "term": "PM2.5",
+          "definition": "Fine particles that inflame airways and worsen asthma and heart disease. Masks that filter PM2.5 are a receptor-end control measure."
+        },
+        {
+          "term": "AQI",
+          "definition": "The air quality index. Its reading tells a school assembly what to do whatever the grey looks like, and it serves both ends of the control chain."
+        },
+        {
+          "term": "Source",
+          "definition": "The first link of Unit 3's chain. Measures there, such as cleaner fuel, upgraded kilns, enforced engine standards and burning bans, shorten the episode for everyone."
+        },
+        {
+          "term": "Pathway",
+          "definition": "The middle link of Unit 3's chain, where little can be done while the inversion lid sits; the honest answer is that it cannot be cleaned."
+        },
+        {
+          "term": "Receptor",
+          "definition": "The last link of Unit 3's chain, where the school's AQI watch, indoor hours, masks that filter PM2.5 and asthma plans protect the assembly."
+        }
+      ],
+      "ur": [
+        {
+          "term": "سموگ",
+          "definition": "آلودہ دھند، یا زیادہ درست طور پر، زمین کے قریب پھنسی آلودگیوں کا نظر آنے والا مرکب۔ یہ دو قسموں میں آتا ہے: سردیوں میں سلفر والا اور گرمیوں میں فوٹو کیمیکل۔"
+        },
+        {
+          "term": "سلفر والا سموگ",
+          "definition": "سردیوں والی سموگ، جو اس وقت بنتی ہے جب کوئلے اور کچرے کے جلنے سے سلفر ڈائی آکسائیڈ اور ذرات دھند کے ساتھ درجہ حرارت کے انورجن کے نیچے مل جاتے ہیں۔"
+        },
+        {
+          "term": "فوٹو کیمیکل سموگ",
+          "definition": "گرمیوں والی سموگ، جو اس وقت بنتی ہے جب ٹریفک اور صنعتی اخراج سورج کی روشنی میں پک کر اوزون اور ثانوی آلودگیوں کی دھند بن جاتے ہیں، گرم ساکت دوپہروں میں بدترین۔"
+        },
+        {
+          "term": "درجہ حرارت کا انورجن",
+          "definition": "وہ سرد ہوا کا ڈھکن جس کے نیچے سلفر والا سموگ بنتا ہے۔ جب تک یہ بیٹھا رہے، راستے کے کڑے پر شہر کی سردیوں کی ہوا صاف کرنے کے لیے کچھ نہیں کیا جا سکتا۔"
+        },
+        {
+          "term": "اوزون",
+          "definition": "وہ آلودگی جو ٹریفک اور صنعتی اخراج سورج کی روشنی میں پک کر پیدا کرتے ہیں۔ پی ایم 2.5 کے ساتھ یہ سانس کی نالیاں سوجن دیتا ہے اور دمہ اور دل کی بیماری بڑھاتا ہے۔"
+        },
+        {
+          "term": "پی ایم 2.5",
+          "definition": "باریک ذرات جو سانس کی نالیاں سوجن دیتے ہیں اور دمہ اور دل کی بیماری بڑھاتے ہیں۔ پی ایم 2.5 فلٹریشن والے ماسک وصول کنندہ کے سرے کا قابو ہیں۔"
+        },
+        {
+          "term": "اے کیو آئی",
+          "definition": "ہوا کے معیار کا اشاریہ۔ اس کی ریڈنگ اسمبلی کو بتاتی ہے کیا کرنا ہے، سرمئی جیسا بھی دکھے، اور یہ زنجیر کے دونوں سروں کو سنبھالتی ہے۔"
+        },
+        {
+          "term": "ذریعے",
+          "definition": "یونٹ 3 کی زنجیر کا پہلا کڑا۔ یہاں کے اقدامات، جیسے صاف ایندھن، بہتر بھٹے، نافذ انجن معیار اور جلانے پر پابندی، سب کے لیے دورہ چھوٹا کرتے ہیں۔"
+        },
+        {
+          "term": "راستہ",
+          "definition": "یونٹ 3 کی زنجیر کا درمیانی کڑا، جہاں انورجن کے ڈھکن بیٹھے رہنے تک کچھ نہیں کیا جا سکتا؛ ایماندار جواب یہ ہے کہ اسے صاف نہیں کیا جا سکتا۔"
+        },
+        {
+          "term": "وصول کنندہ",
+          "definition": "یونٹ 3 کی زنجیر کا آخری کڑا، جہاں اسکول کی اے کیو آئی نگرانی، اندرونی اوقات، پی ایم 2.5 فلٹریشن والے ماسک اور دمے کی پلانیں اسمبلی کو بچاتے ہیں۔"
+        }
+      ]
+    },
+    "6": {
+      "en": [
+        {
+          "term": "Climate change",
+          "definition": "The crisis whose causes are the enhanced greenhouse layer from fossil-fuel energy, deforestation, industry and agriculture, and whose effects arrive as extremes such as heatwaves and floods."
+        },
+        {
+          "term": "Mitigation",
+          "definition": "The response that reduces the causes: cutting emissions, moving to renewable energy, planting and protecting forests, and efficient transport and industry. It works on the shared layer, for everyone, over decades."
+        },
+        {
+          "term": "Adaptation",
+          "definition": "The response that reduces the harm of what already arrives: heat-action plans, cool shelters, flood-proof schools, early-warning systems, drought-resistant crops and water storage. It works locally, now, for the exposed."
+        },
+        {
+          "term": "Heat-action plan",
+          "definition": "Adaptation measures that protect residents during extreme heat, such as Karachi's drinking points, cool rooms and checked-on neighbours."
+        },
+        {
+          "term": "Early-warning system",
+          "definition": "An adaptation measure that reduces harm from floods, part of the floods' answer alongside elevated schools and rebuilt wells."
+        },
+        {
+          "term": "Renewable energy",
+          "definition": "A mitigation measure: shifting energy away from fossil fuels as part of cutting the causes of climate change. Pakistan's renewable programme sits on the mitigation side."
+        },
+        {
+          "term": "Greenhouse layer",
+          "definition": "The shared layer of greenhouse gases thickened by fossil-fuel energy, deforestation, industry and agriculture; climate change's causes are its enhancement."
+        }
+      ],
+      "ur": [
+        {
+          "term": "موسمیاتی تبدیلی",
+          "definition": "وہ بحران جس کے اسباب جیواشم ایندھن کی توانائی، جنگلات کی صفائی، صنعت اور زراعت سے موٹی ہوئی گرین ہاؤس تہہ ہیں، اور جس کے اثرات گرمی کی لہروں اور سیلاب جیسی انتہائی حالتوں میں آتے ہیں۔"
+        },
+        {
+          "term": "کمی",
+          "definition": "وہ جواب جو اسباب کم کرتا ہے: اخراج کم کرنا، قابلِ تجدید توانائی کی طرف جانا، جنگلات لگانا اور بچانا، اور موثر ٹرانسپورٹ اور صنعت۔ یہ مشترکہ تہہ پر، سب کے لیے، دہائیوں پر کام کرتا ہے۔"
+        },
+        {
+          "term": "موافقت",
+          "definition": "وہ جواب جو پہنچنے والی چیز کا نقصان کم کرتا ہے: گرمی کے عمل کی پلانیں، ٹھنڈے پناہ گاہیں، سیلاب سے محفوظ اسکول، ابتدائی انتباہ نظام، خشکی سہہ لینے والی فصلیں اور پانی کا ذخیرہ۔ یہ مقامی طور پر، اب، واقف لوگوں کے لیے کام کرتا ہے۔"
+        },
+        {
+          "term": "گرمی کے عمل کی پلان",
+          "definition": "موافقت کے اقدامات جو شدید گرمی کے دوران شہریوں کی حفاظت کرتے ہیں، جیسے کراچی کے پینے کے نقطے، ٹھنڈے کمرے اور جانچے گئے پڑوسی۔"
+        },
+        {
+          "term": "ابتدائی انتباہ نظام",
+          "definition": "موافقت کا ایک اقدام جو سیلاب کے نقصان کو کم کرتا ہے، سیلاب کے جواب کا حصہ، اونچے اسکولوں اور دوبارہ بنائے کنویں کے ساتھ۔"
+        },
+        {
+          "term": "قابلِ تجدید توانائی",
+          "definition": "کمی کا ایک اقدام: توانائی کو جیواشم ایندھن سے ہٹانا، جو موسمیاتی تبدیلی کے اسباب کم کرنے کا حصہ ہے۔ پاکستان کا قابلِ تجدید پروگرام کمی کی طرف ہے۔"
+        },
+        {
+          "term": "گرین ہاؤس کی تہہ",
+          "definition": "گرین ہاؤس گیسوں کی مشترکہ تہہ جو جیواشم ایندھن کی توانائی، جنگلات کی صفائی، صنعت اور زراعت سے موٹی ہوتی ہے؛ موسمیاتی تبدیلی کے اسباب اس کی بڑھوتری ہیں۔"
+        }
+      ]
+    }
+  }
+}
