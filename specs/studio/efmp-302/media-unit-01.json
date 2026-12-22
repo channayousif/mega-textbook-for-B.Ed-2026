@@ -1048,7 +1048,7 @@
    "uploaded_at": "2026-12-21T16:19:38Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -1089,6 +1089,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-11-30",
      "notes": "Faithful to topic-04.mdx: the village-to-city trainee gap where identity forms, the three hooks Outside-Inside-Reflect (O-I-R), Not a Diary (N-D) with the fractions example, and Who Am I Becoming (W-A-I-B), ending on the practicum question to the cooperating teacher. Adds detective-casebook/captain-log metaphors for the diary distinction (illustrative, not in source); does not name EFMP-302 or the topic number. No quiz answers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-22",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc and the EFMP-302 English course playlist PLWzZl5eAh0kA. Embed not browser-checked (no local build in crew jobs)."
     }
    },
    "history": [
@@ -1115,6 +1121,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-11-30T01:09:04.882Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-22T15:17:47.567Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-22T15:22:12.945Z"
     }
    ],
    "topic": 4,
@@ -1130,7 +1144,9 @@
    "file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-04/t4-en-audio-p1.m4a",
    "sha256": "e552dc2d14906713886b5f4be375198b72b6a7668d2a1b833df679ed2d1e43bc",
    "encoded_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-04/t4-en-audio-p1.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-04/t4-en-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-04/t4-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "VExPLGuMMhA",
+   "uploaded_at": "2026-12-22T15:17:47Z"
   },
   {
    "state": "placed",
