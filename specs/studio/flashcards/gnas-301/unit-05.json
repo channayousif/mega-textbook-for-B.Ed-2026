@@ -1,0 +1,310 @@
+{
+ "course": "GNAS-301",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Toxic agent",
+     "definition": "A substance that harms a living organism when it reaches a sensitive site in enough amount."
+    },
+    {
+     "term": "Carbon monoxide (CO)",
+     "definition": "A colourless, odourless gas. It binds the blood's oxygen seats hundreds of times more tightly than oxygen, so the body suffocates although the lungs look clean."
+    },
+    {
+     "term": "Sulfur dioxide and nitrogen dioxide",
+     "definition": "Airway irritants: they dissolve in the lining of the airways and inflame them, and asthma worsens on days when their levels are high."
+    },
+    {
+     "term": "Ozone",
+     "definition": "At ground level, a lung irritant made by sunlight from other pollutants; it is worst on hot afternoons."
+    },
+    {
+     "term": "Particulate matter (PM2.5)",
+     "definition": "Fine particles that cause cardiovascular and respiratory disease and cancers; the WHO counts them in the 4.2 million premature deaths a year from outdoor air pollution."
+    },
+    {
+     "term": "Lead",
+     "definition": "A toxic agent that attacks the developing brain; no safe level of it exists."
+    },
+    {
+     "term": "Dose",
+     "definition": "How much of an agent reaches the target organ. Harm depends on it, and it depends on concentration and time, as the family with the generator for hours showed."
+    },
+    {
+     "term": "Route",
+     "definition": "The way an agent enters the body. The same substance can be a different poison through a different door, by air, water or another route."
+    }
+   ],
+   "ur": [
+    {
+     "term": "زہری عنصر",
+     "definition": "وہ مادہ جو کسی جاندار کو نقصان دیتا ہے جب وہ کافی مقدار میں حساس جگہ تک پہنچ جائے۔"
+    },
+    {
+     "term": "کاربن مونو آکسائیڈ (سی او)",
+     "definition": "بے رنگ، بے بو گیس۔ یہ خون کی آکسیجن کی سیٹوں سے آکسیجن خود سے سیکڑوں گنا زیادہ مضبوطی سے جڑتی ہے، اس لیے جسم دم گھٹتا ہے اگرچہ پھیپھڑے صاف دکھتے ہیں۔"
+    },
+    {
+     "term": "سلفر ڈائی آکسائیڈ اور نائٹروجن ڈائی آکسائیڈ",
+     "definition": "سانس کی نالیوں کو سوجن دینے والی گیسیں: وہ نالیوں کی اندرونی جھلی میں گھل کر اسے سوجن دیتی ہیں، اور زیادہ والے دنوں میں دمہ بڑھتا ہے۔"
+    },
+    {
+     "term": "اوزون",
+     "definition": "زمین کی سطح پر پھیپھڑوں کا ایذا دینے والا مادہ جو سورج کی روشنی دوسری آلودگیوں سے بناتی ہے؛ گرم دوپہروں میں بدترین۔"
+    },
+    {
+     "term": "معلق ذرات (پی ایم 2.5)",
+     "definition": "باریک ذرات جو قلبی اور سانس کی بیماریاں اور کینسر پیدا کرتے ہیں؛ ڈبلیو ایچ او انہیں باہر کی ہوا کی آلودگی سے سالانہ 42 لاکھ قبل از وقت اموات میں گنتا ہے۔"
+    },
+    {
+     "term": "سیسہ",
+     "definition": "وہ زہری عنصر جو ترقی پاتے دماغ پر حملہ کرتا ہے؛ اس کی کوئی محفوظ سطح نہیں ہے۔"
+    },
+    {
+     "term": "خوراک",
+     "definition": "کسی عنصر کی وہ مقدار جو ہدف عضو تک پہنچتی ہے۔ نقصان اس پر منحصر ہے، اور یہ ارتکاز اور وقت پر منحصر ہے، جیسا گھنٹوں جنریٹر والے خاندان نے دکھایا۔"
+    },
+    {
+     "term": "راستہ",
+     "definition": "وہ دروازہ جس سے عنصر جسم میں داخل ہوتا ہے۔ وہی مادہ مختلف دروازے سے مختلف زہر ہو سکتا ہے، ہوا، پانی یا کوئی اور راستہ۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Xenobiotic",
+     "definition": "Any chemical foreign to the body: pesticides, drugs, industrial solvents, pollutants."
+    },
+    {
+     "term": "Absorption",
+     "definition": "The first stage of the journey: entry by the lung, which is fastest, by the gut, or by the skin."
+    },
+    {
+     "term": "Distribution",
+     "definition": "The blood carries the chemical everywhere, but each has its favourite parking places: the liver, the fat, the bones, the brain."
+    },
+    {
+     "term": "Biotransformation",
+     "definition": "The liver's chemical workshops, and the body's main defence, rework the chemical to make it easier to export."
+    },
+    {
+     "term": "Detoxification",
+     "definition": "The usual outcome of biotransformation: the reworked product is less harmful and more water-soluble, so the kidneys can send it out."
+    },
+    {
+     "term": "Bioactivation",
+     "definition": "The other outcome: the same liver machinery produces, mid-process, a product more poisonous than the original."
+    },
+    {
+     "term": "Excretion or storage",
+     "definition": "The last stage: finished products leave by kidney, breath or bile; the stubborn ones park in fat and bone, sometimes for years."
+    }
+   ],
+   "ur": [
+    {
+     "term": "زینو بائیوٹک",
+     "definition": "جسم کے لیے کوئی بھی غیر ملکی کیمیکل: کیڑے مار دوائیاں، ادویات، صنعتی سالوینٹ، آلودگیاں۔"
+    },
+    {
+     "term": "جذب",
+     "definition": "سفر کا پہلا مرحلہ: پھیپھڑوں سے داخلہ، جو سب سے تیز ہے، آنت سے، یا جلد سے۔"
+    },
+    {
+     "term": "تقسیم",
+     "definition": "خون کیمیکل کو ہر جگہ لے جاتا ہے، مگر ہر ایک کی اپنی پسندیدہ پارکنگ جگہیں ہیں: جگر، چربی، ہڈیاں، دماغ۔"
+    },
+    {
+     "term": "حیاتیاتی تبدیلی",
+     "definition": "جگر کے کیمیائی ورکشاپ، اور جسم کا بنیادی دفاع، کیمیکل کو باہر بھیجنے میں آسانی کے لیے دوبارہ بناتے ہیں۔"
+    },
+    {
+     "term": "صاف کرنا",
+     "definition": "حیاتیاتی تبدیلی کا عام نتیجہ: بدلا ہوا مادہ کم نقصان دہ اور زیادہ پانی میں گھلنے والا ہوتا ہے، اس لیے گردے اسے باہر بھیج سکتے ہیں۔"
+    },
+    {
+     "term": "بائیو ایکٹیویشن",
+     "definition": "دوسرا نتیجہ: وہی جگر کی مشینری عمل کے بیچ میں اصل سے زیادہ زہریلا مادہ بنا دیتی ہے۔"
+    },
+    {
+     "term": "اخراج یا ذخیرہ",
+     "definition": "آخری مرحلہ: تیار مصنوعات گردے، سانس یا صفرا سے نکلتی ہیں؛ ضدی والی چربی اور ہڈی میں پارک ہوتی ہیں، کبھی سالوں تک۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Liver",
+     "definition": "The hub of the waste system. In two phases it reworks the xenobiotic, then attaches a handle that makes the product water-soluble and ready for export."
+    },
+    {
+     "term": "Phase 1",
+     "definition": "The liver's first step: it chemically reworks the xenobiotic, the biotransformation described in Topic 5.2."
+    },
+    {
+     "term": "Phase 2",
+     "definition": "The liver's second step: it attaches a small molecule, a handle that makes the product water-soluble and ready for export."
+    },
+    {
+     "term": "Kidneys",
+     "definition": "They filter finished water-soluble products into urine, the busiest exit for many chemicals."
+    },
+    {
+     "term": "Lungs",
+     "definition": "The exit that exhales gases, carbon monoxide's exit, and volatile solvents."
+    },
+    {
+     "term": "Gut",
+     "definition": "It carries out what the liver dumps in bile, and its contents, including its bacteria, can re-release some chemicals."
+    },
+    {
+     "term": "Hydration",
+     "definition": "Keeping the kidneys' filtration running by supplying water."
+    },
+    {
+     "term": "Nutrition",
+     "definition": "Protein and the vitamins in ordinary food, which supply phase 2's raw materials."
+    },
+    {
+     "term": "Avoidance",
+     "definition": "Removing the queue's workload: clean air, no smoking, safe water, protective equipment at work."
+    },
+    {
+     "term": "Time",
+     "definition": "One of the genuine helps: every exit has a rate, so the work takes time."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جگر",
+     "definition": "فضلہ نظام کا مرکز۔ دو مراحل میں یہ زینو بائیوٹک کو دوبارہ بناتا ہے، پھر ایسا ہینڈل جوڑتا ہے جو مصنوع کو پانی میں گھلنے والا اور باہر بھیجنے کے قابل بناتا ہے۔"
+    },
+    {
+     "term": "پہلا مرحلہ",
+     "definition": "جگر کا پہلا قدم: یہ زینو بائیوٹک کو کیمیائی طور پر دوبارہ بناتا ہے، موضوع 5.2 میں بیان کی گئی حیاتیاتی تبدیلی۔"
+    },
+    {
+     "term": "دوسرا مرحلہ",
+     "definition": "جگر کا دوسرا قدم: یہ ایک چھوٹا سا مالیکیول جوڑتا ہے، ایک ہینڈل جو مصنوع کو پانی میں گھلنے والا اور باہر بھیجنے کے قابل بناتا ہے۔"
+    },
+    {
+     "term": "گردے",
+     "definition": "وہ تیار پانی میں گھلنے والی مصنوعات کو پیشاب میں چھانتے ہیں، کئی کیمیکلوں کا سب سے مصروف نکلنے کا راستہ۔"
+    },
+    {
+     "term": "پھیپھڑے",
+     "definition": "وہ راستہ جو گیسوں کو باہر سانس لیتا ہے، کاربن مونو آکسائیڈ کا راستہ، اور اڑنے والے سالوینٹ۔"
+    },
+    {
+     "term": "آنت",
+     "definition": "وہ باہر لے جاتی ہے جو جگر صفرا میں ڈالتا ہے، اور اس کا مواد، بشمول اس کے جراثیم، کچھ کیمیکل دوبارہ چھوڑ سکتا ہے۔"
+    },
+    {
+     "term": "پانی",
+     "definition": "پانی دینا، جو گردوں کی چھانٹی چلتا رکھتا ہے۔"
+    },
+    {
+     "term": "غذا",
+     "definition": "پروٹین اور عام کھانے کی وٹامن، جو دوسرے مرحلے کا خام مال دیتی ہیں۔"
+    },
+    {
+     "term": "بچاؤ",
+     "definition": "قطار کا بوجھ ہٹانا: صاف ہوا، تمباکو نہیں، محفوظ پانی، کام پر حفاظتی سازوسامان۔"
+    },
+    {
+     "term": "وقت",
+     "definition": "حقیقی مدد میں سے ایک: ہر نکلنے کے راستے کی ایک رفتار ہے، اس لیے کام میں وقت لگتا ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Risk management",
+     "definition": "The cycle applied at environmental scale: identify the hazard, assess the risk, control it, and monitor and review."
+    },
+    {
+     "term": "Multilateral environmental agreement (MEA)",
+     "definition": "A treaty among many states that commits them to manage a shared environmental problem; they negotiate, sign, ratify, and report against their commitments."
+    },
+    {
+     "term": "Avoid",
+     "definition": "A management option: remove the exposure altogether."
+    },
+    {
+     "term": "Reduce",
+     "definition": "A management option: cut the exposure by treatment or control."
+    },
+    {
+     "term": "Transfer",
+     "definition": "A management option: shift the burden, for example through insurance or compensation."
+    },
+    {
+     "term": "Accept",
+     "definition": "A management option: keep the risk knowingly when the cost of removing it exceeds the harm."
+    },
+    {
+     "term": "Sustainable Development Goals (SDGs)",
+     "definition": "Seventeen goals for 2030, adopted by all United Nations member states in 2015, each with targets and indicators; seven of them are this course's ground."
+    },
+    {
+     "term": "Paris 2015",
+     "definition": "The climate agreement: hold warming well below 2 degrees and pursue 1.5, through five-yearly national pledges; 195 parties adopted it."
+    },
+    {
+     "term": "Pakistan Environmental Protection Act 1997",
+     "definition": "Pakistan's environmental statute; the National Environmental Quality Standards are its enforceable limits."
+    },
+    {
+     "term": "National Environmental Quality Standards (NEQS)",
+     "definition": "The enforceable limits under the Pakistan Environmental Protection Act 1997; the yardstick Unit 2's effluent treatment aimed at."
+    }
+   ],
+   "ur": [
+    {
+     "term": "رسک کا انتظام",
+     "definition": "ماحولیاتی پیمانے پر لاگو چکر: خطرہ پہچانیں، رسک کا اندازہ کریں، قابو کریں، اور نگرانی اور جائزہ کریں۔"
+    },
+    {
+     "term": "کثیر الجہتی ماحولیاتی معاہدہ (ایم ای اے)",
+     "definition": "کئی ممالک کے درمیان معاہدہ جو انہیں ایک مشترکہ ماحولیاتی مسئلہ سنبھالنے کا پابند کرتا ہے؛ وہ مذاکرات کرتے ہیں، دستخط کرتے ہیں، توثیق کرتے ہیں، اور اپنے وعدوں کے بارے میں رپورٹ دیتے ہیں۔"
+    },
+    {
+     "term": "ٹالیں",
+     "definition": "انتظام کا آپشن: واقفیت مکمل طور پر ہٹا دینا۔"
+    },
+    {
+     "term": "کم کریں",
+     "definition": "انتظام کا آپشن: علاج یا قابو سے واقفیت کم کرنا۔"
+    },
+    {
+     "term": "منتقل کریں",
+     "definition": "انتظام کا آپشن: بوجھ منتقل کرنا، مثلاً انشورنس یا معاوضے کے ذریعے۔"
+    },
+    {
+     "term": "قبول کریں",
+     "definition": "انتظام کا آپشن: رسک کو جان بوجھ کر رکھنا جب اسے ہٹانے کی لاگت نقصان سے زیادہ ہو۔"
+    },
+    {
+     "term": "پائیدار ترقی کے مقاصد (ایس ڈی جی)",
+     "definition": "2030 کے لیے سترہ مقاصد، جو اقوام متحدہ کے تمام رکن ممالک نے 2015 میں اپنائے، ہر ایک ہدف اور اشاریے اٹھائے ہوئے؛ ان میں سے سات اس کورس سے متعلق ہیں۔"
+    },
+    {
+     "term": "پیرس 2015",
+     "definition": "موسمیاتی معاہدہ: گرمی کو 2 ڈگری سے کافی نیچے رکھیں اور 1.5 کی کوشش کریں، پانچ سالہ قومی وعدوں سے؛ 195 فریقوں نے اپنایا۔"
+    },
+    {
+     "term": "پاکستان ماحولیاتی تحفظ ایکٹ 1997",
+     "definition": "پاکستان کا ماحولیاتی قانون؛ قومی ماحولیاتی معیار اس کی نافذ حدیں ہیں۔"
+    },
+    {
+     "term": "قومی ماحولیاتی معیار (این ای کیو ایس)",
+     "definition": "پاکستان ماحولیاتی تحفظ ایکٹ 1997 کے تحت نافذ حدیں؛ وہی پیمانہ جسے یونٹ 2 کا فضلہ علاج نشانہ بنا تھا۔"
+    }
+   ]
+  }
+ }
+}
