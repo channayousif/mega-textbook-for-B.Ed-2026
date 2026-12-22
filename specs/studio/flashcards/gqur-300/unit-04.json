@@ -1,0 +1,82 @@
+{
+ "course": "GQUR-300",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Unit of measurement", "definition": "A fixed amount that other amounts are counted in. Number and unit travel together, and only the pair carries meaning: '500' is not a measurement, '500 litres' is." },
+    { "term": "Metric system", "definition": "The system that builds every unit from a base unit and a prefix. Its units step by powers of ten, so conversion is a matter of moving the decimal point." },
+    { "term": "Prefix", "definition": "A part added to a base unit: kilo- means a thousand, centi- a hundredth, and milli- a thousandth." },
+    { "term": "Length", "definition": "The distance between two points, measured on the metric ladder in metres. The sports day is measured in metres." },
+    { "term": "Mass", "definition": "The amount of matter in an object. The midday meal is measured in kilograms, a unit of mass." },
+    { "term": "Capacity", "definition": "How much a container can hold. The science practical is measured in millilitres, and a water tank's capacity in litres." },
+    { "term": "Conversion", "definition": "Changing a measurement along its ladder by multiplying or dividing by a power of ten. Doing it before computing prevents most unit errors." },
+    { "term": "Number-unit pair", "definition": "A number written with the unit it is measured in. Only the pair carries meaning, so a bare number is never a measurement." },
+    { "term": "Look-back check", "definition": "Checking a computed answer by reversing it, as 6 rolls x 2.5 metres = 15 metres." },
+    { "term": "Rectangle", "definition": "A shape with four right angles and opposite sides equal. Cloth is a rectangle of material and a courtyard is a rectangle." }
+   ],
+   "ur": [
+    { "term": "پیمائش کی اکائی", "definition": "وہ مقررہ مقدار جس میں دوسری مقداریں گنی جاتی ہیں۔ عدد اور اکائی ساتھ چلتی ہیں، اور جوڑ ہی مطلب رکھتا ہے: '500' پیمائش نہیں، '500 لیٹر' پیمائش ہے۔" },
+    { "term": "میٹرک نظام", "definition": "وہ نظام جو ہر اکائی کو ایک بنیادی اکائی اور ایک سابقے سے بناتا ہے۔ اس کی اکائیاں دس کی طاقتوں سے قدم بڑھاتی ہیں، پس تبدیلی اعشاریہ ہٹانے کا کام ہے۔" },
+    { "term": "سابقہ", "definition": "بنیادی اکائی کے ساتھ جڑنے والا حصہ: کلو- ایک ہزار، سینٹی- سو واں حصہ، اور ملی- ہزار واں حصہ۔" },
+    { "term": "لمبائی", "definition": "دو نقطوں کے درمیان فاصلہ، جو میٹر والی میٹری سیڑھی پر ناپا جاتا ہے۔ اسپورٹس ڈے میٹر میں ناپا جاتا ہے۔" },
+    { "term": "کمیت", "definition": "کسی جسم میں مادے کی مقدار۔ دوپہر کا کھانا کلوگرام میں ناپا جاتا ہے، جو کمیت کی اکائی ہے۔" },
+    { "term": "گنجائش", "definition": "وہ مقدار جو کوئی برتن سمیٹ سکتا ہے۔ سائنس کا تجربہ ملی لیٹر میں، اور پانی کے ٹینک کی گنجائش لیٹر میں ناپی جاتی ہے۔" },
+    { "term": "تبدیلی", "definition": "کسی پیمائش کو اس کی سیڑھی پر دس کی طاقت سے ضرب یا تقسیم کر کے بدلنا۔ حساب سے پہلے کرنا اکائی کی زیادہ تر غلطیاں روکتا ہے۔" },
+    { "term": "عدد-اکائی جوڑا", "definition": "وہ عدد جو اس اکائی کے ساتھ لکھا جائے جس میں وہ ناپا گیا۔ جوڑ ہی مطلب رکھتا ہے، پس ننگا عدد کبھی پیمائش نہیں ہوتا۔" },
+    { "term": "نظرِ ثانی کی جانچ", "definition": "حساب شدہ جواب کو الٹ کر جانچنا، جیسے 6 رول ضرب 2.5 میٹر = 15 میٹر۔" },
+    { "term": "مستطیل", "definition": "وہ شکل جس کے چار قائمہ زاویے اور مقابل اضلاع برابر ہوں۔ کپڑا مادے کا مستطیل ہے اور صحن ایک مستطیل ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Perimeter", "definition": "The distance around a shape, the fence line. It is measured in metres, and skirting board buys it." },
+    { "term": "Area", "definition": "The amount of surface a shape covers, the carpet. It is measured in square metres, and tiles buy it." },
+    { "term": "Volume", "definition": "The amount of space a solid fills, the water in the tank. It is measured in cubic metres or litres." },
+    { "term": "Square", "definition": "A rectangle with all sides equal, with four right angles. It is a special rectangle." },
+    { "term": "Triangle", "definition": "A shape with three sides whose angles sum to 180 degrees. Its area is half the enclosing rectangle, which is where the divide-by-two comes from." },
+    { "term": "Circle", "definition": "Every point at one fixed distance from a centre. Its boundary is the circumference, and that fixed distance is the radius." },
+    { "term": "Radius", "definition": "The fixed distance from a circle's centre to its edge. A circle's area is pi times the radius squared." },
+    { "term": "Pi", "definition": "The number, about 3.14, that relates a circle's circumference to its diameter. For school work, taking pi as 3.14 is standard." },
+    { "term": "Circumference", "definition": "The boundary of a circle, about 6.28 radii around. It equals pi times the diameter." },
+    { "term": "Cylinder", "definition": "A solid like a water tank, a stack of identical circular layers. Its volume is base area times height, that is pi x r² x h." }
+   ],
+   "ur": [
+    { "term": "اطراف", "definition": "شکل کے گرد کا فاصلہ، یعنی باڑ کی لکیر۔ یہ میٹر میں ناپا جاتا ہے، اور اسکرٹنگ بورڈ اسی کو خریدتا ہے۔" },
+    { "term": "رقبہ", "definition": "وہ سطح جو شکل ڈھانکتی ہے، یعنی قالین۔ یہ مربع میٹر میں ناپی جاتی ہے، اور ٹائلیں اسی کو خریدتی ہیں۔" },
+    { "term": "حجم", "definition": "وہ خلا جو کوئی ٹھوس چیز بھرتی ہے، یعنی ٹینک کا پانی۔ یہ مکعب میٹر یا لیٹر میں ناپا جاتا ہے۔" },
+    { "term": "مربع", "definition": "ایسا مستطیل جس کے تمام اضلاع برابر ہوں، چار قائمہ زاویوں کے ساتھ۔ یہ ایک خاص مستطیل ہے۔" },
+    { "term": "مثلث", "definition": "تین اضلاع والی شکل جس کے زاویوں کا مجموعہ 180 ڈگری ہے۔ اس کا رقبہ گھیرنے والے مستطیل کا آدھا ہے، اور تقسیم دو یہیں سے آتی ہے۔" },
+    { "term": "دائرہ", "definition": "مرکز سے ایک مقررہ فاصلے پر واقع تمام نقطے۔ اس کی حد محیط ہے، اور وہ مقررہ فاصلہ نصف قطر ہے۔" },
+    { "term": "نصف قطر", "definition": "دائرے کے مرکز سے اس کے کنارے تک مقررہ فاصلہ۔ دائرے کا رقبہ پائی ضرب نصف قطر کا مربع ہے۔" },
+    { "term": "پائی", "definition": "وہ عدد، تقریباً 3.14، جو دائرے کے محیط کو اس کے قطر سے جوڑتا ہے۔ اسکول کے کام کے لیے پائی کو 3.14 لینا معیار ہے۔" },
+    { "term": "محیط", "definition": "دائرے کی حد، تقریباً 6.28 نصف قطر کے گرد۔ یہ پائی ضرب قطر کے برابر ہے۔" },
+    { "term": "سلنڈر", "definition": "ٹینک جیسی ٹھوس چیز، یکساں گول تہوں کا ڈھیر۔ اس کا حجم بنیادی رقبہ ضرب اونچائی ہے، یعنی pi x r² x h۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Four moves", "definition": "Choose what the task buys and its unit, measure the lengths the formula needs, compute with the units attached, and check against a round-number estimate." },
+    { "term": "Choose", "definition": "The first move of a measurement task: decide what the task buys (boundary, cover or fill) and its unit before measuring." },
+    { "term": "Measure", "definition": "The second move: measure the lengths the formula needs. The tape is only this move, not the whole task." },
+    { "term": "Compute", "definition": "The third move: work the formula with the units attached, so the units ride through the computation." },
+    { "term": "Check", "definition": "The fourth move: test the answer against a round-number estimate, since an impossible answer can be accepted here because the calculator said so." },
+    { "term": "Estimation check", "definition": "A round-number estimate used to test a computed answer, as the courtyard's 30 x 20 block shows that 600 minus a small bite must land just under 600." },
+    { "term": "Rounding direction", "definition": "Rounding an answer the way the situation demands. Paint is sold in whole litres, so 1.8 litres rounds up to 2." },
+    { "term": "Measurement plan", "definition": "The four moves written out on one page, every answer carrying its unit and one estimation check, so a colleague can re-check the work." },
+    { "term": "Weak step", "definition": "The step of a measurement plan where an error could have happened. Most real failures happen at move one or move four, and the number alone cannot identify a unique cause." }
+   ],
+   "ur": [
+    { "term": "چار مراحل", "definition": "چار مرحلے: انتخاب (کام کیا خریدتا ہے: حد، احاطہ یا بھرائی، اور اس کی اکائی)، پیمائش (فارمولے کو چاہیے لمبائیاں)، حساب (اکائیوں کے ساتھ)، اور جانچ (گول اعداد کے اندازے کے مقابلے)۔" },
+    { "term": "انتخاب", "definition": "پیمائشی کام کا پہلا مرحلہ: ناپنے سے پہلے طے کریں کہ کام کیا خریدتا ہے (حد، احاطہ یا بھرائی) اور اس کی اکائی۔" },
+    { "term": "پیمائش", "definition": "دوسرا مرحلہ: وہ لمبائیاں ناپیں جو فارمولے کو چاہیے۔ ٹیپ صرف یہی مرحلہ ہے، پورا کام نہیں۔" },
+    { "term": "حساب", "definition": "تیسرا مرحلہ: فارمولا اکائیوں کے ساتھ حل کریں، تاکہ اکائیاں حساب میں ساتھ چلیں۔" },
+    { "term": "جانچ", "definition": "چوتھا مرحلہ: جواب کو گول اعداد کے اندازے سے پرکھیں، کیونکہ ناممکن جواب یہیں قبول ہو سکتا ہے جب کیلکولیٹر نے کہا ہو۔" },
+    { "term": "اندازے کی جانچ", "definition": "حساب شدہ جواب جانچنے کے لیے گول اعداد کا اندازہ، جیسے صحن کا 30 بہ 20 بلاک بتاتا ہے کہ 600 منہا چھوٹا کاٹ 600 سے ذرا نیچے ہی آنا چاہیے۔" },
+    { "term": "گول کرنے کی سمت", "definition": "جواب کو اس طرح گول کرنا جیسے صورتحال تقاضا کرے۔ پینٹ پورے لیٹر میں بکتا ہے، پس 1.8 لیٹر اوپر 2 تک جاتا ہے۔" },
+    { "term": "پیمائشی منصوبہ", "definition": "ایک صفحے پر لکھے چار مراحل، ہر جواب کے ساتھ اکائی اور ایک اندازے کی جانچ، تاکہ ساتھی کام دوبارہ جانچ سکے۔" },
+    { "term": "کمزور مرحلہ", "definition": "پیمائشی منصوبے کا وہ مرحلہ جہاں غلطی ہو سکتی تھی۔ زیادہ تر حقیقی ناکامیں پہلے یا چوتھے مرحلے پر ہوتی ہیں، اور صرف عدد ایک ہی سبب نہیں بتا سکتا۔" }
+   ]
+  }
+ }
+}
