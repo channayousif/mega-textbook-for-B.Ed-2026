@@ -6373,14 +6373,307 @@
    "id": "licence-d",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-21",
+     "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-22T06:15:43.845Z",
+     "artifact_id": "145da69e-92b0-427b-83ed-1589f9c32199",
+     "media_id": "145da69e-92b0-427b-83ed-1589f9c32199",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-1-t1.mp4",
+     "sha256": "91ba96c014e6e24c0571d30dc225e8c6adbdefbaa961e309243d4baea4466d47",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مضمون کو نمبر کیسے دیں؟ رائے سے نہیں، روبرک سے ہر لیول کی وضاحت لکھی ہوتی ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Speech matches the line, but the grid sheet held to camera carries rows of pseudo-Urdu lettering and a lettered poster hangs on the wall; prompt asked for plain unmarked sheets and no text."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-22T06:23:33.908Z",
+     "artifact_id": "921a1da9-9ecb-4082-a92b-54e00a3e37fd",
+     "media_id": "921a1da9-9ecb-4082-a92b-54e00a3e37fd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-2-t1.mp4",
+     "sha256": "75aea5fe2b3ca2f4d728b13337f516aeb9f5565204eb2a42c9469e3329271f98",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کے چار حصے Criteria, Performance Levels, Descriptors اور Scoring Rule",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress: head uncovered (dupatta on shoulders only). Also writing-like marks on the blackboard and handwriting on the paper."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-22T06:32:18.331Z",
+     "artifact_id": "a7aea25a-917e-463a-b338-d75d8e46201e",
+     "media_id": "a7aea25a-917e-463a-b338-d75d8e46201e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-3-t1.mp4",
+     "sha256": "0ab38f2bcb0ba3a07bb1a0567aad24dc0806b7651a30b2303546174e5ca778bc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کرائیٹیریا کتارے ہیں کام کی وہ خوبیاں جو مقصد سے آتی ہیں لیولز عموماً تین سے پانچ",
+      "missing": [
+       "قطاریں",
+       "levels"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line heard (whisper variants only). Wrong dress: teacher's head uncovered, dupatta on shoulders only."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-22T06:40:40.441Z",
+     "artifact_id": "d3e1648d-eb8d-4fc1-8621-616012da53ca",
+     "media_id": "d3e1648d-eb8d-4fc1-8621-616012da53ca",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-4-t1.mp4",
+     "sha256": "1316231f5ca3f06d1bd6775084d79bb76f9e35d84d6f0d7cad855dbec1d4a8a8",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کی دو قسمیں ہیں ایک تیز ہے دوسری بتاتی ہے کیا بہتر کریں کون سی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Speech matches. Sticky notes and the top sheet carry prominent pseudo-Urdu and printed lettering; teacher's head uncovered."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-22T06:48:10.406Z",
+     "artifact_id": "e286883d-9d11-4b4f-a577-57d9dc942bcd",
+     "media_id": "e286883d-9d11-4b4f-a577-57d9dc942bcd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-5-t1.mp4",
+     "sha256": "771cb79761afa309e55655952a463f3b03e2ef05ce82834cfeccbb94b576b734",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "انیلیٹک روبرک ہر کرائیٹیرین کو الگ نمبر دیتی ہے پھر جمع کرتی ہے تفصیلی فیڈبیک ملتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Speech matches. Sticky notes carry lettering and the essay shows a printed English heading; pupil bare-headed."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-22T07:08:16.962Z",
+     "artifact_id": "23ba8bc5-0095-45c0-9c54-384020797083",
+     "media_id": "23ba8bc5-0095-45c0-9c54-384020797083",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-7-t1.mp4",
+     "sha256": "03303da367d9685443173fe5c83c2756cabf88d27d1cf2fb7c809f3fd83b1994",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.824,
+      "qg2_suggested": "pass-with-notes",
+      "qg2_engine": "cfai",
+      "heard": "مثال چھٹی جماعت کا اسی سے سو لفظ کا پیرگراف کرائیٹیریہ ہیں آئیڈیاز، آرگانیزیشن اور لینگویج ایکیوریسی",
+      "missing": [
+       "80",
+       "100",
+       "ideas"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Line heard (80 to 100 and ideas spoken as words). Head covered, piles of sheets with faint unreadable print. Spot-check: presenter differs from shots 1 and 9."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-22T07:15:24.056Z",
+     "artifact_id": "2cccbf61-a2ef-4747-8c4c-e045b3c07996",
+     "media_id": "2cccbf61-a2ef-4747-8c4c-e045b3c07996",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-8-t1.mp4",
+     "sha256": "64ca78653b668f08d2f96c6ab3734020b4bece5d4ed5a4928de687fee6a88496",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.529,
+      "qg2_suggested": "fail",
+      "qg2_engine": "cfai",
+      "heard": "ہر خانے میں وہی لکھا ہے جو نظر آئے",
+      "missing": [
+       "criterion",
+       "کے",
+       "چار",
+       "levels",
+       "4",
+       "سے",
+       "1",
+       "ہر"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Speech misses the first half of the line; drawn viewfinder marks, a drawn caption strip at the bottom, teacher's head uncovered."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 1,
+     "at": "2026-12-22T07:22:43.281Z",
+     "artifact_id": "f23165f3-c5e0-46f2-a128-7c3b9c31402d",
+     "media_id": "f23165f3-c5e0-46f2-a128-7c3b9c31402d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-9-t1.mp4",
+     "sha256": "4f5ec5288a40372cb90093d4fd6a98c0481078bac34b3650c2a6b0776fcd7bfb",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچے کو بہتری بتانی ہو تو انیلیٹک، تیز فیصلہ ہو تو ہولیسٹک روز ایک تیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-9-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Line matches. Head covered, right dress. Blurred unreadable posters on the corridor wall."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-22T07:31:00.023Z",
+     "artifact_id": "006c1342-3a6f-4743-a30e-b5bf4d89d9fd",
+     "media_id": "006c1342-3a6f-4743-a30e-b5bf4d89d9fd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-6-t1.mp4",
+     "sha256": "61b56eeb555e52b2940fd6d4aa6f877442dc2687d88ea48c7dae0f9e8171dc23",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ہولیسٹک روبرک پورے کام پر ایک فیصلہ دیتی ہے تیز ہے مگر کمزور حصہ چھپا دیتی ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Line matches, head covered, teal kameez, no text in frame."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-12-22T07:39:22.899Z",
+     "artifact_id": "ec0a8bd1-4dbf-4cd6-b2e6-da458d76371c",
+     "media_id": "ec0a8bd1-4dbf-4cd6-b2e6-da458d76371c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-1-t2.mp4",
+     "sha256": "15d4d64279f5a9cac05503b47aea871a0b20bb334bc70371f43f76abd26243bb",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مضمون کو نمبر کیسے دیں؟ رائے سے نہیں، روبرک سے. ہر لیول کی وضاحت لکھی ہوتی ہے.",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line matches and dress is right, but the sheet held to camera reads Rubricies (readable, misspelled English). One retake left for this shot."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6389,6 +6682,10 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:32.333Z"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-22T06:01:17.908Z"
     }
    ],
    "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b"
