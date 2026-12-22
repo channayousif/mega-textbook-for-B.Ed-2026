@@ -1,0 +1,70 @@
+{
+ "course": "GISS-401",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Education", "definition": "The development of understanding, skills and conduct through learning. In Islamic education the question also includes what learning is for and how it affects one's responsibilities before Allah and towards people." },
+    { "term": "Access to information", "definition": "The stage where a learner can obtain an explanation or example. It is not yet understanding, which means being able to explain a relationship in one's own words and apply it to a new case." },
+    { "term": "Understanding", "definition": "Explaining a relationship in one's own words and applying it to a new case. A pupil who repeats a sentence accurately has shown recall of that sentence, not an explanation of the relationship." },
+    { "term": "Responsible action", "definition": "Acting after considering other people and the limits of one's knowledge. In the worked example, pupils check health advice with a science teacher before passing it on to families." },
+    { "term": "Ilm", "definition": "Knowledge. In this topic it includes knowing facts and understanding relationships; the term has richer uses in Islamic scholarship, so the classroom distinction is a starting point, not an exhaustive definition." },
+    { "term": "Hikmah", "definition": "Wisdom, used here for sound judgement about how knowledge should guide action. It concerns the next step: which error most blocks understanding, whether to correct privately, and what practice will help." },
+    { "term": "Reciprocal responsibility", "definition": "The mutual duties of teachers and learners. Teachers explain goals, correct mistakes respectfully and protect pupils from ridicule; learners listen, ask relevant questions, practise and treat other learners with respect." }
+   ],
+   "ur": [
+    { "term": "تعلیم", "definition": "سیکھنے کے ذریعے سمجھ، مہارتوں اور طرز عمل کی نشوونما۔ اسلامی تعلیم میں یہ سوال بھی شامل ہے کہ سیکھنے کا مقصد کیا ہے اور اس سے اللہ کے حضور اور لوگوں کے لیے اپنی ذمہ داریوں پر کیا اثر پڑتا ہے۔" },
+    { "term": "معلومات تک رسائی", "definition": "وہ مرحلہ جہاں سیکھنے والا وضاحت یا مثال حاصل کر سکتا ہے۔ یہ ابھی سمجھ نہیں، جس کا مطلب ہے تعلق کو اپنے الفاظ میں بیان کرنا اور نئی صورت پر لاگو کرنا۔" },
+    { "term": "سمجھ", "definition": "تعلق کو اپنے الفاظ میں بیان کرنا اور نئی صورت پر لاگو کرنا۔ جملہ درست دہرانے والا بچہ اس جملے کی یاد دہانی دکھاتا ہے، تعلق کی وضاحت نہیں۔" },
+    { "term": "ذمہ دارانہ عمل", "definition": "دوسرے لوگوں اور اپنے علم کی حدوں کا خیال رکھ کر عمل کرنا۔ حل شدہ مثال میں بچے گھر والوں تک مشورہ پہنچانے سے پہلے سائنس کے استاد سے جانچ لیتے ہیں۔" },
+    { "term": "علم", "definition": "جاننا۔ اس موضوع میں حقائق جاننا اور تعلقات سمجھنا اس میں شامل ہے؛ اسلامی علمی روایت میں اس اصطلاح کے مزید وسیع استعمال ہیں، اس لیے جماعتی فرق نقطۂ آغاز ہے، مکمل تعریف نہیں۔" },
+    { "term": "حکمت", "definition": "دانش مندی، یہاں اس سے مراد درست فیصلہ ہے کہ علم سے عمل کی رہنمائی کیسے ہو۔ یہ اگلے قدم سے متعلق ہے: کون سی غلطی سمجھ میں سب سے بڑی رکاوٹ ہے، اصلاح الگ کرنی ہے یا نہیں اور کون سی مشق مدد دے گی۔" },
+    { "term": "باہمی ذمہ داری", "definition": "استاد اور طالب علم کی باہمی ذمہ داریاں۔ استاد مقصد سمجھاتے، احترام سے اصلاح کرتے اور بچوں کو تضحیک سے بچاتے ہیں؛ طالب علم توجہ سے سنتے، متعلقہ سوال کرتے، مشق کرتے اور دوسرے طلبہ سے احترام کا برتاؤ کرتے ہیں۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Contribution", "definition": "A specific addition to knowledge or practice, such as a new explanation, an improved calculation, a careful observation, a useful instrument, or a translation that makes a text available to new readers. Calling someone a great scholar does not yet explain their contribution." },
+    { "term": "Culture", "definition": "Learned ways of living, expressing meaning and relating to others. It is one of three questions kept apart: the religious principles people held, the cultures in which they lived, and the practices for which historical evidence survives." },
+    { "term": "Civilization", "definition": "Wider patterns of social life, including institutions, cities, education, arts and systems for exchanging knowledge." },
+    { "term": "Islamic civilization", "definition": "The varied societies and traditions shaped by Islam across places and periods. It does not mean that all inhabitants were Muslim or that everyone followed the same customs." },
+    { "term": "Science", "definition": "A way of building and testing explanations about the natural world using evidence. Education helps people learn the concepts and methods needed for that work." },
+    { "term": "Honest inquiry", "definition": "A habit that makes knowledge dependable: show the procedure, preserve evidence and revise when there is a reason. An unexpected result is a reason to check the method, not a reason to hide the record." },
+    { "term": "Instrument", "definition": "A tool that aids investigation and is also evidence of skilled making. No instrument removes the need to interpret a result: a beautiful ruler with a badly placed zero still gives a poor measurement." },
+    { "term": "Translation", "definition": "Making a text available to new readers in another language. It can contribute to learning even when the translator did not originate the knowledge." }
+   ],
+   "ur": [
+    { "term": "خدمت", "definition": "علم یا عمل میں ایک مخصوص اضافہ، جیسے نئی وضاحت، بہتر حساب، محتاط مشاہدہ، مفید آلہ یا نئے قارئین کو متن مہیا کرنے والا ترجمہ۔ کسی کو بڑا عالم کہنا ابھی اس کی خدمت نہیں سمجھاتا۔" },
+    { "term": "ثقافت", "definition": "زندگی گزارنے، معنی ظاہر کرنے اور دوسروں سے تعلق رکھنے کے سیکھے ہوئے طریقے۔ یہ تین الگ سوالوں میں سے ایک ہے: لوگوں کے دینی اصول، ان کی ثقافتیں اور وہ حقیقی عمل جن کے تاریخی شواہد بچے ہیں۔" },
+    { "term": "تہذیب", "definition": "معاشرتی زندگی کے وسیع نمونے، جن میں ادارے، شہر، تعلیم، فنون اور علم کے تبادلے کے نظام آتے ہیں۔" },
+    { "term": "اسلامی تہذیب", "definition": "مختلف مقامات اور ادوار کے وہ متنوع معاشرے اور روایتیں جن پر اسلام کا اثر ہوا۔ اس کا مطلب نہیں کہ سب باشندے مسلمان تھے یا سب کے رسم و رواج ایک تھے۔" },
+    { "term": "سائنس", "definition": "قدرتی دنیا کی وضاحتیں شواہد سے بنانے اور جانچنے کا طریقہ۔ تعلیم اس کے تصورات اور طریقے سیکھنے میں مدد دیتی ہے۔" },
+    { "term": "دیانت دارانہ تحقیق", "definition": "علم کو قابل اعتماد بنانے کی عادت: طریقہ دکھاؤ، ثبوت محفوظ رکھو اور وجہ ہو تو اصلاح کرو۔ غیر متوقع نتیجہ طریقہ جانچنے کی وجہ ہے، ریکارڈ چھپانے کی نہیں۔" },
+    { "term": "آلہ", "definition": "تحقیق کی مدد کرنے والا آلہ جو ہنرمندانہ تیاری کا ثبوت بھی ہے۔ کوئی آلہ نتیجہ سمجھنے کی ضرورت ختم نہیں کرتا: خوب صورت پیمانے پر صفر غلط ہو تو پیمائش بھی خراب ہے۔" },
+    { "term": "ترجمہ", "definition": "متن کو دوسری زبان میں نئے قارئین کے لیے دستیاب کرنا۔ مترجم علم کا موجد نہ ہو تب بھی ترجمہ سیکھنے میں خدمت ہو سکتا ہے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Human rights", "definition": "Claims to basic dignity and protection that belong to people as human beings. A right also raises questions about responsibility: who must respect it, what protection is needed and how a breach should be addressed." },
+    { "term": "Peace", "definition": "Safety and conditions in which conflict can be addressed without violence or intimidation." },
+    { "term": "Tolerance", "definition": "Respecting others' dignity and allowing difference while holding one's own beliefs. It does not mean giving up those beliefs." },
+    { "term": "Coexistence", "definition": "Living and working together across differences. In school it is visible in who can participate, who can disagree safely and what happens when someone is harmed." },
+    { "term": "Modern challenge", "definition": "A problem shaped by current conditions that still calls for ethical judgement. Digital messages, automated writing tools and unequal device access are examples the topic gives." },
+    { "term": "Bullying", "definition": "Harmful behaviour combined with unequal power. It needs protection and intervention, not a debate about whether the target deserves help." },
+    { "term": "Repair", "definition": "Addressing the actual harm. If a rumour spread publicly, a private apology alone may not correct what classmates now believe; if someone was excluded, access to a meaningful role should be restored." },
+    { "term": "Verify", "definition": "Checking a claim properly. It does not mean asking the loudest adult, counting how often a message was forwarded or treating an edited clip as the whole event." }
+   ],
+   "ur": [
+    { "term": "انسانی حقوق", "definition": "بنیادی وقار اور تحفظ کے وہ مطالبات جو انسان ہونے کی بنا پر ملتے ہیں۔ حق ذمہ داری کے سوال بھی اٹھاتا ہے: کون احترام کرے، کیا تحفظ چاہیے اور خلاف ورزی کا ازالہ کیسے ہو؟" },
+    { "term": "امن", "definition": "حفاظت اور ایسے حالات جن میں تشدد یا دھمکی کے بغیر تنازع حل ہو سکے۔" },
+    { "term": "رواداری", "definition": "اپنی عقیدت قائم رکھتے ہوئے دوسروں کے وقار کا احترام اور اختلاف کی گنجائش۔ اس کا مطلب اپنے عقائد چھوڑنا نہیں۔" },
+    { "term": "بقائے باہمی", "definition": "اختلافات کے باوجود ساتھ رہنا اور کام کرنا۔ اسکول میں یہ دکھائی دیتا ہے کہ کون شریک ہو سکتا، کون محفوظ اختلاف کر سکتا اور نقصان پر کیا ہوتا ہے۔" },
+    { "term": "جدید مسئلہ", "definition": "موجودہ حالات کا بنایا مسئلہ جس میں اب بھی اخلاقی فیصلہ چاہیے۔ ڈیجیٹل پیغامات، خودکار تحریری اوزار اور آلات کی غیر مساوی رسائی اس موضوع کی مثالیں ہیں۔" },
+    { "term": "دھونس", "definition": "نقصان دہ رویہ اور غیر مساوی طاقت۔ اسے تحفظ اور مداخلت چاہیے، یہ بحث نہیں کہ نشانہ بننے والا مدد کے لائق ہے یا نہیں۔" },
+    { "term": "ازالہ", "definition": "اصل نقصان سے متعلق ہونا۔ افواہ علانیہ پھیلے تو نجی معافی اکیلی ہم جماعتوں کا خیال درست نہیں کرے گی؛ کوئی کام سے خارج ہوا ہو تو بامعنی کردار کی رسائی واپس ملنی چاہیے۔" },
+    { "term": "تصدیق", "definition": "دعوے کی ٹھیک طرح جانچ۔ اس کا مطلب بلند ترین آواز والے بالغ سے پوچھنا، پیغام کے بار بار بھیجنے کو گننا یا ترمیم شدہ کلپ کو پورا واقعہ سمجھنا نہیں۔" }
+   ]
+  }
+ }
+}
