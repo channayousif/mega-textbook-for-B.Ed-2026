@@ -1,0 +1,74 @@
+{
+ "course": "GQUR-300",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Financial literacy", "definition": "The arithmetic of Units 2 and 3 pointed at money: profit and loss, interest and budgets. It is not a new branch of mathematics; it is where the difference between takings and profit becomes the difference between a feeling and a fact." },
+    { "term": "Profit", "definition": "Takings minus total costs. At the fair stall, takings of 7,200 rupees against costs of 5,600 gave a profit of 1,600 rupees." },
+    { "term": "Loss", "definition": "Profit's negative twin: costs above takings. When a rainstorm halved the stall's customers, takings fell to 3,600 against 5,600 of costs, a loss of 2,000 rupees." },
+    { "term": "Profit percent", "definition": "Profit as a share of total costs: (profit / total costs) x 100. The percentage is what lets one stall compare itself with another of a different size." },
+    { "term": "Markup", "definition": "In trade and pricing, the amount added to costs to fix a selling price." },
+    { "term": "Discount", "definition": "In trade and pricing, a reduction from the marked price, made to clear stock or attract buyers." },
+    { "term": "Interest", "definition": "The price of money over time: the saver's reward or the borrower's cost. Saver and borrower use the same formula with opposite signs." },
+    { "term": "Simple interest", "definition": "Interest that pays a fixed percentage of the original amount each year: principal x rate x time. It grows in a straight line, which is exactly what 'simple' means." },
+    { "term": "Budget", "definition": "A plan for money before it arrives, not a record after it leaves. Its five parts run income, fixed costs, savings, variable costs and review, and savings come out before variable spending." },
+    { "term": "Variable costs", "definition": "The costs that change month to month, such as food, phone and extras. In the budget they take what remains after fixed costs and savings, and the review step checks whether they stayed at that figure." }
+   ],
+   "ur": [
+    { "term": "مالی خواندگی", "definition": "یونٹ 2 اور 3 کا حساب پیسے کی طرف اشارہ کیا گیا: منافع و نقصان، سود اور بجٹ۔ یہ ریاضی کی نئی شاخ نہیں؛ یہاں آمدنی اور منافع کا فرق احساس اور حقیقت کا فرق بن جاتا ہے۔" },
+    { "term": "منافع", "definition": "آمدنی منہا کل لاگت۔ میلے کے اسٹال پر 7,200 روپے آمدنی کے سامنے 5,600 روپے لاگت سے 1,600 روپے منافع ہوا۔" },
+    { "term": "نقصان", "definition": "منافع کی منفی جڑا: لاگت آمدنی سے اوپر۔ طوفان سے اسٹال کے گاہک آدھے ہوئے تو آمدنی 5,600 لاگت کے سامنے 3,600 رہ گئی، یعنی 2,000 روپے کا نقصان۔" },
+    { "term": "منافع فیصد", "definition": "منافع بطور کل لاگت کا حصہ: (منافع تقسیم کل لاگت) ضرب 100۔ فیصد ہی ایک اسٹال کو مختلف سائز کے دوسرے اسٹال سے موازنہ کرنے دیتا ہے۔" },
+    { "term": "مارک اپ", "definition": "تجارت اور قیمتوں میں، لاگت میں شامل کی جانے والی رقم جس سے فروخت کی قیمت طے ہوتی ہے۔" },
+    { "term": "ڈسکاؤنٹ (رعایت)", "definition": "تجارت اور قیمتوں میں، درج قیمت سے کٹوتی، جو اسٹاک صاف کرنے یا خریداروں کو متوجہ کرنے کے لیے کی جاتی ہے۔" },
+    { "term": "سود", "definition": "وقت کے ساتھ پیسے کی قیمت: بچت کرنے والے کا صلہ یا قرض لینے والے کی لاگت۔ بچت کرنے والا اور قرض لینے والا ایک ہی فارمولا مخالف علامتوں کے ساتھ استعمال کرتے ہیں۔" },
+    { "term": "سودِ سادہ", "definition": "وہ سود جو اصل رقم کا مقررہ فیصد ہر سال دیتا ہے: اصل ضرب شرح ضرب مدت۔ یہ سیدھی لکیر میں بڑھتا ہے، اور 'سادہ' کا یہی مطلب ہے۔" },
+    { "term": "بجٹ", "definition": "پیسے کا منصوبہ اس کے آنے سے پہلے، جانے کے بعد کا ریکارڈ نہیں۔ اس کے پانچ حصے آمدنی، مقررہ اخراجات، بچت، بدلنے والے اخراجات اور جائزہ ہیں، اور بچت بدلنے والے اخراجات سے پہلے نکلتی ہے۔" },
+    { "term": "بدلنے والے اخراجات", "definition": "وہ اخراجات جو مہینے بہ مہینے بدلتے ہیں، جیسے کھانا، فون اور اضافی۔ بجٹ میں یہ مقررہ اخراجات اور بچت کے بعد بچی رقم لیتے ہیں، اور جائزے کا قدم دیکھتا ہے کہ یہ اسی رقم پر رہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Claim", "definition": "A number-backed statement such as '88 percent of dentists recommend it'. It may even be true; the reader asks where the number came from before repeating it." },
+    { "term": "Truncated axis", "definition": "A bar chart whose vertical axis starts near the data instead of at zero, turning a 6-point difference into a towering victory. The honest chart beside it carries the same numbers." },
+    { "term": "Convenient base", "definition": "A percentage quoted without the amount it is taken from, as in 'now with 50 percent more fruit'. A percentage without its base is a sentence without its subject." },
+    { "term": "Missing comparison", "definition": "A persuasive figure whose rival or starting point is left out: the fastest-growing brand may be fastest-growing because it started smallest. The cure is the question, compared to what, over what period?" },
+    { "term": "Instalment that hides the rate", "definition": "A monthly-payment offer whose small-looking number hides the true rate: twelve instalments of 2,000 rupees on a 20,000-rupee item collect 24,000, a hidden 20 percent rate." },
+    { "term": "Five questions", "definition": "The reader's checklist for a numeric claim: source, base, comparison, unit and what is missing. They restore the arithmetic, and a truthful claim survives them easily." },
+    { "term": "Honest version", "definition": "The rewritten claim that carries both numbers with their bases, for example 9 of 10 pupils in the supplier's own survey preferred the samosas, now 104 grams against 80. It is what a headteacher could act on." }
+   ],
+   "ur": [
+    { "term": "دعویٰ", "definition": "عدد کے سہارے دیا گیا بیان، جیسے '88 فیصد دانتوں کے ڈاکٹر اس کی سفارش کرتے ہیں'۔ یہ سچا بھی ہو سکتا ہے؛ قاری دہرانے سے پہلے پوچھتا ہے کہ عدد کہاں سے آیا۔" },
+    { "term": "کٹا ہوا محور", "definition": "وہ بار چارٹ جس کا عمودی محور صفر کے بجائے معطیات کے قریب سے شروع ہو، اور 6 نقطوں کے فرق کو بلند فتح بنا دے۔ پاس کا دیانتدار چارٹ وہی اعداد رکھتا ہے۔" },
+    { "term": "آسان بنیاد", "definition": "وہ فیصد جو اس مقدار کے بغیر بتایا جائے جس پر لگایا گیا، جیسے 'اب 50 فیصد زیادہ پھل'۔ بنیاد کے بغیر فیصد وہ جملہ ہے جس کا فاعل غائب ہو۔" },
+    { "term": "غائب موازنہ", "definition": "وہ قائل کرنے والا عدد جس کا حریف یا شروع کا نقطہ چھوڑ دیا گیا ہو: سب سے تیز بڑھتا برانڈ شاید اس لیے تیز بڑھتا ہے کہ سب سے چھوٹا شروع ہوا تھا۔ علاج یہی سوال ہے: کس سے موازنہ، کس عرصے پر؟" },
+    { "term": "قسط جو شرح چھپاتی ہے", "definition": "ماہانہ قسط کی پیشکش جس کا چھوٹا لگنے والا عدد اصل شرح چھپا دیتا ہے: 20,000 روپے کی چیز پر 2,000 روپے کی بارہ قسطیں 24,000 وصول کرتی ہیں، یعنی چھپی ہوئی 20 فیصد شرح۔" },
+    { "term": "پانچ سوالات", "definition": "عددی دعوے کے لیے قاری کی فہرست: ذریعہ، بنیاد، موازنہ، اکائی اور کیا چھوڑا گیا ہے۔ یہ حساب واپس لاتے ہیں، اور سچا دعویٰ انہیں آسانی سے بچا لیتا ہے۔" },
+    { "term": "دیانتدار نسخہ", "definition": "دعوے کا دوبارہ لکھا نسخہ جو دونوں اعداد ان کی بنیادوں کے ساتھ رکھے، مثلاً سپلائر کے اپنے سروے میں 10 میں سے 9 طلبہ نے سموسے پسند کیے، جو اب 80 کے مقابلے 104 گرام کے ہیں۔ یہی وہ جملہ ہے جس پر ہیڈماسٹر عمل کر سکے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Data-informed decision", "definition": "A decision that runs a loop: name the question, gather the evidence, list the options with their costs, and weigh the trade-offs before deciding. The numbers inform it; they never replace the decider." },
+    { "term": "Trade-off", "definition": "What each choice gives up, named before deciding. Choosing school A gives up 15 points of pass rate but keeps 18,000 rupees a year in the family." },
+    { "term": "Pass rate", "definition": "The share of exam candidates who pass. School A's 75 percent rests on 300 candidates, school B's 90 percent on 60." },
+    { "term": "Base", "definition": "The number of cases a rate is computed from. School B's 90 percent came from 60 candidates against school A's 300, so the small base makes B's rate wobblier." },
+    { "term": "Literacy rate", "definition": "The share of persons 10 years and above who are literate, 57.54 percent in Sindh (PBS, 2023), with a 14-point male-female gap. It hides its base." },
+    { "term": "Out-of-school rate", "definition": "The share of children aged 5 to 16 who are out of school, 46.29 percent in Sindh (PBS, 2023). It hides where the children are." },
+    { "term": "Pupil-teacher ratio", "definition": "The number of pupils per teacher behind every school. It hides how pupils are distributed among classes." },
+    { "term": "Indicator", "definition": "A summary number such as the literacy rate or the pupil-teacher ratio, met in staff meetings, news and policy documents. Each indicator answers one question and hides another." }
+   ],
+   "ur": [
+    { "term": "معطیات سے مطلع فیصلہ", "definition": "ایسا فیصلہ جو چکر چلاتا ہے: سوال نام کریں، شواہد جمع کریں، لاگت کے ساتھ اختیارات فہرست کریں، اور فیصلے سے پہلے مفاد و نقصان تولیں۔ اعداد اسے معلومات دیتے ہیں؛ فیصلہ کرنے والے کی جگہ کبھی نہیں لیتے۔" },
+    { "term": "مفاد و نقصان", "definition": "ہر انتخاب کیا چھوڑتا ہے، فیصلے سے پہلے نام لے کر۔ اسکول الف چننے سے پاس شرح کے 15 نقطے جاتے ہیں مگر سالانہ 18,000 روپے گھر میں رہتے ہیں۔" },
+    { "term": "پاس شرح", "definition": "امتحان میں بیٹھنے والوں میں سے پاس ہونے والوں کا حصہ۔ اسکول الف کا 75 فیصد 300 امیدواروں پر، اسکول ب کا 90 فیصد 60 پر کھڑا ہے۔" },
+    { "term": "بنیاد", "definition": "وہ تعداد جس سے کوئی شرح نکالی جائے۔ اسکول ب کا 90 فیصد 60 امیدواروں سے آیا جو الف کے 300 کے سامنے ہے، اس لیے چھوٹی بنیاد ب کی شرح کو زیادہ ڈگمگاتی بناتی ہے۔" },
+    { "term": "خواندگی شرح", "definition": "10 سال سے اوپر افراد میں خواندہ لوگوں کا حصہ، سندھ میں 57.54 فیصد (PBS، 2023)، مرد-خواتین کے 14 نقطے والے فرق کے ساتھ۔ یہ اپنی بنیاد چھپاتی ہے۔" },
+    { "term": "اسکول سے باہر شرح", "definition": "عمر 5 سے 16 کے اسکول سے باہر بچوں کا حصہ، سندھ میں 46.29 فیصد (PBS، 2023)۔ یہ چھپاتی ہے کہ بچے کہاں ہیں۔" },
+    { "term": "طلبہ-معلم تناسب", "definition": "ہر اسکول کے پیچھے فی استاد طلبہ کی تعداد۔ یہ چھپاتا ہے کہ طلبہ کلاسوں میں کیسے بٹے ہیں۔" },
+    { "term": "اشاریہ", "definition": "ایک خلاصہ عدد جیسے خواندگی شرح یا طلبہ-معلم تناسب، جو اسٹاف میٹنگ، خبروں اور پالیسی دستاویزوں میں ملتا ہے۔ ہر اشاریہ ایک سوال کا جواب دیتا اور دوسرا چھپاتا ہے۔" }
+   ]
+  }
+ }
+}
