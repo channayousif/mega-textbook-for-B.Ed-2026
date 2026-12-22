@@ -27,11 +27,11 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; banner fig-U1-13 and six topic scenes fig-U1-14 to fig-U1-19 planned at prompt-only for the illustrate job |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-02/G2/20261212T181859025Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-02/G2/20261222T185037806Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
 | Unit 2 | G4 ur-translation | ▢ | | Separate job; see translations/unit-02/handoff.md |
 | Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
-| Unit 2 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
+| Unit 2 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; measure-figure-text verified; banner fig-U2-7 and three topic scenes fig-U2-8 to fig-U2-10 planned at prompt-only for the illustrate job |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-03/G2/20261212T161103530Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
