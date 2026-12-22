@@ -1,0 +1,536 @@
+{
+  "course": "GNAS-301",
+  "unit": 4,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Hazard portrait",
+          "definition": "The mix of hazards characteristic of a workplace sector, drawn from the five classes of Unit 3. Controls must match the portrait."
+        },
+        {
+          "term": "Industry",
+          "definition": "The sector covering textiles, leather, steel and chemicals. Its characteristic hazards include dust and fumes breathed for years, unguarded machines, noise, heat beside furnaces and chemical handling."
+        },
+        {
+          "term": "Construction",
+          "definition": "The sector whose characteristic hazards are falls from height, falling objects, excavation collapse, electrical contact and the least formal employment of any sector."
+        },
+        {
+          "term": "Agriculture",
+          "definition": "The sector whose characteristic hazards are pesticide exposure without protection, machinery injuries, heat and the same dust burden as industry in a more scattered workplace."
+        },
+        {
+          "term": "Services",
+          "definition": "The sector covering shops, schools, hospitals and transport. Its hazards include long standing, lifting, stress, violence and harassment, and infection in health work."
+        },
+        {
+          "term": "Incident",
+          "definition": "Any unplanned event that did or could have caused harm. The injury, the fatality and the near-miss are its grades."
+        },
+        {
+          "term": "Near-miss",
+          "definition": "An unplanned event that could have caused harm but did not. It is one of the grades of an incident and part of a workplace's real safety picture."
+        },
+        {
+          "term": "Chronic illness",
+          "definition": "A slow condition such as the mill worker's cough from cotton dust. Fatality statistics never count it, though the quiet grades carry more burden than the loud ones."
+        }
+      ],
+      "ur": [
+        {
+          "term": "خطرے کا خاکہ",
+          "definition": "کسی شعبے کے خصوصی خطرات کا مرکب، یونٹ 3 کی پانچ اقسام سے لیا گیا۔ قابو کو اس خاکے سے میل کھانا چاہیے۔"
+        },
+        {
+          "term": "صنعت",
+          "definition": "کپڑا، چمڑا، اسٹیل اور کیمیکل والا شعبہ۔ اس کے خصوصی خطرات میں سالہا سال سانس لی گئی گرد اور دھوئیں، بغیر حفاظت کی مشینیں، شور، بھٹیوں کی گرمی اور کیمیکل سنبھالنا شامل ہیں۔"
+        },
+        {
+          "term": "تعمیرات",
+          "definition": "وہ شعبہ جس کے خصوصی خطرات بلندی سے گرنا، گرنے والی چیزیں، کھدائی کا گرنا، بجلی کا رابطہ اور کسی بھی شعبے سے زیادہ غیر رسمی روزگار ہیں۔"
+        },
+        {
+          "term": "زراعت",
+          "definition": "وہ شعبہ جس کے خصوصی خطرات بغیر حفاظت کیڑے مار ادویات کی واقفیت، مشینوں سے چوٹیں، گرمی اور زیادہ بکھری کام کی جگہ میں صنعت جتنا ہی گرد کا بوجھ ہیں۔"
+        },
+        {
+          "term": "خدمات",
+          "definition": "دکانوں، اسکولوں، ہسپتالوں اور ٹرانسپورٹ والا شعبہ۔ اس کے خطرات میں طویل کھڑے رہنا، وزن اٹھانا، دباؤ، تشدد اور ہراسانی، اور صحت کے کام میں انفیکشن شامل ہیں۔"
+        },
+        {
+          "term": "واقعہ",
+          "definition": "کوئی بھی غیر منصوبہ بند ہنگامہ جس نے نقصان کیا ہو یا کر سکتا تھا۔ چوٹ، موت اور بچتی ہوئی نظر اس کے درجے ہیں۔"
+        },
+        {
+          "term": "بچتی ہوئی نظر",
+          "definition": "کوئی غیر منصوبہ بند ہنگامہ جو نقصان کر سکتا تھا مگر نہیں کیا۔ یہ واقعے کے درجوں میں سے ایک ہے اور کام کی جگہ کی حقیقی حفاظتی تصویر کا حصہ ہے۔"
+        },
+        {
+          "term": "دائمی بیماری",
+          "definition": "ایک سست بیماری جیسے روئی کی گرد سے مل کارکن کی کھانسی۔ اموات کے اعداد و شمار اسے کبھی گنتی میں نہیں لیتے، حالانکہ خاموش درجے شور والوں سے زیادہ بوجھ اٹھاتے ہیں۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "OSH management system",
+          "definition": "The organised set of elements, policy, organisation, planning, procedures, checking and review, through which a workplace manages its hazards continuously rather than after each disaster."
+        },
+        {
+          "term": "PDCA",
+          "definition": "The loop borrowed from quality management and used as the engine of an OSH management system: plan, do, check, act."
+        },
+        {
+          "term": "Plan",
+          "definition": "The PDCA stage that writes the policy, identifies hazards, lists legal requirements and sets measurable objectives, such as all exits unlocked during every shift and checked hourly."
+        },
+        {
+          "term": "Do",
+          "definition": "The PDCA stage that puts controls in place with the hierarchy from Unit 3, trains workers and communicates the rules in a language the floor speaks."
+        },
+        {
+          "term": "Check",
+          "definition": "The PDCA stage that inspects, measures and audits, using leading indicators of what the system is doing and lagging indicators of what already went wrong."
+        },
+        {
+          "term": "Act",
+          "definition": "The PDCA stage where management reviews results, corrects what checking found and raises the bar for the next cycle."
+        },
+        {
+          "term": "Leading indicator",
+          "definition": "A measure of what the system is doing, such as inspections completed or near-misses reported. A system steered only by injury counts is steered by its failures."
+        },
+        {
+          "term": "Lagging indicator",
+          "definition": "A measure of what already went wrong, such as injuries and fatalities."
+        },
+        {
+          "term": "ILO Convention No. 155",
+          "definition": "The international reference point on occupational safety and health (1981) that obliges member states to build national policy and enforcement."
+        },
+        {
+          "term": "ISO 45001:2018",
+          "definition": "The international management-system standard against which workplaces can be certified."
+        }
+      ],
+      "ur": [
+        {
+          "term": "او ایس ایچ انتظامی نظام",
+          "definition": "عناصر کا منظم مجموعہ، پالیسی، تنظیم، منصوبہ بندی، طریقۂ کار، جانچ اور جائزہ، جس کے ذریعے کوئی کام کی جگہ اپنے خطرے مسلسل سنبھالتی ہے، ہر آفت کے بعد نہیں۔"
+        },
+        {
+          "term": "پی ڈی سی اے",
+          "definition": "معیار کے انتظام سے لیا گیا وہ لوپ جو او ایس ایچ انتظامی نظام کا انجن ہے: منصوبہ، عمل، جانچ، اصلاح۔"
+        },
+        {
+          "term": "منصوبہ",
+          "definition": "پی ڈی سی اے کا وہ مرحلہ جو پالیسی لکھتا ہے، خطرے پہچانتا ہے، قانونی تقاضوں کی فہرست بناتا ہے اور ناپنے قابل مقاصد رکھتا ہے، مثلاً ہر شفٹ کے دوران تمام راستے کھلے اور گھنٹہ وار جانچے گئے۔"
+        },
+        {
+          "term": "عمل",
+          "definition": "پی ڈی سی اے کا وہ مرحلہ جو قابو یونٹ 3 کی درجہ بندی سے لگاتا ہے، کارکنوں کو تربیت دیتا ہے اور قاعدے اس زبان میں بتاتا ہے جو فرش پر کام کرنے والے بولتے ہیں۔"
+        },
+        {
+          "term": "جانچ",
+          "definition": "پی ڈی سی اے کا وہ مرحلہ جو معائنہ، پیمائش اور آڈٹ کرتا ہے، آگے بڑھتے اشاریوں سے کہ نظام کیا کر رہا ہے اور پیچھے رہنے والے اشاریوں سے کہ پہلے ہی کیا غلط ہوا۔"
+        },
+        {
+          "term": "اصلاح",
+          "definition": "پی ڈی سی اے کا وہ مرحلہ جہاں انتظامیہ نتائج کا جائزہ لیتی ہے، جانچ نے جو پایا اسے درست کرتی ہے اور اگلے چکر کے لیے پیمانہ بڑھاتی ہے۔"
+        },
+        {
+          "term": "آگے بڑھتے اشاریے",
+          "definition": "اس بات کا پیمانہ کہ نظام کیا کر رہا ہے، جیسے مکمل معائنے یا رپورٹ شدہ بچتی نظریں۔ جو نظام صرف چوٹوں کے شمار سے چلایا جائے وہ اپنی ناکامیوں سے چلایا جاتا ہے۔"
+        },
+        {
+          "term": "پیچھے رہنے والے اشاریے",
+          "definition": "اس بات کا پیمانہ کہ پہلے ہی کیا غلط ہوا، جیسے چوٹیں اور اموات۔"
+        },
+        {
+          "term": "آئی ایل او کنونشن نمبر 155",
+          "definition": "پیشہ ورانہ حفاظت اور صحت کا بین الاقوامی حوالہ (1981) جو رکن ممالک کو قومی پالیسی اور نفاذ بنانے کا پابند کرتا ہے۔"
+        },
+        {
+          "term": "آئی ایس او 45001:2018",
+          "definition": "وہ بین الاقوامی انتظامی نظام معیار جس کے خلاف کام کی جگہیں تصدیق شدہ ہو سکتی ہیں۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Act",
+          "definition": "Parliament's law, such as factory and labour legislation. It says what must be achieved."
+        },
+        {
+          "term": "Rules and regulations",
+          "definition": "The enforceable detail made under an act. Regulations say how the law's requirements are carried out."
+        },
+        {
+          "term": "Codes of practice",
+          "definition": "Accepted good methods that sit between regulations and guidance. They say what counts as doing a job well."
+        },
+        {
+          "term": "Guidance",
+          "definition": "Advisory, not binding material. It helps where a situation is unusual."
+        },
+        {
+          "term": "Enforcement",
+          "definition": "The state's half of the bargain: inspections, improvement notices and penalties when the rules are broken."
+        },
+        {
+          "term": "Internal control",
+          "definition": "The set of measures an organisation uses to make sure its own rules are actually followed: authorisation, records, supervision, reconciliation and review."
+        },
+        {
+          "term": "Management philosophy",
+          "definition": "The top layer of internal control: what the organisation's leadership actually rewards. It is read off what gets rewarded, not what gets written."
+        },
+        {
+          "term": "Safety management",
+          "definition": "The discipline of running the OSH management system day to day, while regulation is the state's part in it."
+        }
+      ],
+      "ur": [
+        {
+          "term": "ایکٹ",
+          "definition": "پارلیمنٹ کا قانون، مثلاً فیکٹری اور مزدوری کا قانون۔ یہ بتاتا ہے کیا حاصل کرنا ہے۔"
+        },
+        {
+          "term": "رولز اور ریگولیشن",
+          "definition": "ایکٹ کے تحت بنائی گئی نافذ ہونے والی تفصیل۔ ریگولیشن بتاتی ہے کہ قانون کے تقاضے کیسے پورے کیے جائیں۔"
+        },
+        {
+          "term": "عملی ضابطے",
+          "definition": "مقبول اچھے طریقے جو ریگولیشن اور رہنمائی کے درمیان بیٹھتے ہیں۔ یہ بتاتے ہیں کیا اسے اچھی طرح کرنا کہلاتا ہے۔"
+        },
+        {
+          "term": "رہنمائی",
+          "definition": "مشوراتی، نافذ نہ ہونے والا مواد۔ یہ وہاں مدد کرتی ہے جہاں صورت غیر معمولی ہو۔"
+        },
+        {
+          "term": "نفاذ",
+          "definition": "سودے میں ریاست کا آدھا حصہ: معائنے، بہتری کے نوٹس، اور قاعدے توڑنے پر سزا۔"
+        },
+        {
+          "term": "اندرونی کنٹرول",
+          "definition": "وہ اقدامات کا مجموعہ جو کوئی تنظیم یقین بنانے کے لیے استعمال کرتی ہے کہ اس کے اپنے قاعدے واقعی پالے جاتے ہیں: اجازت، ریکارڈ، نگرانی، مطابقت اور جائزہ۔"
+        },
+        {
+          "term": "انتظامی فلسفہ",
+          "definition": "اندرونی کنٹرول کی سب سے اوپر والی تہہ: تنظیم کی قیادت واقعی کس چیز کا انعام دیتی ہے۔ اسے وہاں سے پڑھا جاتا ہے جس کا انعام ملتا ہے، نہ کہ جو لکھا جاتا ہے۔"
+        },
+        {
+          "term": "حفاظت کا انتظام",
+          "definition": "او ایس ایچ انتظامی نظام کو روزمرہ چلانے کا فن، جبکہ ریگولیشن اس میں ریاست کا حصہ ہے۔"
+        }
+      ]
+    },
+    "4": {
+      "en": [
+        {
+          "term": "Employer's duty of care",
+          "definition": "The duty to provide a workplace without avoidable harm, with the information, training and equipment that safety needs."
+        },
+        {
+          "term": "Worker's duties",
+          "definition": "The duties to follow the safe procedures, use the protection provided and report what is dangerous."
+        },
+        {
+          "term": "Government's duty",
+          "definition": "The duty to set the law, inspect it and enforce it."
+        },
+        {
+          "term": "Right to know the hazards",
+          "definition": "A worker right that gives the weakest party the information needed to make the employer's duty enforceable."
+        },
+        {
+          "term": "Right to refuse work",
+          "definition": "The right to refuse work with imminent serious danger. A worker who can be replaced will not enforce his own safety by bargaining, so the system must carry it for him."
+        },
+        {
+          "term": "Right to raise concerns",
+          "definition": "The right to raise concerns without punishment, part of the triangle that gives the weakest party voice."
+        },
+        {
+          "term": "OHS professional",
+          "definition": "The person the system employs to make its safety work, such as factory welfare and safety officers and HSE officers. The role is a web, not a chair."
+        },
+        {
+          "term": "Adviser",
+          "definition": "The OHS role that brings hazard knowledge to management's decisions before the machine is bought, not after the injury."
+        },
+        {
+          "term": "Inspector",
+          "definition": "The OHS role that walks the workplace with the register from Unit 3 and the authority to ask for a stop."
+        },
+        {
+          "term": "Investigator",
+          "definition": "The OHS role that, after an incident, finds the lining-up failures rather than the guilty worker."
+        }
+      ],
+      "ur": [
+        {
+          "term": "مالک کا خیال رکھنے کا فرض",
+          "definition": "ایسی کام کی جگہ دینا جہاں سے قابلِ روک نقصان غائب ہو، وہ معلومات، تربیت اور سازوسامان جو حفاظت مانگتی ہے کے ساتھ۔"
+        },
+        {
+          "term": "کارکن کے فرائض",
+          "definition": "محفوظ طریقۂ کار ماننا، دی گئی حفاظت استعمال کرنا، اور خطرناک چیز رپورٹ کرنا۔"
+        },
+        {
+          "term": "حکومت کا فرض",
+          "definition": "قانون بنانا، معائنہ کرنا اور اسے نافذ کرنا۔"
+        },
+        {
+          "term": "خطرے جاننے کا حق",
+          "definition": "کارکن کا ایک حق جو کمزور ترین فریق کو وہ معلومات دیتا ہے جن سے مالک کا فرض نافذ ہونے والا بنے۔"
+        },
+        {
+          "term": "کام سے انکار کا حق",
+          "definition": "فوری سنجیدہ خطرے والے کام سے انکار کا حق۔ جو کارکن بدلا جا سکتا ہے وہ اپنی حفاظت سودے بازی سے نافذ نہیں کرے گا، اس لیے نظام کو یہ اس کے لیے اٹھانا چاہیے۔"
+        },
+        {
+          "term": "تشویش اٹھانے کا حق",
+          "definition": "بغیر سزا کے تشویش اٹھانے کا حق، اس مثلث کا حصہ جو کمزور ترین فریق کو آواز دیتا ہے۔"
+        },
+        {
+          "term": "او ایچ ایس پیشہ ور",
+          "definition": "وہ شخص جسے نظام اپنا حفاظتی کام کروانے کے لیے رکھتا ہے، جیسے فیکٹری ویلفیئر اور سیفٹی افسران اور ایچ ایس ای افسران۔ یہ کردار ایک جالا ہے، کوئی کرسی نہیں۔"
+        },
+        {
+          "term": "مشیر",
+          "definition": "او ایچ ایس کا وہ کردار جو خطرے کا علم انتظامیہ کے فیصلوں تک لے جاتا ہے، مشین خریدے جانے سے پہلے، چوٹ کے بعد نہیں۔"
+        },
+        {
+          "term": "معائنہ کار",
+          "definition": "او ایچ ایس کا وہ کردار جو یونٹ 3 کے رجسٹر کے ساتھ کام کی جگہ چلتا ہے اور رکنے کا اختیار مانگ سکتا ہے۔"
+        },
+        {
+          "term": "تفتیش کار",
+          "definition": "او ایچ ایس کا وہ کردار جو واقعے کے بعد صف میں لگی ناکامیں ڈھونڈتا ہے، مجرم کارکن کو نہیں۔"
+        }
+      ]
+    },
+    "5": {
+      "en": [
+        {
+          "term": "Management functions",
+          "definition": "The four functions management runs on, plan, organise, lead and control, which HSE borrows wholesale."
+        },
+        {
+          "term": "Line responsibility",
+          "definition": "The principle that safety is a line responsibility, not a staff department's. Every hazard gets an owner, and what is measured is what gets managed."
+        },
+        {
+          "term": "Incident pyramid",
+          "definition": "The model in which every serious injury has a large number of minor injuries and a much larger number of near-misses and unsafe acts beneath it. The exact ratios are debated; the shape is not."
+        },
+        {
+          "term": "Swiss cheese model",
+          "definition": "The model of accident causation in which defences are slices of cheese with holes, and harm passes through when the holes line up."
+        },
+        {
+          "term": "Near-miss reporting",
+          "definition": "The cheapest measure in the set: recording near-misses, because the pyramid's base is where the next apex is visible."
+        },
+        {
+          "term": "Safety-climate survey",
+          "definition": "A survey that asks workers what management's philosophy actually is."
+        },
+        {
+          "term": "Organizational environment",
+          "definition": "The workplace's own climate: how work is actually divided, how pressure is applied and how bad news travels."
+        }
+      ],
+      "ur": [
+        {
+          "term": "انتظامی افعال",
+          "definition": "وہ چار افعال جن پر انتظام چلتا ہے، منصوبہ، تنظیم، قیادت اور کنٹرول، جو ایچ ایس ای پورے کا پورا ادھار لیتا ہے۔"
+        },
+        {
+          "term": "لائن کی ذمہ داری",
+          "definition": "یہ اصول کہ حفاظت لائن کی ذمہ داری ہے، عملے کے محکمے کی نہیں۔ ہر خطرے کا ایک مالک ہوتا ہے، اور جو ناپا جاتا ہے وہی سنبھالا جاتا ہے۔"
+        },
+        {
+          "term": "واقعات کا ہرم",
+          "definition": "وہ ماڈل جس میں ہر سنجیدہ چوٹ کے نیچے بڑی تعداد میں ہلکی چوٹیں اور بہت زیادہ تعداد میں بچتی نظریں اور غیر محفوظ عمل بیٹھے ہیں۔ درست تناسب پر بحث ہے؛ شکل پر نہیں۔"
+        },
+        {
+          "term": "سوئس پنیر ماڈل",
+          "definition": "حادثوں کے سبب کا وہ ماڈل جس میں دفاع پنیر کی سلائیں ہیں جن میں سوراخ ہیں، اور نقصان اس وقت گزرتا ہے جب سوراخ ایک صف میں آ جائیں۔"
+        },
+        {
+          "term": "بچتی نظر کی رپورٹنگ",
+          "definition": "اس سیٹ کا سب سے سستا اقدام: بچتی نظریں ریکارڈ کرنا، کیونکہ ہرم کی بنیاد وہ جگہ ہے جہاں اگلی نوک نظر آتی ہے۔"
+        },
+        {
+          "term": "حفاظتی فضا کا سروے",
+          "definition": "ایک سروے جو کارکنوں سے پوچھتا ہے کہ انتظامیہ کا فلسفہ واقعی کیا ہے۔"
+        },
+        {
+          "term": "تنظیمی ماحول",
+          "definition": "کام کی جگہ کا اپنا موسم: کام واقعی کیسے بٹتا ہے، دباؤ کیسے لگایا جاتا ہے اور بری خبر کیسے سفر کرتی ہے۔"
+        }
+      ]
+    },
+    "6": {
+      "en": [
+        {
+          "term": "Pakistan Environmental Protection Act 1997",
+          "definition": "The statute at the top of Pakistan's HSE layers that governs discharges and waste, with the National Environmental Quality Standards as its enforceable limits."
+        },
+        {
+          "term": "National Environmental Quality Standards (NEQS)",
+          "definition": "The enforceable limits under the Pakistan Environmental Protection Act 1997 for discharges and waste."
+        },
+        {
+          "term": "Factories Act 1934",
+          "definition": "The workplace statute that, with provincial factory legislation built on it, carries the classic duties of guarding, ventilation, hours and welfare provisions."
+        },
+        {
+          "term": "18th Constitutional Amendment",
+          "definition": "The 2010 amendment after which labour and much environmental competence devolved to the provinces, so each province maintains its own acts and enforcement."
+        },
+        {
+          "term": "HSE plan",
+          "definition": "The document that turns the statute book and the PDCA cycle into a named, dated commitment for one workplace."
+        },
+        {
+          "term": "Scope",
+          "definition": "The first step of an HSE plan: one activity, one site, one period. Plans that try to cover everything cover nothing."
+        },
+        {
+          "term": "Objectives",
+          "definition": "The third step of an HSE plan: measurable targets with dates, such as zero locked exits during operating hours, checked hourly."
+        },
+        {
+          "term": "Controls and resources",
+          "definition": "The fourth step of an HSE plan: each hazard matched to a control at its hierarchy level, with the person and the budget named."
+        },
+        {
+          "term": "Monitoring and review",
+          "definition": "The last step of an HSE plan: who checks what and when, and the date the plan is re-read."
+        }
+      ],
+      "ur": [
+        {
+          "term": "پاکستان ماحولیاتی تحفظ ایکٹ 1997",
+          "definition": "پاکستان کی ایچ ایس ای تہوں پر سب سے اوپر والا قانون جو فضلہ اور کچرا سنبھالتا ہے، قومی ماحولیاتی معیار اس کی نافذ حدوں کے طور پر۔"
+        },
+        {
+          "term": "قومی ماحولیاتی معیار (این ای کیو ایس)",
+          "definition": "پاکستان ماحولیاتی تحفظ ایکٹ 1997 کے تحت فضلہ اور کچرے کی نافذ ہونے والی حدیں۔"
+        },
+        {
+          "term": "فیکٹریز ایکٹ 1934",
+          "definition": "وہ کام کی جگہ کا قانون جو اسی پر بنے صوبائی فیکٹری قانون کے ساتھ حفاظت، ہوا، اوقات اور ویلفیئر کے دفعات کے کلاسیکی فرائض اٹھائے ہوئے ہے۔"
+        },
+        {
+          "term": "اٹھارہویں آئینی ترمیم",
+          "definition": "2010 کی وہ ترمیم جس کے بعد مزدوری اور زیادہ تر ماحولیاتی اختیار صوبوں کو منتقل ہوئے، اس لیے ہر صوبہ اپنے ایکٹ اور نفاذ رکھتا ہے۔"
+        },
+        {
+          "term": "ایچ ایس ای منصوبہ",
+          "definition": "وہ دستاویز جو قانون کی کتاب اور پی ڈی سی اے چکر کو ایک کام کی جگہ کے لیے نامزد، تاریخ والے وعدے میں بدلتی ہے۔"
+        },
+        {
+          "term": "حد",
+          "definition": "ایچ ایس ای منصوبے کا پہلا مرحلہ: ایک سرگرمی، ایک جگہ، ایک عرصہ۔ جو منصوبے سب کچھ ڈھانپنا چاہیں وہ کچھ نہیں ڈھانپتے۔"
+        },
+        {
+          "term": "مقاصد",
+          "definition": "ایچ ایس ای منصوبے کا تیسرا مرحلہ: تاریخوں کے ساتھ ناپنے قابل اہداف، جیسے کام کے اوقات میں صفر بند راستے، گھنٹہ وار جانچے گئے۔"
+        },
+        {
+          "term": "قابو اور وسائل",
+          "definition": "ایچ ایس ای منصوبے کا چوتھا مرحلہ: ہر خطرہ اپنے درجہ بندی درجے پر قابو سے جوڑا، شخص اور بجٹ نامزد۔"
+        },
+        {
+          "term": "نگرانی اور جائزہ",
+          "definition": "ایچ ایس ای منصوبے کا آخری مرحلہ: کون کیا جانچتا ہے، کب؛ اور وہ تاریخ جب منصوبہ دوبارہ پڑھا جائے۔"
+        }
+      ]
+    },
+    "7": {
+      "en": [
+        {
+          "term": "Heat",
+          "definition": "A chronic exposure of the working environment: a Sindh summer exposes every outdoor and uncooled indoor worker, and heat exhaustion has a fatality grade."
+        },
+        {
+          "term": "Dust",
+          "definition": "Cotton, silica and wood dust, and their slow diseases, with byssinosis among them."
+        },
+        {
+          "term": "Noise",
+          "definition": "The exposure that, worn for years, becomes the hearing loss the WHO counts in the hundreds of millions."
+        },
+        {
+          "term": "Stress and mental health",
+          "definition": "A health challenge from workload, insecurity and harassment. The WHO estimates 12 billion working days are lost each year to depression and anxiety."
+        },
+        {
+          "term": "Ergonomics",
+          "definition": "The health challenge of lifting, standing and the repeating screen, producing injuries of posture rather than impact."
+        },
+        {
+          "term": "External environment",
+          "definition": "Everything outside the workplace gate that crosses it: season and heat, air quality, floods, neighbourhood traffic and noise, and the supply of water and power."
+        },
+        {
+          "term": "Personal protective equipment",
+          "definition": "A tool for doing in the HSE toolbox and the hierarchy's last resort, used knowingly."
+        },
+        {
+          "term": "Hazard register",
+          "definition": "The planning tool from Unit 3 that lists a workplace's hazards."
+        },
+        {
+          "term": "Corrective-action tracker",
+          "definition": "The acting tool that keeps a fix from being forgotten."
+        }
+      ],
+      "ur": [
+        {
+          "term": "گرمی",
+          "definition": "کام کے ماحول کی ایک دائمی واقفیت: سندھ کی گرمی ہر باہر اور بغیر ٹھنڈک والے اندر کے کارکن کو متاثر کرتی ہے، اور گرمی کی تھکن کا موت والا درجہ ہے۔"
+        },
+        {
+          "term": "گرد",
+          "definition": "روئی، سلیکا اور لکڑی کی گرد، اور ان کی سست بیماریاں، جن میں بائسینوسس شامل ہے۔"
+        },
+        {
+          "term": "شور",
+          "definition": "وہ واقفیت جو سالوں تک پہنی جائے تو وہ سماعت کا نقصان بنتی ہے جو ڈبلیو ایچ او کروڑوں میں گنتا ہے۔"
+        },
+        {
+          "term": "دباؤ اور ذہنی صحت",
+          "definition": "کام کے بوجھ، بے یقینی اور ہراسانی سے پیدا ہونے والا صحت کا چیلنج۔ ڈبلیو ایچ او کا اندازہ ہے کہ ڈپریشن اور بے چینی سے ہر سال 12 ارب کام کے دن ضائع ہوتے ہیں۔"
+        },
+        {
+          "term": "ارگونومکس",
+          "definition": "وزن اٹھانے، کھڑے رہنے اور دہرایا جانے والے اسکرین کا صحت چیلنج، جو ٹکراؤ نہیں بلکہ وضع کی چوٹیں دیتا ہے۔"
+        },
+        {
+          "term": "بیرونی ماحول",
+          "definition": "وہ سب کچھ جو کام کی جگہ کے دروازے سے باہر ہے مگر اسے پار کرتا ہے: موسم اور گرمی، ہوا کا معیار، سیلاب، محلے کی ٹریفک اور شور، اور پانی اور بجلی کی فراہمی۔"
+        },
+        {
+          "term": "ذاتی حفاظتی سازوسامان",
+          "definition": "ایچ ایس ای اوزار خانے میں عمل کا ایک اوزار اور درجہ بندی کا آخری سہارا، جان بوجھ کر استعمال کیا جاتا ہے۔"
+        },
+        {
+          "term": "خطرے کا رجسٹر",
+          "definition": "یونٹ 3 کا منصوبہ بندی کا اوزار جو کام کی جگہ کے خطرات کی فہرست رکھتا ہے۔"
+        },
+        {
+          "term": "اصلاحی کارروائی کا ٹریکر",
+          "definition": "اصلاح کا وہ اوزار جو کسی ٹھیک کرائی کو بھلا جانے سے بچاتا ہے۔"
+        }
+      ]
+    }
+  }
+}
