@@ -1,0 +1,302 @@
+{
+ "course": "EFMP-301",
+ "unit": 1,
+ "items": [
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.048Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "What Educational Psychology Is",
+   "alt": "Audio brief, about two minutes, on the learner, process and situation, three ways of gathering evidence, and why the field is a scientific study.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.172Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "تعلیمی نفسیات کیا ہے",
+   "alt": "دو منٹ کا مختصر بریف: learner، process اور situation، شہادت جمع کرنے کے تین طریقے، اور یہ شعبہ سائنسی مطالعہ کیوں ہے۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.303Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "How Psychology and Education Meet",
+   "alt": "Audio brief, about two minutes, on what psychology gives education, what classrooms give back, and why the field is applied.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t2-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.439Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "نفسیات اور تعلیم کا ملاپ",
+   "alt": "دو منٹ کا مختصر بریف: نفسیات تعلیم کو کیا دیتی ہے، جماعت بدلے میں کیا دیتی ہے، اور یہ شعبہ اطلاقی کیوں ہے۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t2-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.557Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "The Learners in Front of You",
+   "alt": "Audio brief, about two minutes, on readiness and prior knowledge, motivation and interest, and language and home background.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t3-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.693Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "آپ کے سامنے بیٹھے سیکھنے والے",
+   "alt": "دو منٹ کا مختصر بریف: تیاری اور سابقہ علم، motivation اور دلچسپی، اور زبان اور گھر کا ماحول۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t3-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.851Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "Planning, Assessment and Reflection",
+   "alt": "Audio brief, about two minutes, on lesson planning, classroom management, assessment and feedback, and reflection that can be tested.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t4-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:14.988Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "تدریس، جائزہ اور reflection",
+   "alt": "دو منٹ کا مختصر بریف: سبق کی منصوبہ بندی، جماعت کا انتظام، assessment اور feedback، اور ایسی reflection جسے پرکھا جا سکے۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t4-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.035Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "video",
+   "title": "Introduction to Educational Psychology: Unit 1 Overview",
+   "alt": "Video overview of the whole unit: what educational psychology is, how psychology and education meet, how learners differ, and how these ideas shape teaching.",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-en-video"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.077Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "title": "تعلیمی نفسیات کا تعارف: یونٹ 1 کا جائزہ",
+   "alt": "پورے یونٹ کا اردو ویڈیو جائزہ: تعلیمی نفسیات کیا ہے، نفسیات اور تعلیم کا ملاپ، سیکھنے والوں کے فرق، اور تدریس پر ان کا اثر۔",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-ur-video"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.144Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.1 - What educational psychology is",
+   "alt": "Mind map of the scope of educational psychology and how it gathers evidence.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.215Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.2 - How psychology and education meet",
+   "alt": "Mind map of what psychology and education give each other and why the field is applied.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t2-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.261Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.3 - The learners in front of you",
+   "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t3-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.350Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.4 - Shaping teaching, assessment and reflection",
+   "alt": "Mind map of planning, classroom management, assessment, feedback and reflection.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t4-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.531Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "title": "Introduction to Educational Psychology: Unit 1 Study Guide",
+   "alt": "Study guide for the whole unit: the field and its scope, psychology and education, differences between learners, and teaching, assessment and reflection.",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-en-studyguide"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-22T19:50:15.648Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "studyguide",
+   "title": "تعلیمی نفسیات کا تعارف: یونٹ 1 اسٹڈی گائیڈ",
+   "alt": "پورے یونٹ کی اردو اسٹڈی گائیڈ: شعبہ اور اس کا دائرہ کار، نفسیات اور تعلیم، سیکھنے والوں کے فرق، اور تدریس، جائزہ اور reflection۔",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+   "key": "t1-ur-studyguide"
+  }
+ ]
+}
