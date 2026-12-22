@@ -1,0 +1,216 @@
+{
+  "course": "GQUR-301",
+  "unit": 5,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Mode",
+          "definition": "The value that occurs most often in a data set. You find it by counting how often each value occurs and picking the value with the highest count, and it is always an actual value from the data."
+        },
+        {
+          "term": "Measure of central tendency",
+          "definition": "A summary measure of a data set, such as the mean, median or mode. The mode is the only one that works for unordered categories."
+        },
+        {
+          "term": "Unordered categories",
+          "definition": "Categories with no order, such as subjects, home languages or districts. You cannot add them and there is no middle one, so the mode is the only measure that works."
+        },
+        {
+          "term": "Unimodal",
+          "definition": "A data set with one mode: one value has the highest count."
+        },
+        {
+          "term": "Bimodal",
+          "definition": "A data set with two modes: two values tie for the highest count. Two peaks in a class's marks often mean two groups inside the class."
+        },
+        {
+          "term": "Multimodal",
+          "definition": "A data set with three or more modes: three or more values tie for the highest count."
+        },
+        {
+          "term": "No mode",
+          "definition": "A data set in which every value occurs equally often, as in 2, 4, 6, 8. Saying 'the mode is 2' here would be wrong."
+        },
+        {
+          "term": "Modal class",
+          "definition": "For grouped data, the interval with the highest frequency. If 3 pupils scored 0-9, 8 scored 10-19 and 5 scored 20-29, the modal class is 10-19."
+        }
+      ],
+      "ur": [
+        {
+          "term": "عادہ",
+          "definition": "وہ قیمت جو کسی ڈیٹا سیٹ میں سب سے زیادہ آتی ہے۔ یہ ہر قیمت کی گنتی کر کے اور سب سے زیادہ گنتی والی قیمت منتخب کر کے ملتی ہے، اور یہ ہمیشہ ڈیٹا کی ایک اصل قیمت ہوتی ہے۔"
+        },
+        {
+          "term": "مرکزی رجحان",
+          "definition": "ڈیٹا سیٹ کے لیے ایک خلاصہ پیمائش، جیسے اوسط، میڈین یا عادہ۔ عادہ واحد پیمائش ہے جو بغیر ترتیب والے اقسام کے لیے کام کرتی ہے۔"
+        },
+        {
+          "term": "بغیر ترتیب والے اقسام",
+          "definition": "ایسے اقسام جن کی کوئی ترتیب نہیں، جیسے مضامین، گھریلو زبانیں یا اضلاع۔ انہیں جمع نہیں کیا جا سکتا اور ان کا کوئی درمیانی نہیں ہوتا، لہٰذا صرف عادہ ان کے لیے کام کرتی ہے۔"
+        },
+        {
+          "term": "یک عادی",
+          "definition": "ایک عادہ والا ڈیٹا سیٹ: ایک قیمت کی گنتی سب سے زیادہ ہوتی ہے۔"
+        },
+        {
+          "term": "دو عادی",
+          "definition": "دو عادہ والا ڈیٹا سیٹ: دو قیمتیں سب سے زیادہ گنتی پر برابر ہوتی ہیں۔ کسی جماعت کے نمبروں میں دو قلے اکثر دو گروہوں کی نشاندہی کرتے ہیں۔"
+        },
+        {
+          "term": "کثیر عادی",
+          "definition": "تین یا زیادہ عادہ والا ڈیٹا سیٹ: تین یا زیادہ قیمتیں سب سے زیادہ گنتی پر برابر ہوتی ہیں۔"
+        },
+        {
+          "term": "کوئی عادہ نہیں",
+          "definition": "ایسا ڈیٹا سیٹ جس میں ہر قیمت برابر بار آتی ہے، جیسے 2، 4، 6، 8۔ یہاں 'عادہ 2 ہے' کہنا غلط ہوگا۔"
+        },
+        {
+          "term": "عادی جماعت",
+          "definition": "گروپ شدہ ڈیٹا کے لیے سب سے زیادہ تعدد والا وقفہ۔ اگر 3 طالب علم 0-9 نمبر حاصل کریں، 8 حاصل کریں 10-19 اور 5 حاصل کریں 20-29، تو عادی جماعت 10-19 ہے۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Mean",
+          "definition": "The measure that uses every value. That makes it informative, but one extreme value can drag it a long way."
+        },
+        {
+          "term": "Median",
+          "definition": "The measure that uses only the order of the values. It ignores how far away the extremes are, so outliers barely move it, and it works for ranked categories."
+        },
+        {
+          "term": "Mode",
+          "definition": "The measure that uses only the counts. It is the only measure for unordered categories, and the only one that can be missing or have more than one value."
+        },
+        {
+          "term": "Ranked categories",
+          "definition": "Categories with an order but no arithmetic, such as grades A to E. The median works for them."
+        },
+        {
+          "term": "Skewed right",
+          "definition": "A distribution with a long tail of high values, like wages or incomes. The mean is pulled furthest towards the tail, so usually mode < median < mean."
+        },
+        {
+          "term": "Skewed left",
+          "definition": "A distribution with a long tail of low values, like marks on an easy test with a few very low scores. Usually mean < median < mode."
+        },
+        {
+          "term": "Roughly symmetric",
+          "definition": "A distribution whose mean, median and mode are close together."
+        },
+        {
+          "term": "Rule of thumb",
+          "definition": "A pattern that is usual but not a law. The usual order of the three measures holds for most single-peaked data, but bimodal data, small data sets and ties can break it."
+        }
+      ],
+      "ur": [
+        {
+          "term": "اوسط",
+          "definition": "وہ پیمائش جو ہر قیمت استعمال کرتی ہے۔ یہ اسے معلوماتی بناتی ہے، مگر ایک انتہائی قیمت اسے دور تک کھینچ سکتی ہے۔"
+        },
+        {
+          "term": "میڈین",
+          "definition": "وہ پیمائش جو صرف قیمتوں کی ترتیب استعمال کرتی ہے۔ یہ انتہا کی دوری کو نظرانداز کرتی ہے، لہٰذا انتہائی قیمتیں اسے بہت کم ہلاتی ہیں، اور یہ درجہ بندی والے اقسام کے لیے بھی کام کرتی ہے۔"
+        },
+        {
+          "term": "عادہ",
+          "definition": "وہ پیمائش جو صرف گنتی استعمال کرتی ہے۔ یہ بغیر ترتیب والے اقسام کے لیے واحد پیمائش ہے، اور واحد ہے جو غائب ہو سکتی ہے یا ایک سے زیادہ قیمت رکھ سکتی ہے۔"
+        },
+        {
+          "term": "درجہ بندی والے اقسام",
+          "definition": "ایسے اقسام جن میں ترتیب ہے مگر حساب نہیں، جیسے درجات A سے E۔ میڈین ان کے لیے کام کرتی ہے۔"
+        },
+        {
+          "term": "دائیں ترھا",
+          "definition": "بلند قیمتوں کی طویل پونچھ والی تقسیم، جیسے اجرت یا آمدنی۔ اوسط پونچھ کی طرف سب سے زیادہ کھنچتی ہے، لہٰذا عام طور پر عادہ < میڈین < اوسط۔"
+        },
+        {
+          "term": "بائیں ترھا",
+          "definition": "کم قیمتوں کی طویل پونچھ والی تقسیم، جیسے آسان ٹیسٹ پر چند بہت کم نمبر۔ عام طور پر اوسط < میڈین < عادہ۔"
+        },
+        {
+          "term": "تقریباً تشاکلی",
+          "definition": "ایسی تقسیم جس میں اوسط، میڈین اور عادہ قریب قریب ہوتے ہیں۔"
+        },
+        {
+          "term": "قاعدہ",
+          "definition": "ایک نمونہ جو عام ہے مگر قانون نہیں۔ تین پیمائشوں کی عام ترتیب زیادہ تر یک قلعی ڈیٹا کے لیے درست ہے، مگر دو عادی ڈیٹا، چھوٹے ڈیٹا سیٹ اور برابریاں اسے توڑ سکتی ہیں۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Three checks",
+          "definition": "Choosing a measure takes three checks, in order: what kind of data it is, whether numbers have outliers or a strong skew, and what the question asks."
+        },
+        {
+          "term": "Outliers",
+          "definition": "Extreme values far from the rest. For numbers with outliers, the median usually describes a typical member better than the mean."
+        },
+        {
+          "term": "Strong skew",
+          "definition": "A lopsided spread of values. When numbers have a strong skew, the median usually describes a typical member better than the mean."
+        },
+        {
+          "term": "Typical member",
+          "definition": "The member a question asks about in 'What does a typical member look like?'. The median usually answers it."
+        },
+        {
+          "term": "Tied to the total",
+          "definition": "A property of the mean: only the mean is tied to the total, so it answers 'If the total were shared equally, how much would each get?'."
+        },
+        {
+          "term": "Name the measure",
+          "definition": "A reporting habit: say which measure a figure is, as in 'The median walking distance is 1.2 km', not just 'the average'."
+        },
+        {
+          "term": "Context",
+          "definition": "A reporting habit: state how many values the measure is based on and where they came from."
+        },
+        {
+          "term": "Report two measures",
+          "definition": "A reporting habit: when the mean and median differ, give both, so the reader knows a few high values are present."
+        }
+      ],
+      "ur": [
+        {
+          "term": "تین چیک",
+          "definition": "پیمائش منتخب کرنے کے لیے تین چیک، ترتیب وار: ڈیٹا کی کیا قسم ہے، نمبروں میں انتہائی قیمتیں یا شدید ترھا پن ہے یا نہیں، اور سوال کیا ہے۔"
+        },
+        {
+          "term": "انتہائی قیمتیں",
+          "definition": "باقی قیمتوں سے دور انتہائی قیمتیں۔ نمبروں میں انتہائی قیمتوں کی موجودگی میں میڈین عام طور پر ایک عام رکن کو اوسط سے بہتر بیان کرتی ہے۔"
+        },
+        {
+          "term": "شدید ترھا پن",
+          "definition": "قیمتوں کا ایک طرف جھکا ہوا پھیلاو۔ شدید ترھا پن کی صورت میں میڈین عام طور پر ایک عام رکن کو اوسط سے بہتر بیان کرتی ہے۔"
+        },
+        {
+          "term": "عام رکن",
+          "definition": "وہ رکن جس کے بارے میں سوال 'عام رکن کیسا ہوتا ہے؟' پوچھتا ہے۔ عام طور پر میڈین اس کا جواب دیتی ہے۔"
+        },
+        {
+          "term": "مجموعی سے جڑی ہوئی",
+          "definition": "اوسط کی خصوصیت: صرف اوسط مجموعی سے جڑی ہوئی ہے، لہٰذا وہ 'اگر مجموعی برابر تقسیم ہو تو ہر ایک کو کتنا ملے گا؟' کا جواب دیتی ہے۔"
+        },
+        {
+          "term": "پیمائش کا نام",
+          "definition": "رپورٹنگ کی عادت: بتائیں کہ عدد کون سی پیمائش ہے، جیسے 'عام چلنے کا فاصلہ 1.2 کلومیٹر ہے'، صرف 'اوسط' نہ کہیں۔"
+        },
+        {
+          "term": "سیاق",
+          "definition": "رپورٹنگ کی عادت: بتائیں کہ پیمائش کتنی قیمتوں پر مبنی ہے اور وہ کہاں سے آئیں۔"
+        },
+        {
+          "term": "دو پیمائشیں رپورٹ کریں",
+          "definition": "رپورٹنگ کی عادت: جب اوسط اور میڈین مختلف ہوں تو دونوں بتائیں، تاکہ قاری جان لے کہ چند بلند قیمتیں موجود ہیں۔"
+        }
+      ]
+    }
+  }
+}
