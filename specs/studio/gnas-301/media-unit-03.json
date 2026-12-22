@@ -1508,7 +1508,8 @@
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
    "key": "t1-ur-video-p2",
-   "artifact_id": "85e18343-2f13-41e2-9f23-230c8e6d4072"
+   "artifact_id": "85e18343-2f13-41e2-9f23-230c8e6d4072",
+   "blocked": "Waiting on owner: Gemini first account shows the 'creating videos' attestation dialog (agents do not accept it); second account (gemini2) would not switch to Task mode on 2026-12-22. Narration is ready; unblock after the owner accepts or repairs a route, or drop p2."
   }
  ]
 }
