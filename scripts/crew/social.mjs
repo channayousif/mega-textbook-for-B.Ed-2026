@@ -4,6 +4,8 @@
 // Content posts publish without the owner after the pilot; feature posts never do.
 import { withinHours, limits as paceLimits } from '../media/pacing.mjs';
 
+import { decideHint } from './links.mjs';
+
 export const SOCIAL_STAGE = 'social_roundup';
 // From the opening of media hours, 15:00 PKT (media hours are every hour except the owner's 09:00-15:00
 // office hours; owner, 2026-11-25), so the day's deployed work is posted that afternoon and evening.
@@ -45,5 +47,5 @@ export function socialOwnerLine({ awaitingOwner = [], toPublish = [] }) {
   const parts = [];
   if (awaitingOwner.length) parts.push(`posts to approve: ${awaitingOwner.map((p) => `${p.id} (${p.card_url ?? p.card})`).join(', ')} - reply \`crew post <id>\` or \`crew reject-post <id> <note>\``);
   if (toPublish.length) parts.push(`approved, publishing: ${toPublish.map((p) => p.id).join(', ')}`);
-  return parts.join(' · ') || 'nothing';
+  return decideHint(parts.join(' · ') || 'nothing');
 }

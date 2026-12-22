@@ -21,9 +21,10 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { buildOwnerQueue, commandFor } from './owner-queue.mjs';
+import { buildOwnerQueue, commandFor, externalItems, CORE_PREFIXES, SOURCE_PREFIX_RE } from './owner-queue.mjs';
 import { studioKey } from './media.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
@@ -71,6 +72,58 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
   };
 }
 
+/** An external source's child process sees no keys, tokens or secrets from the sync's environment. */
+export function scrubbedEnv(env = process.env) {
+  return Object.fromEntries(Object.entries(env).filter(([k]) => !/SUPABASE|KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL/i.test(k)));
+}
+
+/** decisions-sources.json: [{ prefix, queue: [argv], apply: [argv] }], kept on the host, never in Git. */
+export function readSources(stateDir = STATE_DIR) {
+  const raw = readJson(join(stateDir, 'decisions-sources.json'), []);
+  const okArgv = (a) => Array.isArray(a) && a.length > 0 && a.every((x) => typeof x === 'string' && x);
+  return (Array.isArray(raw) ? raw : []).filter((s) => SOURCE_PREFIX_RE.test(s?.prefix ?? '') && !CORE_PREFIXES.includes(s.prefix) && okArgv(s.queue) && okArgv(s.apply));
+}
+
+/**
+ * The items of every external source. A source that fails keeps its last good list (marked out of
+ * date) instead of its items vanishing from the page; the last good list lives beside the crew state.
+ * @param {object[]} sources
+ * @param {{ stateDir?: string, run?: (argv: string[]) => string }} [o]
+ */
+export function readExternal(sources, { stateDir = STATE_DIR, run = runSource } = {}) {
+  const items = [];
+  const problems = [];
+  for (const s of sources) {
+    const cache = join(stateDir, `decisions-external-${s.prefix}.json`);
+    try {
+      const raw = JSON.parse(run(s.queue));
+      const got = externalItems(s.prefix, raw);
+      writeFileSync(cache, JSON.stringify(raw));
+      items.push(...got);
+    } catch (e) {
+      problems.push(`${s.prefix}: ${e.message}`);
+      const last = readJson(cache, null);
+      if (last) { try { items.push(...externalItems(s.prefix, last, { stale: true })); } catch { /* an unreadable cache shows nothing */ } }
+    }
+  }
+  return { items, problems };
+}
+
+function runSource(argv, extra = [], timeout = 30_000) {
+  const r = spawnSync(argv[0], [...argv.slice(1), ...extra], { encoding: 'utf8', timeout, env: scrubbedEnv(), maxBuffer: 4 * 1024 * 1024 });
+  if (r.status !== 0) throw new Error((r.stderr || r.stdout || `exit ${r.status}`).trim().slice(-300));
+  return r.stdout;
+}
+
+/** Apply a decision through its source's own command: `<apply...> <action> <item_key> <note>`, one `{ok, reply}` line back. */
+export function applyExternal(source, decision, run = runSource) {
+  try {
+    const out = run(source.apply, [decision.action, decision.item_key, String(decision.note ?? '')], 120_000);
+    const line = out.trim().split('\n').reverse().find((l) => l.startsWith('{'));
+    return JSON.parse(line);
+  } catch (e) { return { ok: false, reply: String(e.message).slice(0, 600) }; }
+}
+
 /**
  * What to do with one queued decision against the current queue: refuse it, or run a command.
  * @returns {{ refuse: string } | { command: string }}
@@ -99,6 +152,21 @@ function runCommand(command, inTick) {
   try { return JSON.parse(line); } catch { return { ok: false, reply: (r.stdout || r.stderr || 'the crew did not answer').trim().slice(-600) }; }
 }
 
+/**
+ * Run a planned command: an external item goes to its source's own apply command, anything else to the
+ * crew's command path (a remake of several items is one command per item).
+ * @returns {{ status: 'applied'|'refused', result: string, changed: boolean }}
+ */
+export function runPlan(command, decision, sources, inTick, { crew = runCommand, external = applyExternal } = {}) {
+  let replies;
+  if (command.startsWith('external ')) {
+    const source = sources.find((s) => decision.item_key.startsWith(`${s.prefix}:`));
+    if (!source) return { status: 'refused', result: 'its source is not configured on this host', changed: false };
+    replies = [external(source, decision)];
+  } else replies = command.split('\n').map((c) => crew(c, inTick));
+  return { status: replies.every((r) => r.ok) ? 'applied' : 'refused', result: replies.map((r) => r.reply).join('; '), changed: replies.some((r) => r.ok) };
+}
+
 async function main() {
   const DRY = process.argv.includes('--dry-run');
   const IN_TICK = process.argv.includes('--in-tick');
@@ -106,7 +174,13 @@ async function main() {
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!DRY && (!url || !key)) { process.stdout.write('decisions-sync: no service key on this host, skipped\n'); return; }
 
-  let queue = buildOwnerQueue(repoReaders());
+  const sources = readSources();
+  const build = () => {
+    const ext = readExternal(sources);
+    for (const p of ext.problems) process.stderr.write(`decisions-sync: source ${p}\n`);
+    return buildOwnerQueue({ ...repoReaders(), external: ext.items });
+  };
+  let queue = build();
   let db = null;
   let queued = [];
   if (url && key) {
@@ -124,11 +198,9 @@ async function main() {
     let result = plan.refuse;
     if (plan.command) {
       if (DRY) { process.stdout.write(`[dry-run] ${d.item_key} ${d.action}: would run "${plan.command}"\n`); continue; }
-      // A remake of several items is one command per item.
-      const replies = plan.command.split('\n').map((c) => runCommand(c, IN_TICK));
-      status = replies.every((r) => r.ok) ? 'applied' : 'refused';
-      result = replies.map((r) => r.reply).join('; ');
-      changed ||= replies.some((r) => r.ok);
+      const r = runPlan(plan.command, d, sources, IN_TICK);
+      status = r.status; result = r.result;
+      changed ||= r.changed;
     } else if (DRY) { process.stdout.write(`[dry-run] ${d.item_key} ${d.action}: would refuse: ${plan.refuse}\n`); continue; }
     const { error } = await db.rpc('mark_owner_decision', { p_id: d.id, p_status: status, p_result: result, p_command: plan.command ?? null });
     if (error) process.stderr.write(`decisions-sync: could not mark ${d.id}: ${error.message}\n`);
@@ -138,7 +210,7 @@ async function main() {
   // An applied decision changes the crew state (media.json, decisions.json), but the board-derived
   // lists (scripts, spot-check, watch) only refresh at the next plan. Until then, leave out an item
   // whose current version was decided on the page in the last two hours.
-  if (changed) queue = buildOwnerQueue(repoReaders());
+  if (changed) queue = build();
   if (db) {
     const since = new Date(Date.now() - 2 * 36e5).toISOString();
     const { data: done } = await db.from('owner_decisions').select('item_key,digest').eq('status', 'applied').gte('synced_at', since);

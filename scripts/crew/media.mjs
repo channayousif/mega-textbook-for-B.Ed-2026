@@ -16,6 +16,7 @@
  * (resources.mjs ledgerOf). Each runs on its producer lane (resources.mjs). Teasers are off until
  * the owner turns them on (`crew media on`); Study Studio has its own switch (`crew studio on`).
  */
+import { decideHint } from './links.mjs';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { logDecision, rejectedBefore, AUTO_VIA, RULING, RAMP } from './gate-ramp.mjs';
@@ -331,7 +332,7 @@ export function ownerLine(owner) {
   if (owner.scheduled?.length) parts.push(`scheduled to go public: ${owner.scheduled.join(', ')}`);
   if (owner.voided.length) parts.push(`approval void (script changed): ${owner.voided.join(', ')}`);
   if (owner.watch?.length) parts.push(`Study Studio units to watch (private): ${owner.watch.join(', ')} - reply \`crew approve-studio <course> <unit>\``);
-  return parts.join(' · ') || 'nothing';
+  return decideHint(parts.join(' · ') || 'nothing');
 }
 
 // ------------------------------------------------------------ briefs
