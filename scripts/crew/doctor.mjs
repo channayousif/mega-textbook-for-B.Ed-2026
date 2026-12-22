@@ -27,7 +27,7 @@ export const DUE_MIN_PKT = 45;
 export const DISK_FLOOR_MB = Number(process.env.CREW_MIN_FREE_DISK_MB || 8192);
 export const MEM_FLOOR_MB = 3072;
 export const NLM_STALE_H = 26;
-export const WORKER_CLIS = ['claude-crew', 'codex', 'qwen'];
+export const WORKER_CLIS = ['claude-crew', 'codex', 'qwen', 'opencode'];
 
 const pktDay = (ms) => new Date(ms + PKT).toISOString().slice(0, 10);
 
