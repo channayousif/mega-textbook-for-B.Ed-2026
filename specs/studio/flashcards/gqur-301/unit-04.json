@@ -1,0 +1,50 @@
+{
+ "course": "GQUR-301",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Measure of central tendency", "definition": "A single number that stands for the centre of a data set. The mean is the most familiar one." },
+    { "term": "Mean", "definition": "The most familiar measure of central tendency, also called the arithmetic average: the sum of all the values divided by the number of values, mean = Σx ÷ n." },
+    { "term": "Fair sharing", "definition": "One way to picture the mean: pool the total and share it out equally, and each member gets the mean." },
+    { "term": "Balance point", "definition": "The other way to picture the mean: with the values as weights on a beam, the beam balances at the mean, because the distances below and above it cancel exactly." },
+    { "term": "Frequency table", "definition": "A table that lists each value once with its frequency f, so repeated values are not written out. The table only saves writing." },
+    { "term": "Frequency", "definition": "The count attached to a value in a frequency table, written f. In the mean Σfx ÷ Σf, each value is multiplied by its frequency." },
+    { "term": "Mean from a frequency table", "definition": "Multiply each value by its frequency, add the products, and divide by the total frequency: mean = Σfx ÷ Σf. Dividing by the number of rows instead is a common error." },
+    { "term": "Outlier", "definition": "A value that lies far from the rest of the data. Every value enters the sum, so one outlier can pull the mean far from where most of the data lie." }
+   ],
+   "ur": [
+    { "term": "مرکزی رجحان کی پیمائش", "definition": "ایک ایسا عدد جو اعداد و شمار کے مجموعے کے مرکز کی نمائندگی کرتا ہے۔ حسابی اوسط اس کی سب سے مانوس پیمائش ہے۔" },
+    { "term": "حسابی اوسط", "definition": "مرکزی رجحان کی سب سے مانوس پیمائش، جسے حسابی اوسط بھی کہتے ہیں: تمام قدروں کا مجموعہ قدروں کی تعداد پر تقسیم کیا جاتا ہے، یعنی حسابی اوسط = Σx ÷ n۔" },
+    { "term": "منصفانہ تقسیم", "definition": "حسابی اوسط کو سمجھنے کا ایک طریقہ: کل اکٹھا کر کے برابر بانٹ دیں تو ہر فرد کو اوسط کے برابر حصہ ملتا ہے۔" },
+    { "term": "توازن کا نقطہ", "definition": "دوسرا طریقہ: قدروں کو شہتیر پر وزن کی طرح رکھیں تو شہتیر اوسط پر متوازن ہوتا ہے، کیونکہ اس سے نیچے اور اوپر کے فاصلے بالکل ایک دوسرے کا اثر ختم کرتے ہیں۔" },
+    { "term": "تعددی جدول", "definition": "ایسی جدول جو ہر قدر ایک بار اس کی تعدد f کے ساتھ لکھتی ہے، تاکہ دہرائی گئی قدریں دوبارہ نہ لکھنی پڑیں۔ جدول صرف لکھنے کی محنت بچاتی ہے۔" },
+    { "term": "تعدد", "definition": "تعددی جدول میں کسی قدر کے ساتھ لکھی گئی تعداد، جسے f کہتے ہیں۔ اوسط Σfx ÷ Σf میں ہر قدر کو اس کی تعدد سے ضرب دیا جاتا ہے۔" },
+    { "term": "تعددی جدول کی حسابی اوسط", "definition": "ہر قدر کو اس کی تعدد سے ضرب دیں، حاصل ضرب جمع کریں اور کل تعدد پر تقسیم کریں: حسابی اوسط = Σfx ÷ Σf۔ کل تعدد کے بجائے قطاروں کی تعداد پر تقسیم کرنا عام غلطی ہے۔" },
+    { "term": "غیر معمولی قدر", "definition": "وہ قدر جو باقی اعداد و شمار سے بہت دور ہو۔ ہر قدر مجموعے میں شامل ہوتی ہے، اس لیے ایک غیر معمولی قدر اوسط کو اس جگہ سے دور کھینچ سکتی ہے جہاں زیادہ تر قدریں ہیں۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Median", "definition": "The middle value when the data are arranged in order: half of the values lie at or below it and half at or above it." },
+    { "term": "Sort", "definition": "Arrange the data from smallest to largest, the step that is not optional. Taking the middle of the list as written gives a meaningless answer." },
+    { "term": "Middle positions", "definition": "Where the median sits: position (n + 1) ÷ 2 when n is odd; positions n ÷ 2 and n ÷ 2 + 1 when n is even, whose average is the median." },
+    { "term": "Robust", "definition": "The median's resistance to outliers: it depends only on which values sit in the middle positions, not on how far away the extreme values are." },
+    { "term": "Outlier", "definition": "A value far from the rest of the data. It changes the mean every time, but barely moves the median." },
+    { "term": "Symmetric", "definition": "Data arranged roughly evenly on both sides of the centre. The mean and the median agree closely only when the data are roughly symmetric." },
+    { "term": "Long tail", "definition": "A stretch of values far out on one side, like family incomes. With a long tail, the median usually describes the typical value better." },
+    { "term": "Mean", "definition": "The sum of the values divided by their number. Unlike the median it moves with every value, so a large gap between the two signals outliers or a long tail." }
+   ],
+   "ur": [
+    { "term": "وسطانیہ", "definition": "ترتیب دیے گئے اعداد و شمار کی درمیانی قدر: آدھی قدریں اس کے برابر یا نیچے اور آدھی اس کے برابر یا اوپر ہوتی ہیں۔" },
+    { "term": "ترتیب", "definition": "اعداد و شمار کو چھوٹے سے بڑے کی ترتیب میں رکھنا، یہ مرحلہ اختیاری نہیں۔ فہرست کو جیسی لکھی گئی ہے ویسے لے کر درمیان نکالنا بے معنی جواب دیتا ہے۔" },
+    { "term": "درمیانی مقامات", "definition": "وسطانیہ کہاں ہوتا ہے: n طاق ہو تو مقام (n + 1) ÷ 2؛ n جفت ہو تو مقامات n ÷ 2 اور n ÷ 2 + 1، جن کی اوسط وسطانیہ ہے۔" },
+    { "term": "پائیدار", "definition": "وسطانیہ کی غیر معمولی قدروں کے مقابل مزاحمت: یہ صرف اس پر منحصر ہے کہ درمیانی مقامات پر کون سی قدریں ہیں، اس پر نہیں کہ انتہائی قدریں کتنی دور ہیں۔" },
+    { "term": "غیر معمولی قدر", "definition": "باقی اعداد و شمار سے دور کوئی قدر۔ حسابی اوسط ہر بار اس سے بدلتی ہے، مگر وسطانیہ اس سے بہت کم ہلتا ہے۔" },
+    { "term": "متناسب", "definition": "اعداد و شمار کا دونوں طرف تقریباً یکساں پھیلا ہوا ہونا۔ حسابی اوسط اور وسطانیہ صرف تب قریب ہوتے ہیں جب اعداد و شمار تقریباً متناسب ہوں۔" },
+    { "term": "ایک طرف لمبی دُم", "definition": "ایک طرف دور تک پھیلی قدروں کی قطار، جیسے گھرانوں کی آمدن۔ ایک طرف لمبی دُم ہو تو وسطانیہ عموماً عام قدر کو بہتر بیان کرتا ہے۔" },
+    { "term": "حسابی اوسط", "definition": "قدروں کا مجموعہ ان کی تعداد پر تقسیم کرنے سے ملتی ہے۔ وسطانیہ کے برعکس یہ ہر قدر سے بدلتی ہے، اس لیے دونوں میں بڑا فرق غیر معمولی قدروں یا ایک طرف لمبی دُم کا اشارہ ہے۔" }
+   ]
+  }
+ }
+}
