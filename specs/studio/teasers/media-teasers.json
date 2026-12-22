@@ -6672,6 +6672,149 @@
       "by": "claude",
       "notes": "Line matches and dress is right, but the sheet held to camera reads Rubricies (readable, misspelled English). One retake left for this shot."
      }
+    },
+    {
+     "shot": 1,
+     "take": 3,
+     "at": "2026-12-22T13:50:24.611Z",
+     "artifact_id": "de778fca-4c10-4632-ae66-9bd882c1c280",
+     "media_id": "de778fca-4c10-4632-ae66-9bd882c1c280",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-1-t3.mp4",
+     "sha256": "0cd8f855ad1d375aed08dccfd117e57080b701b97761675afcdf621e6911dc96",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مضمون کو نمبر کیسے دے رائے سے نہیں روبرک سے ہر لیول کی وضاحت لکھی ہوتی ہے",
+      "missing": [
+       "دیں"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-1-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line matches, head covered, sheets acceptable. Drawn viewfinder corner brackets, battery icon and a flag-like toggle icon over the whole clip. All marks sit in the outer margin, so an 82 percent crop would clear them, but the three-take limit is reached: owner decision."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-12-22T13:59:02.013Z",
+     "artifact_id": "8bf7498f-f2e1-4d02-b331-3bdd9597b7b7",
+     "media_id": "8bf7498f-f2e1-4d02-b331-3bdd9597b7b7",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-2-t2.mp4",
+     "sha256": "d2a0be14871812ad091a0e78794098c7e9ce3101888b7306a0f24dbc4aaca1c8",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کے چار حصے Criteria, Performance Levels, Descriptors اور Scoring Rule",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line matches, head covered. A smeared blur patch sits over the chest and hands for about the first 2.5 seconds; pseudo handwriting on the notebook and chalk scribble on the board. One retake left."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2026-12-22T14:05:40.380Z",
+     "artifact_id": "2ea9632a-7f5c-4c16-a0fa-8a389129b52c",
+     "media_id": "2ea9632a-7f5c-4c16-a0fa-8a389129b52c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-3-t2.mp4",
+     "sha256": "589111e72335fbc904c5bd92eb49f01952e5071d9083dd3097a83b3dce422f10",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کرائیٹیریا قطارے ہیں کام کی وہ خوبیاں جو مقصد سے آتی ہیں لیولز عموماً تین سے پانچ",
+      "missing": [
+       "قطاریں",
+       "levels"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line heard (whisper variants only), head covered. Prominent Urdu-like chalk writing on the blackboard behind the teacher. One retake left."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2026-12-22T14:12:27.633Z",
+     "artifact_id": "6304288e-9fa4-40d8-b222-560cd47cd30a",
+     "media_id": "6304288e-9fa4-40d8-b222-560cd47cd30a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-4-t2.mp4",
+     "sha256": "2d84e072996e775d26eb91aa206799693ed0d051f67c553838540948d655fd56",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کی دو قسمیں ہیں ایک تیز ہے دوسری بتاتی ہے کیا بہتر کریں کونسی",
+      "missing": [
+       "کون",
+       "سی"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Line matches, head covered. Sticky notes fill the frame with readable gibberish lettering (Latin and pseudo Urdu). One retake left."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 2,
+     "at": "2026-12-22T14:21:19.084Z",
+     "artifact_id": "68c04d18-8a7a-4f52-93f3-fe88da044989",
+     "media_id": "68c04d18-8a7a-4f52-93f3-fe88da044989",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-5-t2.mp4",
+     "sha256": "3ee684ee1e56c574e6ef849099032c45499f94fb487e840d2b3b6875cdfea8de",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "انیلیٹک روبرک ہر کرائیٹیرین کو الگ نمبر دیتی ہے پھر جمع کرتی ہے تفصیلی فیڈباک ملتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-5-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Line matches, no readable text, whip-pan blur is the intended move. Spot-check: the school pupils are bare-headed with dupatta on the shoulders (uniform), and sticky notes carry faint unreadable marks."
+     }
     }
    ],
    "history": [
@@ -6688,7 +6831,8 @@
      "at": "2026-12-22T06:01:17.908Z"
     }
    ],
-   "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b"
+   "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b",
+   "blocked": "Owner decision: shot 1 failed all three takes (take 3 has drawn viewfinder marks only; an 82 percent crop would clear them). Choose: allow a cropped take, allow one more take, or change the shot 1 prompt and re-approve. Shots 2, 3, 4 have one retake left and shot 8 two."
   },
   {
    "key": "licence-e-ur",
