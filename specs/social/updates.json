@@ -1873,6 +1873,68 @@
      "at": "2026-12-16T18:47:42.071Z"
     }
    }
+  },
+  {
+   "id": "2026-12-22-feature",
+   "kind": "feature",
+   "date": "2026-12-22",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1259"
+     ],
+     "en": "Admin decisions: comment on each Study Studio item before a unit is complete, and request a remake.",
+     "ur": "ایڈمن فیصلے: یونٹ مکمل ہونے سے پہلے ہر اسٹڈی اسٹوڈیو آئٹم پر تبصرہ کریں اور دوبارہ بنانے کی درخواست دیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1259,
+     "card_en": "Admin decisions: comments on Study Studio items",
+     "card_ur": "ایڈمن فیصلے: اسٹڈی اسٹوڈیو آئٹمز پر تبصرے"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1257"
+     ],
+     "en": "Admin decisions: comment on each scene of a Short or teaser script, one note per scene.",
+     "ur": "ایڈمن فیصلے: شارٹ یا ٹیزر اسکرپٹ کے ہر منظر پر الگ تبصرہ لکھیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1257,
+     "card_en": "Admin decisions: a comment box under each Short scene",
+     "card_ur": "ایڈمن فیصلے: ہر منظر کے نیچے تبصرہ باکس"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1256"
+     ],
+     "en": "Site search: faster Pagefind search for English and Urdu, with a new search page.",
+     "ur": "سائٹ سرچ: انگریزی اور اردو کے لیے تیز Pagefind تلاش اور نیا سرچ صفحہ۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1256,
+     "card_en": "Site search: faster English and Urdu search with Pagefind",
+     "card_ur": "سائٹ سرچ: تیز انگریزی اور اردو تلاش"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1259",
+    "pr:1257",
+    "pr:1256"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-22T10:05:33.626Z",
+   "since": "2026-12-16T18:46:22.788Z",
+   "card": "~/studio-media/social/2026-12-22-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-22-feature.jpg"
   }
  ]
 }
