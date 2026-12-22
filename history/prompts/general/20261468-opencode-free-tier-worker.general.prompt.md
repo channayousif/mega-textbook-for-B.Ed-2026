@@ -45,3 +45,9 @@ Added `opencode` back as a crew worker (family `opencode`) running `opencode run
 - Decisions to respect: opencode takes light, brief-following stages only, never reviews, media or authoring; every opencode result still goes through the normal gates and independent review.
 - Pending: the crew picks it up after this merges and the crew checkout pulls main.
 - Issues affected: none.
+
+## Follow-up (same session)
+
+Prompt: "opencode comes with two free models, chack if they have shared qota or separate, and make stategy accordingly"
+
+Finding: the docs list about eleven free models, not two. The free models share one unpublished usage limit (a third-party test on 2026-10-23 saw every free model fail at once and switching models did not help); the official docs give only SubQ Savant 1.4 its own daily request limit. Strategy: two workers, `opencode` (DeepSeek V4.1 Flash, the shared pool) and `opencode_subq` (SubQ Savant 1.4, the separate pool), each with its own health and cooldown, ranked last on the same five light stages. No rotation across the other free models (no extra capacity). Only models whose terms do not train on prompts are allowed (`OPENCODE_ALLOWED`); the stealth and Nemotron trial models are excluded. `--print-logs --log-level ERROR` is passed so a free-limit error reaches the log instead of looking like a hang. Both models completed a headless edit-and-commit in a scratch repo.

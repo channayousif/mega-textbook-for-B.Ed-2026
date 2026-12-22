@@ -166,18 +166,34 @@ export const WORKERS = {
   // OpenCode on its free-tier models only (owner, 2026-12-22): no key, no plan, so it costs nothing but
   // is the weakest worker. It takes LIGHT stages only (OPENCODE_STAGES), last in the chain, as spare
   // capacity while the paid workers cool. `--auto` approves tool use headlessly, the way
-  // --dangerously-skip-permissions does for the others. The model is pinned so the family recorded on the
-  // job matches the model that wrote the diff; ~/.config/opencode/opencode.json limits the CLI to the free
-  // `opencode` provider. Free models come and go: when one is retired, set CREW_OPENCODE_MODEL
-  // (`opencode models | grep opencode/`).
+  // --dangerously-skip-permissions does for the others; `--print-logs --log-level ERROR` makes a
+  // free-limit error reach the log (without it the CLI retries silently and the job looks hung).
+  // QUOTA POOLS: the free models share ONE unpublished usage limit (a third-party test on 2026-10-23: every
+  // free model answered "Free usage limit reached" at once, and switching models did not help), so
+  // rotating through free models adds no capacity. The one exception is SubQ Savant, which the docs give
+  // "its own daily request limit". So there are exactly two workers, each its own health and cooldown:
+  // `opencode` on the shared pool (DeepSeek V4.1 Flash, zero retention, no training) and `opencode_subq`
+  // on the separate one. Only models whose terms do not train on prompts are allowed (OPENCODE_ALLOWED);
+  // never the stealth or Nemotron trial models. Free models come and go: when one is retired, set
+  // CREW_OPENCODE_MODEL or CREW_OPENCODE_SUBQ_MODEL (`opencode models | grep opencode/`).
   opencode: {
     family: 'opencode',
     maxConcurrent: 1,
     cmd: () => { throw new Error('replaced below'); },
   },
+  opencode_subq: {
+    family: 'opencode_subq',
+    maxConcurrent: 1,
+    cmd: () => { throw new Error('replaced below'); },
+  },
 };
 export const OPENCODE_MODEL = process.env.CREW_OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free';
-WORKERS.opencode.cmd = (prompt) => ['opencode', ['run', '--auto', '-m', OPENCODE_MODEL, prompt]];
+export const OPENCODE_SUBQ_MODEL = process.env.CREW_OPENCODE_SUBQ_MODEL || 'opencode/subq-savant-1.4-free';
+/** Free models whose terms (docs.opencode.ai, 2026-12-22) do not train on prompts. */
+export const OPENCODE_ALLOWED = ['opencode/deepseek-v4.1-flash-free', 'opencode/hy4-flash-free', 'opencode/subq-savant-1.4-free'];
+const opencodeCmd = (model) => (prompt) => ['opencode', ['run', '--auto', '--print-logs', '--log-level', 'ERROR', '-m', model, prompt]];
+WORKERS.opencode.cmd = opencodeCmd(OPENCODE_MODEL);
+WORKERS.opencode_subq.cmd = opencodeCmd(OPENCODE_SUBQ_MODEL);
 /** The light, brief-following stages opencode may take: no judgement, no media, no review. */
 export const OPENCODE_STAGES = ['flashcards', 'slides', 'maint_docs', 'social_roundup', 'intel_distill'];
 
@@ -207,13 +223,13 @@ export const STAGES = {
   // Feature 032 phase D: redraw a unit's placed schematics to the improved SVG standard (owner switch `crew refresh on`).
   refresh_figures: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'], skill: 'generate-figures' },
   // Feature 032 phase C: author a unit's flashcard deck in specs/studio/flashcards/ (owner switch `crew flashcards on`).
-  flashcards: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode'], skill: null },
+  flashcards: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode', 'opencode_subq'], skill: null },
   review_en:  { chain: ['agy', 'agy2', 'codex', 'claude_crew', 'claude', 'agy_claude', 'agy2_claude', 'qwen'], skill: 'review-unit', reviewOf: ['author', 'repair_en'] },
   translate:  { chain: ['codex', 'claude', 'agy_claude', 'agy', 'claude_crew', 'qwen'], skill: 'translate-unit' },
   review_ur:  { chain: ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'], skill: 'review-unit', reviewOf: 'translate' },
   fix:        { chain: ['claude_crew', 'codex', 'agy', 'claude', 'agy_claude', 'qwen'], skill: null },
   // Feature 032 phase B: a unit's slide outline, web deck and PowerPoint (owner switch `crew slides on`).
-  slides: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode'], skill: null },
+  slides: { chain: ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode', 'opencode_subq'], skill: null },
   // Media Studio (Feature 030, scripts/crew/media.mjs). Clips, uploads and NotebookLM need the gflow,
   // youtube-uploader and gemini-notebook-studio MCP servers, which the claude, claude_crew and qwen
   // workers have (~/.claude-crew/.claude.json and ~/.qwen/settings.json carry the same servers, and the
@@ -227,7 +243,7 @@ export const STAGES = {
   media_assemble: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   media_publish:  { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-teaser' },
   // The roundup runs scripts and gh only (no MCP), so any worker can carry it.
-  social_roundup: { chain: ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen', 'opencode'], skill: 'social-updates' },
+  social_roundup: { chain: ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen', 'opencode', 'opencode_subq'], skill: 'social-updates' },
   studio_media:   { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   studio_publish: { chain: ['claude', 'claude_crew', 'qwen'], skill: 'studio-media' },
   // Content packs (Feature 038): MCP-bound (NotebookLM, youtube-uploader) and CDP-bound (Gemini, ElevenLabs on davinci),
@@ -244,10 +260,10 @@ export const STAGES = {
   // agy, codex and qwen are all cooling. Evidence: the 2026-12-01 C2 digest and the six-day
   // distill stall (intel-2026-12-02-distill queued 2026-12-01T22:00Z; pickWorker returned null
   // for all three stages on 2026-12-07). This revisits W45 M1's exclusion of claude_crew.
-  intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew', 'opencode'], skill: 'intel-distill' },
+  intel_distill:  { chain: ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew', 'opencode', 'opencode_subq'], skill: 'intel-distill' },
   maint_survey:   { chain: ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'], skill: 'weekly-maintenance' },
   maint_refactor: { chain: ['codex', 'claude', 'agy_claude', 'claude_crew', 'agy', 'qwen'], skill: 'weekly-maintenance' },
-  maint_docs:     { chain: ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen', 'opencode'], skill: 'weekly-maintenance' },
+  maint_docs:     { chain: ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen', 'opencode', 'opencode_subq'], skill: 'weekly-maintenance' },
   maint_adr:      { chain: ['claude', 'agy_claude', 'codex', 'agy', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
   maint_skill:    { chain: ['claude', 'agy_claude', 'codex', 'qwen', 'claude_crew'], skill: 'weekly-maintenance' },
   // `reviewOf: 'parent'`: never the family of the job whose PR is under review.
