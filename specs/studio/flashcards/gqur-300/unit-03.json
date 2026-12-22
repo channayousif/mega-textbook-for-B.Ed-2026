@@ -1,0 +1,216 @@
+{
+  "course": "GQUR-300",
+  "unit": 3,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Pattern",
+          "definition": "A rule that repeats or grows. The matchstick triangles are a pattern because each new triangle adds 2 sticks."
+        },
+        {
+          "term": "Sequence",
+          "definition": "The list of outputs a pattern gives, such as 3, 5, 7, 9 for the growing triangle pattern."
+        },
+        {
+          "term": "Variable",
+          "definition": "A named quantity that can change, such as t for the number of triangles or k for distance in kilometres. The rule holds for every value it takes."
+        },
+        {
+          "term": "Algebraic expression",
+          "definition": "A rule written with variables and numbers, such as 2t + 1 for the matchstick pattern. It is a machine that turns each input t into its stick count."
+        },
+        {
+          "term": "Coefficient",
+          "definition": "The number multiplying a variable in a term. In 2t the coefficient is 2, and in 500 + 30k it is 30."
+        },
+        {
+          "term": "Term",
+          "definition": "A part of an expression, such as 2t in 2t + 1, which carries the coefficient 2."
+        },
+        {
+          "term": "Equation",
+          "definition": "What an expression becomes when an equals sign is added and something is claimed to equal something, as in 2t + 1 = 41."
+        },
+        {
+          "term": "Fixed step",
+          "definition": "A pattern that grows by adding the same amount each time, such as 3, 5, 7, 9, 11 growing by a fixed step of 2."
+        }
+      ],
+      "ur": [
+        {
+          "term": "نمونہ",
+          "definition": "ایک قاعدہ جو دہرایا یا بڑھتا ہے۔ تیلیوں کے مثلث ایک نمونہ ہیں کیونکہ ہر نیا مثلث 2 تیلیاں جوڑتا ہے۔"
+        },
+        {
+          "term": "تسلسل",
+          "definition": "کسی نمونے کے نتیجوں کی فہرست، جیسے بڑھتے مثلثوں کے نمونے کے لیے 3، 5، 7، 9۔"
+        },
+        {
+          "term": "متغیر",
+          "definition": "ایک نامزد مقدار جو بدل سکتی ہے، جیسے t مثلثوں کی تعداد کے لیے یا k کلومیٹر میں فاصلے کے لیے۔ قاعدہ اس کی ہر قیمت پر لاگو رہتا ہے۔"
+        },
+        {
+          "term": "الجبرائی اثر",
+          "definition": "متغیروں اور اعداد سے لکھا گیا قاعدہ، جیسے تیلیوں کے نمونے کے لیے 2t + 1۔ یہ ایک مشین ہے جو ہر t کو اس کی تیلیوں کی تعداد میں بدل دیتی ہے۔"
+        },
+        {
+          "term": "عددِ ضرب",
+          "definition": "کسی رکن میں متغیر کے ساتھ ضرب دیا گیا عدد۔ 2t میں عددِ ضرب 2 ہے، اور 500 + 30k میں 30۔"
+        },
+        {
+          "term": "رکن",
+          "definition": "اثر کا ایک حصہ، جیسے 2t + 1 میں 2t، جو عددِ ضرب 2 رکھتا ہے۔"
+        },
+        {
+          "term": "مساوات",
+          "definition": "اثر کے برابر کا نشان لگنے پر جو چیز بنتی ہے، یعنی یہ دعویٰ کہ کچھ چیز کسی چیز کے برابر ہے، جیسے 2t + 1 = 41۔"
+        },
+        {
+          "term": "مقررہ قدم",
+          "definition": "ایسا نمونہ جو ہر بار ایک ہی مقدار جمع کر کے بڑھتا ہے، جیسے 3، 5، 7، 9، 11 جو 2 کے مقررہ قدم سے بڑھتا ہے۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Linear equation",
+          "definition": "A claim that two expressions are equal for some value of the variable, such as 60 + 15k = 195. Legal moves do the same thing to both sides."
+        },
+        {
+          "term": "Balance model",
+          "definition": "The picture of an equation as a balance scale: whatever is done must be done to both pans, or the balance lies."
+        },
+        {
+          "term": "Linear inequality",
+          "definition": "A claim about a range, not a point, such as 45b <= 2,000 for boxes within a budget. Solving uses the balance moves with one new rule about negative numbers."
+        },
+        {
+          "term": "Sign flip",
+          "definition": "The rule that multiplying or dividing an inequality by a negative number reverses its sign. It is what the number line does when it is turned around."
+        },
+        {
+          "term": "Check by substitution",
+          "definition": "The safety check that puts the found value back into the equation, such as 60 + 15 x 9 = 195. It catches sign slips that corrupt fares and bills."
+        },
+        {
+          "term": "Two-step equation",
+          "definition": "An equation solved by the two classic moves: take the fixed part away from the total, then divide by the rate, as in 60 + 15k = 195."
+        },
+        {
+          "term": "Equals sign",
+          "definition": "In an equation, the sign is a claim of balance that stays true only under fair moves, not \"the answer comes next\"."
+        },
+        {
+          "term": "Look-back step",
+          "definition": "The final step in whole-number contexts such as boxes, vans or seats: round the algebraic answer in the direction the situation demands."
+        }
+      ],
+      "ur": [
+        {
+          "term": "لکیری مساوات",
+          "definition": "یہ دعویٰ کہ متغیر کی کسی قیمت پر دو اثر برابر ہیں، جیسے 60 + 15k = 195۔ جائز قدم دونوں طرف ایک ہی کام کرتے ہیں۔"
+        },
+        {
+          "term": "ترازو",
+          "definition": "مساوات کی تصویر بطور ترازو: جو کچھ کریں، دونوں پلڑوں پر کریں، ورنہ ترازو جھوٹ بولتا ہے۔"
+        },
+        {
+          "term": "لکیری نابرابری",
+          "definition": "نقطے کے بجائے حد کا دعویٰ، جیسے بجٹ میں ڈبوں کے لیے 45b <= 2,000۔ حل میں ترازو کے قدم، ایک نئے قاعدے کے ساتھ استعمال ہوتے ہیں۔"
+        },
+        {
+          "term": "علامت کا پلٹنا",
+          "definition": "یہ قاعدہ کہ منفی عدد سے ضرب یا تقسیم نابرابری کی علامت پلٹ دیتی ہے۔ یہ وہی ہے جو عددی لکیر الٹنے پر کرتی ہے۔"
+        },
+        {
+          "term": "substitution سے جانچ",
+          "definition": "حفاظتی جانچ جو ملے ہوئے جواب کو مساوات میں واپس رکھتی ہے، جیسے 60 + 15 ضرب 9 = 195۔ یہ ان علامتی غلطیوں کو پکڑتی ہے جو کرایہ اور بل خراب کرتی ہیں۔"
+        },
+        {
+          "term": "دو مرحلوں والی مساوات",
+          "definition": "ایک مساوات جو دو کلاسیکی قدموں سے حل ہوتی ہے: کل سے مقررہ حصہ الگ کریں، پھر شرح سے تقسیم کریں، جیسے 60 + 15k = 195۔"
+        },
+        {
+          "term": "برابر کا نشان",
+          "definition": "مساوات میں یہ نشان ترازو کا دعویٰ ہے جو صرف منصفانہ قدموں کے نیچے سچا رہتا ہے، \"اب جواب آئے گا\" نہیں۔"
+        },
+        {
+          "term": "نظرِ ثانی کا قدم",
+          "definition": "پوری تعداد والی صورتحالوں جیسے ڈبے، وین یا نشستوں میں آخری قدم: الجبرائی جواب کو اس سمت گول کریں جس کی صورتحال تقاضا کرتی ہے۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Translate",
+          "definition": "The step that turns a real situation into an expression or equation, such as a tutor's bill into 250 + 400s = 2,650."
+        },
+        {
+          "term": "Solve",
+          "definition": "The step that uses the balance method from Topic 3.2 to find the unknown, such as finding s = 6 sessions."
+        },
+        {
+          "term": "Interpret",
+          "definition": "The step that reads the algebraic answer back into the real situation, such as reading s as 6 sessions taken."
+        },
+        {
+          "term": "Decide",
+          "definition": "The last part of the problem-solving loop: choose an action and check it, such as checking 250 + 400 x 6 = 2,650."
+        },
+        {
+          "term": "Cost expression",
+          "definition": "An expression that gives the cost for any quantity, such as 250 + 400s for a tutor's bill or 500n + 200 for Tailor A."
+        },
+        {
+          "term": "Rate card",
+          "definition": "A posted pricing rule with a fixed part and a per-unit part, such as Tailor A's 500 rupees per suit plus 200 for buttons."
+        },
+        {
+          "term": "Break-even",
+          "definition": "The number of units at which two expressions cost the same, such as n = 2 where Tailor A and Tailor B tie at 1,200 rupees."
+        },
+        {
+          "term": "Flat rate",
+          "definition": "A single fixed price that does not depend on the number of units, such as the 500-rupee flat rate in the rate card activity."
+        }
+      ],
+      "ur": [
+        {
+          "term": "ترجمہ",
+          "definition": "وہ قدم جو حقیقی صورتحال کو اثر یا مساوات میں بدلتا ہے، جیسے ٹیوٹر کا بل 250 + 400s = 2,650 میں۔"
+        },
+        {
+          "term": "حل",
+          "definition": "وہ قدم جو موضوع 3.2 کے ترازو کے طریقے سے نامعلوم ڈھونڈتا ہے، جیسے s = 6 سیشن نکالنا۔"
+        },
+        {
+          "term": "تشریح",
+          "definition": "وہ قدم جو الجبرائی جواب کو واپس حقیقی صورتحال میں پڑھتا ہے، جیسے s کو 6 سیشن کے طور پر پڑھنا۔"
+        },
+        {
+          "term": "فیصلہ",
+          "definition": "مسائل حل کرنے کے چکر کا آخری حصہ: کوئی اقدام چنیں اور اسے جانچیں، جیسے 250 + 400 ضرب 6 = 2,650 کی جانچ۔"
+        },
+        {
+          "term": "خرچ کا اثر",
+          "definition": "ایسا اثر جو کسی بھی تعداد کا خرچ بتاتا ہے، جیسے ٹیوٹر کے بل کے لیے 250 + 400s یا درزی الف کے لیے 500n + 200۔"
+        },
+        {
+          "term": "ریٹ کارڈ",
+          "definition": "لگی ہوئی قیمت کا قاعدہ جس میں مقررہ حصہ اور فی یونٹ حصہ ہو، جیسے درزی الف کا ہر سوٹ 500 روپے اور بٹنوں کے 200۔"
+        },
+        {
+          "term": "برابری",
+          "definition": "یونٹوں کی وہ تعداد جس پر دو اثر برابر لاگت دیتے ہیں، جیسے n = 2 جہاں درزی الف اور ب 1,200 روپے پر برابر ہوتے ہیں۔"
+        },
+        {
+          "term": "فلیٹ شرح",
+          "definition": "ایک ہی مقررہ قیمت جو یونٹوں کی تعداد پر منحصر نہیں، جیسے ریٹ کارڈ سرگرمی میں 500 روپے کی فلیٹ شرح۔"
+        }
+      ]
+    }
+  }
+}
