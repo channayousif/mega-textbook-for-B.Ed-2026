@@ -2,7 +2,6 @@
  "note": "Units with no flashcard deck: the crew flashcards stage authors specs/studio/flashcards/<course>/unit-NN.json for them. Regenerate: node scripts/build-studio-index.mjs --coverage",
  "units": [
   "gnas-301/3",
-  "gqur-300/2",
   "gqur-300/3",
   "gqur-300/4",
   "gqur-300/6",
