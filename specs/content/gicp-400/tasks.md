@@ -4,7 +4,7 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-01/G2/20261106T211315685Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-01/G2/20261222T191041060Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | advisory: escalate by agent:opencode-g3-reviewer; report at specs/content/gicp-400/reviews/unit-01/G3/crew-gicp-400-u01-review_en/crew-gicp-400-u01-review_en.json; 5 criteria pass, sources and accessibility unverified; independent solve 10/10 MCQs, 10/10 RRQs, 5/5 ERQs; Hassan full text, author run provenance and browser/print evidence unavailable; G3 remains open and unsigned |
 | Unit 1 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-01/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
@@ -50,6 +50,7 @@ Unit 4 figure handoff: Urdu figure localisation belongs to the translation job. 
 
 | Unit 4 | G3 en-review | ▢ | agent:codex-g3 | Advisory escalation only: specs/content/gicp-400/reviews/unit-04/G3/codex-20261106.json; missing run provenance, independent source/assessment verification and prohibited render inspection. G3 remains open. |
 | Unit 1 | G3 en-review | ▢ | | Advisory escalation (Round 1) by agent:agy; report at specs/content/gicp-400/reviews/unit-01/G3/7b8da038-290a-4b3b-9ba4-c275e02839bf.json; 5 criteria pass, sources and accessibility unverified; independent solve 10/10 MCQs, 10/10 RRQs, 5/5 ERQs; Hassan full text, author run provenance and browser/print evidence unavailable; supersedes crew-gicp-400-u01-review_en; G3 remains open and unsigned |
+| Unit 1 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 
 ## Unit 3 English authoring
 

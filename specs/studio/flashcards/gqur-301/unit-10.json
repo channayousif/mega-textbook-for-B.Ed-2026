@@ -1,0 +1,50 @@
+{
+ "course": "GQUR-301",
+ "unit": 10,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Random variable", "definition": "A rule that gives one number to every outcome of a chance process. It is named with a capital letter, such as X, and its values are written in small letters, such as x = 2." },
+    { "term": "Outcome", "definition": "One possible result of a chance process, such as \"head\" when a coin is tossed. A random variable attaches a number to each outcome." },
+    { "term": "Chance process", "definition": "An action whose result is not known in advance, such as tossing a coin or choosing a pupil at random. Its outcomes are what a random variable numbers." },
+    { "term": "Discrete random variable", "definition": "A random variable that takes separate values you can list and count, usually whole numbers, with gaps between them. It normally answers a \"how many?\" question." },
+    { "term": "Continuous random variable", "definition": "A random variable that can take any value in an interval, so between any two of its values there is always another possible value. It normally comes from measuring and answers \"how much?\" or \"how long?\"." },
+    { "term": "Interval", "definition": "A stretch of values between two numbers, such as 140 cm to 145 cm. For a continuous random variable we ask about the probability of an interval, not of one exact value." },
+    { "term": "Rounding", "definition": "Writing a measurement to the nearest unit, such as a height as 139 cm or an age as 13. Rounding does not make a continuous variable discrete: the quantity itself can still take values in between." }
+   ],
+   "ur": [
+    { "term": "تصادفی متغیر", "definition": "ایک قاعدہ جو کسی اتفاقی عمل کے ہر نتیجے کو ایک عدد دیتا ہے۔ اسے بڑے حرف، مثلاً X، سے ظاہر کرتے ہیں اور اس کی قدریں چھوٹے حروف سے لکھتے ہیں، جیسے x = 2۔" },
+    { "term": "نتیجہ", "definition": "اتفاقی عمل کا کوئی ایک ممکنہ حاصل، جیسے سکہ اچھالنے پر «سر»۔ تصادفی متغیر ہر نتیجے کے ساتھ ایک عدد وابستہ کرتا ہے۔" },
+    { "term": "اتفاقی عمل", "definition": "ایسا عمل جس کا نتیجہ پیشگی معلوم نہ ہو، جیسے سکہ اچھالنا یا کسی طالب علم کو تصادفی طور پر چننا۔ تصادفی متغیر اسی کے نتائج کو اعداد دیتا ہے۔" },
+    { "term": "منفصل تصادفی متغیر", "definition": "ایسا تصادفی متغیر جو الگ الگ قدریں لیتا ہے جنہیں آپ درج اور گن سکتے ہیں، عموماً صحیح اعداد، جن کے درمیان خلا ہوتے ہیں۔ یہ عام طور پر «کتنے؟» کے سوال کا جواب دیتا ہے۔" },
+    { "term": "مسلسل تصادفی متغیر", "definition": "ایسا تصادفی متغیر جو کسی وقفے میں کوئی بھی قدر لے سکتا ہے، یعنی اس کی کسی بھی دو قدروں کے درمیان ہمیشہ ایک اور ممکنہ قدر ہوتی ہے۔ یہ عموماً ناپنے سے حاصل ہوتا ہے اور «کتنا؟» یا «کتنی دیر؟» کا جواب دیتا ہے۔" },
+    { "term": "وقفہ", "definition": "دو اعداد کے درمیان قدروں کا حصہ، جیسے 140 cm سے 145 cm۔ مسلسل تصادفی متغیر کے لیے ہم کسی ایک عین قدر کے بجائے وقفے کا احتمال پوچھتے ہیں۔" },
+    { "term": "قریب ترین عدد تک لکھنا", "definition": "کسی پیمائش کو نزدیک ترین اکائی میں لکھنا، جیسے قد کو 139 cm یا عمر کو 13 لکھنا۔ اس سے مسلسل متغیر منفصل نہیں بنتا: مقدار خود پھر بھی درمیان کی قدریں لے سکتی ہے۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Probability distribution", "definition": "The list of every value a discrete random variable can take together with the probability of each value. It can be written as a table, drawn as a bar chart, or given as a formula." },
+    { "term": "Relative frequency", "definition": "A value's count divided by the total number of observations. Dividing each frequency by the total builds a distribution from records." },
+    { "term": "Valid probability distribution", "definition": "A table that passes both checks: each probability lies between 0 and 1 inclusive, and the probabilities add up to exactly 1." },
+    { "term": "Expected value", "definition": "The mean of a distribution, written E(X): multiply each value by its probability and add the results. It is a long-run average, not the most likely value." },
+    { "term": "Weighted mean", "definition": "A mean in which each value is weighted by how often it happens. The expected value is a weighted mean, like the weighted mean of Unit 4." },
+    { "term": "Mode", "definition": "The most likely value of the distribution, the one with the highest probability. It is not the same as the expected value." },
+    { "term": "Density curve", "definition": "A curve over the possible values of a continuous random variable. The probability of an interval is the area under the curve over that interval, and the whole area under the curve equals 1." },
+    { "term": "Density", "definition": "The height of the curve for a continuous random variable. It is not a probability: it may exceed 1, while areas, which are probabilities, cannot exceed 1." },
+    { "term": "Interval", "definition": "A stretch of values, such as 140 cm to 145 cm. A continuous random variable carries probability only for intervals: the probability of one exact value, such as exactly 140.000 cm, is zero." }
+   ],
+   "ur": [
+    { "term": "احتمالی تقسیم", "definition": "کسی منفصل تصادفی متغیر کی ہر ممکن قدر، اس کے احتمال کے ساتھ۔ اسے جدول کی صورت میں لکھا، ستونی خاکے کی صورت میں کھینچا یا فارمولے کی صورت میں دیا جا سکتا ہے۔" },
+    { "term": "نسبتی تعدد", "definition": "کسی قدر کی گنتی کو مشاہدات کی کل تعداد سے تقسیم کرنے سے حاصل ہونے والا حصہ۔ ہر تعدد کو کل تعداد سے تقسیم کر کے ریکارڈ سے تقسیم بنائی جاتی ہے۔" },
+    { "term": "درست احتمالی تقسیم", "definition": "وہ جدول جو دونوں جانچوں پر پورا اترے: ہر احتمال 0 اور 1 کے درمیان ہو (0 اور 1 شامل)، اور احتمالات کا مجموعہ عین 1 ہو۔" },
+    { "term": "متوقع قدر", "definition": "تقسیم کا اوسط، جسے E(X) لکھتے ہیں: ہر قدر کو اس کے احتمال سے ضرب دیں اور حاصل ضرب جمع کریں۔ یہ طویل مدت کا اوسط ہے، سب سے زیادہ امکان والی قدر نہیں۔" },
+    { "term": "وزنی اوسط", "definition": "ایسا اوسط جس میں ہر قدر کو اس کے واقع ہونے کی کثرت کے مطابق وزن دیا جاتا ہے۔ متوقع قدر ایک وزنی اوسط ہے، جیسے یونٹ 4 کا وزنی اوسط۔" },
+    { "term": "منوال", "definition": "تقسیم کی سب سے زیادہ امکان والی قدر، یعنی وہ قدر جس کا احتمال سب سے زیادہ ہو۔ یہ متوقع قدر سے مختلف ہوتی ہے۔" },
+    { "term": "کثافت کی منحنی", "definition": "مسلسل تصادفی متغیر کی ممکنہ قدروں پر کھینچی گئی منحنی۔ کسی وقفے کا احتمال اس وقفے میں منحنی کے نیچے کا رقبہ ہے، اور منحنی کے نیچے پورا رقبہ 1 کے برابر ہے۔" },
+    { "term": "کثافت", "definition": "مسلسل تصادفی متغیر کی منحنی کی اونچائی۔ یہ احتمال نہیں ہے: یہ 1 سے زیادہ ہو سکتی ہے، جبکہ رقبے، جو احتمالات ہیں، 1 سے زیادہ نہیں ہو سکتے۔" },
+    { "term": "وقفہ", "definition": "قدروں کا حصہ، جیسے 140 cm سے 145 cm۔ مسلسل تصادفی متغیر کا احتمال صرف وقفوں کے لیے ہوتا ہے: کسی ایک عین قدر، مثلاً بالکل 140.000 cm، کا احتمال صفر ہے۔" }
+   ]
+  }
+ }
+}
