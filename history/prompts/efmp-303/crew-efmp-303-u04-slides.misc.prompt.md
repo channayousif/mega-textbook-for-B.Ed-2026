@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-303/crew-efmp-303-u04-slides.misc.prompt.md
  - specs/studio/slides/efmp-303/unit-04.json
  - static/studio/slides/efmp-303/unit-04.en.pptx
  - static/studio/slides/efmp-303/unit-04.ur.pptx
@@ -58,23 +59,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-303-u04-illustrate, illustrate, codex) Independent G3/G5 and narrow-screen/A4 page inspection remain pending.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Created the EFMP-303 Unit 4 bilingual slide outline (12 slides) and generated `unit-04.en.pptx` and `unit-04.ur.pptx` with `scripts/studio/slides-pptx.py`, committed on the branch.
+Added specs/studio/slides/efmp-303/unit-04.json and the EN/UR PowerPoints for EFMP-303 Unit 4, a bilingual 12-slide deck restating the unit's monitoring, evaluation and implementation-challenge content.
 
 ## Outcome
 
 - Impact: slides for EFMP-303 Unit 4 by opencode_subq (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates).
-- Files: 3 file(s), listed above.
-- Next prompts: none; the crew planner derives the unit's next stage from main after merge.
-- Reflection: figure PNGs were rendered to `.crew/slides-png` instead of `/tmp` to obey the worktree scratch rule.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFMP-303 Unit 4 slide outline with 12 slides (2 section, 5 points, 4 figure for the placed schematics, 1 summary) plus EN and UR PowerPoints.
-- Decisions the team must respect: every point restates the unit's topic summaries and explanations; no new claims. G3/G5 stay advisory until a qualified sign-off; this job does not certify anything.
-- Pending / next owner: crew lead (merge when CI is green, unless the PR touches a protected path).
+- Shipped / changed: Added specs/studio/slides/efmp-303/unit-04.json and the EN/UR PowerPoints for EFMP-303 Unit 4, a bilingual 12-slide deck restating the unit's monitoring, evaluation and implementation-challenge content.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The deck (12 slides) uses all four placed schematics (fig-U4-1, U4-2, U4-3, U4-4) as figure slides; the illustrations U4-5/6/7 are not schematics and stay out.
+  - Running build-studio-index regenerates tracked static/studio/flashcards/*.json; those churn edits were restored, so only the outline and the two .pptx files are committed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
