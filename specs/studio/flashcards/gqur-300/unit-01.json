@@ -1,0 +1,68 @@
+{
+ "course": "GQUR-300",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Quantitative reasoning", "definition": "The habit of using numbers, data and logical thinking to understand situations and make sound decisions. It is bigger than arithmetic: it asks what the numbers mean for a real decision." },
+    { "term": "Arithmetic", "definition": "Working out a numerical result such as 240 divided by 15. Quantitative reasoning starts from such results and judges what they mean for a real decision." },
+    { "term": "Quantitative literacy", "definition": "The same family of skills as quantitative reasoning, described by Steen as a requirement of citizenship in a modern democracy, not only a tool for scientists." },
+    { "term": "Mathematical literacy", "definition": "The OECD PISA framework's term for a person's capacity to reason mathematically and to formulate, employ and interpret mathematics in real-world situations." },
+    { "term": "Numeracy", "definition": "One of the overlapping names for mathematics used in everyday life and society, rather than mathematics for its own sake." },
+    { "term": "Quantitative decision", "definition": "A decision resting on judging what numbers mean for a real situation, such as grouping pupils, reading marksheets or spending a budget." }
+   ],
+   "ur": [
+    { "term": "مقداری استدلال", "definition": "اعداد، معطیات اور منطقی سوچ استعمال کرنے کی عادت جس سے صورت حال سمجھی جائے اور مناسب فیصلے کیے جائیں۔ یہ حساب سے وسیع ہے: یہ پوچھتا ہے کہ اعداد کا حقیقی فیصلے کے لیے کیا مطلب ہے۔" },
+    { "term": "حساب", "definition": "عددی نتیجہ نکالنا، جیسے 240 تقسیم 15۔ مقداری استدلال ایسے نتیجے سے شروع ہو کر جانچتا ہے کہ وہ حقیقی فیصلے کے لیے کیا بتاتا ہے۔" },
+    { "term": "مقداری خواندگی", "definition": "مقداری استدلال ہی کے خاندان کی مہارت، جسے Steen جدید جمہوریت کی شہریت کا تقاضا قرار دیتے ہیں، صرف سائنسدانوں کا اوزار نہیں۔" },
+    { "term": "ریاضی کی خواندگی", "definition": "OECD کے PISA فریم ورک کی اصطلاح: کسی شخص کی وہ صلاحیت کہ وہ ریاضیاتی استدلال کرے اور حقیقی دنیا کی صورتحالوں میں ریاضی کی تشکیل، استعمال اور تشریح کرے۔" },
+    { "term": "عددیت", "definition": "روزمرہ زندگی اور معاشرے میں استعمال ہونے والی ریاضی کے باہم ملتے جلتے ناموں میں سے ایک، نہ کہ محض ریاضی کی خاطر ریاضی۔" },
+    { "term": "مقداری فیصلہ", "definition": "ایسا فیصلہ جو اس جانچ پر مبنی ہو کہ اعداد کا حقیقی صورت حال کے لیے کیا مطلب ہے، جیسے طلبہ کے گروپ بنانا، مارک شیٹ پڑھنا یا بجٹ کی رقم خرچ کرنا۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Numeracy", "definition": "The ability to use mathematics in daily life." },
+    { "term": "Number sense", "definition": "The foundation of numeracy: a feel for what numbers mean, how big they are and how they relate to each other. It powers the reasonableness check on every answer." },
+    { "term": "Estimation", "definition": "A deliberate, reasoned guess that is close enough for the purpose, with a method and a purpose. It is built from strategies such as grouping, rounding, front-end digits and compatible numbers." },
+    { "term": "Approximation", "definition": "A value used in place of an exact one to make work easier, such as taking 398 as 400." },
+    { "term": "Size judgement", "definition": "A quick judgement of what amount a number represents, such as knowing that 0.5 kg of tomatoes at 120 rupees a kg costs about 60 rupees before it is weighed." },
+    { "term": "Relationship sense", "definition": "Knowing how quantities relate, such as that doubling a group doubles its cost, or that a third as many pupils needs a third as many worksheets." },
+    { "term": "Reasonableness checking", "definition": "Looking at an answer and asking whether it could possibly be right. Number sense sounds the alarm when a calculated answer does not make sense." },
+    { "term": "Rounding", "definition": "Replacing a number with a nearby simpler one to make a calculation easier. In the worked example 348 is rounded up to 350 because shortage is worse than surplus." }
+   ],
+   "ur": [
+    { "term": "عددیت", "definition": "روزمرہ زندگی میں ریاضی استعمال کرنے کی صلاحیت۔" },
+    { "term": "عددی شعور", "definition": "عددیت کی بنیاد: اعداد کے مطلب، ان کی مقدار اور آپس کے تعلق کا احساس۔ یہی ہر جواب پر معقولیت کی جانچ چلاتا ہے۔" },
+    { "term": "تخمینہ", "definition": "وہ سوچا سمجھا اندازہ جو مقصد کے لیے کافی حد تک قریب ہو، جس کا طریقہ اور مقصد ہو۔ یہ گروہ بندی، گول کرنے، ابتدائی ہندسوں اور آسان اعداد جیسی حکمت عملیوں سے بنتا ہے۔" },
+    { "term": "تقریب", "definition": "وہ قدر جو کام آسان بنانے کے لیے درست قیمت کی جگہ استعمال ہو، جیسے 398 کو 400 لینا۔" },
+    { "term": "حجم کی جانچ", "definition": "اس کا فوری اندازہ کہ کوئی عدد کتنی مقدار ظاہر کرتا ہے، جیسے یہ جاننا کہ 120 روپے کلو والے 0.5 کلو ٹماٹر تقریباً 60 روپے کے ہوں گے، دکاندار کے تولنے سے پہلے۔" },
+    { "term": "تعلق کا شعور", "definition": "مقداروں کے آپس کے تعلق کا علم، جیسے یہ جاننا کہ گروپ دگنا کرنے سے لاگت دگنی ہو جاتی ہے، یا ایک تہائی طلبہ کو ایک تہائی ورک شیٹیں چاہییں۔" },
+    { "term": "معقولیت کی جانچ", "definition": "ہر جواب کو دیکھ کر یہ پوچھنا کہ کیا یہ ممکن ہے؛ مثلاً 300 طلبہ کے اسکول کے لیے 3,000 کرسیاں مانگنے پر عددی شعور الارم بجاتا ہے۔" },
+    { "term": "گول کرنا", "definition": "کسی عدد کو قریبی آسان عدد سے بدلنا تاکہ حساب آسان ہو۔ حل شدہ مثال میں 348 کو 350 تک اوپر گول کیا جاتا ہے کیونکہ کمی کا نقصان زائد مقدار سے زیادہ ہوتا ہے۔" }
+   ]
+  },
+  "3": {
+   "en": [
+    { "term": "Logical reasoning", "definition": "Thinking in ordered, checkable steps, where each conclusion follows from what came before so another person can retrace the path." },
+    { "term": "If-then reasoning", "definition": "A move where a conclusion is forced by two starting facts, as when 'the van seats 30' and '34 pupils signed up' imply one trip cannot carry everyone. It is only as good as its starting facts." },
+    { "term": "Elimination", "definition": "Ruling out options until one remains, as a teacher narrows down why a class's average fell by checking what the cause was not." },
+    { "term": "Problem-solving strategy", "definition": "An ordered way through a problem you have not met before. The topic gives the classic four steps traced to George Polya: understand, plan, carry out and look back." },
+    { "term": "Understand", "definition": "The first step of the problem-solving strategy: state what is asked and what is given before any calculation is attempted." },
+    { "term": "Plan", "definition": "The second step of the problem-solving strategy: choose the operation or route that moves from what is given to what is asked." },
+    { "term": "Carry out", "definition": "The third step of the problem-solving strategy: perform the plan and obtain the answer." },
+    { "term": "Look back", "definition": "The fourth step of the problem-solving strategy: check whether the answer makes sense in the real situation, where the real-world answer can differ from the bare arithmetic answer." }
+   ],
+   "ur": [
+    { "term": "منطقی استدلال", "definition": "مرتب، جانچے جا سکنے والے قدموں میں سوچنا، جہاں ہر نتیجہ پچھلی باتوں سے نکلتا ہے تاکہ دوسرا شخص راستہ دوبارہ جانچ سکے۔" },
+    { "term": "اگر-تو استدلال", "definition": "وہ طریقہ جس میں نتیجہ دو شروعاتی حقائق سے لازم آتا ہے، جیسے وین میں 30 نشستیں اور 34 طلبہ کا اندراج ایک سفر کو ناکافی ثابت کرتا ہے۔ اس کی طاقت شروعاتی حقائق کی سچائی پر منحصر ہے۔" },
+    { "term": "حذف", "definition": "اختیارات کو ختم کرنا یہاں تک کہ صرف ایک باقی رہے، جیسے استاد ممکنہ وجوہات کا دائرہ محدود کرتی ہے یہ جانچ کر کہ وجہ کیا نہیں تھی۔" },
+    { "term": "مسائل حل کرنے کی حکمت عملی", "definition": "کسی نئے مسئلے سے گزرنے کا مرتب راستہ۔ موضوع کلاسیکی چار مراحل دیتا ہے جو اکثر ریاضی دان جارج پولیا سے منسوب کیے جاتے ہیں: سمجھنا، منصوبہ، عمل اور نظرِ ثانی۔" },
+    { "term": "سمجھنا", "definition": "مسائل حل کرنے کی حکمت عملی کا پہلا مرحلہ: کوئی حساب شروع کرنے سے پہلے یہ بتانا کہ کیا پوچھا گیا ہے اور کیا دیا گیا ہے۔" },
+    { "term": "منصوبہ", "definition": "مسائل حل کرنے کی حکمت عملی کا دوسرا مرحلہ: یہ چننا کہ دی گئی باتوں سے پوچھی گئی بات تک کیسے پہنچنا ہے۔" },
+    { "term": "عمل", "definition": "مسائل حل کرنے کی حکمت عملی کا تیسرا مرحلہ: منصوبہ نافذ کرنا اور جواب حاصل کرنا۔" },
+    { "term": "نظرِ ثانی", "definition": "مسائل حل کرنے کی حکمت عملی کا چوتھا مرحلہ: جانچنا کہ جواب حقیقی صورت حال میں معقول ہے یا نہیں، جہاں حقیقی دنیا کا جواب خالص حساب کے جواب سے الگ ہوتا ہے۔" }
+   ]
+  }
+ }
+}
