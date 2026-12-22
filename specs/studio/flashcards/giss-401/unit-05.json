@@ -1,0 +1,58 @@
+{
+ "course": "GISS-401",
+ "unit": 5,
+ "topics": {
+  "1": {
+   "en": [
+    { "term": "Halal", "definition": "Lawful, permissible and wholesome. In commerce, an economic activity is halal only when both the object of trade and the method of transaction conform to divine standards, with honest effort, transparency, equitable bargaining and genuine social utility." },
+    { "term": "Haram", "definition": "Prohibited, corrupt and harmful. Economic transactions are haram when they involve deceit, injustice, coercion or the exploitation of human vulnerability." },
+    { "term": "Zakat", "definition": "The third practical pillar of Islam and a mandatory, institutional financial obligation (ibadah maliyyah) levied at a fixed rate on surplus capital held for one full lunar year. It is a recognized right of the poor in the wealth of the rich." },
+    { "term": "Sadaqah", "definition": "Voluntary, open-ended generosity with no minimum nisab, fixed percentage or calendar restriction. It may be given to anyone in need and includes non-material acts such as a warm smile or removing a harmful obstacle from a path." },
+    { "term": "Nisab", "definition": "The specified minimum threshold of net assets above which Zakat becomes due. Gold nisab is 87.48 grams and silver nisab is 612.36 grams, traditionally the baseline for savings, cash, merchandise and financial securities." },
+    { "term": "Riba", "definition": "Any predetermined, contractual increase or excess demanded by a lender over the principal sum of a loan, without receiving anything of equivalent value in return or sharing the commercial risk. Islam prohibits it absolutely." },
+    { "term": "Ihtikar", "definition": "Monopolistic hoarding: withholding essential commodities such as grain, fuel or medicines from the open market to create artificial shortages and drive up prices at the expense of struggling citizens." },
+    { "term": "Gharar", "definition": "Excessive ambiguity and speculation in contracts, where essential terms such as delivery, quantity or price are indeterminate, leading to gambling-like disputes." },
+    { "term": "Musharakah", "definition": "A joint venture or equity partnership in which all partners contribute both capital and managerial oversight. Profits are distributed according to agreed ratios, while financial losses are shared in exact proportion to each partner's capital contribution." },
+    { "term": "Mudarabah", "definition": "A profit-sharing partnership in which one party provides capital (rabb al-mal) and the other provides managerial expertise and labour (mudarib). Profits are shared by an agreed percentage, while financial loss is borne by the capital provider unless the manager was negligent or fraudulent." }
+   ],
+   "ur": [
+    { "term": "حلال", "definition": "جائز، پسندیدہ اور طیب۔ تجارت میں کوئی معاشی سرگرمی اسی وقت حلال ہوتی ہے جب تجارت کی شے اور لین دین کا طریقہ دونوں شرعی تقاضوں کے مطابق ہوں، جس کے لیے دیانت دارانہ محنت، شفافیت، منصفانہ سودے بازی اور حقیقی سماجی افادیت درکار ہے۔" },
+    { "term": "حرام", "definition": "ممنوع، فاسد اور نقصان دہ۔ معاشی معاملات حرام کے زمرے میں آتے ہیں جب ان میں دھوکہ، ناانصافی، جبر یا انسانی مجبوری سے ناجائز فائدہ اٹھانا شامل ہو۔" },
+    { "term": "زکوٰۃ", "definition": "اسلام کا تیسرا بنیادی رکن اور زائد از ضرورت سرمائے پر ایک مقررہ شرح سے عائد لازمی ادارہ جاتی مالی عبادت (عبادت مالیہ) جو پورے قمری سال تک مال کی ملکیت پر ہوتی ہے۔ یہ مال داروں کے مال میں محروموں کا تسلیم شدہ حق ہے۔" },
+    { "term": "صدقہ", "definition": "مستقل نفلی فیاضی جس کے لیے نہ کوئی کم از کم نصاب ہے، نہ مقررہ فیصد اور نہ کوئی خاص تاریخ۔ یہ ہر ضرورت مند کو دیا جا سکتا ہے اور اس میں خندہ پیشانی سے ملنا یا راستے سے تکلیف دہ چیز ہٹانا جیسی غیر مادی نیکیاں بھی شامل ہیں۔" },
+    { "term": "نصاب", "definition": "خالص اثاثوں کی وہ مقررہ کم از کم حد جس سے تجاوز کرنے پر زکوٰۃ فرض ہوتی ہے۔ سونے کا نصاب 87.48 گرام اور چاندی کا نصاب 612.36 گرام ہے، جو بچت، نقد رقم، تجارتی سامان اور مالی تمسکات کا روایتی بنیادی پیمانہ ہے۔" },
+    { "term": "سود (ربا)", "definition": "وہ طے شدہ اضافہ یا زیادتی جو قرض خواہ اصل رقم پر بغیر کسی مساوی عوض اور تجارتی خطرے میں شریک ہوئے قرض دار سے وصول کرتا ہے۔ اسلام اس کی قطعی ممانعت کرتا ہے۔" },
+    { "term": "احتکار", "definition": "اجارہ داری اور ذخیرہ اندوزی: بنیادی ضروری اشیاء جیسے اناج، ایندھن یا ادویات کو کھلی منڈی سے روک لینا تاکہ مصنوعی قلت پیدا کر کے غریب عوام کی مجبوری سے قیمتیں بڑھائی جا سکیں۔" },
+    { "term": "غرر", "definition": "معاہدوں میں انتہائی ابہام اور سٹہ بازی، جہاں ترسیل، مقدار یا قیمت جیسی بنیادی شرائط غیر واضح ہوں، جس سے جوئے بازی اور باہمی تنازعات جنم لیتے ہیں۔" },
+    { "term": "مشارکت", "definition": "مشترکہ سرمایہ کاری یا ایکویٹی شراکت داری جس میں تمام شراکت دار سرمایہ اور انتظامی نگرانی دونوں فراہم کرتے ہیں۔ منافع باہمی طے شدہ شرح سے تقسیم ہوتا ہے جبکہ مالی نقصان ہر شریک کے سرمائے کے تناسب سے برداشت ہوتا ہے۔" },
+    { "term": "مضاربت", "definition": "نفع میں شراکت داری کا معاہدہ جس میں ایک فریق سرمایہ (رب المال) اور دوسرا انتظامی صلاحیت اور محنت (مضارب) فراہم کرتا ہے۔ منافع طے شدہ فیصد سے تقسیم ہوتا ہے جبکہ مالی نقصان سرمایہ دار برداشت کرتا ہے، الا یہ کہ منیجر نے غفلت یا خیانت کی ہو۔" }
+   ]
+  },
+  "2": {
+   "en": [
+    { "term": "Hakimiyyah", "definition": "The doctrine of the ultimate sovereignty of Allah. Because sovereignty belongs exclusively to the Creator, human rulers do not possess absolute, unchecked authority to legislate according to personal whims or majoritarian prejudices." },
+    { "term": "Khilafat", "definition": "Human vicegerency on earth. Political leadership is an exercise in Khilafat and a sacred trust (amanah), so a ruler or administrator is an executive trustee bound by higher moral and constitutional principles." },
+    { "term": "Amanah", "definition": "A sacred trust. Political leadership and public office are an amanah, and a ruler, headteacher or administrator is bound to uphold justice, consult the community, protect the vulnerable and manage public resources with transparent integrity." },
+    { "term": "Shura", "definition": "Obligatory, institutional mutual consultation in Islamic governance. The Qur'an describes righteous believers as deciding their affairs by consultation (42:38), and the Prophet himself was commanded to consult his companions (3:159)." },
+    { "term": "Ahl al-Hall wal-Aqd", "definition": "Literally those who untie and bind: people of recognized wisdom, legal expertise, professional competence and moral integrity who serve in consultative councils." },
+    { "term": "Adl", "definition": "Impartial justice, the measure of legitimate political authority in Islam. It must transcend personal emotions, ethnic and tribal loyalties and religious differences, and is a central purpose for which scriptures were revealed (Qur'an 57:25)." },
+    { "term": "Qada", "definition": "The judiciary, recognized in classical Islamic administration as an independent branch of governance. A judge (Qadi) derived authority from divine law and could issue binding verdicts against the reigning Khalifah." },
+    { "term": "Muhasabah", "definition": "Public accountability. Public office is a public trust, and administrators are answerable to both God and the citizenry for their conduct and stewardship of public funds (Bayt al-Mal)." },
+    { "term": "Huquq al-Aqalliyyat", "definition": "The rights of religious minorities, protected in Islamic jurisprudence as a sacred, inviolable legal covenant covering their life, honour, property and freedom of worship." },
+    { "term": "Charter of Madinah", "definition": "Also Mithaq al-Madinah, reported as promulgated by Prophet Muhammad in 622 CE. It declared Muslim believers and Madinah's Jewish tribes one civic community (ummah wahidah), guaranteed freedom of religion, equal civil rights, shared defence and equal access to justice." }
+   ],
+   "ur": [
+    { "term": "حاکمیت", "definition": "اللہ تعالیٰ کی مطلق حاکمیتِ اعلیٰ کا نظریہ۔ چونکہ اصل حاکمیت صرف خالق کی ہے، اس لیے انسانی حکمرانوں کے پاس ذاتی خواہشات یا اکثریتی تعصبات کے تحت قانون سازی کا مطلق اور بے لگام اختیار نہیں ہوتا۔" },
+    { "term": "خلافت", "definition": "زمین پر انسان کی نیابت۔ سیاسی قیادت خلافت اور ایک مقدس امانت کا مظہر ہے، اس لیے حکمران یا منتظم ایک انتظامی امانت دار ہے جو اعلیٰ اخلاقی اور آئینی اصولوں کا پابند ہے۔" },
+    { "term": "امانت", "definition": "ایک مقدس عہد۔ سیاسی قیادت اور عوامی عہدہ امانت ہیں، اور حکمران، ہیڈ ٹیچر یا منتظم انصاف قائم رکھنے، معاشرے سے مشاورت کرنے، کمزوروں کے تحفظ اور عوامی وسائل کو شفاف دیانت داری سے چلانے کا پابند ہے۔" },
+    { "term": "شوریٰ", "definition": "اسلامی حکمرانی میں لازمی اور ادارہ جاتی باہمی مشاورت۔ قرآن مومنین کی صفت بتاتا ہے کہ ان کے معاملات باہمی مشاورت سے طے پاتے ہیں (42:38)، اور نبی کریم صلی اللہ علیہ وسلم کو بھی اپنے ساتھیوں سے مشاورت کا حکم دیا گیا (3:159)۔" },
+    { "term": "اہلِ حل و عقد", "definition": "لغوی معنی ”وہ لوگ جو گرہیں کھولنے اور باندھنے کی صلاحیت رکھتے ہیں“: حکمت، قانونی بصیرت، پیشہ ورانہ اہلیت اور اخلاقی دیانت کے حامل افراد جو مشاورتی کونسلوں میں شامل ہوتے ہیں۔" },
+    { "term": "عدل", "definition": "غیر جانب دارانہ انصاف، جس سے اسلام میں سیاسی اختیار کا جواز ناپا جاتا ہے۔ اسے ذاتی جذبات، نسلی و قبائلی وفاداریوں اور مذہبی اختلافات سے بالاتر ہونا چاہیے، اور یہ وحی کے نزول کا مرکزی مقصد ہے (قرآن 57:25)۔" },
+    { "term": "قضاء", "definition": "عدلیہ، جسے کلاسیکی اسلامی انتظام میں ایک آزاد ادارے کے طور پر تسلیم کیا گیا تھا۔ قاضی اپنا اختیار الٰہی قانون سے حاصل کرتا تھا اور وقت کے خلیفہ کے خلاف بھی نافذ العمل فیصلہ دے سکتا تھا۔" },
+    { "term": "محاسبہ", "definition": "عوامی جوابدہی۔ عوامی عہدہ ایک عوامی امانت ہے، اور منتظمین اپنے طرزِ عمل اور سرکاری فنڈز (بیت المال) کے استعمال کے لیے اللہ اور عوام دونوں کے سامنے جواب دہ ہیں۔" },
+    { "term": "حقوقِ اقلیات", "definition": "مذہبی اقلیتوں کے حقوق، جن کا تحفظ اسلامی فقہ میں ایک مقدس اور اٹل قانونی عہد ہے جو ان کی جان، مال، عزت اور مذہبی آزادی کا تحفظ کرتا ہے۔" },
+    { "term": "میثاقِ مدینہ", "definition": "622ء میں نبی کریم صلی اللہ علیہ وسلم کی طرف سے نافذ کردہ معاہدہ۔ اس نے مسلمانوں اور مدینہ کے یہودی قبائل کو ایک مشترکہ امت (امت واحدہ) قرار دیا، مذہبی آزادی، مساوی شہری حقوق، مشترکہ دفاع اور انصاف تک مساوی رسائی کی ضمانت دی۔" }
+   ]
+  }
+ }
+}
