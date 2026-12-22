@@ -4,12 +4,12 @@ title: crew slides EFMP-303 unit 5
 stage: misc
 date: 2026-12-22
 surface: agent
-model: opencode_subq
+model: opencode
 feature: efmp-303
 branch: crew/efmp-303-u05-slides
 user: crew
 command: crew slides
-labels: ["crew", "opencode_subq", "slides"]
+labels: ["crew", "opencode", "slides"]
 links:
   spec: specs/content/efmp-303/content-spec.md
   ticket: null
@@ -59,26 +59,26 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-303-u05-illustrate, illustrate, agy) Independent G3/G5 review and narrow-screen (360px) / A4 print render inspection remain pending for EFMP-303 Unit 5.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added specs/studio/slides/efmp-303/unit-05.json and the EN/UR PowerPoints for EFMP-303 Unit 5, a bilingual 13-slide deck restating the unit's quality assurance and development content.
+Added specs/studio/slides/efmp-303/unit-05.json and the EN/UR PowerPoints for EFMP-303 Unit 5, a 13-slide bilingual deck restating the unit's quality assurance and development content, with all content gates passing.
 
 ## Outcome
 
-- Impact: slides for EFMP-303 Unit 5 by opencode_subq (attempt 1).
-- Tests: npm run check:content passed all 14 content gates.
+- Impact: slides for EFMP-303 Unit 5 by opencode (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added specs/studio/slides/efmp-303/unit-05.json and the EN/UR PowerPoints for EFMP-303 Unit 5, a bilingual 13-slide deck restating the unit's quality assurance and development content.
+- Shipped / changed: Added specs/studio/slides/efmp-303/unit-05.json and the EN/UR PowerPoints for EFMP-303 Unit 5, a 13-slide bilingual deck restating the unit's quality assurance and development content, with all content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck (13 slides) uses all four placed schematics (fig-U5-1, U5-2, U5-3, U5-4) as figure slides; the webp illustrations U5-5, U5-6 and U5-7 have no .svg twin and stay out.
-  - Running build-studio-index regenerates tracked static/studio/flashcards/*.json; those churn edits were restored, so only the outline and the two .pptx files are committed here.
+  - The 13-slide deck uses all four placed schematics (fig-U5-1 to U5-4); the webp illustrations U5-5 to U5-7 have no SVG twin and stay out.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
