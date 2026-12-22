@@ -3,7 +3,7 @@
  * payloads and the copy-command preview (mirror of scripts/crew/owner-queue.mjs commandFor).
  */
 import { describe, it, expect } from 'vitest';
-import { groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
+import { filterLog, logPage, kindLabel, groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
 
 const item = (over) => ({
   item_key: 'short:efmp-406-ur', kind: 'short', title: 'Private Short: EFMP-406 (ur)', summary: null,
@@ -116,5 +116,34 @@ describe('helpers', () => {
     expect(minutesSince(null)).toBeNull();
     const m = latestDecisions([dec({ id: 'a', decided_at: '2026-11-27T10:00:00Z' }), dec({ id: 'b', decided_at: '2026-11-27T11:00:00Z' })]);
     expect(m.get('short:efmp-406-ur').id).toBe('b');
+  });
+});
+
+describe('external groups and the decision log', () => {
+  const ext = (key, group) => item({ item_key: key, kind: 'external', actions: ['approve', 'reject'], details: { group, lines: [] } });
+  it('puts each source group in its own section after the core ones', () => {
+    const groups = groupCards([ext('career:p1', 'Career'), item({}), ext('career:p2', 'Career'), ext('lab:x', 'Lab')], []);
+    expect(groups.map((g) => g.title)).toEqual(['Private Shorts', 'Career', 'Lab']);
+    expect(groups[1].cards).toHaveLength(2);
+    expect(new Set(groups.map((g) => g.id)).size).toBe(3);
+  });
+  const rows = Array.from({ length: 120 }, (_, i) => dec({ id: `r${i}`, item_key: i % 2 ? 'short:a' : 'career:b', kind: i % 2 ? 'short' : 'external',
+    title: i % 2 ? 'Short A' : 'LinkedIn post', note: i === 7 ? 'Music too loud' : null, status: i % 3 ? 'applied' : 'refused', result: i === 4 ? 'stale digest' : null }));
+  it('filters by type, result and text', () => {
+    expect(filterLog(rows, { kind: 'external', status: '', q: '' })).toHaveLength(60);
+    expect(filterLog(rows, { kind: '', status: 'refused', q: '' })).toHaveLength(40);
+    expect(filterLog(rows, { kind: '', status: '', q: 'music' }).map((r) => r.id)).toEqual(['r7']);
+    expect(filterLog(rows, { kind: '', status: '', q: 'STALE' }).map((r) => r.id)).toEqual(['r4']);
+  });
+  it('pages 50 at a time and clamps the page', () => {
+    expect(logPage(rows, 1).rows).toHaveLength(50);
+    expect(logPage(rows, 3)).toMatchObject({ pages: 3, page: 3 });
+    expect(logPage(rows, 3).rows).toHaveLength(20);
+    expect(logPage(rows, 99).page).toBe(3);
+    expect(logPage([], 1)).toMatchObject({ pages: 1, page: 1, rows: [] });
+  });
+  it('labels a decision type', () => {
+    expect(kindLabel('short')).toBe('Private Shorts');
+    expect(kindLabel('external')).toBe('Other crews');
   });
 });

@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildOwnerQueue, commandFor } from '../../scripts/crew/owner-queue.mjs';
-import { planDecision, dropDecided } from '../../scripts/crew/decisions-sync.mjs';
+import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { buildOwnerQueue, commandFor, externalItems } from '../../scripts/crew/owner-queue.mjs';
+import { planDecision, dropDecided, readExternal, readSources, runPlan, scrubbedEnv } from '../../scripts/crew/decisions-sync.mjs';
 
 const SCRIPT = {
   id: 'giss-401', title: { en: 'Islamic Studies (GISS-401)' }, recipe: { name: 'teaser', version: 3 },
@@ -138,4 +141,75 @@ test('dropDecided hides items whose current version was already decided', () => 
   const out = dropDecided(queue, [{ item_key: 'short:efmp-406-ur', digest: 'DQxspPM4QmE' }, { item_key: 'teaser-script:giss-401-ur', digest: 'old' }]);
   assert.equal(out.some((i) => i.item_key === 'short:efmp-406-ur'), false);
   assert.equal(out.some((i) => i.item_key === 'teaser-script:giss-401-ur'), true);
+});
+
+// ---- external sources (another crew's items: titles and links only)
+const RAW = [
+  { item_key: 'career:post-P-3', kind: 'teaser_script', title: 'LinkedIn post P-3', summary: 'Wed 24 Dec', digest: 'd1', actions: ['approve', 'reject', 'publish'],
+    details: { group: 'Career', lines: ['one', 'two'], secret: 'x' }, links: [{ label: 'Review page', url: 'https://example.test/r' }, { label: 'bad', url: 'javascript:alert(1)' }] },
+  { item_key: 'social:hijack', title: 'wrong prefix', digest: 'd2', actions: ['approve'] },
+  { item_key: 'career:no-digest', title: 'no digest', actions: ['approve'] },
+];
+
+test('external items are cleaned: own prefix only, kind forced, https links, approve/reject only', () => {
+  const [a, ...rest] = externalItems('career', RAW);
+  assert.equal(rest.length, 0);
+  assert.equal(a.kind, 'external');
+  assert.deepEqual(a.actions, ['approve', 'reject']);
+  assert.deepEqual(a.links, [{ label: 'Review page', url: 'https://example.test/r' }]);
+  assert.deepEqual(a.details, { group: 'Career', lines: ['one', 'two'] });
+  assert.throws(() => externalItems('social', RAW), /bad source prefix/);
+  assert.throws(() => externalItems('career', { not: 'a list' }), /did not print a list/);
+});
+
+test('an external item reaches the queue and only its own source decides it', () => {
+  const items = externalItems('career', RAW);
+  const q = buildOwnerQueue(readers({ external: items }));
+  const item = q.find((i) => i.item_key === 'career:post-P-3');
+  assert.ok(item);
+  assert.equal(planDecision({ item_key: item.item_key, action: 'approve', digest: 'd1', note: '' }, q).command, 'external career:post-P-3 approve');
+  assert.match(planDecision({ item_key: item.item_key, action: 'reject', digest: 'd1', note: 'x' }, q).refuse, /needs a note/);
+  assert.match(planDecision({ item_key: item.item_key, action: 'approve', digest: 'old', note: '' }, q).refuse, /changed after you decided/);
+  assert.match(planDecision({ item_key: item.item_key, action: 'publish', digest: 'd1', note: '' }, q).refuse, /not offered/);
+});
+
+test('a failing source keeps its last good items, marked out of date', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'dec-'));
+  const src = [{ prefix: 'career', queue: ['q'], apply: ['a'] }];
+  const ok = readExternal(src, { stateDir: dir, run: () => JSON.stringify(RAW) });
+  assert.equal(ok.items.length, 1);
+  assert.ok(existsSync(join(dir, 'decisions-external-career.json')));
+  const down = readExternal(src, { stateDir: dir, run: () => { throw new Error('boom'); } });
+  assert.equal(down.items.length, 1);
+  assert.match(down.items[0].summary, /out of date/);
+  assert.match(down.problems[0], /boom/);
+  const none = readExternal([{ prefix: 'other', queue: ['q'], apply: ['a'] }], { stateDir: dir, run: () => { throw new Error('x'); } });
+  assert.equal(none.items.length, 0);
+});
+
+test('sources are read from the host file; core prefixes and bad argv are ignored', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'dec-'));
+  writeFileSync(join(dir, 'decisions-sources.json'), JSON.stringify([
+    { prefix: 'career', queue: ['node', 'q.mjs'], apply: ['node', 'a.mjs'] },
+    { prefix: 'social', queue: ['node', 'q'], apply: ['node', 'a'] },
+    { prefix: 'x1', queue: 'node q', apply: ['a'] },
+  ]));
+  assert.deepEqual(readSources(dir).map((s) => s.prefix), ['career']);
+  assert.deepEqual(readSources(mkdtempSync(join(tmpdir(), 'dec-'))), []);
+});
+
+test('the source child process gets no keys, tokens or secrets', () => {
+  const env = scrubbedEnv({ PATH: '/bin', HOME: '/h', SUPABASE_SERVICE_ROLE_KEY: 'k', GITHUB_TOKEN: 't', API_KEY: 'a', MY_PASSWORD: 'p', LANG: 'C' });
+  assert.deepEqual(env, { PATH: '/bin', HOME: '/h', LANG: 'C' });
+});
+
+test('runPlan sends external decisions to their source and the rest to the crew', () => {
+  const sources = [{ prefix: 'career', queue: ['q'], apply: ['a'] }];
+  const calls = [];
+  const fake = { crew: (c) => { calls.push(['crew', c]); return { ok: true, reply: 'did ' + c }; }, external: (s, d) => { calls.push(['ext', s.prefix, d.action]); return { ok: true, reply: 'ok' }; } };
+  assert.deepEqual(runPlan('external career:post-P-3 approve', { item_key: 'career:post-P-3', action: 'approve' }, sources, true, fake), { status: 'applied', result: 'ok', changed: true });
+  assert.equal(runPlan('external nope:x approve', { item_key: 'nope:x', action: 'approve' }, sources, true, fake).status, 'refused');
+  runPlan('crew post a\ncrew post b', { item_key: 'social:a' }, sources, true, fake);
+  assert.deepEqual(calls, [['ext', 'career', 'approve'], ['crew', 'crew post a'], ['crew', 'crew post b']]);
+  assert.equal(runPlan('external career:x reject', { item_key: 'career:x' }, sources, true, { external: () => ({ ok: false, reply: 'no' }) }).status, 'refused');
 });

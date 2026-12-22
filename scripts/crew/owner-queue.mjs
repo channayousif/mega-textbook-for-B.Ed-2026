@@ -26,6 +26,8 @@ export const ACTIONS = {
   crosspost: ['post', 'reject'],
   pack_gate: ['approve', 'reject'],
   crew_question: ['answer'],
+  // Items another crew keeps (decisions-sources.json): titles and links only, decided by that crew's own command.
+  external: ['approve', 'reject'],
   studio_progress: ['remake'],
   g3: [],
 };
@@ -213,8 +215,9 @@ function g3Item(units) {
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
  * @param {(unitKey: string) => Record<string, string>} [p.studioAsked]  remake notes not yet done, by item key
+ * @param {object[]} [p.external]  items from decisions-sources.json, already through externalItems()
  */
-export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}) }) {
+export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}), external = [] }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
@@ -229,10 +232,48 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
   ];
   const g3 = board?.awaitingG3?.units ?? [];
   if (g3.length) items.push(g3Item(g3));
+  items.push(...external);
   return items;
 }
 
 const oneLine = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
+
+/** Prefixes of the crew's own item keys: a source may not use one. */
+export const CORE_PREFIXES = ['teaser-script', 'short', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'pack-script', 'pack-cuts', 'pack-shorts', 'g3'];
+export const SOURCE_PREFIX_RE = /^[a-z][a-z0-9]{1,19}$/;
+
+/**
+ * Items from an external source, made safe to show and to decide: the key must carry the source's
+ * prefix, the kind is forced to `external`, text is clipped, links must be https, and only
+ * approve and reject can be offered. Anything else in an item is dropped, never trusted.
+ * @param {string} prefix  the source's prefix
+ * @param {unknown} raw    what its queue command printed
+ * @param {{stale?: boolean}} [opts]
+ */
+export function externalItems(prefix, raw, { stale = false } = {}) {
+  if (!SOURCE_PREFIX_RE.test(prefix) || CORE_PREFIXES.includes(prefix)) throw new Error(`bad source prefix ${prefix}`);
+  if (!Array.isArray(raw)) throw new Error(`source ${prefix} did not print a list`);
+  const clip = (s, n) => oneLine(s).slice(0, n);
+  const out = [];
+  for (const r of raw.slice(0, 100)) {
+    const key = String(r?.item_key ?? '');
+    if (!key.startsWith(`${prefix}:`) || !/^[a-z0-9_-]+:[A-Za-z0-9#_-]+$/.test(key) || !r.digest) continue;
+    out.push({
+      item_key: key, kind: 'external',
+      title: clip(r.title, 160) || key,
+      summary: `${clip(r.summary, 400)}${stale ? ' (out of date: its source did not answer this time)' : ''}`.trim() || null,
+      details: {
+        group: clip(r.details?.group, 40) || prefix,
+        lines: (Array.isArray(r.details?.lines) ? r.details.lines : []).slice(0, 10).map((l) => clip(l, 200)).filter(Boolean),
+      },
+      links: (Array.isArray(r.links) ? r.links : []).filter((l) => /^https:\/\//.test(String(l?.url))).slice(0, 5).map((l) => ({ label: clip(l.label, 60) || 'Open', url: String(l.url).slice(0, 500) })),
+      actions: (Array.isArray(r.actions) ? r.actions : []).filter((a) => ACTIONS.external.includes(a)),
+      digest: clip(r.digest, 200),
+      waiting_since: r.waiting_since ?? null,
+    });
+  }
+  return out;
+}
 
 /** The note a rejected teaser carries: the general note, then each commented scene of this item. */
 function withScenes(note, payload, details) {
@@ -306,6 +347,9 @@ export function commandFor(decision, item) {
       if (!d.options.includes(answer)) throw new Error(`answer one of: ${d.options.join(', ')}`);
       return `${d.id} ${answer}${note ? ` ${note}` : ''}`;
     }
+    case 'external':
+      // Never run by the crew command path: decisions-sync hands it to the source's own apply command.
+      return `external ${item.item_key} ${action}`;
     default:
       throw new Error(`${item.kind} has no decision`);
   }

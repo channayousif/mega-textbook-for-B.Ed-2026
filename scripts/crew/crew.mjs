@@ -53,6 +53,7 @@ import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebo
 import { gflowReachable } from '../media/producers/quota.mjs';
 import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
+import { DECISIONS_URL } from './links.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
 import { update as updateLedger } from '../media/ledger.mjs';
@@ -1796,7 +1797,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   const n = decisions.items.length + 1;
   const id = `C-${String(n).padStart(3, '0')}`;
   decisions.items.push({ id, question, options, status: 'open', askedAt: now(), ...extra });
-  send(`❓ ${id}: ${question}\nReply "${id} ${options.join(`" or "${id} `)}" (free text after the option is recorded).`, { urgent: true, dryRun: DRY });
+  send(`❓ ${id}: ${question}\nDecide on the Decisions page: ${DECISIONS_URL}\nOr reply "${id} ${options.join(`" or "${id} `)}" (free text after the option is recorded).`, { urgent: true, dryRun: DRY });
   return id;
 }
 
@@ -1968,7 +1969,7 @@ function statusText(board, health, decisions, control = load('control')) {
     `Media: ${board.media?.on ? 'on' : 'off'}; waiting on you: ${board.media ? ownerLine(board.media.owner) : 'not planned yet'}`,
     `Social updates: ${board.social?.on ? 'on' : 'off'}; waiting on you: ${board.social?.owner ? socialOwnerLine(board.social.owner) : 'nothing'}`,
     ...(red.length ? [`Needs a fix: ${red.join(', ')}`] : []),
-    `Needs you: ${open.join(' | ') || 'nothing'}`,
+    `Needs you: ${open.join(' | ') || 'nothing'}${open.length ? ` (decide on the Decisions page: ${DECISIONS_URL})` : ''}`,
     ...(control.priority?.length ? [`Priority: ${control.priority.join(' > ')}`] : [])].join('\n');
 }
 

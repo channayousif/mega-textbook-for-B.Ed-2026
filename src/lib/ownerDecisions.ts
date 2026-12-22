@@ -9,7 +9,7 @@
  * only mirrors it for the "Copy crew command" fallback.
  */
 
-export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crosspost' | 'crew_question' | 'pack_gate' | 'g3';
+export type ItemKind = 'teaser_script' | 'short' | 'studio_unit' | 'studio_progress' | 'social_post' | 'crosspost' | 'crew_question' | 'pack_gate' | 'g3' | 'external';
 export type Action = 'approve' | 'reject' | 'publish' | 'remake' | 'post' | 'answer';
 export type Link = { label: string; url: string };
 
@@ -89,17 +89,55 @@ export type Card = { item: QueueItem; decision: DecisionRow | null; canDecide: b
  * Cards per group, oldest waiting first. A card can be decided unless a decision on it is queued;
  * an applied or refused decision on an older version (other digest) no longer counts.
  */
-export function groupCards(items: QueueItem[], rows: DecisionRow[]): { kind: ItemKind; title: string; lead: string; cards: Card[] }[] {
+export type CardGroup = { id: string; kind: ItemKind; title: string; lead: string; cards: Card[] };
+export function groupCards(items: QueueItem[], rows: DecisionRow[]): CardGroup[] {
   const latest = latestDecisions(rows);
   const when = (i: QueueItem) => Date.parse(i.waiting_since ?? i.first_seen) || 0;
-  return GROUPS.map((g) => ({
+  const card = (item: QueueItem): Card => {
+    const d = latest.get(item.item_key) ?? null;
+    const decision = d && (d.status === 'queued' || d.digest === item.digest) ? d : null;
+    return { item, decision, canDecide: item.actions.length > 0 && decision?.status !== 'queued' };
+  };
+  // Items another crew keeps, one section per source group (for example "Career").
+  // Array.from, not a spread: the site's compiler does not iterate a spread Set.
+  const names = Array.from(new Set(items.filter((i) => i.kind === 'external').map((i) => String(i.details.group ?? 'Other')))).sort();
+  const external: CardGroup[] = names.map((name) => ({
+    id: `external-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, kind: 'external', title: name,
+    lead: 'Only titles and links are shown here. Open the link for the full text, then decide.',
+    cards: items.filter((i) => i.kind === 'external' && String(i.details.group ?? 'Other') === name).sort((a, b) => when(a) - when(b)).map(card),
+  }));
+  const core: CardGroup[] = GROUPS.map((g) => ({
+    id: g.kind,
     ...g,
     cards: items.filter((i) => i.kind === g.kind).sort((a, b) => when(a) - when(b)).map((item) => {
       const d = latest.get(item.item_key) ?? null;
       const decision = d && (d.status === 'queued' || d.digest === item.digest) ? d : null;
-      return { item, decision, canDecide: item.actions.length > 0 && decision?.status !== 'queued' };
+      return card(item);
     }),
-  })).filter((g) => g.cards.length > 0);
+  }));
+  return [...core, ...external].filter((g) => g.cards.length > 0);
+}
+
+/** Decision log (every decision, newest first): the filters the page offers. */
+export type LogFilter = { kind: string; status: string; q: string };
+export const LOG_PAGE = 50;
+
+/** The label of a decision's type, from its stored kind. */
+export function kindLabel(kind: string): string {
+  return GROUPS.find((g) => g.kind === kind)?.title ?? (kind === 'external' ? 'Other crews' : kind);
+}
+
+export function filterLog(rows: DecisionRow[], f: LogFilter): DecisionRow[] {
+  const q = f.q.trim().toLowerCase();
+  return rows.filter((r) => (!f.kind || r.kind === f.kind) && (!f.status || r.status === f.status)
+    && (!q || [r.title, r.item_key, r.note, r.result].some((t) => (t ?? '').toLowerCase().includes(q))));
+}
+
+/** One page of the log (1-based), with the page count. */
+export function logPage<T>(rows: T[], page: number, size = LOG_PAGE): { rows: T[]; pages: number; page: number } {
+  const pages = Math.max(1, Math.ceil(rows.length / size));
+  const p = Math.min(Math.max(1, page), pages);
+  return { rows: rows.slice((p - 1) * size, p * size), pages, page: p };
 }
 
 const oneLine = (s: string | undefined) => (s ?? '').replace(/\s+/g, ' ').trim();

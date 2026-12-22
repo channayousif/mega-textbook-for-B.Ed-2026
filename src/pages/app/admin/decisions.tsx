@@ -6,7 +6,7 @@ import AppDashboardShell from '@site/src/components/AppDashboardShell';
 import { PageHeader } from '@site/src/components/ui';
 import { getSupabase } from '@site/src/lib/supabase';
 import {
-  ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, actionReady, commandPreview, groupCards, itemComments, minutesSince, noteFor, payloadFor,
+  ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, LOG_PAGE, actionReady, commandPreview, filterLog, groupCards, itemComments, kindLabel, logPage, minutesSince, noteFor, payloadFor,
   type Action, type Card, type DecisionRow, type QueueItem, type Remake, type SceneComment,
 } from '@site/src/lib/ownerDecisions';
 
@@ -90,6 +90,7 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
       </label>)}
     </fieldset>
   </>;
+  if (item.kind === 'external') return (d.lines ?? []).length > 0 ? <ul>{d.lines.map((l: string, i: number) => <li key={i} dir="auto">{l}</li>)}</ul> : null;
   if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`} style={{ textDecoration: 'underline' }}>Content packs page</a>, next to the files it is about.</p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
   return null;
@@ -135,11 +136,63 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
           onClick={async () => { if (await onDecide(item, a, form)) setForm(emptyForm()); }}>
           {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : ACTION_LABEL[a]}
         </button>)}
-        <button className="button button--sm button--link" onClick={() => void copy()}>Copy crew command</button>
+        {item.kind !== 'external' && <button className="button button--sm button--link" onClick={() => void copy()}>Copy crew command</button>}
         {copied && <span className="margin-left--sm"><code>{copied}</code></span>}
       </div>
     </div>}
   </article>;
+}
+
+/** Every decision ever recorded, newest first, with filters. Loaded when opened, not on every refresh. */
+function DecisionLog(): React.ReactElement {
+  const [open, setOpen] = useState(false);
+  const [rows, setRows] = useState<DecisionRow[] | null>(null);
+  const [error, setError] = useState('');
+  const [kind, setKind] = useState('');
+  const [status, setStatus] = useState('');
+  const [q, setQ] = useState('');
+  const [page, setPage] = useState(1);
+  useEffect(() => {
+    if (!open || rows) return;
+    void (async () => {
+      const db = await getSupabase(); if (!db) return;
+      const { data, error: e } = await db.from('owner_decisions').select('*').order('decided_at', { ascending: false }).limit(5000);
+      if (e) setError(e.message); else setRows((data ?? []) as DecisionRow[]);
+    })();
+  }, [open, rows]);
+  const all = rows ?? [];
+  const kinds = Array.from(new Set(all.map((r) => r.kind))).sort();
+  const filtered = filterLog(all, { kind, status, q });
+  const view = logPage(filtered, page);
+  const reset = (fn: () => void) => { fn(); setPage(1); };
+  return <section aria-labelledby="decision-log"><h2 id="decision-log">Decision log</h2>
+    <p>Every decision you have made here, with what you wrote and what the crew did.</p>
+    <details onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}><summary>Show the log</summary>
+      {error && <div className="alert alert--danger" role="alert">{error}</div>}
+      {rows && <>
+        <div className="work-form">
+          <label>Type <select className="input" value={kind} onChange={(e) => reset(() => setKind(e.target.value))}>
+            <option value="">All</option>{kinds.map((k) => <option key={k} value={k}>{kindLabel(k)}</option>)}</select></label>{' '}
+          <label>Result <select className="input" value={status} onChange={(e) => reset(() => setStatus(e.target.value))}>
+            <option value="">All</option>{['applied', 'refused', 'queued', 'withdrawn'].map((s) => <option key={s} value={s}>{s}</option>)}</select></label>{' '}
+          <label>Search <input className="input" type="search" value={q} maxLength={100} onChange={(e) => reset(() => setQ(e.target.value))} /></label>
+        </div>
+        <p>{filtered.length} decision(s){filtered.length > LOG_PAGE ? `, page ${view.page} of ${view.pages}` : ''}.</p>
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Decision log table"><table>
+          <thead><tr><th>When</th><th>Type</th><th>Item</th><th>Decision</th><th>Result</th></tr></thead>
+          <tbody>{view.rows.map((r) => <tr key={r.id}>
+            <td>{new Date(r.decided_at).toLocaleString()}</td><td>{kindLabel(r.kind)}</td><td>{r.title ?? r.item_key}</td>
+            <td>{ACTION_LABEL[r.action] ?? r.action}{r.note ? `: ${r.note}` : ''}<SceneNotes payload={r.payload} /></td><td>{r.status}{r.result ? `: ${r.result}` : ''}</td>
+          </tr>)}</tbody>
+        </table></div>
+        {view.pages > 1 && <p>
+          <button className="button button--sm button--secondary margin-right--sm" disabled={view.page <= 1} onClick={() => setPage(view.page - 1)}>Newer</button>
+          <button className="button button--sm button--secondary" disabled={view.page >= view.pages} onClick={() => setPage(view.page + 1)}>Older</button>
+        </p>}
+      </>}
+      {open && !rows && !error && <p>Loading the log.</p>}
+    </details>
+  </section>;
 }
 
 function Decisions(): React.ReactElement {
@@ -198,8 +251,8 @@ function Decisions(): React.ReactElement {
       The list is {age} minutes old. The crew tick may not be running, so a decision may wait longer than usual.
     </div>}
     {loaded && groups.length === 0 && <div className="work-panel"><p>Nothing waits on you. New items appear here within one crew tick.</p></div>}
-    {groups.map((g) => <section key={g.kind} aria-labelledby={`group-${g.kind}`}>
-      <h2 id={`group-${g.kind}`}>{g.title} ({g.cards.length})</h2>
+    {groups.map((g) => <section key={g.id} aria-labelledby={`group-${g.id}`}>
+      <h2 id={`group-${g.id}`}>{g.title} ({g.cards.length})</h2>
       <p>{g.lead}</p>
       {g.cards.map((c) => <DecisionCard key={c.item.item_key} card={c} busy={busy} onDecide={decide} onWithdraw={withdraw} />)}
     </section>)}
@@ -212,6 +265,7 @@ function Decisions(): React.ReactElement {
         </tr>)}</tbody>
       </table></div>
     </section>}
+    <DecisionLog />
   </div>;
 }
 
