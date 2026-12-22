@@ -125,7 +125,7 @@ test('the crew never publishes: only an owner-approved media_publish may, and no
   }
   assert.throws(() => mediaTask({ id: 'x', stage: 'media_publish', course: 'GQUR-300' }), /owner's crew publish/);
   assert.throws(() => mediaTask({ id: 'x', stage: 'studio_publish', course: 'EFMP-301', unit: 4 }), /owner's crew approve-studio/);
-  assert.match(mediaTask({ stage: 'media_publish', course: 'GQUR-300', publish: { at: '2026-11-21T10:00:00Z', via: 'discord', youtube_id: 'abc' } }), /abc\) public/);
+  assert.match(mediaTask({ stage: 'media_publish', course: 'GQUR-300', publish: { at: '2026-11-21T10:00:00Z', via: 'discord', youtube_id: 'abc' } }), /youtube\.mjs publish abc --teaser gqur-300-ur`/);
   assert.equal(mediaLaunchProblem({ stage: 'media_publish' }, { item: item('qa3-pass'), approval: {} }), 'no owner publish approval');
   const approvals = {};
   assert.throws(() => approvePublish(approvals, 'gqur-300-ur', { item: item('uploaded-private'), via: 'cli', at: 'x' }), /only a checked private Short/);
