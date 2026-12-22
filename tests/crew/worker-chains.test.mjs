@@ -33,16 +33,16 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'review_ur': ['claude', 'agy_claude', 'agy2_claude', 'agy', 'agy2', 'claude_crew', 'codex', 'qwen'],
     'fix': ['claude_crew', 'codex', 'agy', 'claude', 'agy_claude', 'qwen'],
     'refresh_figures': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
-    'flashcards': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
-    'slides': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen'],
-    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew'],
+    'flashcards': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode'],
+    'slides': ['claude', 'agy_claude', 'codex', 'claude_crew', 'qwen', 'opencode'],
+    'intel_distill': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'qwen', 'claude_crew', 'opencode'],
     // Feature 030 media stages: MCP-bound steps run on claude, then claude_crew, then qwen (all three
     // carry the gflow, youtube-uploader and gemini-notebook-studio servers).
     'teaser_script': ['claude', 'agy_claude', 'claude_crew', 'qwen'],
     'teaser_clips': ['claude', 'claude_crew', 'qwen'],
     'media_assemble': ['claude', 'claude_crew', 'qwen'],
     'media_publish': ['claude', 'claude_crew', 'qwen'],
-    'social_roundup': ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen'],
+    'social_roundup': ['claude', 'agy_claude', 'claude_crew', 'codex', 'qwen', 'opencode'],
     'studio_media': ['claude', 'claude_crew', 'qwen'],
     'studio_publish': ['claude', 'claude_crew', 'qwen'],
     'audio_overview': ['claude', 'claude_crew', 'qwen'],
@@ -52,7 +52,7 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'pack_finish': ['claude', 'claude_crew', 'qwen'],
     'maint_survey': ['claude', 'agy_claude', 'codex', 'agy', 'claude_crew', 'qwen'],
     'maint_refactor': ['codex', 'claude', 'agy_claude', 'claude_crew', 'agy', 'qwen'],
-    'maint_docs': ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen'],
+    'maint_docs': ['claude', 'agy_claude', 'agy', 'codex', 'claude_crew', 'qwen', 'opencode'],
     'maint_adr': ['claude', 'agy_claude', 'codex', 'agy', 'qwen', 'claude_crew'],
     'maint_skill': ['claude', 'agy_claude', 'codex', 'qwen', 'claude_crew'],
     'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
@@ -97,9 +97,10 @@ test('qwen is a fallback: it never ranks first in any chain', () => {
     assert.notEqual(chain[0], 'qwen', stage);
     if (chain.includes('qwen')) {
       // 2026-W49 M1: claude_crew is the final fallback on intel_distill, maint_adr and maint_skill,
-      // so only claude_crew may follow qwen; everywhere else qwen is still the last entry.
+      // so only claude_crew may follow qwen; everywhere else qwen is still the last entry. opencode
+      // (free models, light stages only, 2026-12-22) is the one worker ranked after qwen.
       const after = chain.slice(chain.indexOf('qwen') + 1);
-      assert.ok(after.every((w) => w === 'claude_crew'), `${stage}: only claude_crew may follow qwen`);
+      assert.ok(after.every((w) => w === 'claude_crew' || w === 'opencode'), `${stage}: only claude_crew or opencode may follow qwen`);
     }
   }
 });
@@ -135,4 +136,14 @@ test('agy2 and agy2_claude share one minimum gap between launches (light use)', 
   assert.equal(pickWorker('review_en', { health: ok, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2');
   assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: { agy2: Date.now() - 31 * 60000 } }), 'agy2_claude');
   assert.equal(pickWorker('review_en', { health: { ...ok, agy2: { state: 'down' } }, running: [], lastStart: recent }), null);
+});
+
+test('opencode takes only light stages, always last, on a free model', async () => {
+  const { STAGES, WORKERS, OPENCODE_STAGES, OPENCODE_MODEL } = await import('../../scripts/crew/workers.mjs');
+  const withIt = Object.entries(STAGES).filter(([, s]) => s.chain.includes('opencode')).map(([k]) => k).sort();
+  assert.deepEqual(withIt, [...OPENCODE_STAGES].sort());
+  for (const k of OPENCODE_STAGES) assert.equal(STAGES[k].chain.at(-1), 'opencode', k);
+  assert.match(OPENCODE_MODEL, /^opencode\/.+-free$/);
+  assert.deepEqual(WORKERS.opencode.cmd('do it'), ['opencode', ['run', '--auto', '-m', OPENCODE_MODEL, 'do it']]);
+  assert.equal(WORKERS.opencode.family, 'opencode');
 });
