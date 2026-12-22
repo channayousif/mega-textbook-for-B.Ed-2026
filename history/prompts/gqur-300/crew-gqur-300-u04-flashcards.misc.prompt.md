@@ -4,18 +4,19 @@ title: crew flashcards GQUR-300 unit 4
 stage: misc
 date: 2026-12-22
 surface: agent
-model: subq-savant-1.4-free
+model: opencode_subq
 feature: gqur-300
 branch: crew/gqur-300-u04-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "opencode", "flashcards"]
+labels: ["crew", "opencode_subq", "flashcards"]
 links:
   spec: specs/content/gqur-300/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/gqur-300/crew-gqur-300-u04-flashcards.misc.prompt.md
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/gqur-300/unit-04.json
 tests:
@@ -57,24 +58,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gqur-300-u04-illustrate, illustrate, agy) Shared glossary terms Length, Mass, and Capacity remain unbanked in root glossary.json pending owner follow-up.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the 29-card GQUR-300 Unit 4 bilingual flashcard deck (10 cards for Topic 4.1, 10 for Topic 4.2, 9 for Topic 4.3) in `specs/studio/flashcards/gqur-300/unit-04.json`, every English term taken from its topic's text and every Urdu card mirroring the Urdu topic's own term, then regenerated `specs/studio/flashcards-needed.json` with `node scripts/build-studio-index.mjs --coverage` and ran `npm run check:content`.
+Authored the 29-card bilingual GQUR-300 Unit 4 flashcard deck in specs/studio/flashcards/gqur-300/unit-04.json, regenerated specs/studio/flashcards-needed.json, and committed both with the PHR after all 14 content gates passed.
 
 ## Outcome
 
-- ✅ Impact: GQUR-300 Unit 4 now has an authored bilingual flashcard deck and leaves `flashcards-needed.json`.
-- 🧪 Tests: `npm run check:content` passed all 14 content gates.
-- 📁 Files: `specs/studio/flashcards/gqur-300/unit-04.json` (new), `specs/studio/flashcards-needed.json` (unit removed).
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: two Urdu terms appear in the topic only in their oblique form (سابقے, کمزور مرحلے); the singular card forms are the lemma of the same words.
+- Impact: flashcards for GQUR-300 Unit 4 by opencode_subq (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: 29 bilingual flashcards for GQUR-300 Unit 4 in `specs/studio/flashcards/gqur-300/unit-04.json`; `specs/studio/flashcards-needed.json` regenerated.
-- Decisions the team must respect: no `terminology.csv` pair exists for any measurement term in this unit, so Urdu terms follow the Urdu topic's own wording; the frozen bank was not edited.
-- Pending / next owner: nothing from this job; the earlier advisory note on unbanked Length, Mass and Capacity glossary entries still belongs to the owner follow-up.
-- Paperclip issues affected: none.
+- Shipped / changed: Authored the 29-card bilingual GQUR-300 Unit 4 flashcard deck in specs/studio/flashcards/gqur-300/unit-04.json, regenerated specs/studio/flashcards-needed.json, and committed both with the PHR after all 14 content gates passed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - No `terminology.csv` pair exists for any measurement term in this unit, so Urdu cards use the Urdu topic's own wording (سابقے, کمزور مرحلے appear only in oblique form; cards use the singular lemma).
+  - The Urdu mirror is still `translation_status: draft`, so the Urdu card text may need a refresh if a G5 revision changes the mirror.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
