@@ -1,0 +1,224 @@
+{
+ "course": "EFMP-408",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Performance task",
+     "definition": "A task that asks a pupil to do something with knowledge rather than select an answer from options. The HEC guide says performance assessment requires students to demonstrate knowledge and skills, including the process by which they solve problems."
+    },
+    {
+     "term": "Practical test",
+     "definition": "A kind of performance task that asks the pupil to carry out a procedure with their hands or their voice, such as measuring a table, testing a leaf for starch or reading a passage aloud."
+    },
+    {
+     "term": "Presentation",
+     "definition": "A performance task that asks the pupil to organise ideas and communicate them to an audience, for example a short speech on a national day or an explanation of a science model."
+    },
+    {
+     "term": "Portfolio",
+     "definition": "A purposeful collection of a pupil's work that tells a story of effort, progress or achievement over time. It is an assessment tool and a teaching tool, because making it teaches the pupil to evaluate their own work."
+    },
+    {
+     "term": "Project portfolio",
+     "definition": "A portfolio that holds the work produced for one project, from plan to finished product."
+    },
+    {
+     "term": "Growth portfolio",
+     "definition": "A portfolio of work from different times that shows improvement, usually chosen by the pupil with the teacher."
+    },
+    {
+     "term": "Achievement portfolio",
+     "definition": "A portfolio of work that shows what the pupil can do at a point in time, often against a standard."
+    },
+    {
+     "term": "Competence portfolio",
+     "definition": "A portfolio of work that demonstrates competence against professional or curricular standards, common in teacher education."
+    },
+    {
+     "term": "Celebration portfolio",
+     "definition": "A small portfolio of the pupil's best or favourite pieces, often shared with parents."
+    },
+    {
+     "term": "Project",
+     "definition": "An extended performance task that runs over days or weeks, usually asking the pupil to research a question, plan a product and present the result. It is assessed on both process and product."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کارکردگی پر مبنی کام",
+     "definition": "ایسا کام جو طالب علم سے علم کے ساتھ کچھ کرنے کو کہتا ہے، صرف آپشنز میں سے جواب منتخب کرنے کو نہیں۔ ایچ ای سی گائیڈ کے مطابق یہ علم اور مہارت کا مظاہرہ چاہتا ہے، مسئلہ حل کرنے کے عمل سمیت۔"
+    },
+    {
+     "term": "عملی آزمائش",
+     "definition": "کارکردگی پر مبنی کام کی ایک قسم جو طالب علم سے اپنے ہاتھ یا آواز سے کوئی طریقۂ کار انجام دینے کو کہتی ہے، مثلاً کاغذ کی پیمائش، پتی میں نشا سنتھہ کی جانچ یا عبارت بلند آواز میں پڑھنا۔"
+    },
+    {
+     "term": "پیشکش",
+     "definition": "ایسا کارکردگی پر مبنی کام جو طالب علم سے خیالات کو منظم کر کے سامعین تک پہنچانے کو کہتا ہے، مثلاً قومی دن پر مختصر تقریر یا سائنس ماڈل کی وضاحت۔"
+    },
+    {
+     "term": "پورٹ فولیو",
+     "definition": "طالب علم کے کام کا ایک مقصد مند مجموعہ جو وقت کے ساتھ کوشش، پیش رفت یا کامیابی کی کہانی بتاتا ہے۔ یہ تشخیصی اور تدریسی آلہ دونوں ہے، کیونکہ بنانا طالب علم کو اپنے کام کا جائزہ لینا سکھاتا ہے۔"
+    },
+    {
+     "term": "پروجیکٹ پورٹ فولیو",
+     "definition": "ایسا پورٹ فولیو جو ایک پروجیکٹ کے لیے تیار کیا گیا کام رکھتا ہے، منصوبہ سے مکمل حاصلِ کار تک۔"
+    },
+    {
+     "term": "ترقی پورٹ فولیو",
+     "definition": "مختلف اوقات کے کام کا انتخاب جو بہتری دکھاتا ہے، عموماً طالب علم استاد کے ساتھ مل کر منتخب کرتا ہے۔"
+    },
+    {
+     "term": "کامیابی پورٹ فولیو",
+     "definition": "وہ پورٹ فولیو جو دکھاتا ہے کہ طالب علم کسی ایک وقت پر کیا کر سکتا ہے، اکثر کسی معیار کے مقابلے میں۔"
+    },
+    {
+     "term": "قابلیت پورٹ فولیو",
+     "definition": "وہ پورٹ فولیو جو پیشہ ورانہ یا نصابی معیارات کے مقابلے میں قابلیت کا مظاہرہ کرتا ہے، استاد کی تربیت میں عام۔"
+    },
+    {
+     "term": "جشن پورٹ فولیو",
+     "definition": "طالب علم کے بہترین یا پسندیدہ کاموں کا ایک چھوٹا پورٹ فولیو، اکثر والدین کے ساتھ شیئر کیا جاتا ہے۔"
+    },
+    {
+     "term": "پروجیکٹ",
+     "definition": "ایک طویل کارکردگی پر مبنی کام جو دنوں یا ہفتوں تک چلتا ہے، عموماً کسی سوال کی تحقیق، حاصلِ کار کی منصوبہ بندی اور نتیجے کی پیشکش چاہتا ہے۔ اس کا جائزہ عمل اور حاصلِ کار دونوں پر ہوتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Rubric",
+     "definition": "A set of criteria and performance levels, with a description of what work at each level looks like. It makes the criteria public before the work begins, so the pupil knows what counts."
+    },
+    {
+     "term": "Analytic rubric",
+     "definition": "A rubric that breaks the work into separate criteria, scores each one on its own scale and adds the scores together. It gives detailed feedback on strengths and gaps."
+    },
+    {
+     "term": "Holistic rubric",
+     "definition": "A rubric that gives one overall score against a single descriptive scale. It is faster than analytic scoring, but tells the pupil less about which part to improve."
+    },
+    {
+     "term": "Criterion",
+     "definition": "One of the separate qualities a rubric scores, such as content, organisation, language or presentation. In an analytic rubric each criterion has its own levels and marks."
+    },
+    {
+     "term": "Descriptor",
+     "definition": "The plain-language description of what a pupil at one level actually does. It is what makes a rubric level observable and usable."
+    },
+    {
+     "term": "Performance levels",
+     "definition": "The steps of quality in a rubric row, usually three or four, each with its own descriptor."
+    },
+    {
+     "term": "Mark scheme",
+     "definition": "The list of points an expected answer contains and the marks each point earns, belonging to one task and one expected answer. A rubric is different: it describes levels of quality for criteria that can apply to many tasks."
+    }
+   ],
+   "ur": [
+    {
+     "term": "معیارِ جانچ",
+     "definition": "معیارات اور کارکردگی کے درجے کا مجموعہ، ہر درجے کی وضاحت کے ساتھ کہ اس درجے کا کام کیسا ہوتا ہے۔ یہ معیارات کام سے پہلے علنی کر دیتی ہے، تاکہ طالب علم جانے کہ کیا گنا ہے۔"
+    },
+    {
+     "term": "تحلیلی معیارِ جانچ",
+     "definition": "ایسی معیارِ جانچ جو کام کو الگ الگ معیارات میں تقسیم کرتی ہے، ہر ایک کو اس کے اپنے پیمانے پر اسکور کرتی ہے اور پھر نمبر جمع کرتی ہے۔ یہ طاقتوں اور خلاوں پر تفصیلی تاثرات دیتی ہے۔"
+    },
+    {
+     "term": "مجموعی معیارِ جانچ",
+     "definition": "ایسی معیارِ جانچ جو ایک بیانیہ پیمانے کے مقابلے میں ایک مجموعی نمبر دیتی ہے۔ یہ تحلیلی نمبر دہی سے تیز ہے، مگر طالب علم کو بہتری کے بارے میں کم بتاتی ہے۔"
+    },
+    {
+     "term": "معیار",
+     "definition": "وہ الگ الگ خوبیاں جنہیں معیارِ جانچ اسکور کرتی ہے، جیسے مواد، تنظیم، زبان یا ظاہری شکل۔ تحلیلی معیارِ جانچ میں ہر معیار کے اپنے درجے اور نمبر ہوتے ہیں۔"
+    },
+    {
+     "term": "وضاحت",
+     "definition": "سادہ زبان میں بیان کہ کسی ایک درجے پر طالب علم واقعی کیا کرتا ہے۔ یہی معیارِ جانچ کے درجے کو مشاہدے کے قابل اور قابلِ استعمال بناتی ہے۔"
+    },
+    {
+     "term": "کارکردگی کے درجے",
+     "definition": "معیارِ جانچ کی قطار میں کوالٹی کے درجات، عموماً تین یا چار، ہر ایک کی اپنی وضاحت کے ساتھ۔"
+    },
+    {
+     "term": "نمبروں کی تقسیم",
+     "definition": "ان نکات کی فہرست جو متوقع جواب میں موجود ہیں اور ہر نکتے کے کتنے نمبر ملتے ہیں؛ یہ کسی ایک کام اور ایک متوقع جواب سے متعلق ہوتی ہے۔ معیارِ جانچ اس سے مختلف ہے: وہ ان معیارات کے کوالٹی کے درجے بیان کرتی ہے جو کئی کاموں پر لاگو ہو سکتے ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Quiz",
+     "definition": "A short, focused check on a small amount of learning, such as a weekly quiz, an exit ticket or a three-question check on the board. It samples one or two ideas and is usually low stakes, unlike a test."
+    },
+    {
+     "term": "Classroom observation",
+     "definition": "The teacher watching pupils as they work and recording what is seen. A good record focuses on a stated learning target, uses a consistent format and is short enough to complete while teaching."
+    },
+    {
+     "term": "Participation record",
+     "definition": "A simple record of who contributes to a discussion, for example a grid of names ticked when a pupil explains a reasoning step."
+    },
+    {
+     "term": "Anecdotal note",
+     "definition": "A short written note on a pupil's difficulty seen during a lesson, with a name and a date, so that the observation becomes evidence rather than a feeling."
+    },
+    {
+     "term": "Peer assessment",
+     "definition": "Pupils judging each other's work against stated criteria. It gives pupils more feedback than one teacher can give, but the teacher must teach it, keep the criteria short and moderate the marks."
+    },
+    {
+     "term": "Self-assessment",
+     "definition": "Pupils judging their own work against criteria. It is a skill, not a gift: pupils need clear success criteria, a model and practice, as with a traffic-light checklist."
+    },
+    {
+     "term": "Feedback",
+     "definition": "Information about a pupil's progress toward a goal, given by a teacher, a peer, the pupil or an experience. It is not praise or criticism, because neither tells the pupil what to do next."
+    },
+    {
+     "term": "Feedback loop",
+     "definition": "The sequence in which a pupil attempts a task, the teacher gathers evidence, gives feedback that names the gap and the next step, and the pupil makes a revised attempt, repeating until the target is met."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مختصر آزمائش",
+     "definition": "سیکھنے کی ایک چھوٹی مقدار پر ایک مختصر، مرکوز جانچ، جیسے ہفتہ وار مختصر آزمائش، ایگزٹ ٹکٹ یا بورڈ پر تین سوالات کی جانچ۔ یہ ایک یا دو خیالات کا نمونہ لیتی ہے اور عموماً کم اہمیت کی ہوتی ہے، امتحان کے برعکس۔"
+    },
+    {
+     "term": "جماعتی مشاہدہ",
+     "definition": "استاد طلباء کو کام کرتے ہوئے دیکھتا ہے اور دیکھی گئی چیز ریکارڈ کرتا ہے۔ اچھا ریکارڈ بیان کردہ سیکھنے کے ہدف پر مرکوز، مستقل شکل والا اور اتنا مختصر ہوتا ہے کہ پڑھاتے ہوئے مکمل ہو سکے۔"
+    },
+    {
+     "term": "شرکت کا ریکارڈ",
+     "definition": "ایک سادہ ریکارڈ کہ کون مباحثے میں حصہ لیتا ہے، مثلاً ناموں کا گرڈ جس پر ٹک لگایا جاتا ہے جب طالب علم استدلال کا مرحلہ وضاحت کرتا ہے۔"
+    },
+    {
+     "term": "واقعاتی نوٹ",
+     "definition": "سبق کے دوران دیکھی گئی طالب علم کی مشکل پر نام اور تاریخ کے ساتھ ایک مختصر تحریری نوٹ، تاکہ مشاہدہ احساس کے بجائے شواہد بنے۔"
+    },
+    {
+     "term": "ہم عمر تشخیص",
+     "definition": "طلباء کا بیان شدہ معیارات کے مطابق ایک دوسرے کے کام کا جائزہ لینا۔ یہ اتنے تاثرات دیتی ہے جو ایک استاد نہیں دے سکتا، مگر استاد کو اسے سکھانا، معیارات مختصر رکھنا اور نمبروں کی نگرانی کرنی پڑتی ہے۔"
+    },
+    {
+     "term": "خود جائزہ",
+     "definition": "طلباء کا اپنے کام کا معیارات کے مطابق جائزہ لینا۔ یہ مہارت ہے، عطیہ نہیں: طلباء کو واضح کامیابی کے معیارات، نمونہ اور مشق درکار ہے، جیسے ٹریفک لائٹ چیک لسٹ۔"
+    },
+    {
+     "term": "تاثرات",
+     "definition": "طالب علم کی ہدف کی طرف پیش رفت کے بارے میں معلومات، جو استاد، ہم عمر، خود طالب علم یا تجربہ دیتا ہے۔ یہ تعریف یا تنقید نہیں، کیونکہ کوئی بھی طالب علم کو اگلا کرنے کا کام نہیں بتاتا۔"
+    },
+    {
+     "term": "تاثرات کا چکر",
+     "definition": "وہ تسلسل جس میں طالب علم کام کی کوشش کرتا ہے، استاد شواہد اکٹھے کرتا ہے، خلا اور اگلے قدم کا نام بتانے والے تاثرات دیتا ہے، اور طالب علم دوبارہ کوشش کرتا ہے، ہدف پورا ہونے تک دہراتے ہوئے۔"
+    }
+   ]
+  }
+ }
+}
