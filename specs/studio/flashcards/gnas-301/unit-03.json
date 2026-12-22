@@ -1,0 +1,310 @@
+{
+  "course": "GNAS-301",
+  "unit": 3,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Air pollution",
+          "definition": "The presence of substances in the air at levels that harm people, other living things or materials."
+        },
+        {
+          "term": "Particulate matter",
+          "definition": "Soot, dust and droplets small enough to reach deep into the lungs, in sizes PM10 and the finer PM2.5. It is the pollutant most linked to the health burden."
+        },
+        {
+          "term": "Nitrogen dioxide and sulfur dioxide",
+          "definition": "Pollutants that come from burning fuel at high temperature, in engines and furnaces."
+        },
+        {
+          "term": "Carbon monoxide",
+          "definition": "The silent pollutant: colourless, odourless, and it takes up the seat in blood that oxygen needs."
+        },
+        {
+          "term": "Ground-level ozone",
+          "definition": "A pollutant not emitted directly; sunlight cooks it out of other pollutants, which is why it peaks in hot afternoons."
+        },
+        {
+          "term": "Lead",
+          "definition": "A pollutant from some fuels and paints that damages the developing brain; there is no safe level."
+        },
+        {
+          "term": "Air quality index",
+          "definition": "The index that measures air quality. Its bands are good, moderate, unhealthy and hazardous, and an AQI passing 300 is hazardous."
+        },
+        {
+          "term": "Temperature inversion",
+          "definition": "Cold air trapped under warm, which holds a city's own emissions over it. It traps Lahore's winter smog."
+        },
+        {
+          "term": "Source-pathway-receptor chain",
+          "definition": "Air pollution runs the same chain as water pollution, with air as the pathway. Controls sit at its three links: at the source, in the pathway and at the receptor."
+        }
+      ],
+      "ur": [
+        {
+          "term": "ہوا کی آلودگی",
+          "definition": "ہوا میں ایسے مادوں کی ایسی سطح پر موجودگی جو انسانوں، دوسرے جانداروں یا چیزوں کو نقصان پہنچائے۔"
+        },
+        {
+          "term": "معلق ذرات",
+          "definition": "سوٹ، دھول اور بوندیں جو پھیپھڑوں کی گہرائی تک پہنچنے کے لیے کافی چھوٹی ہیں، پی ایم 10 اور باریک پی ایم 2.5 کی صورت میں۔ یہ سب سے زیادہ صحت کے بوجھ سے جڑی آلودگی ہے۔"
+        },
+        {
+          "term": "نائٹروجن ڈائی آکسائیڈ اور سلفر ڈائی آکسائیڈ",
+          "definition": "وہ آلودگیاں جو ایندھن کو زیادہ درجہ حرارت پر جلانے سے آتی ہیں، انجن اور بھٹیوں میں۔"
+        },
+        {
+          "term": "کاربن مونو آکسائیڈ",
+          "definition": "خاموش آلودگی: بے رنگ، بے بو، اور خون میں وہ جگہ لیتی ہے جو آکسیجن کو چاہیے۔"
+        },
+        {
+          "term": "زمینی اوزون",
+          "definition": "وہ آلودگی جو براہِ راست نہیں چھوڑی جاتی؛ دھوپ اسے دیگر آلودگیوں سے بناتی ہے، اسی لیے یہ گرم دوپہروں پر عروج پر ہوتی ہے۔"
+        },
+        {
+          "term": "سیسہ",
+          "definition": "کچھ ایندھن اور پینٹ سے آنے والی آلودگی جو بڑھتے دماغ کو نقصان دیتی ہے؛ کوئی محفوظ سطح نہیں۔"
+        },
+        {
+          "term": "ہوا کے معیار کا اشاریہ",
+          "definition": "وہ اشاریہ جو ہوا کے معیار کو ناپتا ہے۔ اس کے بینڈ اچھا، درمیانہ، غیر محفوظ اور خطرناک ہیں، اور اے کیو آئی کا 300 سے اوپر جانا خطرناک ہے۔"
+        },
+        {
+          "term": "درجہ حرارت کا انورجن",
+          "definition": "گرم ہوا کے نیچے قید سرد ہوا، جو شہر کے اپنے اخراج کو اس کے اوپر روکے رکھتی ہے۔ یہ لاہور کے سردیوں کے سموگ کو قید کرتی ہے۔"
+        },
+        {
+          "term": "ذریعہ-راستہ-وصول کنندہ زنجیر",
+          "definition": "ہوا کی آلودگی وہی زنجیر چلتی ہے جو پانی کی آلودگی چلتی ہے، ہوا کو راستہ بنا کر۔ قابو اس کے تین کڑوں پر ہیں: ذریعے، راستے اور وصول کنندہ پر۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Noise pollution",
+          "definition": "Sound that is loud enough, or persistent enough, to harm health or wellbeing."
+        },
+        {
+          "term": "Decibels (dB)",
+          "definition": "The unit in which loudness is measured, on a logarithmic scale: every 10 dB is a tenfold increase in sound energy."
+        },
+        {
+          "term": "Pressure horn",
+          "definition": "A loud source of noise in Pakistan, over 110 dB on the decibel ladder; enforced horn bans are a control at the source."
+        },
+        {
+          "term": "Hearing loss",
+          "definition": "The clearest health impact of noise: gradual, painless and permanent, with loud noise exposure among its causes."
+        },
+        {
+          "term": "Cardiovascular effects",
+          "definition": "Health harms of noise identified by the WHO, alongside disturbed sleep and poorer school performance."
+        },
+        {
+          "term": "Cognitive harm",
+          "definition": "Harm to mental performance found in studies of children exposed to aircraft noise; blood-pressure and stress-hormone effects had moderate evidence."
+        },
+        {
+          "term": "Siting",
+          "definition": "The decision that keeps schools away from main roads, which is the cheapest noise control of all."
+        },
+        {
+          "term": "Ear protection",
+          "definition": "A control at the receptor: protection for workers' ears, alongside quiet rooms, double glazing and scheduling."
+        }
+      ],
+      "ur": [
+        {
+          "term": "شور کی آلودگی",
+          "definition": "وہ آواز جو اتنی بلند یا مسلسل ہو کہ صحت یا سکون کو نقصان پہنچائے۔"
+        },
+        {
+          "term": "ڈیسیبل (dB)",
+          "definition": "وہ اکائی جس میں بلندی ماپی جاتی ہے، ایک لاگارتھمی پیمانے پر: ہر 10 dB آواز کی توانائی میں دس گنا اضافہ ہے۔"
+        },
+        {
+          "term": "پریشر ہارن",
+          "definition": "پاکستان میں شور کا ایک بلند ذریعہ، ڈیسیبل کی سیڑھی پر 110 dB سے اوپر؛ واقعی نافذ بگل کی پابندی ذریعے پر ایک قابو ہے۔"
+        },
+        {
+          "term": "سماعت کا نقصان",
+          "definition": "شور کا سب سے واضح صحت پر اثر: آہستہ، بے درد اور مستقل، جس کے اسباب میں بلند شور کی واقفیت بھی شامل ہے۔"
+        },
+        {
+          "term": "قلبی اثرات",
+          "definition": "شور کے وہ صحت پر نقصانات جنہیں عالمی ادارہ صحت نے خراب نیند اور اسکول کی کارکردگی میں کمی کے ساتھ شمار کیا ہے۔"
+        },
+        {
+          "term": "ذہنی کارکردگی کو نقصان",
+          "definition": "ہوائی جہاز کے شور کا سامنا کرنے والے بچوں کی تحقیق میں ذہنی کارکردگی کو ملنے والا نقصان؛ بلڈ پریشر اور دباؤ کے ہارمون پر اثرات کے شواہد درمیانی درجے کے تھے۔"
+        },
+        {
+          "term": "جگہ کا انتخاب",
+          "definition": "وہ فیصلہ جو اسکولوں کو بڑی سڑکوں سے دور رکھتا ہے، جو شور کا سب سے سستا قابو ہے۔"
+        },
+        {
+          "term": "کان کا تحفظ",
+          "definition": "وصول کنندہ پر ایک قابو: کارکنوں کے کان کا تحفظ، پرسکون کمروں، ڈبل شیشے اور وقت کی ترتیب کے ساتھ۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Hazard",
+          "definition": "In the HSE sense, anything with the potential to cause harm. It names the thing or condition, not the event: the wet floor is the hazard, the slip is the incident."
+        },
+        {
+          "term": "Health, safety and environment (HSE)",
+          "definition": "The field that studies hazards to people and the environment together. The same factory smoke can be a safety, health and environmental hazard."
+        },
+        {
+          "term": "Physical hazards",
+          "definition": "Hazards of energy and conditions: heat, noise, vibration, poor lighting and electricity."
+        },
+        {
+          "term": "Mechanical hazards",
+          "definition": "Hazards from moving things and falls: machinery parts, vehicles, ladders and collapsing structures."
+        },
+        {
+          "term": "Biological hazards",
+          "definition": "Hazards that are living things and their products: bacteria in flood water, mould after damp, insects and hepatitis in clinics."
+        },
+        {
+          "term": "Chemical hazards",
+          "definition": "Hazards that are substances: cleaning acids, pesticides, fumes and dusts."
+        },
+        {
+          "term": "Psychological hazards",
+          "definition": "Conditions that harm the mind: unmanageable workload, fear, harassment and disaster stress."
+        },
+        {
+          "term": "Environmental safety",
+          "definition": "The management of the connection between health and environment: keeping the surroundings in a state that does not injure the people inside them."
+        },
+        {
+          "term": "Occupational health",
+          "definition": "Described by the WHO as the promotion of the highest degree of physical, mental and social well-being of workers; its concerns include heat stress, airborne particulates and mental health."
+        }
+      ],
+      "ur": [
+        {
+          "term": "خطرہ",
+          "definition": "ایچ ایس ای کے مفہوم میں، وہ کچھ بھی جس میں نقصان پہنچانے کی صلاحیت ہو۔ یہ چیز یا حالت کو نام دیتا ہے، واقعے کو نہیں: گیلا فرش خطرہ ہے، پھسلنا واقعہ۔"
+        },
+        {
+          "term": "صحت، حفاظت اور ماحول (ایچ ایس ای)",
+          "definition": "وہ میدان جو لوگوں اور ماحول کے خطرات کو ایک ساتھ پڑھتا ہے۔ وہی فیکٹری کا دھواں حفاظتی، صحت اور ماحولیاتی خطرہ ہو سکتا ہے۔"
+        },
+        {
+          "term": "جسمانی خطرے",
+          "definition": "توانائی اور حالتوں کے خطرے: گرمی، شور، ارتعاش، خراب روشنی اور بجلی۔"
+        },
+        {
+          "term": "میکانکی خطرے",
+          "definition": "چلتی چیزوں اور گرنے سے خطرے: مشین کے حصے، گاڑیاں، سیڑھیاں اور گرنے والے ڈھانچے۔"
+        },
+        {
+          "term": "حیاتیاتی خطرے",
+          "definition": "جاندار اور ان کی پیداوار کے خطرے: سیلابی پانی میں جراثیم، نمی کے بعد فنگس، کیڑے اور کلینکوں میں ہیپاٹائٹس۔"
+        },
+        {
+          "term": "کیمیائی خطرے",
+          "definition": "مادوں کے خطرے: صفائی کے تیزاب، کیڑے مار ادویات، دھوئیں اور گرد۔"
+        },
+        {
+          "term": "نفسیاتی خطرے",
+          "definition": "وہ حالتیں جو ذہن کو نقصان دیتی ہیں: ناقابلِ برداشت کام کا بوجھ، خوف، ہراسانی اور آفت کا دباؤ۔"
+        },
+        {
+          "term": "ماحولیاتی حفاظت",
+          "definition": "صحت اور ماحول کے رشتے کا انتظام: ماحول کو ایسی حالت میں رکھنا جو اس کے اندر کے لوگوں کو زخم نہ پہنچائے۔"
+        },
+        {
+          "term": "پیشہ ورانہ صحت",
+          "definition": "عالمی ادارہ صحت کے مطابق کارکنوں کی جسمانی، ذہنی اور سماجی خیریت کے اعلیٰ درجے کی تقویت؛ اس کی تشویشیں گرمی کا دباؤ، ہوا میں معلق ذرات اور ذہنی صحت ہیں۔"
+        }
+      ]
+    },
+    "4": {
+      "en": [
+        {
+          "term": "Risk",
+          "definition": "The chance and the seriousness of the harm actually occurring, in real conditions. It is judged on likelihood and severity."
+        },
+        {
+          "term": "Likelihood",
+          "definition": "One of the two axes on which risk is judged: how likely the harm is."
+        },
+        {
+          "term": "Severity",
+          "definition": "The other axis on which risk is judged: how severe the harm is."
+        },
+        {
+          "term": "Likelihood-severity grid",
+          "definition": "The classic tool that scores each hazard on likelihood and severity. It ranks hazards so the loudest is not automatically fixed first."
+        },
+        {
+          "term": "Risk management cycle",
+          "definition": "The four-step loop: identify hazards, assess risks, control, and monitor and review. The cycle repeats."
+        },
+        {
+          "term": "Hierarchy of controls",
+          "definition": "Controls ranked best to worst: remove the hazard entirely; replace it with something safer; guard or barrier; procedures and training; last, personal protective equipment."
+        },
+        {
+          "term": "Personal protective equipment",
+          "definition": "The last level of the hierarchy of controls. It protects only one person, only while worn, only if correct."
+        },
+        {
+          "term": "Hazard identification",
+          "definition": "The first step of the cycle: find hazards before they find someone, using walk-around inspection, checklist, incident register and asking the people who work there."
+        },
+        {
+          "term": "Monitor and review",
+          "definition": "The fourth step of the cycle: controls that are not checked quietly stop existing, so the cycle repeats."
+        }
+      ],
+      "ur": [
+        {
+          "term": "رسک",
+          "definition": "حقیقی حالات میں نقصان کے واقع ہونے کا چانس اور سنجیدگی۔ اسے امکان اور شدت پر جانچا جاتا ہے۔"
+        },
+        {
+          "term": "امکان",
+          "definition": "رسک کے دو محوروں میں سے ایک: نقصان کتنا ممکن ہے۔"
+        },
+        {
+          "term": "شدت",
+          "definition": "رسک کا دوسرا محور: نقصان کتنا شدید ہے۔"
+        },
+        {
+          "term": "امکان-شدت کا خانہ",
+          "definition": "وہ روایتی اوزار جو ہر خطرے کو امکان اور شدت پر نمبر دیتا ہے۔ یہ خطرے ترتیب دیتا ہے تاکہ سب سے بلند آواز والا خود بخود پہلے ٹھیک نہ ہو۔"
+        },
+        {
+          "term": "خطرے کے انتظام کا چکر",
+          "definition": "چار قدموں کا لوپ: خطرے پہچانیں، رسک کا اندازہ کریں، قابو کریں، اور نگرانی و جائزہ کریں۔ یہ چکر دہراتا ہے۔"
+        },
+        {
+          "term": "قابو کی درجہ بندی",
+          "definition": "بہترین سے بدترین ترتیب دیے گئے قابو: خطرے کو مکمل ہٹا دیں؛ اسے کسی محفوظ چیز سے بدلیں؛ رکاوٹ یا حفاظتی ڈھانچہ؛ طریقۂ کار اور تربیت؛ اور آخر میں، ذاتی حفاظتی سازوسامان۔"
+        },
+        {
+          "term": "ذاتی حفاظتی سازوسامان",
+          "definition": "قابو کی درجہ بندی کا آخری درجہ۔ یہ صرف ایک شخص کو بچاتا ہے، صرف پہننے تک، صرف درست ہو تو۔"
+        },
+        {
+          "term": "خطرے کی شناخت",
+          "definition": "چکر کا پہلا قدم: خطروں کو ان سے پہلے ڈھونڈیں جو کسی کو ڈھونڈیں، چہل قدمی کے معائنے، چیک لسٹ، واقعات کے رجسٹر اور وہاں کام کرنے والوں سے پوچھنے کے ذریعے۔"
+        },
+        {
+          "term": "نگرانی اور جائزہ",
+          "definition": "چکر کا چوتھا قدم: جو قابو جانچا نہ جائے وہ چپکے سے ختم ہو جاتا ہے، اس لیے چکر دہراتا ہے۔"
+        }
+      ]
+    }
+  }
+}
