@@ -61,6 +61,11 @@ export function GoogleButton({ label, onClick, disabled }: { label: string; onCl
   );
 }
 
+/** The line under the submit button: what creating an account agrees to. */
+export function Consent({ children }: { children: React.ReactNode }): React.ReactElement {
+  return <p className={styles.consent}>{children}</p>;
+}
+
 export function OrDivider({ text }: { text: string }): React.ReactElement {
   return <p className={styles.or}><span>{text}</span></p>;
 }

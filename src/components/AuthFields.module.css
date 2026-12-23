@@ -21,3 +21,8 @@
 .or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--ifm-color-emphasis-300); }
 .role { margin-bottom: 8px; }
 .role .hint { margin: 0; padding-inline-start: 26px; }
+/* Links inside the sentence are underlined, so colour is never the only cue. */
+.consent { margin-top: 8px; }
+.consent a { text-decoration: underline; text-underline-offset: 3px; }
+/* Small Urdu text is Naskh, as in the rest of the site: Nastaliq needs more height than this. */
+:global(html[dir='rtl']) :is(.hint, .error, .consent) { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; line-height: 1.9; }

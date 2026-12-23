@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import AuthFrame from '@site/src/components/AuthFrame';
-import { EmailField, GoogleButton, NewPasswordField, OrDivider, RoleOption } from '@site/src/components/AuthFields';
+import { Consent, EmailField, GoogleButton, NewPasswordField, OrDivider, RoleOption } from '@site/src/components/AuthFields';
 import { authCopy, emailLooksValid, passwordLongEnough } from '@site/src/lib/authCopy';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { useLocation } from '@docusaurus/router';
@@ -130,9 +130,9 @@ export default function SignupPage(): React.ReactElement {
           >
             {submitting ? t.creating : t.create}
           </button>
-          <p className="margin-top--sm">
+          <Consent>
             {t.consentBefore}<a href={localePath('/terms')}>{t.terms}</a>{t.consentMiddle}<a href={localePath('/privacy')}>{t.privacy}</a>{t.consentAfter}
-          </p>
+          </Consent>
         </form>
 
         <p className="margin-top--md">
