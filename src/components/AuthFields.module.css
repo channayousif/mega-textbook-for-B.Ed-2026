@@ -1,0 +1,28 @@
+.passwordRow { position: relative; }
+.passwordRow input { padding-right: 52px; }
+.eye {
+  position: absolute; top: 0; right: 0; width: 48px; height: 100%; min-height: 44px;
+  display: grid; place-items: center; border: 0; background: none; color: var(--ifm-color-content-secondary); cursor: pointer;
+}
+.eye:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: -4px; border-radius: 8px; }
+/* Password in view: a stroke through the eye, so the state is not shown by colour alone. */
+.eyeOff::after { content: ''; position: absolute; width: 26px; height: 2px; background: currentColor; transform: rotate(-45deg); }
+.hint { margin: 4px 0 0; font-size: 0.9rem; color: var(--ifm-color-content-secondary); }
+.error { margin: 4px 0 0; font-size: 0.9rem; font-weight: 600; color: var(--ifm-color-danger-darkest); }
+.error:empty { display: none; }
+:global(html[data-theme='dark']) .error { color: var(--ifm-color-danger-lightest); }
+.bad { border-color: var(--ifm-color-danger); }
+.google, .google:hover {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  background: #fff; border: 1px solid #747775; color: #1f1f1f;
+}
+.google:hover { background: #f2f2f2; }
+.or { display: flex; align-items: center; gap: 12px; margin: 16px 0; color: var(--ifm-color-content-secondary); }
+.or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--ifm-color-emphasis-300); }
+.role { margin-bottom: 8px; }
+.role .hint { margin: 0; padding-inline-start: 26px; }
+/* Links inside the sentence are underlined, so colour is never the only cue. */
+.consent { margin-top: 8px; }
+.consent a { text-decoration: underline; text-underline-offset: 3px; }
+/* Small Urdu text is Naskh, as in the rest of the site: Nastaliq needs more height than this. */
+:global(html[dir='rtl']) :is(.hint, .error, .consent) { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; line-height: 1.9; }
