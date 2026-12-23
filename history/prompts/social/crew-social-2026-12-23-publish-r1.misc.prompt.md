@@ -1,10 +1,10 @@
 ---
 id: crew-social-2026-12-23-publish-r1
-title: crew social_roundup publish SOCIAL unit 12231
+title: crew social_roundup SOCIAL unit 12231
 stage: misc
 date: 2026-12-23
 surface: agent
-model: opencode/subq-savant-1.4-free
+model: opencode_subq
 feature: social
 branch: crew/social-2026-12-23-publish-r1
 user: crew
@@ -54,28 +54,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (social-2026-12-23-publish, social_roundup, claude) Facebook and Instagram for `2026-12-23-feature` are still failed. The next publish run should retry them after 15:21Z, and LinkedIn must not be re-posted. If it fails again, check the card URL fetch.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Waited for the social pacing holds to expire (15:22Z), then published the owner-approved `2026-12-23-feature` post: Facebook and Instagram posted (LinkedIn was already posted by the earlier run), and committed the ledger snapshot.
+Published the approved 2026-12-23 feature post to Facebook and Instagram (LinkedIn was already live) and committed the ledger snapshot with its PHR.
 
 ## Outcome
 
-- ✅ Impact: social_roundup publish for SOCIAL Unit 12231 by opencode_subq; the approved feature post is now posted on all three platforms.
-- 🧪 Tests: npm run check:content passed (14 content gates).
-- 📁 Files: specs/social/updates.json, this PHR.
-- 🔁 Next prompts: none; the post is complete.
-- 🧠 Reflection: publishing before the pacing hold expires only burns another failure, so waiting until after 15:21Z was the useful retry.
+- Impact: social_roundup for SOCIAL Unit 12231 by opencode_subq (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `2026-12-23-feature` posted on Facebook, Instagram and LinkedIn; `specs/social/updates.json` snapshotted.
-- Decisions the team must respect: do not re-post any platform of this post; it is recorded as posted with its permalinks.
-- Pending / next owner: nothing for this post.
-- Paperclip issues affected: none.
+- Shipped / changed: Published the approved 2026-12-23 feature post to Facebook and Instagram (LinkedIn was already live) and committed the ledger snapshot with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - every platform of 2026-12-23-feature is now posted, so never re-post any of them; the pacing cap is what delayed Facebook and Instagram.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the earlier run hit the social hourly pacing cap on Facebook and Instagram.
-- Graders run and results (PASS/FAIL): npm run check:content PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
