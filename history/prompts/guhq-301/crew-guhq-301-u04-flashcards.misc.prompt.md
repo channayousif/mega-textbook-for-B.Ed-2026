@@ -4,12 +4,12 @@ title: crew flashcards GUHQ-301 unit 4
 stage: misc
 date: 2026-12-23
 surface: agent
-model: opencode
+model: opencode_subq
 feature: guhq-301
 branch: crew/guhq-301-u04-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "opencode", "flashcards"]
+labels: ["crew", "opencode_subq", "flashcards"]
 links:
   spec: specs/content/guhq-301/content-spec.md
   ticket: null
@@ -24,10 +24,6 @@ tests:
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief (`.crew/brief.md`):
 
 # Crew job guhq-301-u04-flashcards
 
@@ -62,24 +58,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-301-u04-repair_en, repair_en, qwen) do not "repair" fig-U4-8/9/10  -  the render-review exit 1 is the .webp-probed-as-.svg tool limitation (all assets HTTP 200, scroll diagnostic clean); a pass needs an inspector real-src fix or owner ruling.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the bilingual flashcard deck for GUHQ-301 Unit 4 (9/9/10 cards) from the unit's three English topics and their Urdu mirrors, and regenerated specs/studio/flashcards-needed.json so the unit is no longer listed.
+Authored the bilingual GUHQ-301 Unit 4 flashcard deck and removed the unit from specs/studio/flashcards-needed.json.
 
 ## Outcome
 
-- Impact: flashcards for GUHQ-301 Unit 4 (Feature 032 phase C).
-- Tests: npm run check:content passed (all 14 content gates) in the job worktree.
+- Impact: flashcards for GUHQ-301 Unit 4 by opencode_subq (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: No terminology.csv pair existed for these terms, so the Urdu card terms follow the Urdu topic wording.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: specs/studio/flashcards/guhq-301/unit-04.json (3 topics, 28 cards per locale) and the regenerated specs/studio/flashcards-needed.json.
-- Decisions the team must respect: the deck stays outside review evidence; it does not certify G3/G5.
+- Shipped / changed: Authored the bilingual GUHQ-301 Unit 4 flashcard deck and removed the unit from specs/studio/flashcards-needed.json.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
-- Paperclip issues affected: none.
+- Notes for the next job on this unit:
+  - No terminology.csv pair existed for these terms, so Urdu card terms follow the Urdu topic wording.
+  - Earlier notes about the live quiz bank and figure variants belong to other stages; this deck changes no unit MDX or review evidence.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
