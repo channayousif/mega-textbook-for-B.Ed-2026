@@ -4,8 +4,9 @@ import { mkdtempSync, mkdirSync, rmSync, writeFileSync, readFileSync } from 'nod
 import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { gateJsonEntries, g3UnitChanges } from '../../scripts/crew/review-facts.mjs';
+import { gateJsonEntries, g3UnitChanges, gateReportFiles, repairsApplied, lastCommit } from '../../scripts/crew/review-facts.mjs';
 import { pickLatestReport } from '../../scripts/crew/planner.mjs';
+import { g3Repaired } from '../../scripts/lib/g3-desk.mjs';
 
 // 2026-W50 M1: `g3UnitChanges` used to return [] for every disposition except `pass`, so a
 // `revise` whose unit files changed after the report was written still queued a repair job that
@@ -91,4 +92,44 @@ test('g3UnitChanges diffs any disposition, not only a pass (2026-W50 M1)', () =>
   // An unrelated unit's file is not this unit's change either.
   const otherUnit = { disposition: 'revise', input_manifest: { ...report.input_manifest, 'docs/semester-3/efmp-407/unit-02/index.mdx': '0'.repeat(64) } };
   assert.deepEqual(g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, otherUnit), g3UnitChanges(REPO_ROOT, 'EFMP-407', 1, { disposition: 'revise', input_manifest: report.input_manifest }));
+});
+
+// 2026-W51 M5: a "repairs applied" row counted for whichever report was latest.
+const G3 = 'specs/content/efmp-408/reviews/unit-03/G3';
+const OLDER = `${G3}/crew-r1.json`;
+const LATEST = `${G3}/crew-r2/crew-r2.json`;
+const REPORTS = [OLDER, LATEST];
+const row = (named) => `| Unit 3 | G3 en-review | \u25a2 | | advisory: revise; repairs applied${named} |`;
+
+test('a repairs row that names only an older report is not a repair of the latest one', () => {
+  for (const named of [` for ${OLDER}: A-1 fixed`, ' for [report](reviews/unit-03/G3/crew-r1.json)', ' (report crew-r1.json).']) {
+    assert.equal(repairsApplied(row(named), LATEST, REPORTS), false, named);
+  }
+});
+
+test('a repairs row naming the latest report, or no report, is a repair of it', () => {
+  for (const named of [` for report ${LATEST}.`, ' (report crew-r2.json)', ` for ${LATEST}, which repeats ${OLDER}`, '', '; glossary/unit-03.json present']) {
+    assert.equal(repairsApplied(row(named), LATEST, REPORTS), true, named);
+  }
+  assert.equal(repairsApplied('| Unit 3 | G3 en-review | advisory: revise |', LATEST, REPORTS), false);
+  assert.equal(repairsApplied('', LATEST, REPORTS), false);
+});
+
+test('the desk uses the same rule on a parsed tracker row', () => {
+  const parsed = (named) => ({ status: '\u25a2', reviewer: '', suggestion: `advisory: revise; repairs applied for ${named}` });
+  assert.equal(g3Repaired(parsed(OLDER), LATEST, REPORTS), false);
+  assert.equal(g3Repaired(parsed(LATEST), LATEST, REPORTS), true);
+  assert.equal(g3Repaired(undefined, LATEST, REPORTS), false);
+});
+
+test('gateReportFiles keeps only the files with a disposition', () => {
+  assert.deepEqual(gateReportFiles([{ file: 'a.json', json: flat }, { file: 'manifest.json', json: { files: [] } }, { file: 'x.json', json: null }]), ['a.json']);
+});
+
+test('lastCommit gives the path its last commit, or null when git gives none', (t) => {
+  assert.match(lastCommit(REPO_ROOT, 'scripts/crew/review-facts.mjs'), /^[0-9a-f]{40}$/);
+  assert.equal(lastCommit(REPO_ROOT, 'no/such/path'), null);
+  const outside = mkdtempSync(join(tmpdir(), 'no-git-'));
+  t.after(() => rmSync(outside, { recursive: true, force: true }));
+  assert.equal(lastCommit(outside, '.'), null);
 });

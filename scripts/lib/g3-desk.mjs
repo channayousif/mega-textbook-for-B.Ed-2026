@@ -8,6 +8,7 @@
  */
 import { createHash } from 'node:crypto';
 import { awaitingG3, pickLatestReport } from '../crew/planner.mjs';
+import { repairsApplied } from '../crew/review-facts.mjs';
 import { CRITERIA, COMMANDS } from './review-criteria.mjs';
 
 export { awaitingG3, pickLatestReport };
@@ -24,9 +25,9 @@ export function manifestDigest(manifest) {
   return createHash('sha256').update(JSON.stringify(sorted)).digest('hex');
 }
 
-/** True when the tracker's latest G3 row says a `revise` was repaired (the planner's rule). */
-export function g3Repaired(row) {
-  return Boolean(row) && /repairs applied/i.test(`${row.status} ${row.reviewer} ${row.suggestion}`);
+/** True when the tracker's latest G3 row records repairs of the latest report (the planner's rule, 2026-W51 M5). */
+export function g3Repaired(row, latest = null, reports = []) {
+  return Boolean(row) && repairsApplied(`${row.status} ${row.reviewer} ${row.suggestion}`, latest, reports);
 }
 
 /** The parts of an agent G3 report the owner reads before deciding. */
@@ -59,8 +60,8 @@ export function summarizeReport(report, path) {
  * One desk row. `u` is the content-status unit; `rows` the unit's G3 tracker
  * rows in file order; `report` the latest parsed G3 report or null.
  */
-export function deskUnit({ course, u, report, reportPath, rows, digest, dirty, index, facts = {} }) {
-  const repaired = g3Repaired(rows.at(-1));
+export function deskUnit({ course, u, report, reportPath, rows, digest, dirty, index, facts = {}, reportFiles = [] }) {
+  const repaired = g3Repaired(rows.at(-1), reportPath, reportFiles);
   const certified = u.gates?.G3 === 'done';
   // Same facts crew.mjs unitFacts passes, so a repaired revise with a cycle left stays in agent
   // review, and a unit still missing its raster images (or a pass whose unit files changed since)
