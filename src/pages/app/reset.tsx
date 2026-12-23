@@ -123,7 +123,7 @@ export default function ResetPage(): React.ReactElement {
                 </div>
               )}
               <NewPasswordField id="new-password" label={t.newPassword} value={password} onChange={setPassword} t={t}
-                error={checkedPassword && !passwordLongEnough(password) ? t.passwordError : null} onBlur={() => password && setCheckedPassword(true)} />
+                error={checkedPassword && !passwordLongEnough(password) ? t.passwordError : null} />
               <button
                 type="submit"
                 className="button button--primary button--block"
@@ -155,7 +155,7 @@ export default function ResetPage(): React.ReactElement {
               </div>
             )}
             <EmailField id="reset-email" label={t.email} value={email} onChange={setEmail}
-              error={checkedEmail && !emailLooksValid(email) ? t.emailError : null} onBlur={() => email && setCheckedEmail(true)} />
+              error={checkedEmail && !emailLooksValid(email) ? t.emailError : null} />
             <button
               type="submit"
               className="button button--primary button--block"

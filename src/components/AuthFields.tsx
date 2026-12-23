@@ -1,31 +1,35 @@
-/** Shared fields for the sign-up and password-reset pages (#990). */
+/**
+ * Shared fields for the sign-up and password-reset pages (#990).
+ * No check on blur: an error appearing as the field loses focus moves the submit
+ * button between press and release, and the click is lost.
+ */
 import React, { useState } from 'react';
 import clsx from 'clsx';
 import Icon from '@site/src/components/icons/Icon';
 import { MIN_PASSWORD, type AuthCopy } from '@site/src/lib/authCopy';
 import styles from './AuthFields.module.css';
 
-type FieldProps = { id: string; label: string; value: string; onChange: (v: string) => void; onBlur?: () => void; error?: string | null };
+type FieldProps = { id: string; label: string; value: string; onChange: (v: string) => void; error?: string | null };
 
 function FieldError({ id, text }: { id: string; text?: string | null }): React.ReactElement {
   // Always in the page, so a screen reader hears the message when it appears.
   return <p id={id} className={styles.error} aria-live="polite">{text}</p>;
 }
 
-export function EmailField({ id, label, value, onChange, onBlur, error }: FieldProps): React.ReactElement {
+export function EmailField({ id, label, value, onChange, error }: FieldProps): React.ReactElement {
   return (
     <div className="margin-bottom--sm">
       <label htmlFor={id}>{label}</label>
       <input id={id} type="email" dir="ltr" required autoComplete="email" className={clsx('input', error && styles.bad)}
         aria-invalid={Boolean(error)} aria-describedby={`${id}-error`}
-        value={value} onChange={(e) => onChange(e.target.value)} onBlur={onBlur} />
+        value={value} onChange={(e) => onChange(e.target.value)} />
       <FieldError id={`${id}-error`} text={error} />
     </div>
   );
 }
 
 /** A new-password field with a show/hide button and the length rule in view. */
-export function NewPasswordField({ id, label, value, onChange, onBlur, error, t }: FieldProps & { t: AuthCopy }): React.ReactElement {
+export function NewPasswordField({ id, label, value, onChange, error, t }: FieldProps & { t: AuthCopy }): React.ReactElement {
   const [shown, setShown] = useState(false);
   return (
     <div className="margin-bottom--sm">
@@ -34,7 +38,7 @@ export function NewPasswordField({ id, label, value, onChange, onBlur, error, t 
         <input id={id} type={shown ? 'text' : 'password'} required minLength={MIN_PASSWORD} autoComplete="new-password"
           autoCapitalize="none" spellCheck={false} className={clsx('input', error && styles.bad)}
           aria-invalid={Boolean(error)} aria-describedby={`${id}-hint ${id}-error`}
-          value={value} onChange={(e) => onChange(e.target.value)} onBlur={onBlur} />
+          value={value} onChange={(e) => onChange(e.target.value)} />
         <button type="button" className={clsx(styles.eye, shown && styles.eyeOff)} aria-label={shown ? t.hide : t.show}
           title={shown ? t.hide : t.show} aria-controls={id} onClick={() => setShown((s) => !s)}>
           <Icon name="eye" size={22} accent={false} />

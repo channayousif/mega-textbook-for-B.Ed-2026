@@ -27,11 +27,11 @@ export default function SignupPage(): React.ReactElement {
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [awaitingConfirmation, setAwaitingConfirmation] = useState(false);
-  const [checked, setChecked] = useState({ email: false, password: false });
+  const [checked, setChecked] = useState(false);
   const t = authCopy(i18n.currentLocale);
   const localePath = (path: string): string => (i18n.currentLocale === 'ur' ? `/ur${path}` : path);
-  const emailError = checked.email && !emailLooksValid(email) ? t.emailError : null;
-  const passwordError = checked.password && !passwordLongEnough(password) ? t.passwordError : null;
+  const emailError = checked && !emailLooksValid(email) ? t.emailError : null;
+  const passwordError = checked && !passwordLongEnough(password) ? t.passwordError : null;
 
   const returnTo = getReturnTo(location.search);
 
@@ -54,7 +54,7 @@ export default function SignupPage(): React.ReactElement {
   async function handleSubmit(evt: React.FormEvent): Promise<void> {
     evt.preventDefault();
     // Say what is wrong beside the field, before anything is sent.
-    setChecked({ email: true, password: true });
+    setChecked(true);
     const firstBad = !emailLooksValid(email) ? 'signup-email' : !passwordLongEnough(password) ? 'signup-password' : null;
     if (firstBad) {
       document.getElementById(firstBad)?.focus();
@@ -112,10 +112,8 @@ export default function SignupPage(): React.ReactElement {
         <OrDivider text={t.or} />
 
         <form onSubmit={handleSubmit} noValidate>
-          <EmailField id="signup-email" label={t.email} value={email} onChange={setEmail} error={emailError}
-            onBlur={() => email && setChecked((c) => ({ ...c, email: true }))} />
-          <NewPasswordField id="signup-password" label={t.password} value={password} onChange={setPassword} error={passwordError} t={t}
-            onBlur={() => password && setChecked((c) => ({ ...c, password: true }))} />
+          <EmailField id="signup-email" label={t.email} value={email} onChange={setEmail} error={emailError} />
+          <NewPasswordField id="signup-password" label={t.password} value={password} onChange={setPassword} error={passwordError} t={t} />
 
           <fieldset className="margin-bottom--md">
             <legend>{t.roleLegend}</legend>

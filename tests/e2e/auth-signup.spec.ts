@@ -63,6 +63,7 @@ test('the password can be shown, problems are named before sending, and the cons
   await page.getByRole('button', { name: /create account/i }).click();
   await expect(page.getByText('Your password needs at least 8 characters.')).toBeVisible();
   await expect(page.getByText(/Enter an email address/)).toBeVisible();
+  // The first click must submit: an error shown on blur once moved the button from under it.
   await expect(page.getByLabel(/email/i)).toBeFocused();
   expect(sent).toBe(0);
 
