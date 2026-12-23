@@ -21,6 +21,33 @@
   unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
 }
 
+/* English pages show Urdu in only two places, the language switch and the tagline, so they use these
+   16 KB cuts of the fonts instead of the full 248 KB (#995). Built by scripts/fonts/subset-marks.py,
+   which lists the words they hold; any other letter falls through to the full font. */
+@font-face {
+  font-family: 'Urdu Mark Naskh';
+  src: url('/fonts/NotoNaskhArabic-mark.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF;
+}
+@font-face {
+  font-family: 'Urdu Mark Nastaliq';
+  src: url('/fonts/NotoNastaliqUrdu-mark.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0600-06FF;
+}
+:root {
+  --font-urdu-mark-naskh: 'Urdu Mark Naskh', 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  --font-urdu-mark-nastaliq: 'Urdu Mark Nastaliq', 'Noto Nastaliq Urdu', serif;
+}
+/* Urdu pages load the full fonts anyway. */
+html[dir='rtl'] {
+  --font-urdu-mark-naskh: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  --font-urdu-mark-nastaliq: 'Noto Nastaliq Urdu', serif;
+}
+
 :root {
   /* Logo kit v2 (2026-11-07). Amber is never text on a light ground (2.18:1 on
      white): use it for fills and on teal (5.36:1). --brand-amber-text is the

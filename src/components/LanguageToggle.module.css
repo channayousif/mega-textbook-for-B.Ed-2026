@@ -25,7 +25,7 @@
   text-decoration: none;
   transition: background-color var(--motion-fast);
 }
-.seg[lang='ur'] { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; font-weight: 700; font-size: 0.95rem; }
+.seg[lang='ur'] { font-family: var(--font-urdu-mark-naskh); font-weight: 700; font-size: 0.95rem; }
 a.seg:hover { background: #cfe0dd; color: #123e43; text-decoration: none; }
 a.seg:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 .on { background: #123e43; color: #fff; }

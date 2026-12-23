@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useLayoutEffect } from 'react';
 import { AuthProvider } from '@site/src/contexts/AuthContext';
 
 /**
@@ -18,6 +18,7 @@ import { AuthProvider } from '@site/src/contexts/AuthContext';
  */
 import { useLocation } from '@docusaurus/router';
 import { trackEvent } from '@site/src/lib/analytics';
+import { stopLinkPrefetch } from '@site/src/lib/linkPrefetch';
 import { useAuth } from '@site/src/contexts/AuthContext';
 import {
   addLinkQrCodesNow,
@@ -77,7 +78,12 @@ function PrintQrPreparer() {
   return null;
 }
 
+// A layout effect runs before the first link can report itself on screen; the server has none.
+const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
+
 export default function Root({ children }: { children: React.ReactNode }): React.ReactElement {
+  useBrowserLayoutEffect(() => stopLinkPrefetch(window as { docusaurus?: unknown }), []);
+
   useEffect(() => {
     // Print preparation (src/lib/printPage.ts). Lazy images are not fetched yet when a
     // print starts, and link QR codes need their encoder, so Ctrl/Cmd+P is taken over
