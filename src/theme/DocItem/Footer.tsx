@@ -15,6 +15,7 @@ import {
 } from '@site/src/lib/contentFeedback';
 import { fetchContentIndex } from '@site/src/lib/assignments';
 import LicenceRelevance from '@site/src/components/LicenceRelevance';
+import LicenceIndependenceNote from '@site/src/components/LicenceIndependenceNote';
 import type { SuggestionCategory, TeachingLogSourceKind, ContentFeedbackPageKind, ContentFeedbackScope } from '@site/src/lib/types';
 
 /**
@@ -797,6 +798,7 @@ export default function DocItemFooterWrapper(): React.ReactElement {
   return (
     <>
       <LicenceRelevance />
+      <LicenceIndependenceNote />
       {role === 'student' && courseCode && unitNo !== null && (markedHydrated || marked) && (
         <div className="margin-top--md">
           {error && <div className="alert alert--danger" role="alert" aria-live="assertive">{error}</div>}
