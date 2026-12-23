@@ -115,12 +115,14 @@
 /* Reserve the strip the banner covers. The bar is visible whenever this is set, so the
    reserved space stays behind it. Screen only, so print keeps its own layout. */
 @media screen {
-  :global(html[data-cta='1']) body { padding-bottom: 76px; }
+  /* --cta-banner-h is the banner's measured height (HomeCtaBanner.tsx); the numbers are only the
+     first-paint guess before the measurement lands. */
+  :global(html[data-cta='1']) body { padding-bottom: var(--cta-banner-h, 76px); }
   @media (max-width: 996px) {
-    :global(html[data-cta='1']) body { padding-bottom: 100px; }
+    :global(html[data-cta='1']) body { padding-bottom: var(--cta-banner-h, 100px); }
   }
   @media (max-width: 760px) {
-    :global(html[data-cta='1']) body { padding-bottom: 128px; }
+    :global(html[data-cta='1']) body { padding-bottom: var(--cta-banner-h, 128px); }
     .banner { gap: 6px 10px; padding-inline: 12px; }
     .text { flex-basis: 100%; }
     .actions { flex: 1; }

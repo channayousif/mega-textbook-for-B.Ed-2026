@@ -9,11 +9,11 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 2: quick fixes
 
-- [ ] T001 Stop the primary CTA being clipped at 320-390px (#987)
+- [x] T001 Stop the primary CTA being clipped at 320-390px (#987)
   - Stage: 2 | Area: landing | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W3; `src/components/landing/copy.ts:14`, `landing.module.css:59,207,215`; regression from Feature 034 T011 (#798)
   - Done when: at 320, 360 and 390px in English and Urdu the hero and final CTA buttons fit inside the viewport with no clipped cap and no horizontal scroll, keeping the wording "Explore the course catalogue" and its Urdu string; the fix is CSS (max-width and wrapping), not a copy change; an e2e regression asserts the button's right edge is within the viewport at all three widths.
-- [ ] T002 Reserve the measured banner height instead of a fixed guess (#988)
+- [x] T002 Reserve the measured banner height instead of a fixed guess (#988)
   - Stage: 2 | Area: landing | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W2; `HomeCtaBanner.tsx:51`, `HomeCtaBanner.module.css:118-123` (76/100/128px)
   - Done when: the reserved space equals the banner's measured height (ResizeObserver into a CSS custom property) at 320, 360, 390, 768 and 1440px, the partner strip and footer are fully visible without dismissing the banner, and the decision on mid-viewport occlusion (inline on first paint, or appear after scroll intent) is recorded in the PR with a screenshot at 360x800.

@@ -58,6 +58,8 @@
 .btnGhost:hover { box-shadow: inset 0 0 0 2px #fff; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
 .ctas :global(.button), .final :global(.button), .audience :global(.button) { display: inline-flex; align-items: center; gap: 8px; }
+/* The button text may wrap, so a long label never runs past the viewport at 320-390px (#987). */
+.ctas :global(.button), .final :global(.button) { max-width: 100%; white-space: normal; text-align: center; justify-content: center; }
 
 /* Ticks */
 .ticks { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }

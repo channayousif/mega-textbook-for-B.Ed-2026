@@ -107,3 +107,20 @@ test('a signed-in visitor does not see the banner and sees the returning strip i
     await deleteUsers(svc, created.user!.id);
   }
 });
+// #988: the space reserved under the page equals the banner's measured height at every width.
+for (const width of [320, 360, 390, 768, 1440]) {
+  test(`the reserved space matches the banner height at ${width}px (EN)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const banner = page.getByRole('region', { name: REGION_EN });
+    await expect(banner).toBeVisible({ timeout: 10000 });
+    const height = (await banner.boundingBox())!.height;
+    const reserved = await page.evaluate(() => parseFloat(getComputedStyle(document.body).paddingBottom));
+    expect(Math.abs(reserved - height)).toBeLessThanOrEqual(1.5);
+    // The last thing on the page can be scrolled clear of the banner.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    const foot = await page.locator('footer').last().boundingBox();
+    const bar = await banner.boundingBox();
+    expect(foot!.y + foot!.height).toBeLessThanOrEqual(bar!.y + 1);
+  });
+}
