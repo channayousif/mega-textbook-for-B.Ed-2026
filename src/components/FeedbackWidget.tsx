@@ -96,7 +96,7 @@ export default function FeedbackWidget() {
             onChange={e => setComment(e.target.value)}
             maxLength={250}
             rows={3}
-            style={{ width: '100%', padding: '0.5rem', borderRadius: '4px', border: '1px solid var(--ifm-color-emphasis-300)' }}
+            style={{ width: '100%', padding: '0.5rem', borderRadius: '4px', border: '1px solid var(--control-border)' }}
           />
           <button 
             type="submit" 
