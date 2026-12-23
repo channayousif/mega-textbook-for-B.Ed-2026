@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "course_code": "GPKS-402",
+  "unit_no": 6,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-2/gpks-402/unit-06",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U6-1",
+    "fig-U6-2",
+    "fig-U6-3",
+    "fig-U6-4",
+    "fig-U6-5",
+    "fig-U6-6",
+    "fig-U6-8",
+    "fig-U6-9",
+    "fig-U6-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-23T11:52:39.216Z"
+}
