@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "course_code": "GPKS-402",
+  "unit_no": 2,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "crew-job:gpks-402-u02-author (agy); repaired by crew-job:gpks-402-u02-repair_en (agy) and crew-job:gpks-402-u02-repair_en-r1 (opencode)",
+  "reviewer_run_id": "crew-job:gpks-402-u02-review_en-r1 (second cycle; Claude Code session bed0fddb-fee1-4345-909e-6c0964fb44c6)",
+  "model": "claude-opus-5-6 (Claude Opus 5.6 in Claude Code)",
+  "started_at": "2026-12-23T11:34:23Z",
+  "completed_at": "2026-12-23T11:44:18Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "supersedes": "specs/content/gpks-402/reviews/unit-02/G3/20261122T175629Z-g3-desk-b150e2a1.json",
+  "rendered_input": {
+    "base": "https://textbook.com.pk",
+    "deployed_sha": "e821df42f983402ea2c6d503e98399a987f7a001",
+    "reviewed_head": "e687e2c86e75b6001ffa12cfc722382f85fd9dee",
+    "unit_diff": "empty"
+  },
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "d774da44c08fae8ecacb796516aa5d77c7d42f84fd58f3d664e18409b9deb430",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gpks-402/course-overview.mdx": "95b337787f3b87f6582223affc6d107c27c4c7d87563d663267fcef54ab5b3c6",
+    "docs/semester-2/gpks-402/unit-02/index.mdx": "77e351e356e774c6a9939abd93f5b71781ea9bbfb9efb563ef4b6b3a7a6da29d",
+    "docs/semester-2/gpks-402/unit-02/topic-01.mdx": "4313f9bd8f85995113a9ce5b8be7130aa02d9bc680bd13e02de051d987e0bdaf",
+    "docs/semester-2/gpks-402/unit-02/topic-02.mdx": "5ce3a9a6599e1ef65e73e95346e95ddb277ade775aef69e939c890fac3c43256",
+    "docs/semester-2/gpks-402/unit-02/unit-assessment.mdx": "4be97be6ecd5d09fa8292f0fd570a67454f4e4784fa0da957fcaa6e14b3c4dc7",
+    "docs/semester-2/gpks-402/unit-02/unit-teacher-notes.mdx": "51c8c04c409fcec1f46259cacd75530c6ac8fb991d5f955e2430b1a792f4bca6",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gpks-402/concepts/unit-02.md": "d711440f82d5810db89d952565106dac7c5aeef8c7d74146582b5112446e59b7",
+    "specs/content/gpks-402/content-spec.md": "aa81f32f9c4e877a065714eaa3ffeb0ddae99782973415822f70529d63a5ef02",
+    "specs/content/gpks-402/coverage/unit-02.md": "61c3f76394df0edca56bdbedcda162fed5b319858e34b73eaeb4d3f1db7ec7c7",
+    "specs/content/gpks-402/figures/unit-02.banner.md": "7f3fb9a02f635f7c2acb84f0f705bf79e0b6061c33c9054044fe095f3070a3ef",
+    "specs/content/gpks-402/figures/unit-02.md": "7d53841ed9bfeb9125765c8001019d799aec06c741b1ec1f7712b7b727c4c76e",
+    "specs/content/gpks-402/intake-20261023/evaluation.md": "7ae6ab4ce6b43950ca2af06b76ed786407589995f7f09676352f6413768f5069",
+    "specs/content/gpks-402/intake-20261023/manifest.json": "e633596784c6c1c014eecd580fb32f79e19c18f19df8df5b89540941e03e9811",
+    "specs/content/gpks-402/intake-20261023b/evaluation.md": "cc99eac340dd136b7a62a671e3524ef85a4e165205e722f865a3f388742d8fb3",
+    "specs/content/gpks-402/intake-20261023b/manifest.json": "d6d8c78df7cd8dcc882f3646fba3bf8765100de9c1776c4bd9a3a5f8e1ebd795",
+    "specs/content/gpks-402/intake-20261023c/evaluation.md": "44d74f5c3c7e0d17f957486330f5f057bb3d25959ab2799a64ae463c29d829ba",
+    "specs/content/gpks-402/intake-20261023c/manifest.json": "a3085ca89b3a778a14813bb360e9cd918c8969fd2fe7165594309523ae89ebf2",
+    "specs/content/gpks-402/intake-88/evaluation.md": "d11e18019ca1092850f81ca06456ebeeaa3fb17322ca7e5c8b9374190076860e",
+    "specs/content/gpks-402/intake-88/manifest.json": "8ca51cce91435d07a7b8e33c0795ec080bbd41d8c088e08b8db660fcec45fb26",
+    "specs/content/gpks-402/sources/unit-02.md": "55c30da16c2e87667335f070211147a247db72f7e0d1936849aa01e31ddc122e",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gpks-402/unit-02/fig-U2-1.dark.svg": "ef1428c9893b37b2099088c6aaa7f703eba070b2698a3437df37f4a947712644",
+    "static/img/figures/gpks-402/unit-02/fig-U2-1.svg": "629e88ac0f35267fb88bda481799d671c9465403a0d702bc309773decc267bbf",
+    "static/img/figures/gpks-402/unit-02/fig-U2-2.dark.svg": "969f46b3bf05ed124b5f14590cf36f4aff26dacf8105e67862cdd8cee3e67741",
+    "static/img/figures/gpks-402/unit-02/fig-U2-2.svg": "b18a1a56ed66808b30b3696e0a79dcf7bb506821c401d681dd939bc184bcff58",
+    "static/img/figures/gpks-402/unit-02/fig-U2-3.dark.svg": "7ef957802d32cea6640d53b8de485318fa7b220aa145eea11e7f08f51ac6ba99",
+    "static/img/figures/gpks-402/unit-02/fig-U2-3.svg": "b954932f7cfdefc13140a6cea9b439c1afd5b6e530bd9ac8eb5f2ed4e0d825ea",
+    "static/img/figures/gpks-402/unit-02/fig-U2-4.dark.svg": "7d4b586a72e16bc2fe5c830344304365eecce879f01ede625221d4e2227e86ab",
+    "static/img/figures/gpks-402/unit-02/fig-U2-4.svg": "7574be79a7b7d7ec58df7c345651d1cbb89930d3d58fb1af1f717efd9fa05325",
+    "static/img/figures/gpks-402/unit-02/fig-U2-5.webp": "78c42113df4624e2d7cb477edd7843596f4ee4de3c78c706390c998eeb91cbf7",
+    "static/img/figures/gpks-402/unit-02/fig-U2-6.webp": "377716421d16d0a33afe099b25273b2dc54e0e6bfb494ac7947159b6840fa9ac",
+    "static/img/figures/gpks-402/unit-02/fig-U2-7.webp": "382e3a82f0faf06dfcf011f4212ec0863cd7e1df1a9968360fc2de0afe9c8ec8"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "static/guides/semester-2/gpks-402.pdf Weeks 3 and 4 against specs/content/gpks-402/content-spec.md Unit 2: the same six leaves",
+        "specs/decisions/log.md D-2026-0074: spec approved and confirmed by the owner; course code per G-2026-03"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/source-checks.md",
+        "specs/content/gpks-402/sources/texts/khan-khan-2020-aligarh.md \"From the text (p. 24-26)\"",
+        "docs/semester-2/gpks-402/unit-02/topic-01.mdx:45,61",
+        "docs/semester-2/gpks-402/unit-02/topic-02.mdx:52,55,71,75,77",
+        "specs/content/gpks-402/sources/unit-02.md \"Unverifiable sources\""
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gpks-402/coverage/unit-02.md: U2-01 to U2-06 each have a taught Explanation section, read in full",
+        "Estimated reading 3+24+24+18+8 = 77 minutes against a 65-85 budget; four schematics as planned",
+        "Blueprint item linking Aligarh to the League: ERQ 1 and its Institutional Impact criterion"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/independent-solve.md",
+        "docs/semester-2/gpks-402/unit-02/unit-assessment.mdx:25,81-83,99,132,153,182,240",
+        "docs/semester-2/gpks-402/unit-02/topic-02.mdx:102,129"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/render-review.txt: no skipped headings, missing alt text, page overflow or print clipping; scrolling tables carry tabindex and labels",
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-topic-01.png and desktop-topic-02.png: every figure loaded and legible",
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/measure-figure-text.txt and measure-figure-text-ci-fonts.txt: eight English SVGs clean",
+        "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/limitations.md: print was measured, not captured as an image. Errors in what the figures say are recorded under sources"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gpks-402/unit-02/topic-01.mdx:38,45,47: hard terms explained in place",
+        "Both topics read in full: terms glossed at first use and lists used for sequences. Repository wording in the source caveats is an advisory finding"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "fail",
+      "evidence": [
+        "docs/semester-2/gpks-402/unit-02/topic-02.mdx:52-58 (three phases promised, five given)",
+        "docs/semester-2/gpks-402/unit-02/unit-teacher-notes.mdx:62,83 against docs/semester-2/gpks-402/unit-02/unit-assessment.mdx:115,240",
+        "Both activities are feasible: pair work of 20 and 25 minutes with the needed table printed in the page"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED IN TEXT: the 1875 school and 1877 college are now told apart in MCQ 2 and its key, the ERQ 1 rubric, the activity table, fig-U2-1 and its alt text. fig-U2-2 was missed; see the next finding.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), NOT FULLY REPAIRED: fig-U2-2 still prints \"MAO College (1875)\", in the light and dark files. Topic 2.1, fig-U2-1 and MCQ 2 all date the college to 1877. Repair: \"MAO School (1875), College (1877)\", and check the Urdu versions.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: the 1916 to 1929 interval is thirteen years in topic-02.mdx:62 and unit-teacher-notes.mdx:48; MCQ 10 says more than two decades for 1916 to 1940.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), NOT FULLY REPAIRED: the arithmetic now agrees (446/495 = 90.1%), but the report also asked for the underlying source to be verified, and none is bound. Other references give 429 of 492 (about 87%), 442 of 500 and 425 of 496. The 1937 figure of 106 of 485 is also unsourced; others give 108 or 109. The numbers sit in topic-02.mdx:71 and :77, fig-U2-3, fig-U2-4, the assessment summary, MCQ 9 and its key, and the ERQ 4 rubric. Repair: bind one source, use its count and denominator everywhere, and say that totals vary.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: MCQ 4 option C now says separate electorates and weightage, and the key explains weightage.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: the Worked Example now compares Muslim seats won in both elections, not votes with seats. The counts themselves still need a source.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), NOT FULLY REPAIRED: the unavailable-source declarations now carry attempts, dates and the owner ruling. That is sound for the two print books. It is wrong for Hassan 2020 and Khan & Khan 2020: both have public PDFs, both were readable today, and D-2026-0074 records both being downloaded on 2026-10-23. Repair: read them, bind real passages, remove them from the unverifiable list, and drop \"full text was not available locally\" from topic-01.mdx:45 and topic-02.mdx:52.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED AS FAR AS THE HOST ALLOWS: the crew board and PHRs identify the author and repair jobs. No vendor session ID exists; see limitations.md.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: the live pages, built from identical unit bytes, were inspected at 1280 px and 360 px and measured in A4 print emulation; the tool found no defects.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: all 25 items were solved from the stems before the key was opened (independent-solve.md). All 10 MCQ answers agree.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "LATEST REPORT (b150e2a1), RESOLVED: \"existential crisis\" and \"disenfranchised underclass\" are explained in place and \"magnum opus\" is now \"greatest work\".",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "LATEST REPORT (b150e2a1), NOT FULLY REPAIRED: the ERQ 4 rubric now rewards competing judgements and separates a seat mandate from a referendum. The rest of the unit contradicts it. unit-teacher-notes.mdx:62 and :83 call the 1945-46 elections a \"democratic referendum\"; the assessment summary and MCQ 9 say \"undisputed\"; key 9 and fig-U2-4 say \"undeniable\". topic-02.mdx:129 gives top marks only for \"demonstrating how democratic consensus drove partition\", a fixed conclusion for a task that asks learners to judge. Topic 2.2 never mentions the restricted franchise that ERQ 4 requires. Repair: teach the franchise limit in Topic 2.2, drop those labels and open the summative rubric.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "SOURCES: a bound excerpt is not supported by the article it cites. sources/texts/khan-khan-2020-aligarh.md, \"From the text (p. 24-26)\", says the paper contrasts landlords and theologians with a residential college that produced lawyers, civil servants and journalists who led political mobilisation. The extracted full text has no occurrence of landlord, feudal, theolog-, lawyer, journalist, civil servant, constitutional or Muslim League. topic-01.mdx:61 cites the paper for that claim with no caveat. Repair: delete the passage, bind real quotations, and re-source or remove the claim.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "SOURCES: topic-02.mdx:52 credits a three-phase scheme to scholars \"such as Hassan, 2020\". The full article contains no such scheme and never mentions the Lucknow Pact. Calling it uncorroborated is not enough now that the text can be read. Repair: present the grouping as this textbook's own.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "FACT: topic-02.mdx:55 says Jinnah declared \"This is the parting of the ways\" when Congress rejected the Fourteen Points. The remark followed the Calcutta National Convention of December 1928, before the Fourteen Points of March 1929. Check question 3 (topic-02.mdx:102) and the RRQ 7 mark scheme depend on it. Repair: put the remark after the December 1928 rejection and the Fourteen Points after the remark.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "FACT: topic-02.mdx:75 has Jinnah sworn in as Governor-General on 14 August 1947. The oath was on 15 August 1947. Repair: separate the two dates.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "FACT: unit-assessment.mdx:25 says the Simla Deputation \"secured separate electorates in 1906\". Topic 2.2 and MCQ 4 correctly say it demanded them in 1906, and that the 1909 Act granted them. Repair the summary.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "ASSESSMENT: RRQ 3 asks why Sir Syed advised Muslims against political agitation in the 1880s. Topic 2.1 never teaches that advice, the 1880s context or the Congress, so all three marks rest on untaught content. Repair: add a short sourced passage to Topic 2.1 or replace the item.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "FACT AND CONSISTENCY: topic-02.mdx:55 and the RRQ 7 model answer say the Nehru Report rejected guaranteed Muslim seats in the central legislature. The topic's own table (topic-02.mdx:89) says representation was strictly proportional to population, and references say the Report allowed reserved minority seats on that basis. What it refused was separate electorates, weightage and a one-third share. \"Unitary\" is also a judgement: the Report described a federal form with residuary powers at the centre. Repair the prose, table and key together.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "PEDAGOGY: topic-02.mdx:52 promises three phases between 1906 and 1940 (cooperation, disillusionment, ideological transformation), then lists five numbered periods starting in 1913. A learner cannot match the list to the promise. Repair: say five stages, or group the five under three headings.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "FACT: the Lahore Resolution is said to have been passed on 23 March 1940 (topic-02.mdx:58, fig-U2-4, assessment summary). Banglapedia has it moved on 23 March and adopted on 24 March; others give 23 March, the date Pakistan commemorates. The author should settle this from a bound source. \"Independent sovereign states\" also compresses the wording, which is independent states whose units are autonomous and sovereign.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "topic-02.mdx:71 says the League swept Punjab, Bengal, Sindh, Assam and the minority provinces but leaves out the North-West Frontier Province, where Congress won and the League took 17 of 36 Muslim seats. Learners judging the mandate need that exception.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "fig-U2-4 reads \"won 100% of Central seats and 90.1% of Provincial Muslim seats\". Read literally, the League won every central seat. Write \"all 30 Central Muslim seats\".",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "topic-01.mdx:65 says Shibli Nomani established the Darul Musannefin. It was set up by his disciples in November 1914, days after his death. Say that he planned it.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "The live quiz shows a stray \"---\" after MCQ 10 option D, because the Markdown divider directly after the list is read as part of the option. This is a site parsing issue, or can be avoided by moving the divider.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Notes such as \"a print text not bound locally\" (topic-01.mdx:33, topic-02.mdx:35 and :66) are repository wording. Say in plain words that the authors have not checked the book's text.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "The correct MCQ option is B in six of ten items (1, 3, 6, 7, 9, 10). Spread the positions when the bank is next edited.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "The RRQ 6 model answer adds reduced representation in Punjab and Bengal, which Topic 2.2 does not teach. Add a sentence to the topic.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/render-review.txt"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-content.txt"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/measure-figure-text.txt"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/measure-figure-text-ci-fonts.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/independent-solve.md": "65735c0f280b98960d838209277dda45ea814a44aab3eb22f632a9e743a90e44",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/limitations.md": "05463e16c2904325c09adba250fff0b5c008c539522785e4b5c07af7c1d288e3",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-content.txt": "c9d68c15ab599f00d36ad75248cc34d92a71df2e3f0b167740e68d7c30bf37d3",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-depth-gate.txt": "357141850e05764fb201e9b9618507c2a60f8790a606de94dd0b5d7e3939fe9d",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-docs-sync.txt": "4c6071d42b1ba3ea8e03b42c4530567c5efbec22c65d9420346833aa008d7284",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-figures.txt": "2fe05d7e3c461e8bbee7fad04a79b8db3cc332fbeb97392616b23ede91fd1ccb",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-no-answer-keys.txt": "6d886cda39abc3514794539fbce8495fd14d2c41b6169dc1207affce3ec78b82",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/check-no-em-dash.txt": "8472c9fb23c50725710bbd31fd71917ccbfce56cc321d81fd2b77b93e94d3734",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/measure-figure-text-ci-fonts.txt": "c23b2383fe6d2df2ca20e8ba7fdec0ba77c502403c46a443809a9b19183ec8c3",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/measure-figure-text.txt": "c23b2383fe6d2df2ca20e8ba7fdec0ba77c502403c46a443809a9b19183ec8c3",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/render-review.txt": "1410be10349a4c831a04d357e0da26edce77f7730efb3b0084a3cdec56828004",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/logs/validate-content.txt": "404e78ddd10567d19f249f1bac855ce22611ac0a23546f4a34c60f39b93aa61e",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/manifest.json": "31cc5406a6042ba8522477cb00ec4dac30809338a4e63532b7a6d9d169dbc212",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-index.png": "69830f05efeffe0ba674acad2094b4641759a145a3e08c1ff30cdf9e7c489b47",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-topic-01.png": "11a29892a9da7dd4974cd79c819e6dac7b8d4170502ea2c7d0b5cbb360103ea6",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-topic-02.png": "c5a47885361d966a93ca71eab15208d7b22e4e70b28907c4d39cc8417fd17f17",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-unit-assessment.png": "7e3f695a8afe72796e63e165203a43abc8a7eb687bd05f2884f098865dfbec62",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/desktop-unit-teacher-notes.png": "c9eae0a20a4bb22b6d426487dcb10420bd308080ea26eb94969487e117afffec",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/narrow360-index.png": "1e8e5d69aacd54c9ef910a5a9a26cef23aa2141b0d849e6428a1213bb529c044",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/narrow360-topic-01.png": "a10d05e55e7b694c9e8958a59f862bcf4d31f76d3a9338f31d9a7f07e2996867",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/narrow360-topic-02.png": "92d52783c7711b2547af966b60806fd9e7f46adb5bb9174e0974323ca82f93af",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/narrow360-unit-assessment.png": "7cd4930351eeb9b5f33e7146f08f55dfbb3d242544f192a2dc37ebaa05703d3d",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/narrow360-unit-teacher-notes.png": "da30b4c3cb47f9aaeed809aff595caa92f3d01d4df62692450a38cc4109a54e3",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/render-inspect.json": "72fa1204ba8887e34c48a13fbf7abed98b0105d053953fac9d98d7428b8139a1",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/renders/render-inspect.log": "0dbfe7032addb8b7b7d88487ee4fe5b49f6199105a5bce8fc15b2a899177b0b8",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/source-checks.md": "e4283d28c4dfb1331abd3d21ee351f906e0581bb473ce1815546e284422d1282",
+    "specs/content/gpks-402/reviews/unit-02/G3/crew-gpks-402-u02-review_en-r1/summary.md": "d9a1c112f6675c7561e2bd300c1f81316b4175c8a7d5137153bd8176cb93c32b"
+  }
+}
