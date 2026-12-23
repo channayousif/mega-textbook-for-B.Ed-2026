@@ -1,0 +1,92 @@
+{
+ "course": "GUHQ-301",
+ "unit": 7,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Tajwid",
+     "definition": "The science of reciting the Qur'an with correct phonetics. Its rules fix the articulation points and attributes of every letter, including nasalisation, velarisation and lengthening."
+    },
+    {
+     "term": "Tadabbur",
+     "definition": "Deep reflection on the Qur'an. In classical Islamic scholarship it is the deliberate application of divine principles to real ethical choices, not an abstract daydream."
+    },
+    {
+     "term": "'Amal",
+     "definition": "Righteous practice: the action that deep reflection on the Qur'an is meant to produce in daily life."
+    },
+    {
+     "term": "Tafsir",
+     "definition": "The scholarly explanation of the Qur'an, consulted with context to confirm historical occasions, thematic connections and scholarly consensus."
+    },
+    {
+     "term": "Tri-literal root",
+     "definition": "The three-letter root from which the vast majority of Quranic vocabulary is derived, mapped onto regular morphological templates."
+    },
+    {
+     "term": "Awzan",
+     "definition": "The regular morphological templates onto which words built from tri-literal roots are mapped in Quranic Arabic."
+    },
+    {
+     "term": "Formal equivalence",
+     "definition": "Literal word-by-word translation that preserves the exact lexical equivalent and grammatical order of the Arabic, forcing the translator to account for every particle, pronoun and case ending."
+    },
+    {
+     "term": "Dynamic equivalence",
+     "definition": "Meaning-based translation that captures the complete sense, idiomatic flow and emotional weight in natural target language while staying faithful to grammar and tafsir."
+    },
+    {
+     "term": "Waqf lazim",
+     "definition": "The mandatory stop mark (mim, مـ) in the Quranic text. Pausing there prevents the following clause from being misinterpreted."
+    },
+    {
+     "term": "Waqf mamnu'",
+     "definition": "The do-not-pause mark (la, لا). Pausing there would break a dependent grammatical structure, such as separating an adjective from its noun or a verb from its subject."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تجوید",
+     "definition": "قرآن مجید کو درست صوتیات کے ساتھ پڑھنے کا علم۔ اس کے قواعد ہر حرف کے مخرج اور صفات متعین کرتے ہیں، جن میں غنہ، تفخیم اور مد شامل ہیں۔"
+    },
+    {
+     "term": "تدبر",
+     "definition": "قرآن میں گہرا غور و فکر۔ کلاسیکی اسلامی روایت میں یہ الٰہی اصولوں کا روزمرہ اخلاقی فیصلوں پر شعوری اطلاق ہے، کوئی خیالی خواب نہیں۔"
+    },
+    {
+     "term": "عمل",
+     "definition": "صالح عمل: وہ نیک کردار جس کی طرف قرآن میں تدبر لے جاتا ہے اور جو روزمرہ زندگی میں ظاہر ہوتا ہے۔"
+    },
+    {
+     "term": "تفسیر",
+     "definition": "قرآن کی علمی وضاحت، جس سے سیاق کے ساتھ رجوع کر کے تاریخی اسبابِ نزول، سورت کے موضوع اور اہلِ علم کے فہم کی توثیق کی جاتی ہے۔"
+    },
+    {
+     "term": "سہ حرفی مادہ",
+     "definition": "وہ تین حروف کا مادہ جس سے قرآنی ذخیرۂ الفاظ کی بھاری اکثریت باقاعدہ صرفی اوزان پر ڈھل کر اخذ کی گئی ہے۔"
+    },
+    {
+     "term": "اوزان",
+     "definition": "وہ باقاعدہ صرفی وزن یا سانچے جن پر سہ حرفی مادوں سے بننے والے قرآنی الفاظ ڈھلتے ہیں۔"
+    },
+    {
+     "term": "تحت اللفظی مطابقت",
+     "definition": "لفظ بہ لفظ تحت اللفظی ترجمہ جو عربی الفاظ کے عین لغوی متبادل اور گرامر کی ترتیب برقرار رکھتا ہے، اور ہر حرف، ضمیر اور اعرابی علامت کا حساب مانگتا ہے۔"
+    },
+    {
+     "term": "با محاورہ فہمی ترجمہ",
+     "definition": "با محاورہ اور فہمی ترجمہ جو جملے کے مجموعی مفہوم، محاوراتی روانی اور تاثر کو ہدف زبان کے فطری اسلوب میں ادا کرتا ہے، بشرطیکہ قواعد اور تفسیر کی حدود کا پابند رہے۔"
+    },
+    {
+     "term": "وقفِ لازم",
+     "definition": "قرآنی متن میں لازمی وقف کی علامت (میم، مـ)۔ یہاں ٹھہرنا بعد کے جملے سے مل کر معنی میں بگاڑ پیدا ہونے سے بچاتا ہے۔"
+    },
+    {
+     "term": "وقفِ ممنوع",
+     "definition": "وہ علامت جہاں رکنا ممنوع ہے (لا)۔ یہاں رکنے سے باہم جڑی نحوی ترکیب ٹوٹ جاتی ہے، جیسے صفت کو موصوف سے یا فعل کو اس کے فاعل سے الگ کرنا۔"
+    }
+   ]
+  }
+ }
+}
