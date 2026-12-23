@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-301/crew-guhq-301-u02-flashcards.misc.prompt.md
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/guhq-301/unit-02.json
 tests:
@@ -57,25 +58,26 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-301-u02-repair_en, repair_en, qwen) render-review stays exit 1 until `scripts/render-inspect.mjs` scrolls before reading naturalWidth and probes the real `.webp` src (or the owner rules otherwise) - do not "repair" fig-U2-10..13 or fig-U2-6.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the bilingual flashcard deck for GUHQ-301 Unit 2 (topics 1-4) at specs/studio/flashcards/guhq-301/unit-02.json and regenerated specs/studio/flashcards-needed.json.
+Authored the bilingual GUHQ-301 Unit 2 flashcard deck (9/10/8/8 cards) and removed the unit from specs/studio/flashcards-needed.json.
 
 ## Outcome
 
 - Impact: flashcards for GUHQ-301 Unit 2 by opencode (attempt 1).
-- Tests: npm run check:content run in the job worktree after build:content-status.
-- Files: 2 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added specs/studio/flashcards/guhq-301/unit-02.json and removed guhq-301/2 from specs/studio/flashcards-needed.json.
+- Shipped / changed: Authored the bilingual GUHQ-301 Unit 2 flashcard deck (9/10/8/8 cards) and removed the unit from specs/studio/flashcards-needed.json.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - No terminology.csv pair existed for the unit 2 terms, so Urdu card terms follow the Urdu topic wording.
+  - No terminology.csv pair existed for these terms, so Urdu card terms follow the Urdu topic wording.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
