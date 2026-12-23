@@ -1,0 +1,146 @@
+{
+ "course": "GUHQ-301",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Nominal sentence (jumlah ismiyyah)",
+     "definition": "A sentence that begins with a noun. It has two main parts, the mubtada' and the khabar, which together make a complete statement."
+    },
+    {
+     "term": "Mubtada'",
+     "definition": "The noun the sentence opens about, usually the first word. In 2:2 it is dhalika (\"that\")."
+    },
+    {
+     "term": "Khabar",
+     "definition": "The predicate that completes the news about the mubtada'. In 2:2 it is al-kitabu (\"the Book\")."
+    },
+    {
+     "term": "Verbal sentence (jumlah fi'liyyah)",
+     "definition": "A sentence that begins with a verb. Its main part is the fi'l, the verb."
+    },
+    {
+     "term": "Fi'l",
+     "definition": "The verb, the main part of a verbal sentence. It comes first in the default order."
+    },
+    {
+     "term": "Fa'il",
+     "definition": "The one who does the action, in the nominative. It may be a hidden pronoun inside the verb, as in an imperative."
+    },
+    {
+     "term": "Maf'ul bihi",
+     "definition": "The object of the verb, in the accusative, when the verb takes one."
+    },
+    {
+     "term": "Word order",
+     "definition": "The parts of a sentence have a normal order, but Arabic can move a part forward. A word moved forward usually gains emphasis or restriction, as with iyyaka in 1:5."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسمی جملہ (جملہ اسمیہ)",
+     "definition": "وہ جملہ جو کسی اسم سے شروع ہو۔ اس کے دو بڑے حصے مبتدأ اور خبر ہیں، جو مل کر ایک مکمل بیان بناتے ہیں۔"
+    },
+    {
+     "term": "مبتدأ",
+     "definition": "وہ اسم جس کے بارے میں جملہ شروع ہوتا ہے، عموماً پہلا لفظ۔ 2:2 میں یہ ذٰلِكَ (\"وہ\") ہے۔"
+    },
+    {
+     "term": "خبر",
+     "definition": "وہ حصہ جو مبتدأ کے بارے میں بات مکمل کرتا ہے۔ 2:2 میں یہ ٱلْكِتَـٰبُ (\"کتاب\") ہے۔"
+    },
+    {
+     "term": "فعلی جملہ (جملہ فعلیہ)",
+     "definition": "وہ جملہ جو کسی فعل سے شروع ہو۔ اس کا بنیادی حصہ فعل ہے۔"
+    },
+    {
+     "term": "فعل",
+     "definition": "فعلی جملے کا بنیادی حصہ۔ معمول کی ترتیب میں یہ سب سے پہلے آتا ہے۔"
+    },
+    {
+     "term": "فاعل",
+     "definition": "کام کرنے والا، جو حالتِ رفع میں ہوتا ہے۔ یہ فعل کے اندر چھپی ہوئی ضمیر بھی ہو سکتا ہے، جیسے فعلِ امر میں۔"
+    },
+    {
+     "term": "مفعول بہ",
+     "definition": "فعل کا مفعول، جو حالتِ نصب میں ہوتا ہے، جب فعل کا کوئی مفعول ہو۔"
+    },
+    {
+     "term": "لفظوں کی ترتیب",
+     "definition": "جملے کے اجزا کی ایک معمول کی ترتیب ہوتی ہے، لیکن عربی کسی جز کو آگے لا سکتی ہے۔ آگے لائے گئے لفظ کو عموماً تاکید یا حصر حاصل ہو جاتا ہے، جیسے 1:5 میں إِيَّاكَ۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Conditional sentence (jumlah sharṭiyyah)",
+     "definition": "A sentence that joins two clauses: the condition, which must happen, and the result, which follows from it."
+    },
+    {
+     "term": "Condition (sharṭ)",
+     "definition": "The first clause of a conditional sentence: the thing that must happen."
+    },
+    {
+     "term": "Result (jawab sharṭ)",
+     "definition": "The second clause of a conditional sentence: what follows from the condition. It often begins with the linking particle fa (\"so\")."
+    },
+    {
+     "term": "Condition word",
+     "definition": "A word that introduces the condition. It can be a particle, such as in or law, or a noun, such as man, ma, mata and aynama."
+    },
+    {
+     "term": "Linking fa",
+     "definition": "A particle that often begins the result and joins it to the condition, as in fa-ktubuhu (\"so write it down\") in 2:282."
+    },
+    {
+     "term": "Passive verb (fi'l mabni lil-majhul)",
+     "definition": "A verb whose doer is not named. The one the action happens to takes the doer's place."
+    },
+    {
+     "term": "Na'ib fa'il",
+     "definition": "The stand-in for the doer in a passive sentence: the one the action happens to. In 99:1 it is al-ardu (\"the earth\")."
+    },
+    {
+     "term": "Sentence skeleton",
+     "definition": "A reading tool for long verses: before translating word by word, ask what type of sentence it is, what its parts are, whether there is a condition and result, and whether any verb is passive."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شرطیہ جملہ (جملہ شرطیہ)",
+     "definition": "وہ جملہ جو دو حصوں کو جوڑتا ہے: شرط، جس کا ہونا ضروری ہے، اور جواب، جو اس کے نتیجے میں ہوتا ہے۔"
+    },
+    {
+     "term": "شرط",
+     "definition": "شرطیہ جملے کا پہلا حصہ: وہ بات جس کا ہونا ضروری ہے۔"
+    },
+    {
+     "term": "جواب (جوابِ شرط)",
+     "definition": "شرطیہ جملے کا دوسرا حصہ: وہ جو شرط کے نتیجے میں ہوتا ہے۔ یہ اکثر جوڑنے والے حرف فَ (\"تو\") سے شروع ہوتا ہے۔"
+    },
+    {
+     "term": "حرفِ شرط",
+     "definition": "وہ لفظ جو شرط کو شروع کرتا ہے۔ یہ کوئی حرف ہو سکتا ہے، جیسے إِنْ یا لَوْ، یا کوئی اسم، جیسے مَنْ، مَا، مَتَى اور أَيْنَمَا۔"
+    },
+    {
+     "term": "جوڑنے والا فَ",
+     "definition": "وہ حرف جو اکثر جواب کو شروع کرتا ہے اور اسے شرط سے جوڑتا ہے، جیسے 2:282 میں فَٱكْتُبُوهُ (\"تو اسے لکھ لو\")۔"
+    },
+    {
+     "term": "مجہول فعل",
+     "definition": "وہ فعل جس کے فاعل کا نام نہیں لیا جاتا۔ جس پر عمل واقع ہوتا ہے، وہ فاعل کی جگہ لے لیتا ہے۔"
+    },
+    {
+     "term": "نائب فاعل",
+     "definition": "مجہول جملے میں فاعل کا قائم مقام: وہ جس پر عمل واقع ہوتا ہے۔ 99:1 میں یہ ٱلْأَرْضُ (\"زمین\") ہے۔"
+    },
+    {
+     "term": "جملے کا ڈھانچا",
+     "definition": "طویل آیت پڑھنے کا ایک اوزار: لفظ بہ لفظ ترجمے سے پہلے پوچھیں کہ جملہ کس قسم کا ہے، اس کے اجزا کیا ہیں، کیا شرط اور جواب ہے، اور کیا کوئی فعل مجہول ہے۔"
+    }
+   ]
+  }
+ }
+}
