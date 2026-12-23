@@ -79,7 +79,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 9 | G6 assets | ▢ | | |
 | Unit 9 | G7 publish | ▢ | | |
 | Unit 10 | G1 unit-spec | ▢ | | guide Chapter 10; intake re-evaluation advised (D-2026-0070) |
-| Unit 10 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-10/G2/20261127T191013748Z-gates.json |
+| Unit 10 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-10/G2/20261223T143527618Z-gates.json |
 | Unit 10 | G3 en-review | ▢ | | |
 | Unit 10 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localized SVG pairs prepared from ed514d03; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and rendered inspection pending; see reviews/unit-10/translation-validation/handoff.md. |
 | Unit 10 | G5 ur-review | ▢ | | |
@@ -240,3 +240,4 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 6 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▣ | agent:agy2-g3-reviewer | Advisory escalation (cycle 2): specs/content/gqur-301/reviews/unit-05/G3/4b29c7ba-1202-4644-bde3-2b9cf56f6466.json; prior RRQ 6, RRQ 7, Topic 5.1 Lane Chapter 3, solve-before-key, and live render inspection (SHA 988f5feec059889177b22f43863d87fffa0f5e85, 0 defects) verified resolved; coverage, assessment, accessibility, readability, pedagogy pass; escalated on open G1 under D-2026-0070, missing bound openstax-stats Sections 2.5-2.6 excerpt in sources/texts/, and unsupplied author_run_id. G3 remains open and unsigned. |
 | Unit 8 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 10 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
