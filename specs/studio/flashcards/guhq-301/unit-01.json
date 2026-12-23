@@ -1,0 +1,162 @@
+{
+  "course": "GUHQ-301",
+  "unit": 1,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Quranic Arabic",
+          "definition": "The Arabic language exactly as it is used in the text of the Holy Qur'an. It is the central text of Classical Arabic and yet distinct from it."
+        },
+        {
+          "term": "Classical Arabic",
+          "definition": "The literary Arabic of the early centuries of Islam and the century just before it. It includes pre-Islamic poetry, the Qur'an, Hadith, early histories and the first grammar books."
+        },
+        {
+          "term": "Modern Standard Arabic",
+          "definition": "The Arabic taught in Arab schools and used for news and books. It keeps much of the old grammar but has a modern vocabulary for things like trains and computers."
+        },
+        {
+          "term": "Reflection (tadabbur)",
+          "definition": "Thinking carefully about what a verse says and what it asks of us. Nobody can reflect on words they do not understand."
+        },
+        {
+          "term": "Memorising (hifz)",
+          "definition": "Learning the Qur'an by heart. It is a valuable act of worship, but it is a different skill from understanding."
+        },
+        {
+          "term": "Nazira",
+          "definition": "Reading the Qur'an with correct pronunciation. It is a valuable act of worship, but it is a different skill from understanding."
+        },
+        {
+          "term": "Guidance",
+          "definition": "One of the four reasons for understanding the Qur'an: the Qur'an calls itself a guidance for those conscious of Allah, and guidance helps only when we know what it says."
+        },
+        {
+          "term": "Prayer",
+          "definition": "One of the four reasons for understanding the Qur'an: al-Fatiha is recited in every rak'ah, and knowing its meaning turns a memorised sound into a conscious promise."
+        },
+        {
+          "term": "Muʿallaqāt",
+          "definition": "The famous long odes of pre-Islamic poetry, part of the Classical Arabic literary tradition."
+        }
+      ],
+      "ur": [
+        {
+          "term": "قرآنی عربی",
+          "definition": "عربی زبان، ٹھیک اسی طرح جیسے وہ قرآنِ مجید کے متن میں استعمال ہوئی ہے۔ یہ کلاسیکی عربی کا مرکزی متن ہے اور پھر بھی اس سے ممتاز ہے۔"
+        },
+        {
+          "term": "کلاسیکی عربی",
+          "definition": "اسلام کی ابتدائی صدیوں اور اس سے ٹھیک پہلے کی صدی کی ادبی عربی۔ اس میں قبل از اسلام شاعری، قرآن، حدیث، ابتدائی تواریخ اور قواعد کی اولین کتابیں شامل ہیں۔"
+        },
+        {
+          "term": "جدید معیاری عربی",
+          "definition": "وہ عربی جو عرب اسکولوں میں پڑھائی جاتی ہے اور خبروں و کتابوں میں استعمال ہوتی ہے۔ اس میں پرانے قواعد کا بڑا حصہ باقی ہے لیکن ریل گاڑی اور کمپیوٹر جیسی چیزوں کے لیے جدید ذخیرۂ الفاظ ہے۔"
+        },
+        {
+          "term": "غور و فکر (تدبّر)",
+          "definition": "اس بات پر دھیان سے سوچنا کہ آیت کیا کہتی ہے اور ہم سے کیا چاہتی ہے۔ جو الفاظ سمجھ میں نہ آئیں، ان پر کوئی غور نہیں کر سکتا۔"
+        },
+        {
+          "term": "حفظ",
+          "definition": "قرآن کو زبانی یاد کرنا۔ یہ ایک قیمتی عبادت ہے، لیکن یہ سمجھنے سے الگ مہارت ہے۔"
+        },
+        {
+          "term": "ناظرہ",
+          "definition": "قرآن کو درست تلفظ کے ساتھ پڑھنا۔ یہ ایک قیمتی عبادت ہے، لیکن یہ سمجھنے سے الگ مہارت ہے۔"
+        },
+        {
+          "term": "ہدایت",
+          "definition": "قرآن کو سمجھنے کی چار وجوہات میں سے ایک: قرآن خود کو اللہ کا شعور رکھنے والوں کے لیے ہدایت کہتا ہے، اور ہدایت اسی وقت کام آتی ہے جب ہمیں معلوم ہو کہ وہ کیا کہتی ہے۔"
+        },
+        {
+          "term": "نماز",
+          "definition": "قرآن کو سمجھنے کی چار وجوہات میں سے ایک: ہر رکعت میں الفاتحہ پڑھی جاتی ہے، اور معنی جاننے سے ایک رٹی ہوئی آواز ایک شعوری وعدہ بن جاتی ہے۔"
+        },
+        {
+          "term": "معلّقات",
+          "definition": "قبل از اسلام شاعری کے مشہور طویل قصیدے، جو کلاسیکی عربی ادب کا حصہ ہیں۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Tajwid",
+          "definition": "The set of rules for reciting the Qur'an correctly. It describes where each letter is produced and the qualities of its sound."
+        },
+        {
+          "term": "Makhraj",
+          "definition": "The exact place in the throat or mouth where a letter is produced."
+        },
+        {
+          "term": "Ṣifāt",
+          "definition": "The qualities of a letter's sound, described in tajwid."
+        },
+        {
+          "term": "Root (jadhr)",
+          "definition": "Usually three consonants that carry a core meaning. Most Arabic words are built on a root."
+        },
+        {
+          "term": "Word pattern (wazn)",
+          "definition": "A fixed frame of vowels and sometimes extra letters into which a root is placed. Each pattern adds its own meaning."
+        },
+        {
+          "term": "Root-and-pattern system",
+          "definition": "The system in which a root carries a core meaning and a pattern adds its own meaning, so Arabic words come in families."
+        },
+        {
+          "term": "Fāʿil",
+          "definition": "A word pattern meaning the one who does the action, as in kātib, a writer, from the root k-t-b."
+        },
+        {
+          "term": "Family of words",
+          "definition": "The group of words built from one root. Learning one root gives you a whole family of words at once."
+        },
+        {
+          "term": "Frequent Qur'anic expressions",
+          "definition": "Phrases that come back again and again in the Qur'an. Learning them as whole phrases gives a reader quick footholds in any passage."
+        }
+      ],
+      "ur": [
+        {
+          "term": "تجوید",
+          "definition": "قرآن کو درست پڑھنے کے قواعد کا مجموعہ۔ یہ ہر حرف کے نکلنے کی جگہ اور اس کی آواز کی کیفیات بیان کرتی ہے۔"
+        },
+        {
+          "term": "مخرج",
+          "definition": "وہ ٹھیک جگہ حلق یا منہ میں جہاں سے ایک حرف نکلتا ہے۔"
+        },
+        {
+          "term": "صفات",
+          "definition": "تجوید میں بیان کردہ حرف کی آواز کی کیفیات۔"
+        },
+        {
+          "term": "مادّہ (جذر)",
+          "definition": "عموماً تین حروفِ صحیح جو ایک بنیادی معنی رکھتے ہیں۔ اکثر عربی الفاظ ایک مادّے پر بنتے ہیں۔"
+        },
+        {
+          "term": "وزن",
+          "definition": "حرکات کا، اور کبھی کبھی اضافی حروف کا، ایک مقررہ سانچا جس میں مادّہ رکھا جاتا ہے۔ ہر وزن اپنا معنی بڑھاتا ہے۔"
+        },
+        {
+          "term": "مادّہ اور وزن کا نظام",
+          "definition": "وہ نظام جس میں ایک مادّہ بنیادی معنی رکھتا ہے اور ایک وزن اپنا معنی بڑھاتا ہے، اس لیے عربی الفاظ خاندانوں میں آتے ہیں۔"
+        },
+        {
+          "term": "فاعل",
+          "definition": "وہ وزن جس کا مطلب ہے کام کرنے والا، جیسے مادّہ ک ت ب سے کَاتِب، یعنی لکھنے والا۔"
+        },
+        {
+          "term": "الفاظ کا خاندان",
+          "definition": "ایک ہی مادّے سے بنے الفاظ کا گروہ۔ ایک مادّہ سیکھنے سے آپ کو الفاظ کا پورا خاندان ایک ساتھ مل جاتا ہے۔"
+        },
+        {
+          "term": "کثرت سے آنے والے قرآنی جملے",
+          "definition": "وہ جملے جو قرآن میں بار بار آتے ہیں۔ انہیں پورے جملوں کی صورت میں سیکھنے سے قاری کو کسی بھی حصے میں جلدی قدم جمانے کی جگہ مل جاتی ہے۔"
+        }
+      ]
+    }
+  }
+}
