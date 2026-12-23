@@ -304,7 +304,7 @@ const config: Config = {
   plugins: [
     // Feature 034 T020 (#807): pages without an Urdu file, for the language toggle and callout.
     './src/plugins/urdu-pages.mjs',
-    // #991: preload the first-screen fonts, the Urdu ones only on /ur/.
+    // #991: preload the heading font on English pages.
     './src/plugins/font-preload.mjs',
     ['./src/plugins/deferred-gtag.mjs', { trackingID: 'G-2DCL2X01DL' }],
     /**

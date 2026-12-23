@@ -15,10 +15,10 @@ describe('homepage weight (#995, #991)', () => {
     expect(() => stopLinkPrefetch({})).not.toThrow();
   });
 
-  it('preloads the Urdu fonts only on the Urdu build', () => {
+  it('preloads the heading font on English pages and nothing on Urdu ones', () => {
     const names = (l) => preloadPaths(process.cwd(), l).map((p) => p.replace(/^assets\/fonts\/(.*)-[0-9a-f]{16,}\.woff2$/, '$1'));
     expect(names('en')).toEqual(['Nunito-latin-variable']);
-    expect(names('ur')).toEqual(['NotoNastaliqUrdu-Regular', 'NotoNaskhArabic-arabic-variable', 'Nunito-latin-variable']);
+    expect(names('ur')).toEqual([]);
   });
 
   it('keeps the English-page Urdu fonts tiny and lists every word set in them', () => {

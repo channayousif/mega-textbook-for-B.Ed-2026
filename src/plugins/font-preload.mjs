@@ -1,6 +1,7 @@
 /**
- * Preload the fonts the first screen needs (#991): Nunito on every page, the two Urdu faces only on
- * the Urdu build. Webpack renames each font to include a content hash, so the name is worked out the
+ * Preload the English heading font, Nunito, on English pages (#991). Urdu pages preload nothing: they
+ * do not use Nunito, and preloading the two Urdu fonts (248 KB) was measured to delay the first text
+ * by about 0.35 s at 200 KB/s, because the fonts then compete with the stylesheet. Webpack renames each font to include a content hash, so the name is worked out the
  * same way webpack does, and the build fails if a preload would point at a file that is not there.
  */
 import { existsSync, readFileSync, realpathSync } from 'node:fs';
@@ -12,11 +13,10 @@ const require = createRequire(import.meta.url);
 const { interpolateName } = createRequire(realpathSync(require.resolve('file-loader/package.json')))('loader-utils');
 
 const LATIN = ['Nunito-latin-variable.woff2'];
-const URDU = ['NotoNastaliqUrdu-Regular.woff2', 'NotoNaskhArabic-arabic-variable.woff2'];
 
 /** Built path of each font to preload for a locale, relative to the site's base URL. */
 export function preloadPaths(siteDir, locale) {
-  return (locale === 'ur' ? [...URDU, ...LATIN] : LATIN).map((name) => interpolateName(
+  return (locale === 'ur' ? [] : LATIN).map((name) => interpolateName(
     { resourcePath: join(siteDir, 'static/fonts', name) },
     'assets/fonts/[name]-[contenthash].[ext]',
     { content: readFileSync(join(siteDir, 'static/fonts', name)) },

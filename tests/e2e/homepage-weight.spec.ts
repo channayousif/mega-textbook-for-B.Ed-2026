@@ -11,12 +11,11 @@ test('the English homepage loads no full Urdu font and prefetches no other page'
   await expect(page.locator('link[rel="prefetch"]')).toHaveCount(0);
 });
 
-for (const [path, urdu] of [['/', false], ['/ur/', true]] as const) {
-  test(`preloaded fonts exist and are used on ${path}`, async ({ page, request }) => {
+for (const [path, count] of [['/', 1], ['/ur/', 0]] as const) {
+  test(`preloaded fonts exist on ${path}`, async ({ page, request }) => {
     await page.goto(path);
     const hrefs = await page.locator('link[rel="preload"][as="font"]').evaluateAll((els) => els.map((e) => (e as HTMLLinkElement).href));
-    expect(hrefs.some((h) => h.includes('Nunito'))).toBe(true);
-    expect(hrefs.some((h) => h.includes('NotoNastaliqUrdu-Regular'))).toBe(urdu);
+    expect(hrefs).toHaveLength(count);
     for (const h of hrefs) expect((await request.get(h)).ok()).toBe(true);
   });
 }
