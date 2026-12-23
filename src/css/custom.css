@@ -429,7 +429,7 @@ html[data-high-contrast] .theme-doc-markdown a {
 .pagination-nav__link {
   padding: 1rem 1.25rem;
   border-radius: 10px;
-  border-color: var(--ifm-color-emphasis-300);
+  border-color: var(--control-border);
   transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
