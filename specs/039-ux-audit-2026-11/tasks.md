@@ -25,7 +25,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 2 | Area: auth | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W6; `src/pages/app/signup.tsx:100-151`, `src/pages/app/reset.tsx:116`
   - Done when: both pages have an eye toggle, an "at least 8 characters" helper, inline validation before submit, a "By creating an account you agree to Terms & Privacy" line linking both pages, a Google button with the G mark and an "or" divider, and one-line consequences for the Student and Teacher roles; English and Urdu; an e2e covers the toggle and the consent links.
-- [ ] T005 Preload the critical fonts (#991)
+- [x] T005 Preload the critical fonts (#991)
   - Stage: 2 | Area: performance | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W7; `docusaurus.config.ts:208-219` (no preload), `src/css/tokens.css:7-21` (swap and unicode-range already set)
   - Done when: the Nunito latin face is preloaded on every page and the Urdu faces only on `/ur/`; `font-display: swap` is unchanged; before and after FCP for the English and Urdu home is recorded in the PR on a fast connection and on slow-3G.
