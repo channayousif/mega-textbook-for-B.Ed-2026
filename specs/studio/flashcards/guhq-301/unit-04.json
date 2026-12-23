@@ -1,0 +1,248 @@
+{
+  "course": "GUHQ-301",
+  "unit": 4,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Tajwid",
+          "definition": "The set of rules for reciting the Qur'an. Abdelfattah, Khalil and Abbas (2025) describe it as precise enough that a computer can check a recitation against it."
+        },
+        {
+          "term": "Makhraj",
+          "definition": "The particular place in the mouth or throat from which an Arabic letter is produced. Merging letters such as ع and alif, or ق and ک, can change a word."
+        },
+        {
+          "term": "Sukun",
+          "definition": "A sign on a letter meaning the letter has no vowel."
+        },
+        {
+          "term": "Shadda",
+          "definition": "A sign meaning the letter is doubled. Reading إِنَّ with the doubled nūn is not the same as reading inā without it."
+        },
+        {
+          "term": "Waqf",
+          "definition": "The pause marks in the Qur'an. Stopping in the middle of a sentence can cut a verb from its object, as when 103:2 is read up to 'Indeed, mankind' and left with a confused pause."
+        },
+        {
+          "term": "Uthmani text",
+          "definition": "The text in your mushaf as the script spells it. Do not add or drop a letter, and do not 'correct' its spellings."
+        },
+        {
+          "term": "Word-by-word translation",
+          "definition": "A way of seeing the skeleton of a verse by giving each word its meaning and grammar in the Arabic order. Its five steps are read, split, look up, order and check."
+        },
+        {
+          "term": "Quranic Arabic Corpus",
+          "definition": "A resource that gives the root and the part of speech of each Qur'anic word. A dictionary gives the meaning."
+        },
+        {
+          "term": "Qāri",
+          "definition": "A person who has mastered recitation. A trainee does not need to be a qāri, but a careful reader can hear when a pupil has dropped a letter or merged two."
+        }
+      ],
+      "ur": [
+        {
+          "term": "تجوید",
+          "definition": "قرآن کی تلاوت کے قواعد کا مجموعہ۔ Abdelfattah، Khalil اور Abbas (2025) اسے اتنے دقیق قواعد بتاتے ہیں کہ کمپیوٹر کسی تلاوت کو ان کی کسوٹی پر جانچ سکتا ہے۔"
+        },
+        {
+          "term": "مخرج",
+          "definition": "منہ یا حلق کی وہ خاص جگہ جہاں سے عربی حرف ادا ہوتا ہے۔ ع اور الف، یا ق اور ک جیسے حروف کو ملانے سے لفظ بدل سکتا ہے۔"
+        },
+        {
+          "term": "سکون",
+          "definition": "حرف پر لگی علامت جس کا مطلب ہے کہ حرف پر کوئی حرکت نہیں۔"
+        },
+        {
+          "term": "تشدید",
+          "definition": "وہ علامت جس کا مطلب ہے کہ حرف دوہرا ادا ہوتا ہے۔ إِنَّ کو نون کی تشدید کے ساتھ پڑھنا اور تشدید کے بغیر پڑھنا ایک بات نہیں۔"
+        },
+        {
+          "term": "وقف",
+          "definition": "قرآن میں رکنے کی علامات۔ جملے کے بیچ میں رک جانا فعل کو اس کے مفعول سے کاٹ سکتا ہے، جیسے 103:2 کو بے شک انسان تک پڑھ کر الجھن سے رک جانا۔"
+        },
+        {
+          "term": "عثمانی متن",
+          "definition": "آپ کے مصحف کا متن جیسے رسم الخط میں لکھا ہے۔ نہ کوئی حرف بڑھائیں نہ گھٹائیں، اور اس کی ہجے درست کرنے کی کوشش نہ کریں۔"
+        },
+        {
+          "term": "لفظ بہ لفظ ترجمہ",
+          "definition": "کسی آیت کا ڈھانچہ دیکھنے کا طریقہ، جس میں عربی ترتیب میں ہر لفظ کا معنی اور نحوی حیثیت دی جاتی ہے۔ اس کے پانچ مراحل ہیں: پڑھیں، تقسیم کریں، تلاش کریں، ترتیب دیں، جانچیں۔"
+        },
+        {
+          "term": "Quranic Arabic Corpus",
+          "definition": "ایک ذریعہ جو ہر قرآنی لفظ کا مادّہ اور کلمے کی قسم بتاتا ہے۔ لغت معنی بتاتی ہے۔"
+        },
+        {
+          "term": "قاری",
+          "definition": "وہ شخص جو تلاوت میں مہارت رکھتا ہو۔ زیرِ تربیت استاد کا قاری ہونا ضروری نہیں، مگر احتیاط سے پڑھنے والا سن لیتا ہے کہ شاگرد نے کوئی حرف چھوڑا یا دو کو ایک کر دیا۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Meaning-based translation",
+          "definition": "Translation that carries the message of a verse into natural English or Urdu, even when the word order has to change. It asks what the verse says to someone who does not know Arabic."
+        },
+        {
+          "term": "Formal equivalence",
+          "definition": "Eugene Nida's term for a translation that keeps the form and content of the source."
+        },
+        {
+          "term": "Dynamic equivalence",
+          "definition": "Eugene Nida's term for a translation that aims at the same effect on the reader."
+        },
+        {
+          "term": "Literal rendering",
+          "definition": "A translation that keeps the Arabic word order and the Arabic words as closely as possible. It is honest about the Arabic, but it is stiff."
+        },
+        {
+          "term": "Interpretive rendering",
+          "definition": "A translation that puts the meaning into idiomatic English and may explain what the Arabic leaves implicit. It carries the spiritual effect and the functional meaning for the reader."
+        },
+        {
+          "term": "Spectrum of translation",
+          "definition": "Al-Hilali's (2026) finding that every translation lies between fully literal and fully interpretive. No translation is fully one or the other, so a careful reader compares translations."
+        },
+        {
+          "term": "Key words",
+          "definition": "The words a passage turns on. A key word repeats, and it carries the theme; find them and you can say what the passage is about in one sentence."
+        },
+        {
+          "term": "Shared phrase",
+          "definition": "A phrase repeated at the start of several verses that links them, such as wa-min sharri in Surah al-Falaq. Each verse adds one evil, and every list hangs on the refuge asked for in verse 1."
+        },
+        {
+          "term": "Verse connections",
+          "definition": "The links between the verses of one passage: shared phrases, pronouns pointing back, and movement from one idea to the next. A verse cannot be fully understood alone."
+        }
+      ],
+      "ur": [
+        {
+          "term": "معنی محور ترجمہ",
+          "definition": "وہ ترجمہ جو کسی آیت کا پیغام فطری انگریزی یا اردو میں پہنچاتا ہے، چاہے الفاظ کی ترتیب بدلنی پڑے۔ یہ پوچھتا ہے کہ آیت عربی نہ جاننے والے سے کیا کہہ رہی ہے۔"
+        },
+        {
+          "term": "صوری مساوات",
+          "definition": "Eugene Nida کی اصطلاح، ایسا ترجمہ جو ماخذ کی شکل اور مواد دونوں برقرار رکھتا ہے۔"
+        },
+        {
+          "term": "حرکی مساوات",
+          "definition": "Eugene Nida کی اصطلاح، ایسا ترجمہ جس کا ہدف قاری پر وہی اثر پیدا کرنا ہے۔"
+        },
+        {
+          "term": "لفظی ترجمہ",
+          "definition": "ایسا ترجمہ جو عربی الفاظ کی ترتیب اور خود عربی الفاظ کے جتنا ممکن ہو قریب رہتا ہے۔ یہ عربی کے ساتھ دیانت دار ہے، مگر اکڑا ہوا لگتا ہے۔"
+        },
+        {
+          "term": "تفسیری ترجمہ",
+          "definition": "ایسا ترجمہ جو معنی کو محاوراتی انگریزی میں ڈھالتا ہے اور وہ بات کھول کر بھی بیان کر سکتا ہے جو عربی میں ان کہی رہ جاتی ہے۔ یہ قاری تک روحانی اثر اور عملی معنی پہنچاتا ہے۔"
+        },
+        {
+          "term": "ترجمے کا طیف",
+          "definition": "Al-Hilali (2026) کا نتیجہ کہ ہر ترجمہ مکمل لفظی اور مکمل تفسیری کے درمیان کہیں ہوتا ہے۔ کوئی ترجمہ پوری طرح ایک یا دوسرا نہیں ہوتا، اس لیے محتاط قاری تراجم کا موازنہ کرتا ہے۔"
+        },
+        {
+          "term": "اہم الفاظ",
+          "definition": "وہ الفاظ جن پر کوئی اقتباس قائم ہوتا ہے۔ اہم لفظ دہرایا جاتا ہے اور مرکزی موضوع اٹھاتا ہے؛ انہیں ڈھونڈ لیں تو ایک جملے میں بتا سکتے ہیں کہ اقتباس کس بارے میں ہے۔"
+        },
+        {
+          "term": "مشترک عبارت",
+          "definition": "ایسی عبارت جو کئی آیات کے شروع میں دہرائی جائے اور انہیں جوڑ دے، جیسے سورۃ الفلق میں وَمِن شَرِّ۔ ہر آیت ایک برائی کا اضافہ کرتی ہے، اور پوری فہرست آیت 1 میں مانگی گئی پناہ سے بندھی رہتی ہے۔"
+        },
+        {
+          "term": "آیات کا ربط",
+          "definition": "ایک اقتباس کی آیات کے باہمی تعلق: مشترک عبارات، پیچھے کی طرف اشارہ کرتی ضمیریں، اور ایک خیال سے اگلے تک پیش رفت۔ کوئی آیت اکیلے پوری طرح سمجھی نہیں جا سکتی۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "Ruku'",
+          "definition": "A paragraph-like unit of the Qur'anic text, marked in the mushaf by the letter ع. The verses in one ruku' belong together, so a reader can hold one idea in mind before moving to the next."
+        },
+        {
+          "term": "Semantic unit",
+          "definition": "Rafei Majoomerd and colleagues' (2024) description of the ruku' as a unit of meaning, not only a division of the text. Neglecting these divisions can break the sense and confuse the reader."
+        },
+        {
+          "term": "Topic sentence",
+          "definition": "The verse that states the main idea of a ruku', as 108:1 does in Surah al-Kawthar: God gives a great gift. Rafei and colleagues find one in the ruku' they studied."
+        },
+        {
+          "term": "Concluding statement",
+          "definition": "The verse that closes a ruku', as 108:3 does in al-Kawthar: the enemy's loss."
+        },
+        {
+          "term": "Theme",
+          "definition": "The main idea a passage develops, found by joining its key words to the ruku' structure. It is not a title invented after reading but the idea the key words keep returning to."
+        },
+        {
+          "term": "Key words",
+          "definition": "The words a passage keeps returning to, such as al-ʿaṣr, al-insān and khusr in Surah al-Asr. Ask which word, if removed, would change the passage: in al-Kawthar, removing al-Kawthar collapses it."
+        },
+        {
+          "term": "Thematic independence",
+          "definition": "Rafei and colleagues' (2024) point that each ruku' has its own main idea, kept separate from the next. It goes together with the internal coherence of the verses."
+        },
+        {
+          "term": "Internal coherence",
+          "definition": "The way the verses inside one ruku' work together to carry its main idea. Rafei and colleagues (2024) describe each ruku' as thematically independent and internally coherent."
+        },
+        {
+          "term": "Juz 30",
+          "definition": "The part of the Qur'an whose short surahs are the best practice ground. Each is one or two ruku' and each has a clear theme."
+        },
+        {
+          "term": "Mushaf",
+          "definition": "The copy of the Qur'an a reader holds. Its ruku' ends are marked by the letter ع, and it shows the ruku' number of each surah."
+        }
+      ],
+      "ur": [
+        {
+          "term": "رکوع",
+          "definition": "قرآنی متن کی پیراگراف جیسی اکائی، جس کی نشان دہی مصحف میں حرف ع سے ہوتی ہے۔ ایک رکوع کی آیات ایک ساتھ ہوتی ہیں، تاکہ قاری اگلی بات پر جانے سے پہلے ایک خیال ذہن میں رکھ سکے۔"
+        },
+        {
+          "term": "معنوی اکائی",
+          "definition": "Rafei Majoomerd اور ساتھیوں (2024) کا رکوع کو معنی کی اکائی بتانا، صرف متن کی تقسیم نہیں۔ ان تقسیموں کو نظر انداز کرنا مفہوم توڑ سکتا ہے اور قاری کو الجھا سکتا ہے۔"
+        },
+        {
+          "term": "موضوعی جملہ",
+          "definition": "وہ آیت جو رکوع کا بنیادی خیال بیان کرے، جیسے سورۃ الکوثر میں 108:1: اللہ ایک بڑا تحفہ عطا کرتا ہے۔ Rafei اور ساتھی اسے اپنے زیرِ مطالعہ رکوع میں پاتے ہیں۔"
+        },
+        {
+          "term": "اختتامی بیان",
+          "definition": "وہ آیت جو رکوع کو ختم کرے، جیسے سورۃ الکوثر میں 108:3: دشمن کا خسارہ۔"
+        },
+        {
+          "term": "مرکزی موضوع",
+          "definition": "وہ بنیادی خیال جسے کوئی اقتباس آگے بڑھاتا ہے، جو اہم الفاظ کو رکوع کی ساخت سے جوڑ کر معلوم ہوتا ہے۔ یہ پڑھنے کے بعد گھڑا گیا عنوان نہیں، بلکہ وہ خیال ہے جس کی طرف اہم الفاظ بار بار لوٹتے ہیں۔"
+        },
+        {
+          "term": "اہم الفاظ",
+          "definition": "وہ الفاظ جن کی طرف کوئی اقتباس بار بار لوٹتا ہے، جیسے سورۃ العصر میں ٱلْعَصْر، ٱلْإِنسَان اور خُسْر۔ پوچھیں: کون سا لفظ ہٹا دوں تو اقتباس بدل جائے گا؟ سورۃ الکوثر سے ٱلْكَوْثَر ہٹا دیں تو اقتباس بکھر جاتا ہے۔"
+        },
+        {
+          "term": "موضوعاتی خود مختاری",
+          "definition": "Rafei اور ساتھیوں (2024) کا نکتہ کہ ہر رکوع کا اپنا بنیادی خیال ہوتا ہے جو اگلے سے الگ رہتا ہے۔ یہ آیات کے اندرونی ربط کے ساتھ جاتا ہے۔"
+        },
+        {
+          "term": "اندرونی ربط",
+          "definition": "وہ طریقہ جس سے ایک رکوع کے اندر کی آیات مل کر اس کا بنیادی خیال اٹھاتی ہیں۔ Rafei اور ساتھی (2024) ہر رکوع کو موضوعاتی طور پر خود مختار اور اندرونی طور پر مربوط بتاتے ہیں۔"
+        },
+        {
+          "term": "پارہ 30",
+          "definition": "قرآن کا وہ حصہ جس کی مختصر سورتیں مشق کا بہترین میدان ہیں۔ ہر ایک ایک یا دو رکوع کی ہے اور ہر ایک کا مرکزی موضوع واضح ہے۔"
+        },
+        {
+          "term": "مصحف",
+          "definition": "قرآن کی وہ نقل جو قاری کے ہاتھ میں ہوتی ہے۔ اس میں رکوع کے اختتام پر حرف ع کی نشان دہی ہوتی ہے، اور ہر سورت کا رکوع نمبر دکھائی دیتا ہے۔"
+        }
+      ]
+    }
+  }
+}
