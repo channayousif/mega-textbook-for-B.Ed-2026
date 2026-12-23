@@ -1,5 +1,6 @@
 /**
- * Homepage sign-up invitation (owner, 2026-11-23). A slim fixed bottom banner that asks a
+ * Homepage sign-up invitation (owner, 2026-11-23). Once the reader has scrolled past the hero, a
+ * slim fixed bottom banner asks a
  * signed-out visitor to create a free account or sign in. It is not a dialog: no backdrop,
  * no focus trap, and it never blocks the reading. The close button remembers the choice in
  * localStorage on this device; the banner reappears for the next visitor, and for this one
@@ -20,8 +21,8 @@ import Icon from '@site/src/components/icons/Icon';
 import { COPY } from './copy';
 import styles from './HomeCtaBanner.module.css';
 
-/** How long the hero gets before the invitation rises. */
-const DELAY_MS = 1500;
+/** Screens scrolled before the invitation rises: the hero has been read and left behind (#993). */
+const AFTER_SCREENS = 0.9;
 
 type Props = {
   c: (typeof COPY)['en'] | (typeof COPY)['ur'];
@@ -39,11 +40,15 @@ export default function HomeCtaBanner({ c, locale }: Props): React.ReactElement 
   useEffect(() => {
     if (loading || session) return undefined;
     if (readHomeCtaDismissed()) return undefined;
-    const id = window.setTimeout(() => {
+    const check = () => {
+      if (window.scrollY < window.innerHeight * AFTER_SCREENS) return;
+      window.removeEventListener('scroll', check);
       setShow(true);
       trackEvent('home_cta_show', { locale });
-    }, DELAY_MS);
-    return () => window.clearTimeout(id);
+    };
+    window.addEventListener('scroll', check, { passive: true });
+    check(); // the browser may have restored an earlier scroll position
+    return () => window.removeEventListener('scroll', check);
   }, [loading, session, locale]);
 
   // Reserve the strip the fixed banner covers so the footer is not left under it. The strip is the

@@ -36,11 +36,11 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 3: landing page and navbar
 
-- [ ] T007 One primary action per viewport on the homepage (#993)
+- [x] T007 One primary action per viewport on the homepage (#993)
   - Stage: 3 | Area: landing | Type: new | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W4 (five competing CTAs, free-access message repeated five times, catalogue CTA three times)
   - Done when: the hero's primary action is the no-account "Read a sample topic" with the catalogue secondary, each viewport has one primary action, the free-access message appears once, and account prompts sit after value; English and Urdu; the change is described with before and after screenshots at 360px and 1440px.
-- [ ] T008 Benefit-led headline and audience paths above the changelog ticker (#994)
+- [x] T008 Benefit-led headline and audience paths above the changelog ticker (#994)
   - Stage: 3 | Area: landing | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W5 (audience-not-benefit H1, raw course codes in the ticker before the offer is explained)
   - Done when: the H1 leads with the benefit in English and Urdu, "Find your path" sits directly under the hero, and the changelog ticker moves below the audience section or to a "What's new" page; no raw course code appears above the audience paths; the owner approves the wording.

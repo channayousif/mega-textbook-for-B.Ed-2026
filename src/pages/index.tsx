@@ -133,8 +133,9 @@ export default function Home(): React.ReactElement {
               <h1 className={s.h1}>{c.h1a}{c.h1b}<span className={s.h1Urdu} lang="ur">{c.h1c}</span>{c.h1d}</h1>
               <p className={s.lead}>{c.lead}</p>
               <div className={s.ctas}>
-                <Link className={clsx('button button--lg', s.btnAmber)} to="/intro" onClick={track('hero-programme')}>{c.cta1} <Icon name="arrow" size={20} accent={false} /></Link>
-                <Link className={clsx('button button--lg', s.btnGhost)} to={SAMPLE_TOPIC} onClick={track('hero-sample')}>{c.cta2}</Link>
+                {/* #993: the first thing to do needs no account and no choosing. */}
+                <Link className={clsx('button button--lg', s.btnAmber)} to={SAMPLE_TOPIC} onClick={track('hero-sample')}>{c.cta2} <Icon name="arrow" size={20} accent={false} /></Link>
+                <Link className={clsx('button button--lg', s.btnGhost)} to="/intro" onClick={track('hero-programme')}>{c.cta1}</Link>
               </div>
               <Ticks items={[c.r1, c.r2, c.r3]} onTeal />
             </div>
@@ -160,28 +161,7 @@ export default function Home(): React.ReactElement {
           <StepsEdge rtl={rtl} height={rtl ? 308 : 180} />
         </section>
 
-        {/* Feature 034 T013 (#800): the ticker follows the hero so the hero fills the first view. */}
-        <NewsTicker />
-
-        <HomeTeasers c={c} locale={locale} titles={TITLES} />
-
-        <section className={clsx(s.wrap, s.sec)} id="climb">
-          <p className={s.eye}>{c.e_climb}</p>
-          <h2 className={s.h2}>{c.h_climb}</h2>
-          <ol className={s.climb}>
-            {c.climb.map((title, i) => (
-              <li key={title} className={s.climbStep}>
-                <Reveal className={s.bubble}>
-                  <span className={s.tile}><Icon name={CLIMB_ICONS[i]} size={26} /></span>
-                  <h3 className={s.h3}>{title}</h3>
-                  <p className={s.small}>{climbText[i]}</p>
-                </Reveal>
-                <div className={clsx(s.riser, s[`riser${i}`])} aria-hidden="true" />
-              </li>
-            ))}
-          </ol>
-        </section>
-
+        {/* #994: the audience paths come straight after the hero, before any news or course codes. */}
         <section className={s.white} id="who">
           <div className={clsx(s.wrap, s.sec)}>
             <p className={s.eye}>{c.e_who}</p>
@@ -210,6 +190,27 @@ export default function Home(): React.ReactElement {
               </div>
             ))}
           </div>
+        </section>
+
+        <NewsTicker />
+
+        <HomeTeasers c={c} locale={locale} titles={TITLES} />
+
+        <section className={clsx(s.wrap, s.sec)} id="climb">
+          <p className={s.eye}>{c.e_climb}</p>
+          <h2 className={s.h2}>{c.h_climb}</h2>
+          <ol className={s.climb}>
+            {c.climb.map((title, i) => (
+              <li key={title} className={s.climbStep}>
+                <Reveal className={s.bubble}>
+                  <span className={s.tile}><Icon name={CLIMB_ICONS[i]} size={26} /></span>
+                  <h3 className={s.h3}>{title}</h3>
+                  <p className={s.small}>{climbText[i]}</p>
+                </Reveal>
+                <div className={clsx(s.riser, s[`riser${i}`])} aria-hidden="true" />
+              </li>
+            ))}
+          </ol>
         </section>
 
         <section className={s.band} aria-label={c.e_feat}>

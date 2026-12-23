@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 // Feature 034 T013 (#800): the hero heading, lead and buttons sit in the first viewport, below the
-// navbar, on common desktop and phone sizes, in both languages. The news ticker follows the hero.
+// navbar, on common desktop and phone sizes, in both languages. The audience paths follow the hero.
 const sizes = [
   { width: 1280, height: 720 },
   { width: 1366, height: 768 },
