@@ -33,11 +33,11 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 2 | G6 assets | ▣ | | Six English schematic SVGs placed with derived dark variants; measure-figure-text verified; banner fig-U2-7 and three topic scenes fig-U2-8 to fig-U2-10 planned at prompt-only for the illustrate job |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-03/G2/20261212T161103530Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-03/G2/20261223T084825837Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
 | Unit 3 | G4 ur-translation | ▢ | | Complete six-file draft Urdu mirror and eight localized RTL SVG pairs (with derived dark variants) prepared from English 4f58acaea; see reviews/unit-03/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 3 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
-| Unit 3 | G6 assets | ▣ | | Eight English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
+| Unit 3 | G6 assets | ▣ | | Eight English schematic SVGs placed with derived dark variants; measure-figure-text verified; banner fig-U3-9 and four topic scenes fig-U3-10 to fig-U3-13 planned at prompt-only for the illustrate job |
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-04/G2/20261212T171622152Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 8; author self-check is not G3 |
