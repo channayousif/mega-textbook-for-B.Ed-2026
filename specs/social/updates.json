@@ -1965,7 +1965,7 @@
    "id": "2026-12-23-feature",
    "kind": "feature",
    "date": "2026-12-23",
-   "state": "approved",
+   "state": "posted",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -2015,14 +2015,16 @@
    },
    "platforms": {
     "facebook": {
-     "state": "failed",
-     "error": "paced: social.facebook: hourly cap of 1 reached; next at 2026-12-23T15:20:05.405Z",
-     "at": "2026-12-23T13:19:43.855Z"
+     "state": "posted",
+     "post_id": "1404300426106517_122120610051545614",
+     "url": "https://www.facebook.com/1404300426106517_122120610051545614",
+     "at": "2026-12-23T15:29:04.637Z"
     },
     "instagram": {
-     "state": "failed",
-     "error": "paced: social.instagram: hourly cap of 1 reached; next at 2026-12-23T15:21:06.331Z",
-     "at": "2026-12-23T13:19:43.855Z"
+     "state": "posted",
+     "post_id": "17893832295479528",
+     "url": "https://www.instagram.com/p/DhS83m8EQEs/",
+     "at": "2026-12-23T15:29:04.637Z"
     },
     "linkedin": {
      "state": "posted",
