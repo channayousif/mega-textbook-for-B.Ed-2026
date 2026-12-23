@@ -6,6 +6,8 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { SITE_NAME, PUBLISHER, SITE_URL } from '@site/src/lib/brand';
 import { seoDescription } from '@site/src/lib/seoDescription';
 import seoOverrides from '@site/src/data/seo-descriptions.json';
+import { seoTitle } from '@site/src/lib/seoTitle';
+import titleOverrides from '@site/src/data/seo-titles.json';
 
 /**
  * Adds schema.org structured data to every doc page (Spec 013, FR-017).
@@ -29,6 +31,10 @@ import seoOverrides from '@site/src/data/seo-descriptions.json';
  * replace Docusaurus's (react-helmet keeps the last tag of a name) with a hand-written override from
  * src/data/seo-descriptions.json, keyed by permalink, or the automatic cut. The JSON-LD keeps the
  * full text.
+ *
+ * English licence-track pages also get a search title that names the "Teaching License" test, the
+ * spelling searchers and STEDA use (SEO review 2026-12-23, src/lib/seoTitle.ts); the page heading,
+ * front matter and URL keep "licence".
  */
 export default function MetadataWrapper(props: Record<string, unknown>): React.ReactElement {
   const { metadata, frontMatter } = useDoc() as {
@@ -41,6 +47,9 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
   const courseCode = typeof frontMatter.course_code === 'string' ? frontMatter.course_code : null;
   const description = typeof frontMatter.description === 'string' ? frontMatter.description : metadata.description;
   const searchDescription = (seoOverrides as Record<string, string>)[metadata.permalink] ?? seoDescription(description);
+  const searchTitle = locale === 'en'
+    ? seoTitle(metadata.title, metadata.permalink, SITE_NAME, titleOverrides as Record<string, string>)
+    : null;
   const minutes = typeof frontMatter.est_reading_minutes === 'number' ? frontMatter.est_reading_minutes : null;
 
   const jsonLd = courseCode
@@ -76,6 +85,8 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
     <>
       <Metadata {...props} />
       <Head>
+        {searchTitle && <title>{searchTitle}</title>}
+        {searchTitle && <meta property="og:title" content={searchTitle} />}
         {searchDescription && <meta name="description" content={searchDescription} />}
         {searchDescription && <meta property="og:description" content={searchDescription} />}
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
