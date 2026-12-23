@@ -1,0 +1,310 @@
+{
+ "course": "GUHQ-301",
+ "unit": 2,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "High-frequency Qur'anic words",
+     "definition": "A small list of the most common Qur'anic words. This course estimates that the top 300 root words and particles cover roughly 70-80% of the text, and twenty words are listed for beginners."
+    },
+    {
+     "term": "Noun (ism)",
+     "definition": "A word that names a person, place, thing, idea or quality. It does not carry tense, and it can take al- (the) and tanwin."
+    },
+    {
+     "term": "Verb (fi'l)",
+     "definition": "A word that names an action or a state tied to a time (past, present or future). It shows tense and can take a subject pronoun ending."
+    },
+    {
+     "term": "Particle (harf)",
+     "definition": "A word that has no complete meaning on its own but connects or modifies nouns and verbs. It cannot take al- or tanwin or a tense marker."
+    },
+    {
+     "term": "Tanwin",
+     "definition": "A sign of a noun in Arabic: a final -n sound (-un, -an, -in) that can attach to a noun. A particle cannot take it."
+    },
+    {
+     "term": "Root families",
+     "definition": "A memorisation technique: when you learn kitab (book), add katib (writer) and maktub (written). One root ties them together, so you learn three words for the effort of one."
+    },
+    {
+     "term": "Phrase spotting",
+     "definition": "A memorisation technique: find a word inside a phrase you already say, such as ma sha Allah, which contains the high-frequency words ma and Allah."
+    },
+    {
+     "term": "Daily verse method",
+     "definition": "A memorisation technique: read one short verse each day on Quran.com with the word-by-word display and write the new words on a card."
+    },
+    {
+     "term": "Dual",
+     "definition": "A number form in Arabic for exactly two, kept apart from one (singular) and more than two (plural). Urdu uses only singular and plural, so the dual is new."
+    }
+   ],
+   "ur": [
+    {
+     "term": "کثرت سے مستعمل قرآنی الفاظ",
+     "definition": "عام ترین قرآنی الفاظ کی ایک مختصر فہرست۔ یہ کورس اندازہ لگاتا ہے کہ ابتدائی 300 بنیادی مادّے اور حروف پورے متن کا تقریباً 70 سے 80 فیصد احاطہ کرتے ہیں، اور مبتدیوں کے لیے بیس الفاظ درج ہیں۔"
+    },
+    {
+     "term": "اسم",
+     "definition": "وہ کلمہ جو کسی شخص، جگہ، چیز، خیال یا صفت کا نام ہو۔ اس میں کوئی زمانہ نہیں پایا جاتا، اور اس پر 'الـ' اور تنوین آ سکتی ہے۔"
+    },
+    {
+     "term": "فعل",
+     "definition": "وہ کلمہ جو کسی کام یا کیفیت کو ظاہر کرے اور کسی زمانے (ماضی، حال یا مستقبل) سے جڑا ہو۔ یہ زمانہ ظاہر کرتا ہے اور اس کے آخر میں فاعلی ضمیر کا لاحقہ لگ سکتا ہے۔"
+    },
+    {
+     "term": "حرف",
+     "definition": "وہ کلمہ جو تنہا کوئی پورا مفہوم ادا نہ کرے بلکہ اسماء اور افعال کو جوڑے یا ان کا مفہوم بدلے۔ اس پر 'الـ' اور تنوین یا زمانے کی علامت نہیں آ سکتی۔"
+    },
+    {
+     "term": "تنوین",
+     "definition": "عربی میں اسم کی ایک علامت: آخری نون کی آواز (دو پیش، دو زبر، دو زیر) جو اسم پر آ سکتی ہے۔ حرف اسے قبول نہیں کرتا۔"
+    },
+    {
+     "term": "مادّوں کے خاندان",
+     "definition": "یادداشت کی ایک تکنیک: جب آپ كتاب (کتاب) سیکھیں تو كاتب (لکھنے والا) اور مكتوب (لکھا ہوا) بھی شامل کر لیں۔ ایک بنیادی مادّہ انہیں جوڑتا ہے، اس طرح ایک لفظ کی محنت میں تین الفاظ سیکھ لیتے ہیں۔"
+    },
+    {
+     "term": "جملوں میں پہچاننا",
+     "definition": "یادداشت کی ایک تکنیک: کسی لفظ کو اس جملے میں تلاش کریں جو آپ پہلے سے روزمرہ زندگی میں بولتے ہیں، جیسے ما شاء اللہ، جس میں کثرت سے آنے والے الفاظ میں سے ما اور اللہ شامل ہیں۔"
+    },
+    {
+     "term": "یومیہ آیت کا طریقہ",
+     "definition": "یادداشت کی ایک تکنیک: ہر روز Quran.com پر لفظ بہ لفظ ترجمے کے ساتھ ایک مختصر آیت پڑھیں اور نئے الفاظ ایک کارڈ پر لکھیں۔"
+    },
+    {
+     "term": "تثنیہ",
+     "definition": "عربی میں ٹھیک دو کے لیے ایک عددی صیغہ، جو ایک (واحد) اور دو سے زیادہ (جمع) سے الگ رکھا جاتا ہے۔ اردو میں صرف واحد اور جمع کا نظام ہے، اس لیے تثنیہ نیا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Gender (masculine and feminine)",
+     "definition": "Every Arabic noun is either masculine or feminine, with no it. Some nouns are feminine by meaning rather than by a marker."
+    },
+    {
+     "term": "Tā' marbūṭa",
+     "definition": "The most common sign of a feminine noun: the ending ة, as in rahmah (mercy), madrasah (school) and salah (prayer)."
+    },
+    {
+     "term": "Alif maqṣūra",
+     "definition": "A sign of a feminine noun: an alif shape at the end of the word, as in untha (female) and dunya (world)."
+    },
+    {
+     "term": "Singular (mufrad)",
+     "definition": "The number form for one, as in abd (one servant)."
+    },
+    {
+     "term": "Dual (muthanna)",
+     "definition": "The number form for exactly two, with its own endings, as in abdani (two servants). It appears in the Qur'an, for example for two gardens in 55:46."
+    },
+    {
+     "term": "Plural (jam')",
+     "definition": "The number form for three or more, as in ibad (servants)."
+    },
+    {
+     "term": "Sound plural",
+     "definition": "A plural formed by adding an ending to the singular, such as -una / -ina for masculine and -at for feminine."
+    },
+    {
+     "term": "Broken plural",
+     "definition": "A plural in which the word's internal pattern changes, as kitab becomes kutub (books) and rasul becomes rusul (messengers)."
+    },
+    {
+     "term": "Detached pronouns",
+     "definition": "Pronouns that stand alone as separate words, usually at the start of a clause, working like he, she and they."
+    },
+    {
+     "term": "Attached pronouns",
+     "definition": "Pronouns that join the end of a noun, verb or particle, working like his, her, their or him, her, them."
+    }
+   ],
+   "ur": [
+    {
+     "term": "جنس (مذکر اور مؤنث)",
+     "definition": "ہر عربی اسم یا تو مذکر ہوتا ہے یا مؤنث، بے جان کے لیے کوئی غیر جانبدار جنس نہیں ہوتی۔ بعض اسماء علامت کے بجائے معنی کے اعتبار سے مؤنث ہوتے ہیں۔"
+    },
+    {
+     "term": "تائے مربوطہ",
+     "definition": "مؤنث اسم کی سب سے عام علامت: آخر میں آنے والی ة، جیسے رَحْمَة (رحمت)، مَدْرَسَة (مدرسہ/اسکول) اور صَلَوٰة (نماز)۔"
+    },
+    {
+     "term": "الف مقصورہ",
+     "definition": "مؤنث اسم کی ایک علامت: لفظ کے آخر میں کھڑے زبر کی آواز والی چھوٹی یاء، جیسے أُنثَىٰ (مادہ/عورت) اور دُنْيَا (دنیا)۔"
+    },
+    {
+     "term": "واحد",
+     "definition": "ایک کے لیے عددی صیغہ، جیسے عَبْد (ایک بندہ/غلام)۔"
+    },
+    {
+     "term": "تثنیہ",
+     "definition": "ٹھیک دو کے لیے عددی صیغہ جس کے اپنے لاحقے ہیں، جیسے عَبْدَانِ (دو بندے/غلام)۔ یہ قرآن میں آتا ہے، مثلاً آیت 55:46 میں دو باغات کے لیے۔"
+    },
+    {
+     "term": "جمع",
+     "definition": "تین یا اس سے زیادہ کے لیے عددی صیغہ، جیسے عِبَاد (بہت سے بندے/غلام)۔"
+    },
+    {
+     "term": "جمع سالم",
+     "definition": "ایسی جمع جو واحد میں لاحقہ جوڑ کر بنتی ہے، جیسے مذکر کے لیے -ُونَ / -ِینَ اور مؤنث کے لیے -َات۔"
+    },
+    {
+     "term": "جمع مکسر",
+     "definition": "ایسی جمع جس میں لفظ کی اندرونی ساخت بدل جاتی ہے، جیسے كِتَاب سے كُتُب (کتابیں) اور رَسُول سے رُسُل (رسول/پیغمبر)۔"
+    },
+    {
+     "term": "ضمائر منفصلہ",
+     "definition": "وہ ضمائر جو الگ اور مستقل الفاظ کے طور پر آتی ہیں، عام طور پر جملے کے آغاز میں، اور he، she، they کی طرح کام کرتی ہیں۔"
+    },
+    {
+     "term": "ضمائر متصلہ",
+     "definition": "وہ ضمائر جو کسی اسم، فعل یا حرف کے آخر میں جڑ جاتی ہیں، اور اس کا، ان کا، تمہارا یا اسے، انہیں، تمہیں کا مفہوم دیتی ہیں۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Past tense (māḍī)",
+     "definition": "The verb form for a finished action, such as kataba (he wrote). It is built on the root's basic stem with vowel endings that show who did the action."
+    },
+    {
+     "term": "Present/future (muḍāriʿ)",
+     "definition": "The verb form for an action happening now or that will happen, such as yaktubu (he writes / he will write). It is recognised by a prefix letter."
+    },
+    {
+     "term": "Imperative (amr)",
+     "definition": "A command form that speaks directly to you and has no prefix letter, such as uktub (write!) or iqra (read!)."
+    },
+    {
+     "term": "Subject-verb agreement",
+     "definition": "The verb changes its ending (past) or its prefix and ending (present) to agree with the subject's person, gender and number."
+    },
+    {
+     "term": "Prefix letter",
+     "definition": "A letter at the start of a present verb that marks its subject: ya- for he, ta- for she or you, a- for I, and na- for we."
+    },
+    {
+     "term": "Form I (fa'ala)",
+     "definition": "The basic verb form, such as kataba (he wrote) and alima (he knew). It names the basic action."
+    },
+    {
+     "term": "Form II (fa''ala)",
+     "definition": "The verb form with a doubled middle letter, which adds causing or intensifying, as allama (he taught) from alima (he knew)."
+    },
+    {
+     "term": "Form IV (af'ala)",
+     "definition": "The verb form with an added alif-hamza, which adds causing or bringing about, as aslama (he submitted to Islam) and amana (he believed)."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ماضی",
+     "definition": "مکمل ہو چکے عمل کے لیے فعل کی شکل، جیسے كَتَبَ (اس نے لکھا)۔ یہ مادّے کے بنیادی حروف پر بنتی ہے اور آخری اعراب و لاحقے بتاتے ہیں کہ کام کس نے کیا۔"
+    },
+    {
+     "term": "مضارع",
+     "definition": "ابھی ہو رہے یا آئندہ ہونے والے عمل کے لیے فعل کی شکل، جیسے يَكْتُبُ (وہ لکھتا ہے / لکھے گا)۔ اسے شروع میں آنے والے ایک حرف سے پہچانا جاتا ہے۔"
+    },
+    {
+     "term": "امر",
+     "definition": "حکم یا التجا کی شکل جو براہِ راست مخاطب سے خطاب کرتی ہے اور اس کے شروع میں علامتِ مضارع نہیں ہوتی، جیسے اكْتُبْ (لکھ!) یا اقْرَأْ (پڑھ!)۔"
+    },
+    {
+     "term": "فعل اور فاعل کی مطابقت",
+     "definition": "فعل اپنے فاعل کے شخص، جنس اور عدد کے مطابق اپنے آخری لاحقے (ماضی میں) یا شروع کے سابقے اور آخری لاحقے (مضارع میں) بدلتا ہے۔"
+    },
+    {
+     "term": "علامتِ مضارع",
+     "definition": "فعل مضارع کے شروع میں آنے والا حرف جو فاعل کی نشاندہی کرتا ہے: يـ 'وہ' کے لیے، تـ 'وہ/تو' کے لیے، أ 'میں' کے لیے، اور نـ 'ہم' کے لیے۔"
+    },
+    {
+     "term": "باب اول (Form I)",
+     "definition": "فعل کا بنیادی وزن، جیسے كَتَبَ (اس نے لکھا) اور عَلِمَ (اس نے جانا)۔ یہ بنیادی عمل ظاہر کرتا ہے۔"
+    },
+    {
+     "term": "باب دوم (Form II)",
+     "definition": "وہ وزن جس میں درمیانی حرف پر تضعیف/تشدید ہوتی ہے اور متعدی بنانے یا شدت کا مفہوم بڑھاتی ہے، جیسے عَلِمَ سے عَلَّمَ (اس نے سکھایا)۔"
+    },
+    {
+     "term": "باب چہارم (Form IV)",
+     "definition": "وہ وزن جس کے شروع میں ہمزہ کا اضافہ ہوتا ہے اور متعدی بنانے یا عمل واقع کرنے کا مفہوم دیتا ہے، جیسے أَسْلَمَ (وہ مطیع ہوا/اسلام لایا) اور آمَنَ (وہ ایمان لایا)۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Prepositions",
+     "definition": "Particles that come before a noun and show its relationship to the rest of the sentence, such as bi (with, by), min (from) and fi (in)."
+    },
+    {
+     "term": "لَا (lā)",
+     "definition": "A negation particle that works with the present tense, meaning does not or do not (prohibition), as in لَا أَعْبُدُ (109:2), I do not worship."
+    },
+    {
+     "term": "لَمْ (lam)",
+     "definition": "A negation particle that takes a present-tense form and shifts it to past meaning (did not), as in لَمْ يَلِدْ (112:3), He did not beget."
+    },
+    {
+     "term": "لَنْ (lan)",
+     "definition": "A negation particle that works with the present tense and gives strong negation of the future (will never), as in لَن تَرَىٰنِي (7:143), You will never see Me."
+    },
+    {
+     "term": "مَا (mā)",
+     "definition": "A negation particle that usually works with the past tense, meaning did not or not, as in مَا وَدَّعَكَ رَبُّكَ (93:3)."
+    },
+    {
+     "term": "إِنَّ (inna)",
+     "definition": "An emphasis particle meaning indeed or surely. It introduces a statement with emphasis, as in 2:20."
+    },
+    {
+     "term": "قَدْ (qad)",
+     "definition": "An emphasis particle meaning certainly before the past tense, confirming it happened, or may before the present, expressing possibility."
+    },
+    {
+     "term": "Grammar-based translation",
+     "definition": "Using the unit's tools, parts of speech, gender, number, pronouns, tense and particles, to translate a verse word by word and check each word against its grammar."
+    }
+   ],
+   "ur": [
+    {
+     "term": "حروفِ جر",
+     "definition": "وہ حروف جو کسی اسم سے پہلے آتے ہیں اور جملے کے باقی حصوں کے ساتھ اس کا تعلق ظاہر کرتے ہیں، جیسے بِ (سے، ساتھ، کے ذریعے)، مِن (سے) اور فِي (میں)۔"
+    },
+    {
+     "term": "لَا",
+     "definition": "حرفِ نفی جو فعل مضارع کے ساتھ آتا ہے، معنی 'نہیں کرتا' یا 'مت کرو' (ممانعت)، جیسے لَا أَعْبُدُ (109:2)، 'میں عبادت نہیں کرتا'۔"
+    },
+    {
+     "term": "لَمْ",
+     "definition": "حرفِ نفی جو فعل مضارع کی شکل کے ساتھ آ کر معنی ماضی میں بدل دیتا ہے (نہیں کیا)، جیسے لَمْ يَلِدْ (112:3)، 'نہ اس نے جنا'۔"
+    },
+    {
+     "term": "لَنْ",
+     "definition": "حرفِ نفی جو فعل مضارع کے ساتھ آتا ہے اور مستقبل کی تاکیدی نفی کرتا ہے (ہرگز نہیں کرے گا)، جیسے لَن تَرَىٰنِي (7:143)، 'تو مجھے ہرگز نہیں دیکھ سکے گا'۔"
+    },
+    {
+     "term": "مَا",
+     "definition": "حرفِ نفی جو عام طور پر فعل ماضی کے ساتھ آتا ہے اور 'نہیں کیا' یا 'نہیں ہے' کا معنی دیتا ہے، جیسے مَا وَدَّعَكَ رَبُّكَ (93:3)۔"
+    },
+    {
+     "term": "إِنَّ",
+     "definition": "تاکید کا حرف جس کا معنی 'بے شک، یقیناً' ہے۔ یہ کسی بات کو تاکید اور یقین کے ساتھ شروع کرنے کے لیے آتا ہے، جیسے آیت 2:20 میں۔"
+    },
+    {
+     "term": "قَدْ",
+     "definition": "تاکید کا حرف جو فعل ماضی سے پہلے 'یقیناً/تحقیق' (عمل کے یقینی وقوع کی تصدیق) اور فعل مضارع سے پہلے کبھی 'شاید/ممکن ہے' کا مفہوم دیتا ہے۔"
+    },
+    {
+     "term": "قواعد پر مبنی ترجمہ",
+     "definition": "اس یونٹ کے تمام ذرائع، اقسامِ کلمہ، جنس، عدد، ضمائر، زمانہ اور حروف، کو بروئے کار لا کر آیت کا لفظ بہ لفظ ترجمہ کرنا اور ہر لفظ کی صرفی و نحوی حیثیت کی جانچ کرنا۔"
+    }
+   ]
+  }
+ }
+}
