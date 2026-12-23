@@ -1,0 +1,5 @@
+Rendered input: production build at https://textbook.com.pk, deployed SHA e821df42f983402ea2c6d503e98399a987f7a001
+Reviewed HEAD: d37d0afb78998b9c0756a181e6e73c36a18cebe3
+git diff --quiet <deployed> HEAD -- docs/semester-2/gpks-402/unit-06 static/img/figures/gpks-402/unit-06/ : exit 0 (run from the repository root)
+All 16 English figure assets (12 SVG, 4 WebP) fetched from the live site have the same SHA-256 as HEAD, so no stale cache was involved.
+Viewports: 1280x900 desktop, 360x780 mobile at 2x, 794x1123 A4 print emulation, plus A4 PDF output from headless Chromium.

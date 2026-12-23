@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "course_code": "GPKS-402",
+  "unit_no": 6,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-g3-reviewer",
+  "author_run_id": "commit:e0df9cdf30d7f11f7e086930b0dabca83c21a97e",
+  "reviewer_run_id": "49127a3d-d200-4491-bcf7-021f1b521462",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-23T11:50:09Z",
+  "completed_at": "2026-12-23T12:00:05Z",
+  "supersedes": "specs/content/gpks-402/reviews/unit-06/G3/20261122T175629Z-g3-desk-892dc8f1.json",
+  "review_cycle": 2,
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "rulings": {
+    "D-2026-0001": "bfd5624024eb20bb942f84aa16e29fdb18bb0afd93455f00a066a8c3878f379d"
+  },
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "d774da44c08fae8ecacb796516aa5d77c7d42f84fd58f3d664e18409b9deb430",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gpks-402/course-overview.mdx": "95b337787f3b87f6582223affc6d107c27c4c7d87563d663267fcef54ab5b3c6",
+    "docs/semester-2/gpks-402/unit-06/index.mdx": "f4c856389a14ad82f0c5fed723123c55a95d5e34afd69278270452c49ccdfca2",
+    "docs/semester-2/gpks-402/unit-06/topic-01.mdx": "cda45bfe34d177a93e089471b0cf9c64213aee5f67b22b87fcfb8321c3bada39",
+    "docs/semester-2/gpks-402/unit-06/topic-02.mdx": "5f0a228ab2695e0ac96a2bdf23526a526b7308e9bb102ddf25ec0b06146fc431",
+    "docs/semester-2/gpks-402/unit-06/topic-03.mdx": "a2c24da95459c9ca1fa7c6f1b0a2389353fdd4e1a8a4107da6af8420aa55b7fb",
+    "docs/semester-2/gpks-402/unit-06/unit-assessment.mdx": "03570701d8bf61f920f10535c240326e54d31905e9ba261bda9adf9dc05a2b21",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gpks-402/concepts/unit-06.md": "1f6077ead2cc2e27e6ca930b3a6b0f5bef9dcc3f71c772d5a6b5b254d8b02501",
+    "specs/content/gpks-402/content-spec.md": "a281ebdafd2c268f14b21f4250a8e4ac9db73c1f65f0be1b2a750be6e780c07a",
+    "specs/content/gpks-402/coverage/unit-06.md": "bc3d9d1f375d89c42e681ce355bc2463d2580dc64153208f95278fe7b1111cab",
+    "specs/content/gpks-402/figures/unit-06.banner.md": "1165a4cb85e81a7bd4ef74b8cd770f3f589695cc5f00745fba3964e02a895698",
+    "specs/content/gpks-402/figures/unit-06.md": "c4dbbac32a340071b4a8b16c4fde13e130ef60c78cba49eb94ff04d128c83a31",
+    "specs/content/gpks-402/intake-20261023/evaluation.md": "7ae6ab4ce6b43950ca2af06b76ed786407589995f7f09676352f6413768f5069",
+    "specs/content/gpks-402/intake-20261023/manifest.json": "e633596784c6c1c014eecd580fb32f79e19c18f19df8df5b89540941e03e9811",
+    "specs/content/gpks-402/intake-20261023b/evaluation.md": "cc99eac340dd136b7a62a671e3524ef85a4e165205e722f865a3f388742d8fb3",
+    "specs/content/gpks-402/intake-20261023b/manifest.json": "d6d8c78df7cd8dcc882f3646fba3bf8765100de9c1776c4bd9a3a5f8e1ebd795",
+    "specs/content/gpks-402/intake-20261023c/evaluation.md": "44d74f5c3c7e0d17f957486330f5f057bb3d25959ab2799a64ae463c29d829ba",
+    "specs/content/gpks-402/intake-20261023c/manifest.json": "a3085ca89b3a778a14813bb360e9cd918c8969fd2fe7165594309523ae89ebf2",
+    "specs/content/gpks-402/intake-88/evaluation.md": "d11e18019ca1092850f81ca06456ebeeaa3fb17322ca7e5c8b9374190076860e",
+    "specs/content/gpks-402/intake-88/manifest.json": "8ca51cce91435d07a7b8e33c0795ec080bbd41d8c088e08b8db660fcec45fb26",
+    "specs/content/gpks-402/sources/texts/nacta-nap-2014.md": "f95b962e69d379381169a90c8a2df0353a4177866b55eeb1f5e35d23dc1049c1",
+    "specs/content/gpks-402/sources/texts/national-nutrition-survey-2018.md": "920f8c090afe81000d2ced3eb414e429f76c1d127a40ebb479f830093c0450f2",
+    "specs/content/gpks-402/sources/texts/national-water-policy-2018.md": "2021685778bba17ebcf67858a628264c682d397dfe41e60fa6ab822be5f412b0",
+    "specs/content/gpks-402/sources/texts/paigham-e-pakistan-2018.md": "90972eeb451ec37dc444432417ec0387b6123713a197da4cbc1b83d8038461fe",
+    "specs/content/gpks-402/sources/texts/pak-constitution-1973.md": "1e1c81dc0893b4839a9f1ad246cbed983502313e0ac277a830095b283a5d39fc",
+    "specs/content/gpks-402/sources/texts/pbs-census-2023.md": "b3ce9690b9758aa56c1f60d8bbbf0d4940276d93cbcc1331a61551a8baafdc1e",
+    "specs/content/gpks-402/sources/texts/unicef-education-2024.md": "ce02003e13fdc8f75ad9f478f565507298a504706ce7d983fef631eee0137422",
+    "specs/content/gpks-402/sources/texts/worldbank-pdu-2025.md": "823eb61c7ad7550b1b7ee9751cc761ee8fbc064c32542ef511e592dd7a1b4138",
+    "specs/content/gpks-402/sources/texts/worldbank-poverty-equity-brief-2024.md": "7948847d11a7d880d29d3dead11694e7356a5615a6843351ef6125fdea17ce64",
+    "specs/content/gpks-402/sources/unit-06.md": "4ba0e656181c2a8a034bb90223d32df565bd61bb92a05544561bd03670dbb736",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gpks-402/unit-06/fig-U6-1.dark.svg": "e957ba185bb6549dbdfb42a156d1bdcca7ea6c97dc88ca38ac28b56c76f40490",
+    "static/img/figures/gpks-402/unit-06/fig-U6-1.svg": "3338e2d8f68bc79b05b6139d5751a63307c47fb451496569f1e63c366fd60b22",
+    "static/img/figures/gpks-402/unit-06/fig-U6-10.webp": "7051260185e9176a345a61ad99994d1c94a975dc1ffd25b6ae30f44e4e7d0f5a",
+    "static/img/figures/gpks-402/unit-06/fig-U6-2.dark.svg": "c6396109810d7b6ab03406702b3de517eb7a3560eca04d77a526816902e38ae8",
+    "static/img/figures/gpks-402/unit-06/fig-U6-2.svg": "b9e0046d86c5bdee324c1c1dfd5aae233db75b768d08415fd4eefae7742354d5",
+    "static/img/figures/gpks-402/unit-06/fig-U6-3.dark.svg": "9885a356f890cf57847fd03220ff5ee9e67355dc9b4199760e0ae1f8dcc9a64f",
+    "static/img/figures/gpks-402/unit-06/fig-U6-3.svg": "e21839ee5e5297f32b51c2e1e92cf849fac2547c561de811a247c0309d6e7db7",
+    "static/img/figures/gpks-402/unit-06/fig-U6-4.dark.svg": "df7ea65507cf4f222a8205c9b5be6b50943ec0544b363230047169abb6636cb6",
+    "static/img/figures/gpks-402/unit-06/fig-U6-4.svg": "50707bc2413b81b10975df434cdf8f69803f5c9f3f453a9c42e8b1e08e6cf52c",
+    "static/img/figures/gpks-402/unit-06/fig-U6-5.dark.svg": "ac406e4ee3721a8e471969e00caea65f8b72c83c732ff06f2e5093c1d15299fa",
+    "static/img/figures/gpks-402/unit-06/fig-U6-5.svg": "6272c086b9266d7747ed907812d2429f2d0a5c4046a2daee6c08a2d382fb2651",
+    "static/img/figures/gpks-402/unit-06/fig-U6-6.dark.svg": "0561e8f8bcfe52db57039570344b3f8a9c9ecad719cfa859f2e19580f30f669e",
+    "static/img/figures/gpks-402/unit-06/fig-U6-6.svg": "2869b16597644b9a54ee1ae7db62976da91b1a284fc9e2ffae9a64a5b9fb625b",
+    "static/img/figures/gpks-402/unit-06/fig-U6-7.webp": "2e7aff78fb6b77de72b5ed7d7278c429444189beeb8aeee69aed8f18295f8063",
+    "static/img/figures/gpks-402/unit-06/fig-U6-8.webp": "dc85e9515d172faf15efd9af9cfc925c3b634a69aff02db0ad9987706eb68b80",
+    "static/img/figures/gpks-402/unit-06/fig-U6-9.webp": "43d099ad17c73291310d04a71aeeca7bc22c296a909e29c50b518b1456dbcf6d"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "unverified",
+      "evidence": [
+        "content-spec.md (status: approved) Unit 6, U6-01 to U6-10, matches guide Weeks 13-15 in static/guides/semester-2/gpks-402.pdf",
+        "Not verified: authoring run identity (F01) and binding of six cited excerpts (N07)"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/sources-inspected.md",
+        "docs/semester-2/gpks-402/unit-06/topic-01.mdx Principles, India, Role in international organizations, Summary",
+        "docs/semester-2/gpks-402/unit-06/topic-02.mdx National responses, Summary",
+        "findings F04, N01, N02, N03, N04, N06"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gpks-402/unit-06/topic-01.mdx U6-01 to U6-03",
+        "docs/semester-2/gpks-402/unit-06/topic-02.mdx U6-04 to U6-07",
+        "docs/semester-2/gpks-402/unit-06/topic-03.mdx U6-08 to U6-10",
+        "All ten sub-topics are taught and assessed; 9 formative items, 10 MCQ, 10 RRQ and 5 ERQ meet the blueprint. Source support is judged under sources."
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/assessment-derived-before-key.md",
+        "findings F05, N01 (RRQ 7 key), N05, N10"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "unverified",
+      "evidence": [
+        "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/render-inspect.log",
+        "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/render-followup-print.txt",
+        "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/mcq10-desktop.png",
+        "Headings, alt text, table scrolling and SVG geometry are clean; print of late-loading figures is uncertain (N08); N09 is advisory"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "fail",
+      "evidence": [
+        "docs/semester-2/gpks-402/unit-06/topic-02.mdx FACTORS DRIVING RAPID GROWTH box (youth dependency ratio)",
+        "docs/semester-2/gpks-402/unit-06/unit-assessment.mdx RRQ 6",
+        "findings F06, N05"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gpks-402/unit-06/topic-01.mdx to topic-03.mdx: classroom case, worked example, corrected misconception, activity, retrieval, checklist and practicum task in each",
+        "Activities need only paper and the supplied cards; Hyderabad, Larkana and Sukkur settings are plausible"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "F04 (carried, now confirmed against the originals) sources: the Khan (2015) and Dean (2005) excerpts attribute content to the articles that is not in them. Khan's full text never mentions SAARC, the OIC, non-interference, refugees, border management or the Security Council, yet sources/texts/khan-2015-foreign-policy.md paraphrases it on the OIC, SAARC and non-interference, and coverage/unit-06.md rests U6-03 on it alone. topic-01 says Khan and Burki 'highlight five enduring principles'; Khan (p. 16) lists nine objectives and no such five. Dean's text has no media literacy, federation, nation building or indoctrination passage, though the excerpt gives page numbers for them and U6-10 rests on Dean alone; the paper asks for knowledge, skills, values and first-hand participation, citing others, so 'formulated by Dean (2005)' overstates it. Repair: rewrite both excerpts from the articles (both are open access), correct the attributions, and bind real sources for UN, OIC, SAARC, SCO and teacher-role claims.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N01 sources: topic-02 'National responses' lists 'Establishment of the National Counter Terrorism Authority (NACTA)' and Operation Zarb-e-Azb as measures of the December 2014 National Action Plan. Point 4 of the plan is 'Strengthening of NACTA'; NACTA dates from 2008 with its statute in March 2013, and Zarb-e-Azb began on 15 June 2014, before the plan. Paigham-e-Pakistan (2018), school safety and curriculum revision are not among its 20 points either. RRQ 7's key repeats the error ('setting up counter-terrorism intelligence bodies'). Repair: separate the plan's own points from earlier and later measures, and correct the key.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N02 sources: Article 40 is credited with principles it does not contain. The topic-01 Summary says it commits the state to 'non-interference, sovereignty', and the unit-assessment Unit summary says it mandates 'sovereign equality'. The Article covers Muslim fraternal relations, the peoples of Asia, Africa and Latin America, peace and security, goodwill and peaceful settlement. fig-U6-1 also titles sovereignty and non-interference 'Core Constitutional Principles'. Repair: attribute these to the UN Charter and stated policy.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N03 sources: poverty and climate indicators are mislabelled. The topic-02 Summary says poverty and youth unemployment 'affect approximately 40 percent of households', but the source figure is 40.5 percent of the population below US$3.65 a day, and says nothing about unemployment. fig-U6-3 and fig-U6-4 print '~40%' poverty with no line named, although the topic itself warns that the national rate is 22.2 percent. fig-U6-4 also states 'Top-10 climate risk index' with no edition or source; the 2026 index is reported to place Pakistan 15th for 1995-2024. Repair: name the measure and year in the summary and both figures, and source or remove the ranking.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N04 sources: topic-01 says the Indus Waters Treaty 'successfully regulated the sharing of river waters through wars and geopolitical crises' and stops there. India declared the Treaty 'in abeyance' in April 2025; on 31 August 2026 the Court of Arbitration found it remains fully in force, which India is reported to reject. The page gives other facts up to 2026, so the omission misleads. RRQ 2's key also cites the Treaty with no status. Repair: add the present dispute, dated and sourced, and check the India and Afghanistan sections for other events since 2025.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N06 sources: key figures lack a bound or listed source. sources/texts/pbs-census-2023.md is a Unit 5 language-table excerpt that contains neither 241.49 million nor 2.55 percent (both are correct; this review checked them in the census report). PDHS 2017-18, the 2022 Post-Disaster Needs Assessment, Pakistan Institute of Education 2024 and PCRWR are cited in topic-02 but are not in the source ledger or Further reading. No bound passage supports 'over 70,000' deaths, 'over US$120 billion', 'two and three million' labour entrants, 46 peacekeeping missions, 200,000 personnel or the Security Council terms. 'Routinely' above 50 degrees and girls' schooling as 'the single most effective' policy are also unsupported. Repair: add entries and passages, or qualify the claims.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "F05 (carried, part repaired) assessment: RRQ 8 now accepts any two valid measures, and extremism has left the ERQ 2 rubric. Still open: ERQ 2 criterion 3 gives 4 of 12 marks for judging BISP, NAVTTC and NCCP gaps and writing a policy roadmap, which the stem does not ask for. ERQ 3's rubric needs Pakistani historical examples, which Topic 6.3 never teaches, and an analysis of the 18th Amendment, which the stem does not name. Repair: ask for these in the stems and teach them, or stop scoring them.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "N05 assessment/readability: RRQ 6 requires 'the economic concept of opportunity cost' and gives a mark for defining it, but no topic page uses or defines the term. The model answer also says a child 'forgives' the daily wage where 'forgoes' is meant. Repair: teach the term in Topic 6.2's worked example and correct the word.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "F06 (carried, part repaired) readability: geoeconomics, intercensal growth, disenfranchisement and combat operations are now explained. The new gloss for 'youth dependency ratio' is wrong: topic-02 defines it as the proportion of people under 18 who rely on working-age adults. The census the unit cites compares dependants with the working-age population (15 to 64), so the young group is those under 15. MCQ 6 relies on the term. Repair: correct the definition.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "F01 (carried) provenance: the author is known only from git commits (last English content repair e0df9cdf, figures 23fe80e2), not from a session identity. This reviewer ran in a fresh session and wrote none of the unit. The host must supply the authoring run identity before any acceptance.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "N07 provenance: the prepared manifest leaves out six excerpts this unit cites (khan-2015-foreign-policy, dean-2005-citizenship, mocc-2021-nccp, pak-constitution-1973-unit-06, worldbank-pdu-2025-unit-06, satp-pakistan-fatalities) and binds pak-constitution-1973 and worldbank-pdu-2025 instead. citedKeysFor in scripts/lib/review-evidence.mjs only recognises keys ending in a year. Edits to those excerpts would not make this review stale. Owner: maintainers of the evidence script, not the unit author.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "N08 accessibility: in A4 PDF output from headless Chromium, the second SVG on each topic page (fig-U6-2, fig-U6-4, fig-U6-6) is blank unless the reader has scrolled to it first; after scrolling it prints correctly. A print from an ordinary desktop browser was not tested. This is the site's lazy loading, not unit content. See logs/render-followup-print.txt.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N09 accessibility: MCQ 10's options are indented three spaces under '10.', so they fall outside the question. On screen they appear a second time as a bullet list below the check button, and in print they sit outside the question card. Indent the four options by four spaces (unit-assessment.mdx, lines 86-89).",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N10 assessment: seven of ten MCQ answers are B, none is A, and many distractors are absurd (joint currency, total isolation), so guessing B scores 7 out of 10. Rebalance the positions and strengthen the distractors.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "N11 minor: under 1,000 cubic metres is called 'acute water scarcity' in the text but 'acute water stress' in the data card, fig-U6-4 and RRQ 8; the National Water Policy treats it as the move from stressed to scarce. The spec's misconception 'education cannot address extremism' has no named correction. In fig-U6-1 the last line of the centre box touches its border. Fig-U6-4's 'Most affected areas' column is in neither the alt text nor the prose. British and American spellings are mixed.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "F02 resolved: the invented World Bank quotations are withdrawn, the excerpt is labelled paraphrase with a printed page, and the two poverty measures are separated in the topic-02 body text. The leftover mislabelling is N03.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "F03 resolved as raised: U6-06 now maps to NACTA 2014, Paigham-e-Pakistan 2018 and SATP, and the Burki declaration records the attempt, date and owner authorisation (D-2026-0001). The content error found in that section is N01.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "F07 resolved: offline data and resource cards are present, ERQ 5 credits critique of teacher agency, and Gilgit-Baltistan and AJK are called territories.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "F08 resolved: desktop, 360px and A4 print views of the deployed build were inspected; its unit files and figures match HEAD.",
+      "resolved": true
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/render-inspect.log"
+    },
+    {
+      "name": "render-followup-print",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/render-followup-print.txt"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/measure-figure-text.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/assessment-derived-before-key.md": "9dc58860936b088fae016a80c624bc0b21cdd482e0ff206fea1b331d85c6173f",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-depth-gate.txt": "a4c691133c72ea1692f77c033616a29218c38d939dc813e36911cea715d343dc",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-docs-sync.txt": "a4bc0bc006405d68122d6a39fbf80cec08565a1552065f323e2b7fb9db1787ad",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-figures.txt": "0f638b28532cfbf797ea0f45a9c4c725bee296e5ca73af492315fd104fe53d61",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-no-answer-keys.txt": "2e09ae2afd0bbbdc100925b2a7699295cb9192f236155678e6f9ff92f660e1f3",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/check-no-em-dash.txt": "f3e698691942a684b020ef11a237aeeb616bfcb616662c1a91d02a6022273c37",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/measure-figure-text.txt": "bc2a7c7c24099dac2a5ca58b0d1f8a6ada4ed83a33de39ad567518044863e01d",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/render-followup-print.txt": "94899ae35c66f77648f85acab854b243e89948f330fa26cfbae3b8e76920d037",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/logs/validate-content.txt": "c00676fedd13e13b6faa1ba11b45c568a59d39ce622ff2ff0f312184194ffe97",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/manifest.json": "03297f4b8d3bff09f42d7d90b93841edf817704e25cb9e7115899c1f085500bb",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/rendered-identity.txt": "f151975af4e523509d56e87e594e896d52d66e9106a8fbfb3239b7de4deab3e0",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/desktop-index.png": "38a37114fc3787785896a16d0b3e62f988e25a11cc2dee59c41807fcdc136a7b",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/desktop-topic-01.png": "bac959ef02b910127a550a9b55c7218052548e88934fdcbda7ca714af8482985",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/desktop-topic-02.png": "544fc5857d6d853d631e40657ec2eb69b50bc14b8dffb1e0d979b67a184b6c86",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/desktop-topic-03.png": "594218d31dd1605eaf457e548289ee7af770933cbab380a776e3c1b2981dc888",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/desktop-unit-assessment.png": "a928849d2a4bceeca443e2162ee29e3a54f73a40ee122675fd16b16610bd38c5",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/mcq10-desktop.png": "13fa6d618f6f30a86956f3a69baaf40e409d9f0a335413c033a0b8f96ccaaeb9",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow-fig-U6-2.png": "9a875abb57334b333411b6b73dc651931982c406e3c7fbc8916f33ecf8d4731e",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow-fig-U6-4.png": "103f3a7e6eb790577c9a5322d64b355758d276eff05804b6a4a324e2e113487c",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow-fig-U6-5.png": "66efd3c9902878a4f91c517d107d06e9b9b06bc0eda880d2ba8db2643fdae450",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow360-index.png": "a632c978bbc49f8a72da0baaaa91ea56ad513fc4948d02c959ed744b586c194f",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow360-topic-01.png": "1cb3f9f51045c59e9ce3c4dd05f86f4b2e5cf0ff963f95bc44ef174ba75072c9",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow360-topic-02.png": "5710bb524b1495ca34d4b71f218a8fc67d364e7469a34edbb4d38d4070178d15",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow360-topic-03.png": "169c5c81a43e34da4be006f485126929a5487c0d6609c050b23da0e2514d559a",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/narrow360-unit-assessment.png": "ddb9047e647b6f198826c8cdc112a31cd1f6ad8aecdcfbf214ae4c3d946dd0b1",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/print-topic-02-p8-11-unscrolled-above-scrolled-below.png": "76658cca22549f6deaae747ba4a86ff6451cc3ec586f0c131ef56f17e1779f07",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/render-inspect.json": "90fc5ec5a64d41e1cdf5bc785c68f16a8081ea0cd8fc4f012592582c5a4ec24a",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/renders/render-inspect.log": "839f9a912a4b04f5cc6d0eaff8e2b6544493f696bc9c8c22cf6591cf4bdb68ed",
+    "specs/content/gpks-402/reviews/unit-06/G3/crew-gpks-402-u06-review_en-r1/sources-inspected.md": "b8c643bdf777ab8250305d1270ef4101335e16a30d2ed7a799e892e98ae57216"
+  }
+}
