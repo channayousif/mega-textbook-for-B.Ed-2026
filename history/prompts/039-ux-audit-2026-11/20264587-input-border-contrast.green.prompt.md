@@ -41,7 +41,7 @@ card, panel and section borders that also use emphasis-300 were left alone: they
 boundaries.
 
 Measured ratios: light #74898c is 3.68:1 on white, 3.39:1 on paper #f8f5ef, 3.39:1 on the app
-ground #f4f6f5. Dark #82a2a4 is 4.47:1 on #0e2a2e, 3.55:1 on the surface #163a3f (navbar) and
+ground #f4f6f5. Dark #82a2a4 is 5.51:1 on #0e2a2e, 4.47:1 on the surface #163a3f (navbar) and
 3.55:1 on #1f4a50.
 
 ## Outcome

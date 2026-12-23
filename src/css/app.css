@@ -188,6 +188,7 @@ html[data-theme='dark'] .dashboard-shell__collapse:hover { background: #1f4a50; 
   box-shadow: var(--app-shadow);
 }
 html[data-theme='dark'] :is(.work-card, .work-panel) { border: 1px solid var(--app-line); }
+html[data-theme='dark'] .work-card { border-color: var(--control-border); }
 .work-card { display: flex; flex-direction: column; gap: 0.35rem; min-height: 7rem; color: var(--ifm-font-color-base); text-decoration: none; transition: box-shadow var(--motion-base), transform var(--motion-base) var(--motion-ease-out); }
 .work-card:hover, .work-card:focus-visible { box-shadow: 0 10px 26px rgba(18, 62, 67, 0.14); transform: translateY(-2px); text-decoration: none; }
 .work-card strong { color: var(--ifm-heading-color); font-size: 1.05rem; }

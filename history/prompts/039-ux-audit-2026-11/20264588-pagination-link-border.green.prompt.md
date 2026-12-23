@@ -18,7 +18,7 @@ links:
 files:
   - src/css/custom.css
 tests:
-  - contrast computed against the page grounds (paper #f8f5ef 3.39:1, dark #0e2a2e 4.47:1)
+  - contrast computed against the page grounds (paper #f8f5ef 3.39:1, dark #0e2a2e 5.51:1)
 ---
 
 ## Prompt

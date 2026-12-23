@@ -70,7 +70,7 @@ html[data-theme='dark'] {
   --ifm-heading-color: #e9f1ef;
   --ifm-color-content: #e9f1ef;
   --ifm-color-content-secondary: #c3d3d1; /* 9.76:1 */
-  --control-border: #82a2a4; /* 4.47:1 on the dark ground, 3.55:1 on #1f4a50 */
+  --control-border: #82a2a4; /* 5.51:1 on the dark ground, 4.47:1 on surface, 3.55:1 on #1f4a50 */
   --ifm-link-color: var(--ifm-color-primary);
 }
 
