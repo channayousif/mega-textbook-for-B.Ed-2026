@@ -39,7 +39,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | Unit 3 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 3 | G6 assets | ▣ | | Eight English schematic SVGs placed with derived dark variants; measure-figure-text verified; no raster illustration planned |
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-04/G2/20261212T171622152Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-04/G2/20261223T090422379Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 8; author self-check is not G3 |
 | Unit 4 | G4 ur-translation | ▢ | | Complete four-file draft Urdu mirror and four localized RTL SVG pairs (with derived dark variants) prepared from English 956de91e1; see reviews/unit-04/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 4 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
