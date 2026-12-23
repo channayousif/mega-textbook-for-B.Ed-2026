@@ -1475,7 +1475,8 @@ function queueCiFixes(board, red, events) {
  * occurrence number (summary rows use Unit and occurrence): a row changed or removed on one
  * side takes that side, new rows from both sides are kept (ours first) after their table's last
  * row, and prose merges only when both
- * sides purely insert, except the Status section takes the only changed side or ours if both
+ * sides purely insert or one side, which also changed rows, replaced a line (2026-W51 M3),
+ * except the Status section takes the only changed side or ours if both
  * change it differently. A row changed differently on both sides, or any other prose change, still
  * falls back to a merge fix. The batch's registry and content gates still run on the result.
  * Returns false (caller aborts) for any other conflict.
