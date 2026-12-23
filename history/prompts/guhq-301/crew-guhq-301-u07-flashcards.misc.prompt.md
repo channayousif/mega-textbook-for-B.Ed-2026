@@ -4,18 +4,19 @@ title: crew flashcards GUHQ-301 unit 7
 stage: misc
 date: 2026-12-23
 surface: agent
-model: opencode
+model: opencode_subq
 feature: guhq-301
 branch: crew/guhq-301-u07-flashcards
 user: crew
 command: crew flashcards
-labels: ["crew", "opencode", "flashcards"]
+labels: ["crew", "opencode_subq", "flashcards"]
 links:
   spec: specs/content/guhq-301/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-301/crew-guhq-301-u07-flashcards.misc.prompt.md
  - specs/studio/flashcards-needed.json
  - specs/studio/flashcards/guhq-301/unit-07.json
 tests:
@@ -57,25 +58,26 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-301-u07-illustrate, illustrate, claude_crew) The agy/Antigravity account is ToS-disabled (403 PERMISSION_DENIED), so `agy` is not a usable fallback; the working lane is `gemini` (gemini.google.com over CDP), and `gemini2` is busy with efmp-408-u04-illustrate.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the bilingual 10-card flashcard deck for GUHQ-301 Unit 7 (the single topic of the unit) and removed the unit from `flashcards-needed.json`.
+Added the 10-card bilingual flashcard deck for GUHQ-301 Unit 7 and removed the unit from flashcards-needed.json.
 
 ## Outcome
 
 - Impact: flashcards for GUHQ-301 Unit 7 by opencode_subq (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
-- Files: 2 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual 10-card flashcard deck for GUHQ-301 Unit 7 and removed the unit from `flashcards-needed.json`.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this deck does not certify anything and lives outside the review evidence.
+- Shipped / changed: Added the 10-card bilingual flashcard deck for GUHQ-301 Unit 7 and removed the unit from flashcards-needed.json.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `node scripts/build-studio-index.mjs --coverage` also rewrites 25 tracked `static/studio/flashcards/*` files belonging to other courses; restore them with `git checkout -- static/studio/flashcards` before committing.
+  - `node scripts/build-studio-index.mjs --coverage` also rewrites 25 tracked `static/studio/flashcards/*` files of other courses; restore them with `git checkout -- static/studio/flashcards` before committing.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
