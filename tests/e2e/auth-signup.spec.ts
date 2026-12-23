@@ -18,7 +18,7 @@ test.skip(!configured, 'requires a configured Supabase project — see .env.exam
 test('sign-up page has email/password fields, a Google button, and an optional role choice', async ({ page }) => {
   await page.goto('/app/signup');
   await expect(page.getByLabel(/email/i)).toBeVisible();
-  await expect(page.getByLabel(/password/i)).toBeVisible();
+  await expect(page.getByLabel('Password', { exact: true })).toBeVisible();
   await expect(page.getByRole('button', { name: /continue with google/i })).toBeVisible();
   await expect(page.getByRole('radio', { name: /student/i })).toBeVisible();
   await expect(page.getByRole('radio', { name: /teacher/i })).toBeVisible();
@@ -44,4 +44,41 @@ test('sign-up returns to the originating page and the navbar shows the account',
   // Email confirmation is required (FR-002) — no session yet, but the flow
   // should acknowledge the request rather than error.
   await expect(page.getByText(/check your email/i)).toBeVisible();
+});
+
+test('the password can be shown, problems are named before sending, and the consent links work (#990)', async ({ page, request }) => {
+  let sent = 0;
+  await page.route('**/auth/v1/signup**', (route) => { sent += 1; return route.abort(); });
+  await page.goto('/app/signup');
+  const password = page.getByLabel('Password', { exact: true });
+  await expect(page.getByText('Use at least 8 characters.')).toBeVisible();
+  await password.fill('short');
+  await expect(password).toHaveAttribute('type', 'password');
+  await page.getByRole('button', { name: 'Show password' }).click();
+  await expect(password).toHaveAttribute('type', 'text');
+  await page.getByRole('button', { name: 'Hide password' }).click();
+  await expect(password).toHaveAttribute('type', 'password');
+
+  await page.getByLabel(/email/i).fill('not-an-email');
+  await page.getByRole('button', { name: /create account/i }).click();
+  await expect(page.getByText('Your password needs at least 8 characters.')).toBeVisible();
+  await expect(page.getByText(/Enter an email address/)).toBeVisible();
+  await expect(page.getByLabel(/email/i)).toBeFocused();
+  expect(sent).toBe(0);
+
+  const main = page.getByRole('main');
+  for (const name of ['Terms of Use', 'Privacy & Cookies']) {
+    const href = await main.getByRole('link', { name }).getAttribute('href');
+    expect((await request.get(href!)).ok()).toBe(true);
+  }
+});
+
+test('the Urdu sign-up page is in Urdu and fits a phone', async ({ page, request }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto('/ur/app/signup');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('اکاؤنٹ بنائیں');
+  await expect(page.getByRole('button', { name: 'پاس ورڈ دکھائیں' })).toBeVisible();
+  const href = await page.getByRole('main').getByRole('link', { name: 'استعمال کی شرائط' }).getAttribute('href');
+  expect((await request.get(href!)).ok()).toBe(true);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });

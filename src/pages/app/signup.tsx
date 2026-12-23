@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import AuthFrame from '@site/src/components/AuthFrame';
+import { EmailField, GoogleButton, NewPasswordField, OrDivider, RoleOption } from '@site/src/components/AuthFields';
+import { authCopy, emailLooksValid, passwordLongEnough } from '@site/src/lib/authCopy';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { useLocation } from '@docusaurus/router';
 import { useAuth } from '@site/src/contexts/AuthContext';
@@ -25,12 +27,17 @@ export default function SignupPage(): React.ReactElement {
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [awaitingConfirmation, setAwaitingConfirmation] = useState(false);
+  const [checked, setChecked] = useState({ email: false, password: false });
+  const t = authCopy(i18n.currentLocale);
+  const localePath = (path: string): string => (i18n.currentLocale === 'ur' ? `/ur${path}` : path);
+  const emailError = checked.email && !emailLooksValid(email) ? t.emailError : null;
+  const passwordError = checked.password && !passwordLongEnough(password) ? t.passwordError : null;
 
   const returnTo = getReturnTo(location.search);
 
   if (session) {
     if (typeof window !== 'undefined') window.location.assign(returnTo);
-    return <Layout title="Create an account"><p>Signed in - redirecting…</p></Layout>;
+    return <Layout title={t.signupTitle}><p>{t.redirecting}</p></Layout>;
   }
 
   async function handleGoogle(): Promise<void> {
@@ -46,6 +53,13 @@ export default function SignupPage(): React.ReactElement {
 
   async function handleSubmit(evt: React.FormEvent): Promise<void> {
     evt.preventDefault();
+    // Say what is wrong beside the field, before anything is sent.
+    setChecked({ email: true, password: true });
+    const firstBad = !emailLooksValid(email) ? 'signup-email' : !passwordLongEnough(password) ? 'signup-password' : null;
+    if (firstBad) {
+      document.getElementById(firstBad)?.focus();
+      return;
+    }
     const supabase = await getSupabase();
     if (!supabase) return;
     setError(null);
@@ -65,12 +79,12 @@ export default function SignupPage(): React.ReactElement {
 
   if (awaitingConfirmation) {
     return (
-      <Layout title="Check your email">
+      <Layout title={t.checkTitle}>
         <AuthFrame>
-          <h1>Check your email</h1>
+          <h1>{t.checkTitle}</h1>
           <p>
-            We sent a confirmation link to <strong>{email}</strong>. Open it, then{' '}
-            <a href={loginUrlWithReturnTo(returnTo, 'login')}>sign in</a>.
+            {t.checkBefore}<strong><bdi>{email}</bdi></strong>{t.checkMiddle}
+            <a href={loginUrlWithReturnTo(returnTo, 'login')}>{t.checkLink}</a>{t.checkAfter}
           </p>
         </AuthFrame>
       </Layout>
@@ -78,13 +92,13 @@ export default function SignupPage(): React.ReactElement {
   }
 
   return (
-    <Layout title="Create an account" description="Create an account">
+    <Layout title={t.signupTitle} description={t.signupMeta}>
       <AuthFrame>
-        <h1>Create an account</h1>
+        <h1>{t.signupTitle}</h1>
 
         {!isConfigured && (
           <div className="alert alert--warning" role="status">
-            Sign-up is not available in this environment yet.
+            {t.signupUnavailable}
           </div>
         )}
 
@@ -94,64 +108,19 @@ export default function SignupPage(): React.ReactElement {
           </div>
         )}
 
-        <button
-          type="button"
-          className="button button--secondary button--block margin-bottom--md"
-          onClick={handleGoogle}
-          disabled={!isConfigured}
-        >
-          Continue with Google
-        </button>
+        <GoogleButton label={t.google} onClick={handleGoogle} disabled={!isConfigured} />
+        <OrDivider text={t.or} />
 
-        <form onSubmit={handleSubmit}>
-          <div className="margin-bottom--sm">
-            <label htmlFor="signup-email">Email</label>
-            <input
-              id="signup-email"
-              type="email"
-              required
-              autoComplete="email"
-              className="input"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
-          </div>
-          <div className="margin-bottom--sm">
-            <label htmlFor="signup-password">Password</label>
-            <input
-              id="signup-password"
-              type="password"
-              required
-              minLength={8}
-              autoComplete="new-password"
-              className="input"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-            />
-          </div>
+        <form onSubmit={handleSubmit} noValidate>
+          <EmailField id="signup-email" label={t.email} value={email} onChange={setEmail} error={emailError}
+            onBlur={() => email && setChecked((c) => ({ ...c, email: true }))} />
+          <NewPasswordField id="signup-password" label={t.password} value={password} onChange={setPassword} error={passwordError} t={t}
+            onBlur={() => password && setChecked((c) => ({ ...c, password: true }))} />
 
           <fieldset className="margin-bottom--md">
-            <legend>I am a…</legend>
-            <label className="auth-tap-target margin-right--md">
-              <input
-                type="radio"
-                name="role"
-                value="student"
-                checked={role === 'student'}
-                onChange={() => setRole('student')}
-              />
-              Student
-            </label>
-            <label className="auth-tap-target">
-              <input
-                type="radio"
-                name="role"
-                value="teacher"
-                checked={role === 'teacher'}
-                onChange={() => setRole('teacher')}
-              />
-              Teacher
-            </label>
+            <legend>{t.roleLegend}</legend>
+            <RoleOption value="student" label={t.student} note={t.studentNote} checked={role === 'student'} onSelect={() => setRole('student')} />
+            <RoleOption value="teacher" label={t.teacher} note={t.teacherNote} checked={role === 'teacher'} onSelect={() => setRole('teacher')} />
           </fieldset>
 
           <button
@@ -159,12 +128,15 @@ export default function SignupPage(): React.ReactElement {
             className="button button--primary button--block"
             disabled={!isConfigured || submitting}
           >
-            {submitting ? 'Creating account…' : 'Create account'}
+            {submitting ? t.creating : t.create}
           </button>
+          <p className="margin-top--sm">
+            {t.consentBefore}<a href={localePath('/terms')}>{t.terms}</a>{t.consentMiddle}<a href={localePath('/privacy')}>{t.privacy}</a>{t.consentAfter}
+          </p>
         </form>
 
         <p className="margin-top--md">
-          <a href={loginUrlWithReturnTo(returnTo, 'login')}>Already have an account? Sign in</a>
+          <a href={loginUrlWithReturnTo(returnTo, 'login')}>{t.haveAccount}</a>
         </p>
       </AuthFrame>
     </Layout>

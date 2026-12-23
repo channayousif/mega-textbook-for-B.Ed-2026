@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import Layout from '@theme/Layout';
 import AuthFrame from '@site/src/components/AuthFrame';
+import { EmailField, NewPasswordField } from '@site/src/components/AuthFields';
+import { authCopy, emailLooksValid, passwordLongEnough } from '@site/src/lib/authCopy';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { useAuth } from '@site/src/contexts/AuthContext';
 import { getSupabase } from '@site/src/lib/supabase';
@@ -23,6 +25,9 @@ export default function ResetPage(): React.ReactElement {
   const { i18n } = useDocusaurusContext();
   const { isConfigured } = useAuth();
   const [recoveryMode, setRecoveryMode] = useState(false);
+  const t = authCopy(i18n.currentLocale);
+  const [checkedEmail, setCheckedEmail] = useState(false);
+  const [checkedPassword, setCheckedPassword] = useState(false);
 
   const [email, setEmail] = useState('');
   const [requestSubmitting, setRequestSubmitting] = useState(false);
@@ -56,6 +61,11 @@ export default function ResetPage(): React.ReactElement {
 
   async function handleRequest(evt: React.FormEvent): Promise<void> {
     evt.preventDefault();
+    setCheckedEmail(true);
+    if (!emailLooksValid(email)) {
+      document.getElementById('reset-email')?.focus();
+      return;
+    }
     const supabase = await getSupabase();
     if (!supabase) return;
     setRequestError(null);
@@ -77,6 +87,11 @@ export default function ResetPage(): React.ReactElement {
 
   async function handleSetPassword(evt: React.FormEvent): Promise<void> {
     evt.preventDefault();
+    setCheckedPassword(true);
+    if (!passwordLongEnough(password)) {
+      document.getElementById('new-password')?.focus();
+      return;
+    }
     const supabase = await getSupabase();
     if (!supabase) return;
     setPasswordError(null);
@@ -92,40 +107,29 @@ export default function ResetPage(): React.ReactElement {
 
   if (recoveryMode) {
     return (
-      <Layout title="Set a new password">
+      <Layout title={t.setTitle}>
         <AuthFrame>
-          <h1>Set a new password</h1>
+          <h1>{t.setTitle}</h1>
 
           {passwordUpdated ? (
             <div className="alert alert--success" role="status">
-              Your password has been changed. <a href="/">Continue to the site</a>.
+              {t.changed}<a href="/">{t.continue}</a>
             </div>
           ) : (
-            <form onSubmit={handleSetPassword}>
+            <form onSubmit={handleSetPassword} noValidate>
               {passwordError && (
                 <div className="alert alert--danger" role="alert" aria-live="assertive">
                   {passwordError}
                 </div>
               )}
-              <div className="margin-bottom--md">
-                <label htmlFor="new-password">New password</label>
-                <input
-                  id="new-password"
-                  type="password"
-                  required
-                  minLength={8}
-                  autoComplete="new-password"
-                  className="input"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                />
-              </div>
+              <NewPasswordField id="new-password" label={t.newPassword} value={password} onChange={setPassword} t={t}
+                error={checkedPassword && !passwordLongEnough(password) ? t.passwordError : null} onBlur={() => password && setCheckedPassword(true)} />
               <button
                 type="submit"
                 className="button button--primary button--block"
                 disabled={!isConfigured || passwordSubmitting}
               >
-                {passwordSubmitting ? 'Saving…' : 'Set password'}
+                {passwordSubmitting ? t.saving : t.setPassword}
               </button>
             </form>
           )}
@@ -135,45 +139,35 @@ export default function ResetPage(): React.ReactElement {
   }
 
   return (
-    <Layout title="Reset your password">
+    <Layout title={t.resetTitle}>
       <AuthFrame>
-        <h1>Reset your password</h1>
+        <h1>{t.resetTitle}</h1>
 
         {requestSent ? (
           <div className="alert alert--success" role="status">
-            If an account exists for that email, we&apos;ve sent a link to reset the password.
+            {t.resetSent}
           </div>
         ) : (
-          <form onSubmit={handleRequest}>
+          <form onSubmit={handleRequest} noValidate>
             {requestError && (
               <div className="alert alert--danger" role="alert" aria-live="assertive">
                 {requestError}
               </div>
             )}
-            <div className="margin-bottom--md">
-              <label htmlFor="reset-email">Email</label>
-              <input
-                id="reset-email"
-                type="email"
-                required
-                autoComplete="email"
-                className="input"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-              />
-            </div>
+            <EmailField id="reset-email" label={t.email} value={email} onChange={setEmail}
+              error={checkedEmail && !emailLooksValid(email) ? t.emailError : null} onBlur={() => email && setCheckedEmail(true)} />
             <button
               type="submit"
               className="button button--primary button--block"
               disabled={!isConfigured || requestSubmitting}
             >
-              {requestSubmitting ? 'Sending…' : 'Send reset link'}
+              {requestSubmitting ? t.sending : t.sendLink}
             </button>
           </form>
         )}
 
         <p className="margin-top--md">
-          <a href="/app/login">Back to sign in</a>
+          <a href="/app/login">{t.back}</a>
         </p>
       </AuthFrame>
     </Layout>
