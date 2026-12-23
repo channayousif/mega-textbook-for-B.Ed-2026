@@ -22,7 +22,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, readdirSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { join, relative, resolve } from 'node:path';
+import { join, relative, resolve, sep } from 'node:path';
 import { WORKERS, STAGES, STAGE_ORDER, OUTSIDE_SERVICE_STAGES, IMAGE_QUOTA_RE, COOLDOWN_MIN, resetMinutes, limitHit, pickWorker, imageQuotaReset, imageQuotaProducer, workFiles } from './workers.mjs';
 import { activeImageQuota, recordImageQuota, availableProducers, producerStatus } from '../lib/image-quota.mjs';
 import { STATE_DIR, WT_DIR, LOG_DIR, load, save, ACTIVE, TERMINAL, jobId, now } from './state.mjs';
@@ -1385,13 +1385,30 @@ function cleanup(j) {
  * branch ref (`worktree remove` keeps it), and prepareWorktree rebuilds a folder from origin if a fix
  * is queued. Each folder is about 0.7 GB: 19 waiting jobs held the host under the launch floor on
  * 2026-10-27.
+ *
+ * Closed, queued and blocked jobs give their folder back too (2026-W51 M4), but only a spare one:
+ * inside WT_DIR, shared with no other open job and with no uncommitted or untracked file. A queued
+ * or blocked job must also have no commit ahead of origin/main, because prepareWorktree may reset
+ * its branch when it rebuilds the folder. A git command that fails keeps the folder.
  */
 function dropWaitingWorktrees(board) {
   const busy = new Set(board.jobs.filter((x) => x.status === 'running').map((x) => x.worktree));
   for (const j of board.jobs) {
-    if (!['ready', 'batched'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
+    if (!['ready', 'batched', 'closed', 'queued', 'blocked'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
+    const waiting = ['ready', 'batched'].includes(j.status);
+    if (!waiting) {
+      if (!resolve(j.worktree).startsWith(`${resolve(WT_DIR)}${sep}`)) continue;
+      if (board.jobs.some((x) => x !== j && x.worktree === j.worktree && !TERMINAL.includes(x.status))) continue;
+      const status = sh('git', ['status', '--porcelain', '--untracked-files=all'], j.worktree, { allowFail: true });
+      if (!status.ok || status.out) continue;
+      if (j.status !== 'closed') {
+        const ahead = sh('git', ['rev-list', '--count', 'origin/main..HEAD'], j.worktree, { allowFail: true });
+        if (!ahead.ok || ahead.out !== '0') continue;
+      }
+    }
     if (DRY) { console.log(`[dry-run] would remove the worktree of ${j.id}`); continue; }
-    sh('git', ['worktree', 'remove', '--force', j.worktree], ROOT, { allowFail: true });
+    // Without --force git itself refuses a folder that has changed since the check above.
+    sh('git', ['worktree', 'remove', ...(waiting ? ['--force'] : []), j.worktree], ROOT, { allowFail: true });
   }
 }
 
