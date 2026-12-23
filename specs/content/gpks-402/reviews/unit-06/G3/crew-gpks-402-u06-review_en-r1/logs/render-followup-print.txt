@@ -1,0 +1,36 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+topic-01 fig-U6-2 print, unscrolled {"complete":false,"nw":0,"w":2,"h":2,"loading":"lazy"}
+topic-01 fig-U6-2 after page.pdf() {"complete":true,"nw":225,"w":762,"h":509,"loading":"eager"}
+topic-01 fig-U6-2 print, after scroll {"complete":true,"nw":225,"w":762,"h":509,"loading":"eager"}
+topic-02 fig-U6-4 print, unscrolled {"complete":false,"nw":0,"w":2,"h":2,"loading":"lazy"}
+topic-02 fig-U6-4 after page.pdf() {"complete":true,"nw":234,"w":762,"h":489,"loading":"eager"}
+topic-02 fig-U6-4 print, after scroll {"complete":true,"nw":234,"w":762,"h":489,"loading":"eager"}
+topic-03 fig-U6-6 print, unscrolled {"complete":false,"nw":0,"w":2,"h":2,"loading":"lazy"}
+topic-03 fig-U6-6 after page.pdf() {"complete":true,"nw":139,"w":762,"h":822,"loading":"eager"}
+topic-03 fig-U6-6 print, after scroll {"complete":true,"nw":139,"w":762,"h":822,"loading":"eager"}
+
+Text of the second SVG found in the emitted A4 PDF (pdftotext match count):
+topic-01 "Joined" unscrolled=0 scrolled=1
+topic-02 "Scale and indicator" unscrolled=0 scrolled=1
+topic-03 "Radiating Spheres" unscrolled=0 scrolled=1
+
+Tool source:
+// Print-view check: does the second SVG on each page render when printing without scrolling, and after scrolling?
+import { chromium } from 'playwright-core';
+const b = await chromium.launch(); const out = process.argv[2];
+for (const [slug, id] of [['topic-01','fig-U6-2'],['topic-02','fig-U6-4'],['topic-03','fig-U6-6']]) {
+  const p = await b.newPage({ viewport: { width: 794, height: 1123 } });
+  await p.goto(`https://textbook.com.pk/semester-2/gpks-402/unit-06/${slug}/`, { waitUntil: 'networkidle' });
+  const q = () => p.evaluate((id) => { const i = document.querySelector(`main img[src$="${id}.svg"]`); const r = i.getBoundingClientRect(); return { complete: i.complete, nw: i.naturalWidth, w: Math.round(r.width), h: Math.round(r.height), loading: i.loading }; }, id);
+  await p.emulateMedia({ media: 'print' }); console.log(slug, id, 'print, unscrolled', JSON.stringify(await q()));
+  await p.pdf({ path: `.crew/${slug}-unscrolled.pdf`, format: 'A4', printBackground: true });
+  console.log(slug, id, 'after page.pdf()', JSON.stringify(await q()));
+  await p.evaluate(async (id) => { document.querySelector(`main img[src$="${id}.svg"]`).scrollIntoView({behavior:'instant'}); await new Promise(r => setTimeout(r, 1500)); }, id);
+  console.log(slug, id, 'print, after scroll', JSON.stringify(await q()));
+  await p.pdf({ path: `.crew/${slug}-scrolled.pdf`, format: 'A4', printBackground: true });
+  await p.close();
+}
+const p = await b.newPage({ viewport: { width: 794, height: 1123 } });
+await p.goto('https://textbook.com.pk/semester-2/gpks-402/unit-06/unit-assessment/', { waitUntil: 'networkidle' });
+await p.pdf({ path: '.crew/unit-assessment.pdf', format: 'A4', printBackground: true });
+await b.close();

@@ -1,0 +1,113 @@
+### render-inspect  GPKS-402 Unit 6
+### route: /semester-2/gpks-402/unit-06  pages: 5  placed figures: 9
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-23T11:51:44.102Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gpks-402/unit-06/fig-U6-7.webp natural=1376x768 shown=true loading=lazy alt="In a Sindh Pakistan Studies classroom three groups of pupils work side by side: one traces"
+   heading order: no skipped levels
+
+-- topic-01: headings=23 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gpks-402/unit-06/fig-U6-8.webp natural=1376x768 shown=true loading=lazy alt="A student teacher in a Hyderabad boys' school holds up a packet of tea beside a desk of ev"
+   img /img/figures/gpks-402/unit-06/fig-U6-1.svg natural=189x150 shown=true loading=lazy alt="Diagram of Pakistan's foreign policy framework showing core principles at the centre linke"
+   img /img/figures/gpks-402/unit-06/fig-U6-1.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of Pakistan's foreign policy framework showing core principles at the centre linke"
+   img /img/figures/gpks-402/unit-06/fig-U6-2.svg natural=225x150 shown=true loading=lazy alt="Table comparing Pakistan's role, contributions, and national benefits in four internationa"
+   img /img/figures/gpks-402/unit-06/fig-U6-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing Pakistan's role, contributions, and national benefits in four internationa"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://na.gov.pk/uploads/documents/1333523681_951 | https://doi.org/10.54690/jcs.v4i1.74
+
+-- topic-02: headings=29 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=9 vagueLinks=0 hOverflow=false
+   img /img/figures/gpks-402/unit-06/fig-U6-9.webp natural=1376x768 shown=true loading=lazy alt="Girls in a Larkana classroom kneel round a hand-drawn problem tree on chart paper, linking"
+   img /img/figures/gpks-402/unit-06/fig-U6-3.svg natural=189x150 shown=true loading=lazy alt="Concept map illustrating the interconnections between Pakistan's contemporary challenges: "
+   img /img/figures/gpks-402/unit-06/fig-U6-3.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map illustrating the interconnections between Pakistan's contemporary challenges: "
+   img /img/figures/gpks-402/unit-06/fig-U6-4.svg natural=234x150 shown=true loading=lazy alt="Table summarizing four contemporary national issues in Pakistan with their indicators, aff"
+   img /img/figures/gpks-402/unit-06/fig-U6-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table summarizing four contemporary national issues in Pakistan with their indicators, aff"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://mocc.gov.pk/SiteImage/Policy/NCCP%202021.p | https://na.gov.pk/uploads/documents/1333523681_951 | https://www.unicef.org/pakistan/reports/national-n | https://www.paighamepakistan.pk/wp-content/uploads | https://www.nacta.gov.pk/laws-policies/nap-2014/ | https://www.pbs.gov.pk/wp-content/uploads/2020/07/ | https://www.unicef.org/pakistan/education | https://documents.worldbank.org/en/publication/doc | https://doi.org/10.1596/45320
+
+-- topic-03: headings=23 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/gpks-402/unit-06/fig-U6-10.webp natural=1376x768 shown=true loading=lazy alt="Boys of different regional backgrounds in a Sukkur classroom sit in a circle plaiting stri"
+   img /img/figures/gpks-402/unit-06/fig-U6-5.svg natural=225x150 shown=true loading=lazy alt="Flowchart showing the progression from classroom civic education through school practice t"
+   img /img/figures/gpks-402/unit-06/fig-U6-5.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart showing the progression from classroom civic education through school practice t"
+   img /img/figures/gpks-402/unit-06/fig-U6-6.svg natural=139x150 shown=true loading=lazy alt="Diagram of concentric circles illustrating the teacher's role as a nation builder radiatin"
+   img /img/figures/gpks-402/unit-06/fig-U6-6.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram of concentric circles illustrating the teacher's role as a nation builder radiatin"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://na.gov.pk/uploads/documents/1333523681_951
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=1
+   figure[0] .figure client=328 scroll=1376 scroller=FIGURE.figure
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=8
+   table[0] client=328 scroll=612 fits=false lastHeader="Level 3: Exemplary" scroller=TABLE. (client=328 scroll=612 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=1376 scroller=FIGURE.figure
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=2 figures=3 spill=8
+   table[0] client=328 scroll=563 fits=false lastHeader="Source Authority" scroller=TABLE. (client=328 scroll=563 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=583 fits=false lastHeader="Level 3: Exemplary" scroller=TABLE. (client=328 scroll=583 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=2 figures=3 spill=8
+   table[0] client=275 scroll=557 fits=false lastHeader="Major Economic and Feder" scroller=TABLE. (client=275 scroll=557 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=545 fits=false lastHeader="Level 3: Exemplary" scroller=TABLE. (client=328 scroll=545 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gpks-402/unit-06/fig-U6-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/gpks-402/unit-06/fig-U6-8.webp w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-1.svg w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-2.svg w=2 right=398 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/gpks-402/unit-06/fig-U6-9.webp w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-3.svg w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-4.svg w=2 right=398 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/gpks-402/unit-06/fig-U6-10.webp w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-5.svg w=709 right=754 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-6.svg w=2 right=398 fits
+   printfig /img/figures/gpks-402/unit-06/fig-U6-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U6-1.light [diagram] viewBox=780x620 texts=20 wordmark@x=675.7 -> clean
+   fig-U6-1.dark [diagram] viewBox=780x620 texts=20 wordmark@x=675.7 -> clean
+   fig-U6-2.light [table] viewBox=780x520 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-2.dark [table] viewBox=780x520 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-3.light [concept-map] viewBox=780x620 texts=21 wordmark@x=675.7 -> clean
+   fig-U6-3.dark [concept-map] viewBox=780x620 texts=21 wordmark@x=675.7 -> clean
+   fig-U6-4.light [table] viewBox=780x500 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-4.dark [table] viewBox=780x500 texts=22 wordmark@x=675.7 -> clean
+   fig-U6-5.light [flowchart] viewBox=780x520 texts=18 wordmark@x=675.7 -> clean
+   fig-U6-5.dark [flowchart] viewBox=780x520 texts=18 wordmark@x=675.7 -> clean
+   fig-U6-6.light [diagram] viewBox=780x842 texts=22 wordmark@x=675.8 -> clean
+   fig-U6-6.dark [diagram] viewBox=780x842 texts=22 wordmark@x=675.8 -> clean
+
+### finished: 2026-12-23T11:52:39.216Z
+### defects: 0
+### exit_code: 0
