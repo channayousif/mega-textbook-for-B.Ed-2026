@@ -9,7 +9,7 @@
  * agree, and localStorage is read in an effect. Signed-in visitors (a Supabase session)
  * never see it; they get the returning-visitor strip instead.
  */
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocation } from '@docusaurus/router';
 import clsx from 'clsx';
 import { useAuth } from '@site/src/contexts/AuthContext';
@@ -32,6 +32,7 @@ export default function HomeCtaBanner({ c, locale }: Props): React.ReactElement 
   const { session, loading } = useAuth();
   const { pathname } = useLocation();
   const [show, setShow] = useState(false);
+  const bannerRef = useRef<HTMLDivElement>(null);
 
   const visible = show && !loading && !session;
 
@@ -45,11 +46,25 @@ export default function HomeCtaBanner({ c, locale }: Props): React.ReactElement 
     return () => window.clearTimeout(id);
   }, [loading, session, locale]);
 
-  // Reserve the strip the fixed banner covers so the footer is not left under it.
+  // Reserve the strip the fixed banner covers so the footer is not left under it. The strip is the
+  // banner's measured height (it wraps to more lines on a narrow screen or in Urdu), kept current
+  // by a ResizeObserver, not a guess per breakpoint.
   useEffect(() => {
     if (!visible) return undefined;
-    document.documentElement.setAttribute('data-cta', '1');
-    return () => document.documentElement.removeAttribute('data-cta');
+    const root = document.documentElement;
+    root.setAttribute('data-cta', '1');
+    const el = bannerRef.current;
+    const measure = () => {
+      if (el) root.style.setProperty('--cta-banner-h', `${Math.ceil(el.getBoundingClientRect().height)}px`);
+    };
+    measure();
+    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    if (el && ro) ro.observe(el);
+    return () => {
+      ro?.disconnect();
+      root.removeAttribute('data-cta');
+      root.style.removeProperty('--cta-banner-h');
+    };
   }, [visible]);
 
   const dismiss = useCallback((source: 'close' | 'escape') => {
@@ -77,6 +92,7 @@ export default function HomeCtaBanner({ c, locale }: Props): React.ReactElement 
 
   return (
     <div
+      ref={bannerRef}
       className={styles.banner}
       role="region"
       aria-label={c.cta_banner_label}
