@@ -161,6 +161,12 @@ is healthy, the review waits while every other kind of job keeps flowing.
    floor is tracked as `control.launchStall` (`scripts/crew/stall.mjs`): the owner is alerted at
    once for disk and after an hour for memory, again every 6 hours, and told when launches
    resume; the board, `crew status` and the digest show how long launches have been held.
+   To keep disk free, every tick releases job worktrees; branches are always kept. A `ready` or
+   `batched` job's folder goes unless a running job uses it. A `closed` job's folder goes only
+   when it is clean (no uncommitted or untracked file; ignored files such as `.crew/` do not
+   count), and a `queued` or `blocked` job's folder only when it is clean and has no commit ahead
+   of `origin/main`. These last three are also kept when another open job shares the folder or it
+   is outside `~/crew-wt` (`CREW_WORKTREE_DIR`). `tick --dry-run` only prints what would go.
 
 `BOARD.md` opens with a **Resume here** block (`scripts/crew/resume.mjs`): whether launches are
 flowing, what needs the owner (open decisions, held jobs, G3 sign-offs), what needs the lead
