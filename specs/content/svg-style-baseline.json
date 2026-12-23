@@ -1228,45 +1228,6 @@
   "font-stack",
   "canvas-width:640"
  ],
- "static/img/figures/gqur-301/unit-10/fig-U10-1.svg": [
-  "font-size:19",
-  "font-size:23",
-  "font-size:24",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-1.ur.svg": [
-  "font-size:17",
-  "font-size:21",
-  "font-size:22",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-2.svg": [
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-2.ur.svg": [
-  "font-size:17",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-3.svg": [
-  "font-size:17",
-  "font-size:22",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-3.ur.svg": [
-  "font-size:21",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-4.svg": [
-  "font-size:19",
-  "font-size:21",
-  "font-size:23",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-4.ur.svg": [
-  "font-size:19",
-  "font-size:22",
-  "canvas-width:960"
- ],
  "static/img/figures/gqur-301/unit-11/fig-U11-1.svg": [
   "empty-class"
  ],
