@@ -30,7 +30,10 @@ for (const path of ['/', '/ur/']) {
     test(`hero and final buttons fit the viewport at ${width}px on ${path}`, async ({ page }) => {
       await page.setViewportSize({ width, height: 800 });
       await page.goto(path);
-      const buttons = page.locator('main a.button--lg');
+      // The hero and final calls to action only. Carousel cards scroll sideways by design (in Urdu
+      // some sit off the left edge), so they are not part of this check.
+      const buttons = page.locator('main section').first().locator('a.button--lg')
+        .or(page.locator('main [class*="final"] a.button--lg'));
       const n = await buttons.count();
       expect(n).toBeGreaterThanOrEqual(2);
       for (let i = 0; i < n; i += 1) {
