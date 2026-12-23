@@ -40,6 +40,9 @@
   --ifm-heading-color: #123e43;
   --ifm-color-content: #123e43;
   --ifm-color-content-secondary: #3b5154; /* 7.75:1 on paper */
+  /* Border of text inputs and textareas: 3:1 or better on paper, white and the app
+     ground (WCAG 1.4.11). Infima's emphasis-300 (#dadde1) was 1.25:1. */
+  --control-border: #74898c; /* 3.39:1 on paper, 3.68:1 on white */
 
   /* Links: one step darker than the primary so they pass on tinted rows and cards. */
   --ifm-link-color: var(--ifm-color-primary-dark);
@@ -67,6 +70,7 @@ html[data-theme='dark'] {
   --ifm-heading-color: #e9f1ef;
   --ifm-color-content: #e9f1ef;
   --ifm-color-content-secondary: #c3d3d1; /* 9.76:1 */
+  --control-border: #82a2a4; /* 4.47:1 on the dark ground, 3.55:1 on #1f4a50 */
   --ifm-link-color: var(--ifm-color-primary);
 }
 

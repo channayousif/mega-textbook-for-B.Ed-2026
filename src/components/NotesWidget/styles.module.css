@@ -10,7 +10,7 @@
 .close { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
 .close:hover { background: var(--ifm-color-emphasis-100); }
 .label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 4px; }
-.area { width: 100%; resize: vertical; font: inherit; padding: 8px 10px; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 10px; background: var(--ifm-background-color); color: inherit; }
+.area { width: 100%; resize: vertical; font: inherit; padding: 8px 10px; border: 1px solid var(--control-border); border-radius: 10px; background: var(--ifm-background-color); color: inherit; }
 .row { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
 .status { font-size: .85rem; color: var(--ifm-color-success-darkest); }
 .text { margin: 0; }

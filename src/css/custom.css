@@ -784,7 +784,7 @@ html[data-theme='dark'] .figure__img--dark {
   font-family: inherit;
   color: var(--ifm-font-color-base);
   background-color: var(--ifm-background-color);
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--control-border);
   border-radius: var(--ifm-button-border-radius, 6px);
   box-sizing: border-box;
 }
