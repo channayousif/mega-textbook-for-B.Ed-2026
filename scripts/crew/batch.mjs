@@ -134,6 +134,55 @@ function trackerLines(text) {
   return out;
 }
 
+/** For each base plain line a side keeps, its index there; for each one-for-one replacement, the new index. */
+function alignPlain(base, side) {
+  const len = Array.from({ length: base.length + 1 }, () => new Array(side.length + 1).fill(0));
+  for (let i = base.length - 1; i >= 0; i -= 1) {
+    for (let j = side.length - 1; j >= 0; j -= 1) {
+      len[i][j] = base[i] === side[j] ? len[i + 1][j + 1] + 1 : Math.max(len[i + 1][j], len[i][j + 1]);
+    }
+  }
+  const kept = new Map();
+  const replaced = new Map();
+  let [i, j, fromI, fromJ] = [0, 0, 0, 0];
+  const closeHunk = () => { if (i - fromI === 1 && j - fromJ === 1) replaced.set(fromI, fromJ); };
+  while (i < base.length && j < side.length) {
+    if (base[i] === side[j]) {
+      closeHunk();
+      kept.set(i, j);
+      i += 1; j += 1; fromI = i; fromJ = j;
+    } else if (len[i + 1][j] >= len[i][j + 1]) i += 1;
+    else j += 1;
+  }
+  [i, j] = [base.length, side.length];
+  closeHunk();
+  return { kept, replaced };
+}
+
+/**
+ * 2026-W51 M3: every GUHQ-400 author job rewrites the tracker's one "Reading estimates" paragraph.
+ * Where one side replaced a prose line one for one and the other side kept it, write the new text
+ * into base and the other side, so the insert-only merge sees an unchanged line. Only a side that
+ * also changed table rows (a unit job) qualifies: a prose-only edit stays a conflict, as do blank
+ * lines, table header or separator lines, and a line both sides changed.
+ */
+function takeOneSidedProse(b, o, t) {
+  const rowsOf = (doc) => JSON.stringify(doc.rows.filter((r) => !r.status).map((r) => [r.key, r.line]));
+  const prose = (line) => line.trim() !== '' && !line.trim().startsWith('|');
+  const [oa, ta] = [o, t].map((side) => alignPlain(b.plain, side.plain));
+  const taken = [];
+  for (const [side, mine, other, theirs] of [[o, oa, t, ta], [t, ta, o, oa]]) {
+    if (rowsOf(side) === rowsOf(b)) continue;
+    for (const [i, j] of mine.replaced) {
+      if (theirs.kept.has(i) && prose(b.plain[i]) && prose(side.plain[j])) taken.push([i, side.plain[j], other, theirs.kept.get(i)]);
+    }
+  }
+  for (const [i, line, other, k] of taken) {
+    b.plain[i] = line;
+    other.plain[k] = line;
+  }
+}
+
 /**
  * Three-way merge for a course tracker (specs/content/<course>/tasks.md, W45 M2) that keys table
  * rows by Unit, Stage and occurrence number, because unit jobs rewrite their own rows in place
@@ -145,6 +194,8 @@ function trackerLines(text) {
  * - New keyed rows (a key not in base) from both sides are kept, ours first, after the last row
  *   of their table; an identical new row on both sides is kept once; different new rows with the
  *   same key return null (2026-W47 M4; digests 2026-11-15 C4, 2026-11-16 C4, 2026-11-17 C4).
+ * - A prose or heading line replaced on one side only takes that side, when that side also changed
+ *   table rows (2026-W51 M3, takeOneSidedProse).
  * - Every other line (prose, headings, table headers) merges only when both sides purely insert
  *   lines (an insertion that starts the other side's is kept once); any other change returns null.
  * Returns null when a stage is missing, so the caller falls back to a merge fix.
@@ -163,6 +214,7 @@ export function mergeTrackerRows(base, ours, theirs) {
     return { plain, rows };
   };
   const [b, o, t] = docs.map(split);
+  takeOneSidedProse(b, o, t);
   // Match each side's plain lines to base in order; anything unmatched is an insertion.
   const inserts = (side) => {
     const gaps = b.plain.map(() => []).concat([[]]);

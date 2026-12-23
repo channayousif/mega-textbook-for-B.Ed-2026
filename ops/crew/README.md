@@ -129,11 +129,14 @@ is healthy, the review waits while every other kind of job keeps flowing.
    when no batch PR is open, the dispatcher merges every `ready` job onto main's head in a fresh
    `crew/batch-<UTC time>` worktree, runs `npm run check:content` on the result and opens ONE PR for
    all of them (its jobs become `batched`). The batch attempts to resolve conflicts confined to
-   `glossary.json`, `static/content-status.json` and course `specs/content/<course>/tasks.md`
-   files itself (`resolveSharedConflicts` in `scripts/crew/crew.mjs`, with the merge helpers in
-   `scripts/crew/batch.mjs`): it merges the glossary and the trackers when it can and regenerates
-   content-status, then the same registry and content gates run on the result. A job whose
-   conflict stays unresolved (any other file, or a shared file the helpers cannot merge), or that
+   `glossary.json`, `static/content-status.json`, `specs/studio/flashcards-needed.json` and course
+   `specs/content/<course>/tasks.md` files itself (`resolveSharedConflicts` in
+   `scripts/crew/crew.mjs`, with the merge helpers in `scripts/crew/batch.mjs`): it merges the
+   glossary and the trackers when it can and regenerates content-status and flashcards-needed.json,
+   then the same registry and content gates run on the result. In a tracker, a prose line replaced
+   on one side only takes that side, if that side also changed table rows; a line changed
+   differently on both sides stays a conflict. A job whose conflict stays unresolved (any other
+   file, or a shared file the helpers cannot merge), or that
    fails the gate only in combination, is left out and gets a merge fix on its own branch, five
    at most; the rest go on. Why: one PR per
    job pushed to main every few minutes, each push queued a full CI run (rls and e2e share one

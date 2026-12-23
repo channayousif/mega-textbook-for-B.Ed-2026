@@ -291,3 +291,47 @@ test('mergeTrackerRows: summary occurrences stay separate from each other and em
   const theirs = base.replace('second', 'updated second');
   assert.equal(mergeTrackerRows(base, ours, theirs), ours.replace('second', 'updated second'));
 });
+
+// 2026-W51 M3: GUHQ-400 ends in one "Reading estimates" paragraph that every author job rewrites.
+const estimates = 'Reading estimates use about 190 words per minute. Unit 1: total 58 minutes.';
+const guhqTracker = [
+  '# GUHQ-400 Fehm-e-Quran - II - Task tracker',
+  '',
+  '## Stage rows',
+  '',
+  '| Unit | Stage | Status | Initials | Notes |',
+  '|---|---|---|---|---|',
+  '| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:unit-01.json |',
+  '',
+  estimates,
+  '',
+].join('\n');
+const guhqLast = '| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:unit-01.json |';
+const guhqRow = (unit, note) => `| Unit ${unit} | G2 en-draft | ✅ | auto:gates | ${note} |`;
+const guhqJob = (unit, note = `gates:unit-0${unit}.json`) => insertAfter(guhqTracker, guhqLast, guhqRow(unit, note));
+const reading = (text, more) => text.replace(estimates, `${estimates} ${more}`);
+
+test('mergeTrackerRows: a GUHQ-400 paragraph rewritten on one side keeps both sides\' new rows', () => {
+  const ours = reading(guhqJob(2), 'Unit 2: total 46 minutes.');
+  const theirs = guhqJob(3);
+  const both = (a, b) => reading(insertAfter(guhqTracker, guhqLast, `${a}\n${b}`), 'Unit 2: total 46 minutes.');
+  const [row2, row3] = [guhqRow(2, 'gates:unit-02.json'), guhqRow(3, 'gates:unit-03.json')];
+  assert.equal(mergeTrackerRows(guhqTracker, ours, theirs), both(row2, row3));
+  assert.equal(mergeTrackerRows(guhqTracker, theirs, ours), both(row3, row2));
+});
+
+test('mergeTrackerRows: a GUHQ-400 paragraph changed differently on both sides returns null', () => {
+  const ours = reading(guhqJob(2), 'Unit 2: total 46 minutes.');
+  const theirs = reading(guhqJob(3), 'Unit 3: total 48 minutes.');
+  assert.equal(mergeTrackerRows(guhqTracker, ours, theirs), null);
+  assert.equal(mergeTrackerRows(guhqTracker, theirs, ours), null);
+  // Removed on the other side is a change too.
+  assert.equal(mergeTrackerRows(guhqTracker, ours, guhqJob(3).replace(`${estimates}\n`, '')), null);
+});
+
+test('mergeTrackerRows: a rewritten GUHQ-400 paragraph does not override the same-key row guard', () => {
+  const ours = reading(guhqJob(2, 'authored by A'), 'Unit 2: total 46 minutes.');
+  const theirs = guhqJob(2, 'authored by B');
+  assert.equal(mergeTrackerRows(guhqTracker, ours, theirs), null);
+  assert.equal(mergeTrackerRows(guhqTracker, theirs, ours), null);
+});
