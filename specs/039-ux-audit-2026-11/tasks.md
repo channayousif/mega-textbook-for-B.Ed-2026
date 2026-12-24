@@ -67,7 +67,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 4: learning features
 
-- [ ] T013 Separate writing an answer from revealing guidance in self-checks (#1000)
+- [x] T013 Separate writing an answer from revealing guidance in self-checks (#1000)
   - Stage: 4 | Area: assessment | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W9 (the triangle affordance suggests a model answer but opens a private notes textarea)
   - Done when: "Write your answer" and "See guidance" are distinct affordances with distinct icons, Bloom's tags have a one-line legend, the ladder from Check your understanding to Self-assessment checklist to Summative task is signposted, and guidance is shown only where pedagogically allowed; no answer key reaches the client (quiz banks stay RLS-protected and verified_teacher-gated); English and Urdu; a test covers the split.
