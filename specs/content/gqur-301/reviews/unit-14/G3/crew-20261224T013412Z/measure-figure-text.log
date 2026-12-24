@@ -1,0 +1,20 @@
+$ scripts/heavy.sh node scripts/measure-figure-text.mjs static/img/figures/gqur-301/unit-14/fig-U14-1.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-1.svg static/img/figures/gqur-301/unit-14/fig-U14-1.ur.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-1.ur.svg static/img/figures/gqur-301/unit-14/fig-U14-2.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-2.svg static/img/figures/gqur-301/unit-14/fig-U14-2.ur.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-2.ur.svg static/img/figures/gqur-301/unit-14/fig-U14-3.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-3.svg static/img/figures/gqur-301/unit-14/fig-U14-3.ur.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-3.ur.svg static/img/figures/gqur-301/unit-14/fig-U14-4.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-4.svg static/img/figures/gqur-301/unit-14/fig-U14-4.ur.dark.svg static/img/figures/gqur-301/unit-14/fig-U14-4.ur.svg
+# started 2026-12-24T01:34:21Z HEAD 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/gqur-301/unit-14/fig-U14-1.dark.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-1.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-1.ur.dark.svg (780x440, widest text ends at 728.3, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-1.ur.svg (780x440, widest text ends at 728.3, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-2.dark.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-2.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-2.ur.dark.svg (780x510, widest text ends at 730, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-2.ur.svg (780x510, widest text ends at 730, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-3.dark.svg (780x580, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-3.svg (780x580, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-3.ur.dark.svg (780x580, widest text ends at 739.3, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-3.ur.svg (780x580, widest text ends at 739.3, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-4.dark.svg (780x540, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-4.svg (780x540, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-4.ur.dark.svg (780x540, widest text ends at 745.1, wordmark at 12)
+✓ static/img/figures/gqur-301/unit-14/fig-U14-4.ur.svg (780x540, widest text ends at 745.1, wordmark at 12)
+# exit 0

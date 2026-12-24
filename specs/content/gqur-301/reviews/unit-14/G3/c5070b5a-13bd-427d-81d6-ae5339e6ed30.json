@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "course_code": "GQUR-301",
+  "unit_no": 14,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-g3-reviewer",
+  "author_run_id": "crew:gqur-301-u14-author/opencode@041527b89caea76582b7cfebdeb3ff3f361e24cb",
+  "reviewer_run_id": "claude-code-session:c5070b5a-13bd-427d-81d6-ae5339e6ed30",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-24T01:34:12Z",
+  "completed_at": "2026-12-24T01:45:21Z",
+  "reviewed_commit": "8d934c86e32a8e05a28768ec93f36eeebc1fea87",
+  "rendered_input_identity": "https://textbook.com.pk at deployed SHA 8d934c86e32a8e05a28768ec93f36eeebc1fea87",
+  "review_cycle": 2,
+  "supersedes": [
+    "specs/content/gqur-301/reviews/unit-14/G3/20261202T210304Z-g3-desk-ffdd16b4.json",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261023.json"
+  ],
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "f1cdf7c0f3d027badef7b2ee7a264efb4240f24762f684f7a3a9a0ce143f7502",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gqur-301/course-overview.mdx": "518f10afdab81fefaf6a5885c2d3b787ed93cdf2b38902f49f4a529717592ae9",
+    "docs/semester-2/gqur-301/unit-14/index.mdx": "139e05aafa9af454b4397535ebbe6ac6ba3a7130ba6a8dd4d6efd2f59249f163",
+    "docs/semester-2/gqur-301/unit-14/topic-01.mdx": "7bd6bf61171157788dc33e8720c5f0a57b435405b556125ec7713d821da52f47",
+    "docs/semester-2/gqur-301/unit-14/topic-02.mdx": "7841b91251534a4841256e2c28e5a7dcf78fdab3b8ec91206d968e794b6d5554",
+    "docs/semester-2/gqur-301/unit-14/unit-assessment.mdx": "bc15d174585ecbeeecd02473f61317870ddb1010c7b3b5c2fefdaf4202fbd2da",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gqur-301/concepts/unit-14.md": "fb7085c842a93aba72a6f2bb4623ede5d0619be0127e86e462badc22db2d7479",
+    "specs/content/gqur-301/content-spec.md": "2b4492b2dc4587d032f7e467ccfd4fad9016b70e4e52adaa6c0c1db6e3a4bff7",
+    "specs/content/gqur-301/coverage/unit-14.md": "1b6af82806306ba62bc4bde0c734bfb04e880a8c9be6ce1c64b95d86d3863f29",
+    "specs/content/gqur-301/figures/unit-14.banner.md": "cb9cca55188c4e41ca65a22daa5adfd859bbae4b1e724f4766a96288585f94f9",
+    "specs/content/gqur-301/figures/unit-14.md": "d4e9675f0b66208b40cbcaeb5d2f36b2cc571cd26b4c37227ceff0bcdd58a8ca",
+    "specs/content/gqur-301/intake-2/evaluation.md": "50d9291f96dec50930fbb586f52689517bf067fdeb61537b89410965a7faa0e9",
+    "specs/content/gqur-301/intake-2/manifest.json": "b354a9a2e70df05d260d4ab5a19cb51957aec4131360727219f2bd5117f593a3",
+    "specs/content/gqur-301/intake-3/evaluation.md": "9ce7c3ca9d6935d717f15fe278e4644e170fa0aa25072cfc902792f27d61ee35",
+    "specs/content/gqur-301/intake-3/manifest.json": "91bb8a03506ea9c577877134105aedbabaab1a2d1fef68dc3e0c68a6292dda18",
+    "specs/content/gqur-301/sources/texts/lane2023.md": "87718470f09075da941680da4e586e38b8972b7b9d917b41f75cb80ba58c340c",
+    "specs/content/gqur-301/sources/unit-14.md": "c9408455eb94bc8fb7a4c06d5431d3e83e0c8fef1976ffa104b5e14c0a6c2322",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gqur-301/unit-14/fig-U14-1.dark.svg": "67ccd402133ece7e18af8a5c0cd301f05b22e7e16e5cd8885ffcc61145e8d74e",
+    "static/img/figures/gqur-301/unit-14/fig-U14-1.svg": "6be90f61328c6ac7395bdcd00dd4bb4eced16cc798d1b6e13da6e5de53d747ef",
+    "static/img/figures/gqur-301/unit-14/fig-U14-2.dark.svg": "01c0b9cfed7bb8493ad9035f4933f73c5e65ef3fa3e7fdfbdb0c470bb3735ee0",
+    "static/img/figures/gqur-301/unit-14/fig-U14-2.svg": "18c9b443fb23bbadc0dc3c7d008f967628fd7d6ef4330cd8b73671d325cd74fe",
+    "static/img/figures/gqur-301/unit-14/fig-U14-3.dark.svg": "7c1f330a521769378549c9f03f875720869b03852818bc43a460bf5a323c2de7",
+    "static/img/figures/gqur-301/unit-14/fig-U14-3.svg": "7142bca64f842ab99f7f792ca8b6397c9a5d919aeeef336f133c42452a3b069c",
+    "static/img/figures/gqur-301/unit-14/fig-U14-4.dark.svg": "64dd92f4675a6cdba7597d537f0b2c45cac01758adac44f80458ec40015aac8d",
+    "static/img/figures/gqur-301/unit-14/fig-U14-4.svg": "0a11b300548ad2e4ef1a57387a4f919da8fb2dd24e2b83835f0c210245e8d627",
+    "static/img/figures/gqur-301/unit-14/fig-U14-5.webp": "f3884ff489be680f38d9731ee83305f2d018c2f6689b39ffc54bf325262e32da",
+    "static/img/figures/gqur-301/unit-14/fig-U14-6.webp": "96fd47aa6af8c7b8d8d833332cd6309d60f143818a55b4360a2ec96d44ecd401",
+    "static/img/figures/gqur-301/unit-14/fig-U14-7.webp": "0d54504ae19388e70ca952e1837ddb527843dea0c2bec2849c231b2276d19001"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "unverified",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/2nd 2026.txt:515-517 (Chapter 14: 14.1 Point Estimation, 14.2 Confidence Intervals)",
+        "specs/content/gqur-301/content-spec.md ## Unit 14, matching topics and sub-topics",
+        "specs/content/gqur-301/tasks.md Unit 14 G1 open; F13"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/source-inspection.md",
+        "docs/semester-2/gqur-301/unit-14/topic-02.mdx Step 3 (N3) and The pieces of a confidence interval (F3)",
+        "F14: passages not bound"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "U14-01: topic-01.mdx ## Explanation, all five subsections; assessed by MCQ 1-4, RRQ 1, 2, 4, ERQ 1",
+        "U14-02: topic-02.mdx ## Explanation, all five subsections; assessed by MCQ 5-10, RRQ 3, 5-10, ERQ 2-5",
+        "index.mdx outcomes 1-3 each taught and assessed; six spec key terms present; specs/content/gqur-301/coverage/unit-14.md headings match (one misfiled item, N8)"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/assessment-solutions.md",
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/numeric-verification.log",
+        "N2 (RRQ 6 key reversed); advisory N4, N5"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/figure-inspection.md",
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/render-review.log",
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/served-assets.log",
+        "N1 (alt text does not describe the image); advisory N6, N7, N8"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gqur-301/unit-14/topic-01.mdx ## Explanation: parameter, statistic, estimator and point estimate are defined before use, with a worked mean and proportion",
+        "docs/semester-2/gqur-301/unit-14/topic-02.mdx ## Explanation: five numbered steps, one worked example, the net analogy for the confidence level"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/figure-inspection.md fig-U14-5 (N1)",
+        "docs/semester-2/gqur-301/unit-14/topic-02.mdx worked example and practicum task (F3), against docs/semester-2/gqur-301/unit-15/topic-03.mdx",
+        "Activities are feasible with paper and a calculator; situation, explanation, activity, retrieval, practicum and summative parts are present in both topics"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "N1",
+      "severity": "blocking",
+      "resolved": false,
+      "message": "docs/semester-2/gqur-301/unit-14/index.mdx, fig-U14-5 (static/img/figures/gqur-301/unit-14/fig-U14-5.webp): the banner contradicts its alt text and the unit's central idea. The ribbons are laid end to end, so only one of the eight (green) crosses the pole that marks the true value; the alt text says seven cross and one stops short. A learner sees intervals that nearly all miss. The tutor also points at the pole, not at the ribbon that misses. Repair: produce a new image in which seven overlapping ribbons visibly cross the pole and one does not, under a new file name because of the 30-day cache, then recheck the EN and UR alt text and the row in figures/unit-14.banner.md."
+    },
+    {
+      "id": "N2",
+      "severity": "blocking",
+      "resolved": false,
+      "message": "docs/semester-2/gqur-301/unit-14/unit-assessment.mdx, RRQ 6 model answer: the key is reversed. The stem gives a first researcher (46, 54) and 'another researcher' (40, 60) and names neither A nor B. Read in order, B has the wider interval, yet the key says B has the larger sample or the less variable data. A correct answer would be marked wrong. Repair: label Researcher A (46, 54) and Researcher B (40, 60) in the stem and credit Researcher A with the larger n or smaller s; mirror in Urdu, whose key repeats the error."
+    },
+    {
+      "id": "F3",
+      "severity": "blocking",
+      "resolved": false,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (z* with s in small samples), partly repaired. topic-02.mdx now says small samples use Student's t and that z* is a foundational model, and most stems supply z*. Still wrong: (a) the same course's Unit 15 says 'Never use a z-test with s in place of sigma for a small sample' (unit-15/topic-03.mdx, Why the thicker tails matter), using n = 15, the sample size of this unit's worked example; (b) the learner is never told the effect: the interval is too narrow, (32.28, 36.12) against (32.10, 36.30) with t, and covers about 93 per cent at n = 15 and 88 per cent at n = 5, not 95; (c) 'following standard quantitative reasoning curricula' has no citation and all three mapped sources use t; (d) Try this at your practicum school asks for a 95 per cent interval from five pupils and gives no critical value, although the topic says stems specify it. Repair: either use samples of at least 30, or teach the t critical value; at minimum state that z* makes small-sample intervals too narrow, remove the curricula claim and fix the practicum task. Which route to take is a course-scope decision for the owner."
+    },
+    {
+      "id": "N3",
+      "severity": "blocking",
+      "resolved": false,
+      "message": "docs/semester-2/gqur-301/unit-14/topic-02.mdx, Step 3: 'Lane, 2023, Chapter 10 notes that some practitioners informally express this as subjective confidence' misreports the source. Lane's Introduction to Confidence Intervals says 'It is reasonable, although not required by the laws of probability, that one adopt a subjective probability of 0.95' and mentions no practitioners. The sentence entered with the repair of the earlier citation finding. Repair: report Lane's own view accurately, or drop the aside and rely on NIST 1.3.5.2."
+    },
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (data sum 503 against 513): verified. The 15 values now sum to 513, mean 34.2, s 3.80; prose, figures 1-4 and RRQ 1 agree. See numeric-verification.log."
+    },
+    {
+      "id": "F2",
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (interval 30.5 to 37.9): verified. The prose now gives 32.3 to 36.1, matching the worked example."
+    },
+    {
+      "id": "F4",
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (fig-U14-4 subtitle clipped): verified. It wraps on two lines; measure-figure-text exits 0 with default and CI fonts, and the live render is unclipped."
+    },
+    {
+      "id": "F5",
+      "severity": "blocking",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (summative rubric interval): verified. It now reads 2.13 to 2.67."
+    },
+    {
+      "id": "F6",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (MCQ 10 rounding): verified, (69.1, 74.9)."
+    },
+    {
+      "id": "F7",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (RRQ 7 and ERQ 1 rounding routes): verified, either route earns full marks."
+    },
+    {
+      "id": "F8",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (Lane chapter, NIST citation, 'posterior probability'): the chapter locator, the NIST citation and the ERQ 2 wording are fixed. The new Lane paraphrase is a separate finding, N3."
+    },
+    {
+      "id": "F9",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (sample-mean symbol): verified in prose. The SVG labels use a spacing macron, see N8."
+    },
+    {
+      "id": "F10",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (ERQ 4 sampling unit): verified, 25 or 100 pupils."
+    },
+    {
+      "id": "F11",
+      "severity": "advisory",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (two officers): verified, the second person is now the director."
+    },
+    {
+      "id": "F12",
+      "severity": "uncertain",
+      "resolved": true,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (rendered accessibility unverified): the production build at 8d934c86e, identical to the reviewed input, was inspected with 0 scripted defects. Limits, stated in figure-inspection.md: four figures were not painted in the 360px captures, print was measured but not produced as PDF, and keyboard use was not tested."
+    },
+    {
+      "id": "F13",
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (authority and provenance): tasks.md still shows Unit 14 G1 open, 'intake re-evaluation advised (D-2026-0070)'. The recorded intake approvals (D-2026-0060) cover the earlier six-unit structure. The author run identity comes from commit 041527b89; the author model version was never supplied. Owner or evaluator action."
+    },
+    {
+      "id": "F14",
+      "severity": "uncertain",
+      "resolved": false,
+      "message": "Carried from 20261202T210304Z-g3-desk-ffdd16b4.json (source text not bound): the manifest binds only sources/texts/lane2023.md, which has no Unit 14 passage. Support was checked on live pages, see source-inspection.md. Bind the Lane Chapter 10, OpenStax 8.1 and 8.2 and NIST 1.3.5.2 passages."
+    },
+    {
+      "id": "N4",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "docs/semester-2/gqur-301/unit-14/unit-assessment.mdx ERQ 2 and topic-02.mdx summative item 2 mark 'We are 95 per cent certain that ...' as an error, while the unit itself uses 'with 95 per cent confidence' (officer's report), 'We are 95 per cent confident that' (RRQ 7 key), 'how confident she is that the true value lies inside it' and 'Pick how certain you want to be' (fig-U14-3). The difference is never explained. Repair: say that '95 per cent confident' is accepted shorthand for the method's success rate, and state in both rubrics what separates it from the faulty claim."
+    },
+    {
+      "id": "N5",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "docs/semester-2/gqur-301/unit-14/unit-assessment.mdx: the ERQ 1 rubric has no row for the honest report the stem requires; RRQ 2 gives a mark for 'unbiased', a word already in the stem; RRQ 4 is labelled Apply but asks for an explanation (Understand)."
+    },
+    {
+      "id": "N6",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "fig-U14-1 places the unknown population mean at 32 and says 'The question mark near 32 on the line is the population mean'; fig-U14-4 then gives the true mean as 33.5 as a fact. The officer cannot know either. Repair: detach the question mark from a value, and label 33.5 as supposed for illustration."
+    },
+    {
+      "id": "N7",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Page order on the live site skips this unit: Unit 13's assessment links next to Unit 15, and Unit 14's links next to Unit 16, so a reader in sequence meets hypothesis testing before its prerequisite. Unit 14 has no _category_.json; Units 13 and 15 have one. Repair: add it with position 14 (Unit 16 also lacks one)."
+    },
+    {
+      "id": "N8",
+      "severity": "advisory",
+      "resolved": false,
+      "message": "Smaller points: SVG labels write x-bar with a spacing macron that sits beside the x; fig-U14-6 alt says about fifteen files are spread open but seven are open; in fig-U14-7 the hands show height, not the width of the band; the Topic 14.1 activity never asks whether five colleagues form a random sample; coverage/unit-14.md lists RRQ 3 (standard error) under U14-01, though standard error is taught in Topic 14.2."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/render-review.log"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/measure-figure-text.log"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/measure-figure-text-ci-fonts.log"
+    },
+    {
+      "name": "numeric-verification",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/numeric-verification.log"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-content-before.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/assessment-solutions.md": "ad4a75e8b7c5974db291576beb99bc6854f0de6668b623223f2d32332b199f64",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-content-before.log": "953752474eed1c735375b6a55d4d461195b39c9f2d75c98db183c6d87e48f249",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-depth-gate.log": "e37fcb1e2c5c1dfd2097b75685341e07a0d0e99b0e9a4d990f7da0692b5c1018",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-docs-sync.log": "100db1e4c628b312bfb19634d66f2564f7421d00f4a268d3bd31ca95b7e84f71",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-figures.log": "06009852ed91e55479960f4e73d28206d333db19ea895054ac041c58b685d511",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-no-answer-keys.log": "0f940786513d507ad9213145b6072a4dfba7a3c4ea30ef1919a7ba965682128a",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/check-no-em-dash.log": "1c2b7c0d71efab005d2bd22f142886ca2563608737771c02ba7e1c5f6adfcacf",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/figure-inspection.md": "70d294f93582de742588e17a324a33f6073bd17219c23800f8c11228d88bbf51",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/manifest.json": "f6b0faca7a9224c110da6c595272fdc188c21b8cdb15fc39c5d5bc52c7f58ab3",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/measure-figure-text-ci-fonts.log": "a53cfefbad9237c75fb3d724e57bd8aadcc43e6ffcf21bf07183248c234451b0",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/measure-figure-text.log": "d0c4d2acea81a8988330ca6814d827cf336b3de976aeb01fd06ddfb426737dc6",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/numeric-verification.log": "5408afc153891726f9dce7174ab35eb2fdb416c89eb3005846fd19e9098c0c35",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/render-review.log": "4da103bcb26557045cabbe1679ffc191a11270fdf6256b41b372c02c8b987ce8",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/desktop-index.png": "ff047a2f03be86d38edc226c109423acb10205ae6fbee84f225d4699d0ec324d",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/desktop-topic-01.png": "0f18bbd9a720c4b7e423b473943144e39c5647ba6b7d027296aa28d006a3b5b6",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/desktop-topic-02.png": "39314f849b71ebdc0c847df755f656b5b0747c097ed2b7c22c1f3381669ce09f",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/desktop-unit-assessment.png": "fd3ad4b5a2945d93db0f79afdbf8c96a9fe0e99d1d35d38546a68753a169f2ab",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/narrow360-index.png": "f66979be6b421f3adeb9c36ea7cf1bf08328bb4a28017a58f657f641006c66aa",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/narrow360-topic-01.png": "9a0c288731dad130f3b27ae1455d27c46eed78428da9a9b304229047e6358817",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/narrow360-topic-02.png": "c805029b06107d9a9e0a7a40dfcbcb6617d2a9f1c0371a4f1bdc103a4548d4e7",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/narrow360-unit-assessment.png": "c15382804cff6e7f0aef976f806b8fea8ac6f9ec7a1875e0effec6349d4eac6b",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/render-inspect.json": "81e4a4504387210c55ac291edd53401daef82bccde79769613961cf1958cbbf5",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/renders/render-inspect.log": "f035f3c10581731da5becb54a58fb6ef8f4b9347ed04187e5631dae13b6685b7",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/served-assets.log": "0e154471f5c00f38f73ea6c0c02382f15457384d9d55fb60120f7f753b6b9a05",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/source-inspection.md": "f45b644366450759dca8635ca52bdfa958ec359c49a58f1fd5a00b9ca6feba62",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/svg-sheet.dark.png": "bf55ea14fcaf42b48698c5c0c76a2001ca598631a46967cdcfc3dc45e660ea1c",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/svg-sheet.light.png": "a1f47f4cb9ab454d2e42d9cee3d42295e147d506051d7b6c855b7ca73a960034",
+    "specs/content/gqur-301/reviews/unit-14/G3/crew-20261224T013412Z/validate-content.log": "575deecada464eb983546a7a4d1eb24044d0dc65ed554080970967e7d61db228"
+  }
+}
