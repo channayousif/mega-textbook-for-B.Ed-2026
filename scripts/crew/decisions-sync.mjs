@@ -135,6 +135,13 @@ export function planDecision(decision, queue) {
   try { return { command: commandFor(decision, item) }; } catch (e) { return { refuse: e.message }; }
 }
 
+/**
+ * True for a decision that CI's access tests made (tests/rls/owner-decisions.test.mjs). They run against this
+ * same database, and marking one of their rows first made that test fail (2026-12-24). No real course code
+ * starts with "zz".
+ */
+export const isTestDecision = (d) => /^[a-z-]+:zz(rls|e2e)-/.test(d.item_key);
+
 /** The queue without items whose current version (same digest) already has an applied decision. */
 export function dropDecided(queue, applied) {
   const seen = new Set(applied.map((d) => `${d.item_key}\n${d.digest}`));
@@ -188,7 +195,7 @@ async function main() {
     db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
     const { data, error } = await db.from('owner_decisions').select('*').eq('status', 'queued').order('decided_at');
     if (error) throw new Error(error.message);
-    queued = data;
+    queued = data.filter((d) => !isTestDecision(d));
   }
 
   let changed = false;

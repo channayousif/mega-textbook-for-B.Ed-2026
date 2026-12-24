@@ -5615,6 +5615,20 @@ apply and are checked in the PR.
 
 ---
 
+## D-2026-0117 - The Urdu top bar keeps the English positions
+
+**Date:** 2026-12-24. **Decided by:** the owner (board-direct).
+
+**Context:** on 2026-07-19 the owner ruled that the top bar and course sidebar stay where they are on the
+English site, so controls do not move when a reader switches language. The November UX audit (#996, spec
+039 FR-008) asked for the top bar to be mirrored on `/ur/`. Asked which should stand, the owner answered
+"Keep July ruling".
+
+**Decision:** the Urdu top bar and course sidebar are not mirrored. The menus and text inside them still
+read right to left. FR-008 and task T010 are amended to match; the rest of #996 goes ahead.
+
+---
+
 ## D-2026-0118 - The owner's backlog of 47 issues is ruled on as seven decisions
 
 **Date:** 2026-12-24. **Decided by:** the owner (board-direct), "Approved all", on the decision sheet of

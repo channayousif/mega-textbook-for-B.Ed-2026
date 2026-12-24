@@ -14,6 +14,10 @@ GA4 uses first-party cookies to track:
 - Device type, browser, and basic demographic data inferred by Google
 - Referring sites or search queries that brought you here
 
+## Contact Messages
+
+When you use the form on the [contact page](/contact), we receive your name, your email address and your message. They are emailed to us, and a copy is kept in our own database, where only the site's administrators can read it. We use them only to answer you, we delete messages older than 12 months, and we delete yours sooner if you ask.
+
 ## Your Privacy
 
 - **IP Anonymization is enabled** by default. We do not store your full IP address.

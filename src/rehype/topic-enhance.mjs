@@ -14,6 +14,9 @@
  *     in one rubric card. The activity's bold brief becomes a task strip.
  *  3. Bloom levels written as `*(Apply)*` in "Check your understanding" become chips.
  *
+ *  4. "Check your understanding" gets a one-line key to its Bloom's tags, and the three self-check
+ *     sections get a signpost linking them in order (#1000).
+ *
  * Matching is by heading / lead-in text in both locales; anything unmatched is left
  * exactly as it was.
  */
@@ -135,17 +138,56 @@ export function chipBloom(node) {
   }
 }
 
+const LEGEND = {
+  en: "The tag after each question names the kind of thinking it asks for, from Remember, the simplest, to Create.",
+  ur: 'ہر سوال کے بعد لکھا لفظ بتاتا ہے کہ سوال کس قسم کی سوچ مانگتا ہے، سب سے سادہ "یاد رکھنا" سے لے کر "تخلیق" تک۔',
+};
+const LADDER = {
+  label: { en: 'Self-check steps', ur: 'خود جانچ کے مراحل' },
+  steps: [
+    ['check', { en: 'Answer the questions', ur: 'سوالوں کے جواب دیں' }],
+    ['selfcheck', { en: 'Tick what you can do', ur: 'جو کر سکتے ہیں اس پر نشان لگائیں' }],
+    ['summative', { en: 'Do the summative task', ur: 'مجموعی کام کریں' }],
+  ],
+};
+
+const el = (tagName, properties, children) => ({ type: 'element', tagName, properties, children });
+const txt = (value) => ({ type: 'text', value });
+
+/** Links the three self-check sections in order. Left out unless all three are on the page. */
+function signpost(sections, locale) {
+  const found = LADDER.steps.map(([kind]) => sections.find((s) => s.kind === kind));
+  if (found.some((s) => !s || !s.heading.properties?.id)) return;
+  found.forEach((section, here) => {
+    const items = LADDER.steps.map(([, label], i) => el('li', {}, [i === here
+      ? el('span', { ariaCurrent: 'step' }, [txt(label[locale])])
+      : el('a', { href: `#${found[i].heading.properties.id}` }, [txt(label[locale])])]));
+    // Straight after the heading. An <ol> inside <nav>, so the checklist lookup still finds its <ul>.
+    section.node.children.splice(1, 0, el('nav', { className: ['check-ladder', 'print-hidden'], ariaLabel: LADDER.label[locale], dataPagefindIgnore: 'all' }, [el('ol', {}, items)]));
+  });
+}
+
+/** The key goes above the question list, only where a question carries a tag. */
+function legend(section, locale) {
+  const i = section.node.children.findIndex((n) => isEl(n, 'ol') && n.properties?.className?.includes('check-list'));
+  if (i < 0 || !JSON.stringify(section.node.children[i]).includes('bloom-chip--')) return;
+  section.node.children.splice(i, 0, el('p', { className: ['bloom-key'], dataPagefindIgnore: 'all' }, [txt(LEGEND[locale])]));
+}
+
 export default function rehypeTopicEnhance() {
   return (tree, file) => {
     const path = String(file.path || (file.history && file.history[0]) || '');
     if (!/topic-\d+\.mdx$/.test(path)) return;
 
+    const locale = /[\\/]i18n[\\/]ur[\\/]/.test(path) ? 'ur' : 'en';
     const out = [];
+    const sections = [];
     let section = null;
     const close = () => {
       if (!section) return;
       section.node.children = [section.heading, ...enhanceSection(section.kind, section.body)];
       out.push(section.node);
+      sections.push(section);
       section = null;
     };
 
@@ -171,6 +213,8 @@ export default function rehypeTopicEnhance() {
       }
     }
     close();
+    signpost(sections, locale);
+    for (const s of sections) if (s.kind === 'check') legend(s, locale);
     tree.children = out;
   };
 }

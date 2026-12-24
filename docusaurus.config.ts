@@ -387,6 +387,8 @@ const config: Config = {
     ],
     navbar: {
       items: [
+        // Phone drawer only (#997): search at the top of the open menu.
+        { type: 'custom-drawerSearch', position: 'left' },
         // Programme switcher first (owner request, 2026-11-03), the same choice
         // the CourseNavBar's first segment offers on every docs page. It is the
         // licence track's navbar entry (Feature 015, T027); the track stays out of
