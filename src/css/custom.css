@@ -332,6 +332,36 @@ html[data-theme='dark'] {
   transition: transform 80ms linear;
 }
 
+/* Two separate controls under each question (#1000): a pencil to write, a bulb for guidance. */
+.answer-note > summary,
+.answer-guide > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0.2rem 0.8rem;
+  border: 1px solid var(--control-border);
+  border-radius: 999px;
+  background: var(--ifm-background-surface-color);
+  list-style: none;
+}
+.answer-note > summary::-webkit-details-marker,
+.answer-guide > summary::-webkit-details-marker { display: none; }
+.answer-guide { margin-top: 0.5rem; }
+.answer-guide > summary { border-style: dashed; color: var(--ifm-font-color-base); font-size: 0.9em; font-weight: 600; cursor: pointer; }
+:is(.answer-note, .answer-guide)[open] > summary { background: var(--ifm-color-emphasis-200); }
+.answer-guide > p { margin: 0.5rem 0 0.25rem; }
+.answer-guide > a { display: inline-block; min-height: 24px; }
+.bloom-key { font-size: 0.9rem; color: var(--ifm-color-content-secondary); }
+
+/* The signpost from questions to checklist to summative task. */
+.check-ladder ol { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; padding: 0; list-style: none; counter-reset: step; }
+.check-ladder ol > li { margin: 0; counter-increment: step; }
+.check-ladder li > :is(a, span) { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 36px; padding: 0.2rem 0.8rem; border: 1px solid var(--control-border); border-radius: 999px; font-size: 0.9rem; text-decoration: none; }
+.check-ladder li > :is(a, span)::before { content: counter(step); font-weight: 700; }
+.check-ladder [aria-current] { border-color: var(--brand-teal); background: var(--brand-teal); color: #fff; }
+html[data-theme='dark'] .check-ladder [aria-current] { border-color: var(--brand-teal-pale); background: var(--brand-teal-pale); color: var(--brand-teal); }
+
 .answer-note {
   margin-top: 0.5rem;
 }
