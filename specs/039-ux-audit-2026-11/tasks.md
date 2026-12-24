@@ -98,7 +98,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: no
   - Source: D-2026-0116; Spec 001 FR-006/SC-004
   - Done when: a swizzled SearchBar and a `/search` page load Pagefind lazily and show results in English and Urdu (RTL, dark mode, Urdu placeholder and aria labels), a failed load says so, Urdu queries return Urdu results, p95 time-to-first-result is under 300ms on 3G, no multi-MB download occurs on a normal query, and the before and after measurements are in the PR. Blocked by T016 and T017.
-- [ ] T020 Continuous performance and accessibility monitoring (#1007)
+- [x] T020 Continuous performance and accessibility monitoring (#1007)
   - Stage: 5 | Area: ops | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 action 3.6; `.lighthouserc.json` exists
   - Done when: Lighthouse CI enforces the budgets (home under 400KB, FCP under 1.5s on slow-3G, topic pages under 150KB), axe-core runs in CI with zero critical violations allowed, and web-vitals report through the existing GA4; the budgets fail the build when breached, and the CI step list stays in step with `scripts/lib/gates.mjs` (`check-docs-sync`).

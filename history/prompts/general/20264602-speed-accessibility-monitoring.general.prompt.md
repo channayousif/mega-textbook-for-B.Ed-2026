@@ -1,0 +1,52 @@
+---
+id: 20264602
+title: Speed and accessibility monitoring
+stage: general
+date: 2026-12-24
+surface: agent
+model: claude-opus-5-6
+feature: 039
+branch: feat/monitoring
+user: board
+command: direct prompt
+labels: [board-direct]
+links:
+  spec: specs/039-ux-audit-2026-11/spec.md
+  ticket: "#1007"
+  adr: null
+  pr: null
+files:
+  - .lighthouserc.json
+  - .github/workflows/ci.yml
+  - src/lib/webVitals.ts
+  - src/theme/Root.tsx
+  - tests/e2e/public-a11y.spec.ts
+  - tests/unit/webVitals.test.mjs
+  - src/pages/privacy.md
+tests:
+  - vitest webVitals (3 pass)
+  - the accessibility sweep, run against the live site (20 pages, all clean)
+---
+
+## Prompt
+
+Ok, next
+
+## Response snapshot
+
+- Lighthouse budgets now fail the build. They only warned before, and two of the three pages had been over budget. Limits sit about 8% above the sizes reached in #1307.
+- An accessibility sweep of ten public pages in both languages: no serious or critical WCAG A/AA problem allowed.
+- Real readers' loading, response and layout-shift readings go to the existing Google Analytics, grouped by kind of page. The privacy page says so in both languages.
+
+## Outcome
+
+- Impact: closes #1007.
+- Tests: listed above.
+- Next: lower the limits as pages get lighter; the goals are 400 KB for the homepage and 150 KB for a topic.
+
+## Handoff (for CEO and agents)
+
+- Shipped: enforced budgets, the sweep and the speed readings.
+- Decisions to respect: a weight limit is raised only for a reason given in the PR.
+- Pending: `page_type` and `metric_rating` must be added once as custom dimensions in Google Analytics (owner) before they show in its reports.
+- Issues affected: #1007, #995.

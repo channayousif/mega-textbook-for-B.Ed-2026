@@ -244,9 +244,13 @@ jobs:
       - name: Service-role key safety check
         run: npm run check:no-service-key
 
-      # Lighthouse budget: a11y ≥ 0.9, FCP < 2.5s Slow-4G, total weight budget (SC-002, T038).
-      - name: Lighthouse CI
-        run: npx --yes @lhci/cli@0.14.x autorun || echo "::warning::Lighthouse budget not met"
+      # Lighthouse budgets in .lighthouserc.json, enforced since #1007: page weight, accessibility
+      # score and layout shift fail the build; first paint only warns, because runner speed varies.
+      # Each weight limit sits about 8% above what the page weighed when it was set. Lower them as
+      # pages get lighter; the goals are 400 KB for the homepage and 150 KB for a topic (spec 039 FR-007).
+      # Raise one only for a reason given in the PR.
+      - name: Lighthouse CI (budgets)
+        run: npx --yes @lhci/cli@0.14.x autorun
 
   # Video sub-project (ADR-0031): its own lockfile, typecheck and unit tests. No render here:
   # renders run on Kaggle (VS-ADR-0011), never in CI.
