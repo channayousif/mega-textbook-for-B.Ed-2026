@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "course_code": "GSOS-301",
+  "unit_no": 3,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-g3-reviewer",
+  "author_run_id": "commit:017982e20853ac1935f4821a71184496919a2dee",
+  "reviewer_run_id": "470edffb-1013-4994-9dd1-d8efaf8331cf",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-24T14:19:00.000Z",
+  "completed_at": "2026-12-24T14:29:07.849Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "dbb35885a6246a2ae61f78535f4f8c0173dc4fdc8da4137b71b4e5f6b0efda54",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gsos-301/course-overview.mdx": "0e5bfff3415216453f613ed1f9aa04cc053411341f9ff8ac9f3a9fd40ec1c134",
+    "docs/semester-2/gsos-301/unit-03/index.mdx": "63e1401a0bed3c1474f7717374881cedefdbe34a0cdcf761811ddaa0ec9ab6a2",
+    "docs/semester-2/gsos-301/unit-03/topic-01.mdx": "a18024e2cf54679682fc98ec00f097757c1710417c1008b4ac5ce7286bd85190",
+    "docs/semester-2/gsos-301/unit-03/topic-02.mdx": "4e460cfcd9c87435ddb65c4f103eb8bc1c7d63482a3af6ba0d1e13541a6fb949",
+    "docs/semester-2/gsos-301/unit-03/unit-assessment.mdx": "71afab8659579da8168021c056ef02096652154dd3ba34dccb63af642b435f6b",
+    "docs/semester-2/gsos-301/unit-03/unit-teacher-notes.mdx": "62f4dd96016a48a8e40c57324620a81323e07596504957e8ed0f33016be83c7e",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gsos-301/concepts/unit-03.md": "911aaa82baf94285bb8f475ffc2fd86a318c4d9f7e79bfb551f78fb8b02c6a2e",
+    "specs/content/gsos-301/content-spec.md": "880bc250bf4d1ff37adb33a5dcd3a4bf17bfcb731e0b886d5ed510ea9826e184",
+    "specs/content/gsos-301/coverage/unit-03.md": "c41406363e154980aaa849d7fc8fdf4a9e406870aedbd96f3e5966638c239e2c",
+    "specs/content/gsos-301/figures/unit-03.banner.md": "4943abe938a7109e546de58a4eb9b02c2dc14408ed5eba5b6ff2eed77e3177e2",
+    "specs/content/gsos-301/figures/unit-03.md": "3ccc00e7ab43b8ac9bb4c31c8d4c78993cb3a4091af4c6a166e4e815be7b139a",
+    "specs/content/gsos-301/intake-2/evaluation.md": "25458b6ef9297771dabe807f53bbf11eccdb93d0f83cfd860c3b57b69a48ec4c",
+    "specs/content/gsos-301/intake-2/manifest.json": "aa26d91fa93e1a277479f4c058bf6256d4bd645397138232f3a217cdf937f520",
+    "specs/content/gsos-301/intake-3/evaluation.md": "8e591d9899fc83d6a09848157839a9223a48726f4b66433244d7589f06f5086f",
+    "specs/content/gsos-301/intake-3/manifest.json": "218bc09c06f65f969fb2fbbb2f645d65ef784627ba98e7a64920cd57b6f6b5e3",
+    "specs/content/gsos-301/intake-4/evaluation.md": "a21f983d00267450f91422e02b8580c9b0910f5d4efd46146276e5f5e06af45c",
+    "specs/content/gsos-301/intake-4/manifest.json": "d5192fdc38ee9f3ce77dae16affcb04c78e1b85d38487ecca0aa517740e2a0f0",
+    "specs/content/gsos-301/sources/unit-03.md": "4170ce9b9d3d3bb3340c327b95980c9fb98b5b4b0141987b13196dc7e2d001fe",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gsos-301/unit-03/fig-U3-1.dark.svg": "fa034ae4cea493326a49f5c1cdff28c6cad97abafcba183c4bb6e53e474c42d2",
+    "static/img/figures/gsos-301/unit-03/fig-U3-1.svg": "68f80f176281f46a9af9552406f5ce02a03c9f5237904616081cc78e6e04fb52",
+    "static/img/figures/gsos-301/unit-03/fig-U3-2.dark.svg": "0c2206815d22c10f12cc2275bd8e985996215170e9a4be2012124751033c0c54",
+    "static/img/figures/gsos-301/unit-03/fig-U3-2.svg": "72980cd1e1db4620198f3daabf9a09cd730ff1063236236a690b155b05175a7d",
+    "static/img/figures/gsos-301/unit-03/fig-U3-3.dark.svg": "ac21daf0be0dd7e10e08790ffdb8c353decbe4c888c1284721c64293d7c5778c",
+    "static/img/figures/gsos-301/unit-03/fig-U3-3.svg": "5a1b31b3759c2100816b459b6220509a6e8e417d284a6c4c0dc71c9493e9173f",
+    "static/img/figures/gsos-301/unit-03/fig-U3-4.dark.svg": "82c9e49f60dba8b54ea547282f2520e4021ba037f558a53d259357dabd0f7f99",
+    "static/img/figures/gsos-301/unit-03/fig-U3-4.svg": "5d35cd165525edfaf431f30c5493ec624989f7c857380ff1daf85c919a3833ba",
+    "static/img/figures/gsos-301/unit-03/fig-U3-5.webp": "7f0801cea239dfeede12d59307c37fc527452c649f9df858d92496a828ab818e",
+    "static/img/figures/gsos-301/unit-03/fig-U3-6.webp": "5578331d230b5f97690561b072d5f6f6c399733cd3ed920a4874d892b4ae8088",
+    "static/img/figures/gsos-301/unit-03/fig-U3-7.webp": "3acd8915b48b67770b8c162b955fba921876fb1939e503ee0d38c18b5812ab51"
+  },
+  "review_cycle": "2 of 2 (ADR-0019)",
+  "superseded_reports": [
+    "specs/content/gsos-301/reviews/unit-03/G3/20261202T210304Z-g3-desk-122d1b3e.json"
+  ],
+  "input_commit": "cee740a293dfadc73a8ce24058b04145d08eeb16",
+  "summary_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/summary.md",
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/2nd 2026.txt:776-968 Week 6 (status and roles; primary and secondary groups; organizations and bureaucracy) and Week 7 (cooperation, competition, conflict; interaction patterns; communication)",
+        "specs/content/gsos-301/content-spec.md:253-311 Unit 3 checklist U3-01..U3-06, status: approved",
+        "specs/decisions/log.md D-2026-0066 confirmed G0/G1; only status line changed in content-spec since 44dfdb70",
+        "advisory A1: approved worked-example plan (content-spec.md:279) still calls a cross-status clash role strain; unit correctly treats it as role conflict"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/source-inspection.md",
+        "OpenStax 4.3, 6.1, 6.3 and Hammond 1.7 support topic-01 status, role, strain/conflict, groups and Weber features",
+        "B2: coverage/unit-03.md U3-04 and U3-05 rows name conerly2021 but OpenStax 4.3/6.1/6.2/6.3 and Hammond 1.7 do not present cooperation/competition/conflict or exchange/coercion; topic-02 Further reading cites 6.1 for group dynamics, conformity is 6.2",
+        "sources/unit-03.md ## Unverifiable sources lists two retrieved sources"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-03/topic-01.mdx ### Status and roles; ### Social groups: primary and secondary; ### Organizations and bureaucracy",
+        "docs/semester-2/gsos-301/unit-03/topic-02.mdx ### Cooperation, competition, conflict; ### Social interaction patterns; ### Communication in society",
+        "specs/content/gsos-301/coverage/unit-03.md reinforcement rows map MCQ/RRQ items that elicit each sub-topic",
+        "specs/content/gsos-301/concepts/unit-03.md role strain RRQ-03, conflict RRQ-06"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/independent-assessment.md",
+        "docs/semester-2/gsos-301/unit-03/unit-assessment.mdx MCQ 1-10 keys agree with independent derivation; MCQ 5/5 and RRQ 5/5 topic split; ERQ 1 and 4 apply concepts to a Pakistani school",
+        "B1: docs/semester-2/gsos-301/unit-03/unit-assessment.mdx RRQ6 stem vs RRQ model answer 6 third mark"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/render-inspect.log desktop 1280x900: 0 broken or unserved images, 0 missing alt, no skipped heading levels on 5 pages",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/render-inspect.log narrow 360x780: docHorizontalOverflow 0 on all pages; teacher-notes table scrolls with tabindex=0 and aria-label; SVG figures scroll inside FIGURE with View full size control",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/render-inspect.log A4 print emulation 794px: clippedElems 0, figures fit; answers heading present on assessment",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-topic-01.png",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-topic-02.png",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-unit-assessment.png",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-topic-01.png",
+        "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-topic-02.png",
+        "render/render-inspect.log section D: all 8 SVG variants text geometry clean",
+        "advisory A5: fig-U3-7 alt places the cooperating coaches in neighbouring schools; fig-U3-1 role strain has no visual mark"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-03/topic-01.mdx definitions precede examples; misconception boxes on strain/conflict and bureaucracy",
+        "docs/semester-2/gsos-301/unit-03/topic-02.mdx definitions with vignette anchors; plain HSC-level prose",
+        "docs/semester-2/gsos-301/unit-03/unit-teacher-notes.mdx pacing table and misconception reframes"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "fail",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-03/topic-01.mdx and topic-02.mdx follow situation, explanation, activity, retrieval, summary, self-check, practicum, summative task",
+        "B3: docs/semester-2/gsos-301/unit-03/index.mdx ## Prerequisite knowledge promises Unit 1 perspectives are applied in Topic 3.2; topic-02.mdx never mentions them",
+        "B3: docs/semester-2/gsos-301/unit-03/topic-02.mdx self-assessment item 2 and blooms_summary, and unit-assessment.mdx ## Unit summary, claim rural/urban differences the explanation disclaims"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "B1 (assessment, new in this cycle; same class as 20261202 finding on stem/scoring alignment): unit-assessment.mdx RRQ6 asks only what makes competition rivalry for a reward and conflict direct opposition, but its mark scheme awards the third of 3 marks for 'explaining why rules alone do not distinguish them'. A complete answer to the stem cannot score 3/3. Repair: add the regulated-conflict point to the stem (as topic-02 Check your understanding item 2 nearly does) or re-weight the scheme to the two asked elements.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "B2 (sources, carried in part from 20261202 finding on source mappings and locators): coverage/unit-03.md names conerly2021 as the Source for U3-04 (cooperation, competition, conflict) and U3-05 (exchange, coercion, conformity). The retrieved OpenStax 3e sections 4.3, 6.1, 6.2 and 6.3, and Hammond 1.7, do not present these as interaction processes or patterns; only conformity is supported, and by section 6.2, while topic-02.mdx ## Further reading points to 'Section 4.3 (social interaction); Section 6.1 (group dynamics)'. sources/unit-03.md places two successfully retrieved sources under ## Unverifiable sources, which is for unobtainable text, not for content absent from an obtained source. Repair: bind and inspect a real source that presents these processes (or narrow the claims to what OpenStax supports), correct the coverage Source cells and topic-02 Further reading locators (6.2 for conformity), and move the retrieval record out of the unverifiable-sources declaration. See source-inspection.md.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "B3 (pedagogy; rural/urban part carried from 20261202 finding on unsupported generalisations): index.mdx ## Prerequisite knowledge states that the three Unit 1 perspectives 'are applied to social structures in Topic 3.2', and topic-02.mdx contains no mention of functionalism, conflict theory or symbolic interactionism. topic-02.mdx self-assessment item 2 ('explain how social interaction patterns differ between rural and urban Pakistani settings'), the topic-02 blooms_summary ('understand how interaction patterns differ between urban and rural settings') and unit-assessment.mdx ## Unit summary ('examined how interaction patterns differ between rural and urban settings') still promise the generalisation that the repaired explanation explicitly disclaims ('Location alone does not determine interaction'). Repair: either teach the perspectives in Topic 3.2 or remove the promise, and reword the three rural/urban statements to the invented-settings comparison actually taught.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: role conflict versus role strain is now distinguished in topic-01 Status and roles and misconception box, index outcome 1, fig-U3-1 alt and labels, activity step 3, summative task, teacher notes, MCQ3 (key A, independently derived) and ERQ1; source support confirmed in OpenStax 4.3 and Hammond 1.7.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: all four schematic figures exist at static/img/figures/gsos-301/unit-03/fig-U3-[1-4].svg with dark variants, figures/unit-03.md rows are placed with Src and Kind, and the production render shows them served (render-inspect.log, 0 unserved).",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: RRQ split is now 5 (items 1-5, Topic 3.1) and 5 (items 6-10, Topic 3.2); RRQ2 is an Analyze comparison with a size limitation; MCQ8 is tagged Understand. RRQ8 now separates downward communication from evidence of a threat; ERQ5 requires status and organizational authority; the two-example communication item (now RRQ7) credits both examples.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: topic-01 and topic-02 mini-rubrics give a descriptor for every score in ascending order; the ERQ rubrics apply a defined 0/1/2/3 quality scale to three criteria each and cap concept-naming at 1.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: topic-01 Further reading now places groups and bureaucracy in OpenStax 6.1 and 6.3 (verified); Hammond is no longer mapped to Topic 3.2; sources/unit-03.md records dated retrievals with short excerpts.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: topic-02 explanation replaces national rural/urban and schooling-benefit claims with declared invented settings and a declared illustrative science-club complaint, with no communication proportion; the topic-01 transfer example is framed as Weber's ideal type that reduces but does not eliminate personal influence.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: conflict is now defined by direct opposition and may be regulated (topic-02 Cooperation, competition, conflict; Summary; Check your understanding 2; RRQ6 model answer); absence of rules is no longer the test.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: coverage reinforcement maps MCQ10 to U3-05, MCQ8 to U3-03 and MCQ5 to U3-04; concepts/unit-03.md maps role strain to RRQ-03 and conflict to RRQ-06, items that elicit them. Minor gap: RRQ4 and RRQ5 (bureaucracy) are not listed under U3-03.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Resolved from 20261202: rendered presentation inspected on production at deployed SHA f4e987f8cc0f3d1ed8a5bd6a710285879621f6ea, byte-identical to HEAD for the unit and its figures. ERQ rubric tables parse correctly (desktop-unit-assessment.png); no horizontal document overflow at 360px; teacher-notes table is its own scroll container with tabindex=0 and aria-label; A4 print emulation shows no clipped elements. Limits: print measured by emulation without a PDF image (--no-pdf per brief); lazy-loaded fig-U3-6 and fig-U3-7 frames are blank in the 360px full-page capture although the desktop run reports them shown, treated as a capture artifact.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "A1 (owner, carried from 20261105 repair handoff): the approved content-spec Unit 3 worked-examples plan (content-spec.md:279) still calls the teacher/daughter/union-member/neighbour clash 'role strain'. The unit correctly treats a cross-status clash as role conflict. The curriculum owner should correct the bounded spec wording; this review does not edit approved authority.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A2: topic-01 misconception box, MCQ4 stem and key, and teacher notes state that 'Weber argued that bureaucracy brings two important benefits: predictability and fairness'. The bound OpenStax 6.3 supports efficiency, equal opportunity and avoiding favouritism; its 'predictability' belongs to Ritzer's McDonaldization. The pair is defensible from Weber's own writing on calculable rules, but it is not in a bound source and 'two' reads as exhaustive (Weber also named speed and precision, half of distractor A). Bind a passage or reword as 'two benefits this unit stresses'.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A3: MCQ key letters are A 1, B 5, C 4, D 0; rebalance so position does not cue answers.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A4: RRQ7 is tagged Apply but requires naming two forms and giving examples (Remember/Understand); MCQ5, 6, 7, 9 and 10 tagged Apply are classification of a described case (Understand). Within the blueprint band, but relabel by thinking required.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A5: fig-U3-7 alt (and manifest prompt) say the cooperating coaches are 'from neighbouring schools', while the topic-02 vignette places both coaches in School A and then refers to 'The School A coach' in the singular; make the vignette and alt agree. fig-U3-1 encodes role conflict with dashed arrows but role strain only as a legend line with no key or mark on the Teacher node. fig-U3-3 labels competition 'Opposed goal' although the text says rivals pursue the same reward.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A6: topic-02 Communication in society states that digital communication 'has changed social interaction in Pakistan rapidly' and that a remote-village teacher can now reach resources and parents via WhatsApp, with no source; bound it as an illustration or cite.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A7: ERQ1 'a parent-care appointment' is ambiguous for a teacher listed as mother and daughter-in-law; name whose care it is.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A8: unit-teacher-notes.mdx says the Interaction analysis activity applies the concepts 'to a new scenario', but topic-02 Activity reuses the opening vignette.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A9: Figure props give height={470} for all four SVGs while their viewBoxes are 780x490, 780x480, 780x520 and 780x480; no visible defect in the render, but the reserved aspect differs.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A10 (carried): tasks.md Unit 3 G1 row is still unticked although D-2026-0066 is confirmed; owner to reconcile gate metadata. This report does not edit the tracker.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "A11 (carried, provenance): the author identity supplied is a commit (017982e20853ac1935f4821a71184496919a2dee, the last English unit commit); original authoring execution IDs are not host-verifiable. Independence rests on this session (470edffb-1013-4994-9dd1-d8efaf8331cf) not having drafted or translated these bytes. The input manifest was prepared in this session at HEAD cee740a293dfadc73a8ce24058b04145d08eeb16 with no uncommitted bound inputs.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Cycle limit: this is the second and last G3 repair/review cycle permitted by ADR-0019 for this submission. Blocking findings B1-B3 remain, so the disposition is escalate; a further repair and review cycle needs owner authorisation recorded in specs/decisions/log.md.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render-review.log",
+      "command": "scripts/heavy.sh node scripts/render-inspect.mjs GSOS-301 3 --base https://textbook.com.pk --no-pdf --out specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render",
+      "rendered_input": "production https://textbook.com.pk at deployed SHA f4e987f8cc0f3d1ed8a5bd6a710285879621f6ea (git diff --quiet f4e987f8 HEAD -- docs/semester-2/gsos-301/unit-03 static/img/figures/gsos-301/unit-03/ exit 0)",
+      "viewports": "desktop 1280x900, narrow 360x780, A4 print emulation 794px",
+      "browser": "chromium 149.0.7827.0"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/independent-assessment.md": "f60afabd2f8f9649d77b6b1d84a778136df1eab7c68ed39e7fc2a62549f32f26",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-depth-gate.log": "88262c533b8a6a6f3804bb6e56e20ef0efac23e24bfe40c9ba67f1f9e4b599bc",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-docs-sync.log": "da70f5218b25942205259461ff8a7be949df3771851a1beac9b4e63a6fc6cb14",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-figures.log": "234d8d708078637ec0318cdc7e8fba6e98641c2e902ef8530e67e0afc4f345a2",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-no-answer-keys.log": "b6434e2ad6702c21caadfe64ef3670f3c101f7ee061726c9956caeaac7838167",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/check-no-em-dash.log": "64640b40ca97a7472ea6553a8b03f3dff7117389af1f5d8be23c887cfb470c88",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/logs/validate-content.log": "0fc01d400cd67595521d1d69304a02aed48337449efda193309de5ac32e28b57",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/manifest.json": "c23c2936d8fec1f0ac71b7970b3979c6738a41b328da5eefa0d1647861ee33e9",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render-review.log": "8d9fb0bf4c7cb2fc15a26ce3280374e246157b79d01d1ca22a0fa54c66995df6",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-index.png": "cc5087b8e065ea768611d0101e076559836935a0a481f171709f0211f090eaad",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-topic-01.png": "9f76f0f82f624cdac74a17307d4ddb0cc8eee93f6d06359711bcfd1eaea7055d",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-topic-02.png": "7b96b059985402d9e1dd8505eb15d933760c7045da4d0c6510716ca319b75f57",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-unit-assessment.png": "8845d1fa5f29cd41994a794e54dfc7c25e72c7214be93c0b48a84ec1f694b6cd",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/desktop-unit-teacher-notes.png": "07c2156a60eea73f55670153d515ceaa1070ce4859912beb23550debfbe54544",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-index.png": "d47ed39dadf4d4b57f7bafe0a7b7b21fef81e4e66af30c6939ce06f54759f03c",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-topic-01.png": "4d7d0036f642c57e3ad71d7e4cb0e04853e19f552204b2585911bede4fb22251",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-topic-02.png": "eee0b947ba110de72a980bc1ab1d40dbee7e245aff5bcd5b839c692addb27968",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-unit-assessment.png": "9ddef1cc6105e9d0579cbed8ab6c4527b6b91974ffeea063824089138d1d164a",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/narrow360-unit-teacher-notes.png": "99c8d8926c6c98a66e6bb54c6fe21957e360ffac7f3e1677573d522305e006a4",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/render-inspect.json": "4fc8422e090347f8283ae027580b0ccc957308944610d9d3edb155680a5d5e67",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/render/render-inspect.log": "1091f52b5e48d45e44cf223290f49ced8e02ba4e0ac33b9e1e4abaffcf91726c",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/source-inspection.md": "bf012604bdc79581439614f0fe312647508b173ebe9fbff40a2881136466466d",
+    "specs/content/gsos-301/reviews/unit-03/G3/g3-claude-470edffb/summary.md": "e45a2e79e40c5f6ae001f9ee93150d6d01b3d0d46999844c37911b8988bbe0df"
+  }
+}
