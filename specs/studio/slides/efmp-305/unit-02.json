@@ -1,0 +1,142 @@
+{
+  "course": "EFMP-305",
+  "unit": 2,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "Understanding Learner Diversity", "ur": "متعلمین کے تنوع کو سمجھنا" },
+  "subtitle": { "en": "EFMP-305 Inclusive Education, Unit 2", "ur": "EFMP-305 شمولیتی تعلیم، یونٹ 2" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 2.1: The many faces of learner diversity", "ur": "موضوع 2.1: متعلمین کے تنوع کے مختلف پہلو" } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Three broad categories of learner diversity", "ur": "متعلمین کے تنوع کے تین وسیع زمرے" },
+      "figure": "/img/figures/efmp-305/unit-02/fig-U2-1",
+      "caption": { "en": "Disability, learning difficulty and social difference, each branching into subcategories with a classroom example.", "ur": "معذوری، سیکھنے کی مشکل اور سماجی فرق، ہر ایک کی ذیلی قسمیں اور جماعتی مثال کے ساتھ۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "The three broad categories", "ur": "تین وسیع زمرے" },
+      "points": {
+        "en": [
+          "Learner diversity is the range of differences among pupils in a classroom",
+          "Three broad categories: disabilities, learning difficulties and social differences",
+          "Disabilities are sensory, physical or intellectual conditions affecting learning",
+          "Learning difficulties are specific challenges with reading, writing, maths or attention",
+          "Social differences include language, gender, ethnicity, religion, income and caste"
+        ],
+        "ur": [
+          "متعلمین کا تنوع ایک کلاس روم میں طلبہ کے درمیان پائے جانے والے اختلافات کا دائرہ ہے",
+          "تین وسیع زمرے: معذوریاں، سیکھنے کی مشکلات اور سماجی اختلافات",
+          "معذوریاں حسی، جسمانی یا ذہنی کیفیات ہیں جو سیکھنے پر اثر انداز ہوتی ہیں",
+          "سیکھنے کی مشکلات پڑھنے، لکھنے، ریاضی یا توجہ میں مخصوص دشواریاں ہیں",
+          "سماجی اختلافات میں زبان، صنف، نسل، مذہب، آمدنی اور ذات پات شامل ہیں"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "Impairment, disability and handicap", "ur": "خرابی، معذوری اور ہینڈی کیپ" },
+      "points": {
+        "en": [
+          "Impairment is the medical condition itself, such as hearing loss or visual deficit",
+          "Disability is the functional limitation the impairment creates for the pupil",
+          "Handicap is the social disadvantage when the environment does not accommodate",
+          "The teacher's task is to remove the handicap by changing the environment",
+          "A pupil who cannot hear is handicapped only if the teacher does nothing"
+        ],
+        "ur": [
+          "خرابی بذاتِ خود طبی حالت ہے، جیسے سماعت کا نقص یا بینائی کی خرابی",
+          "معذوری وہ عملی رکاوٹ ہے جو یہ خرابی طالب علم کے لیے پیدا کرتی ہے",
+          "ہینڈی کیپ وہ سماجی محرومی ہے جو ماحول کے موافق نہ ہونے سے پیدا ہوتی ہے",
+          "استاد کا کام ماحول بدل کر ہینڈی کیپ کو ختم یا کم کرنا ہے",
+          "جو طالب علم سن نہیں سکتا وہ صرف اس وقت ہینڈی کیپ کا شکار ہے جب استاد کچھ نہ کرے"
+        ]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Common disabilities and their classroom signs", "ur": "عام معذوریاں اور ان کی جماعتی علامات" },
+      "figure": "/img/figures/efmp-305/unit-02/fig-U2-2",
+      "caption": { "en": "Common disabilities, their classroom signs and practical implications for teachers in Pakistani schools.", "ur": "عام معذوریاں، ان کی جماعتی علامات اور پاکستانی اسکول میں استاد کے لیے عملی تدابیر۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Learning difficulties and social differences", "ur": "سیکھنے کی مشکلات اور سماجی اختلافات" },
+      "points": {
+        "en": [
+          "Dyslexia: difficulty with reading and decoding despite adequate teaching",
+          "Dyscalculia: difficulty with number concepts and arithmetic",
+          "ADHD: difficulty sustaining attention, controlling impulses and regulating activity",
+          "Language, gender, poverty, ethnicity and caste shape a pupil's experience of school",
+          "These are neurological differences, not laziness, poor teaching or low intelligence"
+        ],
+        "ur": [
+          "ڈسلیکسیا: مناسب تدریس کے باوجود پڑھنے اور تحریر کو ڈی کوڈ کرنے میں دشواری",
+          "ڈسکالکولیا: عددی تصورات اور بنیادی حساب میں دشواری",
+          "اے ڈی ایچ ڈی: توجہ برقرار رکھنے، جذبات پر قابو اور سرگرمی کو منظم کرنے میں دشواری",
+          "زبان، صنف، غربت، نسل اور ذات پات اسکول میں طالب علم کے تجربے کو متاثر کرتے ہیں",
+          "یہ اعصابی فرق ہیں، سستی، ناقص تدریس یا کم ذہانت کا نتیجہ نہیں"
+        ]
+      } },
+    { "kind": "section", "topic": 2, "title": { "en": "Topic 2.2: Identifying needs and building respect", "ur": "موضوع 2.2: ضروریات کی شناخت اور احترام کا فروغ" } },
+    { "kind": "figure", "topic": 2, "title": { "en": "A four-step path for identifying needs", "ur": "ضروریات کی شناخت کا چار مرحلوں والا راستہ" },
+      "figure": "/img/figures/efmp-305/unit-02/fig-U2-3",
+      "caption": { "en": "Observe, assess, adapt and evaluate: each step asks the teacher a question.", "ur": "مشاہدہ، غیر رسمی جانچ، تدریسی موافقت اور نتیجے کی جانچ: ہر مرحلے میں ایک سوال ہے۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "Identifying individual needs", "ur": "انفرادی ضروریات کی شناخت" },
+      "points": {
+        "en": [
+          "Identifying needs requires systematic observation and simple informal assessment",
+          "Observation is the first tool: note what a pupil can do and where they struggle",
+          "Informal assessment gives a small task at the edge of ability and watches how it is managed",
+          "Techniques include reading aloud, asking for reasoning and offering two ways to respond",
+          "If adaptations do not address the pattern, the next step is referral, not diagnosis"
+        ],
+        "ur": [
+          "ضروریات کی شناخت کے لیے باقاعدہ مشاہدہ اور سادہ غیر رسمی جانچ درکار ہے",
+          "مشاہدہ پہلا ذریعہ ہے: نوٹ کریں طالب علم کیا کر سکتا ہے اور کہاں اسے دشواری ہے",
+          "غیر رسمی جانچ میں صلاحیت کی حد پر چھوٹا کام دے کر دیکھا جاتا ہے کہ وہ اسے کیسے نبھاتا ہے",
+          "تکنیکوں میں بلند آواز میں پڑھوانا، دلیل پوچھنا اور جواب کے دو طریقے دینا شامل ہیں",
+          "اگر تدریسی موافقت کام نہ آئے تو اگلا قدم رجوع ہے، تشخیص نہیں"
+        ]
+      } },
+    { "kind": "points", "topic": 2, "title": { "en": "Labelling and stigma", "ur": "لیبلنگ اور داغ" },
+      "points": {
+        "en": [
+          "Labelling attaches a fixed description to a pupil: slow, weak, naughty or special",
+          "The label lowers expectations, the pupil internalises it, and performance drops",
+          "The label becomes a self-fulfilling prophecy that removes the expectation of progress",
+          "Stigma is the social cost of the label: teasing, avoidance and low expectations",
+          "In Pakistani schools a label given in Grade 3 may be carried to Grade 8"
+        ],
+        "ur": [
+          "لیبلنگ طالب علم کے ساتھ ایک جامد وصف وابستہ کرتی ہے: سست، کمزور، شرارتی یا اسپیشل",
+          "لیبل توقعات کم کرتا ہے، طالب علم اسے اپنے اندر اتار لیتا ہے اور کارکردگی گر جاتی ہے",
+          "یہ لیبل خود پورا ہونے والی پیشین گوئی بن جاتا ہے جو ترقی کی توقع ختم کر دیتا ہے",
+          "داغ لیبل کی سماجی قیمت ہے: مذاق، گروہی کام سے اجتناب اور کم توقعات",
+          "پاکستانی اسکولوں میں تیسری جماعت کا لیبل آٹھویں جماعت تک ساتھ چلتا ہے"
+        ]
+      } },
+    { "kind": "figure", "topic": 2, "title": { "en": "The labelling cycle and how respect breaks it", "ur": "لیبلنگ کا چکر اور احترام اسے کیسے توڑتا ہے" },
+      "figure": "/img/figures/efmp-305/unit-02/fig-U2-4",
+      "caption": { "en": "A label lowers expectations, the pupil internalises it and the cycle repeats; respect breaks it.", "ur": "منفی ٹھپا توقعات کم کرتا ہے، بچہ اسے قبول کر لیتا ہے اور چکر چلتا رہتا ہے؛ احترام اسے توڑتا ہے۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "Practices that build respect", "ur": "احترام پیدا کرنے والے عملی طریقے" },
+      "points": {
+        "en": [
+          "Use person-first language: a pupil with a hearing impairment, not a deaf pupil",
+          "Make diversity ordinary through examples in ordinary teaching materials",
+          "Respond to behaviour, not to a label",
+          "Create mixed-ability partnerships and speak to parents about what pupils can do",
+          "Kindness without high expectations is pity, and pity is itself a form of exclusion"
+        ],
+        "ur": [
+          "شخصیت کو اولیت دینے والی زبان استعمال کریں: بہرا طالب علم نہیں، سماعت کی کمزوری کا حامل طالب علم",
+          "عام تدریسی مواد میں مثالیں دے کر تنوع کو معمول کی بات بنائیں",
+          "لیبل کے بجائے رویے پر توجہ دیں",
+          "مخلوط صلاحیتوں کے جوڑے بنائیں اور والدین سے بتائیں کہ طالب علم کیا کر سکتے ہیں",
+          "اعلیٰ توقعات کے بغیر شفقت ترس ہے، اور ترس بذاتِ خود اخراج کی ایک شکل ہے"
+        ]
+      } },
+    { "kind": "summary", "title": { "en": "What this unit asks of the teacher", "ur": "یہ یونٹ استاد سے کیا مانگتا ہے" },
+      "points": {
+        "en": [
+          "Learner diversity has three broad categories: disability, learning difficulty and social difference",
+          "Impairment is the medical condition, disability the limitation, handicap the social disadvantage",
+          "Needs are identified through observation and informal assessment, not labelling",
+          "Labelling creates a self-fulfilling cycle; respect is built through daily practices",
+          "The teacher's task is to see diversity clearly and remove the handicap"
+        ],
+        "ur": [
+          "متعلمین کے تنوع کے تین وسیع زمرے ہیں: معذوری، سیکھنے کی مشکل اور سماجی فرق",
+          "خرابی طبی حالت ہے، معذوری عملی رکاوٹ اور ہینڈی کیپ سماجی نقصان",
+          "ضروریات باقاعدہ مشاہدے اور غیر رسمی جانچ سے پہچانی جاتی ہیں، لیبل سے نہیں",
+          "لیبلنگ خود پورا ہونے والا چکر بناتی ہے؛ احترام روزمرہ طریقوں سے تعمیر ہوتا ہے",
+          "استاد کا کام تنوع کو واضح دیکھنا اور ہینڈی کیپ کو ختم کرنا ہے"
+        ]
+      } }
+  ]
+}
