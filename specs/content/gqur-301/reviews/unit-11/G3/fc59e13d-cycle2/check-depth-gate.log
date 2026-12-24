@@ -1,0 +1,4 @@
+$ npm run check:depth-gate
+commit: 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+✓ Depth gate passed (concept coverage, required blocks, formative floor, reading-minutes band, coverage↔sources consistency).
+exit_code: 0
