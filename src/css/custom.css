@@ -356,7 +356,7 @@ html[data-theme='dark'] {
 
 /* The signpost from questions to checklist to summative task. */
 .check-ladder ol { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; padding: 0; list-style: none; counter-reset: step; }
-.check-ladder li { margin: 0; counter-increment: step; }
+.check-ladder ol > li { margin: 0; counter-increment: step; }
 .check-ladder li > :is(a, span) { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 36px; padding: 0.2rem 0.8rem; border: 1px solid var(--control-border); border-radius: 999px; font-size: 0.9rem; text-decoration: none; }
 .check-ladder li > :is(a, span)::before { content: counter(step); font-weight: 700; }
 .check-ladder [aria-current] { border-color: var(--brand-teal); background: var(--brand-teal); color: #fff; }
