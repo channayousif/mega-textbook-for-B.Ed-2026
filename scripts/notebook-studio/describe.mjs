@@ -50,8 +50,9 @@ export function parseOverview(text) {
   const body = text.replace(/^---[\s\S]*?\n---\n/, '');
   const afterH1 = body.split(/(?:^|\n)# [^\n]*\n/)[1] ?? body;
   const summary = clean((afterH1.trim().split(/\n\s*\n/)[0] ?? '').replace(/\n/g, ' '));
-  const sec = /## Course learning outcomes\n([\s\S]*?)(?:\n## |$)/.exec(body);
-  const outcomes = sec ? [...sec[1].matchAll(/^\d+\.\s+(.+)$/gm)].map((x) => clean(x[1])) : [];
+  // Overviews use either heading (#1015), and an outcome may run over several lines.
+  const sec = /## Course (?:learning )?outcomes\n([\s\S]*?)(?:\n## |$)/.exec(body);
+  const outcomes = sec ? [...sec[1].matchAll(/^\d+\.\s+(.+(?:\n[ \t]+\S.*)*)/gm)].map((x) => clean(x[1].replace(/\s*\n\s*/g, ' '))) : [];
   return { summary, outcomes };
 }
 
