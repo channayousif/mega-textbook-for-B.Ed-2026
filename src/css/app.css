@@ -145,7 +145,7 @@ html[data-theme='dark'] .dashboard-shell__collapse:hover { background: #1f4a50; 
   gap: 8px;
   min-height: 44px;
   padding: 0 16px;
-  border: 1px solid var(--app-line);
+  border: 1px solid var(--control-border);
   border-radius: 999px;
   background: var(--app-card);
   color: var(--ifm-font-color-base);
