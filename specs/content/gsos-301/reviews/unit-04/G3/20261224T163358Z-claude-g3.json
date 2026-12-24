@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "course_code": "GSOS-301",
+  "unit_no": 4,
+  "stage": "G3",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-g3-reviewer",
+  "author_run_id": "commit:ec9627e6e130dc9693c02106092aa6327dc60741",
+  "reviewer_run_id": "0e1c8415-cf46-4af7-a4df-c9435219c924",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-24T16:32:00Z",
+  "completed_at": "2026-12-24T16:43:43Z",
+  "skill_digest": "eccc4074a6f753d12663e5010e19d9b3a0f9f5c461ac8c3a22d093503345998b",
+  "input_manifest": {
+    ".claude/agents/g3-reviewer.md": "8ef26c3f91f3a5e2fe528db73a95c894ac0a2318ce08b3812fa3a3c58fd6a48c",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g3.md": "074c8464b4bc0f2f2b76bbb19707c50b54cb907920407873a4e5d193e866f53f",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b5e203e1ee3fe72237c9853dfa75eba7f084c56a0545bf263132990a4e7505bc",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "dbb35885a6246a2ae61f78535f4f8c0173dc4fdc8da4137b71b4e5f6b0efda54",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/licence-page.schema.json": "3fc99078935af7419b4545d21c7d77d66e80ed847755df38ddc500ee35775a3c",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gsos-301/course-overview.mdx": "0e5bfff3415216453f613ed1f9aa04cc053411341f9ff8ac9f3a9fd40ec1c134",
+    "docs/semester-2/gsos-301/unit-04/index.mdx": "c5096d12a2206e0da0f9b511a0ed31866372a10b1630a8e3b227c4b05d4ba812",
+    "docs/semester-2/gsos-301/unit-04/topic-01.mdx": "b5772815639efb9ecdd20e5c69045fe8fe64feb72df7a6014d63b19393a58b21",
+    "docs/semester-2/gsos-301/unit-04/topic-02.mdx": "76bbc8b0391141482c448a739c096980b57e3ada489068017fb18cac705940d2",
+    "docs/semester-2/gsos-301/unit-04/unit-assessment.mdx": "9409e2c7cbcf9c5e1b17fefe42ea6a484feeb954d7cc1c3d0ba0681819269382",
+    "docs/semester-2/gsos-301/unit-04/unit-teacher-notes.mdx": "9b1f926784072260e52c59d66af1dad2c243f0e4a5f2b3054a6ad250f1d65840",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "8d3f8cac335c50774ee622d61cb37d987c0393c99e54eff31f2bd042625a78c3",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "9a37137e672608679b865fc0bda041f15f471905ff78cef3282a04e5f4f3f3ab",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "84607d70fd9562a7ff51eba60d3149a95e1f98e277f99e337edf834052fc71b7",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gsos-301/concepts/unit-04.md": "c1a95247c08858ed44d65148468f7e83e9df8ab92a561244165abb79d064b04c",
+    "specs/content/gsos-301/content-spec.md": "ed2cf8251ae6de608bc4aebb7d2b3a8a1eade56d40c840cf1f8c5a29e11449e4",
+    "specs/content/gsos-301/coverage/unit-04.md": "fd46e2288418621907b43197fc141167c383176634999e67b182399497c1f7ac",
+    "specs/content/gsos-301/figures/unit-04.banner.md": "673e6b3a057dffe9db79786a868da232df10557979a4e3f957675e2b6dbf343f",
+    "specs/content/gsos-301/figures/unit-04.md": "bca055dc22c9743bf2aadea44bc5bac5954d4c6d3a7b1692fcfff6b0f0088e4f",
+    "specs/content/gsos-301/intake-2/evaluation.md": "25458b6ef9297771dabe807f53bbf11eccdb93d0f83cfd860c3b57b69a48ec4c",
+    "specs/content/gsos-301/intake-2/manifest.json": "aa26d91fa93e1a277479f4c058bf6256d4bd645397138232f3a217cdf937f520",
+    "specs/content/gsos-301/intake-3/evaluation.md": "8e591d9899fc83d6a09848157839a9223a48726f4b66433244d7589f06f5086f",
+    "specs/content/gsos-301/intake-3/manifest.json": "218bc09c06f65f969fb2fbbb2f645d65ef784627ba98e7a64920cd57b6f6b5e3",
+    "specs/content/gsos-301/intake-4/evaluation.md": "a21f983d00267450f91422e02b8580c9b0910f5d4efd46146276e5f5e06af45c",
+    "specs/content/gsos-301/intake-4/manifest.json": "d5192fdc38ee9f3ce77dae16affcb04c78e1b85d38487ecca0aa517740e2a0f0",
+    "specs/content/gsos-301/sources/unit-04.md": "6012a1bfd0b8df333632159ddaab60a1b360df2aa9697911b2351c8a65f8652a",
+    "specs/content/style-guide.md": "79f6cafc03b436c0e77c49ea658ef9a7a4de408b5c42020be39011a02a00dd7f",
+    "static/img/figures/gsos-301/unit-04/fig-U4-1.dark.svg": "61ac12701726a91c75f1fa3e99b0e9a3c9fac213a0f6936b4323919681121c07",
+    "static/img/figures/gsos-301/unit-04/fig-U4-1.svg": "eabf90f8ee5c9648d19eb7567f1000c1b559dca2a2ee04c40a201a29eb4622dc",
+    "static/img/figures/gsos-301/unit-04/fig-U4-2.dark.svg": "f27d42f944dd074bb29fce1e80752dc867d5463f5afa860a6142b39f50544a0e",
+    "static/img/figures/gsos-301/unit-04/fig-U4-2.svg": "1e1a41e5c3882b55419046a10bc7d0788518f4e0df9dd754f6bbbb2d1e90de04",
+    "static/img/figures/gsos-301/unit-04/fig-U4-3.dark.svg": "9257c7a8f5dfa9d1f9a12138f815c5f737585266a7c8873b335c504173b009be",
+    "static/img/figures/gsos-301/unit-04/fig-U4-3.svg": "cd3b58065431d78c2f9bb36c92ab1626140747f745d9eed40be23c0ca8605614",
+    "static/img/figures/gsos-301/unit-04/fig-U4-4.dark.svg": "b551edd4d37b5d5f9e5dee2ce372ec592c288471668e6be1d137b3907da53d79",
+    "static/img/figures/gsos-301/unit-04/fig-U4-4.svg": "11850f44bd86913ce3d423163af52f9dfe464248ffaf0e453021c921c39266d9",
+    "static/img/figures/gsos-301/unit-04/fig-U4-5.webp": "f1188e6ea46ba0f2e005eddacf3ad2bfc6ecd274b0d163178c3fbc1770dd76b2",
+    "static/img/figures/gsos-301/unit-04/fig-U4-6.webp": "e1dcd33284696aaf0e37fc8224f1da8a706613d9583f69944290dde3b8968054",
+    "static/img/figures/gsos-301/unit-04/fig-U4-7.webp": "9c165ffdd68752ce6f041774aaf96fb6cb58c9835a728f5c2f83625cf42c6f64"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "Scheme-and-Course-guides/extracted-text/2nd 2026.txt:881-895, Week 9 and Week 10 leaves",
+        "specs/content/gsos-301/content-spec.md:313-363, Unit 4 checklist and blueprint",
+        "specs/content/gsos-301/tasks.md:55, G1 approved by D-2026-0066",
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md, Criterion evidence: authority"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "unverified",
+      "evidence": [
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/source-checks.md, conerly2021 9.1, 9.2, 9.4, 12.2; hammondnd 1.9, 1.10; finance2025 Table 10.2; lindsey2001 unread",
+        "docs/semester-2/gsos-301/unit-04/topic-02.mdx:84-88, feminist typology unverified (S2)",
+        "docs/semester-2/gsos-301/unit-04/topic-01.mdx:92, horizontal mobility citation (S3)",
+        "specs/content/gsos-301/sources/unit-04.md, Unverifiable sources"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-04/topic-01.mdx:72-126, U4-01 to U4-03 explanations",
+        "docs/semester-2/gsos-301/unit-04/topic-02.mdx:30-102, U4-04 to U4-06 explanations",
+        "specs/content/gsos-301/coverage/unit-04.md, primary and Reinforcement rows (C1 resolved)",
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md, Criterion evidence: coverage"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-04/unit-assessment.mdx:121 and :172-178, ERQ 1 prompt vs rubric (E1)",
+        "docs/semester-2/gsos-301/unit-04/unit-assessment.mdx:127 and :196-203, ERQ 4 prompt vs rubric (E1)",
+        "docs/semester-2/gsos-301/unit-04/unit-assessment.mdx:43, :138, MCQ 2 (A1 resolved)",
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md, Independent assessment derivations"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "unverified",
+      "evidence": [
+        "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/render-inspect.log, sections A-D, 0 defects",
+        "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-topic-01.png, desktop-topic-02.png, figures legible and match alt",
+        "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-topic-02.png, fig-U4-4 and fig-U4-7 frames empty (X2)",
+        "src/css/custom.css:1034, print figure scaling rule"
+      ]
+    },
+    {
+      "id": "readability",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-04/topic-01.mdx:74-80, terms defined on first use",
+        "docs/semester-2/gsos-301/unit-04/topic-02.mdx:54-58, indicator and percentage-point explanation",
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md, Criterion evidence: readability"
+      ]
+    },
+    {
+      "id": "pedagogy",
+      "status": "pass",
+      "evidence": [
+        "docs/semester-2/gsos-301/unit-04/topic-01.mdx:128-163, activity, retrieval, practicum, summative",
+        "docs/semester-2/gsos-301/unit-04/topic-02.mdx:104-139, activity, retrieval, practicum, summative",
+        "docs/semester-2/gsos-301/unit-04/unit-teacher-notes.mdx:35-40, sequence (D1 advisory)",
+        "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md, Criterion evidence: pedagogy"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "E1: unit-assessment.mdx ERQ 1 rubric awards 1/4 for 'States a limitation of the evidence' (:178) and ERQ 4 rubric awards 1/5 for 'States what evidence would show improvement' (:203); neither prompt (:121, :127) asks for it, and ERQ 1 has no criterion rewarding the interaction analysis its prompt centres on.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "S2: topic-02.mdx:76, :86-88 liberal, structural and socialist feminist characterisations and the 'intersectional' gloss are not supported by any retrieved source (OpenStax 12.2, Hammond 1.10); only the unread print lindsey2001 remains, and the prose does not disclose that dependence.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "P1 (carried): no author run identity or model for the sessions behind the reviewed bytes; supplied author commit ec9627e6 predates the 2026-12-24 figure redraw 9d135214c; manifest prepared by the reviewer, not the parent.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "X2: 360px full-page captures show empty frames for lazy-loaded fig-U4-6, fig-U4-7 and fig-U4-4, and print emulation measured fig-U4-4 at 2px because render-inspect section C does not load lazy images; desktop shows all loaded. Treated as capture artifacts, so narrow and print presentation of these figures is unverified; the withheld answers section was not rendered.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "E2: MCQ 5 stem 'The rule is unequal because' (unit-assessment.mdx:57) conflicts with the unit's definition of equality as same provision (topic-01.mdx:118), making distractor D literally true; reword to 'produces unequal opportunity'.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "E3 (carried from 2026-10-22): ERQ 2 rubric row 'Avoids ability-based explanations' (:186) should reject unsupported innate group claims while crediting evidence about learned skill differences.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "E4: RRQ 8 tagged Apply is half Remember; RRQ 9 model answer (:166) says one new school gives many households secure posts, overstating the topic-01 expansion example; ERQ 3 rubric title 'Village school dropout' (:188) presumes leaving.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "S3: topic-01.mdx:92 cites Conerly 9.2 for horizontal mobility, which is absent there and supported by Hammond 1.9; conerly2021 declaration says the text could not be retrieved though it was openly retrieved 2026-12-24; coverage maps hammondnd and lindsey2001 to U4-05 without any prose citation.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "D1: teacher-notes Session 1 (:37) runs the opportunity-chain activity, which asks for a structural-barrier definition taught only in Session 2; 'a fictional village near [town]' (:73) reads like a placeholder.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "F1: fig-U4-4 and the topic-02 evidence table give numbers only for education; the spec figure plan and best-practice note anticipate published work indicators such as labour-force participation.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "T1 (carried, mostly resolved): tasks.md:51 reconciled; approved content-spec.md:14 still says status is draft.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "A1 (prior): MCQ 2 guidance 60.00%; now option D and key D give 68.00% (unit-assessment.mdx:43, :138).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "A2 (prior): ERQ rubric three-cell rows; all rows now two cells (unit-assessment.mdx:172-211); rendered rubric not public.",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "A3 (prior): RRQ 1-2 at Remember; now Understand (unit-assessment.mdx:97-99).",
+      "resolved": true
+    },
+    {
+      "severity": "blocking",
+      "message": "C1 (prior): stale reinforcement mappings; coverage/unit-04.md Reinforcement rows now correct.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "S1 (prior): undated declarations without authorisation; now dated 2026-10-22 with D-2026-0001; remaining Lindsey gap carried as S2.",
+      "resolved": true
+    },
+    {
+      "severity": "uncertain",
+      "message": "X1 (prior): no render evidence; production render-inspect run at deployed SHA 2205de5d; residual gaps carried as X2.",
+      "resolved": true
+    },
+    {
+      "severity": "advisory",
+      "message": "Prior assessment-quality and teacher-sequence advisories: keys now A1/B3/C3/D3, RRQ 7/9 descriptors credit analysis, feminist activity follows instruction.",
+      "resolved": true
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/render-inspect.log"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-content.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-content.log": "aa7e2c117a51b7c6634971a21dd0a62139dfc962a6915517e5df70bb1e80c375",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-depth-gate.log": "9e7b792df4d7e967a2536380f4440c51827ecc81bcefcdde7ef7687d67412d46",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-docs-sync.log": "38caf1828ae255698c7f6ad9b283b24b9b1bf154bd84ed0d40c54eaf43fd1568",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-figures.log": "b725249db4c3f8aafdc5a471bb486faade32f77ecc7dfd79aad0cdc0bd9d3e83",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-no-answer-keys.log": "12ec502ec32e7f50bf9fb9d173ba1cb4869ccddf7dae40d0e96bb0587d66bace",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/check-no-em-dash.log": "5eaec752603066662658a4dd15022526a90f82fe6118eb96afe35abe44b134f4",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/manifest.json": "244183aab34703b86705fd473bb1435b4aa23c3763e31de153c5bd8dcc9d84c6",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/prepare.log": "0e578b21840b0e2c4f017fc88552c3b9176145d5ac7b334d793e3cdd2e984f8a",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/review.md": "1643b7ada111cad9cb82ae800310f6de5d11e2d1785310aa3b5f0dae9c705b14",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/source-checks.md": "f8bdf46f391bd13d6e7fdab380eadbe315590ca4f8795a13a84dcf8ed5e00487",
+    "specs/content/gsos-301/reviews/unit-04/G3/claude-20261224T163358Z/validate-content.log": "3a90e7fd64455688f6afe0fe9794de4fcfdced7c6a3bd1eca93fa47cdd7a0a16",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-index.png": "4c7d175d8b69b7982a87452ec2ece29717cd4f2d86ae339bd05b9103433703f2",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-topic-01.png": "0ae41e646ab12bc8ef589706978aaf993321a66357f607180e79ca7ef5d040dc",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-topic-02.png": "a77fc1373a28b586540672c61fd21c7cc361460e0b94476eff20ccc371f49603",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-unit-assessment.png": "4d8c3244e482e7f98021ab7ab42acc7bd0032923287fe019280fa895e9ee3bb9",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/desktop-unit-teacher-notes.png": "93cee33e21177a84d31e3d882ad1165e24b40699654a4efc76d8025b3f2fb9a9",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-index.png": "6b6ce14f4b1fbc81af98ef20a90891c9a5bec290b77327992f83cb69ce82ee26",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-topic-01.png": "41bb7be961bafa75f1796fab1b7fa2fe47023f5252f8aa8c33666e6b9eec14bc",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-topic-02.png": "2cb775809bf07888b8ed910500c7fcaaab49a714d66474146ea8799ecf9cca60",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-unit-assessment.png": "c2927abc7a55788f837e0c774367850e174465f55942529b651ef478fa42cf0b",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/narrow360-unit-teacher-notes.png": "d06a86500c3ef814847b275ca58c03f5c8d4bfc0458234076c1a6220bcd02033",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/render-inspect.json": "ef8f851577aa18baa14966466643e502fe803c29387105f007879b8838b34f3f",
+    "specs/content/gsos-301/reviews/unit-04/G3/render-20261224T163358Z/render-inspect.log": "d02602f6737c0fa5de7090d36f4562616e289f957121224a79e8425efe5a6096"
+  },
+  "reviewed_commit": "02c67ed63b3cf8bb62db3348a514874a214af03c",
+  "rendered_input": {
+    "host": "https://textbook.com.pk",
+    "deployed_sha": "2205de5d6338884ca756e690607fd79b934cb386",
+    "unit_diff_vs_head": "empty (git diff --quiet exit 0)",
+    "browser": "chromium 149.0.7827.0",
+    "viewports": [
+      "desktop 1280x900",
+      "narrow 360x780",
+      "A4 print emulation 794px, no PDF"
+    ]
+  },
+  "supersedes": "specs/content/gsos-301/reviews/unit-04/G3/20261202T210304Z-g3-desk-b8011392.json",
+  "review_cycle": "ADR-0019 cycle 2 of 2; repair limit exhausted",
+  "limitations": [
+    "started_at is the session start minute from the host hook, not a sub-second stamp.",
+    "Author run identity supplied only as a commit; no author model or run ID; later figure-redraw commit 9d135214c has no supplied identity.",
+    "Source pages retrieved through Firecrawl on 2026-12-24 are review evidence only and are not bound inputs.",
+    "Answers section is withheld on the open site, so its rendering was not inspected."
+  ]
+}
