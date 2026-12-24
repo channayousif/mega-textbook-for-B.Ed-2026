@@ -1,0 +1,4 @@
+$ npm run check:no-answer-keys
+# started 2026-12-24T14:25:17Z at HEAD cee740a293dfadc73a8ce24058b04145d08eeb16
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
+# exit_code: 0
