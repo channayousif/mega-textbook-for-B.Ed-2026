@@ -1,0 +1,291 @@
+{
+  "course": "EFMP-304",
+  "unit": 6,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Creating and Maintaining Reflective Journals",
+    "ur": "تاملی جریدے بنانا اور برقرار رکھنا"
+  },
+  "subtitle": {
+    "en": "EFMP-304 Critical Thinking and Reflective Practices, Unit 6",
+    "ur": "EFMP-304 تنقیدی سوچ اور غور و فکر کی مشقیں، یونٹ 6"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 6.1: What a journal is for",
+        "ur": "موضوع 6.1: جریدہ کس کام کے لیے ہوتا ہے"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "A journal and its neighbours",
+        "ur": "تاملی جریدہ اور اس کے ہمسائے"
+      },
+      "figure": "/img/figures/efmp-304/unit-06/fig-U6-2",
+      "caption": {
+        "en": "A journal is related to a diary, a lesson plan, a scheme of work and an incident report, but is none of them.",
+        "ur": "جریدہ ڈائری، سبقی منصوبے، اسکیم آف ورک اور واقعاتی رپورٹ سے جڑا ہے، مگر ان میں سے کوئی نہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "A journal is written to learn",
+        "ur": "جریدہ سیکھنے کے لیے لکھا جاتا ہے"
+      },
+      "points": {
+        "en": [
+          "A diary records events in order to remember them",
+          "A journal records teaching experiences in order to learn from them",
+          "It says what happened, why it mattered and what you will change",
+          "A lesson plan looks ahead; a journal reflects on a lesson already taught",
+          "The difference lies in analysis, not in how regularly you write"
+        ],
+        "ur": [
+          "ڈائری واقعات اس لیے ریکارڈ کرتی ہے کہ انہیں یاد رکھا جائے",
+          "جریدہ تدریسی تجربات اس لیے ریکارڈ کرتا ہے کہ ان سے سیکھا جائے",
+          "وہ بتاتا ہے کہ کیا ہوا، کیوں اہم تھا اور آپ کیا بدلیں گے",
+          "سبقی منصوبہ آگے دیکھتا ہے؛ جریدہ ہو چکے سبق پر غور کرتا ہے",
+          "فرق تجزیے کی موجودگی کا ہے، تحریر کی باقاعدگی کا نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What a journal actually does",
+        "ur": "جریدہ اصل میں کیا کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "It makes thinking visible, because writing forces you to be specific",
+          "It creates a record you can revisit to see patterns across weeks",
+          "It supports the reflective cycle from Unit 5",
+          "A diary handed in as a journal is marked down for lacking reflection"
+        ],
+        "ur": [
+          "یہ سوچ کو نظر آنے والا بناتا ہے، کیونکہ تحریر مخصوص ہونے پر مجبور کرتی ہے",
+          "یہ لوٹنے کے قابل ریکارڈ بناتا ہے جس میں ہفتوں کے پیٹرن نظر آتے ہیں",
+          "یہ یونٹ 5 کے تاملی چکر کو سہارا دیتا ہے",
+          "جریدے کے طور پر جمع کرائی گئی ڈائری کے نمبر کاٹے جاتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 6.2: Creating one, and keeping it alive",
+        "ur": "موضوع 6.2: جریدہ بنانا، اور اسے زندہ رکھنا"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Four parts of the structure",
+        "ur": "ڈھانچے کے چار اجزا"
+      },
+      "points": {
+        "en": [
+          "A consistent format: one named model used for every entry",
+          "A regular schedule: write at least once a week, on the same day if you can",
+          "A link between entries: open by referring to the previous one",
+          "A dated, titled record, so spacing shows and entries can be found"
+        ],
+        "ur": [
+          "مستقل شکل: ہر اندراج کے لیے ایک ہی نامزد نمونہ",
+          "باقاعدہ شیڈول: ہفتے میں کم از کم ایک بار، ہو سکے تو اسی دن",
+          "اندراجوں میں رابطہ: آغاز پچھلے اندراج کے حوالے سے کریں",
+          "تاریخ اور عنوان والا ریکارڈ، تاکہ وقفہ نظر آئے اور اندراج مل سکے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Why journals die, and the remedies",
+        "ur": "جریدے کیوں مرتے ہیں، اور علاج"
+      },
+      "points": {
+        "en": [
+          "Loss of time: write less, but keep writing",
+          "Loss of purpose: look back, because change shows across weeks",
+          "Loss of honesty: write for yourself before the supervisor",
+          "The assessed file rewards regularity, structure, analysis and growth",
+          "Honesty and depth count; length does not"
+        ],
+        "ur": [
+          "وقت کا نقصان: کم لکھیں، مگر لکھیں",
+          "مقصد کا نقصان: پیچھے دیکھیں، تبدیلی ہفتوں بعد نظر آتی ہے",
+          "صداقت کا نقصان: نگران سے پہلے اپنے لیے لکھیں",
+          "تشخیصی فائل باقاعدگی، ڈھانچے، تجزیے اور ارتقا کو انعام دیتی ہے",
+          "ایمان داری اور گہرائی اہم ہیں؛ طول نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 6.3: Writing to reflect on your teaching",
+        "ur": "موضوع 6.3: اپنی تدریس پر غور و فکر کی تحریر"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "One incident, three levels",
+        "ur": "ایک واقعہ، تین سطحیں"
+      },
+      "figure": "/img/figures/efmp-304/unit-06/fig-U6-5",
+      "caption": {
+        "en": "Descriptive, reflective with an assumption, and reflective with the assumption tested.",
+        "ur": "بیانیہ، مفروضے کے ساتھ تاملی، اور پرکھے ہوئے مفروضے کے ساتھ تاملی۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Descriptive and reflective writing",
+        "ur": "بیانیہ اور تاملی تحریر"
+      },
+      "points": {
+        "en": [
+          "Descriptive writing states what happened",
+          "Reflective writing asks why, and what you will do about it",
+          "Name your assumption, then test it against evidence",
+          "Draw a finding that changes your practice"
+        ],
+        "ur": [
+          "بیانیہ تحریر بتاتی ہے کہ کیا ہوا",
+          "تاملی تحریر پوچھتی ہے کہ کیوں ہوا اور آپ اس پر کیا کریں گے",
+          "اپنے مفروضے کی شناخت کریں، پھر اسے شہادت کے مقابل پرکھیں",
+          "ایسی دریافت نکالیں جو آپ کی مشق بدل دے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Test your entry by Unit 1 standards",
+        "ur": "اندراج کو یونٹ 1 کے معیارات پر پرکھیں"
+      },
+      "points": {
+        "en": [
+          "Clarity: is the entry specific enough to act on?",
+          "Accuracy: are your claims supported by evidence?",
+          "Depth: does it address the cause, or only the symptom?",
+          "Logic: does your response follow from your analysis?",
+          "Write for yourself, not for the tutor"
+        ],
+        "ur": [
+          "وضاحت: کیا اندراج عمل کے لیے کافی مخصوص ہے؟",
+          "درستی: کیا آپ کے دعوے شہادت سے سہارا پاتے ہیں؟",
+          "گہرائی: کیا یہ وجہ کو چھوتا ہے یا صرف علامت کو؟",
+          "منطق: کیا تجویز کردہ جواب تجزیے سے نکلتا ہے؟",
+          "اپنے لیے لکھیں، ٹیوٹر کے لیے نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 6.4: Prompts, and drawing the course together",
+        "ur": "موضوع 6.4: اشارے، اور کورس کو سمیٹنا"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Prompts to start and deepen an entry",
+        "ur": "اندراج شروع اور گہرا کرنے کے اشارے"
+      },
+      "points": {
+        "en": [
+          "Start: what surprised me, or what did I assume that was wrong?",
+          "Start: what would I change if I could re-teach one moment?",
+          "Deepen: what evidence supports what I am saying?",
+          "Deepen: what would a colleague or a pupil say?",
+          "An ordinary week still gives you something to examine"
+        ],
+        "ur": [
+          "آغاز: کس بات نے حیران کیا، یا میرا کون سا مفروضہ غلط نکلا؟",
+          "آغاز: ایک لمحہ دوبارہ پڑھا سکتا تو کیا بدلتا؟",
+          "گہرائی: میری بات کی حمایت میں کون سی شہادت ہے؟",
+          "گہرائی: کوئی ساتھی یا طالب علم کیا کہتا؟",
+          "عام ہفتے میں بھی جانچنے کو کچھ ہوتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "The course's through-line",
+        "ur": "کورس کا مرکزی دھاگا"
+      },
+      "figure": "/img/figures/efmp-304/unit-06/fig-U6-8",
+      "caption": {
+        "en": "Critical thinking and reflective practice meet in one question: did I reason well about my teaching?",
+        "ur": "تنقیدی سوچ اور تاملی مشق ایک سوال میں ملتی ہیں: کیا میں نے اپنی تدریس پر اچھا استدلال کیا؟"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Two halves of one course",
+        "ur": "ایک کورس کے دو نصف"
+      },
+      "points": {
+        "en": [
+          "Units 1 to 3 taught you to reason",
+          "Units 4 to 6 taught you to reflect",
+          "In the journal you reason about your own teaching",
+          "Unit 1 standards keep reflection from becoming self-justification"
+        ],
+        "ur": [
+          "یونٹ 1 تا 3 نے آپ کو استدلال کرنا سکھایا",
+          "یونٹ 4 تا 6 نے غور و فکر کرنا سکھایا",
+          "جریدے میں آپ اپنی تدریس کے بارے میں استدلال کرتے ہیں",
+          "یونٹ 1 کے معیارات غور و فکر کو خود کو درست ثابت کرنے سے روکتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "A journal worth keeping",
+        "ur": "رکھنے کے قابل جریدہ"
+      },
+      "points": {
+        "en": [
+          "Write to learn from your teaching, not only to record it",
+          "Keep one format, a regular day, linked and dated entries",
+          "Test your explanations against evidence and draw a finding",
+          "When stuck, use a prompt, and apply Unit 1 standards"
+        ],
+        "ur": [
+          "تدریس سے سیکھنے کے لیے لکھیں، محض ریکارڈ کے لیے نہیں",
+          "ایک شکل، مقرر دن، جڑے ہوئے اور تاریخ والے اندراج رکھیں",
+          "وضاحتوں کو شہادت پر پرکھیں اور دریافت نکالیں",
+          "رکیں تو اشارہ استعمال کریں، اور یونٹ 1 کے معیارات لگائیں"
+        ]
+      }
+    }
+  ]
+}
