@@ -14,9 +14,9 @@ import { join } from 'node:path';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const EMPTY = join(import.meta.dirname, 'empty.js');
 
 export default function leanBundlesPlugin(context) {
+  const empty = join(context.siteDir, 'src/plugins/empty.js');
   return {
     name: 'lean-bundles',
     /** A theme update that moves the file would quietly bring the highlighter back. */
@@ -29,7 +29,7 @@ export default function leanBundlesPlugin(context) {
       // The theme asks for this file by its full path without the extension.
       const prism = require.resolve('@docusaurus/theme-classic/lib/prism-include-languages.js');
       return {
-        resolve: { alias: { [`${prism}$`]: EMPTY, [`${prism.replace(/\.js$/, '')}$`]: EMPTY } },
+        resolve: { alias: { [`${prism}$`]: empty, [`${prism.replace(/\.js$/, '')}$`]: empty } },
         ...(process.env.NODE_ENV === 'production' && !isServer ? { output: { chunkFilename: 'assets/js/[contenthash:12].js' } } : {}),
         ...(config.cache?.type === 'filesystem' ? { cache: { buildDependencies: { glossary: [join(context.siteDir, 'glossary.json')] } } } : {}),
       };
