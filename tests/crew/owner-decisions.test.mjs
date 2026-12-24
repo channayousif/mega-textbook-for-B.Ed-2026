@@ -4,7 +4,7 @@ import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildOwnerQueue, commandFor, externalItems } from '../../scripts/crew/owner-queue.mjs';
-import { planDecision, dropDecided, readExternal, readSources, runPlan, scrubbedEnv } from '../../scripts/crew/decisions-sync.mjs';
+import { planDecision, isTestDecision, dropDecided, readExternal, readSources, runPlan, scrubbedEnv } from '../../scripts/crew/decisions-sync.mjs';
 
 const SCRIPT = {
   id: 'giss-401', title: { en: 'Islamic Studies (GISS-401)' }, recipe: { name: 'teaser', version: 3 },
@@ -126,6 +126,11 @@ test('commandFor refuses decisions that do not fit the item', () => {
   assert.throws(() => commandFor({ action: 'answer', payload: { answer: 'delete' } }, q['crew-q:C-040']), /answer one of/);
   assert.throws(() => commandFor({ action: 'approve' }, q.g3), /not offered/);
   assert.throws(() => commandFor({ action: 'approve' }, undefined), /no longer waiting/);
+});
+
+test('decisions made by the CI access tests are left alone, real ones are not', () => {
+  for (const k of ['short:zzrls-950-ur', 'teaser-script:zze2e-1-ur']) assert.equal(isTestDecision({ item_key: k }), true, k);
+  for (const k of ['short:giss-401-ur', 'teaser-script:efmp-301-ur', 'career:post-zzrls-1']) assert.equal(isTestDecision({ item_key: k }), false, k);
 });
 
 test('planDecision refuses a gone or changed item and runs the rest', () => {
