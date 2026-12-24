@@ -12,7 +12,7 @@ command: direct prompt
 labels: [board-direct]
 links:
   spec: specs/039-ux-audit-2026-11/spec.md
-  ticket: "#1007"
+  ticket: "#1007, #1168"
   adr: null
   pr: null
 files:
@@ -21,6 +21,7 @@ files:
   - src/lib/webVitals.ts
   - src/theme/Root.tsx
   - tests/e2e/public-a11y.spec.ts
+  - tests/e2e/admin-content-packs.spec.ts
   - tests/unit/webVitals.test.mjs
   - src/pages/privacy.md
 tests:
@@ -40,7 +41,7 @@ Ok, next
 
 ## Outcome
 
-- Impact: closes #1007.
+- Impact: closes #1007 and #1168 (an admin test of the Content packs console).
 - Tests: listed above.
 - Next: lower the limits as pages get lighter; the goals are 400 KB for the homepage and 150 KB for a topic.
 
@@ -49,4 +50,4 @@ Ok, next
 - Shipped: enforced budgets, the sweep and the speed readings.
 - Decisions to respect: a weight limit is raised only for a reason given in the PR.
 - Pending: `page_type` and `metric_rating` must be added once as custom dimensions in Google Analytics (owner) before they show in its reports.
-- Issues affected: #1007, #995.
+- Issues affected: #1007, #995, #1168. #1167 needs the owner to lock the cast sheets, #919 needs a keep-or-drop decision, and #1169 has moved on to quality checks.
