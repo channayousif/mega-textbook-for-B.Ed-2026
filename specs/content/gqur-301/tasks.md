@@ -107,7 +107,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 13 | G6 assets | ▢ | | |
 | Unit 13 | G7 publish | ▢ | | |
 | Unit 14 | G1 unit-spec | ▢ | | guide Chapter 14; intake re-evaluation advised (D-2026-0070) |
-| Unit 14 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-14/G2/20261127T222937139Z-gates.json |
+| Unit 14 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-14/G2/20261223T235022205Z-gates.json |
 | Unit 14 | G3 en-review | ▣ | agent:claude-g3-reviewer | Advisory escalation only: specs/content/gqur-301/reviews/unit-14/G3/crew-20261023.json; F1-F5 need separate author repair (data sum 503 not 513, 30.5-37.9 interval contradiction, z vs t with s, fig-U14-4 subtitle clipped, 14.2 rubric interval); G1 approval, bound sources and rendered accessibility remain unresolved. G3 stays open, unsigned (ADR-0019). Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 14 | G4 ur-translation | ▢ | | Complete four-page draft mirror and four Urdu SVG pairs prepared from 49b87768; translation_status remains draft. Mirrors the unrepaired English G3 findings F1-F5, so it must be re-run after the author repair. No completion claim or appended row under translate-unit Step 7. Handoff: reviews/unit-14/translation-validation/handoff.md |
 | Unit 14 | G5 ur-review | ▢ | | |
@@ -245,3 +245,4 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 10 | G3 en-review | ▣ | agent:agy-g3-reviewer | Advisory pass (cycle 2, unsigned): specs/content/gqur-301/reviews/unit-10/G3/20261223T220500Z-agy-g3.json; authority, sources (Haq 1984 bibliographic-only per D-2026-0001), coverage, assessment (10/10 MCQs, 10 RRQs, 5 ERQs independently verified), readability, pedagogy, and live production render inspection (https://textbook.com.pk at deployed SHA ceba7faf9422200f39a937a152cab60108d9a7c8, 0 defects; 8 SVG light/dark variants pass measure-figure-text.mjs) all pass. G3 remains open and unsigned pending protected qualification and acceptance (ADR-0019). |
 | Unit 12 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 13 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 14 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
