@@ -1,0 +1,128 @@
+render-review: GQUR-301 Unit 11, English, production build
+deployed SHA (rendered input identity): fb77c41d283f7f0ae6be4deb7006c2a33772b6fb
+reviewed HEAD: 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+git diff --quiet deployed HEAD -- unit dir and figure dir: exit 0
+command: scripts/heavy.sh node scripts/render-inspect.mjs GQUR-301 11 --base https://textbook.com.pk --no-pdf
+(the folder holding the output was renamed to fc59e13d-cycle2 after the run)
+
+Live asset against repository asset (SHA-256, first 16 characters; stale-cache check):
+  fig-U11-1.svg live=58f373a33108b385 repo=58f373a33108b385 same
+  fig-U11-1.dark.svg live=4b74183d0e649565 repo=4b74183d0e649565 same
+  fig-U11-2.svg live=55f4b1fde44a0ba2 repo=55f4b1fde44a0ba2 same
+  fig-U11-2.dark.svg live=797d2a97c698b7c7 repo=797d2a97c698b7c7 same
+  fig-U11-3.svg live=abbca3104576cf1d repo=abbca3104576cf1d same
+  fig-U11-3.dark.svg live=62ee0a7b88240d15 repo=62ee0a7b88240d15 same
+  fig-U11-4.svg live=7bde789443c5bc7e repo=7bde789443c5bc7e same
+  fig-U11-4.dark.svg live=306277a51824c43d repo=306277a51824c43d same
+  fig-U11-5.webp live=342ff011cdc18601 repo=342ff011cdc18601 same
+  fig-U11-6.webp live=6fbb89e21aca8554 repo=6fbb89e21aca8554 same
+  fig-U11-7.webp live=67f7f28bac070237 repo=67f7f28bac070237 same
+
+Reviewer observations from the saved images
+- Desktop 1280: headings, tables, callouts and all seven figures paint; no overlap or clipping seen on the pages opened.
+- Narrow 360: text, formulas and tables reflow. Wide rubric tables scroll inside the table element, which is keyboard
+  focusable and labelled. Figures offer "View full size", needed because schematic text is very small at 275 to 328 px.
+- The tool does not load lazy images before the narrow screenshots. fig-U11-6 and fig-U11-7 are empty boxes and
+  fig-U11-4 has no height there. This is a capture limit, not a content defect: the same files load at 1280 and are
+  byte-identical to the repository. How these three look at 360 px was therefore NOT seen.
+- A4 print: the tool measured no clipped element and every figure inside 794 px. --no-pdf was set, so there is no
+  print image; the print result is a measurement only.
+- Dark theme pages were not captured. The dark SVGs passed the geometry check, and offline-svg-dark.png is an offline
+  rasterisation (sharp, CSS variables substituted) of the four files; text and outlines are legible.
+- The Answers section is withheld from the open site by src/remark/withhold-answers.mjs, so the key and the ERQ rubric
+  tables were inspected at source only.
+- crop-fig-U11-6-empty-desks.png enlarges the committed fig-U11-6.webp: four empty desks with chairs are visible.
+
+---- render-inspect.log ----
+### render-inspect  GQUR-301 Unit 11
+### route: /semester-2/gqur-301/unit-11  pages: 5  placed figures: 6
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-24T00:36:54.897Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-11/fig-U11-5.webp natural=1344x756 shown=true loading=lazy alt="In a Sindh college of education, a tutor pours dried beans through a wooden peg board so t"
+   heading order: no skipped levels
+
+-- topic-01: headings=15 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-11/fig-U11-6.webp natural=1344x756 shown=true loading=lazy alt="In a Sukkur exam hall, only three desks are empty, so three boys stand at the back while a"
+   img /img/figures/gqur-301/unit-11/fig-U11-1.svg natural=225x150 shown=true loading=lazy alt="A concept map placing Probabilistic Models at the centre, branching into Binomial Model fo"
+   img /img/figures/gqur-301/unit-11/fig-U11-1.dark.svg natural=0x0 shown=false loading=lazy alt="A concept map placing Probabilistic Models at the centre, branching into Binomial Model fo"
+   img /img/figures/gqur-301/unit-11/fig-U11-2.svg natural=225x150 shown=true loading=lazy alt="A side-by-side comparison diagram showing a deterministic model with fixed single output o"
+   img /img/figures/gqur-301/unit-11/fig-U11-2.dark.svg natural=0x0 shown=false loading=lazy alt="A side-by-side comparison diagram showing a deterministic model with fixed single output o"
+   heading order: no skipped levels
+
+-- topic-02: headings=15 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-11/fig-U11-7.webp natural=1344x756 shown=true loading=lazy alt="In a Nawabshah girls' science class, pupils draw slips from cloth bags holding one coloure"
+   img /img/figures/gqur-301/unit-11/fig-U11-3.svg natural=225x150 shown=true loading=lazy alt="A binomial guessing model takes ten independent four-choice items as inputs; the most like"
+   img /img/figures/gqur-301/unit-11/fig-U11-3.dark.svg natural=0x0 shown=false loading=lazy alt="A binomial guessing model takes ten independent four-choice items as inputs; the most like"
+   img /img/figures/gqur-301/unit-11/fig-U11-4.svg natural=217x150 shown=true loading=lazy alt="Table matching four everyday school situations to suitable probabilistic models, detailing"
+   img /img/figures/gqur-301/unit-11/fig-U11-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table matching four everyday school situations to suitable probabilistic models, detailing"
+   heading order: no skipped levels
+
+-- unit-assessment: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=8
+   table[0] client=328 scroll=531 fits=false lastHeader="Needs revision" scroller=TABLE. (client=328 scroll=531 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=2 figures=3 spill=8
+   table[0] client=328 scroll=328 fits=true lastHeader="Probability of reaching " scroller=NONE
+   table[1] client=328 scroll=519 fits=false lastHeader="Needs revision" scroller=TABLE. (client=328 scroll=519 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=5
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=1 figures=0 spill=8
+   table[0] client=328 scroll=367 fits=false lastHeader="Focus" scroller=TABLE. (client=328 scroll=367 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-11/fig-U11-5.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/gqur-301/unit-11/fig-U11-6.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-1.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-2.svg w=762 right=778 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/gqur-301/unit-11/fig-U11-7.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-3.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-4.svg w=762 right=778 fits
+   printfig /img/figures/gqur-301/unit-11/fig-U11-4.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U11-1.light [concept-map] viewBox=780x520 texts=17 wordmark@x=675.7 -> clean
+   fig-U11-1.dark [concept-map] viewBox=780x520 texts=17 wordmark@x=675.7 -> clean
+   fig-U11-2.light [diagram] viewBox=780x520 texts=15 wordmark@x=675.7 -> clean
+   fig-U11-2.dark [diagram] viewBox=780x520 texts=15 wordmark@x=675.7 -> clean
+   fig-U11-3.light [diagram] viewBox=780x520 texts=24 wordmark@x=675.7 -> clean
+   fig-U11-3.dark [diagram] viewBox=780x520 texts=24 wordmark@x=675.7 -> clean
+   fig-U11-4.light [table] viewBox=780x540 texts=37 wordmark@x=675.7 -> clean
+   fig-U11-4.dark [table] viewBox=780x540 texts=37 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-24T00:37:24.778Z
+### defects: 0
+### exit_code: 0

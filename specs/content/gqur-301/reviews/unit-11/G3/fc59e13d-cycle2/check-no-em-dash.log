@@ -1,0 +1,4 @@
+$ npm run check:no-em-dash
+commit: 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+✓ no em dash in authored content (scanned: docs, licence, guides, i18n, specs/content, glossary.json)
+exit_code: 0

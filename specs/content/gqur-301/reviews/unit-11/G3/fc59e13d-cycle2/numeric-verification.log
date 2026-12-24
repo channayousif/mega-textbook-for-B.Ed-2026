@@ -1,0 +1,32 @@
+Independent recomputation of the numbers in GQUR-301 Unit 11 (exact binomial sums; normal areas by erf).
+
+Topic 11.1: booklets 6000 | worksheets 240 exp att 36.0 | T/F5 P5 0.03125 E 2.5 Var 1.25 P2 0.3125
+Topic 11.1 normal: 1sd 1360.0 2sd 1900.0 tail 50.0 | ribbons 3600 att 180.0 juice 9000 | CYU3 15000 CYU4 51.0
+Topic 11.2: E10 2.5 mode 2 P=5 0.0584
+  P(X>=3|10,.25) = 0.47440720
+  P(X>=5|10,.25) = 0.07812691
+  P(X>=6|10,.25) = 0.01972771
+  P(X>=10|20,.25) = 0.01386442
+  P(X>=15|20,.25) = 0.00000381
+Topic 11.2 kits: cutoff 26 rounded 250.0 precise 227.5 | 5-day mean 90.0 | CYU1 10.0 CYU3 44
+MCQ5 5.0 MCQ7 5.0 MCQ8 35 75 MCQ2 120000
+RRQ5 E 10.0 Var 5.0 | RRQ10 p 0.5 ten-item one flawed 2.75
+ERQ1 A 24000 B exp 12.0 cost 3600.0 | ERQ2 E 5 P 3.813e-06
+ERQ3 cut 80 rounded 200.0 precise 182 | cut 50 rounded 1280.0 precise 1269
+  bar 0 0.0563  bar 1 0.1877  bar 2 0.2816  bar 3 0.2503  bar 4 0.146  bar 5 0.0584  bar 6 0.0162  bar 7 0.0031  bar 8 0.0004  bar 9 0.0  bar 10 0.0
+
+Script:
+from math import comb, erf, sqrt
+def pmf(n,k,p): return comb(n,k)*p**k*(1-p)**(n-k)
+def tail(n,k,p): return sum(pmf(n,i,p) for i in range(k,n+1))
+Phi=lambda z:.5*(1+erf(z/sqrt(2)))
+print("Topic 11.1: booklets",120*50,"| worksheets",40*2*3,"exp att",.9*40,"| T/F5 P5",.5**5,"E",5*.5,"Var",5*.25,"P2",pmf(5,2,.5))
+print("Topic 11.1 normal: 1sd",.68*2000,"2sd",.95*2000,"tail",.025*2000,"| ribbons",3*60*20,"att",.9*200,"juice",180*50,"| CYU3",250*60,"CYU4",60*.85)
+print("Topic 11.2: E10",10*.25,"mode",max(range(11),key=lambda k:pmf(10,k,.25)),"P=5",round(pmf(10,5,.25),4))
+for n,k in [(10,3),(10,5),(10,6),(20,10),(20,15)]: print(f"  P(X>={k}|{n},.25) = {tail(n,k,.25):.8f}")
+print("Topic 11.2 kits: cutoff",50-24,"rounded",10000*.025,"precise",round(1e4*Phi(-2),1),"| 5-day mean",sum([86,94,89,91,90])/5,"| CYU1",40*.25,"CYU3",60-16)
+print("MCQ5",10*.5,"MCQ7",20*.25,"MCQ8",55-20,55+20,"MCQ2",150*800)
+print("RRQ5 E",20*.5,"Var",20*.25,"| RRQ10 p",1/2,"ten-item one flawed",9*.25+.5)
+print("ERQ1 A",300*2*40,"B exp",.04*300,"cost",.04*300*300,"| ERQ2 E",5,"P",f"{tail(20,15,.25):.3e}")
+print("ERQ3 cut",80,"rounded",8000*.025,"precise",round(8000*Phi(-2)),"| cut",50,"rounded",8000*.16,"precise",round(8000*Phi(-1)))
+for i,v in enumerate([pmf(10,k,.25) for k in range(11)]): print("  bar",i,round(v,4),end="")
