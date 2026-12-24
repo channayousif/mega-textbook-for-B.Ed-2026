@@ -213,7 +213,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "approved",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -309,6 +309,14 @@
     {
      "state": "approved",
      "at": "2026-12-24T10:18:52.742Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-24T12:48:03.361Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-24T12:48:20.457Z"
     }
    ],
    "topic": 1,
@@ -325,7 +333,8 @@
    "encoded_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.yt.mp4",
    "thumbnail_file": "~/studio-media/efmp-302/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "QzGr0miwe4c",
-   "uploaded_at": "2026-12-12T02:05:00Z"
+   "uploaded_at": "2026-12-12T02:05:00Z",
+   "published_at": "2026-12-24T12:48:03Z"
   },
   {
    "state": "approved",
