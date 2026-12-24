@@ -69,7 +69,8 @@ answer key reaching the client (quiz banks stay RLS-protected and `verified_teac
   with an "or" divider, and one-line consequences for the Student and Teacher roles.
 - **FR-007 Weight budget.** Homepage transfer under 400KB and slow-3G DOM-ready under 2.5s (from
   ~1.2MB and 5.0s); topic pages stay under 150KB; critical fonts preloaded, Nastaliq only on `/ur/`.
-- **FR-008 RTL parity.** Navbar mirrored, one language-toggle component, Urdu body line-height at
+- **FR-008 RTL parity.** The navbar keeps the English positions on Urdu pages (owner, D-2026-0117;
+  the audit had asked for mirroring), one language-toggle component, Urdu body line-height at
   least 2.0 for Nastaliq, and localized search placeholder and aria labels.
 - **FR-009 Self-check clarity.** Writing an answer and revealing guidance are separate affordances,
   Bloom's tags have a legend, and the assessment ladder is signposted. No answer key reaches the

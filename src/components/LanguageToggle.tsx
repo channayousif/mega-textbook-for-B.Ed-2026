@@ -16,6 +16,25 @@ import { showUrduNotice, useUrduAvailability } from '@site/src/lib/urduAvailabil
 import styles from './LanguageToggle.module.css';
 
 const SHORT: Record<string, string> = { en: 'EN', ur: 'اردو' };
+/** The track both toggles share. Always EN then اردو, left to right, so the filled side means the same everywhere (#996). */
+function Track({ label, className, children }: { label: string; className?: string; children: React.ReactNode }): React.ReactElement {
+  return <div className={clsx(styles.toggle, className)} role="group" aria-label={label} dir="ltr">{children}</div>;
+}
+
+/** The same toggle for a passage inside a page: it swaps the passage, not the page. */
+export function PassageLanguageToggle({ lang, onChange, label }: { lang: 'en' | 'ur'; onChange: (lang: 'en' | 'ur') => void; label: string }): React.ReactElement {
+  return (
+    <Track label={label}>
+      {(['en', 'ur'] as const).map((code) => (
+        <button key={code} type="button" className={clsx(styles.seg, styles.choice, code === lang && styles.on)} lang={code}
+          aria-pressed={code === lang} aria-label={code === 'en' ? 'English' : 'اردو'} onClick={() => onChange(code)}>
+          {SHORT[code]}
+        </button>
+      ))}
+    </Track>
+  );
+}
+
 const GROUP_LABEL: Record<string, string> = { en: 'Language', ur: 'زبان' };
 
 export default function LanguageToggle({ compact = false, className }: { compact?: boolean; className?: string }): React.ReactElement {
@@ -24,7 +43,7 @@ export default function LanguageToggle({ compact = false, className }: { compact
   const current = i18n.currentLocale;
   const { missing } = useUrduAvailability();
   return (
-    <div className={clsx(styles.toggle, compact && styles.compact, className)} role="group" aria-label={GROUP_LABEL[current] ?? 'Language'}>
+    <Track className={clsx(compact && styles.compact, className)} label={GROUP_LABEL[current] ?? 'Language'}>
       {i18n.locales.map((code) => {
         const label = SHORT[code] ?? i18n.localeConfigs[code].label;
         const full = i18n.localeConfigs[code].label;
@@ -59,6 +78,6 @@ export default function LanguageToggle({ compact = false, className }: { compact
           </a>
         );
       })}
-    </div>
+    </Track>
   );
 }

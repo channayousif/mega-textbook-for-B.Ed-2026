@@ -7,6 +7,7 @@
  */
 import React, { useState } from 'react';
 import clsx from 'clsx';
+import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -16,10 +17,12 @@ import { trackEvent } from '@site/src/lib/analytics';
 import useReveal from '@site/src/lib/useReveal';
 import Icon, { type IconName } from '@site/src/components/icons/Icon';
 import { COPY } from '@site/src/components/landing/copy';
+import { faqJsonLd, siteJsonLd } from '@site/src/lib/structuredData';
 import { SCENES, type SceneId } from '@site/src/components/landing/scenes';
 import ReturningStrip from '@site/src/components/landing/ReturningStrip';
 import StepsEdge from '@site/src/components/landing/StepsEdge';
 import ClimbArt from '@site/src/components/landing/ClimbArt';
+import { PassageLanguageToggle } from '@site/src/components/LanguageToggle';
 import s from '@site/src/components/landing/landing.module.css';
 import NewsTicker from '@site/src/components/NewsTicker';
 import HomeTeasers from '@site/src/components/landing/HomeTeasers';
@@ -111,12 +114,17 @@ export default function Home(): React.ReactElement {
     { label: c.a4, t: c.a4t, d: c.a4d, l: c.a4l, cta: c.a4c },
   ];
   const climbText = [c.f[0][2], c.how[1][1], c.f[1][2], c.a3d];
+  const faq = c.q.map(([q, a]) => [q, a.replace('{urdu}', String(stats.urduUnits))] as const);
   const counts: readonly (readonly [number, string])[] = [
     [stats.courses, c.s1l], [stats.units, c.s2l], [stats.urduUnits, c.s3l], [stats.figures, c.s4l],
   ];
 
   return (
     <Layout title={c.meta_title} description={c.meta_desc}>
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(siteJsonLd(locale, c.meta_desc))}</script>
+        <script type="application/ld+json">{JSON.stringify(faqJsonLd(locale, faq))}</script>
+      </Head>
       {/* Without JavaScript every audience panel stays readable. */}
       <noscript><style>{`.${s.panel}[hidden]{display:block}`}</style></noscript>
       <ReturningStrip c={c} />
@@ -145,10 +153,7 @@ export default function Home(): React.ReactElement {
               <div className={s.heroCard}>
                 <div className={s.heroCardHead}>
                   <p className={s.meta}>{c.card_k} · {c.card_min}</p>
-                  <div className={s.seg} role="group" aria-label={c.aria_lang}>
-                    <button type="button" lang="en" aria-pressed={lang === 'en'} onClick={() => setLang('en')}>English</button>
-                    <button type="button" lang="ur" aria-pressed={lang === 'ur'} onClick={() => setLang('ur')}>اردو</button>
-                  </div>
+                  <PassageLanguageToggle lang={lang} onChange={setLang} label={c.aria_lang} />
                 </div>
                 {lang === 'en' ? (
                   <div lang="en" dir="ltr"><p className={s.passageTitle}>{c.card_t_en}</p><p className={s.small}>{c.p_en}</p></div>
@@ -292,10 +297,10 @@ export default function Home(): React.ReactElement {
             <p className={s.eye}>{c.e_faq}</p>
             <h2 className={s.h2}>{c.h_faq}</h2>
             <div className={s.faqs}>
-              {c.q.map(([q, a], i) => (
+              {faq.map(([q, a], i) => (
                 <details key={q} className={s.faq} open={i === 0}>
                   <summary>{q}<Icon name="chevron" size={20} accent={false} className={s.chev} /></summary>
-                  <p className={s.small}>{a.replace('{urdu}', String(stats.urduUnits))}</p>
+                  <p className={s.small}>{a}</p>
                 </details>
               ))}
             </div>

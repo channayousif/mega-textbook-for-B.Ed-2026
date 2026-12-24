@@ -15,13 +15,13 @@
   margin: 0;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 800;
   color: var(--brand-amber-text);
 }
-:global(html[dir='rtl']) .eyebrow { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
+:global(html[dir='rtl']) .eyebrow { text-transform: none; letter-spacing: 0; }
 .title { margin: 0; font-size: 1.25rem; }
-.note { margin: 0; font-size: 0.85rem; color: var(--ifm-color-content-secondary); }
+.note { margin: 0; font-size: 0.875rem; color: var(--ifm-color-content-secondary); }
 
 /* Poster (option A): fixed section order, brand header band, real text. */
 .poster { display: grid; gap: 1rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 12px; overflow: hidden; padding-bottom: 1rem; }
@@ -74,7 +74,7 @@
 .caret { color: var(--brand-amber-text); font-weight: 800; width: 1em; display: inline-block; }
 .root > .node button { font-weight: 800; font-size: 1.05rem; color: var(--ifm-heading-color); }
 .hidden { color: var(--ifm-color-content-secondary); font-style: italic; font-size: 0.9rem; }
-.tick { font-size: 0.8rem; color: var(--ifm-color-content-secondary); display: inline-flex; gap: 0.25rem; align-items: center; }
+.tick { font-size: 0.875rem; color: var(--ifm-color-content-secondary); display: inline-flex; gap: 0.25rem; align-items: center; }
 .score { font-weight: 700; color: var(--brand-amber-text); }
 
 /* Report text (brief, study guide) */

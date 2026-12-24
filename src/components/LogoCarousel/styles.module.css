@@ -4,11 +4,15 @@
 .pause { background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); border: 1px solid var(--control-border); border-radius: 999px; padding: 6px 14px; min-height: 44px; font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
 .pause:hover { border-color: var(--ifm-color-primary); }
 .marquee { max-width: 1180px; margin-inline: auto; overflow: hidden; padding-block: 14px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.track { display: flex; width: max-content; animation: revolve 84s linear infinite; }
+.track { display: flex; width: max-content; animation: revolve 120s linear infinite; }
 .marquee:hover .track, .marquee:focus-within .track, .paused .track { animation-play-state: paused; }
-.set { list-style: none; display: flex; align-items: center; gap: 56px; margin: 0; padding: 0; padding-inline-end: 56px; flex: none; }
-.set li { margin: 0; flex: none; }
-.set img { display: block; height: 48px; width: auto; max-width: 150px; object-fit: contain; }
+.set { list-style: none; display: flex; align-items: flex-end; gap: 56px; margin: 0; padding: 0; padding-inline-end: 56px; flex: none; }
+.set li { display: grid; justify-items: center; gap: 8px; min-width: 128px; margin: 0; flex: none; }
+.set img { display: block; height: 64px; width: auto; object-fit: contain; filter: grayscale(1); transition: filter var(--motion-base); }
+.set li:hover img { filter: none; }
+.name { font-size: .875rem; font-weight: 600; white-space: nowrap; color: var(--ifm-color-content-secondary); }
+/* Dark seals on a dark page need a light ground. */
+:global(html[data-theme='dark']) .set img { padding: 6px; border-radius: 10px; background: #f8f5ef; }
 /* Through a variable because the Urdu build's RTL pass flips literal translates,
    and this track is always left-to-right. */
 .track { --revolve-end: -50%; }

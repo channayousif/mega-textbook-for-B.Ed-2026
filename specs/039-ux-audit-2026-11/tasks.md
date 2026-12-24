@@ -29,7 +29,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 2 | Area: performance | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W7; `docusaurus.config.ts:208-219` (no preload), `src/css/tokens.css:7-21` (swap and unicode-range already set)
   - Done when: the Nunito latin face is preloaded on every page and the Urdu faces only on `/ur/`; `font-display: swap` is unchanged; before and after FCP for the English and Urdu home is recorded in the PR on a fast connection and on slow-3G.
-- [ ] T006 Tap targets to 24px and metadata text to 14px on reading pages (#992)
+- [x] T006 Tap targets to 24px and metadata text to 14px on reading pages (#992)
   - Stage: 2 | Area: a11y | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10 (14-35 elements under 24px, 18 nodes under 14px on a desktop topic page)
   - Done when: an automated sweep of a topic page at 360px and 1440px reports zero interactive elements under 24px and zero text nodes under 14px, in English and Urdu, with the breadcrumb carets, TOC links and inline controls named in the PR; the sweep is repeatable (script or e2e), not a one-off screenshot.
@@ -48,15 +48,15 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 3 | Area: performance | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W7 (~1.1-1.3MB transfer, 5.0s DOM-ready on slow-3G, main.js 1.08MB raw)
   - Done when: homepage transfer is under 400KB and slow-3G DOM-ready under 2.5s, measured with the same emulation the audit used (200KB/s, 150ms RTT); ticker, reels and carousels are code-split or deferred below the fold; the hero art is compressed; topic pages stay under 150KB; before and after numbers are in the PR.
-- [ ] T010 Complete the RTL implementation (#996)
+- [x] T010 Complete the RTL implementation (#996)
   - Stage: 3 | Area: i18n | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W8 (header not mirrored, inconsistent toggle orientation, tight Nastaliq line-height, English "Search" placeholder on Urdu pages)
-  - Done when: on `/ur/` the navbar is mirrored, one language-toggle component serves the header and the topic card with the same selected-state orientation, Urdu body line-height is at least 2.0 for Nastaliq, and the search placeholder and aria labels are Urdu; screenshots at 360px and 1440px in both locales are in the PR.
-- [ ] T011 Mobile drawer: search entry, button-styled CTA, Urdu label font (#997)
+  - Done when: on `/ur/` the navbar keeps the English positions (owner, D-2026-0117, in place of mirroring), one language-toggle component serves the header and the topic card with the same selected-state orientation, Urdu body line-height is at least 2.0 for Nastaliq, and the search placeholder and aria labels are Urdu; screenshots at 360px and 1440px in both locales are in the PR.
+- [x] T011 Mobile drawer: search entry, button-styled CTA, Urdu label font (#997)
   - Stage: 3 | Area: navbar | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10 (search unreachable in the open drawer, "Start reading" styled as a plain link, Urdu toggle captured as tofu)
   - Done when: the open drawer offers search, the primary CTA is visually a button, and the Urdu label renders in the Urdu font (font-family inheritance fixed and verified in a capture, not assumed); English and Urdu at 360px.
-- [ ] T012 Partner strip legibility and motion control (#998)
+- [x] T012 Partner strip legibility and motion control (#998)
   - Stage: 3 | Area: landing | Type: fix | Priority: p3 | Owner: no
   - Source: UX audit 2026-11-30 W10 (48px logos, illegible seals, duplicated marquee set)
   - Done when: logos render at 60-80px with normalized grayscale and wordmark lockups where the seal is unreadable, a slower or static option exists and respects reduced motion, and the duplicated marquee set is verified `aria-hidden` (or removed) with an accessibility-tree check rather than an assumption.
@@ -67,11 +67,11 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 4: learning features
 
-- [ ] T013 Separate writing an answer from revealing guidance in self-checks (#1000)
+- [x] T013 Separate writing an answer from revealing guidance in self-checks (#1000)
   - Stage: 4 | Area: assessment | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W9 (the triangle affordance suggests a model answer but opens a private notes textarea)
   - Done when: "Write your answer" and "See guidance" are distinct affordances with distinct icons, Bloom's tags have a one-line legend, the ladder from Check your understanding to Self-assessment checklist to Summative task is signposted, and guidance is shown only where pedagogically allowed; no answer key reaches the client (quiz banks stay RLS-protected and verified_teacher-gated); English and Urdu; a test covers the split.
-- [ ] T014 Structured data where it is actually missing (#1001)
+- [x] T014 Structured data where it is actually missing (#1001)
   - Stage: 4 | Area: seo | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10, corrected: `src/theme/DocItem/Metadata/index.tsx:37-70` already emits LearningResource and Course
   - Done when: the landing page emits Organization or WebSite JSON-LD, the landing FAQ emits FAQPage, and catalogue or course pages emit Course; the existing LearningResource output is unchanged; every block validates against schema.org and Google's rich-result test, with the validated output in the PR.

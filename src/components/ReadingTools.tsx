@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import PrintHandout from '@site/src/components/PrintHandout';
 import styles from './ReadingTools.module.css';
 import Icon from '@site/src/components/icons/Icon';
+import { GUIDE, guidanceFor, levelOf } from '@site/src/lib/selfCheckGuide';
 
 /**
  * Reading tools for doc pages (UX refresh, 2026-10-04), modelled on the TU Delft
@@ -194,8 +195,44 @@ export function ReadingProgress({ locale }: { locale: Locale }) {
   );
 }
 
+/** A small line icon for DOM built outside React. The paths are constants, never page text. */
+function lineIcon(paths: readonly string[]): SVGSVGElement {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  for (const [k, v] of Object.entries({ viewBox: '0 0 24 24', width: '18', height: '18', 'aria-hidden': 'true', focusable: 'false', fill: 'none', stroke: 'currentColor', 'stroke-width': '2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })) svg.setAttribute(k, v);
+  for (const d of paths) {
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', d);
+    svg.append(p);
+  }
+  return svg;
+}
+const PENCIL = ['M4 20l1-4L16 5l3 3L8 19z', 'M14 7l3 3'];
+const BULB = ['M9 18h6', 'M10 21h4', 'M8.5 14.5a6 6 0 1 1 7 0c-.6.5-.9 1-1 1.5h-5c-.1-.5-.4-1-1-1.5z'];
+
+/** "See guidance": how to approach this kind of question and where to look, never an answer (#1000). */
+function guidanceBox(li: HTMLElement, locale: Locale): HTMLDetailsElement {
+  const box = document.createElement('details');
+  box.className = 'answer-guide print-hidden';
+  const summary = document.createElement('summary');
+  summary.append(lineIcon(BULB), GUIDE.button[locale]);
+  const chip = li.querySelector('.bloom-chip');
+  const text = document.createElement('p');
+  text.textContent = guidanceFor(levelOf(chip ? Array.from(chip.classList) : []), locale);
+  box.append(summary, text);
+  const explanation = document.querySelector<HTMLElement>('.topic-section--explanation > h2[id]');
+  if (explanation) {
+    const link = document.createElement('a');
+    link.href = `#${explanation.id}`;
+    link.textContent = GUIDE.link[locale];
+    box.append(link);
+  }
+  return box;
+}
+
 /**
- * Adds a collapsible private note box under each "Check your understanding" question.
+ * Adds a collapsible private note box and a separate guidance box under each "Check your
+ * understanding" question.
  * A vanilla-DOM pass over rendered MDX, the same approach DocItem/Content uses for the
  * self-assessment checklist, so no topic file changes. Notes are keyed by page path and
  * question position.
@@ -211,7 +248,7 @@ export function useAnswerNotes(locale: Locale, pathname: string): void {
       const details = document.createElement('details');
       details.className = 'answer-note print-hidden';
       const summary = document.createElement('summary');
-      summary.textContent = T.note[locale];
+      summary.append(lineIcon(PENCIL), T.note[locale]);
       const area = document.createElement('textarea');
       area.className = 'answer-note__text';
       area.rows = 4;
@@ -238,8 +275,9 @@ export function useAnswerNotes(locale: Locale, pathname: string): void {
         }, 400);
       });
       details.append(summary, area, status);
-      li.append(details);
-      added.push(details);
+      const guide = guidanceBox(li, locale);
+      li.append(details, guide);
+      added.push(details, guide);
     });
     return () => {
       for (const el of added) el.remove();

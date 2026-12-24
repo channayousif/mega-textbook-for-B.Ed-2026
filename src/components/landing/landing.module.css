@@ -89,9 +89,6 @@
 .passageTitle { font-family: var(--ifm-heading-font-family); font-weight: 800; margin: 4px 0; }
 .passageUr { font-family: var(--font-urdu-naskh); line-height: 1.9; }
 .passageUr .passageTitle { font-family: inherit; font-weight: 700; }
-.seg { display: inline-flex; flex: none; background: var(--lp-tint); border-radius: 999px; padding: 3px; }
-.seg button { min-height: 36px; min-width: 72px; border: 0; background: transparent; border-radius: 999px; font: inherit; font-weight: 700; color: var(--ifm-font-color-base); cursor: pointer; }
-.seg button[aria-pressed='true'] { background: var(--lp-teal); color: #fff; }
 
 /* Stepped edge */
 .edge { display: block; width: 100%; }
