@@ -135,4 +135,17 @@ describe('check-no-answer-keys.mjs — bounded answers exception', () => {
     expect(code).toBe(1);
     expect(out).toMatch(/notes\.mdx/);
   });
+
+  it('reads published Study Studio text and data (#1204)', () => {
+    root = withFile('topic-01.mdx', FM + '\n# Topic\n');
+    const dir = join(root, 'static', 'studio', 'flashcards', 'efmp-302');
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'unit-01.json'), '{"term":"Answering","definition":"A pupil answers aloud."}');
+    expect(run(root).code).toBe(0);
+    writeFileSync(join(dir, 'unit-01.json'), '{"q":"Pick one","correct_answer":"b"}');
+    expect(run(root).out).toMatch(/static\/studio\/flashcards\/efmp-302\/unit-01\.json/);
+    writeFileSync(join(dir, 'unit-01.json'), '{}');
+    writeFileSync(join(dir, 'guide.en.md'), 'Answer key: 1b');
+    expect(run(root).code).toBe(1);
+  });
 });

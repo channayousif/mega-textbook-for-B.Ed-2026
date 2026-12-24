@@ -68,7 +68,7 @@
 - CI runs the em-dash gate a second time with `--scan-dir video-studio`. Neither gate script nor
   `scripts/lib/gates.mjs` was edited: both are bound review-evidence inputs
   (`scripts/lib/review-evidence.mjs`), and editing them would reopen every unit's G2/G3 evidence.
-- **Constitution amendment deferred.** Art. VI.3 still reads "video ... Phase 3+ and require a new
+- **Constitution amendment deferred (made 2026-12-24 as v5.1.0).** Art. VI.3 still reads "video ... Phase 3+ and require a new
   spec". Spec 027 is that spec, and this ADR records the owner's decision. The wording change
   (a MINOR bump to v5.1.0) waits for an owner-chosen moment, because `.specify/memory/constitution.md`
   is also a bound review input: amending it makes every unit's evidence stale at once.

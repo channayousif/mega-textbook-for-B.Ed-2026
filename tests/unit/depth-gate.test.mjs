@@ -583,6 +583,13 @@ describe('check-unit-depth.mjs — new-shape (per-topic) layout', () => {
     expect(out).toMatch(/Topic list|topic-\*\.mdx file/);
   });
 
+  it("fails when the checklist's Topic column disagrees with the topic list (G-2026-91)", () => {
+    root = makeTopicFixture({ checklist: TOPIC_CHECKLIST.replace('| U1-03 | 1.2 | 1.2 |', '| U1-03 | 1.2 | 1.1 |') });
+    const { code, out } = runGate(root);
+    expect(code).toBe(1);
+    expect(out).toMatch(/U1-03 says Topic 1\.1 but the `### Topic list` assigns it to 1\.2/);
+  });
+
   it('fails when a topic file on disk is not in the `### Topic list`', () => {
     root = makeTopicFixture({ topicFiles: ['topic-01.mdx', 'topic-02.mdx', 'topic-03.mdx'] });
     const { code, out } = runGate(root);

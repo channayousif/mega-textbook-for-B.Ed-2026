@@ -582,3 +582,29 @@ test('per-course catalog binding: unknown structure binds the whole file', (t) =
   const ok = `${JSON.stringify({ semesters: [{ number: 1, courses: [{ code: 'EFMP-301' }, { code: 'GENG-300' }] }] })}\n`;
   assert.notEqual(at(ok), whole(ok), 'a well-formed catalog is projected, not hashed whole');
 });
+
+test('a human row that cites a report must cite a passing one for that unit (#821)', (t) => {
+  const f = fixture(t);
+  const path = 'specs/content/efmp-301/reviews/unit-01/G3/desk.json';
+  const report = { course_code: 'EFMP-301', unit_no: 1, stage: 'G3', reviewer_id: 'YM', disposition: 'pass' };
+  const check = (suggestion = `review:${path}`) => validateAgentTrackerRow(f.root, { reviewer: 'YM', status: '✅', suggestion }, 'EFMP-301', 1, 'G3');
+  assert.throws(() => check(), /not found/);
+  f.write(path, JSON.stringify(report));
+  assert.doesNotThrow(() => check());
+  f.write(path, JSON.stringify({ ...report, disposition: 'revise' }));
+  assert.throws(() => check(), /does not pass/);
+  f.write(path, JSON.stringify({ ...report, unit_no: 2 }));
+  assert.throws(() => check(), /unit_no mismatch/);
+  assert.throws(() => check('review:specs/content/efmp-301/reviews/unit-02/G3/desk.json'), /match unit and stage/);
+  assert.doesNotThrow(() => check('Content gate passed 2026-08-30'), 'rows older than the review desk stand');
+});
+
+test('the licence page contract is not an input of a B.Ed unit (ADR-0027 amendment, G-2026-71)', (t) => {
+  const f = fixture(t);
+  f.write('contracts/licence-page.schema.json', '{}\n');
+  f.write('contracts/unit-frontmatter.schema.json', '{}\n');
+  f.track();
+  const inputs = Object.keys(inputManifest(f.root, 'EFMP-301', 1, 'G3'));
+  assert.ok(!inputs.includes('contracts/licence-page.schema.json'));
+  assert.ok(inputs.includes('contracts/unit-frontmatter.schema.json'), 'every other contract stays bound');
+});

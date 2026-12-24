@@ -16,7 +16,7 @@ contract, then exactly one table.
 | `Concept ID` | `CON:<COURSE>-<unit>-<n>`, e.g. `CON:EFMP-302-1-3`. Unique in the unit. Stable once assigned. |
 | `Label EN` | Short noun phrase, the thing to be understood. Not a sentence. |
 | `Label UR` | Same, in Urdu. Drawn from `specs/content/terminology.csv` where the concept matches an approved term; authored and flagged for G5 review otherwise. |
-| `Prerequisites` | Comma-separated `Concept ID`s, or `-`. Each must resolve to a concept in this unit. |
+| `Prerequisites` | Comma-separated `Concept ID`s, or `-`. Each must resolve to a concept in some unit of the corpus (since v4.7, #828; earlier, this unit only). |
 | `Topic` | The `### Topic list` topic label the concept belongs to, e.g. `1.2`. |
 | `SLO refs` | One or more `SLO:` refs, matching the unit's front-matter `clo_refs` vocabulary. |
 | `Assessment item IDs` | One or more derived item IDs, or `-`. |
@@ -42,8 +42,9 @@ Five checks. Each names the unit and the offending ID.
 1. **Coverage** - every `U<n>-NN` row in the unit's `### Sub-topic checklist` is reached by at least
    one concept, via that concept's `Topic` matching the sub-topic's assigned topic.
 2. **No orphan concept** - every concept's `Topic` is a real topic in the `### Topic list`.
-3. **Acyclic** - the `Prerequisites` edges form a DAG. A cycle is reported with the cycle path.
-4. **Resolvable prerequisites** - every prerequisite ID exists in the same unit's table.
+3. **Acyclic** - the `Prerequisites` edges form a DAG, within the unit and across the corpus. A cycle is reported with the cycle path.
+4. **Resolvable prerequisites** - every prerequisite ID exists in some unit's table, and never in a
+   later unit of the same course.
 5. **Assessment linkage** - every item ID in a row exists in the derived set, and the unit's item
    counts match 10/10/5.
 

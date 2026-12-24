@@ -228,6 +228,9 @@ function manifestRoots(root, course, unit, stage) {
   // Deliberately still whole and still freshness-bearing: the style guide, the
   // constitution and `contracts/`. Those ARE the standard the content is judged
   // against, so an amendment re-opening the corpus is Article VI.1 working.
+  //
+  // The one contract that is narrowed (ADR-0027 as amended 2026-12-24, G-2026-71): the
+  // licence page schema describes no B.Ed page, so only a licence unit depends on it.
   const urdu = stage === 'G5' || stage === 'G4';
   return [en, `${coursePath}/course-overview.mdx`, `specs/content/${code}`,
     'specs/content/style-guide.md', '.specify/memory/constitution.md',
@@ -245,9 +248,11 @@ function manifestRoots(root, course, unit, stage) {
 // material. Nothing else is excluded, so authored prose cannot hide from a manifest: every
 // one of these is generated evidence or lifecycle state, never learner-facing content, and
 // `check:no-answer-keys` scans `docs/` and `licence/` independently of this list.
+const LICENCE_CONTRACT = 'contracts/licence-page.schema.json';
 const bound = (root, paths, index, scope = null) => [...new Set(paths.flatMap((p) => walk(root, p, index)))]
   .filter((p) => !p.includes('/reviews/') && !p.includes('/intake/')
     && !p.endsWith('/tasks.md') && !p.includes('/.staging/'))
+  .filter((p) => p !== LICENCE_CONTRACT || paths.some((root) => root.startsWith('licence/')))
   .filter((p) => !scope || inScope(p, scope))
   .sort();
 
@@ -581,6 +586,28 @@ export function acceptGateEvidence(root, path, course, unit) {
   return evidence;
 }
 
+/**
+ * A human row may cite its report as `review:<path>` (#821). Until 2026-12-24 the path was never
+ * opened, so a dangling reference, or a report whose verdict was `revise`, counted as a sign-off.
+ *
+ * Freshness is deliberately NOT checked: a human sign-off is not revoked because a shared input
+ * changed later (D-2026-0118 B). Rows from before the review desk cite no report and stand.
+ */
+function humanReport(root, row, course, unit, stage) {
+  const match = /(?:^|\s)review:(\S+)/.exec(row.suggestion ?? '');
+  if (!match) return;
+  const prefix = `specs/content/${course.toLowerCase()}/reviews/unit-${String(unit).padStart(2, '0')}/${stage}/`;
+  requireValue(match[1].startsWith(prefix) && match[1].endsWith('.json'), 'human report path must match unit and stage');
+  const file = safeFile(root, match[1]);
+  requireValue(existsSync(file), `human report not found: ${match[1]}`);
+  let report;
+  try { report = JSON.parse(readFileSync(file, 'utf8')); } catch { throw new Error(`human report is not valid JSON: ${match[1]}`); }
+  requireValue(report?.disposition === 'pass', `human report does not pass (disposition: '${report?.disposition ?? 'none'}')`);
+  for (const [key, value] of Object.entries({ course_code: course, unit_no: unit, stage, reviewer_id: row.reviewer })) {
+    requireValue(report[key] === value, `human report ${key} mismatch`);
+  }
+}
+
 export function validateAgentTrackerRow(root, row, course, unit, stage) {
   // `auto:` MUST be tested before the initials branch. A bare token like `GATES`
   // is five uppercase letters, so it would satisfy /^[A-Z]{1,5}$/ and be waved
@@ -613,6 +640,7 @@ export function validateAgentTrackerRow(root, row, course, unit, stage) {
   }
   if (!row.reviewer.startsWith('agent:')) {
     requireValue(/^[A-Z]{1,5}$/.test(row.reviewer), 'reviewer must be human initials or explicit agent identity');
+    humanReport(root, row, course, unit, stage);
     return;
   }
   requireValue(['G3', 'G5'].includes(stage), 'agent review identity cannot certify a draft stage');

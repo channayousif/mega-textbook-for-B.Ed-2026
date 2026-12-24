@@ -103,7 +103,7 @@ Add an Urdu label after the marker on the same line if wanted, e.g.
 `### CRQ 1 - تعمیری جوابی سوال`. `## What the test asks` is checked on English pages only, so it
 is translated normally in Urdu.
 
-Register: academic-plain Urdu bound to `specs/content/terminology.csv`, the same as the
+Register: everyday Urdu (style guide v4.7) bound to `specs/content/terminology.csv`, the same as the
 translate-unit skill.
 
 ## Rules carried from the pipeline
