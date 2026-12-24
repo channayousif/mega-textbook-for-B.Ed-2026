@@ -5971,17 +5971,11 @@
    "id": "guhq-400",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "scripted",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
-    },
-    "script": {
-     "verdict": "approve",
-     "by": "owner",
-     "date": "2026-12-17",
-     "note": "crew approve-script via web"
     }
    },
    "clips": [
@@ -6259,9 +6253,25 @@
     {
      "state": "script-approved",
      "at": "2026-12-21T15:31:14.265Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-24T18:47:14.251Z",
+     "note": "owner script approval withdrawn: script revised for the owner's rejection note (step wording, male teacher leads, jaise ke example in every line); line 9 gains its example and the lecturer pronouns are corrected, so the 2026-12-17 approval no longer covers the text",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-17",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-24T18:47:14.373Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "de6473a6e8c0647cdb2ffca338f2f27a445382c6e82a888815dbb565b1665acb"
+   "script_sha256": "389932f2b384d8c03577be80d2377aef8eb437fcf80e6815ab849e0caf20e1a4"
   },
   {
    "key": "licence-ur",
