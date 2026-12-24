@@ -6,6 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import rehypeTopicEnhance from './src/rehype/topic-enhance.mjs';
 import rehypeAssessmentCards from './src/rehype/assessment-cards.mjs';
 import remarkWithholdAnswers from './src/remark/withhold-answers.mjs';
+import remarkGlossaryDefinitions from './src/remark/glossary-definitions.mjs';
 import { textbookSidebarItems } from './sidebarItemsGenerator';
 import { buildFigureAnimationIndex } from './src/lib/figureAnimations';
 
@@ -194,6 +195,9 @@ function courseStatus() {
   return status;
 }
 
+/** Each page carries only the glossary terms it uses (#995). */
+const glossaryDefinitions: [typeof remarkGlossaryDefinitions, { path: string }] = [remarkGlossaryDefinitions, { path: './glossary.json' }];
+
 const config: Config = {
   title: SITE_TITLE,
   tagline: 'Platform for current & future teachers and teacher educators',
@@ -277,7 +281,7 @@ const config: Config = {
           // Answer keys and marking guidance stay out of the public build (2026-12-13 review):
           // the final answers section of each unit assessment and course review is dropped
           // before MDX compiles, so it reaches neither the HTML, the JS bundle nor the search index.
-          beforeDefaultRemarkPlugins: [remarkWithholdAnswers],
+          beforeDefaultRemarkPlugins: [remarkWithholdAnswers, glossaryDefinitions],
         },
         blog: false,
         theme: {
@@ -306,6 +310,8 @@ const config: Config = {
     './src/plugins/urdu-pages.mjs',
     // #991: preload the heading font on English pages.
     './src/plugins/font-preload.mjs',
+    // #995: no code highlighter, no chunk names in the bundle.
+    './src/plugins/lean-bundles.mjs',
     ['./src/plugins/deferred-gtag.mjs', { trackingID: 'G-2DCL2X01DL' }],
     /**
      * Second docs-plugin instance for the Student/Teacher Guides (Spec 004,
@@ -322,6 +328,7 @@ const config: Config = {
         path: 'guides',
         routeBasePath: 'guides',
         sidebarPath: './sidebars-guides.ts',
+        beforeDefaultRemarkPlugins: [glossaryDefinitions],
       },
     ],
     /**
@@ -345,6 +352,7 @@ const config: Config = {
         path: 'licence',
         routeBasePath: 'licence',
         sidebarPath: './sidebars-licence.ts',
+        beforeDefaultRemarkPlugins: [glossaryDefinitions],
       },
     ],
     /**

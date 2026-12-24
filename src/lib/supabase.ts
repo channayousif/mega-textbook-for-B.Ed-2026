@@ -59,6 +59,39 @@ export function setAuthConfig(config: AuthConfig): void {
   cachedConfig = config;
 }
 
+/** Where supabase-js keeps a session (its default key), and the sign-in code it completes on return. */
+const SESSION_KEY = /^sb-.+-auth-token/;
+
+/**
+ * Could this visitor be signed in? A cheap check that avoids downloading supabase-js (53 KB) for a
+ * signed-out reader (#995). It only decides when to load the client, never who may do what. App pages
+ * always load it, and any doubt (storage blocked) counts as yes.
+ */
+export function mayHaveSession(): boolean {
+  if (!isBrowser()) return false;
+  if (/^(\/ur)?\/app(\/|$)/.test(window.location.pathname)) return true;
+  if (/[?&#](code|access_token|error_description)=/.test(window.location.search + window.location.hash)) return true;
+  try {
+    return Object.keys(window.localStorage).some((k) => SESSION_KEY.test(k));
+  } catch {
+    return true;
+  }
+}
+
+/** True when a storage event is another tab signing in. */
+export function isSessionKey(key: string | null): boolean {
+  return key !== null && SESSION_KEY.test(key);
+}
+
+const clientListeners = new Set<() => void>();
+
+/** Run `fn` when the client is first created, by whichever part of the site needs it. */
+export function onClientCreated(fn: () => void): () => void {
+  if (client) { fn(); return () => {}; }
+  clientListeners.add(fn);
+  return () => { clientListeners.delete(fn); };
+}
+
 /** Is auth configured? False in local dev before .env.local is filled in. */
 export function isAuthConfigured(): boolean {
   return Boolean(cachedConfig?.supabaseUrl && cachedConfig?.supabaseAnonKey);
@@ -91,6 +124,8 @@ export async function getSupabase(): Promise<SupabaseClient | null> {
         },
       });
       client = created;
+      clientListeners.forEach((fn) => fn());
+      clientListeners.clear();
       return created;
     });
   }

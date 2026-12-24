@@ -29,11 +29,27 @@ export function useTeaser(courseCode: string | null | undefined): Teaser | null 
   return courseCode ? all[courseCode.toUpperCase()] ?? null : null;
 }
 
+/** True once the element is within a screen of the reader. The browser's own lazy loading starts up to 2,500px early. */
+function useNear(ref: React.RefObject<HTMLElement>): boolean {
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || near) return undefined;
+    if (!('IntersectionObserver' in window)) { setNear(true); return undefined; }
+    const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) setNear(true); }, { rootMargin: '300px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [near, ref]);
+  return near;
+}
+
 export default function TeaserPlayer({ teaser, locale, autoLoad = false }: { teaser: Teaser; locale: Locale; autoLoad?: boolean }): React.ReactElement {
   const [on, setOn] = useState(autoLoad);
+  const frame = useRef<HTMLDivElement>(null);
+  const near = useNear(frame);
   const src = youtubeEmbed(`https://youtube.com/shorts/${teaser.youtube_id}`);
   return (
-    <div className={styles.frame} data-testid="teaser-frame">
+    <div ref={frame} className={styles.frame} data-testid="teaser-frame">
       {on && src ? (
         <iframe
           src={`${src}&autoplay=1&playsinline=1`}
@@ -44,7 +60,7 @@ export default function TeaserPlayer({ teaser, locale, autoLoad = false }: { tea
         />
       ) : (
         <button type="button" className={styles.facade} onClick={() => setOn(true)} aria-label={`${T.play[locale]}: ${teaser.title}`}>
-          <img src={`https://i.ytimg.com/vi/${teaser.youtube_id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width={480} height={360} />
+          {near && <img src={`https://i.ytimg.com/vi/${teaser.youtube_id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width={480} height={360} />}
           <span className={styles.play} aria-hidden="true" />
         </button>
       )}
