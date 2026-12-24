@@ -26,6 +26,8 @@ files:
   - tests/e2e/admin-content-packs.spec.ts
   - tests/unit/webVitals.test.mjs
   - src/pages/privacy.md
+  - src/css/custom.css
+  - src/pages/app/admin/content-packs.tsx
 tests:
   - vitest webVitals (3 pass)
   - the accessibility sweep, run against the live site (20 pages, all clean)
@@ -41,6 +43,7 @@ Ok, next
 - The first CI run caught a real fault: the Urdu homepage jumped while loading (layout shift 0.15, limit 0.1), because the device font is wider than the Urdu web font. Stand-in fonts scaled to the real width bring it to about 0.01; the English heading font has one too.
 - The weight limits then caught a second one: four partner logos from #1309 were being embedded in the main script, 22 KB on every page and again in the homepage. They now load as ordinary files.
 - An accessibility sweep of ten public pages in both languages: no serious or critical WCAG A/AA problem allowed.
+- The first full browser run then caught faults on the site itself: the outlined red "No" button in the feedback box, white text on the pale "To do", "Done", "Waiting" and red badges, dark text on solid red buttons in dark mode, and a link on the Content packs page told apart by colour alone. All now pass the 4.5:1 contrast rule in light and dark.
 - Real readers' loading, response and layout-shift readings go to the existing Google Analytics, grouped by kind of page. The privacy page says so in both languages.
 
 ## Outcome
