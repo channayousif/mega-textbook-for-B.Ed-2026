@@ -5,8 +5,7 @@
  */
 export const COPY = {
   "en": {
-    "pill": "Free to read · English and Urdu · Built for phones",
-    "h1a": "Platform for current & future teachers and teacher educators, in ",
+    "h1a": "Become a confident teacher, in ",
     "h1b": "English and ",
     "h1c": "اردو",
     "h1d": ".",
@@ -16,7 +15,7 @@ export const COPY = {
     "r1": "No sign-up needed to read",
     "r2": "Follows the official scheme and HEC course guides",
     "r3": "Print any topic as a PDF",
-    "card_k": "EFMP-302 · Unit 1 · Topic 1.1",
+    "card_k": "Unit 1 · Topic 1.1",
     "card_min": "18 min read",
     "alt": "At the gate of a village primary school in Sindh, a mother holding her child's hand questions a young woman teacher.",
     "e_who": "Who it is for",
@@ -33,8 +32,8 @@ export const COPY = {
       "Progress, grades and notes when signed in"
     ],
     "a1c": "Browse semesters",
-    "a2t": "Prepare for your teaching licence at no cost",
-    "a2d": "The licence track explains the STEDA syllabus heading by heading, free to read in English and Urdu.",
+    "a2t": "Prepare for your teaching licence",
+    "a2d": "The licence track explains the STEDA syllabus heading by heading, in English and Urdu.",
     "a2l": [
       "Every syllabus heading explained",
       "Works on a phone, on mobile data",
@@ -53,7 +52,7 @@ export const COPY = {
     "a4d": "Give your students and instructors one bilingual textbook and a shared place for classes and grading. Talk to the team about a pilot.",
     "a4l": [
       "Built on the approved scheme of study",
-      "Students and instructors sign in free today",
+      "Students and instructors can sign in today",
       "The team helps you start"
     ],
     "a4c": "Contact the team",
@@ -282,7 +281,7 @@ export const COPY = {
     "rv_cta": "Apply to review",
     "rv_note": "Not ready to apply? Use “Suggest improvement” at the end of any page.",
     "f_h": "Start with one topic today",
-    "f_d": "Free to read in English and Urdu, with no sign-up.",
+    "f_d": "Pick a course and read its first topic in English or Urdu.",
     "aria_lang": "Passage language",
     "aria_aud": "Choose your audience",
     "aria_tour": "Choose a screen",
@@ -322,8 +321,7 @@ export const COPY = {
     "admin": "Open admin console"
   },
   "ur": {
-    "pill": "پڑھنا مفت · اردو اور انگریزی · موبائل کے لیے تیار",
-    "h1a": "موجودہ اور مستقبل کے اساتذہ اور اساتذہ کے تربیت کاروں کے لیے پلیٹ فارم، ",
+    "h1a": "پُراعتماد استاد بنیں، ",
     "h1b": "",
     "h1c": "اردو اور انگریزی میں",
     "h1d": "۔",
@@ -333,7 +331,7 @@ export const COPY = {
     "r1": "پڑھنے کے لیے سائن اپ ضروری نہیں",
     "r2": "سرکاری اسکیم اور HEC کورس گائیڈز کے مطابق",
     "r3": "ہر موضوع PDF میں پرنٹ کریں",
-    "card_k": "EFMP-302 · یونٹ 1 · موضوع 1.1",
+    "card_k": "یونٹ 1 · موضوع 1.1",
     "card_min": "18 منٹ کا مطالعہ",
     "alt": "سندھ کے ایک گاؤں کے پرائمری اسکول کے دروازے پر ایک ماں اپنے بچے کا ہاتھ تھامے نوجوان استانی سے سوال کر رہی ہے۔",
     "e_who": "یہ کس کے لیے ہے",
@@ -350,8 +348,8 @@ export const COPY = {
       "سائن ان پر پیش رفت، نمبر اور نوٹس"
     ],
     "a1c": "سمسٹر دیکھیں",
-    "a2t": "تدریسی لائسنس کی تیاری، بغیر کسی خرچ کے",
-    "a2d": "لائسنس ٹریک STEDA نصاب کی ہر سرخی کی وضاحت کرتا ہے، اردو اور انگریزی میں مفت۔",
+    "a2t": "تدریسی لائسنس کی تیاری کریں",
+    "a2d": "لائسنس ٹریک STEDA نصاب کی ہر سرخی کی وضاحت کرتا ہے، اردو اور انگریزی میں۔",
     "a2l": [
       "نصاب کی ہر سرخی کی وضاحت",
       "موبائل ڈیٹا پر بھی فون پر چلتا ہے",
@@ -370,7 +368,7 @@ export const COPY = {
     "a4d": "اپنے طلبہ اور اساتذہ کو ایک دو لسانی نصابی کتاب اور جماعتوں اور جانچ کی مشترکہ جگہ دیں۔ پائلٹ کے لیے ٹیم سے بات کریں۔",
     "a4l": [
       "منظور شدہ اسکیم آف اسٹڈی پر مبنی",
-      "طلبہ اور اساتذہ کا سائن ان فی الحال مفت",
+      "طلبہ اور اساتذہ آج ہی سائن ان کر سکتے ہیں",
       "ٹیم آغاز میں مدد کرتی ہے"
     ],
     "a4c": "ٹیم سے رابطہ کریں",
@@ -599,7 +597,7 @@ export const COPY = {
     "rv_cta": "جائزے کے لیے درخواست دیں",
     "rv_note": "ابھی درخواست نہیں دینا چاہتے؟ کسی بھی صفحے کے آخر میں “بہتری تجویز کریں” استعمال کریں۔",
     "f_h": "آج ایک موضوع سے شروع کریں",
-    "f_d": "اردو اور انگریزی میں مفت، بغیر سائن اپ۔",
+    "f_d": "کوئی کورس چنیں اور اس کا پہلا موضوع اردو یا انگریزی میں پڑھیں۔",
     "aria_lang": "اقتباس کی زبان",
     "aria_aud": "اپنے لیے منتخب کریں",
     "aria_tour": "اسکرین منتخب کریں",
