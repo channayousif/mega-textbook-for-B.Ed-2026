@@ -149,11 +149,11 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: figures | Type: backlog | Priority: p3 | Owner: no
   - Source: `specs/backlog.md` (EFMP-302 G3 reviews)
   - Done when: a horizontally overflowing figure shows an at-rest cue like tables do, with one shared component change.
-- [ ] T037 Rebalance recall-heavy RRQ mark schemes across reviewed units (#824)
+- [x] T037 Rebalance recall-heavy RRQ mark schemes across reviewed units (#824) - declined, D-2026-0118
   - Stage: 5 | Area: content | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (EFMP-302 G3 reviews)
   - Done when: a bank-wide pass is scheduled with the owner, since it changes reviewed content.
-- [ ] T038 Finish Urdu for theme strings, navbar, footer and remaining course names (#825)
+- [x] T038 Finish Urdu for theme strings, navbar, footer and remaining course names (#825) - done for navbar and footer, D-2026-0118
   - Stage: 5 | Area: i18n | Type: backlog | Priority: p2 | Owner: yes
   - Source: `specs/backlog.md` (EFMP-301 G5 F-12)
   - Done when: `i18n/ur/code.json`, navbar and footer have real Urdu; course names without approved Urdu wait for the owner.
@@ -169,7 +169,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: content | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (016, style-guide freeze batch)
   - Done when: applied in the batch when the style-guide freeze lifts.
-- [ ] T042 Widen `course_code` and `clo_refs` patterns when an SSC/HSC scheme lands (#829)
+- [x] T042 Widen `course_code` and `clo_refs` patterns when an SSC/HSC scheme lands (#829) - closed until a scheme lands, D-2026-0118
   - Stage: 5 | Area: content | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (016)
   - Done when: an SSC/HSC scheme is in the repository and the schema is widened to fit it.
@@ -184,7 +184,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
 
 ## Stage 6: owner and infrastructure
 
-- [ ] T050 Golden-unit sign-off and template freeze (#832)
+- [x] T050 Golden-unit sign-off and template freeze (#832) - closed as superseded by the style-guide freeze, D-2026-0118
   - Stage: 6 | Area: review-gov | Type: carryover | Priority: p2 | Owner: yes
   - Source: `specs/001-content-platform/tasks.md` T041
   - Done when: content, engineering and a teacher have signed off, or the owner closes it as superseded by the style-guide freeze.
@@ -200,7 +200,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: review-gov | Type: backlog | Priority: p1 | Owner: yes
   - Source: `specs/backlog.md` (017)
   - Done when: a second entry appears in `specs/reviewers/human-reviewers.md`.
-- [ ] T054 Approve the video-studio discovery document (#836)
+- [x] T054 Approve the video-studio discovery document (#836) - closed as superseded by content packs, D-2026-0118
   - Stage: 6 | Area: media | Type: carryover | Priority: p2 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P006
   - Done when: the owner approves `video-studio/specs/000-discovery/discovery.md`.
@@ -208,7 +208,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: media | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P007
   - Done when: the owner confirms the token is in place (the animation Kaggle route already runs) and `MEDIA_ROOT` exists; tick P007.
-- [ ] T056 Video studio VS-001 Phase 0 and the Kaggle render spike (#838)
+- [x] T056 Video studio VS-001 Phase 0 and the Kaggle render spike (#838) - closed as superseded by content packs, D-2026-0118
   - Stage: 6 | Area: media | Type: carryover | Priority: p3 | Owner: no
   - Source: `specs/027-video-studio/tasks.md` P008
   - Done when: Checkpoint 0 is passed. Blocked by T054 and T055.
@@ -224,7 +224,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: ops | Type: carryover | Priority: p2 | Owner: yes
   - Source: `specs/maintenance/vscode-containment/tasks.md` (seven open checks)
   - Done when: buffers saved and old sessions migrated; port forwarding, shared budget, reconnect and Windows editing verified; extension bisect done and any offender found from evidence; one normal workday observed.
-- [ ] T060 Optional `fig-U1-2` pictorial version and accent pass (EFMP-302 Unit 1) (#842)
+- [x] T060 Optional `fig-U1-2` pictorial version and accent pass (EFMP-302 Unit 1) (#842) - declined, D-2026-0118
   - Stage: 6 | Area: figures | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (008, 013)
   - Done when: the owner wants it (then a raster re-do and accent pass), or closes it.
@@ -264,7 +264,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-41
   - Done when: the owner rules and the terminology is updated in the next allowed batch.
-- [ ] T070 G-2026-62: EFMP-302 figure re-optimisation shipped overlapping text (#852)
+- [x] T070 G-2026-62: EFMP-302 figure re-optimisation shipped overlapping text (#852) - verified fixed 2026-12-24
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-62
   - Done when: verified fixed on production (`measure-figure-text.mjs` exits 0) and marked resolved, or fixed.
