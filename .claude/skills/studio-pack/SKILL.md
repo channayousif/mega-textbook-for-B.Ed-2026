@@ -58,7 +58,8 @@ revise to the note. Never record an approval no brief names.
    - `debrand.mjs detect notebooklm/overview.mp4 --out cuts.json`. The NotebookLM end logo is the last
      3 s after a cut; the title slide carries narration and is never cut.
    - **Owner gate:** `debrand.mjs confirm cuts.json --by "<role>"`.
-   - `debrand.mjs render cuts.json --out narration.mp4`.
+   - `debrand.mjs render cuts.json --out narration.mp4`. It encodes on Kaggle CPU, with the same
+     `KAGGLE-WAIT` (exit 75) and `KAGGLE-HOLD` rules as `frame.mjs` below.
    - `gemini-task.mjs --account gemini|gemini2 --skill specs/studio/gemini/skills/pack-lesson/SKILL.md
      --file narration.mp4 --file <cast PNGs> --prompt-file <prompt with the exact narration text>`.
      Neon is forced; Hydrogen has no ffmpeg. Fix transcription errors in the text first.

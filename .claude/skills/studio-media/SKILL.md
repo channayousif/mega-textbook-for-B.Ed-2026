@@ -89,6 +89,8 @@ Notation: `L = node scripts/notebook-studio/media-ledger.mjs`, `M = ~/studio-med
    On fail, `block` the item with the findings.
 5. **Encode.**
    `scripts/heavy.sh node scripts/notebook-studio/audio-to-video.mjs M/<file> M/<key>.mp4 --course … --unit … --topic … --locale … --kind … --part N`.
+   - Audio over a minute is encoded on Kaggle CPU (D-2026-0110). Exit 75 (`KAGGLE-WAIT`) means it is
+     still running: run the same command again. On `KAGGLE-HOLD`, stop and hand off.
    - Audio becomes a 1920×1080 brand card (Urdu laid out RTL) with the audio track.
    - Video keeps its picture; only the audio is loudness-normalised to -16 LUFS.
    - A 1280×720 thumbnail under 2 MB is written beside the output (`thumbnail.mjs`, owner

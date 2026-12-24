@@ -10,6 +10,8 @@
 // Always writes <out>.thumb.jpg (1280x720, < 2 MB): best frame + big hook + badge + action pill
 // (thumbnail.mjs). --hook sets its text (use the ledger item's title); it defaults to the title.
 // The title defaults to static/studio/<course>/unit-NN/topic-NN/poster.<locale>.json.
+// audio over a minute is encoded on Kaggle CPU (D-2026-0110, #1164); exit 75 means it is still running,
+// so run the same command again. The video kind only re-encodes the sound and stays local.
 // CPU-heavy for long files: run through scripts/heavy.sh.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -18,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { wrap } from './text-layout.mjs';
 import { buildThumbnail } from './thumbnail.mjs';
+import { runEncode } from '../media/kaggle-encode.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
@@ -67,6 +70,14 @@ export function posterTitle(course, unit, topic, locale, root = ROOT) {
 
 const run = (args) => execFileSync(bin('ffmpeg'), ['-nostdin', '-hide_banner', '-loglevel', 'error', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
 
+/** The ffmpeg arguments that lay an audio brief over its still card. Pure, for tests. */
+export function audioCardArgs({ card, input, output, dur }) {
+  return ['-nostdin', '-hide_banner', '-loglevel', 'error', '-y',
+    '-loop', '1', '-framerate', '6', '-t', dur.toFixed(3), '-i', card, '-i', input, '-map', '0:v', '-map', '1:a', '-t', dur.toFixed(3),
+    '-c:v', 'libx264', '-tune', 'stillimage', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '6',
+    '-af', LOUDNORM, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', output];
+}
+
 export async function encode({ input, output, course, unit, topic, locale, kind, part = 1, title, hook, mediaRoot = join(process.env.HOME ?? '', 'studio-media') }) {
   const t = title ?? posterTitle(course, unit, topic, locale) ?? `${course.toUpperCase()} ${unit}.${topic}`;
   const svg = Buffer.from(cardSvg({ title: t, course, unit, topic, locale, kind, part }));
@@ -89,9 +100,7 @@ export async function encode({ input, output, course, unit, topic, locale, kind,
     // -shortest overshoots by up to a second with a looped still, so cut to the probed audio length.
     const dur = Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'format=duration', '-of', 'csv=p=0', input], { encoding: 'utf8' }).trim());
     if (!(dur > 0)) throw new Error(`could not read the audio duration of ${input}`);
-    run(['-loop', '1', '-framerate', '6', '-t', dur.toFixed(3), '-i', card, '-i', input, '-map', '0:v', '-map', '1:a', '-t', dur.toFixed(3),
-      '-c:v', 'libx264', '-tune', 'stillimage', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '6',
-      '-af', LOUDNORM, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', output]);
+    await runEncode(audioCardArgs({ card, input, output, dur }), { durationS: dur });
   } else {
     run(['-i', input, '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy', '-af', LOUDNORM,
       '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', output]);
@@ -108,5 +117,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.error('usage: audio-to-video.mjs <in> <out.mp4> --course c --unit N --topic N --locale en|ur --kind audio|video [--part N] [--title t] [--hook "thumbnail hook"]');
     process.exit(2);
   }
-  encode(args).then((r) => console.log(JSON.stringify(r, null, 1))).catch((e) => { console.error(`audio-to-video: ${e.message}`); process.exit(1); });
+  encode(args).then((r) => console.log(JSON.stringify(r, null, 1))).catch((e) => { console.error(`audio-to-video: ${e.message}`); process.exit(/^KAGGLE-WAIT/.test(e.message) ? 75 : 1); });
 }

@@ -17,7 +17,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 2 | Area: landing | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W2; `HomeCtaBanner.tsx:51`, `HomeCtaBanner.module.css:118-123` (76/100/128px)
   - Done when: the reserved space equals the banner's measured height (ResizeObserver into a CSS custom property) at 320, 360, 390, 768 and 1440px, the partner strip and footer are fully visible without dismissing the banner, and the decision on mid-viewport occlusion (inline on first paint, or appear after scroll intent) is recorded in the PR with a screenshot at 360x800.
-- [ ] T003 SUPERSEDED by D-2026-0116 (Pagefind loads lazily, so no interim layer): Search interim: instant title suggestions, lazy full index, honest waiting state (#989)
+- [x] T003 SUPERSEDED by D-2026-0116 (Pagefind loads lazily, so no interim layer): Search interim: instant title suggestions, lazy full index, honest waiting state (#989)
   - Stage: 2 | Area: search | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W1; `docusaurus.config.ts:365-377`, `scripts/build-content-index.mjs:41,128`
   - Done when: typing a query renders a first suggestion in under 500ms on a fast connection and under 2s on slow-3G from the minified `static/content-index.json`; the multi-MB plugin index is fetched only on "See all results"; the waiting state explains itself in English and Urdu; measured before and after numbers are in the PR; no swizzled search component exists today, so the swizzle or suggestions layer is added with a test.
@@ -82,19 +82,19 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
 
 ## Stage 5: carried-over engineering
 
-- [ ] T016 ADR amendment for Pagefind search (#1003)
+- [x] T016 ADR amendment for Pagefind search (#1003)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: yes
   - Source: UX audit 2026-11-30 W1; D-2026-0116 (owner chose Pagefind, 19 Dec); ADR-0002 decides local search; Spec 001 FR-006/SC-004
   - Done when: the owner consents to an ADR amendment recording the Pagefind route, the static chunked index, the language handling (each `<html lang>` its own index; Urdu exact-word matching with kaf and yeh normalised in the client), the Cloudflare free-plan limits (20,000 files, 25 MiB a file), and the rollback (revert the PR). Blocks T017 and T019.
-- [ ] T017 Build the Pagefind index after the site build (#1004)
+- [x] T017 Build the Pagefind index after the site build (#1004)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: no
   - Source: D-2026-0116; spike on the live site (1,390 files, 21 MiB, 45 s, 0.9 GB peak at `max_fragments` 1000)
   - Done when: `postbuild` writes `build/pagefind/` with `max_fragments` set, English and Urdu are indexed, the build adds under 2,000 files and no search file is over 1 MB, the indexed page set matches the old Lunr index, and the plugin and its two large indexes are gone. Blocked by T016.
-- [ ] T018 SUPERSEDED by D-2026-0116: no query Worker is built (#1005)
+- [x] T018 SUPERSEDED by D-2026-0116: no query Worker is built (#1005)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: yes
   - Source: D-2026-0116
   - Done when: nothing is built; the issue is closed as superseded. No Worker, no Cloudflare token.
-- [ ] T019 Wire the client to Pagefind (#1006)
+- [x] T019 Wire the client to Pagefind (#1006)
   - Stage: 5 | Area: search | Type: new | Priority: p1 | Owner: no
   - Source: D-2026-0116; Spec 001 FR-006/SC-004
   - Done when: a swizzled SearchBar and a `/search` page load Pagefind lazily and show results in English and Urdu (RTL, dark mode, Urdu placeholder and aria labels), a failed load says so, Urdu queries return Urdu results, p95 time-to-first-result is under 300ms on 3G, no multi-MB download occurs on a normal query, and the before and after measurements are in the PR. Blocked by T016 and T017.
@@ -113,7 +113,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 6 | Area: research | Type: new | Priority: p2 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 1
   - Done when: the owner has recruited 5 B.Ed students, 2 licence candidates and 2 teachers via GEC Badin and the University of Sindh (mixed Urdu-first and English-first, budget Android on mobile data) and run the three tasks (search for "profession vs occupation", read a topic and answer a self-check, create an account and join a class); completion, time and errors are recorded as the baseline before the search fix ships.
-- [ ] T023 Unmoderated fold test and the homepage A/B (#1010)
+- [x] T023 Unmoderated fold test and the homepage A/B (#1010) - declined for now, D-2026-0118
   - Stage: 6 | Area: research | Type: new | Priority: p3 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 studies 2 and 3
   - Done when: a 5-second hero-comprehension and first-click test (n=20, English and Urdu variants) has run, and an A/B of T007 and T008 reports catalogue engagement as the primary metric with signup rate as the guardrail; the owner has approved the tool and any spend.
@@ -121,7 +121,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 6 | Area: a11y | Type: new | Priority: p2 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 4
   - Done when: an NVDA and TalkBack walkthrough of reading, language switching and the self-check is recorded, the marquee duplicates are confirmed hidden from the accessibility tree, and the dyslexia-font toggle announces its state; findings are fixed or become issues.
-- [ ] T025 Track Urdu-corpus completion against Urdu retention (#1012)
+- [x] T025 Track Urdu-corpus completion against Urdu retention (#1012) - declined for now, D-2026-0118
   - Stage: 6 | Area: i18n | Type: carryover | Priority: p3 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 5
   - Done when: Urdu session depth and retention are reported against translation coverage (the audit cites 150/168 units) through the existing analytics, and the owner has decided whether coverage or UX is the next lever.
