@@ -3,7 +3,7 @@ import React, {
 } from 'react';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import type { Session } from '@supabase/supabase-js';
-import { getSupabase, setAuthConfig, isAuthConfigured, isBrowser } from '@site/src/lib/supabase';
+import { getSupabase, setAuthConfig, isAuthConfigured, isBrowser, isSessionKey, mayHaveSession, onClientCreated } from '@site/src/lib/supabase';
 
 /**
  * Site-wide auth state (Spec 002, FR-011).
@@ -115,7 +115,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }): React
     let cancelled = false;
     let unsubscribe = (): void => {};
 
-    (async () => {
+    let started = false;
+    const start = async (): Promise<void> => {
+      if (started || cancelled) return;
+      started = true;
       const supabase = await getSupabase();
       if (!supabase || cancelled) {
         if (!cancelled) setLoading(false);
@@ -138,10 +141,24 @@ export function AuthProvider({ children }: { children: React.ReactNode }): React
       });
       unsubscribe = () => sub.subscription.unsubscribe();
       if (cancelled) unsubscribe(); // unmounted while the import/getSession was in flight
-    })();
+    };
+
+    // A signed-out reader does not need supabase-js (#995). Start when something else on the page
+    // creates the client (the sign-in page, a feedback form) or another tab signs in.
+    let stopWaiting = (): void => {};
+    if (mayHaveSession()) {
+      void start();
+    } else {
+      setLoading(false);
+      const offClient = onClientCreated(() => void start());
+      const onStorage = (e: StorageEvent): void => { if (isSessionKey(e.key) && e.newValue) void start(); };
+      window.addEventListener('storage', onStorage);
+      stopWaiting = () => { offClient(); window.removeEventListener('storage', onStorage); };
+    }
 
     return () => {
       cancelled = true;
+      stopWaiting();
       unsubscribe();
     };
   }, [configured, loadProfile]);

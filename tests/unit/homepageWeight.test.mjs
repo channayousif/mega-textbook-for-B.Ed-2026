@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { stopLinkPrefetch } from '../../src/lib/linkPrefetch.ts';
 import { preloadPaths } from '../../src/plugins/font-preload.mjs';
+import remarkGlossaryDefinitions, { loadGlossary } from '../../src/remark/glossary-definitions.mjs';
 import { DELAY_MS, snippet } from '../../src/plugins/deferred-gtag.mjs';
 
 describe('homepage weight (#995, #991)', () => {
@@ -54,5 +55,17 @@ describe('homepage weight (#995, #991)', () => {
     vi.advanceTimersByTime(DELAY_MS - 1); expect(b.added).toHaveLength(0);
     vi.advanceTimersByTime(1); expect(b.added).toHaveLength(1);
     vi.useRealTimers();
+  });
+
+  it('gives each glossary term its own definitions and leaves the rest alone', () => {
+    const [term, entry] = Array.from(loadGlossary('./glossary.json'))[0];
+    const el = (type, name, value) => ({ type, name, attributes: [{ type: 'mdxJsxAttribute', name: 'term', value }], children: [] });
+    const known = el('mdxJsxTextElement', 'Glossary', term);
+    const unknown = el('mdxJsxFlowElement', 'Glossary', 'no such term');
+    const other = el('mdxJsxTextElement', 'Figure', term);
+    remarkGlossaryDefinitions({ path: './glossary.json' })({ type: 'root', children: [{ type: 'paragraph', children: [known, other] }, unknown] });
+    expect(known.attributes.slice(1).map((a) => [a.name, a.value])).toEqual([['en', entry.definition_en], ['ur', entry.definition_ur]]);
+    expect(unknown.attributes).toHaveLength(1);
+    expect(other.attributes).toHaveLength(1);
   });
 });
