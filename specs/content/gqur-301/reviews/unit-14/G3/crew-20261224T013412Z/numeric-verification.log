@@ -1,0 +1,49 @@
+$ python3 -I num.py
+import statistics as S, math
+d=[31,28,35,40,33,29,36,34,34,39,30,40,35,32,37]
+print("14.1 data n,sum,mean,s",len(d),sum(d),S.mean(d),S.stdev(d))
+def ci(m,s,n,z=1.96): se=s/math.sqrt(n); print(f"  mean {m} s {s} n {n} z {z}: SE {se:.4f} ME {z*se:.4f} CI ({m-z*se:.4f},{m+z*se:.4f}) width {2*z*se:.3f}")
+print("officer z, t(14)=2.145"); ci(34.2,3.8,15); ci(34.2,3.8,15,2.145)
+print("14.1 CYU3",S.mean([28,32,35,30,34,31,29,33,36,32])); h=[2,3,1,4,2,3,5,2,1,3,2,4]; print("14.1 summative",sum(h),S.mean(h))
+t=[15,20,25,18,22,30,12,28,17,23,21,19]; print("14.2 activity",sum(t),S.mean(t),S.stdev(t)); ci(S.mean(t),S.stdev(t),12); ci(S.mean(t),S.stdev(t),12,2.58)
+print("14.2 CYU3"); ci(58,12,20); print("14.2 summative"); ci(2.4,.7,25); ci(2.4,.7,100)
+print("MCQ4",12/40,"MCQ7",10/5,"MCQ8",1.96*3,"MCQ10"); ci(72,8,30)
+print("RRQ3"); ci(33,5,9); print("RRQ7"); ci(250,40,20); print("RRQ9"); ci(120,15,16); print("ERQ1"); ci(40,12,15); print("ERQ4"); ci(0,20,25); ci(0,20,100)
+print("RRQ6 widths: first researcher (46,54) =",54-46,"; another researcher (40,60) =",60-40,"-> the SECOND is wider")
+print("ERQ3 widths A",65-55,"B",62-58)
+print("ERQ5 centre",(.54+.66)/2,"implied n",.6*.4/(.06/1.96)**2)
+--- output
+14.1 data n,sum,mean,s 15 513 34.2 3.80225497003329
+officer z, t(14)=2.145
+  mean 34.2 s 3.8 n 15 z 1.96: SE 0.9812 ME 1.9231 CI (32.2769,36.1231) width 3.846
+  mean 34.2 s 3.8 n 15 z 2.145: SE 0.9812 ME 2.1046 CI (32.0954,36.3046) width 4.209
+14.1 CYU3 32
+14.1 summative 32 2.6666666666666665
+14.2 activity 250 20.833333333333332 5.201980974648606
+  mean 20.833333333333332 s 5.201980974648606 n 12 z 1.96: SE 1.5017 ME 2.9433 CI (17.8900,23.7766) width 5.887
+  mean 20.833333333333332 s 5.201980974648606 n 12 z 2.58: SE 1.5017 ME 3.8743 CI (16.9590,24.7077) width 7.749
+14.2 CYU3
+  mean 58 s 12 n 20 z 1.96: SE 2.6833 ME 5.2592 CI (52.7408,63.2592) width 10.518
+14.2 summative
+  mean 2.4 s 0.7 n 25 z 1.96: SE 0.1400 ME 0.2744 CI (2.1256,2.6744) width 0.549
+  mean 2.4 s 0.7 n 100 z 1.96: SE 0.0700 ME 0.1372 CI (2.2628,2.5372) width 0.274
+MCQ4 0.3 MCQ7 2.0 MCQ8 5.88 MCQ10
+  mean 72 s 8 n 30 z 1.96: SE 1.4606 ME 2.8628 CI (69.1372,74.8628) width 5.726
+RRQ3
+  mean 33 s 5 n 9 z 1.96: SE 1.6667 ME 3.2667 CI (29.7333,36.2667) width 6.533
+RRQ7
+  mean 250 s 40 n 20 z 1.96: SE 8.9443 ME 17.5308 CI (232.4692,267.5308) width 35.062
+RRQ9
+  mean 120 s 15 n 16 z 1.96: SE 3.7500 ME 7.3500 CI (112.6500,127.3500) width 14.700
+ERQ1
+  mean 40 s 12 n 15 z 1.96: SE 3.0984 ME 6.0728 CI (33.9272,46.0728) width 12.146
+ERQ4
+  mean 0 s 20 n 25 z 1.96: SE 4.0000 ME 7.8400 CI (-7.8400,7.8400) width 15.680
+  mean 0 s 20 n 100 z 1.96: SE 2.0000 ME 3.9200 CI (-3.9200,3.9200) width 7.840
+RRQ6 widths: first researcher (46,54) = 8 ; another researcher (40,60) = 20 -> the SECOND is wider
+ERQ3 widths A 10 B 4
+ERQ5 centre 0.6000000000000001 implied n 256.1066666666667
+# exit 0
+
+--- coverage of z* = 1.96 with s in place of sigma (normal data): P(|t(n-1)| < 1.96), Simpson integration of the t density
+n=5 0.8784 | n=9 0.9143 | n=12 0.9242 | n=15 0.9298 | n=16 0.9312 | n=20 0.9352 | n=25 0.9383 | n=30 0.9403

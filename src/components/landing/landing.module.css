@@ -74,10 +74,10 @@
 .hero { position: relative; overflow: hidden; background: var(--lp-teal); color: #fff; }
 .heroMark { position: absolute; inset-block-start: -30px; inset-inline-end: -60px; height: 620px; width: auto; opacity: .07; fill: #fff; pointer-events: none; }
 .heroGrid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 28px; align-items: center; padding-block: clamp(20px, 4vh, 48px) clamp(16px, 3vh, 32px); }
-.tagline { font-family: 'Noto Nastaliq Urdu', serif; font-weight: 700; color: var(--lp-amber); font-size: 1.55rem; line-height: 2.1; margin: 0; text-align: start; }
+.tagline { font-family: var(--font-urdu-mark-nastaliq); font-weight: 700; color: var(--lp-amber); font-size: 1.55rem; line-height: 2.1; margin: 0; text-align: start; }
 .taglineEn { font-family: var(--ifm-heading-font-family); font-weight: 700; color: var(--lp-amber); margin: 0 0 8px; }
 .h1 { color: #fff; font-size: clamp(1.85rem, 3.3vw, 3rem); line-height: 1.12; margin: 0 0 14px; text-wrap: balance; }
-.h1Urdu { color: var(--lp-amber); font-family: 'Noto Nastaliq Urdu', serif; font-weight: 700; display: inline-block; line-height: 1.75; font-size: .82em; }
+.h1Urdu { color: var(--lp-amber); font-family: var(--font-urdu-mark-nastaliq); font-weight: 700; display: inline-block; line-height: 1.75; font-size: .82em; }
 :global(html[dir='rtl']) .h1 { font-size: clamp(1.6rem, 2.9vw, 2.4rem); line-height: 2.6; }
 :global(html[dir='rtl']) .h1Urdu { display: inline; font-size: 1em; line-height: inherit; }
 .lead { font-size: 1.13rem; color: var(--lp-on-teal); margin: 0 0 18px; max-width: 56ch; }

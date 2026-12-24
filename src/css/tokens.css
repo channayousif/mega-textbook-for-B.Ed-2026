@@ -21,6 +21,33 @@
   unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
 }
 
+/* English pages show Urdu in only two places, the language switch and the tagline, so they use these
+   16 KB cuts of the fonts instead of the full 248 KB (#995). Built by scripts/fonts/subset-marks.py,
+   which lists the words they hold; any other letter falls through to the full font. */
+@font-face {
+  font-family: 'Urdu Mark Naskh';
+  src: url('/fonts/NotoNaskhArabic-mark.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF;
+}
+@font-face {
+  font-family: 'Urdu Mark Nastaliq';
+  src: url('/fonts/NotoNastaliqUrdu-mark.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0600-06FF;
+}
+:root {
+  --font-urdu-mark-naskh: 'Urdu Mark Naskh', 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  --font-urdu-mark-nastaliq: 'Urdu Mark Nastaliq', 'Noto Nastaliq Urdu', serif;
+}
+/* Urdu pages load the full fonts anyway. */
+html[dir='rtl'] {
+  --font-urdu-mark-naskh: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  --font-urdu-mark-nastaliq: 'Noto Nastaliq Urdu', serif;
+}
+
 :root {
   /* Logo kit v2 (2026-11-07). Amber is never text on a light ground (2.18:1 on
      white): use it for fills and on teal (5.36:1). --brand-amber-text is the
@@ -40,6 +67,9 @@
   --ifm-heading-color: #123e43;
   --ifm-color-content: #123e43;
   --ifm-color-content-secondary: #3b5154; /* 7.75:1 on paper */
+  /* Border of text inputs and textareas: 3:1 or better on paper, white and the app
+     ground (WCAG 1.4.11). Infima's emphasis-300 (#dadde1) was 1.25:1. */
+  --control-border: #74898c; /* 3.39:1 on paper, 3.68:1 on white */
 
   /* Links: one step darker than the primary so they pass on tinted rows and cards. */
   --ifm-link-color: var(--ifm-color-primary-dark);
@@ -67,6 +97,7 @@ html[data-theme='dark'] {
   --ifm-heading-color: #e9f1ef;
   --ifm-color-content: #e9f1ef;
   --ifm-color-content-secondary: #c3d3d1; /* 9.76:1 */
+  --control-border: #82a2a4; /* 5.51:1 on the dark ground, 4.47:1 on surface, 3.55:1 on #1f4a50 */
   --ifm-link-color: var(--ifm-color-primary);
 }
 

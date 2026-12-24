@@ -1208,24 +1208,6 @@
   "font-size:10",
   "stroke-width:0.8"
  ],
- "static/img/figures/gqur-301/unit-08/fig-U8-1.ur.svg": [
-  "font-stack"
- ],
- "static/img/figures/gqur-301/unit-08/fig-U8-2.ur.svg": [
-  "font-stack"
- ],
- "static/img/figures/gqur-301/unit-08/fig-U8-3.ur.svg": [
-  "font-stack"
- ],
- "static/img/figures/gqur-301/unit-08/fig-U8-4.ur.svg": [
-  "font-stack"
- ],
- "static/img/figures/gqur-301/unit-08/fig-U8-5.ur.svg": [
-  "font-stack"
- ],
- "static/img/figures/gqur-301/unit-08/fig-U8-6.ur.svg": [
-  "font-stack"
- ],
  "static/img/figures/gqur-301/unit-09/fig-U9-1.svg": [
   "empty-class",
   "font-stack",
@@ -1246,84 +1228,6 @@
   "font-stack",
   "canvas-width:640"
  ],
- "static/img/figures/gqur-301/unit-10/fig-U10-1.svg": [
-  "font-size:19",
-  "font-size:23",
-  "font-size:24",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-1.ur.svg": [
-  "font-size:17",
-  "font-size:21",
-  "font-size:22",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-2.svg": [
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-2.ur.svg": [
-  "font-size:17",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-3.svg": [
-  "font-size:17",
-  "font-size:22",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-3.ur.svg": [
-  "font-size:21",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-4.svg": [
-  "font-size:19",
-  "font-size:21",
-  "font-size:23",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-10/fig-U10-4.ur.svg": [
-  "font-size:19",
-  "font-size:22",
-  "canvas-width:960"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-1.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-1.ur.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-2.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-2.ur.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-3.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-3.ur.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-11/fig-U11-4.ur.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-13/fig-U13-4.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-13/fig-U13-4.ur.svg": [
-  "empty-class"
- ],
- "static/img/figures/gqur-301/unit-14/fig-U14-1.svg": [
-  "font-size:22"
- ],
- "static/img/figures/gqur-301/unit-14/fig-U14-1.ur.svg": [
-  "font-size:22"
- ],
- "static/img/figures/gqur-301/unit-14/fig-U14-4.svg": [
-  "stroke-width:4"
- ],
- "static/img/figures/gqur-301/unit-14/fig-U14-4.ur.svg": [
-  "stroke-width:4"
- ],
  "static/img/figures/gqur-301/unit-15/fig-U15-1.svg": [
   "font-size:7",
   "font-size:9",
@@ -1335,60 +1239,6 @@
   "font-size:9",
   "font-size:10",
   "canvas-width:600"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-1.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-1.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-2.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-2.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-3.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-3.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-4.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-4.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-5.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-5.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-6.svg": [
-  "empty-class",
-  "canvas-width:640"
- ],
- "static/img/figures/gqur-301/unit-16/fig-U16-6.ur.svg": [
-  "empty-class",
-  "font-size:17",
-  "canvas-width:640"
  ],
  "static/img/figures/gsos-301/unit-03/fig-U3-1.svg": [
   "font-stack"

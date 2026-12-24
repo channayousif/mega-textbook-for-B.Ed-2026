@@ -21,11 +21,11 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 2 | Area: search | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W1; `docusaurus.config.ts:365-377`, `scripts/build-content-index.mjs:41,128`
   - Done when: typing a query renders a first suggestion in under 500ms on a fast connection and under 2s on slow-3G from the minified `static/content-index.json`; the multi-MB plugin index is fetched only on "See all results"; the waiting state explains itself in English and Urdu; measured before and after numbers are in the PR; no swizzled search component exists today, so the swizzle or suggestions layer is added with a test.
-- [ ] T004 Signup and reset: password visibility, policy hint, consent line, branded Google button (#990)
+- [x] T004 Signup and reset: password visibility, policy hint, consent line, branded Google button (#990)
   - Stage: 2 | Area: auth | Type: fix | Priority: p1 | Owner: no
   - Source: UX audit 2026-11-30 W6; `src/pages/app/signup.tsx:100-151`, `src/pages/app/reset.tsx:116`
   - Done when: both pages have an eye toggle, an "at least 8 characters" helper, inline validation before submit, a "By creating an account you agree to Terms & Privacy" line linking both pages, a Google button with the G mark and an "or" divider, and one-line consequences for the Student and Teacher roles; English and Urdu; an e2e covers the toggle and the consent links.
-- [ ] T005 Preload the critical fonts (#991)
+- [x] T005 Preload the critical fonts (#991)
   - Stage: 2 | Area: performance | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W7; `docusaurus.config.ts:208-219` (no preload), `src/css/tokens.css:7-21` (swap and unicode-range already set)
   - Done when: the Nunito latin face is preloaded on every page and the Urdu faces only on `/ur/`; `font-display: swap` is unchanged; before and after FCP for the English and Urdu home is recorded in the PR on a fast connection and on slow-3G.
@@ -75,7 +75,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 4 | Area: seo | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10, corrected: `src/theme/DocItem/Metadata/index.tsx:37-70` already emits LearningResource and Course
   - Done when: the landing page emits Organization or WebSite JSON-LD, the landing FAQ emits FAQPage, and catalogue or course pages emit Course; the existing LearningResource output is unchanged; every block validates against schema.org and Google's rich-result test, with the validated output in the PR.
-- [ ] T015 Signup meta description and the Grades 9-12 scope claim (#1002)
+- [x] T015 Signup meta description and the Grades 9-12 scope claim (#1002)
   - Stage: 4 | Area: seo | Type: fix | Priority: p3 | Owner: no
   - Source: UX audit 2026-11-30 W10, corrected: `about.mdx:8,16` and `copy.ts:61` already say planned; `docusaurus.config.ts:383` keywords still claim it
   - Done when: the signup meta description says what the account is for, and the metadata keywords and about copy agree on whether Grades 9-12 is current or planned (the owner's ruling recorded in the PR); no navigation path promises content that does not exist.

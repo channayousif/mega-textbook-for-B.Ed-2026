@@ -1,0 +1,92 @@
+{
+ "course": "GUHQ-301",
+ "unit": 6,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Asbab al-nuzul",
+     "definition": "The specific historical occurrences, inquiries or circumstances that directly coincided with the revelation of a verse or group of verses during the lifetime of the Prophet Muhammad (PBUH)."
+    },
+    {
+     "term": "Ibtida'an",
+     "definition": "Revealed initially, without any preceding event, dispute or question. The vast majority of the Qur'an was revealed in this way."
+    },
+    {
+     "term": "Fatrat al-wahy",
+     "definition": "A brief interval in which revelation paused after an initial period. Opponents in Makkah mocked the Prophet (PBUH) during it."
+    },
+    {
+     "term": "Makki surahs",
+     "definition": "The surahs revealed before the Hijrah, covering the first thirteen years of prophethood (610-622 CE)."
+    },
+    {
+     "term": "Madani surahs",
+     "definition": "The surahs revealed after the Hijrah, covering the last ten years of prophethood (622-632 CE), even if a verse was revealed outside Madinah."
+    },
+    {
+     "term": "Jahiliyyah",
+     "definition": "The state of ignorance and unrestrained tribalism; the name often used in Islamic historiography for seventh-century pre-Islamic Arabia."
+    },
+    {
+     "term": "Asabiyyah",
+     "definition": "Identity strictly tied to tribal lineage, in which loyalty to one's clan took precedence over justice."
+    },
+    {
+     "term": "I'jaz al-Quran",
+     "definition": "The inimitability of the Qur'an: its rhythm, diction and emotional power surpassed human literary invention."
+    },
+    {
+     "term": "Gradual revelation",
+     "definition": "Also called tanjim or tadrij. The Qur'an reformed society systematically over twenty-three years instead of imposing a complete legislative code overnight."
+    },
+    {
+     "term": "Generality of the wording",
+     "definition": "The tafsir rule that a lesson or ruling is taken from the general wording of a verse, not limited to the particular occasion on which it was revealed."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسبابِ نزول",
+     "definition": "وہ مخصوص تاریخی واقعات، سوالات یا حالات جن کے عین موقع پر نبی کریم ﷺ کی حیاتِ طیبہ کے دوران کوئی آیت یا آیات کا مجموعہ نازل ہوا۔"
+    },
+    {
+     "term": "ابتداءً",
+     "definition": "کسی پیشگی واقعے، جھگڑے یا سوال کے بغیر نازل ہونا۔ قرآن مجید کا زیادہ تر حصہ اسی طرح نازل ہوا۔"
+    },
+    {
+     "term": "فترۃ الوحی",
+     "definition": "ابتدائی دورِ وحی کے بعد کا وہ عرصہ جس میں وحی کا سلسلہ رک گیا۔ اس دوران مکہ کے مخالفین نے نبی کریم ﷺ کو طعنے دیے۔"
+    },
+    {
+     "term": "مکی سورتیں",
+     "definition": "وہ سورتیں جو ہجرت سے پہلے نازل ہوئیں اور نبوت کے پہلے 13 سالوں (610 تا 622 عیسوی) پر محیط ہیں۔"
+    },
+    {
+     "term": "مدنی سورتیں",
+     "definition": "وہ سورتیں جو ہجرت کے بعد نازل ہوئیں اور نبوت کے آخری 10 سالوں (622 تا 632 عیسوی) پر مشتمل ہیں، خواہ کوئی آیت مدینہ سے باہر نازل ہوئی ہو۔"
+    },
+    {
+     "term": "جاہلیت",
+     "definition": "بے لگام قبائلیت اور اخلاقی اندھیروں کا دور؛ اسلامی تاریخ میں ساتویں صدی کے قبل از اسلام عرب کو یہ نام دیا جاتا ہے۔"
+    },
+    {
+     "term": "عصبیت",
+     "definition": "انسان کی پہچان کا مکمل طور پر قبیلے اور نسب سے جڑا ہونا، جس میں انصاف کے مقابلے میں اپنے قبیلے کی حمایت کو ترجیح دی جاتی تھی۔"
+    },
+    {
+     "term": "اعجازِ قرآن",
+     "definition": "قرآن مجید کا بے مثل ہونا: اس کے آہنگ، الفاظ کے چناؤ اور جذباتی تاثیر نے انسانی تخلیقی صلاحیتوں کو مات دے دی۔"
+    },
+    {
+     "term": "تدریجی نزول",
+     "definition": "اسے تنجیم یا تدریج بھی کہتے ہیں۔ قرآن نے راتوں رات مکمل ضابطہ نافذ کرنے کے بجائے 23 سال میں سماج کی باقاعدہ اصلاح کی۔"
+    },
+    {
+     "term": "عمومِ لفظ",
+     "definition": "تفسیر کا یہ اصول کہ حکم یا سبق آیت کے عام الفاظ سے لیا جاتا ہے اور اسے نزول کے خاص واقعے تک محدود نہیں کیا جاتا۔"
+    }
+   ]
+  }
+ }
+}

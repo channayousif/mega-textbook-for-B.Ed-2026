@@ -283,10 +283,7 @@ const config: Config = {
         theme: {
           customCss: ['./src/css/tokens.css', './src/css/custom.css', './src/css/app.css'],
         },
-        gtag: {
-          trackingID: 'G-2DCL2X01DL',
-          anonymizeIP: true,
-        },
+        // Google Analytics is ./src/plugins/deferred-gtag.mjs, which loads it after the first screen.
         // The sitemap shipped on pure defaults: 88 URLs at a uniform
         // weekly/0.5, including 35 auth-gated /app/* pages and /search/, all
         // of which render empty behind a guard for a crawler. Excluding them
@@ -307,6 +304,9 @@ const config: Config = {
   plugins: [
     // Feature 034 T020 (#807): pages without an Urdu file, for the language toggle and callout.
     './src/plugins/urdu-pages.mjs',
+    // #991: preload the heading font on English pages.
+    './src/plugins/font-preload.mjs',
+    ['./src/plugins/deferred-gtag.mjs', { trackingID: 'G-2DCL2X01DL' }],
     /**
      * Second docs-plugin instance for the Student/Teacher Guides (Spec 004,
      * ADR-0009, research.md R6, T001). Kept deliberately separate from the
@@ -372,7 +372,7 @@ const config: Config = {
     // card. WhatsApp matters a great deal for this audience.
     image: 'img/kit/social-card.png',
     metadata: [
-      { name: 'keywords', content: 'textbooks, Grades 9-12, teacher education, ADE, B.Ed Hons, STEDA, teaching licence, Sindh, learning platform, LMS, Pakistan, bilingual textbook, Urdu, EFMP, GECE' },
+      { name: 'keywords', content: 'textbooks, teacher education, ADE, B.Ed Hons, STEDA, teaching licence, Sindh, learning platform, LMS, Pakistan, bilingual textbook, Urdu, EFMP, GECE' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { property: 'og:site_name', content: SITE_TITLE },
       { property: 'og:type', content: 'website' },
@@ -426,7 +426,7 @@ const config: Config = {
         { title: 'Guides', items: [{ label: 'Student guide', to: '/guides/student-guide/' }, { label: 'Teacher guide', to: '/guides/teacher-guide/' }] },
         { title: 'About', items: [{ label: 'About', to: '/about' }, { label: 'Contact', to: '/contact' }, { label: 'Privacy & Cookies', to: '/privacy' }, { label: 'Terms of Use', to: '/terms' }] },
       ],
-      copyright: 'textbook.com.pk - a bilingual textbook collection and learning platform for ADE, B.Ed Hons, STEDA teacher-licence aspirants, and Grades 9-12.',
+      copyright: 'textbook.com.pk - a bilingual textbook collection and learning platform for ADE, B.Ed Hons and STEDA teacher-licence aspirants.',
     },
   } satisfies Preset.ThemeConfig,
 };

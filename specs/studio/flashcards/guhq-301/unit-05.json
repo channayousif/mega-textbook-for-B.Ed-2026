@@ -1,0 +1,170 @@
+{
+  "course": "GUHQ-301",
+  "unit": 5,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Tafsir",
+          "definition": "The disciplined effort to understand what the Qur'an means. It is not the same as reciting the text, and it is not a free opinion about it."
+        },
+        {
+          "term": "Qawaʿid al-tafsir",
+          "definition": "The principles of interpretation: the classical discipline that gathered the rules for interpreting Quranic verses."
+        },
+        {
+          "term": "Interpret the Qur'an by the Qur'an",
+          "definition": "The principle that a verse which is unclear in one place is often clear in another."
+        },
+        {
+          "term": "Generality of the wording",
+          "definition": "The rule that when a verse was revealed about a particular event but its wording is general, the ruling is drawn from the general wording, not only from the event."
+        },
+        {
+          "term": "Sunnah",
+          "definition": "One of the sources that ground tafsir. The Prophet's practice explains and limits a general command."
+        },
+        {
+          "term": "Context",
+          "definition": "The arrangement of the text around a verse and the circumstances of its revelation. It does not change the wording, but it decides how the wording is heard."
+        },
+        {
+          "term": "Siyaq",
+          "definition": "The arrangement of the text around a verse."
+        },
+        {
+          "term": "Asbab al-nuzul",
+          "definition": "The events or questions that occasioned a verse. Under the principle of generality, an occasion explains the verse without confining it."
+        },
+        {
+          "term": "Translation",
+          "definition": "Something that is already someone's interpretation. It can mislead when one word carries more than one sense."
+        }
+      ],
+      "ur": [
+        {
+          "term": "تفسیر",
+          "definition": "قرآن کا مطلب سمجھنے کی باقاعدہ کوشش۔ یہ متن کی تلاوت جیسی چیز نہیں، اور نہ ہی اس کے بارے میں کوئی آزاد رائے ہے۔"
+        },
+        {
+          "term": "قواعدِ تفسیر",
+          "definition": "تفسیر کے اصول: وہ کلاسیکی علم جس نے قرآنی آیات کی تفسیر کے قواعد جمع کیے۔"
+        },
+        {
+          "term": "قرآن کی تفسیر قرآن سے",
+          "definition": "یہ اصول کہ جو آیت ایک جگہ واضح نہ ہو وہ اکثر کسی دوسری جگہ واضح ہوتی ہے۔"
+        },
+        {
+          "term": "الفاظ کا عموم",
+          "definition": "یہ قاعدہ کہ اگر کوئی آیت کسی خاص واقعے کے بارے میں نازل ہوئی ہو لیکن اس کے الفاظ عام ہوں، تو حکم عام الفاظ سے لیا جاتا ہے، صرف اس واقعے سے نہیں۔"
+        },
+        {
+          "term": "سنت",
+          "definition": "تفسیر کی بنیادوں میں سے ایک۔ نبی کریم ﷺ کا عمل کسی عام حکم کی وضاحت کرتا اور اسے محدود کرتا ہے۔"
+        },
+        {
+          "term": "سیاق و سباق",
+          "definition": "کسی آیت کے گرد متن کی ترتیب اور اس کے نزول کے حالات۔ یہ الفاظ کو نہیں بدلتا، لیکن یہ طے کرتا ہے کہ الفاظ کو کیسے سنا جائے۔"
+        },
+        {
+          "term": "سیاق",
+          "definition": "کسی آیت کے گرد متن کی ترتیب۔"
+        },
+        {
+          "term": "اسبابِ نزول",
+          "definition": "وہ واقعات یا سوالات جن کی وجہ سے کوئی آیت نازل ہوئی۔ عموم کے اصول کے تحت موقع آیت کی وضاحت کرتا ہے، اسے محدود نہیں کرتا۔"
+        },
+        {
+          "term": "ترجمہ",
+          "definition": "یہ خود کسی نہ کسی کی تفسیر ہوتا ہے۔ جب ایک لفظ کے ایک سے زیادہ معنی ہوں تو یہ گمراہ کر سکتا ہے۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Read",
+          "definition": "The first step from a verse to a lesson: read the verse or surah aloud once, placing each letter, so that you work from the text and not from a memory of it."
+        },
+        {
+          "term": "Translate",
+          "definition": "The second step: give each word its meaning and its grammar, and then a meaning-based rendering."
+        },
+        {
+          "term": "Check the context",
+          "definition": "The third step: read the verses around it and, where it is known, the occasion of its revelation. Ask what question or situation the verse answers."
+        },
+        {
+          "term": "Consult tafsir",
+          "definition": "The fourth step: see how the trusted commentaries read the text, and notice which principle of interpretation they follow."
+        },
+        {
+          "term": "Draw the lesson",
+          "definition": "The fifth step: state the theme and the practical lesson it offers, and say which verse carries it."
+        },
+        {
+          "term": "Theme",
+          "definition": "The message the text keeps returning to."
+        },
+        {
+          "term": "Key words",
+          "definition": "Words you look for to find a theme, noticing what repeats and reading the passage as one unit."
+        },
+        {
+          "term": "Moral lesson",
+          "definition": "The theme turned into a concrete duty. It must be traced to the theme, not bolted on."
+        },
+        {
+          "term": "Occasion",
+          "definition": "The occasion of a verse's revelation. It is a starting point for the verse's meaning, not a cage."
+        },
+        {
+          "term": "Principle of generality",
+          "definition": "The principle that a general wording reaches beyond its first occasion, while a specific wording stays where the wording stays."
+        }
+      ],
+      "ur": [
+        {
+          "term": "پڑھیں",
+          "definition": "آیت سے درس تک کا پہلا مرحلہ: آیت یا سورت کو ایک بار بلند آواز سے پڑھیں اور ہر حرف کو اس کی جگہ سے ادا کریں، تاکہ آپ متن سے کام کریں، اس کی یاد سے نہیں۔"
+        },
+        {
+          "term": "ترجمہ کریں",
+          "definition": "دوسرا مرحلہ: ہر لفظ کا معنی اور اس کے قواعد بتائیں، اور پھر بامحاورہ ترجمہ کریں۔"
+        },
+        {
+          "term": "سیاق دیکھیں",
+          "definition": "تیسرا مرحلہ: اس کے آس پاس کی آیات پڑھیں اور، جہاں معلوم ہو، اس کا شانِ نزول دیکھیں۔ پوچھیں کہ آیت کس سوال یا صورتحال کا جواب دیتی ہے۔"
+        },
+        {
+          "term": "تفسیر سے رجوع کریں",
+          "definition": "چوتھا مرحلہ: دیکھیں کہ معتبر تفاسیر متن کو کیسے پڑھتی ہیں، اور غور کریں کہ وہ تفسیر کے کس اصول پر چلتی ہیں۔"
+        },
+        {
+          "term": "درس اخذ کریں",
+          "definition": "پانچواں مرحلہ: مرکزی موضوع اور اس سے ملنے والا عملی درس بیان کریں، اور بتائیں کہ کون سی آیت اسے بیان کرتی ہے۔"
+        },
+        {
+          "term": "مرکزی موضوع",
+          "definition": "وہ پیغام جس کی طرف متن بار بار لوٹتا ہے۔"
+        },
+        {
+          "term": "کلیدی الفاظ",
+          "definition": "وہ الفاظ جنہیں مرکزی موضوع تلاش کرنے کے لیے دیکھا جاتا ہے، یہ غور کرتے ہوئے کہ کیا دہرایا جا رہا ہے اور حصے کو ایک اکائی کے طور پر پڑھتے ہوئے۔"
+        },
+        {
+          "term": "اخلاقی درس",
+          "definition": "وہ مرکزی موضوع جو ایک ٹھوس فرض بن جائے۔ اسے مرکزی موضوع تک واپس لے جا کر دکھانا ضروری ہے، اوپر سے جوڑا نہ جائے۔"
+        },
+        {
+          "term": "شانِ نزول",
+          "definition": "کسی آیت کے نزول کا موقع۔ یہ آیت کے معنی کا نقطۂ آغاز ہے، پنجرہ نہیں۔"
+        },
+        {
+          "term": "عموم کا اصول",
+          "definition": "یہ اصول کہ عام الفاظ اپنے پہلے موقع سے آگے پہنچتے ہیں، جبکہ خاص الفاظ وہیں رہتے ہیں جہاں الفاظ رہتے ہیں۔"
+        }
+      ]
+    }
+  }
+}

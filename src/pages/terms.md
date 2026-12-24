@@ -14,7 +14,7 @@ them. If you do not agree, please do not use the site.
 ## What textbook.com.pk is
 
 textbook.com.pk is a free, bilingual (English and Urdu) textbook collection and learning platform
-for teacher education (ADE, B.Ed Hons), teaching-licence aspirants and Grades 9-12. The content
+for teacher education (ADE, B.Ed Hons) and teaching-licence aspirants. The content
 follows the official scheme of studies and course guides. Creating an account is free.
 
 ## Using the content

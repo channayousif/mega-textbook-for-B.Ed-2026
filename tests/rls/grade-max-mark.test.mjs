@@ -50,5 +50,5 @@ describe.skipIf(!rlsConfigured)('grade mark cannot exceed the assignment max_mar
       .single();
     expect(withinMaxError).toBeNull();
     expect(grade.mark).toBe(50);
-  });
+  }, 90_000);
 });

@@ -429,7 +429,7 @@ html[data-high-contrast] .theme-doc-markdown a {
 .pagination-nav__link {
   padding: 1rem 1.25rem;
   border-radius: 10px;
-  border-color: var(--ifm-color-emphasis-300);
+  border-color: var(--control-border);
   transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
@@ -784,7 +784,7 @@ html[data-theme='dark'] .figure__img--dark {
   font-family: inherit;
   color: var(--ifm-font-color-base);
   background-color: var(--ifm-background-color);
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--control-border);
   border-radius: var(--ifm-button-border-radius, 6px);
   box-sizing: border-box;
 }
@@ -1138,7 +1138,7 @@ html[dir='rtl'] .sidebar-item--en:not(.sidebar-item--en .sidebar-item--en) > .me
 }
 .auth-frame__logo { width: 360px; max-width: 100%; height: auto; }
 .auth-frame__scene { width: 100%; max-width: 560px; height: auto; border-radius: 20px; box-shadow: 0 0 0 8px rgba(229, 163, 51, 0.9); }
-.auth-frame__tagline { margin: 0; font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.6rem; line-height: 2.6; color: #e5a333; }
+.auth-frame__tagline { margin: 0; font-family: var(--font-urdu-mark-nastaliq); font-size: 1.6rem; line-height: 2.6; color: #e5a333; }
 .auth-frame__form { flex: 0 1 560px; align-self: center; padding-inline: 48px; }
 @media (max-width: 996px) { .auth-frame__form { flex: 1 1 auto; padding-inline: var(--ifm-spacing-horizontal); } }
 @media (min-width: 997px) {
