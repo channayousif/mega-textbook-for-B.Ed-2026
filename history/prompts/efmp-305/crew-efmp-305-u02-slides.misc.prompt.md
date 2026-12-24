@@ -63,24 +63,23 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFMP-305 Unit 2 bilingual slide outline (13 outline slides plus the title slide, covering both topics, four placed schematic figures and a summary) and the English and Urdu .pptx decks, validated by all 14 content gates.
+Added the EFMP-305 Unit 2 bilingual slide outline (13 outline slides covering both topics, four placed figures and a summary) and its English and Urdu .pptx decks, plus PHR records, with all content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFMP-305 Unit 2 by opencode (attempt 1).
-- Tests: npm run check:content passed (14 gates).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 5 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFMP-305 Unit 2 slide outline and its English and Urdu PowerPoint decks, plus the PHR records.
+- Shipped / changed: Added the EFMP-305 Unit 2 bilingual slide outline (13 outline slides covering both topics, four placed figures and a summary) and its English and Urdu .pptx decks, plus PHR records, with all content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `scripts/build-studio-index.mjs` (without `--coverage`) still rewrote tracked `static/studio/flashcards/*.json`; restore them before committing.
-  - The deck uses all four placed schematics: fig-U2-1 and fig-U2-2 (topic 2.1), fig-U2-3 and fig-U2-4 (topic 2.2).
+  - `scripts/build-studio-index.mjs` (plain, not only `--coverage`) rewrites tracked `static/studio/flashcards/*.json`; restore them before committing. The EFMP-305 Unit 2 deck uses all four placed schematics: fig-U2-1 and fig-U2-2 (topic 2.1), fig-U2-3 and fig-U2-4 (topic 2.2).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
