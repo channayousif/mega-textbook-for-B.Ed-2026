@@ -1,0 +1,4 @@
+$ npm run check:docs-sync
+# started 2026-12-24T14:25:18Z at HEAD cee740a293dfadc73a8ce24058b04145d08eeb16
+✓ docs are in sync with the code constants
+# exit_code: 0
