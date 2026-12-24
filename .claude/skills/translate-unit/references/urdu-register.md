@@ -2,21 +2,29 @@
 
 ## Register
 
-**Academic-plain: درسی مگر عام فہم.** Constitution Article III.2. The reader is an entering
-B.Ed student, often the first in their family to reach this level, frequently reading Urdu
-more comfortably than English but not reading literary Urdu for pleasure.
+**Everyday Urdu** (owner, D-2026-0119, in place of "academic-plain"). Write what a Pakistani teacher
+would say to a class. The reader is an entering B.Ed student, often the first in their family to reach
+this level, frequently reading Urdu more comfortably than English but not reading literary Urdu for
+pleasure.
 
-- Not literary or archaic. No ornamental Persian or Arabic construction where a plain Urdu
-  word carries the meaning.
-- Not a calque of the English sentence. Urdu is verb-final; an English sentence rendered
-  clause-for-clause in English order is grammatical and unreadable. Restructure to natural
-  Urdu order, then check the meaning survived the move.
-- Not simplified. Academic-plain means plain **wording**, not reduced content. Dropping a
-  qualification to make a sentence flow is a semantic change and G5 will find it.
+- **Say the idea, do not translate the sentence.** Read the English paragraph, then write it fresh in
+  short, natural Urdu. Urdu is verb-final; a clause-for-clause rendering is grammatical and unreadable.
+- **Common words.** No rare Persian or Arabic coinage where people say something simpler.
+- **The English term in brackets, once.** The first time a technical term appears in a topic file, write
+  the Urdu term and then the English one: توجہ (attention). After that, the Urdu alone.
+- **Neutral address.** Phrase sentences so no gender is needed (`آپ یہ کریں`). Use the slash form
+  (`سکتا/سکتی`) only where the sentence cannot avoid it, such as "I can" checklist lines.
+- **Not less content.** Every fact, number, qualification, source and hedge crosses over. Dropping one to
+  make a sentence flow is a change of meaning and G5 will find it.
 
-The test: would a first-year B.Ed student in a Sindh government college read this once and
-understand it? If it needs a second pass because of the *language* rather than the *idea*, it
-is too ornate.
+The owner's approved sample (EFMP-301 Topic 4.1):
+
+> توجہ (attention) کا مطلب ہے ذہن کا انتخاب۔ ہر لمحے ہماری آنکھوں اور کانوں تک بہت سی باتیں پہنچتی ہیں، لیکن ذہن
+> ان میں سے چند ہی پر دھیان دیتا ہے۔ سیکھنا یہیں سے شروع ہوتا ہے: جس بات پر دھیان ہی نہ جائے، وہ یادداشت
+> (memory) تک نہیں پہنچتی۔
+
+The test: would a first-year B.Ed student in a Sindh government college read this once and understand it?
+If it needs a second pass because of the *language* rather than the *idea*, rewrite it.
 
 ## Terminology
 
@@ -32,9 +40,10 @@ is too ornate.
   curriculum owner, and the resolution updates the bank so later translators inherit it.
   Record your proposal in the handoff instead.
 
-Technical terms that have no settled Urdu form are handled one of two ways, consistently
-within a unit: transliterate, or give the Urdu with the English in parentheses on first use.
-Whichever you pick, do not alternate.
+A technical term with no settled Urdu form is transliterated, with the English in brackets on first
+use like any other term. Do not alternate between forms within a unit.
+
+`تشخیص` is assessment as a concept; `جانچ` is an ordinary check or test (D-2026-0119).
 
 `<Glossary>` keeps its English `term` attribute in both languages: it is a key into
 `glossary.json`, which carries `definition_ur` alongside `definition_en`. Translating the

@@ -7,7 +7,7 @@ description: >-
   `key_terms` block that `check:pipeline-gate` reads. Use when asked to "translate a unit",
   "do the Urdu version of EFMP-xxx Unit N", "run G4", "build the UR mirror", or to bring an
   existing Urdu mirror up to structural and semantic parity. Produces gate-passing,
-  academic-plain (درسی مگر عام فہم) Urdu bound to the frozen terminology bank, ready for an
+  everyday Urdu (D-2026-0119) bound to the frozen terminology bank, ready for an
   independent G5 review. Does not review its own output and never marks itself reviewed.
 ---
 
@@ -31,7 +31,7 @@ rubric is legitimate; deciding you have satisfied it is not yours to do.
 Turn one accepted English unit into its complete Urdu mirror under
 `i18n/ur/<plugin-dir>/current/…/<course>/unit-NN/`. Every English `.mdx` in the unit folder
 gets a same-named Urdu file with the same structure, the same components, the same figure
-IDs and the same assessment items, carrying the same meaning in academic-plain Urdu.
+IDs and the same assessment items, carrying the same meaning in everyday Urdu.
 
 **One skill, no sub-agent.** The read-baseline → translate → wire figures → run-gates →
 read-failure → fix loop needs the harness's own file tools and the gate cycle in the main
@@ -121,7 +121,7 @@ For each file, the invariant is: **an Urdu reader and an English reader reach th
 - **`<Figure>`.** Keep `id`, `kind`, `width`, `height`. Change `src` to the `.ur.svg` variant.
   Translate `alt` fully - the alt text is the figure for a screen-reader user, and G5 inspects
   it.
-- **Prose.** Academic-plain Urdu per `references/urdu-register.md`. Preserve hedges exactly:
+- **Prose.** Everyday Urdu per `references/urdu-register.md`. Preserve hedges exactly:
   "may" must not become "always". Preserve attribution and qualification on every cited claim,
   including any disclosure that a source could not be retrieved.
 
