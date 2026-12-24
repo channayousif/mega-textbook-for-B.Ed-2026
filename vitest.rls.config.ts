@@ -32,8 +32,11 @@ export default defineConfig({
     globalSetup: ['./tests/rls/_global-sweep.mjs'],
     // Policy failures surface as network/DB round-trips; the default 5s is tight
     // when the suite runs against a hosted project rather than a local stack.
-    testTimeout: 30_000,
-    hookTimeout: 30_000,
+    // 90 s, not 30 (2026-12-24): the database shares a 2-CPU host with the crew. When its disk is
+    // busy a healthy test takes 25 s, and one stalled past 30 s in three PRs that day. A slow answer
+    // is not a policy failure; every assertion is unchanged.
+    testTimeout: 90_000,
+    hookTimeout: 90_000,
     // Fixture users are shared state — parallel files would race on seeding.
     fileParallelism: false,
   },
