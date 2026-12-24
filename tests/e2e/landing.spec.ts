@@ -70,10 +70,11 @@ test('partner logos are 60px or taller, named, and announced once', async ({ pag
 });
 
 // #1001
-test('the homepage, catalogue and course pages describe themselves to search engines', async ({ page }) => {
+test('the homepage, catalogue and course pages describe themselves to search engines', async ({ request }) => {
+  // The served HTML, which is what a crawler reads; the tags are briefly redrawn while the page starts.
   const types = async (path: string) => {
-    await page.goto(path);
-    const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+    const html = await (await request.get(path)).text();
+    const blocks = Array.from(html.matchAll(/<script[^>]*application\/ld\+json[^>]*>(.*?)<\/script>/gs), (m) => m[1]);
     return blocks.flatMap((b) => { const j = JSON.parse(b); return j['@graph'] ?? [j]; }).map((j) => j['@type']);
   };
   for (const root of ['/', '/ur/']) expect(await types(root)).toEqual(expect.arrayContaining(['Organization', 'WebSite', 'FAQPage']));
