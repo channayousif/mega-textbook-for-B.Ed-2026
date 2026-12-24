@@ -6,31 +6,31 @@ English-only authoring from the approved content-spec subsections for Units 1, 2
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-01/G2/20261125T222230905Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-01/G2/20261224T171831154Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. The reviewer should check the Islamic material (Qur'an 96:1-5, 39:9; tarbiyah, ta'lim, ta'dib) with a qualified scholar, per content-spec drafting note 8 |
 | Unit 1 | G4 ur-translation | ▢ | | Complete five-page draft Urdu mirror and four localized SVG pairs (with derived dark variants) prepared from English cb9ff20cc; see reviews/unit-01/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Four English schematic SVGs (fig-U1-1 to fig-U1-4) and four Urdu schematic SVGs placed with derived dark variants; measure-figure-text clean; banner fig-U1-5 placed |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-02/G2/20261125T223817358Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-02/G2/20261224T171831461Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. The reviewer should check the Islamic material (Objectives Resolution, Qur'an 96:1-5 and 39:9, tarbiyah, ta'lim, ta'dib) with a qualified scholar, per content-spec drafting note 8 |
 | Unit 2 | G4 ur-translation | ▢ | | Complete five-page draft Urdu mirror and four localized SVG pairs (with derived dark variants) prepared from English 70e141423; see reviews/unit-02/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 2 | G5 ur-review | ▢ | | Awaiting independent review; authored concept labels also need checking |
 | Unit 2 | G6 assets | ▣ | | Four English schematic SVGs (fig-U2-1 to fig-U2-4) and four Urdu schematic SVGs placed with derived dark variants; measure-figure-text clean; banner fig-U2-5 placed |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-03/G2/20261127T235736825Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-03/G2/20261224T171831769Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. The reviewer should check the Islamic material (Ibn Khaldun's Muqaddimah, Iqbal's Khudi and educational poetry) with a qualified scholar, per content-spec drafting note 8 |
 | Unit 3 | G4 ur-translation | ▢ | | Complete nine-page draft Urdu mirror and twelve localized SVG pairs (with derived dark variants) prepared from English b7417e1e0; see reviews/unit-03/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 3 | G5 ur-review | ▢ | | Awaiting independent review; authored concept labels also need checking |
 | Unit 3 | G6 assets | ▣ | | Twelve English schematic SVGs (fig-U3-1 to fig-U3-12) and twelve Urdu schematic SVGs placed with derived dark variants; measure-figure-text clean; banner fig-U3-13 placed |
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-04/G2/20261126T033633882Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-04/G2/20261224T171832070Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. The reviewer should check the Islamic material (Surah Al-Alaq, the Hadith on knowledge, the Charter of Medina, the Last Sermon, As-Suffa) with a qualified scholar, per content-spec drafting note 8 |
 | Unit 4 | G4 ur-translation | ▢ | | Complete six-page draft Urdu mirror and six localized SVG pairs (with derived dark variants) prepared from English 9a7d5630d; see reviews/unit-04/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 4 | G5 ur-review | ▢ | | Awaiting independent review; authored concept labels also need checking |
 | Unit 4 | G6 assets | ▣ | | Six English schematic SVGs (fig-U4-1 to fig-U4-6) and six Urdu schematic SVGs placed with derived dark variants; measure-figure-text clean; banner fig-U4-7 placed |
 | Unit 4 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-05/G2/20261126T035315531Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/efmp-409/reviews/unit-05/G2/20261224T171832446Z-gates.json |
 | Unit 5 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
 | Unit 5 | G4 ur-translation | ▢ | | Complete six-page draft Urdu mirror and six localized SVG pairs (with derived dark variants) prepared from English 63cfa5fd3; see reviews/unit-05/G4/translation-handoff.md; key_terms bound to terminology.csv; heading parity exact; zero em dash; translation_status stays draft pending independent G5 |
 | Unit 5 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
