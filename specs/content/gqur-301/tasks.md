@@ -121,7 +121,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 15 | G6 assets | ▢ | | |
 | Unit 15 | G7 publish | ▢ | | |
 | Unit 16 | G1 unit-spec | ▢ | | guide Chapter 16; intake re-evaluation advised (D-2026-0070) |
-| Unit 16 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-16/G2/20261128T011309458Z-gates.json |
+| Unit 16 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-16/G2/20261224T005421521Z-gates.json |
 | Unit 16 | G3 en-review | ▢ | | Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 16 | G4 ur-translation | ▢ | | Complete six-page draft mirror and six Urdu SVG pairs prepared from 89d7c508; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Handoff: reviews/unit-16/translation-validation/handoff.md |
 | Unit 16 | G5 ur-review | ▢ | | |
@@ -246,3 +246,5 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 12 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 13 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 14 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 11 | G3 en-review | ▣ | agent:claude-g3-reviewer | Advisory escalation (cycle 2, unsigned): specs/content/gqur-301/reviews/unit-11/G3/fc59e13d-577b-490f-862b-e5877cacaef6.json; all earlier content findings verified fixed (RRQ 10 now 2.75) and production render inspected; new blocking: F1 fig-U11-6 shows empty desks beside boys who have no seat and its alt repeats the error, F2 RRQ 9 second mark conflicts with its stem and model answer; still open: G1 under D-2026-0070 and unbound Lane Ch. 5 and 7 and OpenStax 4.3 and 6.1 passages. ADR-0019 cycle limit reached; a further cycle needs owner authorisation. G3 stays open. |
+| Unit 12 | G3 en-review | ▣ | agent:agy2-g3-reviewer | Advisory escalation (cycle 2): specs/content/gqur-301/reviews/unit-12/G3/85285d84-ca7c-468e-bbce-eed9b3cd5850.json; prior F1-F6 (Topic 12.2 data/plot, RRQ 6/8 & ERQ 2/5, fig-U12-1 overlap, Topic 12.1 Analyze & bivariate/strength definitions) and live render inspection (SHA fb77c41d283f7f0ae6be4deb7006c2a33772b6fb, 0 defects; 16 SVG variants pass measure-figure-text.mjs) verified resolved; coverage, assessment, accessibility, readability, pedagogy pass; escalated on open G1 under D-2026-0070, missing bound Lane Ch. 4 and OpenStax Ch. 12 excerpts (plus lock2008 format), and unsupplied author_run_id. G3 remains open and unsigned. |

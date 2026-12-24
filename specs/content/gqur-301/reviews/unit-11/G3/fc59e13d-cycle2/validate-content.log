@@ -1,0 +1,4 @@
+$ npm run validate:content
+commit: 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+✓ Content validation passed.
+exit_code: 0

@@ -1,0 +1,4 @@
+$ npm run check:no-answer-keys
+commit: 8d934c86e32a8e05a28768ec93f36eeebc1fea87
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content).
+exit_code: 0
