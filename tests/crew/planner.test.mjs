@@ -128,6 +128,15 @@ test('a repaired revise is re-reviewed while ADR-0019 leaves a cycle, then waits
   assert.deepEqual(stagesFor(unit(), escalated(true)), ['review_en']);
 });
 
+test('a second-cycle revise whose repairs row names the first report plans repair_en (2026-W51 M5)', async () => {
+  const { repairsApplied } = await import('../../scripts/crew/review-facts.mjs');
+  const [r1, r2] = ['reviews/unit-01/G3/r1.json', 'reviews/unit-01/G3/r2.json'];
+  const g3Repaired = repairsApplied(`| Unit 1 | G3 en-review | advisory: revise; repairs applied for ${r1} |`, r2, [r1, r2]);
+  const second = facts({ g3Report: { disposition: 'revise' }, g3Repaired, g3Cycles: 2 });
+  assert.deepEqual(stagesFor(unit(), second), ['repair_en']);
+  assert.equal(awaitingG3(unit(), second), false, 'not offered to the owner unrepaired');
+});
+
 test('mirrorComplete compares page names only', () => {
   assert.equal(mirrorComplete(['index.mdx', 'topic-01.mdx', '_category_.json'], ['index.mdx', 'topic-01.mdx']), true);
   assert.equal(mirrorComplete(['index.mdx', 'topic-01.mdx'], ['index.mdx']), false);

@@ -47,3 +47,15 @@ test('corpus briefs ask for the CI-font SVG check and a G2 refresh after unit-sc
   const task = STAGE_TASK.refresh_figures({ course: 'EFPG-402', unit: 2 });
   assert.ok(task.includes('`node scripts/measure-figure-text.mjs <every changed svg>` and again with `--ci-fonts` until both exit 0'));
 });
+
+test('review briefs ask for no tracker row and carry the unit\'s last commit (2026-W51 M5)', async () => {
+  const { STAGE_TASK } = await import('../../scripts/crew/crew.mjs');
+  for (const stage of ['review_en', 'review_ur']) {
+    const task = STAGE_TASK[stage]({ course: 'EFMP-408', unit: 3 });
+    assert.doesNotMatch(task, /tracker row/);
+    assert.match(task, /do not edit the tracker/);
+    assert.match(task, /provenance: the unit's last commit is commit:[0-9a-f]{40}\./);
+    // No unit on disk means git gives none, and the sentence is left out.
+    assert.doesNotMatch(STAGE_TASK[stage]({ course: 'ZZZZ-999', unit: 1 }), /provenance/);
+  }
+});

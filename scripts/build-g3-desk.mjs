@@ -21,7 +21,7 @@ import { walkUnits } from './lib/content-roots.mjs';
 import { loadTracker } from './lib/tracker-rows.mjs';
 import { inputManifest, dirtyInputs } from './lib/review-evidence.mjs';
 import { deskUnit, manifestDigest, pickLatestReport } from './lib/g3-desk.mjs';
-import { illustrationFacts, g3UnitChanges, gateJsonEntries } from './crew/review-facts.mjs';
+import { illustrationFacts, g3UnitChanges, gateJsonEntries, gateReportFiles } from './crew/review-facts.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const pad = (n) => String(n).padStart(2, '0');
@@ -30,8 +30,10 @@ const readJson = (path) => JSON.parse(readFileSync(join(ROOT, path), 'utf8'));
 function latestG3(course, unit) {
   const rel = `specs/content/${course.toLowerCase()}/reviews/unit-${pad(unit)}/G3`;
   // Same listing as the crew planner: reports in G3/ and one folder down (2026-W46 M5).
-  const latest = pickLatestReport(gateJsonEntries(join(ROOT, rel), { prefix: rel }));
-  return latest ? { report: latest, path: latest.file } : { report: null, path: null };
+  const entries = gateJsonEntries(join(ROOT, rel), { prefix: rel });
+  const latest = pickLatestReport(entries);
+  const reportFiles = gateReportFiles(entries);
+  return latest ? { report: latest, path: latest.file, reportFiles } : { report: null, path: null, reportFiles };
 }
 
 function unitTitle(dir) {
@@ -52,7 +54,7 @@ for (const c of status.courses) {
     if (!u.authored) continue;
     const label = `Unit ${u.unit_no}`;
     const rows = tracker.filter((r) => r.unit === label && r.stage.startsWith('G3'));
-    const { report, path } = latestG3(c.course_code, u.unit_no);
+    const { report, path, reportFiles } = latestG3(c.course_code, u.unit_no);
     const assessment = contentIndex.find((e) => e.course_code === c.course_code && e.unit_no === u.unit_no && e.kind === 'assessment');
     const dir = dirs.get(`${c.course_code}#${u.unit_no}`);
     let digest = null;
@@ -76,7 +78,7 @@ for (const c of status.courses) {
       g3UnitChanges: u.gates.G3 === 'done' ? [] : g3UnitChanges(ROOT, c.course_code, u.unit_no, report),
     };
     units.push(deskUnit({
-      course: c.course_code, u, report, reportPath: path, rows, digest, dirty, facts,
+      course: c.course_code, u, report, reportPath: path, reportFiles, rows, digest, dirty, facts,
       index: {
         title: dir ? unitTitle(dir.unitDir) : null,
         permalink: assessment ? assessment.permalink.replace(/unit-assessment$/, '') : null,

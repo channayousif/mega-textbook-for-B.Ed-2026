@@ -4,8 +4,9 @@
  * crew.mjs (what the crew plans) and build-g3-desk.mjs (what the desk offers), so both see the
  * same unit state.
  */
+import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import { readManifest } from '../lib/figure-manifest.mjs';
 import { inputManifest } from '../lib/review-evidence.mjs';
 import { figureBacklog, unitScopedChanges } from './planner.mjs';
@@ -39,6 +40,50 @@ export function gateJsonEntries(dir, { prefix = dir } = {}) {
     }
   }
   return out;
+}
+
+/** The report files among `gateJsonEntries`: the ones `pickLatestReport` chooses from. */
+export function gateReportFiles(entries) {
+  return entries.filter((e) => e.json && typeof e.json.disposition === 'string').map((e) => e.file);
+}
+
+/** True when a `.json` path written in a tracker row means this report file. */
+function namesReport(token, file) {
+  const inGate = (path) => path.split(/(?:^|\/)G[35]\//).at(-1);
+  // A path through the gate folder must agree below it; a bare file name matches by name.
+  return /(^|\/)G[35]\//.test(token) ? inGate(token) === inGate(file) : basename(token) === basename(file);
+}
+
+/**
+ * True when a tracker row records repairs of the latest report. The planner and the sign-off desk
+ * share this rule.
+ *
+ * 2026-W51 M5: any "repairs applied" row counted, so after a cycle-1 repair a second-cycle report
+ * read as repaired (EFMP-408 U3 and U6, EFPG-402 U4, U6 and U7, GCCE-400 U4). A row that names
+ * only an older report of the unit is not a repair of the latest one; a row that names the latest
+ * report, or no report at all, is.
+ *
+ * @param {string} rowText  the unit's newest G3 tracker row
+ * @param {string|null} latest  the latest report's file
+ * @param {string[]} reports  every report file of the gate (`gateReportFiles`)
+ */
+export function repairsApplied(rowText, latest, reports = []) {
+  if (!/repairs applied/i.test(rowText || '')) return false;
+  if (!latest) return true;
+  const tokens = String(rowText).match(/[\w./-]+\.json\b/g) ?? [];
+  if (tokens.some((t) => namesReport(t, latest))) return true;
+  return !tokens.some((t) => reports.some((file) => namesReport(t, file)));
+}
+
+/**
+ * The last commit that touched `path`, or null when git gives none. A review brief carries it as
+ * author provenance (2026-W51 M5): 18 of 39 reports had a finding because the brief named no
+ * author run. Only the commit id is passed on, never its message or a producer's note.
+ */
+export function lastCommit(root, path) {
+  const r = spawnSync('git', ['-C', root, 'log', '-1', '--format=%H', '--', path], { encoding: 'utf8' });
+  const sha = r.status === 0 ? r.stdout.trim() : '';
+  return /^[0-9a-f]{40}$/.test(sha) ? sha : null;
 }
 
 /** `hasBanner` (the ADR-0029 `unit-NN.banner.md` sidecar exists) and the figure backlog. */
