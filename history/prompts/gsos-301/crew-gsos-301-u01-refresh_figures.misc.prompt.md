@@ -36,7 +36,7 @@ Redrew the six Unit 1 schematics as layered SVGs with named nodes and edges, reb
 ## Outcome
 
 - ✅ Impact: Unit 1 schematics meet the layered drawing standard; labels fit their shapes.
-- 🧪 Tests: text geometry (both font sets) and svg-style pass; check:content run after this record.
+- 🧪 Tests: text geometry (both font sets) and svg-style pass; check:content passes (14 gates).
 - 📁 Files: 24 SVG files, tracker, G2 evidence.
 - 🔁 Next prompts: fresh independent G3 run.
 - 🧠 Reflection: the text measure does not catch text that starts outside every rect, so renders were read.
@@ -51,6 +51,6 @@ Redrew the six Unit 1 schematics as layered SVGs with named nodes and edges, reb
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: first layout had edge-to-edge English labels in two figures, fixed after rendering.
-- Graders run and results (PASS/FAIL): measure-figure-text PASS, check:svg-style PASS.
+- Graders run and results (PASS/FAIL): measure-figure-text PASS, check:svg-style PASS, check:content PASS.
 - Prompt variant (if applicable): none.
 - Next experiment (smallest change to try): have the measure script check text against node rects by group.
