@@ -7,7 +7,6 @@
       "Bash(curl:*/gate*)",
       "Bash(*approvals.jsonl*)",
       "Edit(episodes/**/approvals.jsonl)",
-      "Write(episodes/**/approvals.jsonl)",
       "Read(~/.kaggle/kaggle.json)"
     ]
   }
