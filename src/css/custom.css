@@ -52,6 +52,22 @@ html[dir='rtl'] {
   font-family: var(--ifm-font-family-base);
 }
 
+/* Nastaliq body text needs at least 2.0 (#996). App screens keep their own compact leading. */
+html[dir='rtl']:not(.app-page) {
+  --ifm-line-height-base: 2.2;
+  --ifm-heading-line-height: 2.6; /* a wrapped Nastaliq heading reaches 2.55em of ink */
+}
+
+/* The reading column sets its own English heading leading below; Urdu needs the taller one, with less space around it. */
+html[dir='rtl'] .theme-doc-markdown :is(h1, h2, h3, h4) {
+  line-height: 2.6;
+}
+html[dir='rtl'] .theme-doc-markdown > h2,
+html[dir='rtl'] .topic-section > h2 {
+  margin-top: 2rem;
+  padding-top: 0.5rem;
+}
+
 html[dir='rtl'] .markdown {
   line-height: 2.2; /* Nastaliq glyphs stack; needs generous leading */
   /* text-align uses the logical 'start' (right in RTL): a physical 'right'
@@ -269,7 +285,7 @@ html[data-theme='dark'] {
   margin-inline-start: 0.35rem;
   padding: 0 0.55rem;
   border-radius: 999px;
-  font-size: 0.78em;
+  font-size: max(0.78em, 0.875rem);
   font-style: normal;
   font-weight: 600;
   line-height: 1.7;
@@ -364,7 +380,7 @@ html[data-theme='dark'] .answer-note > summary {
 .answer-note__status {
   display: block;
   min-height: 1.2em;
-  font-size: 0.8em;
+  font-size: 0.875rem;
   color: var(--ifm-color-emphasis-700);
 }
 
@@ -441,7 +457,7 @@ html[data-high-contrast] .theme-doc-markdown a {
 .pagination-nav__sublabel {
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
 }
 
 .pagination-nav__label {
@@ -572,7 +588,7 @@ html[data-theme='dark'] .print-handout {
 }
 .bloom-tag {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   padding: 0.1rem 0.5rem;
   border-radius: 999px;
   background: #e2e8f0;
@@ -739,7 +755,7 @@ html[data-theme='dark'] .markdown table[data-scrollable='true'] {
 .figure__credit {
   display: inline-block;
   margin-inline-start: 0.5rem;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   letter-spacing: 0.02em;
   color: var(--ifm-color-content-secondary);
 }
@@ -1068,8 +1084,8 @@ html[dir='rtl'] .sidebar-item--en:not(.sidebar-item--en .sidebar-item--en) > .me
   padding: 0 0.3rem;
   border: 1px solid var(--ifm-color-emphasis-400);
   border-radius: 4px;
-  font-size: 0.65rem;
-  line-height: 1.4;
+  font-size: 0.875rem;
+  line-height: 1.2;
   color: var(--ifm-color-emphasis-700);
 }
 
@@ -1215,7 +1231,7 @@ html[dir='rtl'] .self-check--inline .self-check__list > li { padding: 0.9rem 3.2
 /* Feature 034 T035 (#822): full-size figure viewer (src/components/FigureZoom.tsx). */
 .figure__zoom { display: none; }
 @media (max-width: 760px) {
-  .figure__zoom { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-inline-start: auto; padding: 4px 12px; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 999px; background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+  .figure__zoom { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-inline-start: auto; padding: 4px 12px; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 999px; background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer; }
 }
 .figure-zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--ifm-background-color); }
 .figure-zoom::backdrop { background: rgb(0 0 0 / .6); }
@@ -1224,3 +1240,24 @@ html[dir='rtl'] .self-check--inline .self-check__list > li { padding: 0.9rem 3.2
 .figure-zoom__frame { overflow: auto; height: calc(100dvh - 60px); padding: 8px; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y pinch-zoom; }
 .figure-zoom__frame img { display: block; max-width: none; height: auto; }
 @media print { .figure__zoom, .figure-zoom { display: none !important; } }
+
+/* Spec 039 T006 (#992): 24px targets and 14px text on reading pages. Swept by tests/e2e/reading-polish.spec.ts. */
+.markdown .task-list-item input[type='checkbox'] { width: 24px; height: 24px; vertical-align: middle; accent-color: var(--ifm-color-primary); }
+html.plugin-docs .button--sm { font-size: 0.875rem; }
+.table-of-contents { font-size: 0.875rem; }
+.table-of-contents__link { display: block; min-height: 24px; padding-block: 2px; }
+.footer__link-item { display: inline-block; min-width: 24px; min-height: 24px; }
+.navbar__items .dropdown > .navbar__link { min-height: 24px; }
+.navbar-sidebar :is(.navbar-sidebar__close, .navbar-sidebar__brand button) { min-width: 44px; min-height: 44px; }
+
+/* Spec 039 T011 (#997): the phone drawer. */
+.navbar-sidebar .menu__link { min-height: 44px; }
+.navbar-sidebar .menu__link[lang='ur'] { font-family: var(--font-urdu-mark-naskh); }
+.navbar-sidebar .menu__link.navbar-cta { justify-content: center; margin-block-start: 0.75rem; border-radius: 999px; background: var(--ifm-color-primary); color: #fff; font-weight: 700; }
+.navbar-sidebar .menu__link.navbar-cta:hover { background: var(--ifm-color-primary-dark); color: #fff; }
+html[data-theme='dark'] .navbar-sidebar .menu__link.navbar-cta { color: var(--brand-teal); }
+.drawer-search { display: flex; gap: 0.4rem; margin-block-end: 0.75rem; }
+.drawer-search input { flex: 1; min-width: 0; min-height: 44px; padding: 0.35rem 0.9rem; border: 1px solid var(--control-border); border-radius: 999px; background: var(--ifm-background-color); color: var(--ifm-font-color-base); font: inherit; font-size: 1rem; }
+.drawer-search button { display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--ifm-color-primary); color: #fff; cursor: pointer; }
+html[data-theme='dark'] .drawer-search button { color: var(--brand-teal); }
+.drawer-search :is(input, button):focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }

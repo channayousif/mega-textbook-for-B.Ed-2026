@@ -20,6 +20,7 @@ import { SCENES, type SceneId } from '@site/src/components/landing/scenes';
 import ReturningStrip from '@site/src/components/landing/ReturningStrip';
 import StepsEdge from '@site/src/components/landing/StepsEdge';
 import ClimbArt from '@site/src/components/landing/ClimbArt';
+import { PassageLanguageToggle } from '@site/src/components/LanguageToggle';
 import s from '@site/src/components/landing/landing.module.css';
 import NewsTicker from '@site/src/components/NewsTicker';
 import HomeTeasers from '@site/src/components/landing/HomeTeasers';
@@ -145,10 +146,7 @@ export default function Home(): React.ReactElement {
               <div className={s.heroCard}>
                 <div className={s.heroCardHead}>
                   <p className={s.meta}>{c.card_k} · {c.card_min}</p>
-                  <div className={s.seg} role="group" aria-label={c.aria_lang}>
-                    <button type="button" lang="en" aria-pressed={lang === 'en'} onClick={() => setLang('en')}>English</button>
-                    <button type="button" lang="ur" aria-pressed={lang === 'ur'} onClick={() => setLang('ur')}>اردو</button>
-                  </div>
+                  <PassageLanguageToggle lang={lang} onChange={setLang} label={c.aria_lang} />
                 </div>
                 {lang === 'en' ? (
                   <div lang="en" dir="ltr"><p className={s.passageTitle}>{c.card_t_en}</p><p className={s.small}>{c.p_en}</p></div>

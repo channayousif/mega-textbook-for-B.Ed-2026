@@ -3,6 +3,7 @@ import NavbarAuthWidget from '@site/src/components/NavbarAuthWidget';
 import DashboardNavLink from '@site/src/components/DashboardNavLink';
 import TeacherDashboardNavLink from '@site/src/components/TeacherDashboardNavLink';
 import MobileTopBarWidgets from '@site/src/components/MobileTopBarWidgets';
+import DrawerSearch from '@site/src/components/DrawerSearch';
 import LanguageToggleNavbarItem from '@site/src/components/LanguageToggleNavbarItem';
 
 /**
@@ -19,5 +20,6 @@ export default {
   'custom-dashboardLink': DashboardNavLink,
   'custom-teacherDashboardLink': TeacherDashboardNavLink,
   'custom-mobileTopBar': MobileTopBarWidgets,
+  'custom-drawerSearch': DrawerSearch,
   'custom-languageToggle': LanguageToggleNavbarItem,
 };

@@ -5612,3 +5612,17 @@ and "Yes, planned".
 ADR amendment itself still needs the owner's consent (`/sp.adr`) and is not written here. Spec 001
 FR-006 and SC-004 (search in both languages, placeholders excluded, 95% of searches find the page) still
 apply and are checked in the PR.
+
+---
+
+## D-2026-0117 - The Urdu top bar keeps the English positions
+
+**Date:** 2026-12-24. **Decided by:** the owner (board-direct).
+
+**Context:** on 2026-07-19 the owner ruled that the top bar and course sidebar stay where they are on the
+English site, so controls do not move when a reader switches language. The November UX audit (#996, spec
+039 FR-008) asked for the top bar to be mirrored on `/ur/`. Asked which should stand, the owner answered
+"Keep July ruling".
+
+**Decision:** the Urdu top bar and course sidebar are not mirrored. The menus and text inside them still
+read right to left. FR-008 and task T010 are amended to match; the rest of #996 goes ahead.
