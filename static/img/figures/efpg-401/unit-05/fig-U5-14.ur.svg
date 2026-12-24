@@ -33,19 +33,19 @@
   <text class="sh" x="630" y="110" text-anchor="middle">سیاق</text>
   <text class="small" x="630" y="134" text-anchor="middle">تصویر صورت کو ایسا معنی</text>
   <text class="small" x="630" y="152" text-anchor="middle">دیتی ہے جو نظر آئے</text>
-  <text class="small" x="630" y="170" text-anchor="middle">توجہ: معنی</text>
+  <text class="small" x="630" y="170" text-anchor="middle">&#x2067;توجہ: معنی&#x2069;</text>
 
   <rect class="panel-b" x="300" y="80" width="180" height="100" rx="4"/>
   <text class="sh" x="390" y="110" text-anchor="middle">کام</text>
   <text class="small" x="390" y="134" text-anchor="middle">شاگرد حقیقی مقصد کے لیے</text>
   <text class="small" x="390" y="152" text-anchor="middle">صورت کا انتخاب کرتے ہیں</text>
-  <text class="small" x="390" y="170" text-anchor="middle">توجہ: استعمال</text>
+  <text class="small" x="390" y="170" text-anchor="middle">&#x2067;توجہ: استعمال&#x2069;</text>
 
   <rect class="panel-c" x="60" y="80" width="180" height="100" rx="4"/>
   <text class="sh" x="150" y="110" text-anchor="middle">جانچ</text>
   <text class="small" x="150" y="134" text-anchor="middle">استاد دیکھتا ہے کہ آیا</text>
   <text class="small" x="150" y="152" text-anchor="middle">صورت درست استعمال ہوئی</text>
-  <text class="small" x="150" y="170" text-anchor="middle">توجہ: استعمال</text>
+  <text class="small" x="150" y="170" text-anchor="middle">&#x2067;توجہ: استعمال&#x2069;</text>
 
   <line class="stroke" x1="540" y1="130" x2="480" y2="130" marker-end="url(#arrow)"/>
   <line class="stroke" x1="300" y1="130" x2="240" y2="130" marker-end="url(#arrow)"/>

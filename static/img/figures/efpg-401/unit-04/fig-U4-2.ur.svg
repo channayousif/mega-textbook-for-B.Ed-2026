@@ -21,8 +21,8 @@
   <!-- Table Header -->
   <rect class="panel" x="30" y="72" width="720" height="36" rx="4"/>
   <text class="sh" x="735" y="96" text-anchor="end">پہلو</text>
-  <text class="sh" x="525" y="96" text-anchor="end">استنباطی (پہلے اصول)</text>
-  <text class="sh" x="270" y="96" text-anchor="end">استقرائی (پہلے مثالیں)</text>
+  <text class="sh" x="525" y="96" text-anchor="end">&#x2067;استنباطی (پہلے اصول)&#x2069;</text>
+  <text class="sh" x="270" y="96" text-anchor="end">&#x2067;استقرائی (پہلے مثالیں)&#x2069;</text>
 
   <!-- Row 1: Starting point -->
   <rect class="panel-a" x="30" y="116" width="720" height="64" rx="4"/>

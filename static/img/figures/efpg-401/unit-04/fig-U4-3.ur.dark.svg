@@ -33,7 +33,7 @@
 
   <!-- Step 1: Notice (Top Right) -->
   <rect class="panel-a" x="400" y="72" width="340" height="130" rx="8"/>
-  <text class="sh" x="570" y="98" text-anchor="middle">1. غور کرنا (Notice)</text>
+  <text class="sh" x="570" y="98" text-anchor="middle">&#x2067;1. غور کرنا (Notice)&#x2069;</text>
   <line class="grid" x1="415" y1="108" x2="725" y2="108"/>
   <text class="body" x="720" y="130" text-anchor="end">بامعنی سیاق میں ساخت کو دیکھنا</text>
   <text class="body" x="720" y="152" text-anchor="end">یا سننا</text>
@@ -41,7 +41,7 @@
 
   <!-- Step 2: Understand (Top Left) -->
   <rect class="panel-b" x="40" y="72" width="340" height="130" rx="8"/>
-  <text class="sh" x="210" y="98" text-anchor="middle">2. فہم حاصل کرنا (Understand)</text>
+  <text class="sh" x="210" y="98" text-anchor="middle">&#x2067;2. فہم حاصل کرنا (Understand)&#x2069;</text>
   <line class="grid" x1="55" y1="108" x2="365" y2="108"/>
   <text class="body" x="360" y="130" text-anchor="end">ساخت کی صورت، معنی اور استعمال</text>
   <text class="body" x="360" y="152" text-anchor="end">کو اچھی طرح سمجھنا</text>
@@ -49,7 +49,7 @@
 
   <!-- Step 3: Practise in control (Bottom Left) -->
   <rect class="panel-c" x="40" y="222" width="340" height="130" rx="8"/>
-  <text class="sh" x="210" y="248" text-anchor="middle">3. محدود مشق (Practise in control)</text>
+  <text class="sh" x="210" y="248" text-anchor="middle">&#x2067;3. محدود مشق (Practise in control)&#x2069;</text>
   <line class="grid" x1="55" y1="258" x2="365" y2="258"/>
   <text class="body" x="360" y="280" text-anchor="end">طے شدہ ساخت کے ساتھ محدود</text>
   <text class="body" x="360" y="302" text-anchor="end">اور پابند مشقیں مکمل کرنا</text>
@@ -57,7 +57,7 @@
 
   <!-- Step 4: Use freely (Bottom Right) -->
   <rect class="panel-d" x="400" y="222" width="340" height="130" rx="8"/>
-  <text class="sh" x="570" y="248" text-anchor="middle">4. آزادانہ استعمال (Use freely)</text>
+  <text class="sh" x="570" y="248" text-anchor="middle">&#x2067;4. آزادانہ استعمال (Use freely)&#x2069;</text>
   <line class="grid" x1="415" y1="258" x2="725" y2="258"/>
   <text class="body" x="720" y="280" text-anchor="end">کسی حقیقی ابلاغی کام میں ساخت</text>
   <text class="body" x="720" y="302" text-anchor="end">کا بامقصد استعمال کرنا</text>

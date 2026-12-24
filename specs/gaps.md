@@ -1769,7 +1769,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## EFMP-302 Unit 4 (TEX-30) - fig-U4-12 raster illustration contradicts prompt
 
-**Status:** `open`
+**Status:** `resolved` 2026-12-24 (owner: the picture stays; the prompt on file now says the front, as drawn)
 **Reported by:** Antigravity (G3 review cycle 1)
 **Date:** 2026-10-04
 

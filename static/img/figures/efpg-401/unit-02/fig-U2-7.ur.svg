@@ -31,17 +31,17 @@
   <text class="sh" x="660" y="280" text-anchor="middle">ترجمہ</text>
   <text class="body" x="660" y="302" text-anchor="middle">مادری زبان کا مطلب</text>
   <text class="body" x="660" y="320" text-anchor="middle">آخری مدد کے طور پر</text>
-  <path class="stroke-a" d="M 570 110 L 500 175"/>
+  <path class="stroke-d" d="M 570 110 L 500 175"/>
   <polygon class="ah" points="503,168 495,178 506,180"/>
-  <path class="stroke-b" d="M 570 200 L 500 200"/>
+  <path class="stroke-a" d="M 570 200 L 500 200"/>
   <polygon class="ah" points="504,195 495,200 504,205"/>
-  <path class="stroke-c" d="M 570 290 L 500 225"/>
+  <path class="stroke-b" d="M 570 290 L 500 225"/>
   <polygon class="ah" points="506,220 495,222 503,232"/>
-  <path class="stroke-d" d="M 210 110 L 280 175"/>
+  <path class="stroke-a" d="M 210 110 L 280 175"/>
   <polygon class="ah" points="277,168 285,178 274,180"/>
-  <path class="stroke-a" d="M 210 200 L 280 200"/>
+  <path class="stroke-b" d="M 210 200 L 280 200"/>
   <polygon class="ah" points="276,195 285,200 276,205"/>
-  <path class="stroke-b" d="M 210 290 L 280 225"/>
+  <path class="stroke-c" d="M 210 290 L 280 225"/>
   <polygon class="ah" points="274,220 285,222 277,232"/>
   <text class="wm" x="768" y="390" text-anchor="end" aria-hidden="true">textbook.com.pk</text>
 </svg>

@@ -27,7 +27,7 @@
   <text class="th" x="580" y="78" text-anchor="end">اسلامی فقہی بنیاد</text>
 
   <rect class="panel" x="20" y="50" width="280" height="45" rx="8" />
-  <text class="th" x="290" y="78" text-anchor="end">پاکستان کا 1973 کا آئین</text>
+  <text class="th" x="290" y="78" text-anchor="end">&#x2067;پاکستان کا 1973 کا آئین&#x2069;</text>
 
   <!-- Row 1: Freedom of Conscience -->
   <rect class="cell" x="600" y="105" width="160" height="65" rx="6" />
@@ -35,11 +35,11 @@
   <text class="support" x="750" y="152" text-anchor="end">عقیدے کی آزادی</text>
 
   <rect class="cell" x="310" y="105" width="280" height="65" rx="6" />
-  <text class="support" x="580" y="132" text-anchor="end">دین میں کوئی جبر نہیں (2:256)؛</text>
+  <text class="support" x="580" y="132" text-anchor="end">&#x2067;دین میں کوئی جبر نہیں (&#x2066;2:256&#x2069;)؛&#x2069;</text>
   <text class="support" x="580" y="152" text-anchor="end">غیر مسلم اپنے عقیدے اور رسوم میں آزاد ہیں</text>
 
   <rect class="cell" x="20" y="105" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="132" text-anchor="end">آرٹیکل 20: ہر شہری کو اپنے مذہب پر عمل</text>
+  <text class="support" x="290" y="132" text-anchor="end">&#x2067;آرٹیکل 20: ہر شہری کو اپنے مذہب پر عمل&#x2069;</text>
   <text class="support" x="290" y="152" text-anchor="end">کرنے اور اس کی اشاعت کا بنیادی حق حاصل ہے</text>
 
   <!-- Row 2: Educational Safeguards -->
@@ -52,7 +52,7 @@
   <text class="support" x="580" y="222" text-anchor="end">کی ممانعت؛ مذہبی و داخلی خودمختاری کا تحفظ</text>
 
   <rect class="cell" x="20" y="175" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="202" text-anchor="end">آرٹیکل 22: کسی طالب علم کو اپنے مذہب کے</text>
+  <text class="support" x="290" y="202" text-anchor="end">&#x2067;آرٹیکل 22: کسی طالب علم کو اپنے مذہب کے&#x2069;</text>
   <text class="support" x="290" y="222" text-anchor="end">علاوہ کسی تعلیم یا عبادت پر مجبور نہیں کیا جا سکتا</text>
 
   <!-- Row 3: Places of Worship -->
@@ -62,10 +62,10 @@
 
   <rect class="cell" x="310" y="245" width="280" height="65" rx="6" />
   <text class="support" x="580" y="272" text-anchor="end">گرجا گھروں، معبدوں اور عبادت گاہوں کا</text>
-  <text class="support" x="580" y="292" text-anchor="end">تحفظ ریاست پر الٰہی فریضہ ہے (22:40)</text>
+  <text class="support" x="580" y="292" text-anchor="end">&#x2067;تحفظ ریاست پر الٰہی فریضہ ہے (&#x2066;22:40&#x2069;)&#x2069;</text>
 
   <rect class="cell" x="20" y="245" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="272" text-anchor="end">آرٹیکل 20(بی): ہر مذہبی گروہ کو اپنی</text>
+  <text class="support" x="290" y="272" text-anchor="end">&#x2067;آرٹیکل 20(بی): ہر مذہبی گروہ کو اپنی&#x2069;</text>
   <text class="support" x="290" y="292" text-anchor="end">عبادت گاہیں قائم کرنے اور سنبھالنے کا حق ہے</text>
 
   <!-- Row 4: Equal Protection of Law -->
@@ -75,10 +75,10 @@
 
   <rect class="cell" x="310" y="315" width="280" height="65" rx="6" />
   <text class="support" x="580" y="342" text-anchor="end">جان، مال اور عزت کا تحفظ مقدس؛ معاہدۂ</text>
-  <text class="support" x="580" y="362" text-anchor="end">تحفظ (ذمہ) مکمل شہری سلامتی دیتا ہے</text>
+  <text class="support" x="580" y="362" text-anchor="end">&#x2067;تحفظ (ذمہ) مکمل شہری سلامتی دیتا ہے&#x2069;</text>
 
   <rect class="cell" x="20" y="315" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="342" text-anchor="end">آرٹیکل 25: تمام شہری قانون کی نظر میں برابر</text>
+  <text class="support" x="290" y="342" text-anchor="end">&#x2067;آرٹیکل 25: تمام شہری قانون کی نظر میں برابر&#x2069;</text>
   <text class="support" x="290" y="362" text-anchor="end">ہیں اور قانون کے مساوی تحفظ کے حق دار ہیں</text>
 
   <!-- Row 5: Civic Representation -->
@@ -91,7 +91,7 @@
   <text class="support" x="580" y="432" text-anchor="end">تمام غیر مسلم گروہ دفاعی و شہری شراکت دار تھے</text>
 
   <rect class="cell" x="20" y="385" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="412" text-anchor="end">آرٹیکل 36: ریاست اقلیتوں کے جائز حقوق</text>
+  <text class="support" x="290" y="412" text-anchor="end">&#x2067;آرٹیکل 36: ریاست اقلیتوں کے جائز حقوق&#x2069;</text>
   <text class="support" x="290" y="432" text-anchor="end">اور ملازمتوں میں مناسب نمائندگی کا تحفظ کرے گی</text>
 
   <!-- Wordmark -->

@@ -31,19 +31,19 @@
   <text class="h" x="390" y="34" text-anchor="middle">سبقی منصوبے کے سات مراحل</text>
 
   <rect class="panel-a" x="240" y="60" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="87" text-anchor="middle">1. نتیجہ ہائے تعلم</text>
+  <text class="sh" x="390" y="87" text-anchor="middle">&#x2067;1. نتیجہ ہائے تعلم&#x2069;</text>
   <rect class="panel-b" x="240" y="116" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="143" text-anchor="middle">2. آغاز کی سرگرمی</text>
+  <text class="sh" x="390" y="143" text-anchor="middle">&#x2067;2. آغاز کی سرگرمی&#x2069;</text>
   <rect class="panel-c" x="240" y="172" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="199" text-anchor="middle">3. پیشکش</text>
+  <text class="sh" x="390" y="199" text-anchor="middle">&#x2067;3. پیشکش&#x2069;</text>
   <rect class="panel-d" x="240" y="228" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="255" text-anchor="middle">4. مشق</text>
+  <text class="sh" x="390" y="255" text-anchor="middle">&#x2067;4. مشق&#x2069;</text>
   <rect class="panel-a" x="240" y="284" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="311" text-anchor="middle">5. آزادانہ استعمال</text>
+  <text class="sh" x="390" y="311" text-anchor="middle">&#x2067;5. آزادانہ استعمال&#x2069;</text>
   <rect class="panel-b" x="240" y="340" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="367" text-anchor="middle">6. تشخیص</text>
+  <text class="sh" x="390" y="367" text-anchor="middle">&#x2067;6. تشخیص&#x2069;</text>
   <rect class="panel-c" x="240" y="396" width="300" height="44" rx="4"/>
-  <text class="sh" x="390" y="423" text-anchor="middle">7. گھر کا کام</text>
+  <text class="sh" x="390" y="423" text-anchor="middle">&#x2067;7. گھر کا کام&#x2069;</text>
 
   <line class="stroke" x1="390" y1="104" x2="390" y2="116" marker-end="url(#arrow)"/>
   <line class="stroke" x1="390" y1="160" x2="390" y2="172" marker-end="url(#arrow)"/>

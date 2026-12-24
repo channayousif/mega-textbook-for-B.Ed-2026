@@ -28,7 +28,7 @@
 
   <!-- Row 1: Layout -->
   <rect class="panel-a" x="25" y="108" width="730" height="54" rx="4"/>
-  <text class="sh" x="740" y="128" text-anchor="end">1. خاکہ</text>
+  <text class="sh" x="740" y="128" text-anchor="end">&#x2067;1. خاکہ&#x2069;</text>
   <text class="muted" x="740" y="146" text-anchor="end">صفحے کا ڈیزائن</text>
   <text class="body" x="590" y="128" text-anchor="end">بھیجنے والے کا پتہ اوپر دائیں؛</text>
   <text class="body" x="590" y="146" text-anchor="end">نیچے تاریخ؛ بائیں حاشیہ</text>
@@ -39,46 +39,46 @@
 
   <!-- Row 2: Salutation -->
   <rect class="panel-b" x="25" y="168" width="730" height="54" rx="4"/>
-  <text class="sh" x="740" y="188" text-anchor="end">2. القاب</text>
+  <text class="sh" x="740" y="188" text-anchor="end">&#x2067;2. القاب&#x2069;</text>
   <text class="muted" x="740" y="206" text-anchor="end">سلام کا انداز</text>
-  <text class="body" x="590" y="188" text-anchor="end">"Dear Bilal," یا</text>
+  <text class="body" x="590" y="188" text-anchor="end">&#x2067;&#x2066;"Dear Bilal,"&#x2069; یا&#x2069;</text>
   <text class="body" x="590" y="206" text-anchor="end">"Dear Uncle,"</text>
   <text class="body" x="380" y="188" text-anchor="end">"You are cordially invited..."</text>
-  <text class="body" x="380" y="206" text-anchor="end">یا "Dear Friend,"</text>
+  <text class="body" x="380" y="206" text-anchor="end">&#x2067;یا &#x2066;"Dear Friend,"&#x2069;&#x2069;</text>
   <text class="body" x="180" y="188" text-anchor="end">"Respected Sir / Madam,"</text>
-  <text class="body" x="180" y="206" text-anchor="end">(مکمل دفتری احترام)</text>
+  <text class="body" x="180" y="206" text-anchor="end">&#x2067;(مکمل دفتری احترام)&#x2069;</text>
 
   <!-- Row 3: Tone -->
   <rect class="panel-a" x="25" y="228" width="730" height="54" rx="4"/>
-  <text class="sh" x="740" y="248" text-anchor="end">3. لہجہ</text>
+  <text class="sh" x="740" y="248" text-anchor="end">&#x2067;3. لہجہ&#x2069;</text>
   <text class="muted" x="740" y="266" text-anchor="end">گفتگو کا اسلوب</text>
   <text class="body" x="590" y="248" text-anchor="end">پُرجوش، دوستانہ، جذباتی</text>
   <text class="body" x="590" y="266" text-anchor="end">اور گفتگو کے انداز میں</text>
-  <text class="body" x="380" y="248" text-anchor="end">خیر مقدمی، پُرجوش،</text>
+  <text class="body" x="380" y="248" text-anchor="end">&#x2067;خیر مقدمی، پُرجوش،&#x2069;</text>
   <text class="body" x="380" y="266" text-anchor="end">واضح اور مسرت آمیز</text>
-  <text class="body" x="180" y="248" text-anchor="end">باضابطہ، مؤدب، مختصر،</text>
+  <text class="body" x="180" y="248" text-anchor="end">&#x2067;باضابطہ، مؤدب، مختصر،&#x2069;</text>
   <text class="body" x="180" y="266" text-anchor="end">غیر جانبدار اور سنجیدہ</text>
 
   <!-- Row 4: Body Focus -->
   <rect class="panel-b" x="25" y="288" width="730" height="54" rx="4"/>
-  <text class="sh" x="740" y="308" text-anchor="end">4. نفسِ مضمون</text>
+  <text class="sh" x="740" y="308" text-anchor="end">&#x2067;4. نفسِ مضمون&#x2069;</text>
   <text class="muted" x="740" y="326" text-anchor="end">مواد کا مقصد</text>
   <text class="body" x="590" y="308" text-anchor="end">ذاتی احوال، روزمرہ تجربات</text>
   <text class="body" x="590" y="326" text-anchor="end">اور خیریت دریافت کرنا</text>
-  <text class="body" x="380" y="308" text-anchor="end">تقریب کا مقصد، تاریخ،</text>
+  <text class="body" x="380" y="308" text-anchor="end">&#x2067;تقریب کا مقصد، تاریخ،&#x2069;</text>
   <text class="body" x="380" y="326" text-anchor="end">وقت، مقام اور رابطہ نمبر</text>
-  <text class="body" x="180" y="308" text-anchor="end">رخصت کی باقاعدہ وجہ،</text>
+  <text class="body" x="180" y="308" text-anchor="end">&#x2067;رخصت کی باقاعدہ وجہ،&#x2069;</text>
   <text class="body" x="180" y="326" text-anchor="end">مطلوبہ تاریخیں اور التجا</text>
 
   <!-- Row 5: Closing -->
   <rect class="panel-a" x="25" y="348" width="730" height="54" rx="4"/>
-  <text class="sh" x="740" y="368" text-anchor="end">5. اختتام</text>
+  <text class="sh" x="740" y="368" text-anchor="end">&#x2067;5. اختتام&#x2069;</text>
   <text class="muted" x="740" y="386" text-anchor="end">دستخط و القاب</text>
   <text class="body" x="590" y="368" text-anchor="end">"Your loving friend,"</text>
   <text class="body" x="590" y="386" text-anchor="end">اس کے بعد صرف پہلا نام</text>
   <text class="body" x="380" y="368" text-anchor="end">"Warm regards,"</text>
   <text class="body" x="380" y="386" text-anchor="end">اس کے بعد میزبان کا نام</text>
-  <text class="body" x="180" y="368" text-anchor="end">"Yours obediently," بعد میں</text>
+  <text class="body" x="180" y="368" text-anchor="end">&#x2067;&#x2066;"Yours obediently,"&#x2069; بعد میں&#x2069;</text>
   <text class="body" x="180" y="386" text-anchor="end">نام، جماعت، سیکشن و رول نمبر</text>
 
   <text class="wm" x="768" y="422" text-anchor="end" aria-hidden="true">textbook.com.pk</text>

@@ -22,13 +22,13 @@
   <rect class="bg" x="0" y="0" width="780" height="480" />
 
   <!-- Title -->
-  <text class="h" x="760" y="32" text-anchor="end">زکوٰۃ دولت کو کیسے گردش میں لاتی ہے: جانچ، شرح اور تقسیم</text>
+  <text class="h" x="760" y="32" text-anchor="end">&#x2067;زکوٰۃ دولت کو کیسے گردش میں لاتی ہے: جانچ، شرح اور تقسیم&#x2069;</text>
 
   <!-- Stage 1 (Right): Wealth Holders -->
   <rect class="panel" x="524" y="55" width="236" height="80" rx="8" />
-  <text class="th" x="748" y="78" text-anchor="end">1. صاحبِ نصاب افراد</text>
-  <text class="support" x="748" y="98" text-anchor="end">ایک قمری سال (حول) تک زائد مال</text>
-  <text class="support" x="748" y="118" text-anchor="end">نصاب: 87.48 گرام سونا / 612.36 گرام چاندی</text>
+  <text class="th" x="748" y="78" text-anchor="end">&#x2067;1. صاحبِ نصاب افراد&#x2069;</text>
+  <text class="support" x="748" y="98" text-anchor="end">&#x2067;ایک قمری سال (حول) تک زائد مال&#x2069;</text>
+  <text class="support" x="748" y="118" text-anchor="end">&#x2067;نصاب: 87.48 گرام سونا / 612.36 گرام چاندی&#x2069;</text>
 
   <!-- Arrow 1 to 2 (Right to Left) -->
   <path class="link" d="M 524 95 L 518 95" />
@@ -36,9 +36,9 @@
 
   <!-- Stage 2 (Middle): Prescribed Rates -->
   <rect class="panel-blue" x="272" y="55" width="236" height="80" rx="8" />
-  <text class="th" x="496" y="78" text-anchor="end">2. زکوٰۃ کی شرعی شرح</text>
-  <text class="support" x="496" y="98" text-anchor="end">نقدی، سونا، چاندی، مالِ تجارت: 2.5%</text>
-  <text class="support" x="496" y="118" text-anchor="end">عشر: 5% مصنوعی آبپاشی، 10% بارانی</text>
+  <text class="th" x="496" y="78" text-anchor="end">&#x2067;2. زکوٰۃ کی شرعی شرح&#x2069;</text>
+  <text class="support" x="496" y="98" text-anchor="end">&#x2067;نقدی، سونا، چاندی، مالِ تجارت: 2.5%&#x2069;</text>
+  <text class="support" x="496" y="118" text-anchor="end">&#x2067;عشر: 5% مصنوعی آبپاشی، 10% بارانی&#x2069;</text>
 
   <!-- Arrow 2 to 3 (Right to Left) -->
   <path class="link" d="M 272 95 L 266 95" />
@@ -46,9 +46,9 @@
 
   <!-- Stage 3 (Left): Institutional Purpose -->
   <rect class="panel-amber" x="20" y="55" width="236" height="80" rx="8" />
-  <text class="th" x="244" y="78" text-anchor="end">3. وصولی اور مقصد</text>
-  <text class="support" x="244" y="98" text-anchor="end">ضرورت مندوں کا الٰہی حق (حق، 51:19)</text>
-  <text class="support" x="244" y="118" text-anchor="end">سرمائے کی گردش؛ ارتکاز کا خاتمہ (59:7)</text>
+  <text class="th" x="244" y="78" text-anchor="end">&#x2067;3. وصولی اور مقصد&#x2069;</text>
+  <text class="support" x="244" y="98" text-anchor="end">&#x2067;ضرورت مندوں کا الٰہی حق (حق، &#x2066;51:19&#x2069;)&#x2069;</text>
+  <text class="support" x="244" y="118" text-anchor="end">&#x2067;سرمائے کی گردش؛ ارتکاز کا خاتمہ (&#x2066;59:7&#x2069;)&#x2069;</text>
 
   <!-- Flow down to Beneficiaries -->
   <path class="link" d="M 390 135 L 390 165" />
@@ -56,30 +56,30 @@
 
   <!-- Beneficiary Group Header -->
   <rect class="panel" x="20" y="175" width="740" height="35" rx="6" />
-  <text class="th" x="390" y="198" text-anchor="middle">آٹھ شرعی مستحقین کے گروہ (سورۂ توبہ 9:60)</text>
+  <text class="th" x="390" y="198" text-anchor="middle">&#x2067;آٹھ شرعی مستحقین کے گروہ (سورۂ توبہ &#x2066;9:60&#x2069;)&#x2069;</text>
 
   <!-- Beneficiary Card 1 (Right): Fuqara & Masakin -->
   <rect class="cell" x="524" y="225" width="236" height="115" rx="6" />
   <text class="label" x="748" y="248" text-anchor="end">براہِ راست غربت کا خاتمہ</text>
-  <text class="support" x="748" y="270" text-anchor="end">• الفقراء: نادار جن کے پاس مال نہ ہو</text>
-  <text class="support" x="748" y="290" text-anchor="end">• المساکین: وہ جن کی آمدنی</text>
+  <text class="support" x="748" y="270" text-anchor="end">&#x2067;• الفقراء: نادار جن کے پاس مال نہ ہو&#x2069;</text>
+  <text class="support" x="748" y="290" text-anchor="end">&#x2067;• المساکین: وہ جن کی آمدنی&#x2069;</text>
   <text class="support" x="748" y="308" text-anchor="end">بنیادی گزر اوقات سے کم ہو</text>
   <text class="support" x="748" y="328" text-anchor="end">عزتِ نفس اور کفالت کی ضمانت</text>
 
   <!-- Beneficiary Card 2 (Middle): Administrative & Social -->
   <rect class="cell" x="272" y="225" width="236" height="115" rx="6" />
   <text class="label" x="496" y="248" text-anchor="end">ادارہ جاتی اور سماجی ضروریات</text>
-  <text class="support" x="496" y="270" text-anchor="end">• العاملین علیہا: وصولی کا مجاز عملہ</text>
-  <text class="support" x="496" y="290" text-anchor="end">• مؤلفۃ القلوب: دل جوئی کے لیے</text>
-  <text class="support" x="496" y="308" text-anchor="end">• فی الرقاب: قیدیوں کو چھڑانا</text>
+  <text class="support" x="496" y="270" text-anchor="end">&#x2067;• العاملین علیہا: وصولی کا مجاز عملہ&#x2069;</text>
+  <text class="support" x="496" y="290" text-anchor="end">&#x2067;• مؤلفۃ القلوب: دل جوئی کے لیے&#x2069;</text>
+  <text class="support" x="496" y="308" text-anchor="end">&#x2067;• فی الرقاب: قیدیوں کو چھڑانا&#x2069;</text>
   <text class="support" x="496" y="328" text-anchor="end">شفاف اداروں کا قیام اور مدد</text>
 
   <!-- Beneficiary Card 3 (Left): Debt & Community -->
   <rect class="cell" x="20" y="225" width="236" height="115" rx="6" />
   <text class="label" x="244" y="248" text-anchor="end">ہنگامی حالات اور مفادِ عامہ</text>
-  <text class="support" x="244" y="270" text-anchor="end">• الغارمین: دباؤ کے شکار مقروض</text>
-  <text class="support" x="244" y="290" text-anchor="end">• فی سبیل اللہ: اجتماعی بھلائی</text>
-  <text class="support" x="244" y="308" text-anchor="end">• ابن السبیل: مسافر کی مدد</text>
+  <text class="support" x="244" y="270" text-anchor="end">&#x2067;• الغارمین: دباؤ کے شکار مقروض&#x2069;</text>
+  <text class="support" x="244" y="290" text-anchor="end">&#x2067;• فی سبیل اللہ: اجتماعی بھلائی&#x2069;</text>
+  <text class="support" x="244" y="308" text-anchor="end">&#x2067;• ابن السبیل: مسافر کی مدد&#x2069;</text>
   <text class="support" x="244" y="328" text-anchor="end">ناگہانی تنگی میں سماجی تحفظ</text>
 
   <!-- Bottom Summary Panel -->

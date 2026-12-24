@@ -32,7 +32,7 @@
   <rect class="panel-a" x="580" y="70" width="160" height="100" rx="4"/>
   <text class="sh" x="660" y="98" text-anchor="middle">لطف کے لیے</text>
   <text class="sh" x="660" y="118" text-anchor="middle">سننا</text>
-  <text class="small" x="660" y="140" text-anchor="middle">کتابیں بند،</text>
+  <text class="small" x="660" y="140" text-anchor="middle">&#x2067;کتابیں بند،&#x2069;</text>
   <text class="small" x="660" y="158" text-anchor="middle">دو بار سنیں</text>
 
   <rect class="panel-b" x="400" y="70" width="160" height="100" rx="4"/>

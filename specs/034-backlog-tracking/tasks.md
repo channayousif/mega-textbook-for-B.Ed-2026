@@ -97,7 +97,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: platform | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/028-news-ticker/tasks.md` T017
   - Done when: the owner confirms the test email renders correctly in Gmail on desktop and mobile.
-- [ ] T024 Fix the 22 Urdu figures that keep English polygon coordinates (#811)
+- [x] T024 Fix the 22 Urdu figures that keep English polygon coordinates (#811)
   - Stage: 5 | Area: figures | Type: carryover | Priority: p1 | Owner: yes
   - Source: `specs/032-textbook-visuals/tasks.md` T008
   - Done when: every affected `.ur.svg` matches its English geometry (EFMP-301 fig-U4-1 first); `measure-figure-text.mjs` exits 0; the owner approved any fix that re-opens G3 evidence.
@@ -292,7 +292,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-71
   - Done when: the binding is narrowed or the evidence refreshed, and gaps.md records it.
-- [ ] T077 EFMP-302 Unit 4 fig-U4-12 raster illustration contradicts its prompt (TEX-30) (#859)
+- [x] T077 EFMP-302 Unit 4 fig-U4-12 raster illustration contradicts its prompt (TEX-30) (#859)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` (TEX-30)
   - Done when: the illustration is regenerated to match its prompt, or the owner rules.
