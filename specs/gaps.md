@@ -992,7 +992,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-24 - GNAS-301 Unit 1 G3: two advisory cycles consumed; the third is owner-gated
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 (English review), ADR-0019 two-cycle limit
 - **Source:** GNAS-301 authoring session, 2026-09-23
 - **Question:** Unit 1's G3 review has run two advisory cycles. Round 1
@@ -1017,7 +1017,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-31 - GNAS-301 Unit 4 G3: two advisory cycles consumed; the third is owner-gated
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 (English review), ADR-0019 two-cycle limit
 - **Source:** GNAS-301 authoring session, 2026-09-24
 - **Question:** Unit 4 G3 ran two advisory cycles. Round 1 (reviews/unit-04/G3/agent-g3-gnas301-u4-run001.json) returned revise with 4 blocking findings. Round 2 (reviews/unit-04/G3/round-02/agent-g3-gnas301-u4-run002.json) verified the quotation rework and source declarations but returned revise with 2 remaining blocking findings: phantom abbasi2022 support for U4-08/U4-09 and phantom who-mental-health-work for U4-10. The author applied these repairs post-report (commit applying Unit 4 G3 round-2 repairs). ADR-0019 reserves further cycles to the owner after two.
@@ -1032,7 +1032,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-32 - GNAS-301 Unit 5 G3: two advisory cycles consumed; the third is owner-gated
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D). The owner has since signed Unit 5 G3
 - **Gate:** G3 (English review), ADR-0019 two-cycle limit
 - **Source:** GNAS-301 authoring session, 2026-09-24
 - **Question:** Unit 5 G3 ran two advisory cycles. Round 1 (reviews/unit-05/G3/20260924T001055Z-g3-attempt-01.json) returned revise with 4 blocking findings. Round 2 (reviews/unit-05/G3/round-02/agent-g3-gnas301-u5-run002.json) found most round-1 repairs had not actually been committed and returned revise with 5 blocking findings: the 5.1 RRQ deficit, the PM2.5 bloodstream claims beyond what the WHO 2024 fact sheet supports, the fig-U5-3 connector arrows (and the untouched .ur.svg geometry), the coverage-matrix U5-07/U5-06 cells, and the incomplete alibhatti2017 author list. The author applied the full repair set post-report (commit applying the remaining Units 5-6 G3 round-2 repairs), and the G2 evidence was regenerated at the repaired commit. ADR-0019 reserves further cycles to the owner after two.
@@ -1047,7 +1047,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-33 - GNAS-301 Unit 6 G3: two advisory cycles consumed; the third is owner-gated
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 (English review), ADR-0019 two-cycle limit
 - **Source:** GNAS-301 authoring session, 2026-09-24
 - **Question:** Unit 6 G3 ran two advisory cycles. Round 1 (reviews/unit-06/G3/agent-g3-gnas301-u6-run001.json) returned revise with 4 blocking findings. Round 2 (reviews/unit-06/G3/round-02/agent-g3-gnas301-u6-run002.json) found the ERQ-04 rewrite and the RRQ-08 re-key had not actually been committed and returned revise with 4 blocking findings: ERQ-04 still covering only 6.4, the RRQ/MCQ surplus distribution off the blueprint, the misattributed WHO framing in topic-06, and the anwar2026 excerpt's verification claim. The author applied the full repair set post-report (commit applying the remaining Units 5-6 G3 round-2 repairs), and the G2 evidence was regenerated at the repaired commit. ADR-0019 reserves further cycles to the owner after two.
@@ -1062,7 +1062,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-34 - GNAS-301 Unit 2 G5: stale G3 dependency after post-pass advisory applications
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 (Urdu review), English dependency rule (G5 rubric); ADR-0019 advisory regime
 - **Source:** GNAS-301 G5 round 1, 2026-09-24 (reviews/unit-02/G5/agent-g5-gnas301-u2-run001.json)
 - **Question:** Unit 2's G3 round 2 returned PASS (2026-09-23T22:06Z), after which the
@@ -1090,7 +1090,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-25 - GICT-300's term length and week distribution are the spec's construction, not the guide's
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 E: recorded as guide-silent, edit due in the standards batch)
 - **Gate:** G0 intake / G1 unit-spec (partition criterion, calendar only)
 - **Source:** `D-2026-0030`
 - **Question:** The GICT-300 guide block (`Scheme-and-Course-guides/extracted-text/1st 2026.txt:374-538`)
@@ -1135,7 +1135,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-26 - GICT-300 review cycles closed at the two-cycle budget with post-cycle repairs applied
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 en-review / G5 ur-review (advisory, ADR-0019)
 - **Source:** 020-author-gict-300
 - **Question:** The GICT-300 authoring feature's instructions cap each review stage at two
@@ -1241,7 +1241,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-29 - GQUR-300 Unit 3: Linear inequalities (U3-03) has no verifiable external source in the course's source set
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 E: add OpenStax Elementary Algebra 2e, edit due in the standards batch)
 - **Gate:** G3 English review (sources criterion), advisory
 - **Source:** GQUR-300 Unit 3 G3 review run001 (2026-09-24)
 - **Criterion:** `sources` (G3).
@@ -1268,7 +1268,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-30 - GQUR-300: no accepted G3 evidence can cover the current English inputs (advisory chain needs an owner decision)
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 Urdu review (authority criterion), advisory; affects all six units
 - **Source:** GQUR-300 G5 reviews run001, Units 1-6 (2026-09-24), each recording the
   dependency as an uncertain finding (Unit 1 U1, Unit 2 F11, Unit 3 F5, Unit 4 F5,
@@ -1443,7 +1443,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-62 - EFMP-302: the b8f8ffe figure re-optimisation shipped overlapping text to production, and no gate can see text-on-text overlap inside a committed SVG
 
-- **Status:** open
+- **Status:** resolved (2026-12-24, D-2026-0118: the EFMP-302 figures pass the text measurement, and CI measures every changed figure)
 - **Gate:** G3 (English review), accessibility criterion; affects all six EFMP-302 units
 - **Source:** EFMP-302 Unit 3 G3 feat023-r1 (2026-09-24,
   `specs/content/efmp-302/reviews/unit-03/G3/agent-g3-efmp302-u3-feat023-r1.json`, blocking
@@ -1486,7 +1486,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-63 - EFMP-302 Unit 2 G3: two advisory cycles consumed; the post-report figure repair is unverified
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 (English review), ADR-0019 two-cycle limit
 - **Source:** EFMP-302 Unit 2 G3 feat023-r2 (2026-09-24,
   `specs/content/efmp-302/reviews/unit-02/G3/agent-g3-efmp302-u2-feat023-r2.json`), in the
@@ -1519,7 +1519,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-64 - EFMP-302 Unit 6 G3: the sources blockers are owner decisions; the fresh review escalates
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 (English review), sources criterion
 - **Source:** EFMP-302 Unit 6 G3 feat023-r1 (2026-09-24,
   `specs/content/efmp-302/reviews/unit-06/G3/agent-g3-efmp302-u6-feat023-r1.json`), disposition
@@ -1556,7 +1556,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-65 - EFMP-302: no accepted G3 evidence can cover the current English inputs for G5 (course-wide)
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 Urdu review (authority criterion), advisory; affects Units 2-6
 - **Source:** EFMP-302 G5 feat023-r1, Unit 2 (2026-09-24,
   `specs/content/efmp-302/reviews/unit-02/G5/agent-g5-efmp302-u2-feat023-r1.json`, uncertain
@@ -1590,7 +1590,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-66 - EFMP-302 Unit 4 G5: two cycles consumed; the post-report residual repairs are unverified
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 Urdu review, ADR-0019 two-cycle limit
 - **Source:** EFMP-302 Unit 4 G5 feat023-r2 (2026-09-24,
   `specs/content/efmp-302/reviews/unit-04/G5/agent-g5-efmp302-u4-feat023-r2.json`), in the
@@ -1620,7 +1620,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-67 - EFMP-302 Unit 5 G5: two cycles consumed; the register batch and the G3 dependency need the owner
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 Urdu review, ADR-0019 two-cycle limit
 - **Source:** EFMP-302 Unit 5 G5 feat023-r2 (2026-09-25,
   `specs/content/efmp-302/reviews/unit-05/G5/agent-g5-efmp302-u5-feat023-r2.json`), in the
@@ -1651,7 +1651,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-68 - EFMP-302 Unit 6 G5: two cycles consumed; advisories and the G3 dependency need the owner
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G5 Urdu review, ADR-0019 two-cycle limit
 - **Source:** EFMP-302 Unit 6 G5 feat023-r2 (2026-09-25,
   `specs/content/efmp-302/reviews/unit-06/G5/agent-g5-efmp302-u6-feat023-r2.json`), in the
@@ -1710,7 +1710,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-70 - EFMP-302: fifteen illustrations were inserted into three already-reviewed units, and no reviewer has seen any of them
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 D: one fresh review after the standards batch)
 - **Gate:** G3 English review (freshness, Art. VII.4); publication tier
 - **Source:** TEX-27 QC clearance of Units 3, 4 and 5, 2026-10-04 (`D-2026-0046`); commit
   `08ac3ff1` "feat(figures): Gemini illustrations for EFMP-302 Units 2-4 (15 images)"
@@ -1742,7 +1742,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-71 - A licence-track feature invalidated EFMP-302's review evidence; ADR-0027's narrowing is incomplete
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 B: changed in the standards batch)
 - **Gate:** G3/G5 evidence binding (`manifestRoots()` in `scripts/lib/review-evidence.mjs`)
 - **Source:** TEX-27 QC clearance of Unit 5, 2026-10-04 (`D-2026-0046`); commit `cac3204c`
   "feat(licence): Feature 024 platform - licence track as a code-free STEDA topic list"
@@ -2493,7 +2493,7 @@ Recorded by `agent:evaluator` under `D-2026-0052`, bound to
 
 ## G-2026-91 - `check:depth-gate` does not cross-check the checklist `Topic` column against the topic list
 
-- **Status:** open
+- **Status:** open; ruled 2026-12-24 (D-2026-0118 B: changed in the standards batch)
 - **Gate:** G1 unit-spec (`structure` tooling)
 - **Source:** `D-2026-0050`
 - **Detail:** The content-spec v3 contract says the gate checks the checklist's `Topic` column

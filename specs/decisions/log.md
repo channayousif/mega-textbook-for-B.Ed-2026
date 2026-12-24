@@ -5626,3 +5626,47 @@ English site, so controls do not move when a reader switches language. The Novem
 
 **Decision:** the Urdu top bar and course sidebar are not mirrored. The menus and text inside them still
 read right to left. FR-008 and task T010 are amended to match; the rest of #996 goes ahead.
+
+---
+
+## D-2026-0118 - The owner's backlog of 47 issues is ruled on as seven decisions
+
+**Date:** 2026-12-24. **Decided by:** the owner (board-direct), "Approved all", on the decision sheet of
+the same day. The sheet checked all 47 open `blocked:owner` issues against the repository first.
+
+**A. Nine issues are closed.** Done: #852 (the EFMP-302 figures pass `measure-figure-text.mjs`, and CI now
+measures every changed figure), #825 (navbar and footer are in Urdu; what is left is mostly for a pricing
+page that no longer exists). Overtaken: #832 by the style-guide freeze, #836 and #838 by content packs
+(ADR-0040). Optional or too early: #829, #842, #1010, #1012.
+
+**B. The pending changes to the rules and checking scripts are made in one batch, before any new review:**
+#821, #828, #831, #839, #858, #1204. Gate-script changes share one PR with one evidence refresh. A change
+to the constitution, the style guide or `contracts/` never shares a PR with content. Units already signed
+have their check records refreshed; that is accepted.
+
+**C. The faulty figures are fixed in the same window:** #811 (Urdu figures that keep English polygon
+coordinates) and #859 (EFMP-302 `fig-U4-12`: the teacher stands at the front, the prompt says the back).
+
+**D. After B and C, each unit still unsigned at G3 gets one fresh English review,** beyond ADR-0019's limit
+of two cycles, with Urdu reviews to follow on the reviewed English: #845, #846, #848, #850, #853, #854,
+#855, #856, #857. The earlier advisory reports are not accepted in place of it. Units the owner has signed
+are not reviewed again for this reason alone.
+
+**E. Content questions.** #847: the GICT-300 guide is silent on the week schedule, and the spec records
+that (`D-2026-0012` permits it). #849: OpenStax *Elementary Algebra 2e* is added as the source for linear
+inequalities (GQUR-300 U3-03). #844: the two unresolved EFMP-302 Unit 2 sources are replaced, or flagged
+as unretrievable under `D-2026-0001`. #809: search titles are improved through
+`src/data/seo-titles.json`; page titles and content are not edited. #824: the mark schemes stay as they are.
+The edits to approved specs that E needs are made in the B window, because those files are bound inputs.
+
+**F.** Claude drafts the Urdu register and terminology proposals (#817, #851) for the owner to mark up.
+Nothing enters `terminology.csv` or the style guide before that.
+
+**G. Automatic review signing is paused** until a second human reviewer is recorded in
+`specs/reviewers/human-reviewers.md`: #830, #833, #834, #1160, #1161. Human sign-off is unchanged.
+
+**Not decided here:** #1003 (the ADR amendment for search still needs the owner's own yes), and the owner's
+own tasks #810, #815, #816, #835, #841, #1009, #1011, #1159. Narrowing what a review binds (#858) amends
+ADR-0027, so its ADR text also comes to the owner before it is written.
+
+**Limits:** certifies no content, signs no gate and qualifies no reviewer.

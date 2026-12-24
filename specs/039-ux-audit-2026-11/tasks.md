@@ -113,7 +113,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 6 | Area: research | Type: new | Priority: p2 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 1
   - Done when: the owner has recruited 5 B.Ed students, 2 licence candidates and 2 teachers via GEC Badin and the University of Sindh (mixed Urdu-first and English-first, budget Android on mobile data) and run the three tasks (search for "profession vs occupation", read a topic and answer a self-check, create an account and join a class); completion, time and errors are recorded as the baseline before the search fix ships.
-- [ ] T023 Unmoderated fold test and the homepage A/B (#1010)
+- [x] T023 Unmoderated fold test and the homepage A/B (#1010) - declined for now, D-2026-0118
   - Stage: 6 | Area: research | Type: new | Priority: p3 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 studies 2 and 3
   - Done when: a 5-second hero-comprehension and first-click test (n=20, English and Urdu variants) has run, and an A/B of T007 and T008 reports catalogue engagement as the primary metric with signup rate as the guardrail; the owner has approved the tool and any spend.
@@ -121,7 +121,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 6 | Area: a11y | Type: new | Priority: p2 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 4
   - Done when: an NVDA and TalkBack walkthrough of reading, language switching and the self-check is recorded, the marquee duplicates are confirmed hidden from the accessibility tree, and the dyslexia-font toggle announces its state; findings are fixed or become issues.
-- [ ] T025 Track Urdu-corpus completion against Urdu retention (#1012)
+- [x] T025 Track Urdu-corpus completion against Urdu retention (#1012) - declined for now, D-2026-0118
   - Stage: 6 | Area: i18n | Type: carryover | Priority: p3 | Owner: yes
   - Source: UX audit 2026-11-30 section 7 study 5
   - Done when: Urdu session depth and retention are reported against translation coverage (the audit cites 150/168 units) through the existing analytics, and the owner has decided whether coverage or UX is the next lever.
