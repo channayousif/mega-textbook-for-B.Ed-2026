@@ -32,7 +32,7 @@ const PAGES = {
     '/app/classes/', '/app/reviewer/apply/', '/app/profile/'],
   teacher: ['/app/teacher/', '/app/teacher/analytics/', '/app/teacher/quiz-authoring/', '/app/teacher/teaching-log/',
     '/app/teacher/feedback-suggestions/', '/app/classes/', '/app/classes/assignments/', '/app/classes/queue/', '/app/profile/'],
-  admin: ['/app/admin/', '/app/admin/overview/', '/app/admin/users/', '/app/admin/g3-signoff/', '/app/admin/feedback-queue/',
+  admin: ['/app/admin/', '/app/admin/overview/', '/app/admin/users/', '/app/admin/g3-signoff/', '/app/admin/feedback-queue/', '/app/admin/messages/',
     '/app/admin/suggestions/', '/app/admin/audit/', '/app/admin/reviewers/', '/app/admin/records/', '/app/admin/agent-jobs/',
     '/app/admin/review-decisions/', '/app/admin/feedback/', '/app/profile/'],
 };

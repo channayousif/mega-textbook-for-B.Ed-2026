@@ -61,6 +61,7 @@ export const adminNav: readonly NavItem[] = [
   { key: 'g3-signoff', label: { en: 'G3 sign-off', ur: 'جی تھری منظوری' }, to: '/app/admin/g3-signoff', activeMatch: /^\/app\/admin\/g3-signoff/, icon: 'signoff' },
   { key: 'review-decisions', label: { en: 'Review decisions', ur: 'جائزے کے فیصلے' }, to: '/app/admin/review-decisions', activeMatch: /^\/app\/admin\/review-decisions/, icon: 'review' },
   { key: 'feedback-queue', label: { en: 'Reader feedback', ur: 'قارئین کی رائے' }, to: '/app/admin/feedback-queue', activeMatch: /^\/app\/admin\/feedback-queue/, icon: 'feedback' },
+  { key: 'messages', label: { en: 'Messages', ur: 'پیغامات' }, to: '/app/admin/messages', activeMatch: /^\/app\/admin\/messages/, icon: 'feedback' },
   { key: 'suggestions', label: { en: 'Suggestions', ur: 'تجاویز' }, to: '/app/admin/suggestions', activeMatch: /^\/app\/admin\/suggestions/, icon: 'suggest' },
   { key: 'news', label: { en: 'News', ur: 'خبریں' }, to: '/app/admin/news', activeMatch: /^\/app\/admin\/news/, icon: 'megaphone' },
   { key: 'content-status', label: { en: 'Content status', ur: 'مواد کی صورتحال' }, to: '/app/admin/overview', activeMatch: /^\/app\/admin\/overview/, icon: 'analytics' },
