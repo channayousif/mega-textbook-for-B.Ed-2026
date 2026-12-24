@@ -2033,6 +2033,40 @@
      "at": "2026-12-23T13:19:29.118Z"
     }
    }
+  },
+  {
+   "id": "2026-12-24-feature",
+   "kind": "feature",
+   "date": "2026-12-24",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1294"
+     ],
+     "en": "Sign up and reset password: both pages now work in Urdu, with a show/hide password button and checks beside each field.",
+     "ur": "سائن اپ اور پاس ورڈ ری سیٹ: دونوں صفحات اب اردو میں بھی ہیں، پاس ورڈ دکھانے یا چھپانے کا بٹن ہے اور ہر خانے کے ساتھ جانچ نظر آتی ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1294,
+     "card_en": "Sign up and reset pages, now in Urdu too",
+     "card_ur": "سائن اپ اور ری سیٹ صفحات اب اردو میں بھی"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1294"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-24T10:03:05.184Z",
+   "since": "2026-12-23T10:03:32.931Z",
+   "card": "~/studio-media/social/2026-12-24-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-24-feature.jpg"
   }
  ]
 }
