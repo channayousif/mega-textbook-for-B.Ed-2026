@@ -1,0 +1,69 @@
+# GSOS-301 Unit 4 independent G3 review, cycle 2 (final)
+
+Disposition: **escalate**. The report is advisory only. Nothing here certifies the unit, signs it, ticks G3 or changes publication state.
+
+Report: `specs/content/gsos-301/reviews/unit-04/G3/20261224T163358Z-claude-g3.json`.
+
+## Provenance and limitations
+
+- Reviewer: `agent:claude-g3-reviewer`, Claude Code session `0e1c8415-cf46-4af7-a4df-c9435219c924`, model `claude-opus-5-5`. This session did not author, repair or translate any Unit 4 bytes.
+- Author provenance supplied by the crew brief: `commit:ec9627e6e130dc9693c02106092aa6327dc60741` (EN raster placement, 2026-11-28). Unit 4 bytes changed after that: commit `9d135214c` (2026-12-24, "redraw GSOS-301 Unit 4 schematics") replaced the four SVG figures. The brief gives no run identity for that session. The G3 repair commit `4b9525f47` (2026-11-05) also predates the named author commit. No author run ID or model version was supplied for any of the three sessions.
+- Input manifest: prepared by this reviewer with `node scripts/review-evidence.mjs prepare GSOS-301 4 G3` over a clean committed checkout at HEAD `02c67ed63b3cf8bb62db3348a514874a214af03c` (101 inputs, `manifest.json` here). The parent did not supply a frozen bundle.
+- Rendered input: production `https://textbook.com.pk`, deployed SHA `2205de5d6338884ca756e690607fd79b934cb386`. `git diff --quiet <deployed> HEAD -- docs/semester-2/gsos-301/unit-04 static/img/figures/gsos-301/unit-04/` exited 0, so the live unit pages match the reviewed bytes. Command: `scripts/heavy.sh node scripts/render-inspect.mjs GSOS-301 4 --base https://textbook.com.pk --no-pdf` (Chromium 149.0.7827.0; desktop 1280x900, narrow 360x780, A4 print emulation 794px). Log and PNGs: `../render-20261224T163358Z/`.
+- This is ADR-0019 cycle 2 of 2. Prior report verified: `20261202T210304Z-g3-desk-b8011392.json` (its findings repeat `20261022-codex.json`).
+
+## Prior findings, checked against current bytes
+
+| ID | Prior finding | Now |
+|---|---|---|
+| A1 | MCQ 2 guidance 60.00% | **Resolved.** Option D is 68.00% (`unit-assessment.mdx:43`), key D 68.00% (`:138`), matching Table 10.2. |
+| A2 | ERQ rubric three-cell rows | **Resolved in source.** All rows in `:172-211` have two cells. The open site withholds the answers section, so the rendered rubric could not be seen. |
+| A3 | RRQ 1-2 at Remember | **Resolved.** RRQ 1-2 are Understand tasks (`:97-99`); RRQ band is Understand to Analyze, per the blueprint. |
+| C1 | Stale reinforcement mappings | **Resolved.** `coverage/unit-04.md` Reinforcement now maps MCQ 1, 10 to U4-01, MCQ 5, 8 to U4-03, MCQ 4, 6 to U4-04, MCQ 7, 9 to U4-06; each item checked. |
+| S1 | Source audit incomplete, declarations undated | **Partly resolved.** Declarations now carry the 2026-10-22 attempt and D-2026-0001. This review checked OpenStax 9.1, 9.2, 9.4, 12.2, LibreTexts 1.9, 1.10 and Table 10.2 (`source-checks.md`). Lindsey (print) is still unread; see S2. |
+| P1 | Author run identity and parent bundle missing | **Unresolved.** Carried; see provenance above. |
+| X1 | No render evidence | **Resolved in part.** Production render inspected; some narrow and print figure captures inconclusive (X2). |
+| T1 | Stale tracker and spec prose | **Mostly resolved.** The tracker Unit 4 summary (`tasks.md:51`) is reconciled. The approved content-spec still says "Status is `draft`, deliberately" (`content-spec.md:14`). Advisory; spec edits are an intake matter. |
+| Adv. | B-heavy keys, weak distractors, RRQ 7/9 descriptors | **Resolved.** Keys are A1/B3/C3/D3. RRQ 7 and 9 descriptors now credit analysis. |
+| Adv. | Teacher sequence put the feminist activity before instruction | **Resolved.** Session 4 teaches feminist perspectives, then runs the activity (`unit-teacher-notes.mdx:40`). |
+| Adv. | ERQ 2 "Avoids ability-based explanations" | **Unresolved**, carried as E3. |
+
+## New and carried findings
+
+- **E1 blocking (assessment).** Two ERQ rubrics award marks for things their prompts never ask for. ERQ 1 (`unit-assessment.mdx:121`) asks for interaction analysis, two explanations, a school action and a district action. Its rubric row "States a limitation of the evidence" (`:178`) is worth 1 of 4 marks. ERQ 4 (`:127`) asks for a situation, an interaction analysis, a teacher adjustment and a wider action. Its rubric row "States what evidence would show improvement" (`:203`) is worth 1 of 5. A learner who answers either prompt fully cannot get full marks. ERQ 1's rubric also has no row for the interaction analysis the prompt centres on: row 1 rewards only identifying factors, and the "Analyse" tag sits on the recommendation row. Repair: add the limitation and evidence requirements to the prompts (the topic-01 summative already asks for a limitation), or change the criteria. Then give ERQ 1 a criterion that rewards explaining how class, rules and networks interact.
+- **S2 uncertain (sources).** Topic-02 "Feminist perspectives" paragraphs 2-3 (`topic-02.mdx:86-88`) describe liberal feminism, a structural feminist umbrella and socialist feminist attention to class and unpaid work. They also use "intersectional" (`:76`). None of these labels appears in any retrieved source: OpenStax 12.2 covers feminist theory as conflict theory, radical feminism, patriarchy and NOW's equal-rights aim; Hammond 1.10 has no feminist typology. The only mapped source left is `lindsey2001` (print, declared unverifiable), and the prose does not say this material is uncorroborated. The claims are standard and carefully hedged, so this review does not call them wrong, but it cannot verify them. Repair: bind an open-access passage for the typology, or flag the dependence in the prose and the declaration.
+- **P1 uncertain (provenance).** Carried. No author run identity or model for the sessions behind the reviewed bytes. The supplied author commit predates the 2026-12-24 figure redraw. The manifest was prepared by the reviewer, not the parent.
+- **X2 uncertain (accessibility evidence).** In the 360px full-page captures, lazy-loaded `fig-U4-6`, `fig-U4-7` and `fig-U4-4` appear as empty frames, while the desktop captures show all of them loaded. In print emulation `fig-U4-4.svg` measured 2px wide because section C never forces lazy images to load. These look like capture timing artifacts, not content defects (per the brief). Even so, those figures' narrow and print presentation is unverified. The answers section (ERQ rubric tables) is not published on the open site, so its render was not inspected.
+- **E2 advisory.** The MCQ 5 stem says "The rule is unequal because" (`:57`). The unit defines equality as the same provision (`topic-01.mdx:118`), and under that definition distractor D ("treats them equally") is literally true. Suggested stem: "produces unequal opportunity" or "is unfair".
+- **E3 advisory.** Carried from 2026-10-22. The ERQ 2 rubric row "Avoids ability-based explanations" (`:186`) should reject unsupported innate group generalisations, but still credit evidence about learned skill differences, which topic-02 itself discusses.
+- **E4 advisory.** RRQ 8 is tagged Apply, but half its marks are for a definition (Remember). The RRQ 9 model answer says "when a new secondary school opens, many households gain secure posts at once" (`:166`). That overstates the topic-01 example, which describes an expansion of secondary schools. The ERQ 3 rubric title "Village school dropout" (`:188`) assumes learners left school, but topic-02 tells learners to separate not enrolling from enrolling and then leaving.
+- **S3 advisory.** `topic-01.mdx:92` cites only Conerly 9.2, but its horizontal mobility definition is not in OpenStax 9.2. Hammond 1.9 supports it (coverage U4-02 already maps hammondnd). The `conerly2021` declaration says the text "could not be retrieved", yet the pages were openly retrievable on 2026-12-24, so the declaration is out of date. Coverage maps `hammondnd` and `lindsey2001` to U4-05, but no prose in "Gender inequality" cites them.
+- **D1 advisory.** Teacher-notes Session 1 (`unit-teacher-notes.mdx:37`) runs "Follow the opportunity chain". That activity asks learners to define a structural barrier, which topic-01 defines only in "Inequality in society" (Session 2). Also, "a fictional village near [town]" (`:73`) reads like an unfilled placeholder.
+- **F1 advisory.** fig-U4-4 and the topic-02 evidence table give numbers only for education. The spec's figure plan expects an indicator comparison across education, work and health, and its best-practice note names labour-force participation as a published indicator to cite. The unit is honest that it supplies no estimate, but adding a sourced Labour Force Survey row would meet the plan.
+
+## Criterion evidence
+
+- **authority: pass.** Guide `Scheme-and-Course-guides/extracted-text/2nd 2026.txt:881-895` lists Week 9 (class, caste and social hierarchy; mobility; inequality in society) and Week 10 (gender roles and stereotypes; gender inequality; feminist perspectives). `content-spec.md:313-363` maps them to U4-01 to U4-06 across topics 4.1 and 4.2. G0/G1 is approved by D-2026-0066 (`tasks.md:55`). No scope drift found.
+- **sources: unverified.** Verified claims: class/caste open versus closed (OpenStax 9.1); mobility types and structural mobility (9.2); functionalist and conflict framing (9.4); socialisation, stereotypes and feminist theory as conflict theory (12.2); property, power and prestige, and horizontal mobility (Hammond 1.9); Table 10.2 figures and the 15.16-point gap (Finance 2025). S2 is unverified; S3 is advisory.
+- **coverage: pass.** U4-01: `topic-01.mdx:72-88`, MCQ 1, 10, RRQ 1. U4-02: `:90-108`, MCQ 3, RRQ 6, 9. U4-03: `:110-126`, MCQ 5, 8, RRQ 5, 10, ERQ 1, 5. U4-04: `topic-02.mdx:30-48`, MCQ 4, 6, RRQ 8, ERQ 2. U4-05: `:50-80`, MCQ 2, RRQ 2, 3, 7. U4-06: `:82-102`, MCQ 7, 9, RRQ 7, ERQ 3. ERQ 4 joins stratification and gender. Explanations teach mechanisms, not just headings.
+- **readability: pass.** Terms are defined on first use (income/wealth, structural barrier, indicator, percentage point, intersectional). Concrete Sindh cases come before abstractions. Misconceptions are named and corrected. Sentences suit an HSC graduate.
+- **pedagogy: pass.** Each topic runs situation, explanation, worked examples, a 25-minute role-based group activity, retrieval, checklist, a practicum task with permission and a fictional fallback, and a summative task with a mini-rubric reserving marks for Analyze. Privacy safeguards (no caste or income disclosure) are explicit. D1 is advisory.
+- **assessment: fail.** E1 blocking. Blueprint met: MCQs 5+5 by topic at Remember to Apply; RRQs 5+5 at Understand to Analyze; ERQs at Analyze to Evaluate/Create, with ERQ 4 connecting stratification and gender.
+- **accessibility: unverified.** Observed: no broken or unserved images; all images have meaningful alt text; heading order is never skipped; no vague or bare-URL links; no horizontal document overflow at 360px; the topic-02 table is its own scroll container (`tabindex=0`, aria-label "Scrollable table, scroll sideways to see all columns"); no element clipped in A4 print; SVG text geometry is clean for all eight light and dark SVGs; desktop captures of fig-U4-1 to fig-U4-7 are legible and match their alt text. Schematic text is small at 360px, but every figure has "View full size". X2 remains uncertain.
+
+## Independent assessment derivations
+
+These answers were derived before reading the guidance, then compared with it.
+
+- MCQ: 1 C (closed inherited rank), 2 D (68.00%), 3 A (upward, between generations), 4 D (learned meanings), 5 C (access barrier), 6 B (learned roles allocate time), 7 B (liberal equal access), 8 C (recurring costly process), 9 B (single case), 10 D (esteem and wealth diverge). All ten keys agree. E2 notes the wording issue in the MCQ 5 stem.
+- RRQ 1: class moves with income and wealth, caste is fixed at birth; invented case of rising income with unchanged inherited standing. RRQ 2: literacy, labour-force participation and access to care differ in population and definition, so no one indicator stands in for the others. RRQ 3: aggregate, not individual. RRQ 4: rotation removes a gendered allocation of practice. RRQ 5: same online task versus an equivalent paper task. RRQ 6: downward, intragenerational; evidence is assets, income and security. RRQ 7: 80% versus 20% (60 points); liberal asks about invitations and enrolment, structural asks about the bus, care duties and authority over the timetable. RRQ 8: definition plus an original example. RRQ 9: changes in the available positions move many people at once. RRQ 10: a checkable standard constrains favour, but unequal preparation remains. The guidance agrees with all of these. E4 notes the RRQ 9 model answer.
+- ERQ 1-5 derivations match the 2026-10-22 record. The supplied rubrics recognise these arguments, except for E1 (criteria not asked for in ERQ 1 and 4) and E3.
+- Topic checks: topic-01 CYU 3 is provisionally horizontal (check housing and commuting cost); topic-02 CYU 4 is 15.16 percentage points, Pakistan, age ten and above, Census 2023 (published 2025).
+
+## Commands
+
+All six mandatory validators exited 0 at HEAD `02c67ed63` (logs in this folder). `render-review` (render-inspect against production) exited 0 with 0 reported defects; X2 records what its captures could not show. `npm run check:content` was run after the report was written; its result is in `check-content.log`.
+
+## Next owners
+
+E1, S2 and the advisories need a separate author repair. P1 needs the host to supply author run identities and a parent-prepared bundle. X2 needs a render with lazy images loaded before the 360px and print captures. This was cycle 2 of 2 under ADR-0019, so another repair-and-review cycle needs owner authorisation recorded in `specs/decisions/log.md`.
