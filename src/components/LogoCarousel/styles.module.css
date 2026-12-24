@@ -1,7 +1,7 @@
 .band { background: var(--ifm-background-surface-color); border-top: 1px solid var(--ifm-color-emphasis-200); padding: 18px 24px 22px; }
 .head { max-width: 1180px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .label { margin: 0; font-size: 1rem; font-weight: 700; }
-.pause { background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); border: 1px solid var(--ifm-color-emphasis-400); border-radius: 999px; padding: 6px 14px; min-height: 44px; font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
+.pause { background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); border: 1px solid var(--control-border); border-radius: 999px; padding: 6px 14px; min-height: 44px; font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
 .pause:hover { border-color: var(--ifm-color-primary); }
 .marquee { max-width: 1180px; margin-inline: auto; overflow: hidden; padding-block: 14px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .track { display: flex; width: max-content; animation: revolve 84s linear infinite; }

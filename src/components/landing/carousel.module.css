@@ -22,7 +22,7 @@
 .btn {
   display: inline-grid; place-items: center;
   width: 44px; height: 44px; border-radius: 50%;
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--control-border);
   background: var(--ifm-background-surface-color);
   color: var(--ifm-font-color-base);
   cursor: pointer;
