@@ -211,6 +211,24 @@
     "verdict": "pass-with-notes",
     "notes": "Covers the four marks of a profession, the shopkeeper-versus-teacher comparison, professionalism versus professionalisation, the semi-profession as work in progress, and the training route, bodies and judgement teaching is still building; ends on the practicum question. Transcript renders the K-T-C-A hook as 'No train code answer or ATCA', says 'Sind' for Sindh, and never names EFMP-302 or the topic number."
    }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "video",
+   "status": "placed",
+   "audience": "all",
+   "title": "Understanding Teaching: Unit 1 Overview",
+   "artifact_id": "d54618f0-8d07-41e4-9ef9-ae8f88ea91ce",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "host_url": "https://www.youtube.com/watch?v=QzGr0miwe4c",
+   "alt": "Video overview of the whole unit: what makes teaching a profession, the shift to inquiry-based teaching, the four dimensions of professionalism, and developing teacher identity.",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2026-12-24",
+    "verdict": "pass-with-notes",
+    "notes": "Faithful to all four topic texts: the four marks and the shopkeeper-doctor-teacher comparison (1.1), the industrial-to-inquiry shift and the noticing-and-adjusting misconception (1.2), the four dimensions with the Hyderabad science teacher and pedagogical content knowledge (1.3), and teacher identity, context and the five-step reflection cycle (1.4). It names the four topics in unit order and returns to the village gate at the end. No quiz answers or answer keys. Transcript renders Sindh as Sint and sand, uses American specialized, and never names EFMP-302 or the topic numbers."
+   }
   }
  ]
 }
