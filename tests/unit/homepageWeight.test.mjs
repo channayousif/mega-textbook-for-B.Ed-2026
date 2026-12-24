@@ -68,4 +68,11 @@ describe('homepage weight (#995, #991)', () => {
     expect(unknown.attributes).toHaveLength(1);
     expect(other.attributes).toHaveLength(1);
   });
+
+  it('imports no image into a component that every page loads', () => {
+    // The bundler embeds an imported image under 10 KB in the script itself (four partner logos, 22 KB, 2026-12-24).
+    for (const f of ['src/components/LogoCarousel/index.tsx', 'src/theme/Footer/index.tsx', 'src/theme/Navbar/Logo/index.tsx', 'src/theme/Root.tsx']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/import .*\.(png|webp|jpe?g|svg|gif)'/);
+    }
+  });
 });

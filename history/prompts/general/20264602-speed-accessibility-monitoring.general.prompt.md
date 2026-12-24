@@ -21,6 +21,7 @@ files:
   - src/lib/webVitals.ts
   - src/theme/Root.tsx
   - src/css/tokens.css
+  - src/components/LogoCarousel/index.tsx
   - tests/e2e/public-a11y.spec.ts
   - tests/e2e/admin-content-packs.spec.ts
   - tests/unit/webVitals.test.mjs
@@ -38,6 +39,7 @@ Ok, next
 
 - Lighthouse budgets now fail the build. They only warned before, and two of the three pages had been over budget. Limits sit about 8% above the sizes reached in #1307.
 - The first CI run caught a real fault: the Urdu homepage jumped while loading (layout shift 0.15, limit 0.1), because the device font is wider than the Urdu web font. Stand-in fonts scaled to the real width bring it to about 0.01; the English heading font has one too.
+- The weight limits then caught a second one: four partner logos from #1309 were being embedded in the main script, 22 KB on every page and again in the homepage. They now load as ordinary files.
 - An accessibility sweep of ten public pages in both languages: no serious or critical WCAG A/AA problem allowed.
 - Real readers' loading, response and layout-shift readings go to the existing Google Analytics, grouped by kind of page. The privacy page says so in both languages.
 
