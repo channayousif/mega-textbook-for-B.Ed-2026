@@ -102,7 +102,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 5 | Area: ops | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 action 3.6; `.lighthouserc.json` exists
   - Done when: Lighthouse CI enforces the budgets (home under 400KB, FCP under 1.5s on slow-3G, topic pages under 150KB), axe-core runs in CI with zero critical violations allowed, and web-vitals report through the existing GA4; the budgets fail the build when breached, and the CI step list stays in step with `scripts/lib/gates.mjs` (`check-docs-sync`).
-- [ ] T021 Contact page: verify the duplicate heading, then add a form (#1008)
+- [x] T021 Contact page: verify the duplicate heading, then add a form (#1008)
   - Stage: 5 | Area: platform | Type: fix | Priority: p3 | Owner: no
   - Source: UX audit 2026-11-30 W10, corrected: `src/pages/contact.mdx:6,10` has one of each heading in source
   - Done when: the reported duplicate "How to Reach Us" is reproduced in a browser and fixed, or recorded as not reproducible with the capture that shows it; a simple name/email/message form exists with spam protection and a working delivery path, email and phone stay visible, and English and Urdu both work.
