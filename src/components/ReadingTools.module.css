@@ -9,7 +9,8 @@
 .aa:active { transform: scale(0.97); }
 .chev, .chevOpen { transition: transform var(--motion-fast); }
 .chevOpen { transform: rotate(180deg); }
-.aaStacked { flex-direction: column; gap: 2px; min-height: 48px; padding: 4px 8px; border-radius: 14px; font-size: 0.875rem; }
+.aaStacked { flex-direction: column; gap: 2px; min-height: 48px; padding: 4px; border-radius: 14px; font-size: 0.875rem; font-weight: 600; }
+@media (max-width: 350px) { .aaStacked { width: min-content; white-space: normal; } }
 html[data-theme='dark'] .aa { background: #1f4a50; border-color: #2a5a60; color: #e9f1ef; }
 html[data-theme='dark'] .aa[aria-expanded='true'] { background: #a6dfdc; border-color: #a6dfdc; color: #123e43; }
 html[dir='rtl'] .aa { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; }

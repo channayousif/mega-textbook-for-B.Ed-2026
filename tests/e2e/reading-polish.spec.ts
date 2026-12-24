@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 /** Spec 039 T006, T010, T011 (#992, #996, #997): reading pages, the language toggle and the phone drawer. */
 const TOPIC = '/semester-1/efmp-302/unit-01/topic-01/';
 
-for (const locale of ['', '/ur']) for (const width of [360, 1440]) {
+for (const locale of ['', '/ur']) for (const width of [320, 360, 1440]) {
   test(`${locale || '/en'} topic page at ${width}px: no target under 24px, no text under 14px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto(locale + TOPIC);
@@ -34,12 +34,26 @@ for (const locale of ['', '/ur']) for (const width of [360, 1440]) {
         const px = parseFloat(getComputedStyle(e).fontSize);
         if (px < 13.95) out.push(`text ${px}px ${name(e)}`);
       }
+      // The fixed phone bar cannot scroll, so nothing in it may pass the screen edge.
+      for (const e of Array.from(document.querySelectorAll('nav a, nav button'))) {
+        const r = e.getBoundingClientRect();
+        const bar = e.closest('nav')!;
+        if (visible(e) && getComputedStyle(bar).position === 'fixed' && !bar.matches('.navbar') && (r.left < 0 || r.right > window.innerWidth)) out.push(`off screen ${name(e)}`);
+      }
       return { out, sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth };
     });
     expect(found.out).toEqual([]);
     expect(found.sideways).toBeLessThanOrEqual(1);
   });
 }
+
+test('both answers to "Was this page helpful?" can be read', async ({ page }) => {
+  await page.goto(TOPIC);
+  for (const b of await page.locator('#feedback-widget button').all()) {
+    const { color, background } = await b.evaluate((e) => ({ color: getComputedStyle(e).color, background: getComputedStyle(e).backgroundColor }));
+    expect(color).not.toBe(background);
+  }
+});
 
 test('Urdu reading text and headings leave room for Nastaliq', async ({ page }) => {
   await page.goto('/ur' + TOPIC);

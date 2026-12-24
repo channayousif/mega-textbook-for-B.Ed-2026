@@ -20,6 +20,7 @@ files:
   - src/components/LanguageToggle.tsx
   - src/components/LanguageToggle.module.css
   - src/components/DrawerSearch.tsx
+  - src/components/ReaderBottomBar.module.css
   - src/theme/NavbarItem/ComponentTypes.tsx
   - src/pages/index.tsx
   - docusaurus.config.ts
@@ -42,12 +43,13 @@ Owner's answers when asked: Urdu header "Keep July ruling"; what to merge "Both"
 - Urdu: body text at 2.2 and headings at 2.6 line spacing on every page outside the app screens; topic titles were at 1.25 to 1.3.
 - One language toggle serves the header and the homepage sample topic, always EN then Urdu.
 - Phone drawer: search at the top, "Start reading" as a button, the Urdu label in its own font, 44px rows.
+- The "No" button under "Was this page helpful?" was red on red, already on the live site; its label can be read again.
 - The Urdu top bar is not mirrored (D-2026-0117). #1285 merged after its crew tests passed on current main.
 
 ## Outcome
 
 - Impact: closes #992, #996 and #997.
-- Tests: a repeatable sweep in `tests/e2e/reading-polish.spec.ts`, both languages at 360px and 1440px; it runs in CI.
+- Tests: a repeatable sweep in `tests/e2e/reading-polish.spec.ts`, both languages at 320px, 360px and 1440px; it runs in CI.
 - Next: split the JavaScript to finish #995.
 
 ## Handoff (for CEO and agents)

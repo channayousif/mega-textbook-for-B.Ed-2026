@@ -860,7 +860,7 @@ html[data-theme='dark'] .figure__img--dark {
    002), so this is a global fix, not page-scoped. Uses
    --ifm-color-danger-darkest - an existing shade in Infima's own palette
    (6.88:1, passes AA), not a new invented color. */
-.button--danger {
+.button--danger:not(.button--outline) {
   --ifm-button-background-color: var(--ifm-color-danger-darkest);
   --ifm-button-border-color: var(--ifm-color-danger-darkest);
 }
@@ -1247,8 +1247,9 @@ html.plugin-docs .button--sm { font-size: 0.875rem; }
 .table-of-contents { font-size: 0.875rem; }
 .table-of-contents__link { display: block; min-height: 24px; padding-block: 2px; }
 .footer__link-item { display: inline-block; min-width: 24px; min-height: 24px; }
-.navbar__items .dropdown > .navbar__link { min-height: 24px; }
-.navbar-sidebar :is(.navbar-sidebar__close, .navbar-sidebar__brand button) { min-width: 44px; min-height: 44px; }
+.navbar__items .dropdown > .navbar__link { display: inline-block; min-height: 24px; }
+.navbar-sidebar__brand > div { width: auto; height: auto; }
+.navbar-sidebar :is(.navbar-sidebar__close, .navbar-sidebar__brand button) { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
 
 /* Spec 039 T011 (#997): the phone drawer. */
 .navbar-sidebar .menu__link { min-height: 44px; }
