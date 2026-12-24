@@ -44,8 +44,15 @@ const PROSE_PATTERNS = [
   /\bmarking\s*scheme\b/i,
   /\bcorrect\s*answer\b/i,
 ];
-/** The same private material as JSON keys, for Studio data files. */
-const JSON_KEY_PATTERNS = [/"(?:answer_?key|answers|correct_?answer|marking_?scheme|rubric_?answers)"\s*:/i];
+/**
+ * Studio data files (flashcards, mind maps). An answer is a named field, or a label followed by the
+ * answer itself. The bare words are allowed here, unlike in prose: a flashcard in an assessment course
+ * has to be able to define "marking scheme".
+ */
+const JSON_PATTERNS = [
+  /"(?:answer_?key|answers|correct_?(?:answer|option)|marking_?scheme|rubric_?answers)"\s*:/i,
+  /\b(?:answer\s*key|correct\s*answer)\s*[:=]\s*[^\s"]/i,
+];
 const STUDIO_DIR = join(ROOT, 'static', 'studio');
 const ALL_PATTERNS = [...FRONT_MATTER_PATTERNS, ...PROSE_PATTERNS];
 
@@ -111,7 +118,7 @@ function scanFile(p) {
   const ext = extname(p);
 
   if (ext === '.json') {
-    scan(p, text, [...PROSE_PATTERNS, ...JSON_KEY_PATTERNS]);
+    scan(p, text, JSON_PATTERNS);
     return;
   }
 
