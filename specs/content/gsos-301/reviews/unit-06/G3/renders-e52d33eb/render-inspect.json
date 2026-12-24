@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "course_code": "GSOS-301",
+  "unit_no": 6,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-2/gsos-301/unit-06",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U6-1",
+    "fig-U6-2",
+    "fig-U6-3",
+    "fig-U6-4",
+    "fig-U6-6",
+    "fig-U6-7"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-24T20:49:20.127Z"
+}
