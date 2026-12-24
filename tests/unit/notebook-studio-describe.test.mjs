@@ -24,7 +24,7 @@ describe('shared description blocks', () => {
     expect(en.units).toHaveLength(12);
     expect(en.units[3].url).toBe('https://textbook.com.pk/semester-1/efmp-301/unit-04/');
     const ur = courseFacts('efmp-301', 'ur', { root: ROOT });
-    expect(ur.units[3].title).toBe('تعلیم میں ادراکی عمل');
+    expect(ur.units[3].title).toBe('سیکھتے وقت ذہن کیسے کام کرتا ہے');
     expect(ur.summary).toBeNull(); // no Urdu overview and no override: never fall back to English
     expect(ur.objectives).toEqual([]);
   });

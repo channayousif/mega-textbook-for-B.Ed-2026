@@ -5670,3 +5670,30 @@ own tasks #810, #815, #816, #835, #841, #1009, #1011, #1159. Narrowing what a re
 ADR-0027, so its ADR text also comes to the owner before it is written.
 
 **Limits:** certifies no content, signs no gate and qualifies no reviewer.
+
+---
+
+## D-2026-0119 - The textbook's Urdu becomes everyday Urdu
+
+**Date:** 2026-12-24. **Decided by:** the owner (board-direct), from a before-and-after sample of EFMP-301
+Topic 4.1 ("Yes, like this").
+
+**Decision.**
+
+1. **Everyday Urdu across the textbook,** in place of "academic-plain" (درسی مگر عام فہم). Short, natural
+   sentences that say the idea, not word-for-word translation.
+2. **The English term in brackets** beside the Urdu one, the first time it appears in each topic. This
+   differs from Study Studio, which keeps the English term as the main word.
+3. **Neutral address.** Sentences avoid gender; the slash form is used only where one cannot.
+4. **`تشخیص` is assessment as a concept;** `جانچ` stays for an ordinary check or test (#817).
+5. **GQUR-300 terms (#851):** exponent `قوت نما` (it was `وسیع`, "wide"), whole number `مکمل اعداد`, numeracy
+   `عددی خواندگی`. The proposed change to the words for perimeter and sides was not approved, so they stay.
+6. **Order.** One full unit is rewritten first for the owner to read. After that, each unit is rewritten once
+   its English review has passed, so no unit is done twice.
+
+**Applied in:** `.claude/skills/translate-unit/` now. The style guide, the G5 checklist and
+`terminology.csv` are bound review inputs, so they change in the standards batch (D-2026-0118 B); until then a
+G5 reviewer still reads "academic-plain" there and follows this ruling.
+
+**Limits:** changes wording only. Every fact, hedge, number and source still crosses over, and each rewritten
+unit still needs its own Urdu review. Signs no gate.

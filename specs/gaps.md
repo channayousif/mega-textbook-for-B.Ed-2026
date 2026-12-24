@@ -1299,7 +1299,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-41 - GQUR-300: Urdu terminology and register rulings pending the curriculum owner
 
-- **Status:** open
+- **Status:** open; ruled in part 2026-12-24 (D-2026-0119: exponent, whole number, numeracy, reader address, English terms; the bank is edited in the standards batch)
 - **Gate:** G5 Urdu review (terminology and register criteria), advisory; course-wide
 - **Source:** GQUR-300 G5 reviews run001, Units 1-6 (2026-09-24), terminology and
   register findings (Unit 1 U2/U3/U4, Unit 2 F8/F9/F10, Unit 3 F6, Unit 4 F6/F7,
