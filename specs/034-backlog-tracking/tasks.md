@@ -137,7 +137,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: content | Type: backlog | Priority: p2 | Owner: no
   - Source: `specs/backlog.md` (007); plan seeded in the EFMP-302 content-spec
   - Done when: the page exists from the content-spec's course review plan and passes the content gates.
-- [ ] T034 Resolve human-initials tracker rows' review references in `validateAgentTrackerRow` (#821)
+- [x] T034 Resolve human-initials tracker rows' review references in `validateAgentTrackerRow` (#821)
   - Stage: 5 | Area: review-gov | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (017)
   - Done when: a human row's `review:<path>` is resolved and must have disposition `pass`. This edits a gate script, so it re-opens G2 evidence and needs the owner's timing.
@@ -165,7 +165,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: platform | Type: backlog | Priority: p3 | Owner: no
   - Source: `specs/backlog.md` (003)
   - Done when: the queue paginates beyond 200 students, or the item is closed as not needed.
-- [ ] T041 Cross-unit and cross-course prerequisite edges in the concept graph (#828)
+- [x] T041 Cross-unit and cross-course prerequisite edges in the concept graph (#828)
   - Stage: 5 | Area: content | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (016, style-guide freeze batch)
   - Done when: applied in the batch when the style-guide freeze lifts.
@@ -177,7 +177,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 5 | Area: review-gov | Type: backlog | Priority: p3 | Owner: yes
   - Source: `specs/backlog.md` (017)
   - Done when: the owner decides (ADR candidate); if yes, it is implemented under that ADR.
-- [ ] T044 Cross-check the checklist `Topic` column in `check:depth-gate` (#831)
+- [x] T044 Cross-check the checklist `Topic` column in `check:depth-gate` (#831)
   - Stage: 5 | Area: review-gov | Type: curriculum-gap | Priority: p3 | Owner: yes
   - Source: `specs/gaps.md` G-2026-91
   - Done when: the gate cross-checks the column. This edits a gate script, so it re-opens G2 evidence and needs the owner's timing.
@@ -212,7 +212,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: media | Type: carryover | Priority: p3 | Owner: no
   - Source: `specs/027-video-studio/tasks.md` P008
   - Done when: Checkpoint 0 is passed. Blocked by T054 and T055.
-- [ ] T057 Constitution Art. VI.3 wording amendment (#839)
+- [x] T057 Constitution Art. VI.3 wording amendment (#839)
   - Stage: 6 | Area: review-gov | Type: carryover | Priority: p3 | Owner: yes
   - Source: `specs/027-video-studio/tasks.md` P009
   - Done when: batched with the next planned standard change so the corpus re-opens once.
@@ -288,7 +288,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-70
   - Done when: the insertions are reviewed or the owner rules.
-- [ ] T076 G-2026-71: a licence-track feature invalidated EFMP-302's review evidence (#858)
+- [x] T076 G-2026-71: a licence-track feature invalidated EFMP-302's review evidence (#858)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-71
   - Done when: the binding is narrowed or the evidence refreshed, and gaps.md records it.

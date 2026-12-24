@@ -11,4 +11,4 @@ Parent-level tasks only. Build tasks live in `video-studio/specs/*/tasks.md` (or
 - [x] P006a Owner rulings recorded in discovery.md (gated allowed, Studio on server, Kaggle account ready, logo/handle OK).
 - [x] P007 Kaggle on the host: CLI installed (2.2.5, uv tool); owner places API token (`~/.kaggle/kaggle.json`, chmod 600); create `MEDIA_ROOT`. (#837)
 - [x] P008 VS-001 Phase 0 (T001-T007) incl. the Kaggle render spike; Checkpoint 0. (#838) - superseded by content packs, D-2026-0118
-- [ ] P009 Owner-timed constitution wording amendment for Art. VI.3 (v5.1.0), batched with the next planned standard change so the corpus re-opens once. (#839)
+- [x] P009 Owner-timed constitution wording amendment for Art. VI.3 (v5.1.0), batched with the next planned standard change so the corpus re-opens once. (#839)

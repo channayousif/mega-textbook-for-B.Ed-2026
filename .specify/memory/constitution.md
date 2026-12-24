@@ -1,4 +1,21 @@
 <!--
+SYNC IMPACT REPORT (v5.1.0)
+Version change: 5.0.0 -> 5.1.0
+Bump rationale: MINOR. Both changes restate obligations the owner had already changed by ruling;
+neither removes a principle.
+Modified: Article VI.3 - "video" becomes "live video", and recorded video is stated to be in scope
+under its own approved specs and ADRs (ADR-0031, ADR-0037, ADR-0040). The amendment ADR-0031
+deferred is now made (#839).
+Modified: Article III.2, register sentence only - "academic-plain" becomes everyday Urdu with the
+English term in brackets on first use (D-2026-0119). Parity, reviewer qualification and the
+self-approval prohibition are unchanged.
+Added: nothing. Removed: nothing.
+Affected: style guide v4.7, the G5 rubric and the translate-unit skill carry the same register rule.
+Follow-ups: existing Urdu units keep their old register until each is rewritten, after its English
+review passes (D-2026-0119, item 6).
+-->
+
+<!--
 SYNC IMPACT REPORT (v5.0.0)
 Version change: 4.2.0 -> 5.0.0
 Bump rationale: MAJOR, deliberately, and the choice is stated rather than left to be inferred.
@@ -602,8 +619,8 @@ authors' preference; traceability makes accreditation review auditable.
 
    Machine translation MAY draft. G5 MUST be performed by a
    qualified human reviewer or an independently qualified review agent under Article VII.
-   A translation cannot approve itself. Register: academic-plain (درسی مگر عام فہم),
-   not literary/archaic. Structural parity alone is insufficient evidence of semantic parity.
+   A translation cannot approve itself. Register: everyday Urdu (عام فہم روزمرہ اردو),
+   with the English term in brackets the first time it appears in a topic, not literary/archaic. Structural parity alone is insufficient evidence of semantic parity.
 3. **Bloom's tagging**: every assessment item MUST carry a Bloom's-level tag. Formative sets
    skew Remember→Apply; summative sets MUST include Analyze or above. A Spec 008 new-shape unit
    additionally carries a per-topic formative + summative cycle **and** a unit-end bank of
@@ -738,8 +755,9 @@ authors' preference; traceability makes accreditation review auditable.
    place.
 2. Features not in an approved spec are out of scope. A parking lot (`specs/backlog.md`)
    captures ideas without blocking delivery.
-3. Real-time features (live chat, video, notifications beyond email) are explicitly
-   **Phase 3+** and require a new spec.
+3. Real-time features (live chat, live video, notifications beyond email) are explicitly
+   **Phase 3+** and require a new spec. Recorded video is in scope under its own approved
+   specs and ADRs (Video Studio, Study Studio, content packs).
 
 ## Article VII - Review Gates
 
@@ -918,4 +936,4 @@ Engineering gate (the rest).
 
 ---
 
-**Version**: 5.0.0 | **Ratified**: 2026-07-17 | **Last Amended**: 2026-09-20
+**Version**: 5.1.0 | **Ratified**: 2026-07-17 | **Last Amended**: 2026-12-24

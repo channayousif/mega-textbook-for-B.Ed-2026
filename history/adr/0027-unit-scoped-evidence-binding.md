@@ -1,7 +1,7 @@
 # ADR-0027: Unit-scoped evidence binding
 
 - **Status:** Accepted
-- **Date:** 2026-09-20
+- **Date:** 2026-09-20 (amended 2026-12-24)
 - **Scope:** `manifestRoots`, `bound` and `normalized` in `scripts/lib/review-evidence.mjs`.
 - **Constitution:** none. Article VII.4's freshness rule is unchanged; this ADR changes *what a
   unit's evidence is bound to*, not *whether a change to a bound input revokes acceptance*.
@@ -62,6 +62,17 @@ whole and freshness-bearing: they are the standard the content is judged against
 re-opening the corpus is Article VI.1 working, not a bug.
 
 Measured: EFMP-302 Unit 3 goes from **145 bound paths to 112**.
+
+## Amendment (2026-12-24, owner-approved)
+
+1. **The course catalogue.** A unit depends on its own course's entry and the shared fields, not on
+   other courses' entries. This has been in force since the owner's ruling of 2026-11-02.
+2. **Licence pages.** `contracts/licence-page.schema.json` is an input only for units in the licence
+   track, so a change to it no longer affects B.Ed units.
+3. **Everything else stays.** The checking scripts, the constitution, the style guide and all other
+   contracts still affect every unit, because they are the standard the content is judged by.
+
+Cause: `G-2026-71`, where a licence-track feature voided the review evidence of an unchanged B.Ed unit.
 
 ## Alternatives considered
 

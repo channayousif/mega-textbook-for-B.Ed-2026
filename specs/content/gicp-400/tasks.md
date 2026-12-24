@@ -4,22 +4,22 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-01/G2/20261222T191041060Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-01/G2/20261224T171822265Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | advisory: escalate by agent:opencode-g3-reviewer; report at specs/content/gicp-400/reviews/unit-01/G3/crew-gicp-400-u01-review_en/crew-gicp-400-u01-review_en.json; 5 criteria pass, sources and accessibility unverified; independent solve 10/10 MCQs, 10/10 RRQs, 5/5 ERQs; Hassan full text, author run provenance and browser/print evidence unavailable; G3 remains open and unsigned |
 | Unit 1 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-01/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▢ | | Four inherited EN schematic SVGs placed with derived dark variants; banner remains prompt-only. Browser geometry and visual inspection pending under the crew brief's browser prohibition |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-05/G2/20261210T140347376Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-05/G2/20261224T171823944Z-gates.json |
 | Unit 5 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
 | Unit 5 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and six localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-05/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |
 | Unit 5 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 5 | G6 assets | ▢ | | Six EN schematic SVGs placed with derived dark variants; banner remains prompt-only. Chromium geometry check not run under the crew brief's browser prohibition |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-04/G2/20261107T032838378Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-04/G2/20261224T171823600Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Independent qualified review pending; author has not certified this content |
 | Unit 4 | G4 ur-translation | ▢ | | Draft mirror delivered: five MDX files and six Urdu light/dark SVG pairs; handoff at specs/content/gicp-400/translations/unit-04/handoff.md. Stage remains open per translate-unit Step 7; independent G5 pending. |
 | Unit 4 | G5 ur-review | ▢ | | Independent Urdu review pending |
 | Unit 4 | G6 assets | ▢ | | Six EN schematic SVGs placed with dark variants; banner remains prompt-only. Browser geometry check not run under the crew brief's browser prohibition |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-02/G2/20261106T230323831Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-02/G2/20261224T171822744Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | agent:codex-g3 | Advisory escalation only: specs/content/gicp-400/reviews/unit-02/G3/codex-20261106.json; partial source verification, missing run provenance and prohibited browser/A4 inspection. All 25 assessment items checked; G3 remains open and unsigned. |
 | Unit 2 | G3 en-review | ▢ | agent:agy-g3 | Cycle-2 advisory escalation: specs/content/gicp-400/reviews/unit-02/G3/agy-20261217.json; all 13 sources, coverage, pedagogy, readability, and 25 assessment items verified; render-inspect exited 1 on below-the-fold lazy-loaded fig-U2-2.svg and fig-U2-4.svg (both HTTP 200 and measure-figure-text clean). G3 remains open and unsigned. |
 | Unit 2 | G4 ur-translation | ▢ | | Separate job; no Urdu mirror authored here |
@@ -27,12 +27,12 @@ English-only authoring from the approved Unit 1 spec. No publication or review c
 | Unit 2 | G6 assets | ▢ | | Four English schematic SVGs and dark twins placed; browser geometry check blocked by crew prohibition; Urdu and banner are separate jobs |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
 | Unit 5 | G3 en-review | ▢ | agent:codex-g3 | Advisory escalation; specs/content/gicp-400/reviews/unit-05/G3/01a1b1eb-32bb-7f02-87be-49f565e1880b.json; source/alt repair and incomplete render, provenance and blind-solve evidence; not certified |
-| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-06/G2/20261107T054012031Z-gates.json |
+| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-06/G2/20261224T171824241Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3 |
 | Unit 6 | G4 ur-translation | ▢ | | Complete draft Urdu mirror: four MDX pages and four localised RTL schematic SVGs with derived dark twins. Handoff: specs/content/gicp-400/reviews/unit-06/G4/translation-handoff.md. Stage remains open per translate-unit Step 7; independent G5 and browser/A4 inspection pending. |
 | Unit 6 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 6 | G6 assets | ▢ | | Four EN schematic SVGs placed with derived dark variants; banner remains prompt-only. Previews rendered and inspected with sharp; Chromium geometry check not run under the crew brief's browser prohibition |
-| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-07/G2/20261211T022959849Z-gates.json |
+| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-07/G2/20261224T171824544Z-gates.json |
 | Unit 7 | G3 en-review | ▢ | | Advisory escalation by agent:claude-g3; report at specs/content/gicp-400/reviews/unit-07/G3/ddc654f7-48bb-4e03-a89f-fea2dde7b9d0.json; readability passes, sources, coverage, assessment and pedagogy fail, authority and accessibility unverified; 10 blocking findings (Dean misattributions, Article 251 and 5(2) misstatements, unsourced integration and 1971 claims, ERQ rubric mismatches, Zainab scenario, fig-U7-1 overprint) plus an owner ruling on the ideology strand; no browser or print inspection; G3 remains open and unsigned |
 | Unit 7 | G4 ur-translation | ▢ | | Complete draft Urdu mirror: three MDX pages and three localised RTL schematic SVGs with derived dark twins. Handoff: specs/content/gicp-400/reviews/unit-07/G4/translation-handoff.md. Stage remains open per translate-unit Step 7; independent G5 and browser/A4 inspection pending. |
 | Unit 7 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
@@ -56,7 +56,7 @@ Unit 4 figure handoff: Urdu figure localisation belongs to the translation job. 
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-03/G2/20261107T002637002Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gicp-400/reviews/unit-03/G2/20261224T171823158Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | Advisory escalation by agent:agy; report at specs/content/gicp-400/reviews/unit-03/G3/f6947550-7510-4662-98d5-9c955da536bd.json; 5 criteria pass, sources and accessibility unverified; independent solve 10/10 MCQs, 10/10 RRQs, 5/5 ERQs; secondary source access, author run provenance and browser/print evidence unavailable; G3 remains open and unsigned |
 | Unit 3 | G3 en-review | ▢ | agent:claude-crew | Advisory escalation (cycle 2, final) by agent:claude-crew; report at specs/content/gicp-400/reviews/unit-03/G3/ea4c17da-f338-47eb-becb-b0b701ea2d76.json; authority, coverage, assessment, accessibility, readability and pedagogy pass; sources fail - Abbas (2023) full text retrieved (DOI 10.52337/pjia.v6i2.842) covers 1947-1956 only, so the post-1958 Abbas citations at topic-02.mdx:63,83 and the U3-04/U3-05/U3-06 coverage rows are unsupported; render-inspect exit 0 on deployed SHA 7e160cd0; G3 remains open and unsigned |
 | Unit 3 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localised schematic SVGs with dark twins; translator handoff: specs/content/gicp-400/reviews/unit-03/G4/translation-handoff.md. Status remains open under translate-unit Step 7; independent G5 and browser/print inspection pending |

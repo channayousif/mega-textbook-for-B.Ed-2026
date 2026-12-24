@@ -29,9 +29,9 @@ Every item below was checked against origin/main. Open items are tracked as GitH
 | 013 `description` for `guides/` | Open: 034 T032 |
 | 013 alt-vs-manifest check | Delivered (`check:figures` desc/alt parity, v4.6) |
 | 016 widen `course_code` patterns | Deferred until an SSC/HSC scheme lands: 034 T042 |
-| 016 cross-unit prerequisite edges | Deferred to the freeze-lift batch: 034 T041 |
+| 016 cross-unit prerequisite edges | Done 2026-12-24: 034 T041 |
 | 016 EFMP-301 content-spec `## Unit 1` heading | Delivered (heading present) |
-| 017 human-initials rows unresolved in `validateAgentTrackerRow` | Open: 034 T034 |
+| 017 human-initials rows unresolved in `validateAgentTrackerRow` | Done 2026-12-24: 034 T034 |
 | 017 CI applies an approved export | Owner decision: 034 T043 |
 | 017 qualify one external reviewer | Owner: 034 T053 |
 | EFMP-301 G5 wide figures on phones | Open: 034 T035 |
@@ -136,7 +136,7 @@ otherwise have been a tenth revision; apply them in one batch when the freeze li
   widen is SSC/HSC fit, but that scheme is not in the repository, so widening now would trade real
   typo-catching for a guess at a format nobody has seen. Do it when an SSC/HSC scheme lands, which
   is also when the cheapest-moment argument actually applies.
-- **Cross-unit and cross-course prerequisite edges in the concept graph.** v4.0 restricts
+- **Done 2026-12-24 (style guide v4.7).** **Cross-unit and cross-course prerequisite edges in the concept graph.** v4.0 restricts
   `Prerequisites` to concepts within the same unit, deliberately, so the freeze could begin. The
   sequencing value of the graph grows considerably once edges cross units.
 - **`EFMP-301`'s content-spec has no `## Unit 1` heading**, so `unitSectionLines` returns null and
@@ -148,7 +148,7 @@ otherwise have been a tenth revision; apply them in one batch when the freeze li
 
 ## Deferred from Feature 017 (the reviewer role), 2026-09-13
 
-- **`validateAgentTrackerRow` returns early for human initials**, so a human row's
+- **Done 2026-12-24.** **`validateAgentTrackerRow` returned early for human initials**, so a human row's
   `review:<path>` reference is never resolved: a dangling certification path, or one pointing at a
   file whose `disposition` is not `pass`, passes `check:pipeline-gate` unnoticed. Out of scope in
   Feature 017 because FR-010 commits to no gate change, and the control there is the pull request.

@@ -1742,7 +1742,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-71 - A licence-track feature invalidated EFMP-302's review evidence; ADR-0027's narrowing is incomplete
 
-- **Status:** open; ruled 2026-12-24 (D-2026-0118 B: changed in the standards batch)
+- **Status:** resolved 2026-12-24 (ADR-0027 amended: per-course catalogue entry, licence contract bound to licence units only; the gate scripts stay bound to every unit)
 - **Gate:** G3/G5 evidence binding (`manifestRoots()` in `scripts/lib/review-evidence.mjs`)
 - **Source:** TEX-27 QC clearance of Unit 5, 2026-10-04 (`D-2026-0046`); commit `cac3204c`
   "feat(licence): Feature 024 platform - licence track as a code-free STEDA topic list"
@@ -2493,7 +2493,7 @@ Recorded by `agent:evaluator` under `D-2026-0052`, bound to
 
 ## G-2026-91 - `check:depth-gate` does not cross-check the checklist `Topic` column against the topic list
 
-- **Status:** open; ruled 2026-12-24 (D-2026-0118 B: changed in the standards batch)
+- **Status:** resolved 2026-12-24 (`check:depth-gate` compares the column; one live mismatch, GENG-300 U1-04, corrected)
 - **Gate:** G1 unit-spec (`structure` tooling)
 - **Source:** `D-2026-0050`
 - **Detail:** The content-spec v3 contract says the gate checks the checklist's `Topic` column

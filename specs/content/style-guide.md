@@ -1,5 +1,5 @@
 ---
-version: "4.6"
+version: "4.7"
 ---
 
 # Content Style Guide
@@ -87,6 +87,14 @@ publish gate to a corpus completion requirement. A unit may publish English-only
 the parity gate still applies wherever an Urdu version exists - what changed is when the Urdu
 version is owed, not whether it is.
 
+**v4.7** (2026-12-24, D-2026-0118 B and D-2026-0119, one batch) makes four changes. The Urdu
+register is **everyday Urdu** in place of "academic-plain", with the English term in brackets on
+first use. A concept's prerequisites may now sit in another unit or course. `check:depth-gate`
+compares the checklist's `Topic` column with the topic list. `check:no-answer-keys` also reads the
+published Study Studio text. Units written before this version are not re-authored for it: English
+pages are unaffected, and each Urdu unit moves to the new register when it is rewritten after its
+English review passes.
+
 **v4.6** (2026-10-13, EFMP-302 Unit 1 G5 follow-ups) settles two things the Urdu alt text of a
 translated unit was deciding per figure. First, a **colon** introduces a result or elaboration
 clause in Urdu alt text and in an Urdu `<desc>`; the spaced hyphen `" - "` is an English fallback
@@ -139,7 +147,15 @@ cleanup pass removed every existing em dash from those trees. No section is adde
 
 ## UR register rules
 
-- Register: academic-plain (درسی مگر عام فہم) - not literary/archaic (Constitution Art. III.2).
+- Register: **everyday Urdu** (عام فہم روزمرہ اردو) - what a Pakistani teacher would say to a class, not
+  literary/archaic (Constitution Art. III.2, D-2026-0119). Short, natural sentences that say the idea;
+  never a word-for-word translation. Every fact, number, hedge and source still crosses over.
+- **The English term in brackets, once.** The first time a technical term appears in a topic, write the
+  Urdu term and then the English: `توجہ (attention)`. After that, the Urdu alone.
+- **Neutral address.** Phrase sentences so that no gender is needed. The slash form (`سکتا/سکتی`) is only
+  for a sentence that cannot avoid it, such as an "I can" checklist line.
+- `تشخیص` is assessment as a concept; `جانچ` is an ordinary check or test.
+- The model unit is EFMP-301 Unit 4 (Urdu).
 - Every student-facing unit MUST have a complete, human-reviewed Urdu version **before the
   corpus is complete**, except units belonging to a course flagged `bilingual: false`. Parity
   is a corpus completion requirement, not a per-unit publish gate (Constitution Art. III.2 as
@@ -469,7 +485,7 @@ fourth governance table. Enforced by `check:concept-graph`; the full contract is
 | `Concept ID` | `CON:<COURSE>-<unit>-<n>`, unique in the unit, stable once assigned |
 | `Label EN` | A short noun phrase naming the thing to be understood. Not a sentence |
 | `Label UR` | The same in Urdu, from `terminology.csv` where the term is banked; authored labels are listed at the foot of the file for G5 review |
-| `Prerequisites` | Comma-separated concept IDs from the same unit, or `-` |
+| `Prerequisites` | Comma-separated concept IDs, from any unit or course, or `-` |
 | `Topic` | The `### Topic list` label the concept belongs to |
 | `SLO refs` | As in the unit's front-matter `clo_refs` |
 | `Assessment item IDs` | Derived IDs, or `-` |
@@ -484,8 +500,10 @@ items beneath three named headings, so `MCQ-01 … MCQ-10`, `RRQ-01 … RRQ-10` 
 read straight off the page. Nothing is added to prose, which is what keeps the parity gate and every
 unit's `translation_status` untouched.
 
-**Prerequisites are within-unit only** at v4.0. Cross-unit and cross-course edges are a later
-revision, deliberately deferred so the freeze can begin.
+**Prerequisites may cross units and courses** (v4.7; they were within-unit only at v4.0). A
+prerequisite must exist in some unit's concept table, must not sit in a later unit of the same
+course, and must not close a cycle anywhere in the corpus. Add an edge only where the learner really
+needs the earlier idea; "it was mentioned before" is not a prerequisite.
 
 ## Figure markers and manifests (Spec 008 authoring, Spec 009 rendering)
 

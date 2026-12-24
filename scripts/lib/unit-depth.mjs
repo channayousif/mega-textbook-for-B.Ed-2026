@@ -280,7 +280,7 @@ export function checkLegacy({ root, unitDir, courseDir, unitNo, enIndexRaw, chec
 }
 
 /** TOPIC / new-shape path (Spec 008 FR-020). Returns `{ errors: string[] }`. */
-export function checkTopic({ root, unitDir, courseDir, unitNo, checklistIds, sectionLines, topicFilesOnDisk, topicListRows }) {
+export function checkTopic({ root, unitDir, courseDir, unitNo, checklistIds, checklistTopics = new Map(), sectionLines, topicFilesOnDisk, topicListRows }) {
   const errors = [];
   const pad = (n) => String(n).padStart(2, '0');
 
@@ -311,6 +311,15 @@ export function checkTopic({ root, unitDir, courseDir, unitNo, checklistIds, sec
   }
   for (const id of assignmentCount.keys()) {
     if (!checklistIds.includes(id)) errors.push(`\`### Topic list\` assigns ${id}, which is not an ID in the \`### Sub-topic checklist\``);
+  }
+
+  // (2b) the checklist's own `Topic` column agrees with the list (G-2026-91). The list is the
+  // authority, because the coverage check below already ties it to the published files.
+  for (const [id, topic] of checklistTopics) {
+    const rows = assignmentCount.get(id) || [];
+    if (rows.length === 1 && topicListRows[rows[0]].topic !== topic) {
+      errors.push(`checklist sub-topic ${id} says Topic ${topic || '(blank)'} but the \`### Topic list\` assigns it to ${topicListRows[rows[0]].topic}`);
+    }
   }
 
   // id -> the topic-NN.mdx its `### Topic list` row assigns it to (row order == file order)
@@ -591,6 +600,12 @@ export function checkUnitVerdict({ root, contentSpecDir, unitDir, courseCode, un
     };
   }
 
+  // A checklist with no `Topic` column is the older shape; there is nothing to compare.
+  const header = parsePipeTable(checklistBlock)[0] ?? [];
+  const topicCol = header.findIndex((c) => /^topic$/i.test(c));
+  const checklistTopics = new Map(topicCol === -1 ? [] : checklistRows
+    .filter((r) => /^U\d+-\d+$/.test(r[0])).map((r) => [r[0], (r[topicCol] ?? '').trim()]));
+
   const topicFilesOnDisk = topicFilesIn(unitDir);
   const topicListRows = parseTopicList(tableAfterHeading(sectionLines, /^###\s+Topic list\b/i));
   const { layout, signal } = detectLayout(topicFilesOnDisk, topicListRows);
@@ -602,7 +617,7 @@ export function checkUnitVerdict({ root, contentSpecDir, unitDir, courseCode, un
     result = { errors: [signal] };
   } else {
     result = checkTopic({
-      root, unitDir, courseDir, unitNo, checklistIds, sectionLines, topicFilesOnDisk, topicListRows,
+      root, unitDir, courseDir, unitNo, checklistIds, checklistTopics, sectionLines, topicFilesOnDisk, topicListRows,
     });
   }
 

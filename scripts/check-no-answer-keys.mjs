@@ -24,7 +24,9 @@ const ROOT = process.env.CONTENT_ROOT ? resolve(process.env.CONTENT_ROOT) : REPO
 // automatically (Feature 015 FR-014). Without this a licence unit's answer keys
 // would be caught only via `build/`, which does not exist before a build runs.
 // `i18n`, `build` and `specs/content` are this gate's own non-track roots.
-const TARGETS = [...CONTENT_ROOTS, 'i18n', 'build', 'specs/content']
+// `static/studio` (#1204) is published as-is: study guides, flashcards, mind maps and slide text.
+// Its .pptx, .pdf and .webp files are binary, so their text is not read here.
+const TARGETS = [...CONTENT_ROOTS, 'i18n', 'build', 'specs/content', 'static/studio']
   .map((d) => join(ROOT, d)).filter(existsSync);
 
 // Forbidden front-matter keys — the schema also rejects these; never relaxed, not even inside
@@ -42,6 +44,16 @@ const PROSE_PATTERNS = [
   /\bmarking\s*scheme\b/i,
   /\bcorrect\s*answer\b/i,
 ];
+/**
+ * Studio data files (flashcards, mind maps). An answer is a named field, or a label followed by the
+ * answer itself. The bare words are allowed here, unlike in prose: a flashcard in an assessment course
+ * has to be able to define "marking scheme".
+ */
+const JSON_PATTERNS = [
+  /"(?:answer_?key|answers|correct_?(?:answer|option)|marking_?scheme|rubric_?answers)"\s*:/i,
+  /\b(?:answer\s*key|correct\s*answer)\s*[:=]\s*[^\s"]/i,
+];
+const STUDIO_DIR = join(ROOT, 'static', 'studio');
 const ALL_PATTERNS = [...FRONT_MATTER_PATTERNS, ...PROSE_PATTERNS];
 
 const CANONICAL_HEADING = '## Answers and marking guidance';
@@ -105,6 +117,11 @@ function scanFile(p) {
   const text = readFileSync(p, 'utf8');
   const ext = extname(p);
 
+  if (ext === '.json') {
+    scan(p, text, JSON_PATTERNS);
+    return;
+  }
+
   if (ext === '.html') {
     // In built output, suppress only the prose patterns for the two bounded route names.
     if (BOUNDED_HTML_RE.test(p)) scan(p, text, FRONT_MATTER_PATTERNS);
@@ -140,7 +157,7 @@ function walk(dir) {
     if (st.isDirectory()) {
       if (name === 'reviews' && REVIEW_EVIDENCE_DIR.test(relative(ROOT, p))) continue;
       walk(p);
-    } else if (SCAN_EXT.has(extname(p))) scanFile(p);
+    } else if (SCAN_EXT.has(extname(p)) || (extname(p) === '.json' && p.startsWith(STUDIO_DIR))) scanFile(p);
   }
 }
 
