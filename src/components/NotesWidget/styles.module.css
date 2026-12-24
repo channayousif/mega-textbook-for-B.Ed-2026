@@ -9,12 +9,12 @@
 .title { font-size: 1rem; margin: 0; }
 .close { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
 .close:hover { background: var(--ifm-color-emphasis-100); }
-.label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 4px; }
+.label { display: block; font-size: .875rem; font-weight: 600; margin-bottom: 4px; }
 .area { width: 100%; resize: vertical; font: inherit; padding: 8px 10px; border: 1px solid var(--control-border); border-radius: 10px; background: var(--ifm-background-color); color: inherit; }
 .row { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
-.status { font-size: .85rem; color: var(--ifm-color-success-darkest); }
+.status { font-size: .875rem; color: var(--ifm-color-success-darkest); }
 .text { margin: 0; }
-.muted { color: var(--ifm-color-content-secondary); font-size: .85rem; margin: 6px 0; }
+.muted { color: var(--ifm-color-content-secondary); font-size: .875rem; margin: 6px 0; }
 .list { list-style: none; margin: 6px 0; padding: 0; display: grid; gap: 6px; }
 .list li { padding: 8px 10px; border-radius: 10px; background: var(--ifm-color-emphasis-100); font-size: .9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin: 8px 0 0; font-size: .9rem; }

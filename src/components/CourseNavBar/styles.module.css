@@ -160,7 +160,7 @@ html[dir='rtl'] .optionCurrent {
   padding: 0 0.3rem;
   border-radius: 3px;
   background: var(--ifm-color-emphasis-200);
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   font-weight: var(--ifm-font-weight-semibold);
 }
 
@@ -176,7 +176,7 @@ html[dir='rtl'] .optionCurrent {
   background: transparent;
   color: var(--ifm-font-color-base);
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   cursor: pointer;
 }
 

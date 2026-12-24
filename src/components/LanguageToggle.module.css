@@ -19,18 +19,22 @@
   border-radius: 999px;
   font-family: var(--ifm-heading-font-family);
   font-weight: 800;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   line-height: 1;
   color: #123e43;
   text-decoration: none;
   transition: background-color var(--motion-fast);
 }
 .seg[lang='ur'] { font-family: var(--font-urdu-mark-naskh); font-weight: 700; font-size: 0.95rem; }
+.choice { border: 0; background: transparent; cursor: pointer; }
+.choice.on { background: #123e43; }
+:global(html[data-theme='dark']) .choice.on { background: #a6dfdc; }
+.choice:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 a.seg:hover { background: #cfe0dd; color: #123e43; text-decoration: none; }
 a.seg:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 .on { background: #123e43; color: #fff; }
 .compact { padding: 2px; }
-.compact .seg { min-width: 40px; min-height: 32px; padding: 0 9px; font-size: 0.78rem; }
+.compact .seg { min-width: 40px; min-height: 32px; padding: 0 9px; }
 .compact .seg[lang='ur'] { font-size: 0.88rem; }
 
 :global(html[data-theme='dark']) .toggle { background: #1f4a50; }
