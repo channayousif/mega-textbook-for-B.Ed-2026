@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "course_code": "GQUR-301",
+  "unit_no": 13,
+  "locale": "en",
+  "base": "https://textbook.com.pk",
+  "route": "/semester-2/gqur-301/unit-13",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U13-1",
+    "fig-U13-2",
+    "fig-U13-3",
+    "fig-U13-4",
+    "fig-U13-6",
+    "fig-U13-7"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [],
+  "exit_code": 0,
+  "generated_at": "2026-12-24T01:21:23.249Z"
+}
