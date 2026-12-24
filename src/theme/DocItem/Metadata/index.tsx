@@ -5,6 +5,7 @@ import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { SITE_NAME, PUBLISHER, SITE_URL } from '@site/src/lib/brand';
 import { seoDescription } from '@site/src/lib/seoDescription';
+import { courseJsonLd } from '@site/src/lib/structuredData';
 import seoOverrides from '@site/src/data/seo-descriptions.json';
 import { seoTitle } from '@site/src/lib/seoTitle';
 import titleOverrides from '@site/src/data/seo-titles.json';
@@ -38,7 +39,7 @@ import titleOverrides from '@site/src/data/seo-titles.json';
  */
 export default function MetadataWrapper(props: Record<string, unknown>): React.ReactElement {
   const { metadata, frontMatter } = useDoc() as {
-    metadata: { title: string; description?: string; permalink: string };
+    metadata: { title: string; description?: string; permalink: string; source: string };
     frontMatter: Record<string, unknown>;
   };
   const { i18n } = useDocusaurusContext();
@@ -51,6 +52,11 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
     ? seoTitle(metadata.title, metadata.permalink, SITE_NAME, titleOverrides as Record<string, string>)
     : null;
   const minutes = typeof frontMatter.est_reading_minutes === 'number' ? frontMatter.est_reading_minutes : null;
+
+  // A course overview is also the page of the Course itself (#1001).
+  const course = courseCode && metadata.source.endsWith('/course-overview.mdx')
+    ? courseJsonLd({ locale, code: courseCode, title: metadata.title, description, permalink: metadata.permalink })
+    : null;
 
   const jsonLd = courseCode
     ? {
@@ -90,6 +96,7 @@ export default function MetadataWrapper(props: Record<string, unknown>): React.R
         {searchDescription && <meta name="description" content={searchDescription} />}
         {searchDescription && <meta property="og:description" content={searchDescription} />}
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        {course && <script type="application/ld+json">{JSON.stringify(course)}</script>}
       </Head>
     </>
   );

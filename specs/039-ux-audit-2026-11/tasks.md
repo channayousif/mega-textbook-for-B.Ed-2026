@@ -56,7 +56,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 3 | Area: navbar | Type: fix | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10 (search unreachable in the open drawer, "Start reading" styled as a plain link, Urdu toggle captured as tofu)
   - Done when: the open drawer offers search, the primary CTA is visually a button, and the Urdu label renders in the Urdu font (font-family inheritance fixed and verified in a capture, not assumed); English and Urdu at 360px.
-- [ ] T012 Partner strip legibility and motion control (#998)
+- [x] T012 Partner strip legibility and motion control (#998)
   - Stage: 3 | Area: landing | Type: fix | Priority: p3 | Owner: no
   - Source: UX audit 2026-11-30 W10 (48px logos, illegible seals, duplicated marquee set)
   - Done when: logos render at 60-80px with normalized grayscale and wordmark lockups where the seal is unreadable, a slower or static option exists and respects reduced motion, and the duplicated marquee set is verified `aria-hidden` (or removed) with an accessibility-tree check rather than an assumption.
@@ -71,7 +71,7 @@ verification are corrected in [spec.md](./spec.md) and narrowed here.
   - Stage: 4 | Area: assessment | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W9 (the triangle affordance suggests a model answer but opens a private notes textarea)
   - Done when: "Write your answer" and "See guidance" are distinct affordances with distinct icons, Bloom's tags have a one-line legend, the ladder from Check your understanding to Self-assessment checklist to Summative task is signposted, and guidance is shown only where pedagogically allowed; no answer key reaches the client (quiz banks stay RLS-protected and verified_teacher-gated); English and Urdu; a test covers the split.
-- [ ] T014 Structured data where it is actually missing (#1001)
+- [x] T014 Structured data where it is actually missing (#1001)
   - Stage: 4 | Area: seo | Type: new | Priority: p2 | Owner: no
   - Source: UX audit 2026-11-30 W10, corrected: `src/theme/DocItem/Metadata/index.tsx:37-70` already emits LearningResource and Course
   - Done when: the landing page emits Organization or WebSite JSON-LD, the landing FAQ emits FAQPage, and catalogue or course pages emit Course; the existing LearningResource output is unchanged; every block validates against schema.org and Google's rich-result test, with the validated output in the PR.

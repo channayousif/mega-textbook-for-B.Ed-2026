@@ -5,6 +5,7 @@
 const EN = {
   signupTitle: 'Create an account',
   signupMeta: 'Create a free textbook.com.pk account to join a class, hand in assignments and follow your grades, or to run classes as a teacher.',
+  proof: '{courses} courses and {units} units are open to read today, following the official scheme of study and the HEC course guides.',
   redirecting: 'Signed in - redirecting…',
   checkTitle: 'Check your email',
   checkBefore: 'We sent a confirmation link to ',
@@ -52,6 +53,7 @@ export type AuthCopy = typeof EN;
 const UR: AuthCopy = {
   signupTitle: 'اکاؤنٹ بنائیں',
   signupMeta: 'textbook.com.pk پر مفت اکاؤنٹ بنائیں: جماعت میں شامل ہوں، اسائنمنٹ جمع کرائیں اور اپنے نمبر دیکھیں، یا بطور استاد جماعتیں چلائیں۔',
+  proof: 'آج {courses} کورس اور {units} یونٹ پڑھنے کے لیے کھلے ہیں، سرکاری اسکیم آف اسٹڈیز اور HEC کورس گائیڈز کے مطابق۔',
   redirecting: 'سائن ان ہو گیا، آپ کو آگے بھیجا جا رہا ہے…',
   checkTitle: 'اپنا ای میل دیکھیں',
   checkBefore: 'ہم نے تصدیقی لنک اس پتے پر بھیجا ہے: ',
