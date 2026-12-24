@@ -2,7 +2,7 @@
 
 > **Scope**: Document decision clusters, not individual technology choices. Group related decisions that work together (e.g., "Frontend Stack" not separate ADRs for framework, styling, deployment).
 
-- **Status:** Accepted — **"Hosting & delivery" bullet superseded by [ADR-0008](0008-production-deployment-architecture.md)** (2026-07-21): production delivery is a pull-based, CI-gated deploy to the self-hosted origin, not Vercel/GitHub Pages. All other decisions in this cluster stand.
+- **Status:** Accepted — **"Hosting & delivery" bullet superseded by [ADR-0008](0008-production-deployment-architecture.md)** (2026-07-21): production delivery is a pull-based, CI-gated deploy to the self-hosted origin, not Vercel/GitHub Pages. **"Search" bullet amended 2026-12-24** (Pagefind, see the amendment at the end). All other decisions in this cluster stand.
 - **Date:** 2026-07-17
 - **Feature:** 001-content-platform
 - **Context:** The B.Ed textbook must be a public, bilingual, low-bandwidth reading platform that stays economically maintainable across 40+ courses and years of growth, on free/low-cost tiers, with no server security surface for the reading layer. Constitution Art. V mandates strict separation of content (a versioned, diffable, reviewable textbook) from application state (users/grades/submissions, which land in later specs), and Art. V.4 requires that "one course = one content module" — adding a course must not touch platform code. This feature also had to *replace an existing WordPress site* at a2ahs.com. The framework, content substrate, navigation/search mechanism, and hosting are tightly coupled and would change together, so they are captured as one cluster.
@@ -51,3 +51,41 @@ Adopt a **static, Git-versioned content platform**:
 - Implementation Plan: `specs/001-content-platform/plan.md`; Research `specs/001-content-platform/research.md` (R1/R5/R9 + status note); Constitution `.specify/memory/constitution.md` v1.1.0 (Art. V)
 - Related ADRs: ADR-0001 (scaffold scope — complementary); ADR-0003 (rendering); ADR-0004 (integrity gate)
 - Evaluator Evidence: PHRs `0005` (plan), `0011`–`0014` (implement/CI), `0015` (deploy over WordPress)
+
+## Amendment 2026-12-24 (search moves to Pagefind)
+
+Owner instructions: "Pagefind, static" and "Yes, planned" on 2026-12-19 (D-2026-0116), and "Yes, amend it"
+on 2026-12-24 (#1003). This replaces the **Search** bullet of the Decision and the "English-tuned" risk under
+Negative. The rest of the ADR stands, including the promise that reading and search need no backend.
+
+**Why.** The local-search plugin put the whole index in one file for each language. By December 2026 those
+files were 42.6 MiB (English) and 36.5 MiB (Urdu), 10.7 and 8.7 MiB compressed, and a reader downloaded one
+whole before the first result. Both were over the 25 MiB limit for one file on Cloudflare's free plan, where
+the site is planned to move.
+
+**Decision.**
+
+- **Pagefind builds the index after the site.** `scripts/build-search-index.mjs` runs as `postbuild` and
+  writes `build/pagefind/`. The browser fetches only the pieces a query needs: about 150 KB for the first
+  query, then 26 to 140 KB for each later one.
+- **It stays static and on the site's own origin.** No Worker, no hosted search, no token and no new OCI
+  resource. The Workers Paid plan stays forbidden.
+- **Each language has its own index**, chosen by the page's `<html lang>`. Pagefind has no Urdu stemming, so
+  Urdu matches whole words. The client turns the Arabic forms of kaf and yeh into the Urdu ones before it
+  searches (`src/lib/pagefindSearch.ts`).
+- **Unwritten placeholder pages stay out of the index**, as Spec 001 FR-006 asks. The script skips pages
+  marked `noindex`.
+- **Limits.** At most 1,000 index fragments for each language, so the whole site stays under 20,000 files and
+  every file under 25 MiB. The script fails the build if it indexes fewer than 500 pages.
+
+**Consequences.** Search is light enough for a phone on mobile data, and the site fits the planned host.
+Search works only on a built site, not under `npm start`. An inflected Urdu word is not found by its root.
+"Offline" in the original bullet now means "without a hosted service": a query needs the site's own files,
+so it does not work on a device with no connection.
+
+**Alternatives.** A Cloudflare Worker over a sharded index (the plan of 2026-11-30) was dropped: it adds a
+service to run and a token to protect. Keeping the plugin was not possible past the file limit. Algolia stays
+rejected for the reason given above.
+
+**Rollback.** Revert the Pagefind pull requests (#1004, #1006). That brings back the plugin and its large
+files, so it works on the present server but not on Cloudflare's free plan.
