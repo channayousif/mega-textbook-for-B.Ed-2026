@@ -3,7 +3,7 @@
  "unit": 1,
  "items": [
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -50,6 +50,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-11-28",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch; embed check deferred to the placement build"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -84,6 +90,18 @@
     {
      "state": "qa3-pass",
      "at": "2026-11-28T01:12:51.736Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:52.554Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-24T10:18:59.853Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-24T10:19:44.442Z"
     }
    ],
    "topic": 1,
@@ -101,7 +119,8 @@
    "encoded_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-01/t1-en-audio-p1.mp4",
    "thumbnail_file": "/home/a2ahs/studio-media/efmp-302/unit-01/topic-01/t1-en-audio-p1.mp4.thumb.jpg",
    "youtube_id": "1EDcts9vRag",
-   "uploaded_at": "2026-11-28T01:12:00Z"
+   "uploaded_at": "2026-11-28T01:12:00Z",
+   "published_at": "2026-12-24T10:18:59Z"
   },
   {
    "state": "placed",
@@ -194,7 +213,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -246,6 +265,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-12",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN video playlist PLBPGR4jAnhh4 (no EFMP-302 video playlist exists yet, so the EN videos use the EFMP-301 EN playlist). The first update mistakenly also added it to the UR playlist PLZVdgN09a2qs; that entry was removed through the YouTube Data API and the video is confirmed only in PLBPGR4jAnhh4. tags repaired in place via yt-describe.mjs after the MCP array/string mismatch."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -280,6 +305,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-12T02:04:27.651Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:52.742Z"
     }
    ],
    "topic": 1,
@@ -299,7 +328,7 @@
    "uploaded_at": "2026-12-12T02:05:00Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -347,6 +376,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-08",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and full description intact, custom thumbnail success, added to the UR audio podcast playlist PLH7WvExVOw8U; description and tags repaired in place via yt-describe.mjs after the MCP upload."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -381,6 +416,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-08T23:09:16.617Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:52.801Z"
     }
    ],
    "topic": 1,
@@ -446,7 +485,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-01/studyguide.ur.md"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -499,6 +538,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-12",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and full description intact, custom thumbnail success, in the UR video playlist PLZVdgN09a2qs. The MCP upload mangled the tags array into a string, so they were repaired in place through the YouTube Data API videos.update and now read B.Ed, EFMP-302, Urdu, teacher education, textbook.com.pk."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -533,6 +578,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-12T03:16:16.201Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:52.860Z"
     }
    ],
    "topic": 1,
@@ -552,7 +601,7 @@
    "uploaded_at": "2026-12-12T03:20:00Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -599,6 +648,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-13",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc and the new EFMP-302 English course playlist PLWzZl5eAh0kA; tags repaired in place via yt-describe.mjs after the MCP array/string mismatch"
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -633,6 +688,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-12T19:11:59.932Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:52.933Z"
     }
    ],
    "topic": 2,
@@ -698,7 +757,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-02/mindmap.en.json"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -746,6 +805,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-16",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U and the EFMP-302 Urdu course playlist PLGWWZPfXDmec. Embed not browser-checked (no local build in crew jobs)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -780,6 +845,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-16T19:23:17.479Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:53.064Z"
     }
    ],
    "topic": 2,
@@ -800,7 +869,7 @@
    "uploaded_at": "2026-12-16T19:19:39Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -847,6 +916,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-17",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc and the EFMP-302 English course playlist PLWzZl5eAh0kA. Embed not browser-checked (no local build in crew jobs)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -881,6 +956,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-17T18:36:15.828Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:53.139Z"
     }
    ],
    "topic": 3,
@@ -946,7 +1025,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-03/mindmap.en.json"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -994,6 +1073,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-21",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U and the EFMP-302 Urdu course playlist PLGWWZPfXDmec. Embed not browser-checked (no local build in crew jobs)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1028,6 +1113,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-21T16:23:33.643Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:53.384Z"
     }
    ],
    "topic": 3,
@@ -1048,7 +1137,7 @@
    "uploaded_at": "2026-12-21T16:19:38Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -1095,6 +1184,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-22",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the EN audio podcast playlist PLLdTwYdZvUFc and the EFMP-302 English course playlist PLWzZl5eAh0kA. Embed not browser-checked (no local build in crew jobs)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1129,6 +1224,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-22T15:22:12.945Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:53.479Z"
     }
    ],
    "topic": 4,
@@ -1194,7 +1293,7 @@
    "asset_path": "/studio/efmp-302/unit-01/topic-04/mindmap.en.json"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -1242,6 +1341,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-22",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact after yt-describe.mjs refresh, custom thumbnail success, in the UR audio podcast playlist PLH7WvExVOw8U and the EFMP-302 Urdu course playlist PLGWWZPfXDmec. Embed not browser-checked (no local build in crew jobs)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-24",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1276,6 +1381,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-22T18:22:05.147Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-24T10:18:53.566Z"
     }
    ],
    "topic": 4,
