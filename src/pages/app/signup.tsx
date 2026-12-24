@@ -18,7 +18,7 @@ type RoleChoice = 'student' | 'teacher';
  * handle_new_user trigger is the actual control (FR-009, research.md R3).
  */
 export default function SignupPage(): React.ReactElement {
-  const { i18n } = useDocusaurusContext();
+  const { i18n, siteConfig } = useDocusaurusContext();
   const location = useLocation();
   const { session, isConfigured } = useAuth();
   const [email, setEmail] = useState('');
@@ -29,6 +29,7 @@ export default function SignupPage(): React.ReactElement {
   const [awaitingConfirmation, setAwaitingConfirmation] = useState(false);
   const [checked, setChecked] = useState(false);
   const t = authCopy(i18n.currentLocale);
+  const stats = siteConfig.customFields?.siteStats as { courses: number; units: number };
   const localePath = (path: string): string => (i18n.currentLocale === 'ur' ? `/ur${path}` : path);
   const emailError = checked && !emailLooksValid(email) ? t.emailError : null;
   const passwordError = checked && !passwordLongEnough(password) ? t.passwordError : null;
@@ -95,6 +96,8 @@ export default function SignupPage(): React.ReactElement {
     <Layout title={t.signupTitle} description={t.signupMeta}>
       <AuthFrame>
         <h1>{t.signupTitle}</h1>
+        {/* Counted at build time (#999), so it is never out of date or invented. */}
+        <p>{t.proof.replace('{courses}', String(stats.courses)).replace('{units}', String(stats.units))}</p>
 
         {!isConfigured && (
           <div className="alert alert--warning" role="status">

@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import catalog from '@site/catalog/courses.json';
+import { courseListJsonLd } from '@site/src/lib/structuredData';
 import styles from './styles.module.css';
 import { TeaserButton } from '@site/src/components/Studio/TeaserPlayer';
 
@@ -34,10 +36,12 @@ export default function CourseCatalog(): React.ReactElement {
   const t = T[locale];
   const status = siteConfig.customFields?.courseStatus as Status;
   const semesters = catalog.semesters.filter((s) => s.courses.length > 0);
+  const open = semesters.flatMap((s) => s.courses.filter((c) => status[c.code]).map((c) => ({ code: c.code, semester: s.number })));
   const [current, setCurrent] = useState(0);
 
   return (
     <div className={styles.catalogue}>
+      <Head><script type="application/ld+json">{JSON.stringify(courseListJsonLd(locale, open))}</script></Head>
       <noscript><style>{`.${styles.panel}[hidden]{display:block}`}</style></noscript>
       <div className={styles.tabs} role="group" aria-label={t.tabs}>
         {semesters.map((s, i) => (
