@@ -41,7 +41,7 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 3 | G1 unit-spec | ▢ | | approved authority recorded in confirmed D-2026-0066; owner to reconcile gate metadata |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-03/G2/20261128T030040050Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gsos-301/reviews/unit-03/G2/20261224T085926583Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | agent:codex-g3-reviewer | Advisory escalate: specs/content/gsos-301/reviews/unit-03/G3/01a16968-f1c8-7233-add1-497c86787970.json; role conflict/strain, missing figures, assessment and source/mapping repairs; provenance/render evidence incomplete; no certification |
 | Unit 3 | G4 ur-translation | ▢ | agent:claude-translate-unit | Urdu mirror drafted (5 files, .ur.svg wired, key_terms bank-conformant; flip probe clean except G4/G5 rows) against English 27261f59; faithful to unrepaired English incl. G3 role conflict/strain and RRQ 3 defects; handoff reviews/unit-03/G4/translation-handoff.md; translation_status stays draft; awaits English repair and independent G5 |
 | Unit 3 | G5 ur-review | ▢ | | |
@@ -121,3 +121,4 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit 5 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-05/G3/20261202T210304Z-g3-desk-d00bcf9e.json |
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gsos-301/reviews/unit-06/G3/20261202T210304Z-g3-desk-72f77b88.json |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
