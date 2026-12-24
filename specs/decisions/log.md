@@ -5697,3 +5697,25 @@ G5 reviewer still reads "academic-plain" there and follows this ruling.
 
 **Limits:** changes wording only. Every fact, hedge, number and source still crosses over, and each rewritten
 unit still needs its own Urdu review. Signs no gate.
+
+---
+
+## D-2026-0120 - The standards batch: approved wording for ADR-0027, the constitution and one course spec
+
+**Date:** 2026-12-24. **Decided by:** the owner (board-direct), who was shown each text and chose "Yes".
+
+1. **ADR-0027 is amended** (#858, G-2026-71). A unit's evidence depends on its own course's catalogue entry;
+   the licence page contract is an input of licence units only; the gate scripts, the constitution, the style
+   guide and all other contracts still affect every unit.
+2. **Constitution 5.1.0** (#839). Article VI.3 limits its later-phase rule to live video and states that
+   recorded video is in scope under its own specs. Article III.2 names everyday Urdu as the register.
+3. **Checklist topic numbers may be corrected to match the topic list** in approved specs (#831). The owner
+   was told of 23 entries. That count was an error in a trial script, which read figure numbers as sub-topic
+   numbers; the real check finds one, GENG-300 `U1-04` (1.3 becomes 1.2), and only that one is changed. The
+   approval of GENG-300's intake stands.
+
+**Applied with it** (D-2026-0118 B): #821, #828, #831 and #1204, style guide v4.7, the G5 rubric, and the
+three GQUR-300 terms of D-2026-0119 in `terminology.csv`. The GQUR-300 pages take the new terms when each
+unit is rewritten.
+
+**Limits:** certifies no content and signs no gate. G2 evidence is refreshed once in the same pull request.

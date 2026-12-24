@@ -26,6 +26,11 @@ const ROOT = process.env.CONTENT_ROOT ? resolve(process.env.CONTENT_ROOT) : REPO
 const errors = [];
 const err = (label, msg) => errors.push(`${label}: ${msg}`);
 
+/** Every concept in the corpus and its prerequisites, for edges that leave the unit (#828). */
+const corpus = new Map();
+/** `CON:EFMP-302-1-3` -> { course: 'EFMP-302', unit: 1 } */
+const place = (id) => { const m = /^CON:([A-Z]{2,4}-\d{3}(?:--)?)-(\d+)-\d+$/.exec(id); return m && { course: m[1], unit: Number(m[2]) }; };
+
 /** Item counts fixed by the Spec 008 blueprint; they keep the derived IDs stable. */
 const BANKS = [
   { heading: 'Multiple-choice questions (MCQs)', prefix: 'MCQ', count: 10 },
@@ -138,6 +143,7 @@ function checkUnit({ unitDir, courseFolder, courseCode, unitNo }) {
     ids.add(id);
     topicsSeen.add(topic);
     edges.set(id, prereqs === '-' ? [] : prereqs.split(',').map((p) => p.trim()).filter(Boolean));
+    if (!corpus.has(id)) corpus.set(id, { label, prereqs: edges.get(id) });
 
     // 2. no orphan concept
     if (spec && spec.topics.size && !spec.topics.has(topic)) {
@@ -172,11 +178,7 @@ function checkUnit({ unitDir, courseFolder, courseCode, unitNo }) {
     err(label, `restricted item "${ref}" is cited as assessment evidence by concepts in ${topics.size} different topics (${[...topics].sort().join(', ')}) - an MCQ or RRQ assesses one topic, so at least one of these mappings is wrong`);
   }
 
-  // 4. resolvable prerequisites
-  for (const [id, prereqs] of edges) {
-    for (const p of prereqs) if (!ids.has(p)) err(label, `concept ${id} lists prerequisite "${p}", which is not a concept in this unit`);
-  }
-  // 3. acyclic
+  // 3. acyclic within the unit (check 4, and cycles that cross units, need every unit: see below)
   const cycle = findCycle(new Map([...edges].map(([k, v]) => [k, v.filter((p) => ids.has(p))])));
   if (cycle) err(label, `prerequisite cycle: ${cycle.join(' -> ')}`);
 
@@ -189,6 +191,23 @@ function checkUnit({ unitDir, courseFolder, courseCode, unitNo }) {
 }
 
 for (const record of walkUnits(ROOT)) checkUnit(record);
+
+// 4. resolvable prerequisites. A prerequisite may be in another unit or another course (#828), but
+// never in a LATER unit of the same course: a learner cannot need what has not been taught yet.
+for (const [id, { label, prereqs }] of corpus) {
+  for (const p of prereqs) {
+    if (!corpus.has(p)) { err(label, `concept ${id} lists prerequisite "${p}", which is not a concept in any unit`); continue; }
+    const [from, to] = [place(id), place(p)];
+    if (from && to && from.course === to.course && to.unit > from.unit) {
+      err(label, `concept ${id} lists prerequisite "${p}", which is taught in a later unit of the same course`);
+    }
+  }
+}
+// 3b. acyclic across the corpus. A cycle inside one unit is already reported above.
+const crossCycle = findCycle(new Map([...corpus].map(([id, c]) => [id, c.prereqs.filter((p) => corpus.has(p))])));
+if (crossCycle && new Set(crossCycle.map((id) => corpus.get(id).label)).size > 1) {
+  err(corpus.get(crossCycle[0]).label, `prerequisite cycle across units: ${crossCycle.join(' -> ')}`);
+}
 
 if (errors.length) {
   console.error(`\n✗ Concept-graph gate failed with ${errors.length} finding(s):\n`);

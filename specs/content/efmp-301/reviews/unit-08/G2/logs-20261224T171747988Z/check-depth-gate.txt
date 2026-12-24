@@ -1,0 +1,3 @@
+$ npm run check:depth-gate   (repo HEAD b66aad2f7, 2026-12-24T17:17:39.023Z)
+✓ Depth gate passed (concept coverage, required blocks, formative floor, reading-minutes band, coverage↔sources consistency).
+exit_code=0

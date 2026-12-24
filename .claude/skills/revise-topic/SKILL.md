@@ -72,8 +72,8 @@ translation -> run the full content-check set -> present the change set for revi
    comment actually asks for. Preserve:
    - the file's own topic-cycle structure (nine `##` headings, in order, contract:
      `topic-cycle.md`) - never add, remove, or reorder a heading;
-   - the reading level and register (Constitution Art. III.1/III.2 - simple, academic-plain
-     English; a corresponding Urdu register for the translation);
+   - the reading level and register (Constitution Art. III.1/III.2 - simple,
+     plain English; everyday Urdu for the translation, style guide v4.7);
    - `## Self-assessment checklist` item positions/count, per the note above;
    - any figure marker/`<Figure>` element already in the file, untouched, unless the
      comment is specifically about that figure.

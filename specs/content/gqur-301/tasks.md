@@ -15,7 +15,7 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
 | Unit 1 | G1 unit-spec | ▢ | | guide Chapter 1; intake re-evaluation advised (D-2026-0070) |
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-01/G2/20261103T112244737Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-01/G2/20261224T171808403Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | | advisory run 001 (disposition: pass, advisory finding F1) at specs/content/gqur-301/reviews/unit-01/G3/72bd253b-1d1d-4ae1-b165-24f04c3d5ce7.json; agent reviews advisory under ADR-0019 |
 | Unit 1 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 1 | G5 ur-review | ▢ | | |
@@ -29,28 +29,28 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 2 | G6 assets | ▢ | | |
 | Unit 2 | G7 publish | ▢ | | |
 | Unit 3 | G1 unit-spec | ▢ | | guide Chapter 3; intake re-evaluation advised (D-2026-0070) |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-03/G2/20261103T112245008Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-03/G2/20261224T171809023Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | | advisory run 001 (disposition: pass, advisory finding F1) at specs/content/gqur-301/reviews/unit-03/G3/0537b555-5784-429b-aaaa-e51e0af1897b.json; agent reviews advisory under ADR-0019; Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 3 | G4 ur-translation | ▢ | | Draft mirror and four Urdu SVG pairs prepared from 47e14253; translation_status remains draft. No G4 completion claim or new row under translate-unit Step 7. Handoff: translations/unit-03/handoff.md |
 | Unit 3 | G5 ur-review | ▢ | agent:g5-reviewer | advisory: escalate (Gemini 3.8 Flash (High), unsigned); report specs/content/gqur-301/reviews/unit-03/G5/aa728971-e15b-4b7e-9402-70a2f68221bd.json; content complete and faithful, 10/10 MCQs independently confirmed, 7 bank terms and candidate terms consistent; real browser desktop/narrow/A4 renders unavailable under crew brief constraints, G3 dependency is unsigned human desk record, candidate terminology harmonisation needed for Statistic (شماریہ vs شماریاتی عدد); G5 stays open (ADR-0019) |
 | Unit 3 | G6 assets | ▢ | | |
 | Unit 3 | G7 publish | ▢ | | |
 | Unit 4 | G1 unit-spec | ▢ | | guide Chapter 4; intake re-evaluation advised (D-2026-0070) |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-04/G2/20261103T112245146Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-04/G2/20261224T171809354Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | advisory independent agy G3 review (disposition: pass, thread 6124be59-7d79-48d3-9f3d-448c095baceb) at specs/content/gqur-301/reviews/unit-04/G3/6124be59-7d79-48d3-9f3d-448c095baceb.json; G3 stays open, unsigned (ADR-0019) |
 | Unit 4 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localized SVG pairs prepared; translation_status remains draft; independent G5 and rendered Urdu inspection pending. See reviews/unit-04/translation-validation/handoff.md; no completion claim. |
 | Unit 4 | G5 ur-review | ▢ | | |
 | Unit 4 | G6 assets | ▢ | | |
 | Unit 4 | G7 publish | ▢ | | |
 | Unit 5 | G1 unit-spec | ▢ | | guide Chapter 5; intake re-evaluation advised (D-2026-0070) |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-05/G2/20261212T212643676Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-05/G2/20261224T171809664Z-gates.json |
 | Unit 5 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory escalation only: reviews/unit-05/G3/crew-review.json; RRQ 6 counterexample, RRQ 7 majority language, source/provenance and G1 evidence need resolution; current render inspection unavailable. No G3 sign-off. Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 5 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 5 | G5 ur-review | ▢ | | |
 | Unit 5 | G6 assets | ▢ | | |
 | Unit 5 | G7 publish | ▢ | | |
 | Unit 6 | G1 unit-spec | ▢ | | guide Chapter 6; intake re-evaluation advised (D-2026-0070) |
-| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-06/G2/20261213T020215053Z-gates.json |
+| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-06/G2/20261224T171809980Z-gates.json |
 | Unit 6 | G3 en-review | ▣ | agent:codex-g3-reviewer | Advisory escalation: specs/content/gqur-301/reviews/unit-06/G3/01a16060-0dfb-7512-a36b-afc1aeed712a.json; precision and real-data assessment repairs requested; G1, provenance and narrow/A4 render evidence unresolved. G3 remains open and unsigned. |
 | Unit 6 | G3 en-review | ▣ | agent:agy-g3-reviewer | Advisory escalation (cycle 2): specs/content/gqur-301/reviews/unit-06/G3/39c56faa-bd0d-452c-878a-2efd47bde56c.json; all cycle 1 content, source, assessment, pedagogy, and live render findings (F3-F8) verified resolved; G1 intake re-evaluation (F1) and author session provenance (F2) remain open for owner/evaluator resolution. G3 remains open and unsigned. |
 | Unit 6 | G4 ur-translation | ▢ | | Blocked by unresolved English precision and assessment defects under translate-unit prerequisite; see reviews/unit-06/translation-validation/handoff.md. No translation or completion claim; translation_status remains draft. |
@@ -65,21 +65,21 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 7 | G6 assets | ▢ | | |
 | Unit 7 | G7 publish | ▢ | | |
 | Unit 8 | G1 unit-spec | ▢ | | guide Chapter 8; intake re-evaluation advised (D-2026-0070) |
-| Unit 8 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-08/G2/20261223T123001445Z-gates.json |
+| Unit 8 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-08/G2/20261224T171810640Z-gates.json |
 | Unit 8 | G3 en-review | ▢ | | |
 | Unit 8 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 8 | G5 ur-review | ▢ | | |
 | Unit 8 | G6 assets | ▢ | | |
 | Unit 8 | G7 publish | ▢ | | |
 | Unit 9 | G1 unit-spec | ▢ | | guide Chapter 9; intake re-evaluation advised (D-2026-0070) |
-| Unit 9 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-09/G2/20261103T112245928Z-gates.json |
+| Unit 9 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-09/G2/20261224T171810968Z-gates.json |
 | Unit 9 | G3 en-review | ▢ | | |
 | Unit 9 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 9 | G5 ur-review | ▢ | | |
 | Unit 9 | G6 assets | ▢ | | |
 | Unit 9 | G7 publish | ▢ | | |
 | Unit 10 | G1 unit-spec | ▢ | | guide Chapter 10; intake re-evaluation advised (D-2026-0070) |
-| Unit 10 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-10/G2/20261223T143527618Z-gates.json |
+| Unit 10 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-10/G2/20261224T171811307Z-gates.json |
 | Unit 10 | G3 en-review | ▢ | | |
 | Unit 10 | G4 ur-translation | ▢ | | Complete draft Urdu mirror and four localized SVG pairs prepared from ed514d03; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and rendered inspection pending; see reviews/unit-10/translation-validation/handoff.md. |
 | Unit 10 | G5 ur-review | ▢ | | |
@@ -107,21 +107,21 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 13 | G6 assets | ▢ | | |
 | Unit 13 | G7 publish | ▢ | | |
 | Unit 14 | G1 unit-spec | ▢ | | guide Chapter 14; intake re-evaluation advised (D-2026-0070) |
-| Unit 14 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-14/G2/20261223T235022205Z-gates.json |
+| Unit 14 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-14/G2/20261224T171812641Z-gates.json |
 | Unit 14 | G3 en-review | ▣ | agent:claude-g3-reviewer | Advisory escalation only: specs/content/gqur-301/reviews/unit-14/G3/crew-20261023.json; F1-F5 need separate author repair (data sum 503 not 513, 30.5-37.9 interval contradiction, z vs t with s, fig-U14-4 subtitle clipped, 14.2 rubric interval); G1 approval, bound sources and rendered accessibility remain unresolved. G3 stays open, unsigned (ADR-0019). Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 14 | G4 ur-translation | ▢ | | Complete four-page draft mirror and four Urdu SVG pairs prepared from 49b87768; translation_status remains draft. Mirrors the unrepaired English G3 findings F1-F5, so it must be re-run after the author repair. No completion claim or appended row under translate-unit Step 7. Handoff: reviews/unit-14/translation-validation/handoff.md |
 | Unit 14 | G5 ur-review | ▢ | | |
 | Unit 14 | G6 assets | ▢ | | |
 | Unit 14 | G7 publish | ▢ | | |
 | Unit 15 | G1 unit-spec | ▢ | | guide Chapter 15; intake re-evaluation advised (D-2026-0070) |
-| Unit 15 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-15/G2/20261128T024317601Z-gates.json |
+| Unit 15 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-15/G2/20261224T171812943Z-gates.json |
 | Unit 15 | G3 en-review | ▣ | agent:claude-g3-reviewer | Advisory escalation only: specs/content/gqur-301/reviews/unit-15/G3/crew-20261023.json; F1-F6 need separate author repair (five placed figures missing, fig-U15-2/3 contradict the worked examples, ERQ 2 and RRQ 10 keys wrong, 6 of 9 citation links broken); G1 approval, bound sources and rendered accessibility remain unresolved. G3 stays open, unsigned (ADR-0019). |
 | Unit 15 | G4 ur-translation | ▢ | | full Urdu mirror required |
 | Unit 15 | G5 ur-review | ▢ | | |
 | Unit 15 | G6 assets | ▢ | | |
 | Unit 15 | G7 publish | ▢ | | |
 | Unit 16 | G1 unit-spec | ▢ | | guide Chapter 16; intake re-evaluation advised (D-2026-0070) |
-| Unit 16 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-16/G2/20261224T005421521Z-gates.json |
+| Unit 16 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-16/G2/20261224T171813242Z-gates.json |
 | Unit 16 | G3 en-review | ▢ | | Stale since the figure-geometry repair; needs a fresh G3 run |
 | Unit 16 | G4 ur-translation | ▢ | | Complete six-page draft mirror and six Urdu SVG pairs prepared from 89d7c508; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Handoff: reviews/unit-16/translation-validation/handoff.md |
 | Unit 16 | G5 ur-review | ▢ | | |
@@ -188,21 +188,21 @@ authored. The earlier advisory G3 reports and translation blockers are archived 
 | Unit 15 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-15/G3/20261102T212207Z-g3-desk-b5cee406.json |
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-07/G3/20261102T213256Z-g3-desk-017a8f92.json |
 | Unit 2 | G3 en-review | ▢ | agent:codex | advisory: revise; repairs applied for F1-F4 from specs/content/gqur-301/reviews/unit-02/G3/20261102T212207Z-g3-desk-7dd700f4.json; corrected chart geometry and alt, conditional interval choices, scored grouping analysis and worked chart procedures. G3 remains open; fresh independent review and unresolved evidence/authority checks required. |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-02/G2/20261212T184048351Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-02/G2/20261224T171808707Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | agent:codex | advisory: revise; repairs applied for F3-F7 in report specs/content/gqur-301/reviews/unit-06/G3/20261102T212207Z-g3-desk-f6cc2233.json; F1 authority, F2 historical provenance and F8 rendered inspection remain open. Fresh independent G3 required; no certification. |
 | Unit 8 | G3 en-review | ▢ | | advisory: revise; repairs applied for report specs/content/gqur-301/reviews/unit-08/G3/20261102T212207Z-g3-desk-d528518f.json (crew gqur-301-u08-repair_en, 2026-11-05); F1: removed unfounded lock security claim from topic-03; F2: removed unsupported Chaudhry and Kamal attribution for P(n, r) notation from topic-01; F3: qualified fig-U8-2 caption to distinguish swapping distinct items from identical letters; F4: limited fig-U8-5 flowchart and alt text to distinct items without unordered repetition and specified disjoint cases for addition in the side note; all edits mirrored in Urdu; F5-F8 (author-run provenance, open G1, rendered inspection, bound source / answer-blind evidence) remain unresolved for review host; G3 unticked |
 | Unit 13 | G3 en-review | ▢ | agent:codex | advisory: revise; repairs applied from specs/content/gqur-301/reviews/unit-13/G3/20261102T212207Z-g3-desk-ddaaaeb1.json; corrected statistical claims, assessment demands, coverage and source declaration. Existing placed assets confirmed. G1, provenance and actual rendered inspection remain external blockers; see reviews/unit-13/repair-en-handoff.md. Fresh independent G3 required. |
-| Unit 13 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-13/G2/20261223T224235048Z-gates.json |
+| Unit 13 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-13/G2/20261224T171812241Z-gates.json |
 | Unit 10 | G3 en-review | ▢ | | advisory: revise; repairs applied to tracking and handoff only for report specs/content/gqur-301/reviews/unit-10/G3/20261102T212207Z-g3-desk-36d2970a.json; no content repair was possible or required. The sole blocking render-review finding remains unresolved because the crew brief prohibits builds, dev servers and Playwright on this production host. Owner must arrange a non-production review host for independent desktop, 360px table-scroll and A4 inspection with actual rendered artifacts. See reviews/unit-10/repair-en-handoff.md. G3 stays open, unsigned (ADR-0019); Urdu remains draft and unchanged. |
 | Unit 11 | G3 en-review | ▢ | agent:agy | advisory: revise; repairs applied from specs/content/gqur-301/reviews/unit-11/G3/20261102T212207Z-g3-desk-7832f50b.json; corrected RRQ 10 distractor calculation (expected score 2.75), added explicit rubric values for Topic 11.1 and ERQ 1, credited precise normal-tail areas in ERQ 3, relabeled MCQ 2 to Understand, aligned OpenStax Section 6.1 source citation, and clarified probabilistic model in teacher notes. G3 remains open; fresh independent review and unresolved authority/evidence checks required. |
-| Unit 11 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-11/G2/20261223T162314449Z-gates.json |
+| Unit 11 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-11/G2/20261224T171811612Z-gates.json |
 
 | Unit 12 | G3 en-review | ▢ | agent:codex | advisory: revise; repairs applied to EN and UR from specs/content/gqur-301/reviews/unit-12/G3/20261102T212207Z-g3-desk-a6099778.json; supplied paired data and coordinate plot, scored inference analysis, corrected definitions and conditional assessment guidance. Concept-map panels already separated in baseline. G3 remains open; browser/print inspection, historical provenance, G1 and bound source evidence await authorised independent follow-up. |
-| Unit 12 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-12/G2/20261223T205330985Z-gates.json |
+| Unit 12 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-12/G2/20261224T171811939Z-gates.json |
 | Unit 14 | G3 en-review | ▢ | agent:agy | advisory: revise; repairs applied for report specs/content/gqur-301/reviews/unit-14/G3/20261102T212207Z-g3-desk-b6a93c25.json; data in topic-01 updated to sum 513 with mean 34.2 and s 3.8, aligning with fig-U14-1..4, topic-02 and RRQ 1; topic-02 placeholder range replaced with worked interval (32.3 to 36.1); z* = 1.96 clarified as introductory model with t-distribution in Unit 15 and z* supplied in exercise stems; fig-U14-4 subtitle verified wrapped and passing measure-figure-text; topic-02 rubric interval corrected to (2.13 to 2.67); MCQ 10 option A and key corrected to (69.1, 74.9); RRQ 7 and ERQ 1 note either rounding route earns full marks; Lane citation updated to Chapter 10 and NIST 1.3.5.2 cited for strict interpretation; ERQ 2 rubric uses taught language instead of posterior probability; sample mean symbol standardised to x-bar in prose; ERQ 4 sampling unit clarified as pupils; topic-02 character renamed director; uncertain findings (accessibility, provenance, source binding) remain for review host; G3 unticked |
 | Unit 5 | G3 en-review | ▢ | agent:opencode | advisory: revise; repairs applied for report specs/content/gqur-301/reviews/unit-05/G3/20261102T212207Z-g3-desk-4bace7e3.json (crew gqur-301-u05-repair_en, 2026-11-05). RRQ 6 now uses a valid right-skewed counterexample (2, 2, 2, 3, 10) and the mark scheme asks for it. RRQ 7 now distinguishes the modal wage (3 of 12) from a majority. Topic 5.1 no longer attributes the grouped-mode formula to the bibliographic-only Chaudhry and Kamal text, and the bound Lane excerpt now carries Chapter 3 support. The Urdu mirror was updated to match. P1-P4 (author/run provenance, open G1, solve-before-key verification, rendered narrow/A4 inspection) are not author-repairable and remain for the evaluator/review host. Needs a fresh independent G3 review; G3 stays open (ADR-0019). |
 | Unit 7 | G3 en-review | ▢ | agent:claude | advisory: revise; repairs applied for report specs/content/gqur-301/reviews/unit-07/G3/20261102T213256Z-g3-desk-017a8f92.json (crew gqur-301-u07-repair_en-r1, 2026-11-06). N1: ERQ 4 now asks for admissions per section and states the projection assumptions (pupils now in a section keep codes; each section admits last year's number every year); the rubric marks each section's projected ten-year need (pupils now + 10 x admissions) against Proposal Y's 1,000 and the total need against Proposal X's 260, and credits reporting that neither is enough; teacher notes updated; EN and UR mirrored. Advisory source finding: sources/unit-07.md and the openstax-algebra excerpt now separate the dinner-menu introduction (2 x 3 x 2 = 12) from the worked outfit example (2 x 4 x 2 = 16), both rechecked on the section page 2026-11-06; topic-02 Further reading still correctly names the outfit example. Not author-repairable, left open: P1 author-run provenance, P2 open G1, P3 rendered inspection, P4 answer-blind verification, and immutable source captures. The ERQ 4 constant-intake assumption is an author choice for owner adjudication. Further review needs recorded owner authorization (final cycle exhausted). G3 stays open, unsigned (ADR-0019). |
-| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-07/G2/20261213T044048851Z-gates.json |
+| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gqur-301/reviews/unit-07/G2/20261224T171810278Z-gates.json |
 | Unit 6 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-06/G3/20261108T203238Z-g3-desk-79674f38.json |
 | Unit 7 | G3 en-review | ⏳ | CMY | review:specs/content/gqur-301/reviews/unit-07/G3/20261108T203238Z-g3-desk-253d4cd9.json |
 | Unit 7 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |

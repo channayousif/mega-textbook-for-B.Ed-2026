@@ -24,7 +24,7 @@ Shared structure:
 - `src/`: pages, components, theme overrides, libs
 - `i18n/ur/`: Urdu translations (Docusaurus plugin dirs, named by plugin id)
 - `catalog/`, `contracts/`: course metadata and content schemas
-- `specs/content/`: style guide (v4.4, frozen), terminology.csv (frozen pair), per-course specs/trackers/coverage/sources/figures/concepts
+- `specs/content/`: style guide (v4.7, frozen), terminology.csv (frozen pair), per-course specs/trackers/coverage/sources/figures/concepts
 - `static/img/figures/<course>/unit-NN/`: published figure assets (`.svg`, `.ur.svg`, `.webp`)
 - `scripts/`: validation, generation, review tooling (`scripts/lib/gates.mjs` is the gate authority)
 - `supabase/`: backend config and migrations
