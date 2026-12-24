@@ -25,4 +25,4 @@
 .consent { margin-top: 8px; }
 .consent a { text-decoration: underline; text-underline-offset: 3px; }
 /* Small Urdu text is Naskh, as in the rest of the site: Nastaliq needs more height than this. */
-:global(html[dir='rtl']) :is(.hint, .error, .consent) { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; line-height: 1.9; }
+:global(html[dir='rtl']) :is(.hint, .error, .consent) { font-family: var(--font-urdu-naskh); line-height: 1.9; }

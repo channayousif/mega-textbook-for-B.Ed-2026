@@ -37,7 +37,7 @@
 .block .frame { width: 168px; flex: none; }
 .text { flex: 1 1 14rem; display: grid; gap: 0.3rem; min-width: 0; }
 .heading { margin: 0; font-family: var(--ifm-heading-font-family); font-weight: var(--ifm-heading-font-weight); font-size: 1.15rem; }
-.caption { margin: 0; color: var(--ifm-color-content-secondary); font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; line-height: 1.9; text-align: start; }
+.caption { margin: 0; color: var(--ifm-color-content-secondary); font-family: var(--font-urdu-naskh); line-height: 1.9; text-align: start; }
 .note { margin: 0; font-size: 0.85rem; color: var(--ifm-color-content-secondary); }
 
 /* Catalogue card button: sits over the cover corner, outside the card link (no nested controls). */

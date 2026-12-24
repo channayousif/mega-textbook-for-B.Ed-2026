@@ -46,7 +46,7 @@
 .body { color: var(--ifm-color-content-secondary); }
 .small { font-size: .95rem; color: var(--ifm-color-content-secondary); margin: 0; }
 .meta { font-size: .88rem; color: var(--ifm-color-content-secondary); margin: 0; }
-:global(html[dir='rtl']) .eye { font-family: 'Noto Naskh Arabic', serif; letter-spacing: 0; font-size: .95rem; font-weight: 700; text-transform: none; }
+:global(html[dir='rtl']) .eye { font-family: var(--font-urdu-naskh); letter-spacing: 0; font-size: .95rem; font-weight: 700; text-transform: none; }
 :global(html[dir='rtl']) .h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 2.6; margin-bottom: 16px; }
 :global(html[dir='rtl']) .h3 { font-size: 1.2rem; line-height: 2.6; margin-block: 4px 0; }
 :global(html[dir='rtl']) .h3big { font-size: 1.45rem; line-height: 2.6; }
@@ -87,7 +87,7 @@
 .heroCard { position: absolute; inset-block-end: 0; inset-inline: 32px 0; background: var(--lp-surface); color: var(--ifm-font-color-base); border-radius: 20px; padding: 18px 20px; box-shadow: var(--lp-shadow); }
 .heroCardHead { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
 .passageTitle { font-family: var(--ifm-heading-font-family); font-weight: 800; margin: 4px 0; }
-.passageUr { font-family: 'Noto Naskh Arabic', serif; line-height: 1.9; }
+.passageUr { font-family: var(--font-urdu-naskh); line-height: 1.9; }
 .passageUr .passageTitle { font-family: inherit; font-weight: 700; }
 .seg { display: inline-flex; flex: none; background: var(--lp-tint); border-radius: 999px; padding: 3px; }
 .seg button { min-height: 36px; min-width: 72px; border: 0; background: transparent; border-radius: 999px; font: inherit; font-weight: 700; color: var(--ifm-font-color-base); cursor: pointer; }
@@ -180,7 +180,7 @@
 .teaserLink { margin-inline: 4px; font-weight: 700; font-size: .9rem; }
 .teaserNote { margin-inline: 4px; font-size: .8rem; color: var(--ifm-color-emphasis-700); }
 :global(html[dir='rtl']) .teaserTitle { line-height: 2.2; }
-:global(html[dir='rtl']) .teaserBadge { font-family: 'Noto Nastaliq Urdu', serif; font-weight: 700; line-height: 2; padding-block: 0; }
+:global(html[dir='rtl']) .teaserBadge { font-family: var(--font-urdu-nastaliq); font-weight: 700; line-height: 2; padding-block: 0; }
 
 /* Closing panel with the climb */
 .final { position: relative; overflow: hidden; min-height: 294px; background: var(--lp-teal); color: #fff; border-radius: 28px; padding: 44px; }

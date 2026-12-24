@@ -12,6 +12,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
 }
 
+/* Stand-ins for Nunito while it downloads, scaled to its width so headings keep their line breaks (#1007). */
+@font-face { font-family: 'Nunito Stand-in'; src: local('Arial Bold'), local('Liberation Sans Bold'); font-weight: 500 800; size-adjust: 97%; }
+@font-face { font-family: 'Nunito Stand-in DejaVu'; src: local('DejaVu Sans Bold'); font-weight: 500 800; size-adjust: 82.5%; }
+
 /* Urdu small text. unicode-range keeps it off English pages. */
 @font-face {
   font-family: 'Noto Naskh Arabic';
@@ -19,6 +23,21 @@
   font-weight: 400 700;
   font-display: swap;
   unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+/* Stand-ins shown while an Urdu font downloads, scaled to its width (#1007). Without them the wider device
+   font breaks lines earlier, and the page jumps when the real font arrives (a layout shift of 0.15 on the
+   Urdu homepage). The percentages are measured widths of the same Urdu text. Naskh arrives before
+   Nastaliq, so it stands in too. Devices with other Arabic fonts keep their own, unscaled. */
+@font-face { font-family: 'Nastaliq Stand-in'; src: url('/fonts/NotoNaskhArabic-arabic-variable.woff2') format('woff2'); font-display: swap; font-weight: 400; size-adjust: 92%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'Nastaliq Stand-in'; src: url('/fonts/NotoNaskhArabic-arabic-variable.woff2') format('woff2'); font-display: swap; font-weight: 700; size-adjust: 89%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'Nastaliq Stand-in Device'; src: local('DejaVu Sans'); font-weight: 400; size-adjust: 77%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'Nastaliq Stand-in Device'; src: local('DejaVu Sans Bold'), local('DejaVu Sans'); font-weight: 700; size-adjust: 66%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'Naskh Stand-in Device'; src: local('DejaVu Sans'); font-weight: 400; size-adjust: 83%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'Naskh Stand-in Device'; src: local('DejaVu Sans Bold'), local('DejaVu Sans'); font-weight: 700; size-adjust: 74%; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+:root {
+  --font-urdu-naskh: 'Noto Naskh Arabic', 'Naskh Stand-in Device', 'Noto Nastaliq Urdu', serif;
+  --font-urdu-nastaliq: 'Noto Nastaliq Urdu', 'Nastaliq Stand-in', 'Nastaliq Stand-in Device', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', serif;
 }
 
 /* English pages show Urdu in only two places, the language switch and the tagline, so they use these
@@ -44,8 +63,8 @@
 }
 /* Urdu pages load the full fonts anyway. */
 html[dir='rtl'] {
-  --font-urdu-mark-naskh: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
-  --font-urdu-mark-nastaliq: 'Noto Nastaliq Urdu', serif;
+  --font-urdu-mark-naskh: var(--font-urdu-naskh);
+  --font-urdu-mark-nastaliq: var(--font-urdu-nastaliq);
 }
 
 :root {
@@ -75,7 +94,7 @@ html[dir='rtl'] {
   --ifm-link-color: var(--ifm-color-primary-dark);
 
   /* Type */
-  --ifm-heading-font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: 'Nunito', 'Nunito Stand-in', 'Nunito Stand-in DejaVu', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --ifm-heading-font-weight: 800;
 
   /* Shape */
@@ -133,7 +152,7 @@ html[dir='rtl'] :is(
   [data-testid='course-nav-bar'], .reader-bottom-bar, .reading-menu, .print-handout, .markdown table, .markdown figcaption,
   small, input, select, textarea
 ) {
-  font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  font-family: var(--font-urdu-naskh);
   line-height: 1.85;
 }
 
