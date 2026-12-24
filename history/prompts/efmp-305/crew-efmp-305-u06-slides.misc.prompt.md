@@ -2,7 +2,7 @@
 id: crew-efmp-305-u06-slides
 title: crew slides EFMP-305 unit 6
 stage: misc
-date: 2026-12-25
+date: 2026-12-24
 surface: agent
 model: opencode
 feature: efmp-305
@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-305/crew-efmp-305-u06-slides.misc.prompt.md
  - specs/studio/slides/efmp-305/unit-06.json
  - static/studio/slides/efmp-305/unit-06.en.pptx
  - static/studio/slides/efmp-305/unit-06.ur.pptx
@@ -61,23 +62,21 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the 16-slide EFMP-305 Unit 6 outline and generated its English and Urdu PowerPoint decks, with all content gates passing.
+Added specs/studio/slides/efmp-305/unit-06.json and generated the 16-slide English and Urdu PowerPoint decks for EFMP-305 Unit 6.
 
 ## Outcome
 
 - Impact: slides for EFMP-305 Unit 6 by opencode (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 3 file(s), listed above.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the 16-slide EFMP-305 Unit 6 outline and generated its English and Urdu PowerPoint decks, with all content gates passing.
+- Shipped / changed: Added specs/studio/slides/efmp-305/unit-06.json and generated the 16-slide English and Urdu PowerPoint decks for EFMP-305 Unit 6.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
-- Notes for the next job on this unit:
-  - Figures fig-U6-7 to fig-U6-10 remain prompt-only, so the slides use only placed schematics; build-studio-index rewrote tracked static/studio/flashcards files, which were restored and not committed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
