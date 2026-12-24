@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { globSync, readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseOverview, frontmatter, courseFacts, videoLinks, moreAbout, fitDescription } from '../../scripts/notebook-studio/describe.mjs';
@@ -10,6 +11,12 @@ describe('shared description blocks', () => {
     const o = parseOverview('---\ntitle: x\n---\n\n# T\n\nLine one\nline two.\n\n## Course learning outcomes\n\nBy the end:\n\n1. Do A.\n2. Do B.\n\n## Next\n');
     expect(o).toEqual({ summary: 'Line one line two.', outcomes: ['Do A.', 'Do B.'] });
     expect(frontmatter('---\ntitle: "یونٹ"\ndescription: "خلاصہ"\nunit_no: 4\n---\nbody')).toEqual({ title: 'یونٹ', description: 'خلاصہ' });
+  });
+  it('finds the outcomes in every course overview, under either heading, whole (#1015)', () => {
+    expect(parseOverview('# T\n\nS.\n\n## Course outcomes\n\n1. Do A\n   with care.\n2. Do B.\n').outcomes).toEqual(['Do A with care.', 'Do B.']);
+    const pages = globSync('docs/semester-*/*/course-overview.mdx', { cwd: ROOT }).map((p) => [p, readFileSync(resolve(ROOT, p), 'utf8')]).filter(([, t]) => /^## Course .*outcomes$/m.test(t));
+    expect(pages.length).toBeGreaterThan(10);
+    for (const [p, t] of pages) expect(parseOverview(t).outcomes.length, p).toBeGreaterThan(0);
   });
   it('builds EFMP-301 facts in the right locale with live unit routes', () => {
     const en = courseFacts('efmp-301', 'en', { root: ROOT });

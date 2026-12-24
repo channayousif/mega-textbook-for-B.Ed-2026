@@ -113,7 +113,7 @@ stops and asks the owner, never falling back (the next route could spend credits
 - **nlm** (`producers/nlm.mjs`): resumable by artifact id, so a slow generation is downloaded later
   instead of created twice.
 
-## Pacing (D-2026-0100, D-2026-0108)
+## Pacing (D-2026-0100, D-2026-0101, D-2026-0108)
 
 Every automated media call is paced so the owner's Google and Meta accounts look like one person's
 working day, not a bot (`scripts/media/pacing.mjs`). The owner's reason (2026-12-10): uploading

@@ -1,5 +1,7 @@
 import { describe, test, expect } from 'vitest';
 import { encodeMode, planJob, jobKey, KAGGLE_MIN_SECONDS } from '../../scripts/media/kaggle-encode.mjs';
+import { renderArgs } from '../../scripts/media/pack/debrand.mjs';
+import { audioCardArgs } from '../../scripts/notebook-studio/audio-to-video.mjs';
 import { playable } from '../../scripts/media/pack/pack.mjs';
 
 // D-2026-0110 (owner, 2026-12-12): encoding jobs go to Kaggle CPU; the crew's 3 GB cap killed an
@@ -13,6 +15,22 @@ describe('encodeMode', () => {
   test('MEDIA_ENCODE forces either side', () => {
     expect(encodeMode({ durationS: 479, env: { MEDIA_ENCODE: 'local' } })).toBe('local');
     expect(encodeMode({ durationS: 5, env: { MEDIA_ENCODE: 'KAGGLE' } })).toBe('kaggle');
+  });
+});
+
+// #1164: the other long encodes go the same way, so every input file must be one planJob can carry.
+describe('long encodes map onto a Kaggle job', () => {
+  const all = () => true;
+  test('the NotebookLM trim', () => {
+    const p = planJob(renderArgs({ source: '/m/overview.mp4', intro_end: 2.5, outro_start: 480 }, '/m/narration.mp4'), all);
+    expect(p.inputs).toEqual([{ src: '/m/overview.mp4', name: 'in-00.mp4' }]);
+    expect(p.job.args.join(' ')).not.toContain('/m/');
+    expect(p.job.args).toEqual(expect.arrayContaining(['-ss', '2.5', '-t', '477.5']));
+  });
+  test('an audio brief over its card', () => {
+    const p = planJob(audioCardArgs({ card: '/m/a.card.png', input: '/m/a.m4a', output: '/m/a.mp4', dur: 600 }), all);
+    expect(p.inputs.map((i) => i.name)).toEqual(['in-00.png', 'in-01.m4a']);
+    expect(p.job.args.join(' ')).not.toContain('/m/');
   });
 });
 

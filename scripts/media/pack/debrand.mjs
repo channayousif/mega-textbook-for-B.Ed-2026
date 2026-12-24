@@ -20,6 +20,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } from 'no
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runEncode } from '../kaggle-encode.mjs';
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
 export const DEFAULTS = { headSeconds: 45, tailSeconds: 15, fps: 4, cut: 0.08, titleCut: 0.12, logoLuma: 235, maxOutro: 6, fallbackOutro: 3.0, maxIntro: 8 };
@@ -104,16 +105,23 @@ export function renderProblems(cuts) {
   return out;
 }
 
-export function render(cuts, out) {
+/** The ffmpeg arguments of a trim. Pure, for tests. */
+export function renderArgs(cuts, out) {
+  // Re-encode for frame-accurate cuts; fades keep the joins clean.
+  const len = +(cuts.outro_start - cuts.intro_end).toFixed(3);
+  return ['-v', 'error', '-y', '-ss', String(cuts.intro_end), '-i', cuts.source, '-t', String(len),
+    '-vf', `fade=t=out:st=${Math.max(0, len - 0.4)}:d=0.4`, '-af', `afade=t=out:st=${Math.max(0, len - 0.4)}:d=0.4`,
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out];
+}
+
+/** Trim the confirmed cuts. A source over a minute is encoded on Kaggle CPU (D-2026-0110, #1164). */
+export async function render(cuts, out) {
   const p = renderProblems(cuts);
   if (p.length) throw new Error(p.join('; '));
   if (!existsSync(cuts.source)) throw new Error(`source missing: ${cuts.source}`);
-  // Re-encode for frame-accurate cuts; fades keep the joins clean.
-  const len = +(cuts.outro_start - cuts.intro_end).toFixed(3);
-  execFileSync(bin('ffmpeg'), ['-v', 'error', '-y', '-ss', String(cuts.intro_end), '-i', cuts.source, '-t', String(len),
-    '-vf', `fade=t=out:st=${Math.max(0, len - 0.4)}:d=0.4`, '-af', `afade=t=out:st=${Math.max(0, len - 0.4)}:d=0.4`,
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out]);
-  return { out, seconds: len };
+  const seconds = +(cuts.outro_start - cuts.intro_end).toFixed(3);
+  const r = await runEncode(renderArgs(cuts, out), { durationS: seconds });
+  return { out, seconds, where: r.wallMin ? 'kaggle' : 'local' };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -141,7 +149,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const cuts = JSON.parse(readFileSync(target, 'utf8'));
     const p = renderProblems(cuts);
     if (p.length) { console.error(`refused: ${p.join('; ')}`); process.exit(1); }
-    const r = render(cuts, resolve(opt('--out')));
-    console.log(`wrote ${r.out} (${r.seconds}s)`);
+    try {
+      const r = await render(cuts, resolve(opt('--out')));
+      console.log(`wrote ${r.out} (${r.seconds}s, encoded ${r.where})`);
+    } catch (e) { console.error(`debrand: ${e.message}`); process.exit(/^KAGGLE-WAIT/.test(e.message) ? 75 : 1); }
   } else usage();
 }
