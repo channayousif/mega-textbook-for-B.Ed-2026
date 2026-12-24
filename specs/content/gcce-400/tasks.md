@@ -24,19 +24,19 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3, Unit 4, Unit 5,
 
 | Unit | Stage | Status | Initials | Notes |
 |---|---|---|---|---|
-| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-01/G2/20261224T165947487Z-gates.json |
+| Unit 1 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-01/G2/20261122T171412664Z-gates.json |
 | Unit 1 | G3 en-review | ▢ | agent:agy | Advisory escalation only; G3 remains open. Findings F1-F3 and missing render/provenance evidence: [report](reviews/unit-01/G3/29bfa88a-9bb9-423a-b2f1-07e612294e2f.json). No certification. |
 | Unit 1 | G4 ur-translation | ▢ | | Complete six-file draft Urdu mirror and six localized SVG pairs (with derived dark twins) prepared from English 6c04d9e21; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and permitted rendered Urdu inspection pending; see translations/unit-01/handoff.md |
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels are authored and need checking |
 | Unit 1 | G6 assets | ▣ | | Six schematic SVG pairs (fig-U1-1 to fig-U1-6) with derived dark variants placed; banner fig-U1-7 placed in English and Urdu index |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-02/G2/20261224T165947778Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-02/G2/20261123T045925952Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | agent:agy | Advisory escalation only; G3 remains open. Findings F1-F3 and missing live render evidence: [report](reviews/unit-02/G3/5e1512cc-a227-4b8b-b563-9df2a22db9f6.json). No certification. |
 | Unit 2 | G4 ur-translation | ▢ | | Complete five-file draft Urdu mirror and four localized SVG pairs (with derived dark twins) prepared from English 870144971; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and permitted rendered Urdu inspection pending; see translations/unit-02/handoff.md |
 | Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels and five new glossary Urdu definitions are authored and need checking |
 | Unit 2 | G6 assets | ▣ | | Four schematic SVG pairs (fig-U2-1 to fig-U2-4) with derived dark variants placed; banner fig-U2-5 placed in English and Urdu index |
 | Unit 2 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-03/G2/20261224T165948064Z-gates.json |
+| Unit 3 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-03/G2/20261211T012411314Z-gates.json |
 | Unit 3 | G3 en-review | ▢ | agent:claude | Advisory revise only; G3 remains open. Findings F1-F8 incl. constitutional currency (Article 9A, Articles 23-24, Article 25(2) key) and missing live render evidence: [report](reviews/unit-03/G3/52caad24-9ea1-412b-918e-0ec74d99f5d0.json). No certification. |
 | Unit 3 | G3 en-review | ▢ | agent:claude | advisory: revise; repairs applied for F1-F8 of [report](reviews/unit-03/G3/52caad24-9ea1-412b-918e-0ec74d99f5d0.json): Article 9A and Articles 23-24 added and count corrected, Article 184(3) proviso stated, Article 26 examples narrowed, Article 25(2) key fixed, MCQ 4 reworded, blueprint four-scenario Analyze item added as RRQ 10, sources currency note and Glencoe D-2026-0001 declaration corrected (EN and UR). F6 render review not repairable here; fresh independent G3 with live render inspection needed. No certification. |
 | Unit 3 | G3 en-review | ▢ | agent:claude | advisory: escalate; cycle 2 final under ADR-0019. Repairs for F1-F8 of [cycle 1 report](reviews/unit-03/G3/52caad24-9ea1-412b-918e-0ec74d99f5d0.json) verified; F9 blocking: Article 184 omitted by the Twenty-seventh Amendment (2025) and still taught in topic-01 and the assessment; F10 render tooling exit 1: [report](reviews/unit-03/G3/7558a5eb-ca9c-48c8-bdd0-b7deb07922bf.json). No certification. |
@@ -44,7 +44,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3, Unit 4, Unit 5,
 | Unit 3 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels are authored and need checking |
 | Unit 3 | G6 assets | ▣ | | Four schematic SVG pairs (fig-U3-1 to fig-U3-4) with derived dark variants placed; banner fig-U3-5, fig-U3-6 and fig-U3-7 placed in English and Urdu |
 | Unit 3 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-04/G2/20261224T165948350Z-gates.json |
+| Unit 4 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-04/G2/20261123T224424097Z-gates.json |
 | Unit 4 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. Reviewer should confirm the youniss-levine-2009 title-level use, the oecd-2011-social-cohesion definition against the report, and constitutional currency of Articles 16, 19 and 25 (sources/unit-04.md) |
 | Unit 4 | G3 en-review | ▢ | agent:claude | advisory run 1: revise; F1 Topic 4.2 IAP2 table collaborate example implies a joint decision and the unit never teaches that the agency still decides at involve/collaborate, yet RRQ 6 model answer requires it; constitution Arts 16, 19, 25 confirmed current; render-review on deployed 98fbbb064 (identical unit inputs), three lazy SVGs unverified; no certification; report specs/content/gcce-400/reviews/unit-04/G3/crew-run1-20261124.json |
 | Unit 4 | G3 en-review | ▢ | agent:claude | advisory: revise; repairs applied for F1, F3, F4, F5 and F6 of [report](reviews/unit-04/G3/crew-run1-20261124.json): topic-02 Collaborate example is now a shared recommendation the council adopts and one sentence states the agency still decides at Involve and Collaborate (EN and UR); ERQ 4 rubric accepts a token consult; MCQ 5 retagged Apply and re-keyed D, so the key set is A1/B4/C4/D1; duplicate markdown table under fig-U4-2 removed (EN and UR); further-reading bare URLs given descriptive link text (EN and UR); youniss-levine declaration cites D-2026-0001. F2 render verification not repairable here: the three lazy SVGs are unverified rendering, not a content defect; a fresh independent G3 with live render inspection is needed. No certification. |
@@ -52,19 +52,19 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3, Unit 4, Unit 5,
 | Unit 4 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels and the five new glossary Urdu definitions are authored and need checking |
 | Unit 4 | G6 assets | ▣ | | Five schematic SVG pairs (fig-U4-1 to fig-U4-5) with derived dark variants placed; banner fig-U4-6 placed in English and Urdu index |
 | Unit 4 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-06/G2/20261224T165948893Z-gates.json |
+| Unit 6 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-06/G2/20261123T235144523Z-gates.json |
 | Unit 6 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. Reviewer should confirm the CoE handbook attribution, the Shair et al. (2022) figures and the Pakistani examples (sources/unit-06.md) |
 | Unit 6 | G4 ur-translation | ▢ | | Complete six-file draft Urdu mirror and six localized SVG pairs (with derived dark twins) prepared from English 83395d029; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and permitted rendered Urdu inspection pending; see translations/unit-06/handoff.md |
 | Unit 6 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels are authored and need checking |
 | Unit 6 | G6 assets | ▣ | | Six English schematic SVGs (fig-U6-1 to fig-U6-6) placed with derived dark variants; six .ur.svg pairs added with derived .ur.dark.svg twins and measure-figure-text verified; banner fig-U6-7 placed in English and Urdu index |
 | Unit 6 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-05/G2/20261224T165948626Z-gates.json |
+| Unit 5 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-05/G2/20261128T033405984Z-gates.json |
 | Unit 5 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. Reviewer should confirm the Lawyers' Movement timeline against Batool et al. (2019) and constitutional articles against the current text (sources/unit-05.md) |
 | Unit 5 | G4 ur-translation | ▢ | | Complete six-file draft Urdu mirror and six localized SVG pairs (with derived dark twins) prepared from English 74703ca65 (plus figure repair 2160fb24a); translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and permitted rendered Urdu inspection pending; see translations/unit-05/handoff.md |
 | Unit 5 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels are authored and need checking |
 | Unit 5 | G6 assets | ▣ | | Six English schematic SVGs (fig-U5-1 to fig-U5-6) placed with derived dark variants; six .ur.svg pairs added with derived .ur.dark.svg twins and measure-figure-text verified; banner fig-U5-7 placed in English and Urdu index |
 | Unit 5 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-07/G2/20261224T165949144Z-gates.json |
+| Unit 7 | G2 en-draft | ✅ | auto:gates | gates:specs/content/gcce-400/reviews/unit-07/G2/20261124T012720971Z-gates.json |
 | Unit 7 | G3 en-review | ▢ | | Awaiting independent qualified review; author self-check is not G3. Reviewer should confirm the census figures against Table 11 and Table 4.21, the constitutional articles against the current text (sources/unit-07.md), and the kymlicka-norman-2000 and youniss-levine-2009 attributions, which are declared unverifiable |
 | Unit 7 | G4 ur-translation | ▢ | | Complete seven-file draft Urdu mirror and eight localized SVG pairs (with derived dark twins) prepared from English 78cb581cd; translation_status remains draft. No completion claim or appended row under translate-unit Step 7. Independent G5 and permitted rendered Urdu inspection pending; see translations/unit-07/handoff.md |
 | Unit 7 | G5 ur-review | ▢ | | Awaiting translation and independent review; all concept Urdu labels and six new glossary Urdu definitions are authored and need checking |
