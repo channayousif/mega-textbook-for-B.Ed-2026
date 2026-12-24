@@ -13,6 +13,7 @@ GA4 uses first-party cookies to track:
 - Page views and navigation paths
 - Device type, browser, and basic demographic data inferred by Google
 - Referring sites or search queries that brought you here
+- How quickly pages load and respond
 
 ## Contact Messages
 

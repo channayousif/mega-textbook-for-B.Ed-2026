@@ -108,7 +108,7 @@
 }
 
 :global(html[dir='rtl']) .text {
-  font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+  font-family: var(--font-urdu-naskh);
   line-height: 1.9;
 }
 

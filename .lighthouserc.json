@@ -4,6 +4,7 @@
       "staticDistDir": "./build",
       "url": [
         "http://localhost/",
+        "http://localhost/ur/",
         "http://localhost/semester-1/efmp-301/unit-01/",
         "http://localhost/semester-1/efmp-302/unit-01/topic-01/"
       ],
@@ -18,32 +19,75 @@
       }
     },
     "assert": {
-      "assertions": {
-        "categories:accessibility": [
-          "error",
-          {
-            "minScore": 0.9
+      "assertMatrix": [
+        {
+          "matchingUrlPattern": ".*",
+          "assertions": {
+            "categories:accessibility": [
+              "error",
+              {
+                "minScore": 0.9
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.1
+              }
+            ],
+            "first-contentful-paint": [
+              "warn",
+              {
+                "maxNumericValue": 1500
+              }
+            ]
           }
-        ],
-        "first-contentful-paint": [
-          "warn",
-          {
-            "maxNumericValue": 2500
+        },
+        {
+          "matchingUrlPattern": "http://localhost(:[0-9]+)?/$",
+          "assertions": {
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 540000
+              }
+            ]
           }
-        ],
-        "total-byte-weight": [
-          "warn",
-          {
-            "maxNumericValue": 512000
+        },
+        {
+          "matchingUrlPattern": "http://localhost(:[0-9]+)?/ur/$",
+          "assertions": {
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 760000
+              }
+            ]
           }
-        ],
-        "cumulative-layout-shift": [
-          "error",
-          {
-            "maxNumericValue": 0.1
+        },
+        {
+          "matchingUrlPattern": ".*/unit-01/$",
+          "assertions": {
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 565000
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          "matchingUrlPattern": ".*/topic-01/$",
+          "assertions": {
+            "total-byte-weight": [
+              "error",
+              {
+                "maxNumericValue": 650000
+              }
+            ]
+          }
+        }
+      ]
     }
   }
 }

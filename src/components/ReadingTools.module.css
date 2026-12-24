@@ -13,7 +13,7 @@
 @media (max-width: 350px) { .aaStacked { width: min-content; white-space: normal; } }
 html[data-theme='dark'] .aa { background: #1f4a50; border-color: #2a5a60; color: #e9f1ef; }
 html[data-theme='dark'] .aa[aria-expanded='true'] { background: #a6dfdc; border-color: #a6dfdc; color: #123e43; }
-html[dir='rtl'] .aa { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; }
+html[dir='rtl'] .aa { font-family: var(--font-urdu-naskh); }
 .panel { position: absolute; top: calc(100% + 8px); inset-inline-end: 0; z-index: 30; width: min(320px, calc(100vw - 32px)); display: grid; gap: 12px; padding: 16px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 18px; background: var(--ifm-background-surface-color); box-shadow: 0 18px 44px rgba(16, 43, 53, 0.18); }
 .panelUp { position: fixed; top: auto; bottom: calc(72px + env(safe-area-inset-bottom)); inset-inline: 16px; width: auto; }
 .time { margin: 0; font-size: 0.9rem; color: var(--ifm-color-content-secondary); }

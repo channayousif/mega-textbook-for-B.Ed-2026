@@ -35,7 +35,7 @@
 
 ## Stage 6: Admin page
 - [x] T022 `/app/admin/content-packs` list and 12 stage panels, uploads, checklists, links, watermark status, history; StudioPanel renders `longform`, `short`, `infographic`, `deck_pdf`. Cut and highlight confirmation stay CLI owner steps (`debrand.mjs confirm`, `highlights.json`) shown on the page
-- [ ] T023 E2E test behind admin auth (#1168)
+- [x] T023 E2E test behind admin auth (#1168)
 
 ## Stage 7: Prompts
 - [x] T024 `specs/studio/prompts/pack/*` (angle, script, NotebookLM steering, Flow shots, metadata, translation) and the v2 audience section of `_common.md`
@@ -45,4 +45,4 @@
 - [x] T026 `studio-pack` skill; `media-studio` producer table updated
 
 ## Stage 9: Sample
-- [ ] T027 One sample pack end to end, uploaded private, with a time, credit and manual-steps report (EFMP-301 U4 T1: intake, angle and script done; waiting for the owner's script approval) (#1169)
+- [ ] T027 One sample pack end to end, uploaded private, with a time, credit and manual-steps report (EFMP-301 U4 T1: made up to the metadata stage; quality checks and the private upload remain) (#1169)

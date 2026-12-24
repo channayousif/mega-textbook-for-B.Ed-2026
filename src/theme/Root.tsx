@@ -18,6 +18,7 @@ import { AuthProvider } from '@site/src/contexts/AuthContext';
  */
 import { useLocation } from '@docusaurus/router';
 import { trackEvent } from '@site/src/lib/analytics';
+import { reportWebVitals } from '@site/src/lib/webVitals';
 import { stopLinkPrefetch } from '@site/src/lib/linkPrefetch';
 import { useAuth } from '@site/src/contexts/AuthContext';
 import {
@@ -83,6 +84,7 @@ const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLa
 
 export default function Root({ children }: { children: React.ReactNode }): React.ReactElement {
   useBrowserLayoutEffect(() => stopLinkPrefetch(window as { docusaurus?: unknown }), []);
+  useEffect(() => reportWebVitals(), []);
 
   useEffect(() => {
     // Print preparation (src/lib/printPage.ts). Lazy images are not fetched yet when a

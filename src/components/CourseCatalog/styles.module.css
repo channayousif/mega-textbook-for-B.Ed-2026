@@ -22,4 +22,4 @@
 .licenceTitle { margin: 0 0 2px; font-family: var(--ifm-heading-font-family); font-weight: var(--ifm-heading-font-weight); font-size: 1.15rem; }
 .licenceText { margin: 0; font-size: 0.97rem; color: var(--ifm-color-content-secondary); text-align: start; max-width: 54ch; }
 html[dir='rtl'] .title { line-height: 1.9; }
-html[dir='rtl'] :is(.meta, .soon, .tab, .licenceText) { font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif; line-height: 1.85; }
+html[dir='rtl'] :is(.meta, .soon, .tab, .licenceText) { font-family: var(--font-urdu-naskh); line-height: 1.85; }

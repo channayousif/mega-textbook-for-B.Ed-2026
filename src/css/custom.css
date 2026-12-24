@@ -45,7 +45,7 @@ html[data-theme='dark'] {
    `font-family` on <html> alone left headings on the system fallback. Nastaliq
    has one weight here, so headings stay Regular rather than a smeared fake bold. */
 html[dir='rtl'] {
-  --ifm-font-family-base: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', serif;
+  --ifm-font-family-base: var(--font-urdu-nastaliq);
   --ifm-heading-font-family: var(--ifm-font-family-base);
   --ifm-heading-font-weight: 400;
   --ifm-heading-line-height: 1.9;
@@ -431,7 +431,7 @@ html[data-dyslexic-font] .theme-doc-markdown {
 
 /* The Nastaliq script has no OpenDyslexic glyphs; Urdu keeps its own face. */
 html[dir='rtl'][data-dyslexic-font] .theme-doc-markdown {
-  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  font-family: var(--font-urdu-nastaliq);
 }
 
 html[data-high-contrast] {
@@ -891,8 +891,31 @@ html[data-theme='dark'] .figure__img--dark {
    --ifm-color-danger-darkest - an existing shade in Infima's own palette
    (6.88:1, passes AA), not a new invented color. */
 .button--danger:not(.button--outline) {
+  --ifm-button-color: #fff; /* dark mode would write dark text on it, 3.14:1 */
   --ifm-button-background-color: var(--ifm-color-danger-darkest);
   --ifm-button-border-color: var(--ifm-color-danger-darkest);
+}
+
+/* The outlined version writes its text in that red, so it needs the same shade
+   on a light ground (6.67:1 on white) and a pale one on a dark ground. */
+.button--danger.button--outline {
+  --ifm-button-border-color: var(--ifm-color-danger-darkest);
+}
+html[data-theme='dark'] .button--danger.button--outline {
+  --ifm-button-border-color: var(--ifm-color-danger-lightest);
+}
+
+/* Infima writes white on these badges: 1.95:1 on info, 1.71:1 on warning,
+   3.33:1 on success, 3.68:1 on danger. Dark text gives 8.81:1 and 10.05:1; the darker green 6.08:1, the darker red 6.67:1. */
+.badge--info,
+.badge--warning {
+  --ifm-badge-color: #1b1b1d;
+}
+.badge--success {
+  --ifm-badge-background-color: var(--ifm-color-success-darkest);
+}
+.badge--danger {
+  --ifm-badge-background-color: var(--ifm-color-danger-darkest);
 }
 
 /* Link QR codes (src/lib/printPage.ts) exist only while printing; never on screen. */

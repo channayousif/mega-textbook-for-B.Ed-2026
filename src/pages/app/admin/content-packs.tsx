@@ -230,7 +230,7 @@ function PackView({ pack, events, files, viewer, busy, onStatus, onLink, onWater
   const decidedStages = STAGES.filter((s) => statusOf(pack, s.key) === 'waiting-owner' && !waiting.includes(s));
   return <section aria-labelledby="pack-title" id={`pack-${pack.course}-${pack.unit}-${pack.topic}`}>
     <h2 id="pack-title">{pack.course.toUpperCase()} {pack.unit}.{pack.topic} · {pack.title}</h2>
-    <p><strong>{pr.done} of 12</strong> stages done or skipped{pr.next ? <>; next: <a href={`#stage-${pr.next.key}`}>{pr.next.title}</a></> : '; pack complete'}.
+    <p><strong>{pr.done} of 12</strong> stages done or skipped{pr.next ? <>; next: <a style={{ textDecoration: 'underline' }} href={`#stage-${pr.next.key}`}>{pr.next.title}</a></> : '; pack complete'}.
       {waiting.length > 0 && <> <strong>{waiting.length}</strong> waiting for you.</>}</p>
     {waiting.map((s) => <div key={s.key} className="alert alert--warning margin-bottom--md" role="status">
       <strong>Waiting for you: {s.title}.</strong> {pack.stages?.[s.key]?.note} {gateFor(s.key) ? <><a href={`#stage-${s.key}`}>Check the files and decide</a> in the stage below.</> : <>{NO_OPEN_DECISION}</>}
