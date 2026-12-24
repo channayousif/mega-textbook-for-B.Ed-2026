@@ -57,3 +57,27 @@ test('the logo band never shows a gap at the end of its cycle', async ({ page })
   });
   expect(covered).toBe(true);
 });
+
+// #998: checked in the accessibility tree, not assumed from the markup.
+test('partner logos are 60px or taller, named, and announced once', async ({ page }) => {
+  await page.goto('/');
+  const band = page.locator('section', { has: page.getByTestId('logo-track') });
+  await expect(band.getByRole('img')).toHaveCount(8);
+  await expect(band.getByText('PITE Sindh').first()).toBeVisible();
+  for (const h of await band.getByRole('img').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().height))) expect(h).toBeGreaterThanOrEqual(60);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect(page.getByTestId('logo-track')).toHaveCSS('animation-name', 'none');
+});
+
+// #1001
+test('the homepage, catalogue and course pages describe themselves to search engines', async ({ request }) => {
+  // The served HTML, which is what a crawler reads; the tags are briefly redrawn while the page starts.
+  const types = async (path: string) => {
+    const html = await (await request.get(path)).text();
+    const blocks = Array.from(html.matchAll(/<script[^>]*application\/ld\+json[^>]*>(.*?)<\/script>/gs), (m) => m[1]);
+    return blocks.flatMap((b) => { const j = JSON.parse(b); return j['@graph'] ?? [j]; }).map((j) => j['@type']);
+  };
+  for (const root of ['/', '/ur/']) expect(await types(root)).toEqual(expect.arrayContaining(['Organization', 'WebSite', 'FAQPage']));
+  expect(await types('/intro/')).toContain('ItemList');
+  expect(await types('/semester-1/efmp-301/course-overview/')).toEqual(expect.arrayContaining(['Course', 'LearningResource']));
+});

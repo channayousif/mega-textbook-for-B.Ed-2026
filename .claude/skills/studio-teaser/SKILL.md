@@ -1,8 +1,8 @@
 ---
 name: studio-teaser
 description: >-
-  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082; recipe teaser@5,
-  D-2026-0094, D-2026-0107, D-2026-0113, D-2026-0115): write an 8-to-10 shot script, 40 to 60 s once assembled (teaser@4: 5 to 7 shots, 30 to 60 s), per course from its course overview, take the owner's script approval, generate
+  Course and licence-track teaser YouTube Shorts (Feature 029, D-2026-0082, D-2026-0085; recipe teaser@5,
+  D-2026-0094, D-2026-0104, D-2026-0107, D-2026-0113, D-2026-0115): write an 8-to-10 shot script, 40 to 60 s once assembled (teaser@4: 5 to 7 shots, 30 to 60 s), per course from its course overview, take the owner's script approval, generate
   each shot with Google Flow (Veo, narration spoken per language) through the gflow-cli MCP on davinci
   (the owner's Windows PC is the fallback), check every take, assemble the Short with captions and a link end card, upload
   it private to the textbook.com.pk channel, take the owner's spot-check and publish. Use when asked
@@ -16,7 +16,8 @@ Read the **media-studio** skill first: it holds the shared rules (owner gates, r
 checks, crew stages, cross-posting, the gflow route and its failure modes). This skill keeps the
 teaser-specific steps.
 
-Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
+Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`; amended by D-2026-0085 for
+illustrations only, by D-2026-0094, which lets the crew draft and upload private, and by D-2026-0104):
 - **Flow automation.** Flow is automated only from the owner's Windows PC. Superseded on host by
   the owner on 2026-11-24: Flow now runs on davinci (owner's own sign-in, laptop as fallback); see
   the media-studio skill. Recorded as D-2026-0099.
@@ -47,7 +48,8 @@ Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`):
 Owner ruling D-2026-0083 (2026-11-17): **Urdu teasers only for now.** Plan, generate and upload
 only the `ur` locale, so the first batch is 18 Shorts. A script's `en` locale is optional; keep it
 if it is already written (it still passes QG0), but do not write new English narration until the
-owner reopens English.
+owner reopens English. D-2026-0104 (2026-11-28) reopened it for new work through content packs, which
+are English first (studio-pack skill); the course and licence Shorts made with this skill stay Urdu.
 
 The video-studio rule against automating subscription sites still binds video-studio; this
 skill is the Feature 029 exception.
