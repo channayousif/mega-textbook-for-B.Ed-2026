@@ -4,7 +4,7 @@ title: crew slides EFMP-304 unit 5
 stage: misc
 date: 2026-12-24
 surface: agent
-model: deepseek-v4.1-flash-free
+model: opencode
 feature: efmp-304
 branch: crew/efmp-304-u05-slides
 user: crew
@@ -17,6 +17,7 @@ links:
   pr: null
 files:
  - history/prompts/032-textbook-visuals/20264592-efmp-304-u05-slide-deck.green.prompt.md
+ - history/prompts/efmp-304/crew-efmp-304-u05-slides.misc.prompt.md
  - specs/studio/slides/efmp-304/unit-05.json
  - static/studio/slides/efmp-304/unit-05.en.pptx
  - static/studio/slides/efmp-304/unit-05.ur.pptx
@@ -59,32 +60,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-304-u05-illustrate, illustrate, agy) Column widths for fig-U5-7 remain 90/140/130/100/120/140; any future edit must preserve this geometry.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFMP-304 Unit 5 bilingual slide deck (outline plus EN and UR .pptx) and its prompt record.
+Added the EFMP-304 Unit 5 bilingual slide outline and EN/UR PowerPoint decks with PHR records, validated by all 14 content gates.
 
 ## Outcome
 
-- Impact: slides for EFMP-304 Unit 5 by opencode.
-- Tests: npm run check:content passed all 14 content gates in the job worktree; build-studio-index printed no skipped slides.
-- Files: 5 file(s): outline, two .pptx, green PHR and this crew PHR.
+- Impact: slides for EFMP-304 Unit 5 by opencode (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 5 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: build-studio-index rewrites unrelated tracked flashcard JSON; restored them before committing.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFMP-304 Unit 5 bilingual slide deck (outline plus EN and UR .pptx) and its prompt record.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything.
+- Shipped / changed: Added the EFMP-304 Unit 5 bilingual slide outline and EN/UR PowerPoint decks with PHR records, validated by all 14 content gates.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
   - `scripts/build-studio-index.mjs` rewrites unrelated `static/studio/flashcards/*.json`; restore them before committing.
-  - The deck's figure slides are fig-U5-1, fig-U5-3 and fig-U5-6; fig-U5-7 geometry (column widths 90/140/130/100/120/140) must be preserved if that schematic is ever edited.
-  - The G3 en-review row for Unit 5 remains open/stale and needs a fresh independent G3 run.
+  - The EFMP-304 Unit 5 G3 en-review row remains open/stale and needs a fresh independent G3 run.
+  - Preserve fig-U5-7 column widths (90/140/130/100/120/140) if that schematic is edited.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: build-studio-index rewrites unrelated tracked flashcard JSON (restored).
-- Graders run and results (PASS/FAIL): check:content PASS.
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
