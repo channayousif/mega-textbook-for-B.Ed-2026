@@ -75,7 +75,7 @@ Redrew the three tables that lacked named layers (fig-U5-1, U5-3, U5-5) in Engli
 ## Outcome
 
 - ✅ Impact: all six Unit 5 schematics now have the layered structure.
-- 🧪 Tests: text geometry clean with normal and CI fonts; svg-style passes; renders read by eye. check:content runs after the G2 evidence is regenerated.
+- 🧪 Tests: text geometry clean with normal and CI fonts; svg-style passes; renders read by eye. check:content passes all 14 gates after the G2 evidence was regenerated.
 - 📁 Files: 12 SVGs, this record, then the G2 evidence and tracker row.
 - 🔁 Next prompts: repair the open G3 findings once the owner rules on another cycle.
 - 🧠 Reflection: the CI fallback face is much wider for Urdu than the local one, so it decides column widths.
