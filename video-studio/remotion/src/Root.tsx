@@ -1,5 +1,7 @@
 import React from 'react';
 import { Composition } from 'remotion';
+import { Lecture } from './lecture/Lecture';
+import { H, type LectureProps, W } from './lecture/theme';
 import { FPS, type ShortProps } from './props';
 import { UrduShort } from './UrduShort';
 
@@ -17,7 +19,21 @@ const defaults: ShortProps = {
   },
 };
 
+// Placeholder only, as above: scripts/media/lecture builds the real props from an approved script.
+const lecture: LectureProps = { duration_s: 4, camera: null, placeholder: 'نمونہ', beats: [{ id: '1', from: 0, to: 4, layout: 'full', title: 'نمونہ', show: { type: 'keyword', text: 'نمونہ' } }] };
+
 export const RemotionRoot: React.FC = () => (
+  <>
+  <Composition
+    id="Lecture"
+    component={Lecture}
+    width={W}
+    height={H}
+    fps={FPS}
+    durationInFrames={lecture.duration_s * FPS}
+    defaultProps={lecture}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.duration_s * FPS) })}
+  />
   <Composition
     id="UrduShort"
     component={UrduShort}
@@ -28,4 +44,5 @@ export const RemotionRoot: React.FC = () => (
     defaultProps={defaults}
     calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.duration_s * FPS) })}
   />
+  </>
 );
