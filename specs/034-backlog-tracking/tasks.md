@@ -232,7 +232,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-19
   - Done when: confirmed fixed by the narrowed binding (ADR-0027) and marked resolved in gaps.md, or fixed.
-- [ ] T062 EFMP-302 Unit 2: two unresolved source references (#844)
+- [x] T062 EFMP-302 Unit 2: two unresolved source references (#844)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p3 | Owner: yes
   - Source: `specs/gaps.md` (EFMP-302 Unit 2, 2026-09-15)
   - Done when: both references resolve or are replaced, and gaps.md records the outcome.
@@ -244,7 +244,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-34
   - Done when: G3 is refreshed and G5 re-bound, or the owner rules.
-- [ ] T065 G-2026-25: GICT-300 term length and week distribution are the spec's construction (#847)
+- [x] T065 G-2026-25: GICT-300 term length and week distribution are the spec's construction (#847)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p3 | Owner: yes
   - Source: `specs/gaps.md` G-2026-25
   - Done when: the owner rules and gaps.md records it.
@@ -252,7 +252,7 @@ Format and tracking loop: see [plan.md](./plan.md). Issue numbers are written ba
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p2 | Owner: yes
   - Source: `specs/gaps.md` G-2026-26
   - Done when: the owner rules on fresh review or acceptance.
-- [ ] T067 G-2026-29: GQUR-300 linear inequalities (U3-03) has no verifiable source (#849)
+- [x] T067 G-2026-29: GQUR-300 linear inequalities (U3-03) has no verifiable source (#849)
   - Stage: 6 | Area: curriculum | Type: curriculum-gap | Priority: p3 | Owner: yes
   - Source: `specs/gaps.md` G-2026-29
   - Done when: a verifiable source is bound or the owner rules.

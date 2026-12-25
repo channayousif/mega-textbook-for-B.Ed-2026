@@ -67,6 +67,9 @@ self-study; per-topic checks and tasks are formative.
 
 ## Week schedule
 
+**Guide-silent (owner, D-2026-0118 E, 2026-12-24; G-2026-25).** The course guide states neither a term
+length nor a week plan for GICT-300, so the table below is only a suggestion a teacher may change.
+
 **Derived, not guide-given.** The guide carries no week table. The distribution below is
 derived from the credit-hour split (3 (2-1) = 2 theory hours + 1 practical hour per week, per
 `catalog/courses.json`), a 16-week semester, and the relative weight of each guide unit as

@@ -103,6 +103,13 @@ or content change (Art. II.3).
 
 ## EFMP-302 Unit 2 - two unresolved source references (2026-09-15, from the G3 review)
 
+**Resolved 2026-12-25 (D-2026-0118 E).** (1) NACTE's own accreditation standards were read in full text
+from `nacte.org.pk`: the 2009 edition (element 4.2, "Professional Conduct") and the edition in force since
+January 2026 (Standard 6) both ask institutions for a code of ethics. They are bound as `nacte2009` and
+`nacte2026`. They cover teacher-education institutions, not school teachers, and the unit says so. (2) The
+four-step framework has no published source: a second search on 2026-12-25 found only this textbook. It stays
+taught as guide-given and marked as unsourced. The two questions below are kept as the record.
+
 **1. "NACTE guidelines" (sub-topic U2-09).** The course guide names these under Unit 2's codes of
 conduct with no reference. A drafting note claimed they resolve to the *National Professional
 Standards for Teachers* on the grounds that NACTE publishes no separate code of ethics. **That
@@ -1090,7 +1097,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-25 - GICT-300's term length and week distribution are the spec's construction, not the guide's
 
-- **Status:** open; ruled 2026-12-24 (D-2026-0118 E: recorded as guide-silent, edit due in the standards batch)
+- **Status:** resolved 2026-12-25 (D-2026-0118 E: the spec records the guide as silent; its week plan is a suggestion)
 - **Gate:** G0 intake / G1 unit-spec (partition criterion, calendar only)
 - **Source:** `D-2026-0030`
 - **Question:** The GICT-300 guide block (`Scheme-and-Course-guides/extracted-text/1st 2026.txt:374-538`)
@@ -1241,7 +1248,7 @@ neither is determined by the course guide, and Art. VII.8.2 names both classes e
 
 ## G-2026-29 - GQUR-300 Unit 3: Linear inequalities (U3-03) has no verifiable external source in the course's source set
 
-- **Status:** open; ruled 2026-12-24 (D-2026-0118 E: add OpenStax Elementary Algebra 2e, edit due in the standards batch)
+- **Status:** resolved 2026-12-25 (D-2026-0118 E: OpenStax *Elementary Algebra 2e*, Section 2.7, read and bound as `openstax-elementary-algebra`)
 - **Gate:** G3 English review (sources criterion), advisory
 - **Source:** GQUR-300 Unit 3 G3 review run001 (2026-09-24)
 - **Criterion:** `sources` (G3).
