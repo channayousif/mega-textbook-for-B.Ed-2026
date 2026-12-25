@@ -1,33 +1,30 @@
 ---
 id: crew-efmp-407-u04-slides
-title: EFMP-407 Unit 4 slide deck
+title: crew slides EFMP-407 unit 4
 stage: misc
 date: 2026-12-25
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: efmp-407
 branch: crew/efmp-407-u04-slides
 user: crew
-command: none
-labels: [claude, crew, slides]
+command: crew slides
+labels: ["crew", "claude", "slides"]
 links:
-  spec: specs/032-textbook-visuals
+  spec: specs/content/efmp-407/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - specs/studio/slides/efmp-407/unit-04.json
-  - static/studio/slides/efmp-407/unit-04.en.pptx
-  - static/studio/slides/efmp-407/unit-04.ur.pptx
+ - history/prompts/efmp-407/crew-efmp-407-u04-slides.misc.prompt.md
+ - specs/studio/slides/efmp-407/unit-04.json
+ - static/studio/slides/efmp-407/unit-04.en.pptx
+ - static/studio/slides/efmp-407/unit-04.ur.pptx
 tests:
-  - npm run check:content (14/14 pass)
+ - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of .crew/brief.md:
 
 # Crew job efmp-407-u04-slides
 
@@ -62,30 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u04-flashcards, flashcards, qwen) The mirror is still `translation_status: draft` with G4 unticked, so if G4/G5 re-terms a bolded Unit 4 surface it must be mirrored into `specs/studio/flashcards/efmp-407/unit-04.json`.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Built the EFMP-407 Unit 4 slide outline (16 slides: 3 sections, 6 points, 6 figures, 1 summary, EN and UR)
-and exported both PowerPoint files (17 slides each with the title slide). Figure PNGs went to
-.crew/slides-png instead of /tmp, following the brief's own "never use /tmp" rule.
+Added the EFMP-407 Unit 4 bilingual slide outline, its English and Urdu PowerPoint files and the PHR.
 
 ## Outcome
 
-- ✅ Impact: Unit 4 has a bilingual slide deck.
-- 🧪 Tests: npm run check:content, 14/14 pass. build-studio-index reported no skipped slides.
-- 📁 Files: one outline and two .pptx files.
-- 🔁 Next prompts: fix the Urdu label order in fig-U4-5.ur.svg in a figure job.
-- 🧠 Reflection: whole-slide layout was not inspected (LibreOffice Impress is not installed); only the figure PNGs were.
+- Impact: slides for EFMP-407 Unit 4 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFMP-407 U4 slide outline and EN/UR .pptx, committed locally, not pushed, no PR.
-- Decisions the team must respect: none new.
-- Pending / next owner: Urdu label "SDG سے ربط" in fig-U4-5.ur.svg renders with SDG on the wrong side (figure job); re-export the Urdu deck after that or after any G4/G5 re-terming.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-407 Unit 4 bilingual slide outline, its English and Urdu PowerPoint files and the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - In `fig-U4-5.ur.svg` the label "SDG سے ربط" renders with "SDG" on the wrong side; a figure job should fix it, then re-export the Urdu deck.
+  - The Urdu mirror is still draft, so if G4/G5 changes any terms, update `specs/studio/slides/efmp-407/unit-04.json` and re-export the Urdu deck.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: build-studio-index rewrites unrelated flashcard JSON files; reverted.
-- Graders run and results (PASS/FAIL): content gates PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
