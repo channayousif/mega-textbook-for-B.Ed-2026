@@ -21,15 +21,10 @@ files:
  - static/studio/slides/efmp-407/unit-06.en.pptx
  - static/studio/slides/efmp-407/unit-06.ur.pptx
 tests:
- - node scripts/build-studio-index.mjs
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of .crew/brief.md:
 
 # Crew job efmp-407-u06-slides
 
@@ -64,25 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u06-flashcards, flashcards, qwen) The deck rejects the unit's only bank pair (خود انضباطی = classroom sense) for the mirror's اپنی نگرانی خود کرنا; if G5 rewords that phrase in topic-02, change the card to match.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFMP-407 Unit 6 bilingual slide outline (15 outline slides, 16 with the title slide), its English and Urdu PowerPoint files and this PHR.
+Added the EFMP-407 Unit 6 bilingual slide outline, its English and Urdu PowerPoint files and the PHR.
 
 ## Outcome
 
-- Impact: slides for EFMP-407 Unit 6 by claude.
-- Tests: build-studio-index did not skip the unit; npm run check:content passed (14 of 14 gates).
+- Impact: slides for EFMP-407 Unit 6 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: figure PNGs were written under .crew/ instead of /tmp, because the brief forbids /tmp.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFMP-407 Unit 6 bilingual slide outline and English and Urdu PowerPoint files.
-- Decisions the team must respect: the deck certifies nothing; G3/G5 stay open.
-- Pending / next owner: crew lead (PR and merge).
-- Notes for the next job on this unit: the Urdu mirror is still draft, so if G4/G5 changes terms, update specs/studio/slides/efmp-407/unit-06.json and re-export.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-407 Unit 6 bilingual slide outline, its English and Urdu PowerPoint files and the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The Urdu mirror is still draft; if G4/G5 changes terms, update `specs/studio/slides/efmp-407/unit-06.json` and re-export the Urdu deck.
+  - `node scripts/build-studio-index.mjs` rewrites unrelated `static/studio/flashcards/*.json`; restore those before committing.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
