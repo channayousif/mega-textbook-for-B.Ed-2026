@@ -15,6 +15,6 @@ export const ACCENTS = [
   { line: '#7b3886', soft: '#ede7ee' }, { line: C.deep, soft: C.tealSoft },
 ];
 
-export type Show = { type: string; text?: string; en?: string; note?: string; items?: string[] };
-export type Beat = { id: string; from: number; to: number; layout: 'full' | 'corner'; title: string; show: Show; pause_s?: number };
-export type LectureProps = { duration_s: number; beats: Beat[]; camera: string | null; placeholder: string };
+export type Show = { type: string; text?: string; en?: string; note?: string; items?: string[]; items_en?: string[]; cues?: number[] };
+export type Beat = { id: string; from: number; to: number; layout: 'full' | 'corner'; title: string; show: Show; pause_s?: number; cues?: number[] };
+export type LectureProps = { duration_s: number; beats: Beat[]; camera: string | null; placeholder: string; sample?: boolean };

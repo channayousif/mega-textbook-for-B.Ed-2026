@@ -4,7 +4,7 @@
  */
 import objectives from '../../catalog/licence-objectives.json';
 
-export type Show = { type: string; text?: string; en?: string; note?: string; items?: string[] };
+export type Show = { type: string; text?: string; en?: string; note?: string; items?: string[]; items_en?: string[] };
 export type Line = { id: string; say: string; do: string; show: Show[]; source: string };
 export type Section = { id: string; title_ur: string; layout: 'full' | 'corner'; pause_s?: number; lines: Line[] };
 export type Script = { key: string; objective_id: string; pace_wpm: number; sections: Section[] };
@@ -70,6 +70,8 @@ const LABEL: Record<string, string> = {
   board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', endcard: 'Closing card', crosslist: 'List with crosses',
 };
 export const showLabel = (t: string): string => LABEL[t] ?? t.charAt(0).toUpperCase() + t.slice(1);
+/** The English under the Urdu on screen: terms are always shown in both languages. */
+export const showEnglish = (s: Show): string => [s.en, s.items_en?.join(', ')].filter(Boolean).join(' · ');
 export const showText = (s: Show): string => [s.text, s.items?.join('، '), s.note].filter(Boolean).join(' · ');
 
 export type Objective = { id: string; heading: string; slug: string; steda_objective: string };

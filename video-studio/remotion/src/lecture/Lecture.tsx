@@ -45,10 +45,10 @@ const Presenter: React.FC<{ full: number; camera: string | null; label: string }
   const left = at(CORNER.width / 2 - STAND * CORNER.height * CORNER_ZOOM * (W / H), 0);
   return <div style={{ position: 'absolute', left: at(CORNER.left, 0), top: at(CORNER.top, 0), width: w, height: h, borderRadius: at(CORNER.radius, 0), overflow: 'hidden', background: '#fbfbfa', outline: `${at(6, 0)}px solid ${C.teal}` }}>
     <div style={{ position: 'absolute', left: Math.min(0, left), top: at(-40, 0), width: iw, height: ih }}>
-      {camera ? <OffthreadVideo src={staticFile(camera)} style={{ width: '100%', height: '100%' }} /> : <Person label={label} />}</div></div>;
+      {camera ? <OffthreadVideo muted src={staticFile(camera)} style={{ width: '100%', height: '100%' }} /> : <Person label={label} />}</div></div>;
 };
 
-export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder }) => {
+export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sample }) => {
   useFonts();
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
@@ -67,10 +67,11 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder }) 
         <Fade total={total * fps}><div style={side
           ? { position: 'absolute', left: 640, right: 70, top: 150, bottom: 60, display: 'grid', placeItems: 'center' }
           : { position: 'absolute', left: 930, right: 60, top: 60, bottom: 60, display: 'grid', placeItems: 'center' }}>
-          <div style={{ transform: side ? `scale(${b.show.type === 'board' ? 0.92 : 1.22})` : undefined }}><ShowView s={b.show} index={Math.max(0, cards.indexOf(b.id))} total={total} pause={b.pause_s ?? 0} /></div></div></Fade>
+          <div style={{ transform: side ? `scale(${b.show.type === 'board' || b.show.type === 'columns' ? 0.92 : 1.22})` : undefined }}><ShowView s={b.cues ? { ...b.show, cues: b.cues } : b.show} index={Math.max(0, cards.indexOf(b.id))} total={total} pause={b.pause_s ?? 0} /></div></div></Fade>
       </Sequence>;
     })}
     <div style={{ position: 'absolute', right: 0, bottom: 0, height: 10, width: `${(frame / (beats[beats.length - 1].to * fps)) * 100}%`, background: C.orange }} />
+    {sample && <div style={{ position: 'absolute', left: 0, right: 0, top: 460, transform: 'rotate(-18deg)', opacity: 0.28 }}><Ur size={210} color={C.orange}>{placeholder}</Ur></div>}
   </AbsoluteFill>;
 };
 
