@@ -101,6 +101,7 @@ Where a monograph's text cannot be obtained, D-2026-0001 applies (flag and proce
 | oecd-pisa | OECD. *PISA Mathematics Framework.* OECD Publishing, Paris. | https://www.oecd.org/pisa/ | 1, 5 | international framing of mathematical literacy as real-world reasoning |
 | pbs | Pakistan Bureau of Statistics. Government of Pakistan. | https://www.pbs.gov.pk/ | 5, 6 | verified 2026-09-23; Sindh/Pakistan census and survey figures for data units |
 | openstax-prealgebra | Marecek, L., Anthony-Smith, M., & Mathis, M. H. (2020). *Prealgebra 2e.* OpenStax, Rice University. | https://openstax.org/details/books/prealgebra-2e | 2, 3, 4 | verified 2026-09-23; open-access worked examples for numbers, algebra, measurement (CC BY) |
+| openstax-elementary-algebra | Marecek, L., Anthony-Smith, M., & Mathis, A. H. (2020). *Elementary Algebra 2e.* OpenStax, Rice University. | https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities | 3 | read 2026-12-25 (Section 2.7); added by D-2026-0118 E for linear inequalities, which *Prealgebra 2e* does not cover |
 
 ## Week schedule
 

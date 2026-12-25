@@ -84,6 +84,8 @@ Spec 006 FR-010).
 |---|---|---|---|---|
 | kwakman2003 | Kwakman, K. (2003). Factors affecting teachers' participation in professional learning activities. *Teaching and Teacher Education, 19*(2), 149-170. | https://doi.org/10.1016/S0742-051X(02)00101-4 | 6 | what makes teachers take part in professional learning, or not. **No abstract was available; cited only for the question its title and record support, not for findings.** Bibliographic record verified via OpenAlex 2026-09-15. **Re-filed from `### Guide-required` under `D-2026-0010`**: it appears in neither the Faculty guide nor the departmental variant, so it was never guide-required |
 | npst-pakistan-2009 | Government of Pakistan, Ministry of Education, Policy & Planning Wing (2009). *National Professional Standards for Teachers in Pakistan*. | https://itacec.org/document/2015/7/National_Professional_Standards_for_Teachers.pdf | 2, 4 | the 10 standards, their domains and indicators - Unit 4's core text. Also Unit 2's **local code**, via Standard 9, which pairs the code of conduct with continuing professional development. This entry makes no claim about what NACTE accredits against; see `specs/gaps.md` |
+| nacte2009 | National Accreditation Council for Teacher Education (2009). *National Standards for Accreditation of Teacher Education Programs*. Higher Education Commission, Pakistan. | https://nacte.org.pk/Documents/Download/12 | 2 | conduct requirements on teacher-education institutions (added 2026-12-25, D-2026-0118 E) |
+| nacte2026 | National Accreditation Council for Teacher Education (2026). *Revised Accreditation Standards, Elements and Indicators*. | https://nacte.org.pk/Documents/Download/5 | 2 | the edition in force since January 2026 (added 2026-12-25, D-2026-0118 E) |
 | unesco-teacher-ethics | UNESCO / International Task Force on Teachers (2019). *Global framework of professional teaching standards*. | https://unesdoc.unesco.org/ark:/48223/pf0000372167 | 2, 4 | a global reference point for professional and ethical teaching standards |
 | bebeau1999 | Bebeau, M. J., Rest, J. R., & Narvaez, D. (1999). Beyond the promise: A perspective on research in moral education. *Educational Researcher, 28*(4), 18-26. | https://doi.org/10.3102/0013189X028004018 | 2 | the Four Component Model (moral sensitivity, judgement, motivation, character); metadata verified against the Crossref registry 2026-09-14 |
 | goe2008 | Goe, L., Bell, C., & Little, O. (2008). *Approaches to evaluating teacher effectiveness: A research synthesis*. National Comprehensive Center for Teacher Quality. | https://files.eric.ed.gov/fulltext/ED521228.pdf (ERIC ED521228) | 3 | what "teacher effectiveness" is taken to mean and the components used to evaluate it; verified against the ERIC registry 2026-09-14 |
@@ -379,11 +381,10 @@ npst-pakistan-2009 (all tagged `2` in `## Reading list`).
     authors Bebeau, Rest and Narvaez. Direct fetch of the publisher page is blocked from this
     host (SAGE returns 403, as do UNESCO and Taylor & Francis), so verification went through the
     DOI registry rather than the landing page.
-  - **NACTE guidelines** (U2-09) are **unresolved**, corrected after the G3 review. The drafting
-    note claimed they resolve to `npst-pakistan-2009` because NACTE publishes no separate code of
-    ethics; that was inferred from a failed search rather than from a document, and review
-    evidence indicates NACTE does publish its own accreditation standards. The unsupported
-    sentence is removed from the unit, and the reference is escalated in `specs/gaps.md`.
+  - **NACTE guidelines** (U2-09) now map to `nacte2009` and `nacte2026` (2026-12-25, D-2026-0118 E):
+    the council's own accreditation standards, read in full text, ask institutions for a written code
+    of ethics and for follow-up. They do not bind school teachers. The guide does not say which NACTE
+    document it means, and the unit says so.
   - **The four-step Empathy, Context, Reflect, Action framework** (U2-11) has **no source**, a
     gap missed at drafting and found at G3. It was wrongly mapped to `ehrich2011`, which contains
     a different five-part model. Taught as guide-given, with a `no-external-source` row and a

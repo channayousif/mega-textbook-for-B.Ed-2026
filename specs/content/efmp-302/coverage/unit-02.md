@@ -22,6 +22,8 @@ row, and every checklist ID has at least one row naming the exact `topic-NN.mdx`
 | U2-07 | topic-02.mdx | Ethical conduct toward parents and the community | npst-pakistan-2009 |
 | U2-08 | topic-02.mdx | Ethical conduct toward colleagues and the profession | npst-pakistan-2009 |
 | U2-09 | topic-02.mdx | Local and international codes, and what a written code cannot settle | unesco-teacher-ethics |
+| U2-09 | topic-02.mdx | Local and international codes, and what a written code cannot settle | nacte2009 |
+| U2-09 | topic-02.mdx | Local and international codes, and what a written code cannot settle | nacte2026 |
 | U2-10 | topic-03.mdx | Rest's four-component model of moral behaviour | bebeau1999 |
 | U2-11 | topic-03.mdx | The four-step ethical decision-making framework: Empathy, Context, Reflect, Action | no-external-source |
 | U2-12 | topic-03.mdx | Reflective decision making as a standing habit | ehrich2011 |
