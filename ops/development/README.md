@@ -202,3 +202,18 @@ reached only through SSH.
   slow. Close Business Suite tabs when idle.
 - **Back to the laptop route:** `systemctl --user stop media-tunnel` here, then start the three
   Windows windows (media-studio skill). Only one route can hold 18800.
+
+## Keeping the live database and API in memory
+
+On 2026-12-25 the Supabase containers had been pushed to swap by build jobs, so a first request could
+take over 30 seconds and RLS tests timed out. With the owner's approval they now have a memory limit equal
+to their memory-plus-swap limit, which stops them from using swap. No restart is needed:
+
+```bash
+docker update --memory 1g --memory-swap 1g supabase-edge-functions supabase-kong supabase-rest supabase-storage
+docker update --memory 3g --memory-swap 3g supabase-db
+```
+
+The setting is lost when a container is recreated (`docker compose up` after an image change), so run both
+lines again then. Undo with `docker update --memory-swap -1 <name>`. Check with
+`cat /sys/fs/cgroup/<container cgroup>/memory.swap.max`, which should read `0`.
