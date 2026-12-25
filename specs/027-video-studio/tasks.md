@@ -1,5 +1,7 @@
 # Tasks: 027 Video Studio sub-project
 
+**Parked by the owner on 2026-12-25** (`video-studio/parked/README.md`): open build tasks wait.
+
 Parent-level tasks only. Build tasks live in `video-studio/specs/*/tasks.md` (order: `/video-build`).
 
 - [x] P001 Evaluate package v1.5 against the repo (read-only); plan approved 2026-10-26.

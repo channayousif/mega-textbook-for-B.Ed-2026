@@ -48,6 +48,8 @@ tests:
 
 > (plan approved)
 
+> Check out for Merge conflicts
+
 ## Response snapshot
 
 Rewrote the C06-1 script to the owner's style rules and added checks for them. Built the edit engine: ingest,
@@ -69,6 +71,10 @@ align, cut, render, status. Drew the 13 screen effects that had no drawing.
 ## Handoff (for CEO and agents)
 
 - **Shipped:** T007. The `studio-lecture` skill holds the commands and the script style.
+- **Checked:** local tests and a full-length stand-in render: yes. CI: green before main was merged in; it runs again
+  on the merge commit. Live: not checked (the admin page changes deploy after the merge), nor any real recording.
+- **Merge conflict (2026-12-26):** #1348 changed the same step of the `studio-lecture` skill. Both kept: the edit commands
+  and the pointer to the Remotion guides.
 - **Decisions to respect (owner, 2026-12-25):** no spoken script refers to the guide; clear idea first, friendly, some
   humour, real-life examples; terms in both Urdu and English; the owner records at 720p.
 - **Changed from the plan:** the cut runs on the host, piece by piece, instead of on Kaggle. It needs little memory

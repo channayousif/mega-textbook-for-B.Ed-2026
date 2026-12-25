@@ -199,6 +199,11 @@ Never create an ADR without the owner's consent.
   real trade-offs, ask the owner 2-3 targeted questions instead of guessing.
 - Do not invent APIs, data or contracts. Verify with the repository, CLI output or MCP tools
   rather than memory.
+- Done means checked where it runs. Report three things separately: local checks, CI, and the live result (page
+  opened, job run, file played). Say "not checked" for any you did not do; a merge is not proof that it works.
+- Outside tools (skills, plugins, packages, MCP servers): start from a gap we have, not from the tool. Read its
+  source and licence first, check that nothing here already does the job, and take the smallest part, rewritten to
+  our rules. Install nothing that adds hooks or runs by itself without the owner's word.
 - Never hardcode secrets or tokens; use `.env` and docs.
 - Never use an em dash (U+2014). Zero em dash in any file: restructure or use a spaced hyphen.
   Enforced in `docs/`, `guides/`, `i18n/`, `specs/content/` by `check:no-em-dash` (Constitution

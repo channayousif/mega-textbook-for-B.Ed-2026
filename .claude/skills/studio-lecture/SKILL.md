@@ -28,7 +28,8 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
    shows what to record again, and listen to every line it lists under "check these by ear". To correct a cut,
    edit its `parts` in `edit.json` and set `"locked": true`. Put `scripts/heavy.sh` before `cut` and `render`.
    A render over a minute runs on Kaggle; on `KAGGLE-WAIT`, run the same command again. `--sample` is for tests
-   on an unapproved script. Keep every raw file until the owner says to delete it.
+   on an unapproved script. Before changing the Remotion code, read the guide for the job in
+   `references/remotion-guides.md`. Keep every raw file until the owner says to delete it.
 6. **Preview.** `sync.mjs preview <key> <out/preview.mp4> --round <n>`. It is a small copy of `out/master.mp4`, so
    approving it approves that exact video; do not render again. Then
    pull the notes, which carry the second they belong to. Two rounds are planned.
