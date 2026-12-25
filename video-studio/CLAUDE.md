@@ -73,6 +73,12 @@ Studio screen (instructions, inputs, gate) in the same change. Generative and pu
 go through providers (`config/providers.yaml`, VS-ADR-0006) - never call a tool directly from a stage.
 
 ## Commands
+**Not built yet.** The scripts behind most of these commands do not exist: `npm run harvest`, `new`, `ingest`,
+`align`, `render`, `audit`, `status` and `brand` are open tasks in `specs/001-urdu-shorts-pipeline/tasks.md`, and
+no episode has moved since 2026-10-31. What works is `scripts/` (Kaggle pack, run and fetch, the benches) and
+`remotion/`. New Shorts are made with the root skills `studio-pack` and `studio-teaser` (ADR-0040), and lectures
+with `studio-lecture`. If a command is missing, say so; do not improvise a replacement.
+
 | Command | Purpose |
 |---|---|
 | `/video-build` | Work through `tasks.md` (development only) |

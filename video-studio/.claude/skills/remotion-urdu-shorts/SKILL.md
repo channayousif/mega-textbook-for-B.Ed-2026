@@ -1,11 +1,13 @@
 ---
 name: remotion-urdu-shorts
-description: Build and maintain the UrduShort Remotion composition - puppet characters with amplitude lip-flap, Nastaliq RTL word-timed captions, animated diagram beats, B-roll, end card with QR - and render episodes. Use with the official remotion-dev skills for any work in video-studio/remotion/ or for /video-render.
+description: Build and maintain the UrduShort Remotion composition - puppet characters with amplitude lip-flap, Nastaliq RTL word-timed captions, animated diagram beats, B-roll, end card with QR - and render episodes. Use for any work in video-studio/remotion/ or for /video-render.
 ---
 
 # Remotion - UrduShort composition
 
-Load the official Remotion best-practices skill too; this skill adds project-specific rules.
+For general Remotion practice read the official guides on demand, as `.claude/skills/studio-lecture/references/remotion-guides.md`
+(repository root) explains. This skill adds project rules, which win. `scripts/render.ts`, `src/brand.ts` and `npm run audit`
+below are planned, not built (`video-studio/CLAUDE.md`, "Commands").
 
 ## Composition contract
 `UrduShort` props = `{ episode, script, captions, assets, brand }` built by `scripts/render.ts`.
