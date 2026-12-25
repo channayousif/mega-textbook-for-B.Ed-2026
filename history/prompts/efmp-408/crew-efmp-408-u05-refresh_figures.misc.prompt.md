@@ -1,37 +1,50 @@
 ---
 id: crew-efmp-408-u05-refresh_figures
-title: Redraw EFMP-408 Unit 5 table figures
+title: crew refresh_figures EFMP-408 unit 5
 stage: misc
 date: 2026-12-25
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: efmp-408
 branch: crew/efmp-408-u05-refresh_figures
-user: M Yousif Channa
+user: crew
 command: crew refresh_figures
-labels: [claude, crew]
+labels: ["crew", "claude", "refresh_figures"]
 links:
-  spec: specs/032-textbook-visuals
+  spec: specs/content/efmp-408/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - static/img/figures/efmp-408/unit-05/fig-U5-{1,3,5}{,.ur,.dark,.ur.dark}.svg
-  - specs/content/efmp-408/tasks.md
-  - specs/content/efmp-408/reviews/unit-05/G2/
+ - history/prompts/efmp-408/crew-efmp-408-u05-refresh_figures.misc.prompt.md
+ - specs/content/efmp-408/reviews/unit-05/G2/20261225T045604767Z-gates.json
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-bloom-bands.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-concept-graph.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-depth-gate.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-docs-sync.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-figures.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-no-answer-keys.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/check-no-em-dash.txt
+ - specs/content/efmp-408/reviews/unit-05/G2/logs-20261225T045604767Z/validate-content.txt
+ - specs/content/efmp-408/tasks.md
+ - static/img/figures/efmp-408/unit-05/fig-U5-1.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-1.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-1.ur.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-1.ur.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-3.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-3.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-3.ur.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-3.ur.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-5.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-5.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-5.ur.dark.svg
+ - static/img/figures/efmp-408/unit-05/fig-U5-5.ur.svg
 tests:
-  - measure-figure-text (normal and --ci-fonts)
-  - check:svg-style
-  - check:content
+ - npm run check:content
 ---
 
 ## Prompt
 
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of the brief:
-
-````text
 # Crew job efmp-408-u05-refresh_figures
 
 You are the claude worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/efmp-408-u05-refresh_figures`.
@@ -66,30 +79,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-408-u05-flashcards, flashcards, qwen) Reliability keeps اعتماديت (bank + unit key_terms) while topic-03 prose writes اعتمادیّت; do not bend the card without a G5 ruling. CGPA and range were left uncarded on purpose (no Urdu surface for the first, no definition in 5.2 for the second) - add them only if a G4/terminology pass supplies those.
 - (efmp-408-u05-flashcards, flashcards, qwen) still open on Unit 5 and untouched here: deployed pages differ from reviewed HEAD on `unit-05/index.mdx` and `fig-U5-7.webp` (visual accessibility unverified), 7 of 10 MCQs keyed B needs distractor shuffling, and gap G-2026-235 (illustrative four-point GPA scale in Topic 5.1) awaits the owner.
 <<<END DATA earlier notes>>>
-````
+
 
 ## Response snapshot
 
-Redrew the three tables that lacked named layers (fig-U5-1, U5-3, U5-5) in English and Urdu, with labels taken verbatim from the previous files, and re-derived the dark twins.
+Redrew EFMP-408 Unit 5 table figures fig-U5-1, U5-3 and U5-5 (English, Urdu and dark) with layered, named structure, and regenerated the unit's G2 evidence with all content gates passing.
 
 ## Outcome
 
-- ✅ Impact: all six Unit 5 schematics now have the layered structure.
-- 🧪 Tests: text geometry clean with normal and CI fonts; svg-style passes; renders read by eye. check:content passes all 14 gates after the G2 evidence was regenerated.
-- 📁 Files: 12 SVGs, this record, then the G2 evidence and tracker row.
-- 🔁 Next prompts: repair the open G3 findings once the owner rules on another cycle.
-- 🧠 Reflection: the CI fallback face is much wider for Urdu than the local one, so it decides column widths.
+- Impact: refresh_figures for EFMP-408 Unit 5 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 23 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: visual redraw only; no label, figure id, alt text or manifest row changed.
-- Decisions the team must respect: D-2026-0097/0098; no new content in a redraw.
-- Pending / next owner: the G3 findings on fig-U5-4 and fig-U5-6 (F-02, F-03, F-05) are content repairs still waiting for an owner ruling (ADR-0019 limit). The redrawn files keep their names, so the 30-day asset cache can serve the old drawings for a while.
-- Paperclip issues affected: none.
+- Shipped / changed: Redrew EFMP-408 Unit 5 table figures fig-U5-1, U5-3 and U5-5 (English, Urdu and dark) with layered, named structure, and regenerated the unit's G2 evidence with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The open G3 content findings on fig-U5-4 and fig-U5-6 (F-02, F-03, F-05) are untouched and still need an owner ruling before another cycle (ADR-0019).
+  - fig-U5-1, U5-3 and U5-5 changed under the same names, so the 30-day asset cache may still serve the old drawings.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: two Urdu labels overflowed only under --ci-fonts.
-- Graders run and results (PASS/FAIL): measure-figure-text PASS, check:svg-style PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): run --ci-fonts first on Urdu tables.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
