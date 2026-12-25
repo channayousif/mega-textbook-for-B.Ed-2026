@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1342
 files:
   - specs/041-lecture-studio/
   - specs/studio/lectures/c06-1/script.json
