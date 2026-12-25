@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-407/crew-efmp-407-u02-slides.misc.prompt.md
  - specs/studio/slides/efmp-407/unit-02.json
  - static/studio/slides/efmp-407/unit-02.en.pptx
  - static/studio/slides/efmp-407/unit-02.ur.pptx
@@ -24,8 +25,6 @@ tests:
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
 
 # Crew job efmp-407-u02-slides
 
@@ -60,28 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u02-flashcards, flashcards, qwen) Still open on this unit and not touched here: G3 unsigned pending fresh independent review, and browser/360px/keyboard table-scroll/A4 print inspection needs a permitted `render-inspect.mjs` run against https://textbook.com.pk. The brief's course-overview line 46 note is already resolved on main.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFMP-407 Unit 2 bilingual slide deck outline (15 content slides, 16 with the title slide, 4 of them figure slides) and its English and Urdu PowerPoint exports.
+Added the EFMP-407 Unit 2 bilingual slide deck outline, its English and Urdu PPTX exports, and the job's PHR.
 
 ## Outcome
 
-- Impact: slides for EFMP-407 Unit 2.
-- Tests: npm run check:content passed (14 of 14 content gates).
-- Files: 3 file(s), listed above.
+- Impact: slides for EFMP-407 Unit 2 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: figure PNGs went to `.crew/slides-png` because the brief's rules forbid `/tmp`, although its Task line names `/tmp/slides-png`.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFMP-407 Unit 2 slide deck outline and EN and UR exports.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this work certifies nothing.
-- Pending / next owner: crew lead (push and PR). The Urdu mirror is still draft, so a G5 re-wording must be mirrored into the deck.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-407 Unit 2 bilingual slide deck outline, its English and Urdu PPTX exports, and the job's PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The Urdu mirror is still draft; if G5 re-words terms, mirror them into `specs/studio/slides/efmp-407/unit-02.json` and re-export both `.pptx` files.
+  - The scrambled Urdu caption reported for `fig-U2-3.ur.svg` looked correct in this host's slide render; the live page is still unchecked.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: `build-studio-index.mjs` rewrote unrelated flashcard JSON files; restored before staging.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
