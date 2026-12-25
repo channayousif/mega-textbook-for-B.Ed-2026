@@ -39,6 +39,7 @@ Check
 - The real fault was label direction: numbers, colons, commas and English words on the wrong side of the Urdu. A script fixes it without changing any wording. The first scan counted 423 figures; with end commas, minus signs and quoted English included it is 563 figures and 3,468 labels.
 - Corrected on the way: EFMP-305 fig-U4-3 (the "40 cm" label was hidden under a panel), GQUR-300 fig-U5-6 (first row ran into the header), EFPG-401 fig-U2-7 (arrow colours), two licence figures (watermark position).
 - The CI geometry check, which uses a wider Urdu font, then found six older layout faults, and they are repaired: EFMP-302 fig-U5-5, GICT-300 fig-U3-6, GNAS-301 fig-U3-2 and fig-U5-4 (now also right to left), GPKS-402 fig-U1-1 (labels hung off their boxes) and licence fig-C09-1. A reader without the Nastaliq font on their device sees the wider font too, so run `measure-figure-text.mjs` with and without `--ci-fonts`.
+- GICT-300 fig-U1-3 and fig-U2-2 (both languages) had labels with no colour set, almost invisible in dark mode. They now use the ink colour. No other figure has this fault.
 - Two mistakes in meaning: EFMP-408 fig-U5-6 now asks "Difficulty unsuitable?", so its arrows are right; EFMP-301 fig-U5-1 in Urdu names Thurstone and Cattell-Horn-Carroll again.
 - EFMP-302 fig-U4-12 stays. Its prompt on file now says the teacher stands at the front, as drawn.
 
