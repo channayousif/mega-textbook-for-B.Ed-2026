@@ -23,7 +23,8 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
    `script.approval.json` when this exact version is approved. Fix each note, push again, and close it
    with `sync.mjs reply <note-id> "<what was done>"`. Never write the approval file by hand.
 4. **Record.** The owner's part, with the teleprompter. `takes` in the pull output marks lines to repeat.
-5. **Edit.** Not built yet (T007). Keep every raw file until the owner says to delete it.
+5. **Edit.** Not built yet (T007). Before writing Remotion code, read the guide for the job in
+   `references/remotion-guides.md`. Keep every raw file until the owner says to delete it.
 6. **Preview.** A copy of about 480p and under 80 MB: `sync.mjs preview <key> <file> --round <n>`. Then
    pull the notes, which carry the second they belong to. Two rounds are planned.
 7. **Final.** After approval, `sync.mjs clear <key>` removes the preview file. Upload private only.

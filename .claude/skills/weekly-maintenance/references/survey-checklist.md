@@ -20,6 +20,14 @@ needs evidence; skip a check that finds nothing.
   append-only, so a resolution is an appended status line, never a deletion).
 - PHR hygiene: duplicate IDs, PHRs missing a Handoff section.
 
+## Skills and tools
+- Every week: `node scripts/ops/skill-stocktake.mjs --check`. A skill that names a missing file or command is a
+  `skill` task: fix the text, or say plainly that the thing is not built.
+- First survey of the month: `node scripts/ops/skill-stocktake.mjs`. For each skill with no use, check whether its
+  work is seasonal (evaluate-intake, crew-lead) before calling it stale. Propose at most three of keep, merge or
+  retire, each with the evidence and what covers the need instead. The owner decides; never delete in the survey.
+  Use counts come from the owner's local transcripts, so write "unused" or "used", never the figures.
+
 ## Decisions
 - ADRs amended or superseded by a later ADR whose status line does not say so.
 - Owner rulings copied into skills, agents, prompts and `ops/OWNER-PROMPTS.md`: run
