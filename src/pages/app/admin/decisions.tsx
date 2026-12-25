@@ -9,6 +9,7 @@ import {
   ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, LOG_PAGE, actionReady, commandPreview, filterLog, groupCards, itemComments, kindLabel, logPage, minutesSince, noteFor, payloadFor,
   type Action, type Card, type DecisionRow, type QueueItem, type Remake, type SceneComment,
 } from '@site/src/lib/ownerDecisions';
+import { whereIs, type Decision as LectureDecision, type Lecture } from '@site/src/lib/lectureStudio';
 
 type Form = { note: string; except: string[]; answer: string; scenes: Record<number, string>; items: Record<string, string> };
 const emptyForm = (): Form => ({ note: '', except: [], answer: '', scenes: {}, items: {} });
@@ -94,6 +95,20 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
   if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`} style={{ textDecoration: 'underline' }}>Content packs page</a>, next to the files it is about.</p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
   return null;
+}
+
+/** Lectures are decided in the Lecture Studio, beside the script or the preview; this only points there. */
+function LecturesWaiting(): React.ReactElement | null {
+  const [waiting, setWaiting] = useState<{ key: string; title: string; next: string }[]>([]);
+  useEffect(() => { void (async () => {
+    const db = await getSupabase(); if (!db) return;
+    const [a, b] = await Promise.all([db.from('lectures').select('*').order('position'), db.from('lecture_decisions').select('*').order('at', { ascending: false }).limit(500)]);
+    setWaiting(((a.data ?? []) as Lecture[]).map((l) => ({ l, p: whereIs(l, (b.data ?? []) as LectureDecision[]) }))
+      .filter(({ p }) => p.turn === 'you').map(({ l, p }) => ({ key: l.key, title: l.title_en, next: p.next })));
+  })(); }, []);
+  if (!waiting.length) return null;
+  return <div className="work-panel"><h2>Lecture Studio</h2><ul>{waiting.map((w) => <li key={w.key}>
+    <a href={`/app/admin/lecture-studio#${w.key}`} style={{ textDecoration: 'underline' }}>{w.key.toUpperCase()} {w.title}</a>: {w.next}</li>)}</ul></div>;
 }
 
 function DecisionCard({ card, busy, onDecide, onWithdraw }: {
@@ -247,6 +262,7 @@ function Decisions(): React.ReactElement {
       <strong>{waiting}</strong> item(s) wait for a decision.{' '}
       {age === null ? 'The crew has not sent a list yet.' : `List updated ${age} min ago.`}
     </p>}
+    <LecturesWaiting />
     {loaded && age !== null && age > STALE_MINUTES && <div className="alert alert--warning" role="alert">
       The list is {age} minutes old. The crew tick may not be running, so a decision may wait longer than usual.
     </div>}

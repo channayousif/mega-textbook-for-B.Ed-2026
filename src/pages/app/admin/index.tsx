@@ -10,6 +10,7 @@ import Icon, { type IconName } from '@site/src/components/icons/Icon';
 const sections = [
   ['decisions', 'Decisions', 'فیصلے', 'Everything waiting on you: teaser scripts, private Shorts, Study Studio units, social posts and crew questions.'],
   ['content-packs', 'Content packs', 'مواد کے پیک', 'One teaching pack per topic: stages, prompts, checklists and working files for the lesson video, Shorts, deck, mind map and infographic.'],
+  ['lecture-studio', 'Lecture Studio', 'لیکچر اسٹوڈیو', 'Your recorded licence lectures: scripts, teleprompter, preview notes, approvals and the series plan.'],
   ['users', 'Users and roles', 'صارفین اور کردار', 'Select an account, manage access and suspension.'],
   ['records', 'Classes and learner records', 'کلاسیں اور طلبہ کا ریکارڈ', 'Inspect a selected class, student or teacher.'],
   ['reviewers', 'Reviewer applications', 'جائزہ کار کی درخواستیں', 'Decide applications, grant scopes and revoke access.'],
@@ -26,7 +27,7 @@ const sections = [
 ] as const;
 
 const HUB_ICONS: Record<(typeof sections)[number][0], IconName> = {
-  decisions: 'queue', 'content-packs': 'jobs', users: 'users', records: 'records', reviewers: 'shield', 'g3-signoff': 'signoff', 'review-decisions': 'review',
+  decisions: 'queue', 'content-packs': 'jobs', 'lecture-studio': 'chalkboard', users: 'users', records: 'records', reviewers: 'shield', 'g3-signoff': 'signoff', 'review-decisions': 'review',
   'feedback-queue': 'feedback', messages: 'feedback', suggestions: 'suggest', news: 'megaphone', overview: 'analytics', 'agent-jobs': 'jobs', audit: 'audit', guide: 'reading',
 };
 
