@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-406/crew-efmp-406-u02-slides.misc.prompt.md
  - specs/studio/slides/efmp-406/unit-02.json
  - static/studio/slides/efmp-406/unit-02.en.pptx
  - static/studio/slides/efmp-406/unit-02.ur.pptx
@@ -58,21 +59,22 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-406-u02-illustrate-r1, illustrate, agy) Figures fig-U2-5 through fig-U2-7 remain preserved at prompt-only across unit-02.banner.md and unit-02.md with all 14 content gates passing.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Created `specs/studio/slides/efmp-406/unit-02.json` and committed the EN and UR .pptx slide decks for EFMP-406 Unit 2.
+Added the EFMP-406 Unit 2 slide outline (12 slides covering both topics, all four placed schematics and a summary) and committed the EN and UR PowerPoint exports; `npm run check:content` passed all 14 gates.
 
 ## Outcome
 
 - Impact: slides for EFMP-406 Unit 2 by opencode (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 3 file(s), listed above.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Created `specs/studio/slides/efmp-406/unit-02.json` and committed the EN and UR .pptx slide decks for EFMP-406 Unit 2.
+- Shipped / changed: Added the EFMP-406 Unit 2 slide outline (12 slides covering both topics, all four placed schematics and a summary) and committed the EN and UR PowerPoint exports; `npm run check:content` passed all 14 gates.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
