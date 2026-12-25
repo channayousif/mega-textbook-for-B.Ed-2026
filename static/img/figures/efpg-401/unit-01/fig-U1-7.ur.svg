@@ -29,14 +29,14 @@
 
   <!-- Step 1: Pre-writing (Rightmost) -->
   <rect class="panel-a" x="625" y="85" width="130" height="225" rx="6"/>
-  <text class="sh" x="690" y="112" text-anchor="middle">1. قبل از تحریر</text>
+  <text class="sh" x="690" y="112" text-anchor="middle">&#x2067;1. قبل از تحریر&#x2069;</text>
   <text class="small" x="690" y="128" text-anchor="middle">منصوبہ بندی</text>
   <line class="grid" x1="635" y1="138" x2="745" y2="138"/>
-  <text class="body" x="745" y="162" text-anchor="end">• برین اسٹارمنگ</text>
-  <text class="body" x="745" y="187" text-anchor="end">• مکڑی نما خاکے</text>
-  <text class="body" x="745" y="212" text-anchor="end">• خیالات کا چناؤ</text>
-  <text class="body" x="745" y="237" text-anchor="end">• اہم نکات کی ترتیب</text>
-  <text class="body" x="745" y="262" text-anchor="end">• تصویری اشارے</text>
+  <text class="body" x="745" y="162" text-anchor="end">&#x2067;• برین اسٹارمنگ&#x2069;</text>
+  <text class="body" x="745" y="187" text-anchor="end">&#x2067;• مکڑی نما خاکے&#x2069;</text>
+  <text class="body" x="745" y="212" text-anchor="end">&#x2067;• خیالات کا چناؤ&#x2069;</text>
+  <text class="body" x="745" y="237" text-anchor="end">&#x2067;• اہم نکات کی ترتیب&#x2069;</text>
+  <text class="body" x="745" y="262" text-anchor="end">&#x2067;• تصویری اشارے&#x2069;</text>
   <text class="small" x="690" y="295" text-anchor="middle">خیالات جمع کرنا</text>
 
   <!-- Arrow 1 to 2 (Points Left) -->
@@ -45,14 +45,14 @@
 
   <!-- Step 2: Drafting -->
   <rect class="panel-b" x="475" y="85" width="130" height="225" rx="6"/>
-  <text class="sh" x="540" y="112" text-anchor="middle">2. مسودہ نگاری</text>
+  <text class="sh" x="540" y="112" text-anchor="middle">&#x2067;2. مسودہ نگاری&#x2069;</text>
   <text class="small" x="540" y="128" text-anchor="middle">تحریر کا بہاؤ</text>
   <line class="grid" x1="485" y1="138" x2="595" y2="138"/>
-  <text class="body" x="595" y="162" text-anchor="end">• جملے لکھنا</text>
-  <text class="body" x="595" y="187" text-anchor="end">• خیالات پر توجہ</text>
-  <text class="body" x="595" y="212" text-anchor="end">• بغیر رکے لکھنا</text>
-  <text class="body" x="595" y="237" text-anchor="end">• کچا مسودہ</text>
-  <text class="body" x="595" y="262" text-anchor="end">• اظہارِ خیال</text>
+  <text class="body" x="595" y="162" text-anchor="end">&#x2067;• جملے لکھنا&#x2069;</text>
+  <text class="body" x="595" y="187" text-anchor="end">&#x2067;• خیالات پر توجہ&#x2069;</text>
+  <text class="body" x="595" y="212" text-anchor="end">&#x2067;• بغیر رکے لکھنا&#x2069;</text>
+  <text class="body" x="595" y="237" text-anchor="end">&#x2067;• کچا مسودہ&#x2069;</text>
+  <text class="body" x="595" y="262" text-anchor="end">&#x2067;• اظہارِ خیال&#x2069;</text>
   <text class="small" x="540" y="295" text-anchor="middle">خیالات کی ریکارڈنگ</text>
 
   <!-- Arrow 2 to 3 (Points Left) -->
@@ -61,14 +61,14 @@
 
   <!-- Step 3: Revising -->
   <rect class="panel-c" x="325" y="85" width="130" height="225" rx="6"/>
-  <text class="sh" x="390" y="112" text-anchor="middle">3. نظرِ ثانی</text>
+  <text class="sh" x="390" y="112" text-anchor="middle">&#x2067;3. نظرِ ثانی&#x2069;</text>
   <text class="small" x="390" y="128" text-anchor="middle">مفہوم کی وضاحت</text>
   <line class="grid" x1="335" y1="138" x2="445" y2="138"/>
-  <text class="body" x="445" y="162" text-anchor="end">• ترتیبِ نو</text>
-  <text class="body" x="445" y="187" text-anchor="end">• موضوعی جملہ</text>
-  <text class="body" x="445" y="212" text-anchor="end">• تفصیل کا اضافہ</text>
-  <text class="body" x="445" y="237" text-anchor="end">• ربط والے الفاظ</text>
-  <text class="body" x="445" y="262" text-anchor="end">• ساتھیوں کی رائے</text>
+  <text class="body" x="445" y="162" text-anchor="end">&#x2067;• ترتیبِ نو&#x2069;</text>
+  <text class="body" x="445" y="187" text-anchor="end">&#x2067;• موضوعی جملہ&#x2069;</text>
+  <text class="body" x="445" y="212" text-anchor="end">&#x2067;• تفصیل کا اضافہ&#x2069;</text>
+  <text class="body" x="445" y="237" text-anchor="end">&#x2067;• ربط والے الفاظ&#x2069;</text>
+  <text class="body" x="445" y="262" text-anchor="end">&#x2067;• ساتھیوں کی رائے&#x2069;</text>
   <text class="small" x="390" y="295" text-anchor="middle">معنی کی تشکیل</text>
 
   <!-- Arrow 3 to 4 (Points Left) -->
@@ -77,14 +77,14 @@
 
   <!-- Step 4: Editing -->
   <rect class="panel-d" x="175" y="85" width="130" height="225" rx="6"/>
-  <text class="sh" x="240" y="112" text-anchor="middle">4. تدوین (تصحیح)</text>
+  <text class="sh" x="240" y="112" text-anchor="middle">&#x2067;4. تدوین (تصحیح)&#x2069;</text>
   <text class="small" x="240" y="128" text-anchor="middle">ظاہری درستگی</text>
   <line class="grid" x1="185" y1="138" x2="295" y2="138"/>
-  <text class="body" x="295" y="162" text-anchor="end">• املا کی جانچ</text>
-  <text class="body" x="295" y="187" text-anchor="end">• بڑے حروف</text>
-  <text class="body" x="295" y="212" text-anchor="end">• فل اسٹاپ</text>
-  <text class="body" x="295" y="237" text-anchor="end">• فاعل فعل مطابقت</text>
-  <text class="body" x="295" y="262" text-anchor="end">• الفاظ کا فاصلہ</text>
+  <text class="body" x="295" y="162" text-anchor="end">&#x2067;• املا کی جانچ&#x2069;</text>
+  <text class="body" x="295" y="187" text-anchor="end">&#x2067;• بڑے حروف&#x2069;</text>
+  <text class="body" x="295" y="212" text-anchor="end">&#x2067;• فل اسٹاپ&#x2069;</text>
+  <text class="body" x="295" y="237" text-anchor="end">&#x2067;• فاعل فعل مطابقت&#x2069;</text>
+  <text class="body" x="295" y="262" text-anchor="end">&#x2067;• الفاظ کا فاصلہ&#x2069;</text>
   <text class="small" x="240" y="295" text-anchor="middle">شکل کی صفائی</text>
 
   <!-- Arrow 4 to 5 (Points Left) -->
@@ -93,20 +93,20 @@
 
   <!-- Step 5: Publishing (Leftmost) -->
   <rect class="panel" x="25" y="85" width="130" height="225" rx="6"/>
-  <text class="sh" x="90" y="112" text-anchor="middle">5. اشاعت</text>
+  <text class="sh" x="90" y="112" text-anchor="middle">&#x2067;5. اشاعت&#x2069;</text>
   <text class="small" x="90" y="128" text-anchor="middle">تخلیق کا اشتراک</text>
   <line class="grid" x1="35" y1="138" x2="145" y2="138"/>
-  <text class="body" x="145" y="162" text-anchor="end">• صاف حتمی کاپی</text>
-  <text class="body" x="145" y="187" text-anchor="end">• عمدہ خوشخطی</text>
-  <text class="body" x="145" y="212" text-anchor="end">• جماعتی ڈسپلے</text>
-  <text class="body" x="145" y="237" text-anchor="end">• ساتھیوں سے اشتراک</text>
-  <text class="body" x="145" y="262" text-anchor="end">• بلند آواز میں سنانا</text>
+  <text class="body" x="145" y="162" text-anchor="end">&#x2067;• صاف حتمی کاپی&#x2069;</text>
+  <text class="body" x="145" y="187" text-anchor="end">&#x2067;• عمدہ خوشخطی&#x2069;</text>
+  <text class="body" x="145" y="212" text-anchor="end">&#x2067;• جماعتی ڈسپلے&#x2069;</text>
+  <text class="body" x="145" y="237" text-anchor="end">&#x2067;• ساتھیوں سے اشتراک&#x2069;</text>
+  <text class="body" x="145" y="262" text-anchor="end">&#x2067;• بلند آواز میں سنانا&#x2069;</text>
   <text class="small" x="90" y="295" text-anchor="middle">حاصلِ کار</text>
 
   <!-- Recursive loop from Revising (x=390) back to Drafting (x=540) -->
   <path class="stroke-a" stroke-dasharray="3 3" d="M 390 310 L 390 340 L 540 340 L 540 315"/>
   <polygon class="ah-a" points="536,317 540,311 544,317"/>
-  <text class="small" x="465" y="355" text-anchor="middle">دوری چکر: نظرِ ثانی اکثر دوبارہ مسودہ لکھنے کا تقاضا کرتی ہے</text>
+  <text class="small" x="465" y="355" text-anchor="middle">&#x2067;دوری چکر: نظرِ ثانی اکثر دوبارہ مسودہ لکھنے کا تقاضا کرتی ہے&#x2069;</text>
 
   <text class="wm" x="768" y="390" text-anchor="end" aria-hidden="true">textbook.com.pk</text>
 </svg>

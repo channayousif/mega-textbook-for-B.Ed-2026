@@ -22,20 +22,20 @@
   <!-- Table Header -->
   <rect class="panel" x="25" y="72" width="730" height="35" rx="4"/>
   <text class="sh" x="740" y="95" text-anchor="end">پہلو</text>
-  <text class="sh" x="600" y="95" text-anchor="end">بلند خوانی (آواز سے پڑھنا)</text>
-  <text class="sh" x="300" y="95" text-anchor="end">خاموش مطالعہ (اندرونی فہم)</text>
+  <text class="sh" x="600" y="95" text-anchor="end">&#x2067;بلند خوانی (آواز سے پڑھنا)&#x2069;</text>
+  <text class="sh" x="300" y="95" text-anchor="end">&#x2067;خاموش مطالعہ (اندرونی فہم)&#x2069;</text>
 
   <!-- Row 1: Purpose -->
   <rect class="panel-a" x="25" y="113" width="730" height="60" rx="4"/>
-  <text class="sh" x="740" y="138" text-anchor="end">1. مقصد</text>
-  <text class="body" x="600" y="138" text-anchor="end">تلفظ کی زبانی مشق،</text>
+  <text class="sh" x="740" y="138" text-anchor="end">&#x2067;1. مقصد&#x2069;</text>
+  <text class="body" x="600" y="138" text-anchor="end">&#x2067;تلفظ کی زبانی مشق،&#x2069;</text>
   <text class="body" x="600" y="156" text-anchor="end">کلام کا رِدم اور استاد کی نمائش</text>
-  <text class="body" x="300" y="138" text-anchor="end">گہری تفہیم اور فہمِ معنی،</text>
+  <text class="body" x="300" y="138" text-anchor="end">&#x2067;گہری تفہیم اور فہمِ معنی،&#x2069;</text>
   <text class="body" x="300" y="156" text-anchor="end">الفاظ میں اضافہ اور رفتار</text>
 
   <!-- Row 2: Cognitive Focus -->
   <rect class="panel-b" x="25" y="179" width="730" height="60" rx="4"/>
-  <text class="sh" x="740" y="204" text-anchor="end">2. ادراک</text>
+  <text class="sh" x="740" y="204" text-anchor="end">&#x2067;2. ادراک&#x2069;</text>
   <text class="body" x="600" y="204" text-anchor="end">آواز نکالنے کی جسمانی مشقت؛</text>
   <text class="body" x="600" y="222" text-anchor="end">تفہیم کے لیے کم گنجائش</text>
   <text class="body" x="300" y="204" text-anchor="end">یادداشت کا معنی، تخیل</text>
@@ -43,7 +43,7 @@
 
   <!-- Row 3: Classroom Use -->
   <rect class="panel-a" x="25" y="245" width="730" height="60" rx="4"/>
-  <text class="sh" x="740" y="270" text-anchor="end">3. جماعتی عمل</text>
+  <text class="sh" x="740" y="270" text-anchor="end">&#x2067;3. جماعتی عمل&#x2069;</text>
   <text class="body" x="600" y="270" text-anchor="end">استاد کا تاثراتی انداز میں پڑھنا؛</text>
   <text class="body" x="600" y="288" text-anchor="end">انفرادی تشخیصی جانچ</text>
   <text class="body" x="300" y="270" text-anchor="end">رہنمائی والے سوالات سے مطالعہ؛</text>
@@ -51,7 +51,7 @@
 
   <!-- Row 4: Common Pitfalls -->
   <rect class="panel-b" x="25" y="311" width="730" height="60" rx="4"/>
-  <text class="sh" x="740" y="336" text-anchor="end">4. عام غلطیاں</text>
+  <text class="sh" x="740" y="336" text-anchor="end">&#x2067;4. عام غلطیاں&#x2069;</text>
   <text class="body" x="600" y="336" text-anchor="end">باری باری پڑھنا خوف لاتا ہے؛</text>
   <text class="body" x="600" y="354" text-anchor="end">باجماعت تکرار کمزوروں کو چھپاتی ہے</text>
   <text class="body" x="300" y="336" text-anchor="end">بغیر سوالات کے پڑھوانا؛</text>

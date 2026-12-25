@@ -31,7 +31,7 @@
   <rect class="panel-a" x="30" y="90" width="720" height="62" rx="4"/>
   <text class="sh" x="740" y="120" text-anchor="end">آغاز</text>
   <text class="body" x="610" y="112" text-anchor="end">تصویر دکھائیں؛ پوچھیں</text>
-  <text class="body" x="610" y="130" text-anchor="end">"کیا آپ نے بکری دیکھی ہے؟"</text>
+  <text class="body" x="610" y="130" text-anchor="end">&#x2067;"کیا آپ نے بکری دیکھی ہے؟"&#x2069;</text>
   <text class="body" x="320" y="112" text-anchor="end">کتابیں بند رکھ کر نظم</text>
   <text class="body" x="320" y="130" text-anchor="end">دو بار بلند آواز سے پڑھیں</text>
 
@@ -44,8 +44,8 @@
 
   <rect class="panel-c" x="30" y="226" width="720" height="62" rx="4"/>
   <text class="sh" x="740" y="256" text-anchor="end">گہرا کام</text>
-  <text class="body" x="610" y="256" text-anchor="end">پوچھیں "لڑکے نے بکری کی مدد کیوں کی؟"</text>
-  <text class="body" x="320" y="256" text-anchor="end">پوچھیں "آپ کو کیا تصویر نظر آتی ہے؟"</text>
+  <text class="body" x="610" y="256" text-anchor="end">&#x2067;پوچھیں "لڑکے نے بکری کی مدد کیوں کی؟"&#x2069;</text>
+  <text class="body" x="320" y="256" text-anchor="end">&#x2067;پوچھیں "آپ کو کیا تصویر نظر آتی ہے؟"&#x2069;</text>
 
   <rect class="panel-d" x="30" y="294" width="720" height="62" rx="4"/>
   <text class="sh" x="740" y="324" text-anchor="end">زبان کا کام</text>

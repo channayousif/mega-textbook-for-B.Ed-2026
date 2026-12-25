@@ -35,6 +35,12 @@ timeline could lose its Urdu variant and CI stayed green. It now keys on the ass
    `fig-U1-1.ur.svg` carries no `direction` attribute at all and measures clean; the browser's
    bidi algorithm orders the Arabic glyphs without help. Follow that precedent.
 
+   **Then run `node scripts/fix-urdu-label-direction.mjs --write <files>`** (#811). The browser orders
+   the letters, but not a number, colon, comma or English word at the edge of a label: `1.` lands at
+   the left end and a colon before its word. The script wraps such labels in Unicode isolates, which
+   leave `text-anchor` alone, and keeps sums and ranges reading left to right. Run it before
+   `npm run figures:variants` and `measure-figure-text.mjs`; a second run changes nothing.
+
    **Mirror the reading order, not just the anchors.** For a table, reassign the columns so the
    row-label column sits on the right and the sequence runs right to left; for a flowchart,
    reverse the step positions and flip the arrow directions. `fig-U1-1.ur.svg` does this, and a

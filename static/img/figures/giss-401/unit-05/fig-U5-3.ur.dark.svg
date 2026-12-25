@@ -21,12 +21,12 @@
   <rect class="bg" x="0" y="0" width="780" height="480" />
 
   <!-- Title -->
-  <text class="h" x="760" y="32" text-anchor="end">اسلام میں مشاورتی نظامِ حکومت (شوریٰ) کی بنیادیں</text>
+  <text class="h" x="760" y="32" text-anchor="end">&#x2067;اسلام میں مشاورتی نظامِ حکومت (شوریٰ) کی بنیادیں&#x2069;</text>
 
   <!-- Top Banner: Divine Sovereignty -->
   <rect class="panel" x="20" y="52" width="740" height="50" rx="8" />
-  <text class="th" x="390" y="74" text-anchor="middle">اعلیٰ اخلاقی و قانونی دائرہ کار: اللہ تعالیٰ کی حاکمیت (حاکمیتِ اعلیٰ)</text>
-  <text class="support" x="390" y="92" text-anchor="middle">آئینی بنیاد: عدل، انسانی وقار، اور مفادِ عامہ کی حفاظت کے نازل کردہ اصول</text>
+  <text class="th" x="390" y="74" text-anchor="middle">&#x2067;اعلیٰ اخلاقی و قانونی دائرہ کار: اللہ تعالیٰ کی حاکمیت (حاکمیتِ اعلیٰ)&#x2069;</text>
+  <text class="support" x="390" y="92" text-anchor="middle">&#x2067;آئینی بنیاد: عدل، انسانی وقار، اور مفادِ عامہ کی حفاظت کے نازل کردہ اصول&#x2069;</text>
 
   <!-- Connective stem down from Sovereignty -->
   <path class="link" d="M 390 102 L 390 130" />
@@ -34,20 +34,20 @@
 
   <!-- Central Box: Executive Leadership -->
   <rect class="panel-blue" x="245" y="140" width="290" height="85" rx="8" />
-  <text class="th" x="390" y="165" text-anchor="middle">انتظامی قیادت (امیر / خلیفہ)</text>
-  <text class="support" x="390" y="185" text-anchor="middle">اختیار بطورِ امانتِ الٰہی (امانت، 4:58)</text>
-  <text class="support" x="390" y="203" text-anchor="middle">معاشرے سے مشاورت کا لازمی حکم (قرآن 3:159؛ 42:38)</text>
+  <text class="th" x="390" y="165" text-anchor="middle">&#x2067;انتظامی قیادت (امیر / خلیفہ)&#x2069;</text>
+  <text class="support" x="390" y="185" text-anchor="middle">&#x2067;اختیار بطورِ امانتِ الٰہی (امانت، &#x2066;4:58&#x2069;)&#x2069;</text>
+  <text class="support" x="390" y="203" text-anchor="middle">&#x2067;معاشرے سے مشاورت کا لازمی حکم (قرآن &#x2066;3:159&#x2069;؛ &#x2066;42:38&#x2069;)&#x2069;</text>
 
   <!-- Right Consultation Node: Ahl al-Hall wal-Aqd -->
   <rect class="panel-amber" x="555" y="140" width="205" height="85" rx="8" />
   <text class="th" x="657" y="165" text-anchor="middle">ماہرین کی کونسل</text>
-  <text class="label" x="657" y="185" text-anchor="middle">(اہلِ حل و عقد)</text>
+  <text class="label" x="657" y="185" text-anchor="middle">&#x2067;(اہلِ حل و عقد)&#x2069;</text>
   <text class="support" x="657" y="203" text-anchor="middle">فقہا اور اہلِ دانش</text>
 
   <!-- Left Consultation Node: Public & Community -->
   <rect class="panel-amber" x="20" y="140" width="205" height="85" rx="8" />
   <text class="th" x="122" y="165" text-anchor="middle">عوام اور شہری</text>
-  <text class="label" x="122" y="185" text-anchor="middle">(عام معاشرہ)</text>
+  <text class="label" x="122" y="185" text-anchor="middle">&#x2067;(عام معاشرہ)&#x2069;</text>
   <text class="support" x="122" y="203" text-anchor="middle">عوامی آراء اور تجاویز</text>
 
   <!-- Bidirectional Arrows Right <-> Center -->
@@ -66,29 +66,29 @@
 
   <!-- Pillar 1 (Right): Impartial Justice -->
   <rect class="cell" x="524" y="270" width="236" height="150" rx="8" />
-  <text class="th" x="748" y="295" text-anchor="end">1. غیر جانب دار عدل (انصاف)</text>
-  <text class="support" x="748" y="320" text-anchor="end">• قانون کی بالادستی حکمران اور عوام پر یکساں</text>
-  <text class="support" x="748" y="340" text-anchor="end">• عدلیہ کی مکمل آزادی اور قانونی جوابدہی</text>
+  <text class="th" x="748" y="295" text-anchor="end">&#x2067;1. غیر جانب دار عدل (انصاف)&#x2069;</text>
+  <text class="support" x="748" y="320" text-anchor="end">&#x2067;• قانون کی بالادستی حکمران اور عوام پر یکساں&#x2069;</text>
+  <text class="support" x="748" y="340" text-anchor="end">&#x2067;• عدلیہ کی مکمل آزادی اور قانونی جوابدہی&#x2069;</text>
   <text class="support" x="748" y="358" text-anchor="end">  کسی کو قانونی استثنا حاصل نہیں</text>
-  <text class="support" x="748" y="378" text-anchor="end">• مذہب، نسل اور سماجی حیثیت سے قطع نظر</text>
-  <text class="support" x="748" y="396" text-anchor="end">  تمام شہریوں کو یکساں تحفظ (5:8)</text>
+  <text class="support" x="748" y="378" text-anchor="end">&#x2067;• مذہب، نسل اور سماجی حیثیت سے قطع نظر&#x2069;</text>
+  <text class="support" x="748" y="396" text-anchor="end">&#x2067;  تمام شہریوں کو یکساں تحفظ (&#x2066;5:8&#x2069;)&#x2069;</text>
 
   <!-- Pillar 2 (Middle): Mutual Consultation -->
   <rect class="cell" x="272" y="270" width="236" height="150" rx="8" />
-  <text class="th" x="496" y="295" text-anchor="end">2. باہمی مشاورت (شوریٰ)</text>
-  <text class="support" x="496" y="320" text-anchor="end">• غیر منصوص عوامی امور میں مشترکہ</text>
+  <text class="th" x="496" y="295" text-anchor="end">&#x2067;2. باہمی مشاورت (شوریٰ)&#x2069;</text>
+  <text class="support" x="496" y="320" text-anchor="end">&#x2067;• غیر منصوص عوامی امور میں مشترکہ&#x2069;</text>
   <text class="support" x="496" y="340" text-anchor="end">  فیصلہ سازی اور اجتہاد کا طریقہ کار</text>
-  <text class="support" x="496" y="358" text-anchor="end">• اہلِ علم اور متنوع آراء کی قدر شناسی</text>
-  <text class="support" x="496" y="378" text-anchor="end">• مشاورتی کونسلیں فرد واحد کے تسلط،</text>
+  <text class="support" x="496" y="358" text-anchor="end">&#x2067;• اہلِ علم اور متنوع آراء کی قدر شناسی&#x2069;</text>
+  <text class="support" x="496" y="378" text-anchor="end">&#x2067;• مشاورتی کونسلیں فرد واحد کے تسلط،&#x2069;</text>
   <text class="support" x="496" y="396" text-anchor="end">  آمریت اور استبداد کو روکتی ہیں</text>
 
   <!-- Pillar 3 (Left): Public Accountability -->
   <rect class="cell" x="20" y="270" width="236" height="150" rx="8" />
-  <text class="th" x="244" y="295" text-anchor="end">3. عوامی احتساب (محاسبہ)</text>
-  <text class="support" x="244" y="320" text-anchor="end">• حکمران عوام کے سامنے براہِ راست جواب دہ</text>
-  <text class="support" x="244" y="340" text-anchor="end">• بیت المال اور عوامی وسائل کا شفاف انتظام</text>
+  <text class="th" x="244" y="295" text-anchor="end">&#x2067;3. عوامی احتساب (محاسبہ)&#x2069;</text>
+  <text class="support" x="244" y="320" text-anchor="end">&#x2067;• حکمران عوام کے سامنے براہِ راست جواب دہ&#x2069;</text>
+  <text class="support" x="244" y="340" text-anchor="end">&#x2067;• بیت المال اور عوامی وسائل کا شفاف انتظام&#x2069;</text>
   <text class="support" x="244" y="358" text-anchor="end">  اور دیانت دارانہ نگرانی</text>
-  <text class="support" x="244" y="378" text-anchor="end">• انتظامی فیصلوں پر سوال اٹھانے اور اصلاح</text>
+  <text class="support" x="244" y="378" text-anchor="end">&#x2067;• انتظامی فیصلوں پر سوال اٹھانے اور اصلاح&#x2069;</text>
   <text class="support" x="244" y="396" text-anchor="end">  کی تجاویز دینے کا شہری حق</text>
 
   <!-- Wordmark -->

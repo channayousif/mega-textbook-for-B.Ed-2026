@@ -54,33 +54,33 @@
 
   <!-- Pillar 1: Low-Anxiety Climate -->
   <rect class="panel-a" x="40" y="90" width="200" height="90" rx="8"/>
-  <text class="sh" x="140" y="115" text-anchor="middle">1. محفوظ ماحول</text>
-  <text class="body" x="225" y="140" text-anchor="end">• باطنی خوف میں کمی</text>
-  <text class="body" x="225" y="162" text-anchor="end">• تاخیری اصلاحِ اغلاط</text>
+  <text class="sh" x="140" y="115" text-anchor="middle">&#x2067;1. محفوظ ماحول&#x2069;</text>
+  <text class="body" x="225" y="140" text-anchor="end">&#x2067;• باطنی خوف میں کمی&#x2069;</text>
+  <text class="body" x="225" y="162" text-anchor="end">&#x2067;• تاخیری اصلاحِ اغلاط&#x2069;</text>
 
   <!-- Pillar 2: Modelling & Intonation -->
   <rect class="panel" x="290" y="65" width="200" height="80" rx="8"/>
-  <text class="sh" x="390" y="90" text-anchor="middle">2. بول چال کے نمونے</text>
-  <text class="body" x="475" y="115" text-anchor="end">• اتار چڑھاؤ کا رِدم</text>
-  <text class="body" x="475" y="135" text-anchor="end">• فہم پذیر تلفظ</text>
+  <text class="sh" x="390" y="90" text-anchor="middle">&#x2067;2. بول چال کے نمونے&#x2069;</text>
+  <text class="body" x="475" y="115" text-anchor="end">&#x2067;• اتار چڑھاؤ کا رِدم&#x2069;</text>
+  <text class="body" x="475" y="135" text-anchor="end">&#x2067;• فہم پذیر تلفظ&#x2069;</text>
 
   <!-- Pillar 3: Collaborative Pair Work -->
   <rect class="panel-b" x="540" y="90" width="200" height="90" rx="8"/>
-  <text class="sh" x="640" y="115" text-anchor="middle">3. جوڑوں میں اشتراک</text>
-  <text class="body" x="725" y="140" text-anchor="end">• بولنے کے وقت میں اضافہ</text>
-  <text class="body" x="725" y="162" text-anchor="end">• جھجھک اور دباؤ کا خاتمہ</text>
+  <text class="sh" x="640" y="115" text-anchor="middle">&#x2067;3. جوڑوں میں اشتراک&#x2069;</text>
+  <text class="body" x="725" y="140" text-anchor="end">&#x2067;• بولنے کے وقت میں اضافہ&#x2069;</text>
+  <text class="body" x="725" y="162" text-anchor="end">&#x2067;• جھجھک اور دباؤ کا خاتمہ&#x2069;</text>
 
   <!-- Pillar 4: Language Games -->
   <rect class="panel-c" x="40" y="280" width="200" height="90" rx="8"/>
-  <text class="sh" x="140" y="305" text-anchor="middle">4. لسانی کھیل</text>
-  <text class="body" x="225" y="330" text-anchor="end">• معلوماتی خلا کی ضرورت</text>
-  <text class="body" x="225" y="352" text-anchor="end">• بامقصد فطری تکرار</text>
+  <text class="sh" x="140" y="305" text-anchor="middle">&#x2067;4. لسانی کھیل&#x2069;</text>
+  <text class="body" x="225" y="330" text-anchor="end">&#x2067;• معلوماتی خلا کی ضرورت&#x2069;</text>
+  <text class="body" x="225" y="352" text-anchor="end">&#x2067;• بامقصد فطری تکرار&#x2069;</text>
 
   <!-- Pillar 5: Vocabulary Building -->
   <rect class="panel-d" x="540" y="280" width="200" height="90" rx="8"/>
-  <text class="sh" x="640" y="305" text-anchor="middle">5. ذخیرۂ الفاظ میں اضافہ</text>
-  <text class="body" x="725" y="330" text-anchor="end">• تیار جملے اور ٹکڑے</text>
-  <text class="body" x="725" y="352" text-anchor="end">• ٹھوس اشیاء اور وال چارٹس</text>
+  <text class="sh" x="640" y="305" text-anchor="middle">&#x2067;5. ذخیرۂ الفاظ میں اضافہ&#x2069;</text>
+  <text class="body" x="725" y="330" text-anchor="end">&#x2067;• تیار جملے اور ٹکڑے&#x2069;</text>
+  <text class="body" x="725" y="352" text-anchor="end">&#x2067;• ٹھوس اشیاء اور وال چارٹس&#x2069;</text>
 
   <text class="muted" x="390" y="410" text-anchor="middle">پانچوں اجزا مل کر فعال ابلاغی صلاحیت کو پروان چڑھاتے ہیں</text>
   <text class="wm" x="768" y="430" text-anchor="end" aria-hidden="true">textbook.com.pk</text>

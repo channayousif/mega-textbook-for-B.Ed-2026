@@ -47,36 +47,36 @@
   <rect class="panel" x="280" y="150" width="220" height="120" rx="6"/>
   <text class="sh" x="390" y="185" text-anchor="middle">ہدف تحریری عبارت</text>
   <text class="body" x="390" y="210" text-anchor="middle">چھپا ہوا پیراگراف</text>
-  <text class="body" x="390" y="230" text-anchor="middle">(مثلاً کوٹری بیراج، 80 الفاظ)</text>
+  <text class="body" x="390" y="230" text-anchor="middle">&#x2067;(مثلاً کوٹری بیراج، 80 الفاظ)&#x2069;</text>
   <text class="muted" x="390" y="250" text-anchor="middle">بامعنی متنی ماخذ</text>
 
   <!-- Lens 1: Skimming (Top Right) -->
   <rect class="panel-a" x="540" y="80" width="200" height="110" rx="8"/>
-  <text class="sh" x="640" y="105" text-anchor="middle">1. سرسری مطالعہ (Gist)</text>
-  <text class="body" x="725" y="130" text-anchor="end">• 30 سیکنڈ کا جائزہ</text>
-  <text class="body" x="725" y="150" text-anchor="end">• عنوان، پہلی و آخری سطر</text>
-  <text class="body" x="725" y="170" text-anchor="end">• "یہ کس بارے میں ہے؟"</text>
+  <text class="sh" x="640" y="105" text-anchor="middle">&#x2067;1. سرسری مطالعہ (Gist)&#x2069;</text>
+  <text class="body" x="725" y="130" text-anchor="end">&#x2067;• 30 سیکنڈ کا جائزہ&#x2069;</text>
+  <text class="body" x="725" y="150" text-anchor="end">&#x2067;• عنوان، پہلی و آخری سطر&#x2069;</text>
+  <text class="body" x="725" y="170" text-anchor="end">&#x2067;• "یہ کس بارے میں ہے؟"&#x2069;</text>
 
   <!-- Lens 2: Scanning (Top Left) -->
   <rect class="panel-b" x="40" y="80" width="200" height="110" rx="8"/>
-  <text class="sh" x="140" y="105" text-anchor="middle">2. مخصوص تلاش (Details)</text>
-  <text class="body" x="225" y="130" text-anchor="end">• تیز رفتار بصری تلاش</text>
-  <text class="body" x="225" y="150" text-anchor="end">• تاریخوں و ہندسوں کی کھوج</text>
-  <text class="body" x="225" y="170" text-anchor="end">• "سال 1955 تلاش کریں"</text>
+  <text class="sh" x="140" y="105" text-anchor="middle">&#x2067;2. مخصوص تلاش (Details)&#x2069;</text>
+  <text class="body" x="225" y="130" text-anchor="end">&#x2067;• تیز رفتار بصری تلاش&#x2069;</text>
+  <text class="body" x="225" y="150" text-anchor="end">&#x2067;• تاریخوں و ہندسوں کی کھوج&#x2069;</text>
+  <text class="body" x="225" y="170" text-anchor="end">&#x2067;• "سال 1955 تلاش کریں"&#x2069;</text>
 
   <!-- Lens 3: Intensive (Bottom Right) -->
   <rect class="panel-c" x="540" y="240" width="200" height="110" rx="8"/>
-  <text class="sh" x="640" y="265" text-anchor="middle">3. گہرا تفصیلی مطالعہ</text>
-  <text class="body" x="725" y="290" text-anchor="end">• باریک بینی سے مطالعہ</text>
-  <text class="body" x="725" y="310" text-anchor="end">• سیاق میں ذخیرۂ الفاظ</text>
-  <text class="body" x="725" y="330" text-anchor="end">• "پانی کیسے جمع ہوتا ہے؟"</text>
+  <text class="sh" x="640" y="265" text-anchor="middle">&#x2067;3. گہرا تفصیلی مطالعہ&#x2069;</text>
+  <text class="body" x="725" y="290" text-anchor="end">&#x2067;• باریک بینی سے مطالعہ&#x2069;</text>
+  <text class="body" x="725" y="310" text-anchor="end">&#x2067;• سیاق میں ذخیرۂ الفاظ&#x2069;</text>
+  <text class="body" x="725" y="330" text-anchor="end">&#x2067;• "پانی کیسے جمع ہوتا ہے؟"&#x2069;</text>
 
   <!-- Lens 4: Inferential (Bottom Left) -->
   <rect class="panel-d" x="40" y="240" width="200" height="110" rx="8"/>
-  <text class="sh" x="140" y="265" text-anchor="middle">4. استنباطی مطالعہ</text>
-  <text class="body" x="225" y="290" text-anchor="end">• پس پردہ معانی کا فہم</text>
-  <text class="body" x="225" y="310" text-anchor="end">• غیر واضح باتوں کا ادراک</text>
-  <text class="body" x="225" y="330" text-anchor="end">• "وہ کیوں پریشان تھے؟"</text>
+  <text class="sh" x="140" y="265" text-anchor="middle">&#x2067;4. استنباطی مطالعہ&#x2069;</text>
+  <text class="body" x="225" y="290" text-anchor="end">&#x2067;• پس پردہ معانی کا فہم&#x2069;</text>
+  <text class="body" x="225" y="310" text-anchor="end">&#x2067;• غیر واضح باتوں کا ادراک&#x2069;</text>
+  <text class="body" x="225" y="330" text-anchor="end">&#x2067;• "وہ کیوں پریشان تھے؟"&#x2069;</text>
 
   <text class="muted" x="390" y="390" text-anchor="middle">مختلف تعلیمی مقاصد طے کرتے ہیں کہ مطالعے کا کون سا عدسہ استعمال کیا جائے</text>
   <text class="wm" x="768" y="410" text-anchor="end" aria-hidden="true">textbook.com.pk</text>

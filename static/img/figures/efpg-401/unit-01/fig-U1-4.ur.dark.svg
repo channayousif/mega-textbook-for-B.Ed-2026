@@ -29,47 +29,47 @@
 
   <!-- Row 1 -->
   <rect class="panel-a" x="30" y="104" width="720" height="50" rx="4"/>
-  <text class="sh" x="735" y="125" text-anchor="end">1. بیس سوالات</text>
+  <text class="sh" x="735" y="125" text-anchor="end">&#x2067;1. بیس سوالات&#x2069;</text>
   <text class="muted" x="735" y="143" text-anchor="end">قیاسی اندازہ لگانا</text>
-  <text class="body" x="540" y="125" text-anchor="end">جماعت 4 تا 5</text>
-  <text class="muted" x="540" y="143" text-anchor="end">10-15 منٹ</text>
-  <text class="body" x="420" y="125" text-anchor="end">ہاں/ناں سوالات: "Is it...?", "Can it...?", "Does it have...?"</text>
+  <text class="body" x="540" y="125" text-anchor="end">&#x2067;جماعت 4 تا 5&#x2069;</text>
+  <text class="muted" x="540" y="143" text-anchor="end">&#x2067;&#x2066;10-15&#x2069; منٹ&#x2069;</text>
+  <text class="body" x="420" y="125" text-anchor="end">&#x2067;ہاں/ناں سوالات: &#x2066;"Is it...?", "Can it...?", "Does it have...?"&#x2069;&#x2069;</text>
   <text class="muted" x="420" y="143" text-anchor="end">جسامت، شکل، رنگ اور رہائش کی صفات</text>
 
   <!-- Row 2 -->
   <rect class="panel-b" x="30" y="160" width="720" height="50" rx="4"/>
-  <text class="sh" x="735" y="181" text-anchor="end">2. بیان کریں اور بنائیں</text>
+  <text class="sh" x="735" y="181" text-anchor="end">&#x2067;2. بیان کریں اور بنائیں&#x2069;</text>
   <text class="muted" x="735" y="199" text-anchor="end">مکانی گفتگو</text>
-  <text class="body" x="540" y="181" text-anchor="end">جماعت 3 تا 5</text>
-  <text class="muted" x="540" y="199" text-anchor="end">15 منٹ</text>
-  <text class="body" x="420" y="181" text-anchor="end">حروفِ ربط: "in the middle", "above", "to the left of"</text>
+  <text class="body" x="540" y="181" text-anchor="end">&#x2067;جماعت 3 تا 5&#x2069;</text>
+  <text class="muted" x="540" y="199" text-anchor="end">&#x2067;15 منٹ&#x2069;</text>
+  <text class="body" x="420" y="181" text-anchor="end">&#x2067;حروفِ ربط: &#x2066;"in the middle", "above", "to the left of"&#x2069;&#x2069;</text>
   <text class="muted" x="420" y="199" text-anchor="end">ہندسی اشکال، گھریلو اشیاء اور جسامت کے الفاظ</text>
 
   <!-- Row 3 -->
   <rect class="panel-c" x="30" y="216" width="720" height="50" rx="4"/>
-  <text class="sh" x="735" y="237" text-anchor="end">3. زنجیر نما کہانی</text>
+  <text class="sh" x="735" y="237" text-anchor="end">&#x2067;3. زنجیر نما کہانی&#x2069;</text>
   <text class="muted" x="735" y="255" text-anchor="end">بیانیہ تسلسل</text>
-  <text class="body" x="540" y="237" text-anchor="end">جماعت 4 تا 5</text>
-  <text class="muted" x="540" y="255" text-anchor="end">10 منٹ</text>
-  <text class="body" x="420" y="237" text-anchor="end">ماضی کے سادہ افعال اور وقتی ربط: then, next, after that</text>
+  <text class="body" x="540" y="237" text-anchor="end">&#x2067;جماعت 4 تا 5&#x2069;</text>
+  <text class="muted" x="540" y="255" text-anchor="end">&#x2067;10 منٹ&#x2069;</text>
+  <text class="body" x="420" y="237" text-anchor="end">&#x2067;ماضی کے سادہ افعال اور وقتی ربط: then, next, after that&#x2069;</text>
   <text class="muted" x="420" y="255" text-anchor="end">تخیلاتی بیانیہ اور برجستہ جملوں کا باہمی ربط</text>
 
   <!-- Row 4 -->
   <rect class="panel-d" x="30" y="272" width="720" height="50" rx="4"/>
-  <text class="sh" x="735" y="293" text-anchor="end">4. ایسا ساتھی تلاش کریں</text>
+  <text class="sh" x="735" y="293" text-anchor="end">&#x2067;4. ایسا ساتھی تلاش کریں&#x2069;</text>
   <text class="muted" x="735" y="311" text-anchor="end">جماعتی انٹرویو</text>
-  <text class="body" x="540" y="293" text-anchor="end">جماعت 3 تا 5</text>
-  <text class="muted" x="540" y="311" text-anchor="end">15 منٹ</text>
-  <text class="body" x="420" y="293" text-anchor="end">حال سادہ سوالات: "Do you have...?", "Can you...?"</text>
-  <text class="muted" x="420" y="311" text-anchor="end">مختصر زبانی جوابات: "Yes, I do", "No, I cannot"</text>
+  <text class="body" x="540" y="293" text-anchor="end">&#x2067;جماعت 3 تا 5&#x2069;</text>
+  <text class="muted" x="540" y="311" text-anchor="end">&#x2067;15 منٹ&#x2069;</text>
+  <text class="body" x="420" y="293" text-anchor="end">&#x2067;حال سادہ سوالات: &#x2066;"Do you have...?", "Can you...?"&#x2069;&#x2069;</text>
+  <text class="muted" x="420" y="311" text-anchor="end">&#x2067;مختصر زبانی جوابات: &#x2066;"Yes, I do", "No, I cannot"&#x2069;&#x2069;</text>
 
   <!-- Row 5 -->
   <rect class="panel-a" x="30" y="328" width="720" height="50" rx="4"/>
-  <text class="sh" x="735" y="349" text-anchor="end">5. فرق تلاش کریں</text>
+  <text class="sh" x="735" y="349" text-anchor="end">&#x2067;5. فرق تلاش کریں&#x2069;</text>
   <text class="muted" x="735" y="367" text-anchor="end">معلومات کا تبادلہ</text>
-  <text class="body" x="540" y="349" text-anchor="end">جماعت 3 تا 5</text>
-  <text class="muted" x="540" y="367" text-anchor="end">15 منٹ</text>
-  <text class="body" x="420" y="349" text-anchor="end">تصاویر کا موازنہ: "In my picture...", "What about yours?"</text>
+  <text class="body" x="540" y="349" text-anchor="end">&#x2067;جماعت 3 تا 5&#x2069;</text>
+  <text class="muted" x="540" y="367" text-anchor="end">&#x2067;15 منٹ&#x2069;</text>
+  <text class="body" x="420" y="349" text-anchor="end">&#x2067;تصاویر کا موازنہ: &#x2066;"In my picture...", "What about yours?"&#x2069;&#x2069;</text>
   <text class="muted" x="420" y="367" text-anchor="end">کرداروں کے اعمال کو بیان کرنے والے حال جاری کے جملے</text>
 
   <text class="wm" x="768" y="410" text-anchor="end" aria-hidden="true">textbook.com.pk</text>

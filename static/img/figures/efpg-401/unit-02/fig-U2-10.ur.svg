@@ -6,19 +6,19 @@
   <text class="h" x="390" y="34" text-anchor="middle">لفظی زور اور جملے کا لب و لہجہ</text>
   <text class="muted" x="390" y="54" text-anchor="middle">تین روزمرہ جملے، تین آواز کے نمونے</text>
   <rect class="panel-a" x="60" y="72" width="660" height="86" rx="8"/>
-  <text class="sh" x="700" y="98" text-anchor="end">بیان: گرتی آواز</text>
+  <text class="sh" x="700" y="98" text-anchor="end">&#x2067;بیان: گرتی آواز&#x2069;</text>
   <text class="body" x="700" y="132" text-anchor="end">I want a <tspan font-weight="700">cup</tspan> of tea.</text>
   <path class="stroke-a" d="M 300 128 L 240 140"/>
   <polygon class="ah-a" points="240,135 232,140 240,145"/>
   <text class="muted" x="220" y="140" text-anchor="end">گرتا ہے آخر میں</text>
   <rect class="panel-b" x="60" y="172" width="660" height="86" rx="8"/>
-  <text class="sh" x="700" y="198" text-anchor="end">سوال: چڑھتی آواز</text>
+  <text class="sh" x="700" y="198" text-anchor="end">&#x2067;سوال: چڑھتی آواز&#x2069;</text>
   <text class="body" x="700" y="232" text-anchor="end">I want a <tspan font-weight="700">cup</tspan> of tea?</text>
   <path class="stroke-b" d="M 300 236 L 240 224"/>
   <polygon class="ah-b" points="240,219 232,224 240,229"/>
   <text class="muted" x="220" y="224" text-anchor="end">چڑھتا ہے آخر میں</text>
   <rect class="panel-c" x="60" y="272" width="660" height="86" rx="8"/>
-  <text class="sh" x="700" y="298" text-anchor="end">تضاد: اہم لفظ پر زور</text>
+  <text class="sh" x="700" y="298" text-anchor="end">&#x2067;تضاد: اہم لفظ پر زور&#x2069;</text>
   <text class="body" x="700" y="332" text-anchor="end">I want a <tspan font-weight="700">CUP</tspan> of tea, not a bottle.</text>
   <path class="stroke" d="M 570 322 L 570 312"/>
   <polygon class="ah-a" points="565,312 570,304 575,312"/>

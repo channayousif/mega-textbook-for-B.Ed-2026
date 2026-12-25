@@ -17,17 +17,17 @@
   <rect class="bg" x="0" y="0" width="780" height="470" />
 
   <!-- Title -->
-  <text class="h" x="760" y="32" text-anchor="end">زکوٰۃ (لازمی حق) اور صدقہ (نفلی خیرات) کا موازنہ</text>
+  <text class="h" x="760" y="32" text-anchor="end">&#x2067;زکوٰۃ (لازمی حق) اور صدقہ (نفلی خیرات) کا موازنہ&#x2069;</text>
 
   <!-- Table Header -->
   <rect class="panel" x="600" y="50" width="160" height="45" rx="8" />
   <text class="th" x="750" y="78" text-anchor="end">پہلو</text>
 
   <rect class="panel" x="310" y="50" width="280" height="45" rx="8" />
-  <text class="th" x="580" y="78" text-anchor="end">زکوٰۃ (لازمی حق)</text>
+  <text class="th" x="580" y="78" text-anchor="end">&#x2067;زکوٰۃ (لازمی حق)&#x2069;</text>
 
   <rect class="panel" x="20" y="50" width="280" height="45" rx="8" />
-  <text class="th" x="290" y="78" text-anchor="end">صدقہ (نفلی خیرات)</text>
+  <text class="th" x="290" y="78" text-anchor="end">&#x2067;صدقہ (نفلی خیرات)&#x2069;</text>
 
   <!-- Row 1: Legal Status -->
   <rect class="cell" x="600" y="105" width="160" height="65" rx="6" />
@@ -35,11 +35,11 @@
   <text class="support" x="750" y="152" text-anchor="end">ذمہ داری کی قسم</text>
 
   <rect class="cell" x="310" y="105" width="280" height="65" rx="6" />
-  <text class="support" x="580" y="132" text-anchor="end">اسلام کا لازمی رکن (فرضِ عین)؛</text>
+  <text class="support" x="580" y="132" text-anchor="end">&#x2067;اسلام کا لازمی رکن (فرضِ عین)؛&#x2069;</text>
   <text class="support" x="580" y="152" text-anchor="end">قانونی اور دینی جوابدہی کے ساتھ الٰہی حکم</text>
 
   <rect class="cell" x="20" y="105" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="132" text-anchor="end">نفلی سخاوت (نفل / مستحب)؛</text>
+  <text class="support" x="290" y="132" text-anchor="end">&#x2067;نفلی سخاوت (نفل / مستحب)؛&#x2069;</text>
   <text class="support" x="290" y="152" text-anchor="end">باعثِ اجر و ثواب مگر قانونی طور پر لازم نہیں</text>
 
   <!-- Row 2: Rate & Threshold -->
@@ -48,7 +48,7 @@
   <text class="support" x="750" y="222" text-anchor="end">حساب کی بنیاد</text>
 
   <rect class="cell" x="310" y="175" width="280" height="65" rx="6" />
-  <text class="support" x="580" y="202" text-anchor="end">شرعاً مقررہ شرح (عموماً 2.5%)؛</text>
+  <text class="support" x="580" y="202" text-anchor="end">&#x2067;شرعاً مقررہ شرح (عموماً 2.5%)؛&#x2069;</text>
   <text class="support" x="580" y="222" text-anchor="end">نصاب کی حد سے زائد خالص مال ہونا ضروری ہے</text>
 
   <rect class="cell" x="20" y="175" width="280" height="65" rx="6" />
@@ -61,7 +61,7 @@
   <text class="support" x="750" y="292" text-anchor="end">ہدف گروہ</text>
 
   <rect class="cell" x="310" y="245" width="280" height="65" rx="6" />
-  <text class="support" x="580" y="272" text-anchor="end">قرآن کی 8 مقررہ اصناف (9:60) تک محدود؛</text>
+  <text class="support" x="580" y="272" text-anchor="end">&#x2067;قرآن کی 8 مقررہ اصناف (&#x2066;9:60&#x2069;) تک محدود؛&#x2069;</text>
   <text class="support" x="580" y="292" text-anchor="end">عمارتوں یا عام تعمیرات پر خرچ نہیں ہو سکتی</text>
 
   <rect class="cell" x="20" y="245" width="280" height="65" rx="6" />
@@ -75,7 +75,7 @@
 
   <rect class="cell" x="310" y="315" width="280" height="65" rx="6" />
   <text class="support" x="580" y="342" text-anchor="end">قمری سال میں ایک بار، جب مال پورا</text>
-  <text class="support" x="580" y="362" text-anchor="end">ایک سال تک ملکیت میں رہے (حول)</text>
+  <text class="support" x="580" y="362" text-anchor="end">&#x2067;ایک سال تک ملکیت میں رہے (حول)&#x2069;</text>
 
   <rect class="cell" x="20" y="315" width="280" height="65" rx="6" />
   <text class="support" x="290" y="342" text-anchor="end">کسی بھی وقت؛ ضرورت پر فوری ردِ عمل یا</text>
@@ -87,11 +87,11 @@
   <text class="support" x="750" y="432" text-anchor="end">مادی اور اخلاقی وسعت</text>
 
   <rect class="cell" x="310" y="385" width="280" height="65" rx="6" />
-  <text class="support" x="580" y="412" text-anchor="end">مخصوص اثاثوں پر مالی حق (نقدی، سونا،</text>
-  <text class="support" x="580" y="432" text-anchor="end">چاندی، مویشی، مالِ تجارت اور فصل)</text>
+  <text class="support" x="580" y="412" text-anchor="end">&#x2067;مخصوص اثاثوں پر مالی حق (نقدی، سونا،&#x2069;</text>
+  <text class="support" x="580" y="432" text-anchor="end">&#x2067;چاندی، مویشی، مالِ تجارت اور فصل)&#x2069;</text>
 
   <rect class="cell" x="20" y="385" width="280" height="65" rx="6" />
-  <text class="support" x="290" y="412" text-anchor="end">مال کے علاوہ مسکرا کر ملنا، خیر خواہی،</text>
+  <text class="support" x="290" y="412" text-anchor="end">&#x2067;مال کے علاوہ مسکرا کر ملنا، خیر خواہی،&#x2069;</text>
   <text class="support" x="290" y="432" text-anchor="end">اور راستے سے تکلیف دہ چیز ہٹانا بھی صدقہ ہے</text>
 
   <!-- Wordmark -->

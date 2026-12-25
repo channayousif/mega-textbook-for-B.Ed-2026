@@ -36,7 +36,7 @@
   <rect class="panel-a" x="480" y="110" width="260" height="304" rx="8"/>
   <text class="sh" x="610" y="140" text-anchor="middle">انشائی سوال</text>
   <line class="stroke-a" x1="496" y1="154" x2="724" y2="154"/>
-  <text class="body" x="724" y="180" text-anchor="end">'میرا پسندیدہ تہوار' پر</text>
+  <text class="body" x="724" y="180" text-anchor="end">&#x2067;'میرا پسندیدہ تہوار' پر&#x2069;</text>
   <text class="body" x="724" y="202" text-anchor="end">ایک مختصر پیراگراف</text>
   <text class="body" x="724" y="224" text-anchor="end">تحریر کریں۔</text>
   <text class="muted" x="724" y="252" text-anchor="end">چھ تا آٹھ جملے۔</text>
@@ -60,27 +60,27 @@
 
   <!-- Criterion 1: Content -->
   <rect class="panel-a" x="40" y="110" width="340" height="64" rx="8"/>
-  <text class="sh" x="364" y="136" text-anchor="end">1. مواد (Content)</text>
+  <text class="sh" x="364" y="136" text-anchor="end">&#x2067;1. مواد (Content)&#x2069;</text>
   <text class="body" x="364" y="158" text-anchor="end">تہوار کے بارے میں واضح خیالات</text>
-  <text class="sh" x="56" y="146" text-anchor="start">0-5 نمبر</text>
+  <text class="sh" x="56" y="146" text-anchor="start">&#x2067;&#x2066;0-5&#x2069; نمبر&#x2069;</text>
 
   <!-- Criterion 2: Organisation -->
   <rect class="panel-b" x="40" y="190" width="340" height="64" rx="8"/>
-  <text class="sh" x="364" y="216" text-anchor="end">2. ترتیب و تنظیم (Organisation)</text>
+  <text class="sh" x="364" y="216" text-anchor="end">&#x2067;2. ترتیب و تنظیم (Organisation)&#x2069;</text>
   <text class="body" x="364" y="238" text-anchor="end">واضح آغاز، درمیانی حصہ اور اختتام</text>
-  <text class="sh" x="56" y="226" text-anchor="start">0-4 نمبر</text>
+  <text class="sh" x="56" y="226" text-anchor="start">&#x2067;&#x2066;0-4&#x2069; نمبر&#x2069;</text>
 
   <!-- Criterion 3: Vocabulary -->
   <rect class="panel-c" x="40" y="270" width="340" height="64" rx="8"/>
-  <text class="sh" x="364" y="296" text-anchor="end">3. ذخیرہ الفاظ (Vocabulary)</text>
+  <text class="sh" x="364" y="296" text-anchor="end">&#x2067;3. ذخیرہ الفاظ (Vocabulary)&#x2069;</text>
   <text class="body" x="364" y="318" text-anchor="end">تہوار سے متعلقہ الفاظ کا درست استعمال</text>
-  <text class="sh" x="56" y="306" text-anchor="start">0-3 نمبر</text>
+  <text class="sh" x="56" y="306" text-anchor="start">&#x2067;&#x2066;0-3&#x2069; نمبر&#x2069;</text>
 
   <!-- Criterion 4: Grammar and spelling -->
   <rect class="panel-d" x="40" y="350" width="340" height="64" rx="8"/>
-  <text class="sh" x="364" y="376" text-anchor="end">4. گرامر اور املا (Grammar)</text>
+  <text class="sh" x="364" y="376" text-anchor="end">&#x2067;4. گرامر اور املا (Grammar)&#x2069;</text>
   <text class="body" x="364" y="398" text-anchor="end">مکمل اور زیادہ تر درست جملے</text>
-  <text class="sh" x="56" y="386" text-anchor="start">0-3 نمبر</text>
+  <text class="sh" x="56" y="386" text-anchor="start">&#x2067;&#x2066;0-3&#x2069; نمبر&#x2069;</text>
 
   <text class="wm" x="768" y="470" text-anchor="end" direction="ltr" aria-hidden="true">textbook.com.pk</text>
 </svg>

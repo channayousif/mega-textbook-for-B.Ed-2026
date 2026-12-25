@@ -32,15 +32,15 @@
 
   <!-- Stage 1: Pre-Listening (Right Panel) -->
   <rect class="panel-a" x="530" y="80" width="210" height="260" rx="8"/>
-  <text class="sh" x="635" y="110" text-anchor="middle">1. قبل از سماعت</text>
+  <text class="sh" x="635" y="110" text-anchor="middle">&#x2067;1. قبل از سماعت&#x2069;</text>
   <text class="small" x="635" y="128" text-anchor="middle">تیاری اور مقصد کا تعین</text>
   <line class="grid" x1="545" y1="140" x2="725" y2="140"/>
 
-  <text class="body" x="725" y="168" text-anchor="end">• سابقہ علم بیدار کرنا</text>
-  <text class="body" x="725" y="196" text-anchor="end">• تصویر یا اشیاء دکھانا</text>
-  <text class="body" x="725" y="224" text-anchor="end">• مشکل الفاظ سکھانا</text>
-  <text class="body" x="725" y="252" text-anchor="end">• واضح مقصد طے کرنا</text>
-  <text class="body" x="725" y="280" text-anchor="end">• رہنمائی سوال دینا</text>
+  <text class="body" x="725" y="168" text-anchor="end">&#x2067;• سابقہ علم بیدار کرنا&#x2069;</text>
+  <text class="body" x="725" y="196" text-anchor="end">&#x2067;• تصویر یا اشیاء دکھانا&#x2069;</text>
+  <text class="body" x="725" y="224" text-anchor="end">&#x2067;• مشکل الفاظ سکھانا&#x2069;</text>
+  <text class="body" x="725" y="252" text-anchor="end">&#x2067;• واضح مقصد طے کرنا&#x2069;</text>
+  <text class="body" x="725" y="280" text-anchor="end">&#x2067;• رہنمائی سوال دینا&#x2069;</text>
   <text class="small" x="635" y="322" text-anchor="middle">ذہنی خاکہ تیار ہو جاتا ہے</text>
 
   <!-- Arrow 1 to 2 (Points Left) -->
@@ -49,15 +49,15 @@
 
   <!-- Stage 2: While-Listening (Middle Panel) -->
   <rect class="panel-b" x="285" y="80" width="210" height="260" rx="8"/>
-  <text class="sh" x="390" y="110" text-anchor="middle">2. دورانِ سماعت</text>
+  <text class="sh" x="390" y="110" text-anchor="middle">&#x2067;2. دورانِ سماعت&#x2069;</text>
   <text class="small" x="390" y="128" text-anchor="middle">رہنمائی کے ساتھ تفہیم</text>
   <line class="grid" x1="300" y1="140" x2="480" y2="140"/>
 
-  <text class="body" x="480" y="168" text-anchor="end">• پہلی بار: اجمالی فہم</text>
-  <text class="body" x="480" y="196" text-anchor="end">• عمومی موضوع کا جائزہ</text>
-  <text class="body" x="480" y="224" text-anchor="end">• دوسری بار: تفصیلات</text>
-  <text class="body" x="480" y="252" text-anchor="end">• فہرست پر نشان لگانا</text>
-  <text class="body" x="480" y="280" text-anchor="end">• کم تحریری بوجھ</text>
+  <text class="body" x="480" y="168" text-anchor="end">&#x2067;• پہلی بار: اجمالی فہم&#x2069;</text>
+  <text class="body" x="480" y="196" text-anchor="end">&#x2067;• عمومی موضوع کا جائزہ&#x2069;</text>
+  <text class="body" x="480" y="224" text-anchor="end">&#x2067;• دوسری بار: تفصیلات&#x2069;</text>
+  <text class="body" x="480" y="252" text-anchor="end">&#x2067;• فہرست پر نشان لگانا&#x2069;</text>
+  <text class="body" x="480" y="280" text-anchor="end">&#x2067;• کم تحریری بوجھ&#x2069;</text>
   <text class="small" x="390" y="322" text-anchor="middle">فعال معنی کی تخلیق</text>
 
   <!-- Arrow 2 to 3 (Points Left) -->
@@ -66,15 +66,15 @@
 
   <!-- Stage 3: Post-Listening (Left Panel) -->
   <rect class="panel-c" x="40" y="80" width="210" height="260" rx="8"/>
-  <text class="sh" x="145" y="110" text-anchor="middle">3. بعد از سماعت</text>
+  <text class="sh" x="145" y="110" text-anchor="middle">&#x2067;3. بعد از سماعت&#x2069;</text>
   <text class="small" x="145" y="128" text-anchor="middle">توسیع اور منتقلی</text>
   <line class="grid" x1="55" y1="140" x2="235" y2="140"/>
 
-  <text class="body" x="235" y="168" text-anchor="end">• جوڑوں میں موازنہ</text>
-  <text class="body" x="235" y="196" text-anchor="end">• جماعت سے توثیق</text>
-  <text class="body" x="235" y="224" text-anchor="end">• خیالات پر بات چیت</text>
-  <text class="body" x="235" y="252" text-anchor="end">• جوڑوں میں مکالمہ</text>
-  <text class="body" x="235" y="280" text-anchor="end">• لکھنے سے ربط</text>
+  <text class="body" x="235" y="168" text-anchor="end">&#x2067;• جوڑوں میں موازنہ&#x2069;</text>
+  <text class="body" x="235" y="196" text-anchor="end">&#x2067;• جماعت سے توثیق&#x2069;</text>
+  <text class="body" x="235" y="224" text-anchor="end">&#x2067;• خیالات پر بات چیت&#x2069;</text>
+  <text class="body" x="235" y="252" text-anchor="end">&#x2067;• جوڑوں میں مکالمہ&#x2069;</text>
+  <text class="body" x="235" y="280" text-anchor="end">&#x2067;• لکھنے سے ربط&#x2069;</text>
   <text class="small" x="145" y="322" text-anchor="middle">پیداواری صلاحیت میں منتقلی</text>
 
   <!-- Return loop (from Left to Right) -->

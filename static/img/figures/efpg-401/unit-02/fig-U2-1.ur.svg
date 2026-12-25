@@ -6,19 +6,19 @@
   <text class="h" x="390" y="34" text-anchor="middle">نثری درس کے چھ مراحل</text>
   <text class="muted" x="390" y="54" text-anchor="middle">چوتھی سے آٹھویں جماعت کے لیے قابلِ اعتماد ترتیب</text>
   <rect class="panel-a" x="520" y="72" width="220" height="130" rx="8"/>
-  <text class="sh" x="630" y="98" text-anchor="middle">1. گرم جوشی</text>
+  <text class="sh" x="630" y="98" text-anchor="middle">&#x2067;1. گرم جوشی&#x2069;</text>
   <line class="grid" x1="535" y1="108" x2="725" y2="108"/>
   <text class="body" x="720" y="130" text-anchor="end">بچوں کی زندگی سے جوڑیں</text>
   <text class="body" x="720" y="152" text-anchor="end">تصویر دکھائیں یا دو سے</text>
   <text class="body" x="720" y="174" text-anchor="end">تین سادہ سوالات پوچھیں</text>
   <rect class="panel-b" x="280" y="72" width="220" height="130" rx="8"/>
-  <text class="sh" x="390" y="98" text-anchor="middle">2. نئے الفاظ</text>
+  <text class="sh" x="390" y="98" text-anchor="middle">&#x2067;2. نئے الفاظ&#x2069;</text>
   <line class="grid" x1="295" y1="108" x2="485" y2="108"/>
   <text class="body" x="480" y="130" text-anchor="end">چار سے چھ اہم الفاظ</text>
   <text class="body" x="480" y="152" text-anchor="end">سیاق میں پہلے سکھائیں</text>
   <text class="body" x="480" y="174" text-anchor="end">تصویر یا اشارہ استعمال کریں</text>
   <rect class="panel-c" x="40" y="72" width="220" height="130" rx="8"/>
-  <text class="sh" x="150" y="98" text-anchor="middle">3. ماڈل خوانی</text>
+  <text class="sh" x="150" y="98" text-anchor="middle">&#x2067;3. ماڈل خوانی&#x2069;</text>
   <line class="grid" x1="55" y1="108" x2="245" y2="108"/>
   <text class="body" x="240" y="130" text-anchor="end">استاد بلند آواز سے پڑھتا ہے</text>
   <text class="body" x="240" y="152" text-anchor="end">قدرتی تاثرات کے ساتھ؛</text>
@@ -28,19 +28,19 @@
   <path class="stroke-b" d="M 280 137 L 265 137"/>
   <polygon class="ah-b" points="265,132 257,137 265,142"/>
   <rect class="panel-d" x="520" y="222" width="220" height="130" rx="8"/>
-  <text class="sh" x="630" y="248" text-anchor="middle">4. خاموش خوانی</text>
+  <text class="sh" x="630" y="248" text-anchor="middle">&#x2067;4. خاموش خوانی&#x2069;</text>
   <line class="grid" x1="535" y1="258" x2="725" y2="258"/>
   <text class="body" x="720" y="280" text-anchor="end">بچے خاموشی سے پڑھتے ہیں</text>
   <text class="body" x="720" y="302" text-anchor="end">اپنی رفتار سے؛</text>
   <text class="body" x="720" y="324" text-anchor="end">استاد مدد کرتا ہے</text>
   <rect class="panel-a" x="280" y="222" width="220" height="130" rx="8"/>
-  <text class="sh" x="390" y="248" text-anchor="middle">5. تفہیمی سوالات</text>
+  <text class="sh" x="390" y="248" text-anchor="middle">&#x2067;5. تفہیمی سوالات&#x2069;</text>
   <line class="grid" x1="295" y1="258" x2="485" y2="258"/>
   <text class="body" x="480" y="280" text-anchor="end">صریح، استنباطی اور</text>
   <text class="body" x="480" y="302" text-anchor="end">ذاتی جواب</text>
   <text class="body" x="480" y="324" text-anchor="end">سوالات</text>
   <rect class="panel-b" x="40" y="222" width="220" height="130" rx="8"/>
-  <text class="sh" x="150" y="248" text-anchor="middle">6. بعد کا کام</text>
+  <text class="sh" x="150" y="248" text-anchor="middle">&#x2067;6. بعد کا کام&#x2069;</text>
   <line class="grid" x1="55" y1="258" x2="245" y2="258"/>
   <text class="body" x="240" y="280" text-anchor="end">مختصر بولنے یا</text>
   <text class="body" x="240" y="302" text-anchor="end">لکھنے کا کام</text>

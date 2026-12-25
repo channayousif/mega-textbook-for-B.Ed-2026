@@ -10,7 +10,7 @@
 - [x] T006 Pilot renders: EFMP-301 U4 fig-U4-3 EN/UR x 16x9/9x16 with colours and icons; owner approved the look 2026-11-23. fig-U4-1 (EN only: its published .ur.svg has unmirrored polygons) and fig-U4-5 (EN/UR) rendered in batch 2.
 - [x] T007a Site: `specs/studio/animations/placed.json` ledger, `figureAnimations` customField, `Figure.tsx` "Watch it animate" button + 16:9 dialog (only public/unlisted entries show).
 - [x] T007b Owner made all ten videos public (2026-11-23); ledger `status: public`; Study Studio listing; e2e `tests/e2e/figure-animation.spec.ts`.
-- [ ] T008 Urdu figure defect: 22 `.ur.svg` files keep the English polygon coordinates (EFMP-301 fig-U4-1 visually confirmed broken); fix needs owner approval where it re-opens G3 evidence. (#811)
+- [x] T008 Urdu figure defect: 22 `.ur.svg` files keep the English polygon coordinates (EFMP-301 fig-U4-1 visually confirmed broken); fix needs owner approval where it re-opens G3 evidence. (#811)
 
 ## Phase B
 - [x] T010 Web slide decks from unit outlines (specs/studio/slides/, outside review evidence): scripts/studio-slides.mjs renders a self-contained 16:9 deck per language at build time; PowerPoint export (scripts/studio/slides-pptx.py, python-pptx via uv; figures rasterised in Chromium); Presentation tab in the Study Studio panel; crew stage `slides` (`crew slides on`); EFMP-301 Unit 4 pilot (13 slides EN and UR).
