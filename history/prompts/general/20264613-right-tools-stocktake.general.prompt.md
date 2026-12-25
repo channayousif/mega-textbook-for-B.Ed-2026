@@ -24,6 +24,7 @@ files:
   - .claude/skills/studio-lecture/SKILL.md
   - .claude/skills/studio-lecture/references/remotion-guides.md
   - video-studio/CLAUDE.md
+  - video-studio/parked/
   - video-studio/.claude/skills/remotion-urdu-shorts/SKILL.md
 tests:
   - tests/unit/skill-stocktake.test.mjs
@@ -46,7 +47,7 @@ checked where it runs" report, and a rule for judging outside tools. No ECC code
 - ✅ Impact: skills are audited from evidence each month, and stale instructions are found by a command.
 - 🧪 Tests: see the PR for results.
 - 📁 Files: listed above.
-- 🔁 Next prompts: decide the future of the character Shorts pipeline in `video-studio/`.
+- 🔁 Next prompts: build the lecture edit engine (#1337).
 - 🧠 Reflection: our main skills were sound. The errors were all in one unfinished sub-project.
 
 ## Handoff (for CEO and agents)
@@ -57,8 +58,10 @@ checked where it runs" report, and a rule for judging outside tools. No ECC code
 - **Checked (local / CI / live, or "not checked"):** local, see the PR; CI, see the PR; live, not applicable.
 - **Decisions the team must respect:** ECC is not installed. Few tools, each tied to a real gap (owner, 2026-12-25).
 - **Known and left:** `--check` counts, but does not fail on, missing commands under `video-studio/.claude`. They
-  belong to the unbuilt character Shorts pipeline, now labelled as not built in `video-studio/CLAUDE.md`.
-- **Pending, owner:** keep, park or retire that pipeline; switch off connectors that are not used.
+  belong to the parked character Shorts pipeline.
+- **Parked (owner answer "Park it", 2026-12-25):** the character Shorts commands and five unused skills moved to
+  `video-studio/parked/`. Episodes, specs, Remotion and Kaggle code are untouched. No one restarts it unasked.
+- **Pending, owner:** switch off connectors that are not used.
 - **Issues affected:** none.
 
 ## Evaluation notes (flywheel)

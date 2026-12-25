@@ -19,8 +19,8 @@ import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
 const INSTRUCTIONS = ['AGENTS.md', '.claude/skills', '.claude/agents', 'video-studio/.claude'];
-// Known and waiting for the owner's decision: this pipeline's commands were specified but never built
-// (video-studio/CLAUDE.md, "Commands"). Counted, but not a failure. Remove once it is built or retired.
+// The character Shorts pipeline is parked with scripts it names never built (video-studio/parked/README.md).
+// What its two remaining skills still name is counted, but is not a failure.
 const UNBUILT = 'video-studio/.claude/';
 const FILE_REF = /`([\w.@-]+(?:\/[\w.@-]+)+\.(?:mjs|js|ts|tsx|md|json|sh|sql|csv|yml|yaml|css))`/g;
 const NPM_REF = /npm run (?:-s |--silent )?([\w:-]+)/g;
@@ -112,7 +112,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (args.includes('--check')) {
     const fresh = broken.filter((b) => !b.doc.startsWith(UNBUILT));
     for (const b of fresh) console.log(`${b.doc}: ${b.ref} does not exist`);
-    console.log(`${fresh.length} broken reference(s); ${broken.length - fresh.length} known in the unbuilt video-studio pipeline`);
+    console.log(`${fresh.length} broken reference(s); ${broken.length - fresh.length} known in the parked video-studio pipeline`);
     process.exit(fresh.length ? 1 : 0);
   }
   const days = args.includes('--days') ? Number(args[args.indexOf('--days') + 1]) : 30;

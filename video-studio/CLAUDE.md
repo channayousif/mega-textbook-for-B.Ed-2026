@@ -72,22 +72,12 @@ Claude Code edit the same files; keep both working. Every new pipeline capabilit
 Studio screen (instructions, inputs, gate) in the same change. Generative and publishing steps
 go through providers (`config/providers.yaml`, VS-ADR-0006) - never call a tool directly from a stage.
 
-## Commands
-**Not built yet.** The scripts behind most of these commands do not exist: `npm run harvest`, `new`, `ingest`,
-`align`, `render`, `audit`, `status` and `brand` are open tasks in `specs/001-urdu-shorts-pipeline/tasks.md`, and
-no episode has moved since 2026-10-31. What works is `scripts/` (Kaggle pack, run and fetch, the benches) and
-`remotion/`. New Shorts are made with the root skills `studio-pack` and `studio-teaser` (ADR-0040), and lectures
-with `studio-lecture`. If a command is missing, say so; do not improvise a replacement.
-
-| Command | Purpose |
-|---|---|
-| `/video-build` | Work through `tasks.md` (development only) |
-| `/video-harvest` | Refresh the topic queue from the site source |
-| `/video-new <topic-id>` | Create an episode and draft its script (stops at gate 1) |
-| `/video-assets <episode-id>` | Write the asset handoff brief, then check the inbox (stops at gate 2) |
-| `/video-render <episode-id>` | Align captions, render, run audits (stops at gate 3) |
-| `/video-publish <episode-id>` | Produce upload packs for YouTube / Instagram / Facebook / TikTok |
-| `/video-status` | Board of all episodes by status |
+## Character Shorts pipeline: parked (owner, 2026-12-25)
+The `/video-*` commands and five of the skills moved to `parked/` (see `parked/README.md`): eight npm scripts they
+call were never built, and no episode has moved since 2026-10-31. Do not start episodes or build that pipeline
+without the owner's word. What works and stays is `scripts/` (Kaggle pack, run and fetch, the benches),
+`kaggle/` and `remotion/`, which also renders lectures. New Shorts are made with the root skills `studio-pack`
+and `studio-teaser` (ADR-0040), and lectures with `studio-lecture`.
 
 ## Reviewer subagents
 `pedagogy-reviewer`, `urdu-language-reviewer`, `brand-qa-reviewer` (in `.claude/agents/`).

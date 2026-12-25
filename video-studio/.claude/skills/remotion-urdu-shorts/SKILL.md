@@ -7,7 +7,7 @@ description: Build and maintain the UrduShort Remotion composition - puppet char
 
 For general Remotion practice read the official guides on demand, as `.claude/skills/studio-lecture/references/remotion-guides.md`
 (repository root) explains. This skill adds project rules, which win. `scripts/render.ts`, `src/brand.ts` and `npm run audit`
-below are planned, not built (`video-studio/CLAUDE.md`, "Commands").
+below were planned and never built (`video-studio/parked/README.md`).
 
 ## Composition contract
 `UrduShort` props = `{ episode, script, captions, assets, brand }` built by `scripts/render.ts`.
