@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: 1337
   adr: null
-  pr: PRNUM
+  pr: 1349
 files:
   - scripts/media/lecture/edit.mjs
   - scripts/media/lecture/align.mjs
@@ -57,7 +57,8 @@ align, cut, render, status. Drew the 13 screen effects that had no drawing.
 
 - ✅ Impact: a recording can now become a finished lecture video; the script no longer quotes the guide.
 - 🧪 Tests: 898 unit, 388 crew and 33 video-studio tests pass. A stand-in recording with known cut points: all 8
-  lines found, the broken take skipped, -16.0 LUFS. KAGGLE
+  lines found, the broken take skipped, -16.0 LUFS. A full-length
+  render (413 s) on Kaggle: 24.6 minutes in all, output hash verified, picture and voice the same length, -16.0 LUFS.
 - 📁 Files: listed above.
 - 🔁 Next prompts: approve the new script; send the 30-second test (#1338).
 - 🧠 Reflection: speech recognition puts a word up to a second away from where it was said when a pause is near.
