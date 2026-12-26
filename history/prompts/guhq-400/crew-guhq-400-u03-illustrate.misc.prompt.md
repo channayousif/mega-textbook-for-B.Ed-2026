@@ -46,7 +46,6 @@ files:
  - static/img/figures/guhq-400/unit-03/fig-U3-9.webp
 tests:
  - npm run check:content
- - npm run build:content-status
 ---
 
 ## Prompt
@@ -86,29 +85,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u03-author-conflict4, fix, claude_crew) Unit 3 G3/G4/G5 stay open and its G2 row still points at reviews/unit-03/G2/20261212T161103530Z-gates.json; all eight figures are placed, so the Urdu mirror is the remaining translation job.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Generated the five GUHQ-400 Unit 3 rasters with Gemini through scripts/generate-illustration.mjs, inspected every one against its prompt and alt text, regenerated the banner once because the first take omitted the reference book its alt text names, and placed the accepted images in the English topic files and their Urdu mirrors. Refreshed the Unit 3 G2 gate evidence and passed all 14 content gates.
+Generated, inspected and placed the GUHQ-400 Unit 3 banner and four topic illustrations in English and Urdu, refreshed the G2 gate evidence, and passed all 14 content gates.
 
 ## Outcome
 
 - Impact: illustrate for GUHQ-400 Unit 3 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 28 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the banner prompt's phrase "turns the pages of a closed reference book" is self-contradictory; the regeneration showed a closed plain-cover book in frame and an open book in a student's hands, which satisfies the alt text.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: banner fig-U3-9 and topic scenes fig-U3-10 to fig-U3-13 generated with Gemini, inspected, and placed in the English and Urdu pages; manifest rows moved to placed; G2 evidence refreshed.
-- Checked (local / CI / live, or "not checked"): local npm run check:content and build:content-status PASS; CI and the live site not checked (no push or PR).
-- Decisions the team must respect: G3/G5 stay open; this job certifies nothing and marks no gate done.
-- Pending / next owner: crew lead (review and merge when CI is green); G3 remains open with the religious-content check in content-spec drafting note 7.
-- Paperclip issues affected: none.
+- Shipped / changed: Generated, inspected and placed the GUHQ-400 Unit 3 banner and four topic illustrations in English and Urdu, refreshed the G2 gate evidence, and passed all 14 content gates.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - G3 and G5 remain open; the Unit 3 G2 row now points at the 2026-12-26 evidence, so a later content edit must refresh it again.
+  - the five Urdu illustration alt texts were authored in this job (the UR stubs carried no illustration markers), so G5 should read them; the banner prompt's "turns the pages of a closed reference book" is self-contradictory and a future re-render may differ.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: first banner take omitted the closed reference book its alt text named; rejected and regenerated.
-- Graders run and results (PASS/FAIL): npm run check:content PASS (14/14); prepare-gate-evidence draft gates PASS (8/8).
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
