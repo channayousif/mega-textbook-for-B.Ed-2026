@@ -4,7 +4,7 @@ title: crew illustrate GUHQ-400 unit 2
 stage: misc
 date: 2026-12-26
 surface: agent
-model: claude
+model: claude_crew
 feature: guhq-400
 branch: crew/guhq-400-u02-illustrate
 user: crew
@@ -20,6 +20,7 @@ files:
  - docs/semester-4/guhq-400/unit-02/topic-01.mdx
  - docs/semester-4/guhq-400/unit-02/topic-02.mdx
  - docs/semester-4/guhq-400/unit-02/topic-03.mdx
+ - history/prompts/guhq-400/crew-guhq-400-u02-illustrate.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/index.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/topic-01.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-02/topic-02.mdx
@@ -36,10 +37,10 @@ files:
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261226T125342484Z/check-no-em-dash.txt
  - specs/content/guhq-400/reviews/unit-02/G2/logs-20261226T125342484Z/validate-content.txt
  - specs/content/guhq-400/tasks.md
+ - static/img/figures/guhq-400/unit-02/fig-U2-10.webp
  - static/img/figures/guhq-400/unit-02/fig-U2-7.webp
  - static/img/figures/guhq-400/unit-02/fig-U2-8.webp
  - static/img/figures/guhq-400/unit-02/fig-U2-9.webp
- - static/img/figures/guhq-400/unit-02/fig-U2-10.webp
 tests:
  - npm run check:content
 ---
@@ -84,25 +85,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Produced and placed the four GUHQ-400 Unit 2 raster illustrations with Gemini (banner fig-U2-7 and topic scenes fig-U2-8 to fig-U2-10), inspected every image, wired each into the English topic file or index and its Urdu mirror with translated alt text, moved the manifest rows to placed, and refreshed the G2 evidence.
+Generated the four planned GUHQ-400 Unit 2 rasters with Gemini, inspected and accepted them all, placed them in the English and Urdu pages, moved the manifest rows to placed, and refreshed the unit's G2 evidence with all content gates passing.
 
 ## Outcome
 
 - Impact: illustrate for GUHQ-400 Unit 2 by claude_crew (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 24 file(s), listed above.
+- Files: 25 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: four raster illustrations generated with Gemini through `scripts/generate-illustration.mjs` (banner fig-U2-7 via `--banner`, topic scenes fig-U2-8 to fig-U2-10), inspected against their prompts and alt text, and placed in the English and Urdu pages; `figures/unit-02.md` and `figures/unit-02.banner.md` rows moved to `placed`; tracker G6 note and figure state updated; G2 evidence refreshed to `reviews/unit-02/G2/20261226T125342484Z-gates.json`.
-- Decisions the team must respect: no image was rejected; the banner needed one optimiser retry at 1200 px to fit the 150 KB budget. G3/G5 remain open and uncertified.
-- Pending / next owner: crew lead (auto-merge when CI is green); the unit's G3 en-review and G4/G5 Urdu review are separate jobs.
+- Shipped / changed: Generated the four planned GUHQ-400 Unit 2 rasters with Gemini, inspected and accepted them all, placed them in the English and Urdu pages, moved the manifest rows to placed, and refreshed the unit's G2 evidence with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu mirror's three topic files now carry the illustration `<Figure>` before the schematic one, matching the English order; the Urdu alt texts are newly authored and need G5 checking alongside the rest of the mirror.
-  - The banner manifest `unit-02.banner.md` is not read by `check:figures`; its row is documentation and evidence only.
-  - English prose defects flagged for G3 are unchanged: *katabti* in Topic 2.3, the *āmana* ḍamma/fatḥa wording in Topic 2.1, and the girl seated in the boys' school in Topic 2.2.
+  - The three Urdu topic files now carry the illustration `<Figure>` before the schematic one, with newly authored Urdu alt text that G5 should check.
+  - `check:figures` reads only `unit-02.md`, so the `unit-02.banner.md` row's `placed` state is documentation and evidence, not gate-checked.
+  - The earlier English prose defects for G3 are untouched: *katabti* in Topic 2.3, the *āmana* ḍamma/fatḥa wording in Topic 2.1, and the girl seated in the boys' school in Topic 2.2.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
