@@ -48,7 +48,7 @@ import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
-import { laneHealthy } from '../media/nlm-health.mjs';
+import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
 import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
@@ -515,13 +515,15 @@ function mediaHoldReason(j) {
  * A media job that stopped on a MEDIA-HOLD line: a teaser_clips job (teaser-clips.mjs prints it; quota
  * is recorded against gflow.video) or a NotebookLM pack or Study Studio job (the paceNlm brief asks for
  * it on a pacing hold). With nothing made the job goes back to the queue without using an attempt. A
- * `held` stop (an unexplained Flow charge) blocks the job and tells the owner. Returns true when it
- * handled the job.
+ * `held` stop (an unexplained Flow charge) blocks the job and tells the owner. `forced` lets reapOne
+ * run the same requeue for an expired nlm login (2026-W52 M5). Returns true when it handled the job.
  */
 const HOLD_REQUEUE_STAGES = new Set(['teaser_clips', 'studio_media', 'audio_overview', ...PACK_STAGES]);
+/** NotebookLM-producing stages whose worker can report an expired nlm login (2026-W52 M5). */
+const NLM_AUTH_STAGES = new Set(['teaser_clips', 'studio_media', ...PACK_STAGES]);
 
-function mediaHoldRequeue(board, events, j, tail) {
-  const hold = mediaHold(tail);
+function mediaHoldRequeue(board, events, j, tail, forced = null) {
+  const hold = forced ?? mediaHold(tail);
   if (!hold) return false;
   // Clip quota is the producer's own; NotebookLM holds come from pacing.mjs, which already counts them.
   if (hold.kind === 'quota' && j.stage === 'teaser_clips') recordMediaQuota('gflow.video', hold.resetAt, hold.reason);
@@ -542,7 +544,7 @@ function mediaHoldRequeue(board, events, j, tail) {
   j.status = 'queued';
   j.attempts = Math.max(0, (j.attempts || 1) - 1);
   delete j.feedback;
-  log(board, j, `${j.stage === 'teaser_clips' ? 'clip producer' : 'producer'} ${hold.kind}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
+  log(board, j, `${j.stage === 'teaser_clips' ? 'clip producer' : 'producer'} ${hold.kind}${hold.kind !== 'quota' && hold.reason ? ` (${hold.reason})` : ''}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
   return true;
 }
 
@@ -1323,9 +1325,16 @@ function reapOne(board, health, events, j) {
   const ahead = Number(sh('git', ['rev-list', '--count', 'origin/main..HEAD'], j.worktree, { allowFail: true }).out || 0);
   if (j.stage === 'illustrate' && imageQuotaRequeue(board, events, j, tail)) return;
   if (HOLD_REQUEUE_STAGES.has(j.stage) && mediaHoldRequeue(board, events, j, tail)) return;
+  // A worker that reports an expired nlm login (2026-W52 M5; digest 2026-12-24 C2, where
+  // geng-300-u01-studio_media-r3 burned three attempts and efmp-301-u01-studio_media-r1 four
+  // while the lane stayed open) marks its NotebookLM profile failed, so laneHealthy keeps every
+  // other job off that lane, and is requeued through the MEDIA-HOLD path with its attempt refunded.
+  const end = tail.slice(-1500);
+  const nlmLane = laneOf(j);
+  if (NLM_AUTH_STAGES.has(j.stage) && authFailure(end, code) && recordAuthFailure(nlmLane) &&
+      mediaHoldRequeue(board, events, j, tail, { kind: 'auth', reason: 'NotebookLM login expired' })) return;
   // A provider config or auth failure (PROVIDER_RE, 2026-W47 M3; digests 2026-11-14 C1 and
   // 2026-11-19 C1) is handled like a quota: the worker is at fault, not the job's work.
-  const end = tail.slice(-1500);
   const { quota, provider } = limitHit(end, code, ahead);
   if (quota || provider || (code === 124 && !tail.trim())) {
     const mins = cool(health, j.worker, tail || `exit ${code}`);
