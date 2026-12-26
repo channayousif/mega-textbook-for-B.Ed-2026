@@ -732,7 +732,8 @@
    "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/t3-en-video.yt.mp4.thumb.jpg",
    "youtube_id": "XEeyIya0_1I",
    "uploaded_at": "2026-12-08T00:44:26Z",
-   "published_at": "2026-12-10T01:50:34Z"
+   "published_at": "2026-12-10T01:50:34Z",
+   "blocked": "Redo all videos according to new instructions, debranding and character cast."
   },
   {
    "state": "placed",
@@ -913,6 +914,60 @@
    "file": "~/studio-media/geng-300/unit-01/topic-01/t1-en-studyguide.md",
    "sha256": "b5428acab93d466512df0a6785149235660bb76ef54dd06336e64415427db0aa",
    "asset_path": "/studio/geng-300/unit-01/topic-01/studyguide.en.md"
+  },
+  {
+   "state": "qa1-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-26",
+     "metrics": {
+      "duration_s": 508.842086,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 508.791667
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.580839,
+      "black_runs": 0
+     }
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-26T10:27:01.283Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-26T10:27:04.109Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-26T10:27:06.688Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-26T10:28:00.206Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "video",
+   "part": 2,
+   "title": "Why Urdu Speakers Miss English Sounds",
+   "alt": "Video explainer on the English sound system and the pronunciation challenges Urdu speakers face, rebuilt with debranding and the four-character cast.",
+   "prompt_ref": "specs/studio/prompts/video-debranded-cast.md v1",
+   "notebook_id": "539d6543-43ee-48e8-bbda-9bb782473af8",
+   "key": "t3-en-video-p2",
+   "artifact_id": "7cc747f8-6ece-4387-b4b8-8e08f355edd3",
+   "file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/p2/t3-en-video-p2.mp4",
+   "sha256": "82e2b700eeddd68ab57fdfa960e303c5b0292fe41bc8f41e963cc8c96ef299b5",
+   "blocked": "Gemini Task render blocked by the account's 'A reminder about creating videos' attestation dialog on send (crew must not accept it; owner step, as on GNAS-301 U3 r7/r8). Also: the regenerated NotebookLM narration came back as a unit overview (topics 1 and 2 plus 3) rather than topic-3 only; the topic-3 narration from the Content Pack v2 run of this topic is at ~/studio-media/geng-300/unit-01/topic-03/p2/narration-pack.mp4 if a topic-3 scoped cut is wanted. Narration, debranded trim, cast references and the assembly prompt are ready."
   }
  ]
 }
