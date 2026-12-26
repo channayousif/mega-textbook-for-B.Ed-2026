@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "key": "c06-1",
+  "series": "licence",
+  "objective_id": "C06",
+  "source_page": "licence/pedagogy/c-classroom-management/routines-schedules-time.mdx",
+  "language": "ur",
+  "title_ur": "قاعدہ، طریقہ یا معمول؟ سبق کا وقت کیسے بچائیں",
+  "title_en": "Rule, procedure or routine? How to win back lesson time",
+  "target_minutes": [
+    6,
+    8
+  ],
+  "pace_wpm": 130,
+  "terms": [
+    {
+      "ur": "ننھے انتظامی کام",
+      "en": "tiny administrative actions"
+    },
+    {
+      "ur": "قاعدہ",
+      "en": "rule"
+    },
+    {
+      "ur": "طریقہ",
+      "en": "procedure"
+    },
+    {
+      "ur": "معمول",
+      "en": "routine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hook",
+      "layout": "full",
+      "title_ur": "آغاز",
+      "lines": [
+        {
+          "id": "1",
+          "say": "ذرا سوچیں۔ چالیس منٹ کا پیریڈ ہے، اور سامنے ساٹھ بچے ہیں۔",
+          "show": [
+            {
+              "type": "counter",
+              "text": "40 منٹ · 60 بچے"
+            }
+          ],
+          "do": "Look straight at the camera. Calm, as if telling a friend.",
+          "source": "illustration"
+        },
+        {
+          "id": "2",
+          "say": "پہلے حاضری۔ پھر کاپیاں۔ پھر شور رکنے کا انتظار۔ اور پھر پچھلی قطار سے آواز آتی ہے: میری پنسل نہیں مل رہی!",
+          "show": [
+            {
+              "type": "list",
+              "items": [
+                "حاضری",
+                "کاپیاں",
+                "شور",
+                "گم شدہ پنسل"
+              ]
+            }
+          ],
+          "do": "Count on your fingers. Say the last part in a pupil's worried voice, with a smile.",
+          "source": "illustration"
+        },
+        {
+          "id": "3",
+          "say": "اصل سبق ابھی شروع بھی نہیں ہوا، اور گھڑی ہے کہ رکتی ہی نہیں۔",
+          "show": [
+            {
+              "type": "clock",
+              "text": "وقت نکل رہا ہے"
+            }
+          ],
+          "do": "Look at your wrist, then back at the camera.",
+          "source": "illustration"
+        },
+        {
+          "id": "4",
+          "say": "تو سوال یہ ہے: یہ وقت جاتا کہاں ہے، اور واپس کیسے آئے گا؟",
+          "show": [
+            {
+              "type": "keyword",
+              "text": "وقت کہاں جاتا ہے؟"
+            }
+          ],
+          "do": "Lean in slightly. Pause two seconds after the question.",
+          "source": "Why small tasks matter"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "layout": "corner",
+      "title_ur": "آج کیا سیکھیں گے",
+      "lines": [
+        {
+          "id": "5",
+          "say": "اس ویڈیو کے آخر تک آپ تین کام کر سکیں گے۔ تین ملتے جلتے لفظوں کا فرق بتانا۔ جماعت کی ایک اچھی عادت خود بنانا۔ اور اسے بچوں کو سکھانا، صرف اعلان کرنا نہیں۔",
+          "show": [
+            {
+              "type": "steps",
+              "items": [
+                "فرق بتانا",
+                "عادت بنانا",
+                "عادت سکھانا"
+              ]
+            }
+          ],
+          "do": "Hold up one, two, three fingers.",
+          "source": "What the test asks"
+        }
+      ]
+    },
+    {
+      "id": "small-tasks",
+      "layout": "corner",
+      "title_ur": "چھوٹے کام، بڑا وقت",
+      "lines": [
+        {
+          "id": "6",
+          "say": "ہر روز کے کچھ کام دیکھیں۔ توجہ حاصل کرنا، حاضری لینا، کام جمع کرنا، گروہ بنانا، اور سامان بانٹنا۔",
+          "show": [
+            {
+              "type": "icons",
+              "items": [
+                "توجہ",
+                "حاضری",
+                "کام جمع کرنا",
+                "گروہ بنانا",
+                "سامان بانٹنا"
+              ]
+            }
+          ],
+          "do": "Short pause between items, so each picture can appear.",
+          "source": "Why small tasks matter"
+        },
+        {
+          "id": "7",
+          "say": "ایسے چھوٹے چھوٹے کاموں کو ننھے انتظامی کام کہتے ہیں، یعنی tiny administrative actions۔",
+          "show": [
+            {
+              "type": "keyword",
+              "text": "ننھے انتظامی کام",
+              "en": "tiny administrative actions"
+            }
+          ],
+          "do": "Speak a little slower on the English term.",
+          "source": "Why small tasks matter"
+        },
+        {
+          "id": "8",
+          "say": "نام ننھا ہے، نقصان بڑا۔ یہ کام ڈھنگ سے نہ ہوں تو مل کر بہت وقت لے لیتے ہیں، اور جماعت میں افراتفری ہو جاتی ہے۔",
+          "show": [
+            {
+              "type": "bar",
+              "text": "چھوٹے کام مل کر سبق کا وقت لے لیتے ہیں"
+            }
+          ],
+          "do": "Bring your hands from narrow to wide.",
+          "source": "Why small tasks matter"
+        },
+        {
+          "id": "9",
+          "say": "تو ہر استاد خود سے ایک سوال پوچھے۔ پڑھاتے وقت مجھے جتنی چیزوں کے بارے میں سوچنا پڑتا ہے، انہیں کم کیسے کروں؟",
+          "show": [
+            {
+              "type": "quote",
+              "text": "پڑھاتے وقت سوچنے کی چیزیں کم کیسے کروں؟"
+            }
+          ],
+          "do": "Say the question as if to yourself.",
+          "source": "Why small tasks matter"
+        },
+        {
+          "id": "10",
+          "say": "جواب آپ کے اپنے گھر میں ہے۔ چائے بناتے وقت کوئی ترکیب نہیں پڑھتا۔ ہاتھ خود چلتے ہیں۔ یہی معمول ہے، یعنی routine۔",
+          "show": [
+            {
+              "type": "keyword",
+              "text": "معمول",
+              "en": "routine"
+            }
+          ],
+          "do": "Mime stirring a cup of tea. Smile, and pause one second.",
+          "source": "illustration"
+        }
+      ]
+    },
+    {
+      "id": "three-words",
+      "layout": "corner",
+      "title_ur": "قاعدہ، طریقہ، معمول",
+      "lines": [
+        {
+          "id": "11",
+          "say": "مگر ذرا رکیں۔ تین لفظ آپس میں بہت ملتے ہیں، اور امتحان میں انہیں ملا دینے سے نمبر کٹتے ہیں۔ آئیں، سڑک پر چل کر انہیں الگ کرتے ہیں۔",
+          "show": [
+            {
+              "type": "board",
+              "items": [
+                "قاعدہ",
+                "طریقہ",
+                "معمول"
+              ],
+              "items_en": [
+                "rule",
+                "procedure",
+                "routine"
+              ]
+            }
+          ],
+          "do": "Hold up three fingers. Cheerful on \"سڑک پر چل کر\".",
+          "source": "What the test asks"
+        },
+        {
+          "id": "12",
+          "say": "پہلا لفظ۔ سگنل پر سرخ بتی ہو تو رکنا ہے۔ یہ قاعدہ ہے، یعنی rule۔ قاعدہ بتاتا ہے کہ کیا توقع ہے اور کس بات کی اجازت ہے۔ جماعت میں، جیسے: دوسروں کا احترام کرو۔",
+          "show": [
+            {
+              "type": "card",
+              "text": "قاعدہ",
+              "en": "rule",
+              "note": "کیا؟ دوسروں کا احترام کرو"
+            }
+          ],
+          "do": "Hold up your palm: stop.",
+          "source": "Rules, procedures and routines"
+        },
+        {
+          "id": "13",
+          "say": "دوسرا لفظ۔ گاڑی چلانا سیکھتے وقت پہلے سیٹ بیلٹ، پھر چابی، پھر گیئر۔ یہ طریقہ ہے، یعنی procedure۔ کام قدم بہ قدم کرنے کا راستہ۔ جماعت میں، جیسے ہوم ورک جمع کرانا: کاپی کھولو، آگے دو، پہلی میز پر ڈھیر بنا دو۔",
+          "show": [
+            {
+              "type": "card",
+              "text": "طریقہ",
+              "en": "procedure",
+              "note": "کیسے؟ کاپی کھولو، آگے دو، ڈھیر بناؤ"
+            }
+          ],
+          "do": "Show belt, key and gear with your hands, one at a time.",
+          "source": "Rules, procedures and routines"
+        },
+        {
+          "id": "14",
+          "say": "تیسرا لفظ۔ کچھ مہینوں بعد ہاتھ خود گیئر پر پہنچ جاتا ہے، سوچنا نہیں پڑتا۔ یہ معمول ہے، یعنی routine۔ وہی طریقہ، مگر اتنی مشق کے بعد کہ بچے بغیر کہے خود کرتے ہیں۔",
+          "show": [
+            {
+              "type": "card",
+              "text": "معمول",
+              "en": "routine",
+              "note": "خود بخود، بغیر کہے"
+            }
+          ],
+          "do": "Move your hand to the gear without looking. Stress the words \"بغیر کہے\".",
+          "source": "Rules, procedures and routines"
+        },
+        {
+          "id": "15",
+          "say": "تو فرق ایک لائن میں۔ قاعدہ، یعنی rule، بتاتا ہے کیا۔ طریقہ، یعنی procedure، بتاتا ہے کیسے۔ اور معمول، یعنی routine، اب خود بخود ہوتا ہے۔",
+          "show": [
+            {
+              "type": "board",
+              "items": [
+                "قاعدہ: کیا",
+                "طریقہ: کیسے",
+                "معمول: خود بخود"
+              ],
+              "items_en": [
+                "rule",
+                "procedure",
+                "routine"
+              ]
+            }
+          ],
+          "do": "Slow. One beat for each part.",
+          "source": "Rules, procedures and routines"
+        },
+        {
+          "id": "16",
+          "say": "معمول تین قسم کے ہوتے ہیں۔ جماعت چلانے کے، جیسے حاضری۔ سبق چلانے کے، جیسے سامان بانٹنا۔ اور بات چیت کے، جیسے ہاتھ اٹھانا اور اپنی باری کا انتظار۔",
+          "show": [
+            {
+              "type": "columns",
+              "items": [
+                "جماعت: حاضری",
+                "سبق: سامان بانٹنا",
+                "بات چیت: ہاتھ اٹھانا"
+              ],
+              "items_en": [
+                "class management",
+                "lesson management",
+                "interaction"
+              ]
+            }
+          ],
+          "do": "Relaxed. This is a list, not a warning.",
+          "source": "Rules, procedures and routines"
+        }
+      ]
+    },
+    {
+      "id": "pause-1",
+      "layout": "full",
+      "title_ur": "رکیں اور بتائیں",
+      "pause_s": 5,
+      "lines": [
+        {
+          "id": "17",
+          "say": "اب آپ کی باری۔ ویڈیو روکیں اور بتائیں۔ گھنٹی بجتی ہے، اور بچے بغیر کہے قطار بنا لیتے ہیں۔ یہ قاعدہ ہے، طریقہ ہے، یا معمول؟",
+          "show": [
+            {
+              "type": "question",
+              "text": "گھنٹی بجتی ہے، بچے بغیر کہے قطار بنا لیتے ہیں۔",
+              "items": [
+                "قاعدہ",
+                "طریقہ",
+                "معمول"
+              ],
+              "items_en": [
+                "rule",
+                "procedure",
+                "routine"
+              ]
+            }
+          ],
+          "do": "After the question, stay silent and look at the camera for five full seconds.",
+          "source": "illustration"
+        },
+        {
+          "id": "18",
+          "say": "یہ معمول ہے۔ دو لفظ دیکھیں: بغیر کہے۔ اگر ہر روز بتانا پڑے کہ قطار کیسے بنانی ہے، تو وہ ابھی صرف طریقہ ہے۔",
+          "show": [
+            {
+              "type": "answer",
+              "text": "معمول",
+              "en": "routine",
+              "note": "بغیر کہے"
+            }
+          ],
+          "do": "Nod on the answer.",
+          "source": "Rules, procedures and routines"
+        }
+      ]
+    },
+    {
+      "id": "teach-it",
+      "layout": "corner",
+      "title_ur": "معمول کیسے بنتا ہے",
+      "lines": [
+        {
+          "id": "19",
+          "say": "اب سب سے اہم بات۔ معمول بنتا کیسے ہے؟",
+          "show": [
+            {
+              "type": "keyword",
+              "text": "معمول کیسے بنتا ہے؟"
+            }
+          ],
+          "do": "Change your tone: this is the heart of the lesson.",
+          "source": "How routines are taught"
+        },
+        {
+          "id": "20",
+          "say": "ایک عام غلطی یہ ہے کہ ہم اعلان کر دیتے ہیں، اور سمجھ لیتے ہیں کہ معمول بن گیا۔ اگر اعلان سے معمول بن جاتا، تو ہر گھر میں جوتے اپنی جگہ پر ہوتے۔",
+          "show": [
+            {
+              "type": "strike",
+              "text": "اعلان = معمول"
+            }
+          ],
+          "do": "Shake your head gently. Small pause before the shoes, then smile.",
+          "source": "What the test asks"
+        },
+        {
+          "id": "21",
+          "say": "جس معمول کا صرف اعلان ہو اور مشق نہ ہو، وہ معمول نہیں، بس ایک خواہش ہے۔",
+          "show": [
+            {
+              "type": "fullscreen"
+            },
+            {
+              "type": "keyword",
+              "text": "مشق کے بغیر معمول بس ایک خواہش ہے"
+            }
+          ],
+          "do": "Straight to the camera, slowly. You fill the screen on this line.",
+          "source": "How routines are taught"
+        },
+        {
+          "id": "22",
+          "say": "معمول بنانے کے چار قدم ہیں۔ پہلا: سکھائیں۔ دوسرا: کر کے دکھائیں۔ تیسرا: بار بار مشق کرائیں، اور ساتھ ساتھ بتائیں کہ کیا ٹھیک ہوا۔ چوتھا: ضرورت ہو تو دوبارہ سکھائیں۔",
+          "show": [
+            {
+              "type": "steps",
+              "items": [
+                "سکھائیں",
+                "کر کے دکھائیں",
+                "مشق کرائیں",
+                "دوبارہ سکھائیں"
+              ],
+              "items_en": [
+                "teach",
+                "demonstrate",
+                "practise",
+                "re-teach"
+              ]
+            }
+          ],
+          "do": "One finger for each step, with a short pause.",
+          "source": "How routines are taught"
+        },
+        {
+          "id": "23",
+          "say": "یہ کام کب کریں؟ خاص طور پر سال کے پہلے دو ہفتوں میں، اور چھوٹے بچوں کے ساتھ اور بھی زیادہ توجہ سے۔",
+          "show": [
+            {
+              "type": "calendar",
+              "text": "پہلے دو ہفتے"
+            }
+          ],
+          "do": "Hold up two fingers.",
+          "source": "How routines are taught"
+        },
+        {
+          "id": "24",
+          "say": "مثال لیں: توجہ حاصل کرنے کا معمول۔ آپ ہاتھ اٹھاتے ہیں۔ بچے دیکھتے ہیں، اپنا ہاتھ اٹھاتے ہیں، اور خاموش ہو جاتے ہیں۔",
+          "show": [
+            {
+              "type": "scene",
+              "text": "ہاتھ اوپر = خاموشی"
+            }
+          ],
+          "do": "Raise your hand and hold it up for two seconds.",
+          "source": "illustration"
+        },
+        {
+          "id": "25",
+          "say": "پہلے دن اسے سکھائیں اور خود کر کے دکھائیں۔ پھر اسی پیریڈ میں تین بار مشق کرائیں۔ اگلے دن پھر۔ یہاں تک کہ ہاتھ اٹھتے ہی کمرہ خاموش ہو جائے۔",
+          "show": [
+            {
+              "type": "progress",
+              "items": [
+                "دن 1",
+                "دن 2",
+                "عادت"
+              ]
+            }
+          ],
+          "do": "Raise your hand again on the last sentence, then a moment of silence.",
+          "source": "illustration"
+        },
+        {
+          "id": "26",
+          "say": "بچوں کو بھی شامل کریں، اور ان سے رائے لیں۔ بچے معمول پسند کرتے ہیں، کیونکہ وہ جانے پہچانے ہوتے ہیں اور ذمہ داری کا احساس پیدا کر سکتے ہیں۔",
+          "show": [
+            {
+              "type": "keyword",
+              "text": "بچوں کو شامل کریں"
+            }
+          ],
+          "do": "Warm and encouraging.",
+          "source": "How routines are taught"
+        }
+      ]
+    },
+    {
+      "id": "pause-2",
+      "layout": "full",
+      "title_ur": "رکیں اور سوچیں",
+      "pause_s": 5,
+      "lines": [
+        {
+          "id": "27",
+          "say": "ایک اور سوال۔ ایک استاد نے پیر کو بتایا کہ کاپیاں کیسے جمع کرانی ہیں۔ جمعرات کو پھر شور مچ گیا۔ کیا رہ گیا تھا؟ ویڈیو روکیں اور سوچیں۔",
+          "show": [
+            {
+              "type": "question",
+              "text": "پیر کو بتایا، جمعرات کو پھر شور۔ کیا رہ گیا تھا؟",
+              "items": []
+            }
+          ],
+          "do": "Then five seconds of silence, looking at the camera.",
+          "source": "illustration"
+        },
+        {
+          "id": "28",
+          "say": "دکھانا اور مشق۔ بتایا تو گیا تھا، مگر نہ کر کے دکھایا گیا، نہ بار بار مشق ہوئی۔ تو بچوں پر غصہ نہ کریں۔ دوسرے قدم پر واپس جائیں۔",
+          "show": [
+            {
+              "type": "answer",
+              "text": "دکھانا اور مشق",
+              "note": "قدم 2 اور 3"
+            }
+          ],
+          "do": "Kind, not scolding.",
+          "source": "How routines are taught"
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "layout": "corner",
+      "title_ur": "امتحان میں",
+      "lines": [
+        {
+          "id": "29",
+          "say": "اب امتحان کی بات۔ ٹیسٹ کہہ سکتا ہے distinguish، یعنی ان تینوں میں فرق کریں۔ یا design، یعنی کسی جماعت کے لیے معمول بنائیں۔",
+          "show": [
+            {
+              "type": "board",
+              "items": [
+                "فرق کریں",
+                "بنائیں"
+              ],
+              "items_en": [
+                "distinguish",
+                "design"
+              ]
+            }
+          ],
+          "do": "A little faster.",
+          "source": "What the test asks"
+        },
+        {
+          "id": "30",
+          "say": "نمبر تب ملتے ہیں جب معمول صاف ہو: بچے کیا کریں گے، کس ترتیب سے، اور کس اشارے پر۔ اور یہ بھی لکھیں کہ اسے سکھایا کیسے جائے گا۔",
+          "show": [
+            {
+              "type": "checklist",
+              "items": [
+                "کیا کریں گے",
+                "کس ترتیب سے",
+                "کس اشارے پر",
+                "کیسے سکھایا جائے گا"
+              ]
+            }
+          ],
+          "do": "Tick each point in the air.",
+          "source": "What the test asks"
+        },
+        {
+          "id": "31",
+          "say": "نمبر کٹتے ہیں جب صرف اعلان لکھا ہو، یا قاعدے کو معمول کہہ دیا جائے۔",
+          "show": [
+            {
+              "type": "crosslist",
+              "items": [
+                "صرف اعلان",
+                "قاعدے کو معمول کہنا"
+              ]
+            }
+          ],
+          "do": "Serious face.",
+          "source": "What the test asks"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "layout": "full",
+      "title_ur": "خلاصہ",
+      "lines": [
+        {
+          "id": "32",
+          "say": "تین باتیں یاد رکھیں۔ ایک: قاعدہ یعنی rule، طریقہ یعنی procedure، اور معمول یعنی routine، تینوں الگ ہیں۔ دو: معمول اعلان سے نہیں، مشق سے بنتا ہے۔ تین: سال کے پہلے دو ہفتے اس کام کے لیے سب سے اہم ہیں۔",
+          "show": [
+            {
+              "type": "steps",
+              "items": [
+                "قاعدہ، طریقہ، معمول الگ ہیں",
+                "اعلان نہیں، مشق",
+                "پہلے دو ہفتے"
+              ],
+              "items_en": [
+                "rule, procedure, routine",
+                "practice, not announcing",
+                "the first two weeks"
+              ]
+            }
+          ],
+          "do": "Three fingers again, the same as at the start.",
+          "source": "How routines are taught"
+        },
+        {
+          "id": "33",
+          "say": "کل اپنی جماعت میں صرف ایک معمول چنیں۔ سکھائیں، دکھائیں، اور تین بار مشق کرائیں۔ پھر نیچے لکھیں کہ کیا بدلا۔ اور اگر گھر میں جوتے بھی جگہ پر آ جائیں، تو وہ ضرور لکھیں!",
+          "show": [
+            {
+              "type": "task",
+              "text": "کل کا کام: ایک معمول، تین بار مشق"
+            }
+          ],
+          "do": "Point down, to the comments. Smile on the shoes.",
+          "source": "illustration"
+        },
+        {
+          "id": "34",
+          "say": "پورا موضوع اور مشق کے سوال textbook.com.pk پر مفت ہیں۔ اگلی ویڈیو میں دیکھیں گے کہ ایک کام سے دوسرے کام کی طرف جاتے ہوئے وقت کیسے بچتا ہے۔",
+          "show": [
+            {
+              "type": "endcard",
+              "text": "textbook.com.pk",
+              "note": "اگلی ویڈیو: وقت کیسے بچتا ہے"
+            }
+          ],
+          "do": "Smile, and hold still for three seconds after the last word.",
+          "source": "illustration"
+        }
+      ]
+    }
+  ]
+}

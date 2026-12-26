@@ -1,0 +1,135 @@
+#!/usr/bin/env node
+/**
+ * Lecture scripts (Feature 041): check one, print its shooting script, record the owner's approval.
+ *
+ *   node scripts/media/lecture/script.mjs check  <key>
+ *   node scripts/media/lecture/script.mjs sheet  <key> --out <file.html>
+ *   node scripts/media/lecture/script.mjs status <key>
+ *
+ * A script is specs/studio/lectures/<key>/script.json. Every line names where it comes from: a `###`
+ * heading (or `## What the test asks`) of the source page, or `illustration` for an invented classroom
+ * example, which must never be presented as a finding. The approval is tied to the file's sha256, so
+ * any edit needs a new one. Approvals come from the owner through the Decisions route; this file only
+ * reads them. Do not import it from any content gate (FR-018 of Feature 030).
+ */
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
+/** LECTURES_DIR lets the edit engine be tried on a stand-in script outside the repository. */
+export const LECTURES = process.env.LECTURES_DIR || join(ROOT, 'specs', 'studio', 'lectures');
+export const SHOW_TYPES = ['answer', 'bar', 'board', 'calendar', 'card', 'checklist', 'clock', 'columns', 'counter', 'crosslist',
+  'endcard', 'fullscreen', 'icons', 'keyword', 'list', 'progress', 'question', 'quote', 'scene', 'steps', 'strike', 'task'];
+const DASHES = /[\u2014\u2015\u2E3A\u2E3B]/;
+/** First-person verbs that fix the speaker's gender; the scripts say "ہم" or drop the subject instead. */
+const GENDERED = /(?<=^|\s)(?:کروں|بتاؤں|سکھاؤں|دکھاؤں|رہا|رہی)\s+(?:گا|گی|ہوں)(?=[\s۔،؟!]|$)/u;
+/** Owner, 2026-12-25: a script states the idea itself and never quotes "the guide" (FR-10). */
+const GUIDE = /گائیڈ|رہنما کتاب|\bguide\b/iu;
+/** What the viewer reads: the text of each effect with its English, one entry per card, column or step. */
+const shown = (s) => [{ ur: s.text, en: s.en }, ...(s.items ?? []).map((ur, i) => ({ ur, en: s.items_en?.[i] }))].filter((x) => x.ur);
+
+/** Every term is heard and seen in Urdu and English (FR-11). */
+function termProblems(script, lines) {
+  if (!script.terms?.length) return ['no terms listed: name each one in Urdu and English under "terms"'];
+  return script.terms.flatMap(({ ur, en }) => {
+    const out = [];
+    const first = lines.find((l) => l.say.includes(ur));
+    if (!first) out.push(`term "${en}": never said in Urdu`);
+    else if (!first.say.toLowerCase().includes(en.toLowerCase())) out.push(`line ${first.id}: the first use of "${ur}" needs its English, "${en}"`);
+    for (const l of lines) for (const s of l.show ?? []) for (const x of shown(s)) {
+      if (x.ur.split(':')[0].trim() === ur && x.en?.toLowerCase() !== en.toLowerCase()) out.push(`line ${l.id}: "${ur}" is on screen without its English, "${en}"`);
+    }
+    return out;
+  });
+}
+export const words = (s) => s.split(/\s+/).filter(Boolean).length;
+export const allLines = (script) => script.sections.flatMap((s) => s.lines.map((l) => ({ ...l, section: s.id, layout: s.layout })));
+
+/** Talking time plus the silent countdowns, in minutes. */
+export function minutes(script) {
+  const talk = allLines(script).reduce((n, l) => n + words(l.say), 0) / script.pace_wpm;
+  return talk + script.sections.reduce((n, s) => n + (s.pause_s ?? 0), 0) / 60;
+}
+
+/** Problems in a script, as sentences. `page` is the text of its source page. */
+export function check(script, page) {
+  const out = [];
+  const headings = new Set([...page.matchAll(/^#{2,3} (.+)$/gm)].map((m) => m[1].trim()));
+  const lines = allLines(script);
+  lines.forEach((l, i) => {
+    const at = `line ${l.id}`;
+    if (l.id !== String(i + 1)) out.push(`${at}: lines must be numbered 1, 2, 3 in order`);
+    if (l.source !== 'illustration' && !headings.has(l.source)) out.push(`${at}: source "${l.source}" is not a heading of the page`);
+    if (words(l.say) > 45) out.push(`${at}: ${words(l.say)} words is too long to say in one take (45 at most)`);
+    if (GENDERED.test(l.say)) out.push(`${at}: a first-person verb fixes the speaker's gender`);
+    if (!l.do) out.push(`${at}: no direction for the presenter`);
+    if (!l.show?.length) out.push(`${at}: nothing on screen`);
+    for (const s of l.show ?? []) {
+      if (!SHOW_TYPES.includes(s.type)) out.push(`${at}: unknown effect "${s.type}"`);
+      if (words(s.text ?? '') > 12) out.push(`${at}: more than 12 words on screen`);
+      if ((s.items ?? []).length > 5) out.push(`${at}: more than 5 items on screen`);
+    }
+    if (GUIDE.test([l.say, ...(l.show ?? []).flatMap((s) => [s.text, s.note, s.en, ...(s.items ?? []), ...(s.items_en ?? [])])].join(' '))) out.push(`${at}: mentions the guide; state the idea itself`);
+    for (const s of l.show ?? []) if (s.items_en && s.items_en.length !== s.items?.length) out.push(`${at}: items_en must have one entry for each item`);
+    if (DASHES.test(JSON.stringify(l))) out.push(`${at}: em dash`);
+  });
+  out.push(...termProblems(script, lines));
+  for (const l of lines) if ((l.show ?? []).filter((s) => s.type !== 'fullscreen').length > 1) out.push(`line ${l.id}: only one drawing at a time`);
+  if (script.sections[0]?.layout !== 'full') out.push('the hook must be full screen');
+  if (script.sections.filter((s) => s.pause_s >= 5).length < 2) out.push('needs two pause-and-answer moments of 5 seconds');
+  const m = minutes(script);
+  // Real delivery has breaths and gestures, so the plain word count may sit a minute under the target.
+  if (m < script.target_minutes[0] - 1 || m > script.target_minutes[1]) out.push(`about ${m.toFixed(1)} minutes, outside the ${script.target_minutes.join('-')} minute target`);
+  return out;
+}
+
+export const digest = (text) => createHash('sha256').update(text).digest('hex');
+export function load(key) {
+  if (!/^[a-e]\d{2}-\d$/.test(key ?? '')) throw new Error('key looks like c06-1');
+  const file = join(LECTURES, key, 'script.json');
+  const text = readFileSync(file, 'utf8');
+  const script = JSON.parse(text);
+  const approvalFile = join(LECTURES, key, 'script.approval.json');
+  const approval = existsSync(approvalFile) ? JSON.parse(readFileSync(approvalFile, 'utf8')) : null;
+  return { file, script, sha256: digest(text), page: readFileSync(join(ROOT, script.source_page), 'utf8'), approved: approval?.sha256 === digest(text) };
+}
+
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const EFFECT = { fullscreen: 'You fill the screen', question: 'Question card', answer: 'Answer', keyword: 'Key word', steps: 'Steps, one at a time', card: 'Card', board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', checklist: 'Ticks', crosslist: 'Crosses', endcard: 'End card' };
+const showCell = (l) => l.show.map((s) => `<p><b>${esc(EFFECT[s.type] ?? s.type)}</b>${s.text ? `<bdi lang="ur">${esc(s.text)}</bdi>` : ''}${s.en ? `<i>${esc(s.en)}</i>` : ''}${s.items?.length ? `<bdi lang="ur">${s.items.map(esc).join('، ')}</bdi>` : ''}${s.items_en?.length ? `<i>${s.items_en.map(esc).join(' · ')}</i>` : ''}${s.note ? `<bdi lang="ur">${esc(s.note)}</bdi>` : ''}</p>`).join('');
+
+/** The printable three-column shooting script. `font` is the Nastaliq woff2 as base64. */
+export function sheet(script, font) {
+  const rows = script.sections.map((s) => `<tbody><tr class="s"><th colspan="4"><bdi lang="ur">${esc(s.title_ur)}</bdi> <span>${s.layout === 'full' ? 'You: full screen' : 'You: in the corner'}${s.pause_s ? ` · ${s.pause_s} seconds of silence` : ''}</span></th></tr>${s.lines.map((l) => `<tr><td class="n">${l.id}</td><td class="say" lang="ur" dir="rtl">${esc(l.say)}</td><td>${showCell(l)}</td><td>${esc(l.do)}</td></tr>`).join('')}</tbody>`).join('');
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(script.title_en)}</title><meta name="claude:search" content="A printable shooting script for one lecture video: numbered lines to say in Urdu, what appears on screen, and what the presenter does, with a recording checklist."><style>
+@font-face{font-family:N;src:url(data:font/woff2;base64,${font})}
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:#132a24;font:16px/1.5 system-ui,sans-serif}
+header{background:#154b3e;color:#fff;padding:28px max(16px,calc(50% - 560px))}h1{font:400 34px/2.3 N;margin:0;direction:rtl}header p{margin:4px 0;max-width:70ch}
+main{max-width:1152px;margin:auto;padding:16px}ul{columns:2;padding-left:20px}bdi[lang]{font:16px/2.2 N;display:block;direction:rtl}
+table{border-collapse:collapse;width:100%}td{border-top:1px solid #cfdad5;padding:10px;vertical-align:top;width:25%}td p{margin:0 0 6px}td i{display:block;color:#566b65}
+.n{width:40px;font-weight:700;color:#b8551d}.say{font:22px/2.4 N;width:46%}.s th{background:#e6efed;padding:8px 12px;text-align:left}.s bdi{display:inline;font-size:19px;font-weight:400}.s span{color:#1f6f5c;margin-left:12px}
+@media(max-width:760px){ul{columns:1}table,tbody,tr,td,th{display:block;width:auto}.n,.say{width:auto}td{border:0;padding:4px 0}tr{border-top:1px solid #cfdad5;padding:10px 0}}
+@media print{header{color:#132a24;background:none}tr{break-inside:avoid}}</style></head><body>
+<header><h1 lang="ur">${esc(script.title_ur)}</h1><p>${esc(script.title_en)}</p><p>${allLines(script).length} lines, about ${minutes(script).toFixed(1)} minutes of speech before natural pauses</p></header>
+<main><h2>Before you record</h2><ul><li>Phone sideways, 720p or higher, 30 frames a second, at eye level, about 1.5 m away.</li><li>Stand in the left third of the picture, seen on the phone screen. Keep the right side empty: the graphics go there.</li><li>Plain white wall, one metre behind you. Light in front of you, never behind.</li><li>Dark or coloured shirt, not white. Fan and AC off. Clip-on microphone if you have one.</li><li>Clap once at the start of each section. One file per section.</li><li>After a mistake, pause and say the whole line again. The bad take is cut out.</li><li>The English words are said as they are. Change a word if it feels unnatural, but keep the fact.</li></ul>
+<h2>The script</h2><table><thead><tr><td class="n">No.</td><td>You say</td><td>The viewer sees</td><td>You do</td></tr></thead>${rows}</table></main></body></html>`;
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const [cmd, key, ...rest] = process.argv.slice(2);
+  try {
+    const l = load(key);
+    if (cmd === 'check') {
+      const p = check(l.script, l.page);
+      p.forEach((x) => console.error(`  - ${x}`));
+      console.log(`${p.length ? 'NOT READY' : 'OK'}: ${allLines(l.script).length} lines, ${allLines(l.script).reduce((n, x) => n + words(x.say), 0)} words, about ${minutes(l.script).toFixed(1)} minutes`);
+      process.exitCode = p.length ? 1 : 0;
+    } else if (cmd === 'sheet' && rest[0] === '--out' && rest[1]) {
+      writeFileSync(rest[1], sheet(l.script, readFileSync(join(ROOT, 'static', 'fonts', 'NotoNastaliqUrdu-Regular.woff2')).toString('base64')));
+      console.log(rest[1]);
+    } else if (cmd === 'status') console.log(JSON.stringify({ key, sha256: l.sha256, approved: l.approved }));
+    else throw new Error('usage: script.mjs check|status <key> | sheet <key> --out <file.html>');
+  } catch (e) { console.error(e.message); process.exitCode = 1; }
+}

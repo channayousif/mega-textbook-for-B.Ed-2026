@@ -40,6 +40,7 @@ tests:
 ## Handoff (for CEO and agents)
 
 - Shipped / changed: {{HANDOFF_SHIPPED}}
+- Checked (local / CI / live, or "not checked"): {{HANDOFF_CHECKED}}
 - Decisions the team must respect: {{HANDOFF_DECISIONS}}
 - Pending / next owner: {{HANDOFF_PENDING}}
 - Paperclip issues affected: {{HANDOFF_ISSUES}}

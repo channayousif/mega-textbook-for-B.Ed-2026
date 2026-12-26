@@ -84,11 +84,14 @@ const user = () => {
   return m[1];
 };
 
-/** Run one ffmpeg job on a Kaggle CPU kernel; resolves with { out, seconds, wallMin }. */
+/**
+ * Run one ffmpeg job on a Kaggle CPU kernel; resolves with { out, seconds, wallMin }. `kernel` runs another
+ * script from scripts/media/kaggle/ with the same job.json in and result.json out (the lecture render).
+ */
 export class KaggleWait extends Error {}
 const kernelState = (ref) => { try { return kaggle(['kernels', 'status', ref]).trim(); } catch { return null; } };
 
-export async function runOnKaggle(args, { log = (s) => console.error(s), pollMs = 20_000, maxMin = 150, waitMin = Number(process.env.KAGGLE_WAIT_MIN || 8) } = {}) {
+export async function runOnKaggle(args, { log = (s) => console.error(s), pollMs = 20_000, maxMin = 150, waitMin = Number(process.env.KAGGLE_WAIT_MIN || 8), kernel = 'encode.py', internet = false } = {}) {
   const { job, inputs, out } = planJob(args);
   const hashes = [];
   for (const i of inputs) hashes.push(await fileSha(i.src));
@@ -124,10 +127,10 @@ export async function runOnKaggle(args, { log = (s) => console.error(s), pollMs 
       if (i > 60) throw new Error(`KAGGLE-HOLD: dataset ${data} not ready after 10 min`);
       await sleep(10_000);
     }
-    copyFileSync(join(HERE, 'kaggle', 'encode.py'), join(kd, 'encode.py'));
+    copyFileSync(join(HERE, 'kaggle', kernel), join(kd, kernel));
     writeFileSync(join(kd, 'kernel-metadata.json'), JSON.stringify({
-      id: `${u}/${slug}`, title: slug, code_file: 'encode.py', language: 'python', kernel_type: 'script',
-      is_private: true, enable_gpu: false, enable_internet: false,
+      id: `${u}/${slug}`, title: slug, code_file: kernel, language: 'python', kernel_type: 'script',
+      is_private: true, enable_gpu: false, enable_internet: internet,
       dataset_sources: [dref], competition_sources: [], kernel_sources: [],
     }));
     kaggle(['kernels', 'push', '-p', kd]);

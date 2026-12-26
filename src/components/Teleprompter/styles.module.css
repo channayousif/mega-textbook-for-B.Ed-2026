@@ -1,0 +1,18 @@
+.prompter { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
+.prompter[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); overflow: hidden; }
+.scroll { overflow-y: auto; padding: 0 max(20px, 6vw); min-height: 0; outline-offset: -4px; }
+/* Room above the first line and below the last, inside the box: padding here would push the box over the buttons. */
+.scroll::before { content: ''; display: block; height: 28vh; }
+.scroll::after { content: ''; display: block; height: 70vh; }
+.line { font-family: 'Noto Nastaliq Urdu', serif; direction: rtl; text-align: right; line-height: 2.5; margin: 0 0 0.6em; color: #a3a3a3; }
+.now { color: #fff; }
+.section { direction: rtl; font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.2rem; line-height: 2.4; color: #ffc38a; margin: 1.6em 0 0.4em; }
+.cue { display: block; direction: ltr; text-align: left; font: 1rem/1.5 system-ui, sans-serif; color: #9fe3cf; }
+.bar { background: #111; border-top: 1px solid #555; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+.bar button { min-height: 48px; padding: 0 14px; font-size: 1rem; font-weight: 600; border-radius: 10px; border: 1px solid #8a8a8a; background: #222; color: #fff; }
+.bar button[aria-pressed='true'] { background: #fff; color: #000; }
+.bar .go { background: #ffc38a; color: #000; border-color: #ffc38a; }
+.bar label { display: grid; font-size: 0.85rem; color: #ddd; }
+.bar button:focus-visible, .bar input:focus-visible { outline: 3px solid #ffc38a; outline-offset: 2px; }
+.where { flex-basis: 100%; text-align: center; margin: 0; font-size: 0.95rem; color: #ddd; }
+@media (max-width: 480px) { .bar button { padding: 0 10px; font-size: 0.95rem; } .where { font-size: 0.85rem; } }
