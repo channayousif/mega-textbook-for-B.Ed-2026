@@ -1,0 +1,39 @@
+{
+  "_note": "Feature 029. EN label corrections (source-checked against docs/semester-1/efmp-301/unit-01/topic-01.mdx) and UR labels (owner register 2026-11-09: simple everyday Urdu, English terms kept in Latin letters). Written by Claude; Urdu-reader review required before wider rollout.",
+  "en_fix": {
+    "Refutes common sense misconceptions": "Common sense cannot settle it: the proverbs contradict each other",
+    "Staff-room theories (Weak, Lazy, No aptitude)": "Staff-room theories (Weak, Lazy, Cannot do maths)"
+  },
+  "ur": {
+    "Educational Psychology": "Educational Psychology",
+    "Definition & Boundaries": "تعریف اور حدود",
+    "Study of mind and behaviour in educational settings": "تعلیمی ماحول میں mind اور behaviour کا مطالعہ",
+    "Not simply psychology applied to schools": "محض schools پر لاگو psychology نہیں",
+    "Not just teaching experience written down": "صرف لکھی ہوئی teaching experience نہیں",
+    "Common sense cannot settle it: the proverbs contradict each other": "common sense فیصلہ نہیں کر سکتا: کہاوتیں ایک دوسرے کے خلاف ہیں",
+    "Three-Part Scope": "تین حصوں والا دائرہ کار",
+    "The Learner": "سیکھنے والا (learner)",
+    "Readiness & prior knowledge": "readiness اور پہلے سے موجود knowledge",
+    "Motivation": "Motivation",
+    "Home background": "گھر کا background",
+    "The Learning Process": "سیکھنے کا عمل (learning process)",
+    "Attention & memory": "Attention اور memory",
+    "Understanding": "سمجھنا (understanding)",
+    "Problem of transfer": "transfer کا مسئلہ",
+    "The Learning Situation": "سیکھنے کا ماحول (learning situation)",
+    "Lesson sequencing": "lesson کا ترتیب",
+    "Classroom environment": "کلاس روم کا ماحول",
+    "Teacher & assessment": "استاد اور assessment",
+    "Scientific Nature": "سائنسی مقام",
+    "Falsifiable claims tested with evidence": "دعوے ایسے کہ شہادت انہیں غلط ثابت کر سکے",
+    "Methods of Gathering Evidence": "شہادت جمع کرنے کے طریقے",
+    "Observation (systematic watching)": "Observation (طریقہ وار دیکھنا)",
+    "Experiment (changing variables)": "Experiment (ایک چیز بدل کر دیکھنا)",
+    "Case study (in-depth analysis)": "Case study (گہرا مطالعہ)",
+    "Practical Application (Ayesha Case)": "عملی استعمال (Ayesha کا معاملہ)",
+    "Staff-room theories (Weak, Lazy, Cannot do maths)": "اسٹاف روم کی تہمتیں (Weak, Lazy, Cannot do maths)",
+    "Teacher's observation (Everyday math vs. Blackboard symbols)": "استاد کا مشاہدہ (روزمرہ کی math بمقابلہ blackboard کی symbols)",
+    "Connecting real-world concepts to notation": "روزمرہ کی concepts کو notation سے جوڑنا"
+  },
+  "ur_title": "موضوع 1.1 mind map"
+}

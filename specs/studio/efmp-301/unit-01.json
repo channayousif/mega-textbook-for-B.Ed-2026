@@ -1,0 +1,45 @@
+{
+ "course": "efmp-301",
+ "unit": 1,
+ "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
+ "artifacts": [
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.1 - What educational psychology is",
+   "artifact_id": "a356ae38-d0f3-45d8-bc67-49735f34173b",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/mindmap.en.json",
+   "alt": "Mind map of the scope of educational psychology and how it gathers evidence.",
+   "generated_at": "2026-12-26",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-26",
+    "verdict": "pass-with-notes",
+    "notes": "Every node checked against topic 1.1. Two labels corrected: the common-sense node now says the proverbs contradict each other, and the staff-room node uses the text words Weak, Lazy, Cannot do maths. All other nodes (two boundaries, three-part scope, three methods, Ayesha case) are in the text."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.1 mind map",
+   "artifact_id": "a356ae38-d0f3-45d8-bc67-49735f34173b",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/mindmap.ur.json",
+   "alt": "Mind map of the scope of educational psychology and how it gathers evidence.",
+   "generated_at": "2026-12-26",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-26",
+    "verdict": "pass-with-notes",
+    "notes": "Every node checked against topic 1.1. Two labels corrected: the common-sense node now says the proverbs contradict each other, and the staff-room node uses the text words Weak, Lazy, Cannot do maths. All other nodes (two boundaries, three-part scope, three methods, Ayesha case) are in the text."
+   }
+  }
+ ]
+}
