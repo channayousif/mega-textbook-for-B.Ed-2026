@@ -27,7 +27,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3 and Unit 4 conte
 | Unit 1 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 1 | G6 assets | ▣ | | Twelve English schematic SVGs placed with derived dark variants; measure-figure-text verified; banner fig-U1-13 and six topic scenes fig-U1-14 to fig-U1-19 planned at prompt-only for the illustrate job |
 | Unit 1 | G7 publish | ▢ | | No publication or deployment performed by this job |
-| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-02/G2/20261224T171840794Z-gates.json |
+| Unit 2 | G2 en-draft | ✅ | auto:gates | gates:specs/content/guhq-400/reviews/unit-02/G2/20261226T125342484Z-gates.json |
 | Unit 2 | G3 en-review | ▢ | | Awaiting independent qualified review, including the religious-content check in content-spec drafting note 7; author self-check is not G3 |
 | Unit 2 | G4 ur-translation | ▢ | | Separate job; see translations/unit-02/handoff.md |
 | Unit 2 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
