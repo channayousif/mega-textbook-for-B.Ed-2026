@@ -309,7 +309,7 @@ export const QUOTA_RE = /rate.?limit|quota|usage limit|session limit|weekly limi
  * ("ProviderModelNotFoundError: Model not found: opencode/subq-savant-1.4-free") did not match, so
  * every opencode_subq launch burned an attempt instead of cooling the worker and refunding it.
  */
-export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelfounderror|model not found:/i;
+export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelnotfounderror|model not found:/i;
 
 /**
  * An exhausted IMAGE quota (agy's Gemini image model), reported by scripts/generate-illustration.mjs

@@ -188,6 +188,10 @@ test('2026-W52 M1: a retired-model refusal is a provider failure, and a finished
   ]) {
     assert.deepEqual(limitHit(tail, 1, 0), { quota: false, provider: true }, tail);
   }
+  // The class name on its own, without the "Model not found:" clause: the reviewer caught a
+  // misspelled PROVIDER_RE alternative ("providermodelfounderror") that the combined fixture above
+  // masked, because the second alternative matched that same tail anyway.
+  assert.deepEqual(limitHit('ProviderModelNotFoundError: opencode/subq-savant-1.4-free\nworker exited 1:', 1, 0), { quota: false, provider: true });
   // The 2026-12-10 rule: a run that exited 0 and printed its own CREW-SUMMARY finished its work,
   // so the same words in it are content, not a limit. reapOne then lands the round instead of
   // refunding and requeuing.
