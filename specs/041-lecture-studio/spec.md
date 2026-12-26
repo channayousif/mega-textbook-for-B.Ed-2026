@@ -14,6 +14,8 @@ notes and approves the preview, and sees the series plan.
   screen for the hook, the questions and the close.
 - Pilot: C06, video 1, "Rule, procedure or routine?".
 - Raw recordings go to a private Google Drive folder, never through the page.
+- Script style and no reference to the guide (FR-10, FR-11), and recording at 720p (2026-12-25). Slides are still
+  drawn at 1080p.
 
 ## Requirements
 - **FR-1** Every script line names its source heading on the topic page, or is marked `illustration`.
@@ -30,6 +32,13 @@ notes and approves the preview, and sees the series plan.
 - **FR-7** Two pause-and-answer moments of at least 5 seconds. Never the page's own practice questions.
 - **FR-8** Uploads are private. Making a video public stays with the owner.
 - **FR-9** The page works at 360 px and passes the WCAG 2.1 AA check, teleprompter included.
+- **FR-10** A script never refers to "the guide" ("گائیڈ کہتی ہے"); it states the idea itself. The source of each
+  line stays in the script file, and the video description credits it. The script check refuses such a line.
+- **FR-11** Script style: one clear idea a section, said plainly first, then a real-life example, then the term. A
+  friendly tone, two to four light moments a video, each carrying the point and never at anyone's expense. Every
+  term is heard and seen in both Urdu and English; the check refuses one that is not.
+- **FR-12** Edit engine: the last complete take of a line wins; a missing or broken line is asked for again, never
+  guessed. Picture and voice stay within one frame of each other. A test video is marked and cannot reach the page.
 
 ## Research behind the format
 Guo, Kim and Rubin (2014): median watching time peaks near 6 minutes; a visible, informal presenter

@@ -9,7 +9,7 @@ import { PageHeader } from '@site/src/components/ui';
 import Tabs from '@site/src/components/ui/Tabs';
 import { getSupabase } from '@site/src/lib/supabase';
 import {
-  HEADINGS, OBJECTIVES, STAGES, clock, decisionFor, linesOf, nextKey, objectiveOf, showLabel, showText, takeCount, topicPath, whereIs,
+  HEADINGS, OBJECTIVES, STAGES, clock, decisionFor, linesOf, nextKey, objectiveOf, showEnglish, showLabel, showText, takeCount, topicPath, whereIs,
   type Decision, type Lecture, type Note,
 } from '@site/src/lib/lectureStudio';
 import styles from './lecture-studio.module.css';
@@ -59,7 +59,7 @@ function ScriptPart({ l, notes, decisions, busy, run }: { l: Lecture; notes: Not
       <ol className={styles.lines}>{s.lines.map((x) => <li key={x.id} className={styles.line} id={`line-${x.id}`}>
         <strong>{x.id}</strong>
         <div><span lang="ur" className={styles.ur} style={{ fontSize: '1.2rem' }}>{x.say}</span></div>
-        <div>{x.show.map((w, i) => <div key={i}><small>{showLabel(w.type)}</small>{showText(w) && <span lang="ur" className={styles.ur}>{showText(w)}</span>}</div>)}</div>
+        <div>{x.show.map((w, i) => <div key={i}><small>{showLabel(w.type)}</small>{showText(w) && <span lang="ur" className={styles.ur}>{showText(w)}</span>}{showEnglish(w) && <small lang="en">{showEnglish(w)}</small>}</div>)}</div>
         <div>{x.do}<br /><small>{x.source === 'illustration' ? 'Our own classroom example' : `From: ${x.source}`}</small></div>
         <div className={clsx(styles.wide, styles.noprint)}>
           <Notes notes={mine.filter((n) => n.ref === x.id)} busy={busy} onDelete={del} />
@@ -177,7 +177,7 @@ function SeriesPlan({ lectures, decisions, busy, run, onOpen }: { lectures: Lect
 
 const GUIDE: [string, React.ReactNode][] = [
   ['How one video is made', <ol key="a"><li>The script is written from the live topic page, with the source of every line.</li><li><strong>You</strong> read it and approve it here.</li><li><strong>You</strong> record with the teleprompter and put the files in Google Drive.</li><li>The recording is checked. You may be asked to repeat a few lines.</li><li>Mistakes and long pauses are cut, the sound is cleaned, and the slides are added.</li><li><strong>You</strong> watch the preview and write notes at the second they belong to. Two rounds are planned.</li><li>The final is made and uploaded as private. <strong>You</strong> publish it.</li></ol>],
-  ['Before you record', <ul key="b"><li>Phone sideways, 1080p, 30 frames a second, at eye level, about 1.5 m away.</li><li>Stand in the left third of the picture. The graphics go on the right.</li><li>Plain white wall one metre behind you. Light in front of you, never behind.</li><li>Dark or coloured shirt, not white. Fan and AC off. Clip-on microphone if you have one.</li><li>Clap once at the start of each section. One file per section.</li><li>After a mistake, pause and say the whole line again.</li><li>Send a 30-second test first.</li></ul>],
+  ['Before you record', <ul key="b"><li>Phone sideways, 720p or higher, 30 frames a second, at eye level, about 1.5 m away.</li><li>Stand in the left third of the picture. The graphics go on the right.</li><li>Plain white wall one metre behind you. Light in front of you, never behind.</li><li>Dark or coloured shirt, not white. Fan and AC off. Clip-on microphone if you have one.</li><li>Clap once at the start of each section. One file per section.</li><li>After a mistake, pause and say the whole line again.</li><li>Send a 30-second test first.</li></ul>],
   ['What we put on screen', <ul key="c"><li>Key words only, never whole sentences. Viewers can switch on full subtitles.</li><li>Cards, a three-column board, steps one at a time, and a mark on the exact word being said.</li><li>A question card with a 5-second countdown, then the answer.</li><li>Six quiet sounds: whoosh, pop, tick, chime, page turn and countdown. No music under teaching.</li></ul>],
   ['Why the videos are shaped this way', <ul key="d"><li>Watching time peaks at about 6 minutes, so each video has one idea (Guo, Kim and Rubin, 2014).</li><li>Seeing the teacher beside the slides holds attention better than slides alone (same study).</li><li>Questions between short parts help learning and reduce mind-wandering (Szpunar, 2013).</li><li>Attractive extras that do not teach make learning worse, so every effect must point at the idea (Mayer).</li></ul>],
   ['Your recording', <ul key="e"><li>It is only cut, framed, and corrected for light, colour and sound. Your face, body and voice are not changed.</li><li>No words are added that you did not say.</li><li>Raw files stay private and are deleted from the server only when you say so.</li></ul>],

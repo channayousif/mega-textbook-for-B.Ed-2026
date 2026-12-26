@@ -53,6 +53,8 @@ shows the same owner actions.
 - **Workers never call a generator directly.** Images only through
   `scripts/generate-illustration.mjs` (ADR-0029 point 4); clips only through `teaser-clips.mjs`.
   On 2026-11-21 a worker that called `gflow_generate_image` itself left six unused images.
+- **Spoken scripts never refer to the guide** ("گائیڈ کہتی ہے", "the guide says"; owner, 2026-12-25): state the idea,
+  and keep its source in the job's files and the description.
 - **Upload cap:** 95 a Pacific day across all ledgers (`DAILY_UPLOAD_LIMIT`). A channel
   `uploadLimitExceeded` means stop for the day.
 - **No media in git** (`~/studio-media/`), heavy work through `scripts/heavy.sh`, serially.

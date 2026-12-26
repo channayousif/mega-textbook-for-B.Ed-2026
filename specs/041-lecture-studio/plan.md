@@ -7,6 +7,8 @@
 | Page to git and back | `scripts/media/lecture/sync.mjs` |
 | Page | `src/pages/app/admin/lecture-studio.tsx`, `src/lib/lectureStudio.ts`, `src/components/Teleprompter/` |
 | Tables, functions, preview bucket | `supabase/migrations/0065_lecture_studio.sql` |
+| Edit engine | `scripts/media/lecture/edit.mjs`, with `align.mjs`, `props.mjs` and `sound.mjs` (pure) |
+| Cut list, one per video | `specs/studio/lectures/<key>/edit.json` |
 | Video layout | `video-studio/remotion/src/lecture/`, composition `Lecture`, 1920x1080 |
 | Recordings and renders | `~/studio-media/lectures/<key>/`, never in git |
 
@@ -24,5 +26,6 @@ because no crew worker makes these videos.
 render). 3: publish path (metadata, private upload, topic page embed).
 
 **Tools.** Remotion for layout and effects; Whisper timing through `scripts/media/pack/captions.mjs`;
-auto-editor suggests pauses; noise removal is chosen by ear on a real test; heavy renders on Kaggle.
+pauses are found from the sound's own level; noise removal is chosen by ear on a real test; renders
+over a minute run on Kaggle, and the recording is deleted there afterwards.
 No paid plan. Sounds under the Mixkit licence stay out of git.

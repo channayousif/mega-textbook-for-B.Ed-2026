@@ -16,18 +16,35 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
 ## Steps
 1. **Script.** Write `specs/studio/lectures/<key>/script.json` from the live topic page only. Copy the shape
    of `c06-1`. Everyday Urdu, "آپ", sentences that can be said in one breath, no verb that fixes the
-   speaker's gender. Then `node scripts/media/lecture/script.mjs check <key>` until it says OK.
+   speaker's gender. Follow "Script style" below. Then `node scripts/media/lecture/script.mjs check <key>` until it says OK.
 2. **Show it.** `node scripts/media/lecture/sync.mjs push <key>`. The owner reads it at
    `/app/admin/lecture-studio#<key>`.
 3. **Read the answer.** `sync.mjs pull <key>` prints open notes and decisions, and writes
    `script.approval.json` when this exact version is approved. Fix each note, push again, and close it
    with `sync.mjs reply <note-id> "<what was done>"`. Never write the approval file by hand.
 4. **Record.** The owner's part, with the teleprompter. `takes` in the pull output marks lines to repeat.
-5. **Edit.** Not built yet (T007). Before writing Remotion code, read the guide for the job in
+5. **Edit.** Bring the files to the host, then `node scripts/media/lecture/edit.mjs status <key>` always names
+   the next command: `ingest`, `align`, `cut`, `render`. After `align`, run `sync.mjs checks <key>` so the page
+   shows what to record again, and listen to every line it lists under "check these by ear". To correct a cut,
+   edit its `parts` in `edit.json` and set `"locked": true`. Put `scripts/heavy.sh` before `cut` and `render`.
+   A render over a minute runs on Kaggle; on `KAGGLE-WAIT`, run the same command again. `--sample` is for tests
+   on an unapproved script. Before changing the Remotion code, read the guide for the job in
    `references/remotion-guides.md`. Keep every raw file until the owner says to delete it.
-6. **Preview.** A copy of about 480p and under 80 MB: `sync.mjs preview <key> <file> --round <n>`. Then
+6. **Preview.** `sync.mjs preview <key> <out/preview.mp4> --round <n>`. It is a small copy of `out/master.mp4`, so
+   approving it approves that exact video; do not render again. Then
    pull the notes, which carry the second they belong to. Two rounds are planned.
 7. **Final.** After approval, `sync.mjs clear <key>` removes the preview file. Upload private only.
+
+## Script style (owner, 2026-12-25)
+- Never mention the guide ("گائیڈ کہتی ہے"). Say the idea; keep its source in `source`.
+- One idea a section: the plain sentence, then an example from a Pakistani home, street or classroom (`source`:
+  `illustration`), then the term.
+- Friendly, as to one colleague. Two to four light moments a video, each carrying the point ("if announcing made a
+  routine, every home would have its shoes in place"). Never at the expense of pupils, teachers, a gender, a region
+  or a belief; none inside a definition or an exam tip.
+- Terms in both languages: list them under `terms`, say "قاعدہ، یعنی rule" at first use and in the recap, and put
+  the English on screen with `en`, or `items_en` for lists.
+- One drawing a line. A new effect type needs its drawing in `Shows.tsx`; a test checks this.
 
 ## Layout
 The presenter stands in the left third of the frame, so full-screen graphics go on the right. In the

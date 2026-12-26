@@ -18,12 +18,32 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
-export const LECTURES = join(ROOT, 'specs', 'studio', 'lectures');
+/** LECTURES_DIR lets the edit engine be tried on a stand-in script outside the repository. */
+export const LECTURES = process.env.LECTURES_DIR || join(ROOT, 'specs', 'studio', 'lectures');
 export const SHOW_TYPES = ['answer', 'bar', 'board', 'calendar', 'card', 'checklist', 'clock', 'columns', 'counter', 'crosslist',
   'endcard', 'fullscreen', 'icons', 'keyword', 'list', 'progress', 'question', 'quote', 'scene', 'steps', 'strike', 'task'];
 const DASHES = /[\u2014\u2015\u2E3A\u2E3B]/;
 /** First-person verbs that fix the speaker's gender; the scripts say "ہم" or drop the subject instead. */
 const GENDERED = /(?<=^|\s)(?:کروں|بتاؤں|سکھاؤں|دکھاؤں|رہا|رہی)\s+(?:گا|گی|ہوں)(?=[\s۔،؟!]|$)/u;
+/** Owner, 2026-12-25: a script states the idea itself and never quotes "the guide" (FR-10). */
+const GUIDE = /گائیڈ|رہنما کتاب|\bguide\b/iu;
+/** What the viewer reads: the text of each effect with its English, one entry per card, column or step. */
+const shown = (s) => [{ ur: s.text, en: s.en }, ...(s.items ?? []).map((ur, i) => ({ ur, en: s.items_en?.[i] }))].filter((x) => x.ur);
+
+/** Every term is heard and seen in Urdu and English (FR-11). */
+function termProblems(script, lines) {
+  if (!script.terms?.length) return ['no terms listed: name each one in Urdu and English under "terms"'];
+  return script.terms.flatMap(({ ur, en }) => {
+    const out = [];
+    const first = lines.find((l) => l.say.includes(ur));
+    if (!first) out.push(`term "${en}": never said in Urdu`);
+    else if (!first.say.toLowerCase().includes(en.toLowerCase())) out.push(`line ${first.id}: the first use of "${ur}" needs its English, "${en}"`);
+    for (const l of lines) for (const s of l.show ?? []) for (const x of shown(s)) {
+      if (x.ur.split(':')[0].trim() === ur && x.en?.toLowerCase() !== en.toLowerCase()) out.push(`line ${l.id}: "${ur}" is on screen without its English, "${en}"`);
+    }
+    return out;
+  });
+}
 export const words = (s) => s.split(/\s+/).filter(Boolean).length;
 export const allLines = (script) => script.sections.flatMap((s) => s.lines.map((l) => ({ ...l, section: s.id, layout: s.layout })));
 
@@ -51,8 +71,12 @@ export function check(script, page) {
       if (words(s.text ?? '') > 12) out.push(`${at}: more than 12 words on screen`);
       if ((s.items ?? []).length > 5) out.push(`${at}: more than 5 items on screen`);
     }
+    if (GUIDE.test([l.say, ...(l.show ?? []).flatMap((s) => [s.text, s.note, s.en, ...(s.items ?? []), ...(s.items_en ?? [])])].join(' '))) out.push(`${at}: mentions the guide; state the idea itself`);
+    for (const s of l.show ?? []) if (s.items_en && s.items_en.length !== s.items?.length) out.push(`${at}: items_en must have one entry for each item`);
     if (DASHES.test(JSON.stringify(l))) out.push(`${at}: em dash`);
   });
+  out.push(...termProblems(script, lines));
+  for (const l of lines) if ((l.show ?? []).filter((s) => s.type !== 'fullscreen').length > 1) out.push(`line ${l.id}: only one drawing at a time`);
   if (script.sections[0]?.layout !== 'full') out.push('the hook must be full screen');
   if (script.sections.filter((s) => s.pause_s >= 5).length < 2) out.push('needs two pause-and-answer moments of 5 seconds');
   const m = minutes(script);
@@ -74,7 +98,7 @@ export function load(key) {
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const EFFECT = { fullscreen: 'You fill the screen', question: 'Question card', answer: 'Answer', keyword: 'Key word', steps: 'Steps, one at a time', card: 'Card', board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', checklist: 'Ticks', crosslist: 'Crosses', endcard: 'End card' };
-const showCell = (l) => l.show.map((s) => `<p><b>${esc(EFFECT[s.type] ?? s.type)}</b>${s.text ? `<bdi lang="ur">${esc(s.text)}</bdi>` : ''}${s.en ? `<i>${esc(s.en)}</i>` : ''}${s.items?.length ? `<bdi lang="ur">${s.items.map(esc).join('، ')}</bdi>` : ''}${s.note ? `<bdi lang="ur">${esc(s.note)}</bdi>` : ''}</p>`).join('');
+const showCell = (l) => l.show.map((s) => `<p><b>${esc(EFFECT[s.type] ?? s.type)}</b>${s.text ? `<bdi lang="ur">${esc(s.text)}</bdi>` : ''}${s.en ? `<i>${esc(s.en)}</i>` : ''}${s.items?.length ? `<bdi lang="ur">${s.items.map(esc).join('، ')}</bdi>` : ''}${s.items_en?.length ? `<i>${s.items_en.map(esc).join(' · ')}</i>` : ''}${s.note ? `<bdi lang="ur">${esc(s.note)}</bdi>` : ''}</p>`).join('');
 
 /** The printable three-column shooting script. `font` is the Nastaliq woff2 as base64. */
 export function sheet(script, font) {
@@ -89,7 +113,7 @@ table{border-collapse:collapse;width:100%}td{border-top:1px solid #cfdad5;paddin
 @media(max-width:760px){ul{columns:1}table,tbody,tr,td,th{display:block;width:auto}.n,.say{width:auto}td{border:0;padding:4px 0}tr{border-top:1px solid #cfdad5;padding:10px 0}}
 @media print{header{color:#132a24;background:none}tr{break-inside:avoid}}</style></head><body>
 <header><h1 lang="ur">${esc(script.title_ur)}</h1><p>${esc(script.title_en)}</p><p>${allLines(script).length} lines, about ${minutes(script).toFixed(1)} minutes of speech before natural pauses</p></header>
-<main><h2>Before you record</h2><ul><li>Phone sideways, 1080p, 30 frames a second, at eye level, about 1.5 m away.</li><li>Stand in the left third of the picture, seen on the phone screen. Keep the right side empty: the graphics go there.</li><li>Plain white wall, one metre behind you. Light in front of you, never behind.</li><li>Dark or coloured shirt, not white. Fan and AC off. Clip-on microphone if you have one.</li><li>Clap once at the start of each section. One file per section.</li><li>After a mistake, pause and say the whole line again. The bad take is cut out.</li><li>The English words are said as they are. Change a word if it feels unnatural, but keep the fact.</li></ul>
+<main><h2>Before you record</h2><ul><li>Phone sideways, 720p or higher, 30 frames a second, at eye level, about 1.5 m away.</li><li>Stand in the left third of the picture, seen on the phone screen. Keep the right side empty: the graphics go there.</li><li>Plain white wall, one metre behind you. Light in front of you, never behind.</li><li>Dark or coloured shirt, not white. Fan and AC off. Clip-on microphone if you have one.</li><li>Clap once at the start of each section. One file per section.</li><li>After a mistake, pause and say the whole line again. The bad take is cut out.</li><li>The English words are said as they are. Change a word if it feels unnatural, but keep the fact.</li></ul>
 <h2>The script</h2><table><thead><tr><td class="n">No.</td><td>You say</td><td>The viewer sees</td><td>You do</td></tr></thead>${rows}</table></main></body></html>`;
 }
 
