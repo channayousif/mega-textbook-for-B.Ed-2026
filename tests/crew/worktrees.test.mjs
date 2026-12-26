@@ -248,7 +248,7 @@ test('pruneScratch drops worker folders in .crew but keeps the dispatcher files'
 
 test('dropWaitingWorktrees removes folders of ready and batched jobs unless a running job uses them', (t) => {
   const base = fixture(t);
-  const dirs = ['ready', 'batched', 'shared', 'running', 'red'].map((n) => { const d = join(base, n); mkdirSync(d); return d; });
+  const dirs = ['ready', 'batched', 'shared', 'running', 'open'].map((n) => { const d = join(base, n); mkdirSync(d); return d; });
   const removed = [];
   const drop = loadFunction('dropWaitingWorktrees', '\n/**', {
     DRY: false, ROOT: base, existsSync, console,
@@ -260,7 +260,7 @@ test('dropWaitingWorktrees removes folders of ready and batched jobs unless a ru
     { id: 'c', status: 'ready', worktree: dirs[2] },
     { id: 'c-cifix1', status: 'running', worktree: dirs[2] },
     { id: 'd', status: 'running', worktree: dirs[3] },
-    { id: 'e', status: 'gate_red', worktree: dirs[4] },
+    { id: 'e', status: 'pr_open', worktree: dirs[4] },
     { id: 'f', status: 'ready', worktree: join(base, 'gone') },
     { id: 'g', status: 'ready' },
   ] });
@@ -318,7 +318,7 @@ test('dropWaitingWorktrees releases clean folders of closed, queued and blocked 
 test('dropWaitingWorktrees keeps idle folders with uncommitted or untracked files', (t) => {
   const { git, add, run } = idleRepo(t);
   const jobs = [];
-  for (const status of ['closed', 'queued', 'blocked']) {
+  for (const status of ['closed', 'queued', 'blocked', 'gate_red', 'merged']) {
     for (const [kind, dirty] of [
       ['modified', (p) => writeFileSync(join(p, 'tracked.md'), 'changed\n')],
       ['staged', (p) => { writeFileSync(join(p, 'new.md'), 'x'); git(p, 'add', 'new.md'); }],
@@ -335,16 +335,18 @@ test('dropWaitingWorktrees keeps idle folders with uncommitted or untracked file
   for (const j of jobs) assert.ok(existsSync(j.worktree), `${j.id} is kept`);
 });
 
-test('dropWaitingWorktrees keeps a queued or blocked folder with commits ahead of origin/main, or when that is unknown', (t) => {
+test('dropWaitingWorktrees keeps a queued, blocked, gate_red or merged folder with commits ahead of origin/main, or when that is unknown', (t) => {
   const { git, add, commit, run } = idleRepo(t);
-  const jobs = ['queued', 'blocked'].map((status) => job(status, status, add(status)));
+  const jobs = ['queued', 'blocked', 'gate_red', 'merged'].map((status) => job(status, status, add(status)));
   for (const j of jobs) commit(j.worktree);
   run(jobs);
   for (const j of jobs) assert.ok(existsSync(j.worktree), `${j.id} is kept`);
-  const unknown = job('unknown', 'queued', add('unknown'));
-  git(unknown.worktree, 'update-ref', '-d', 'refs/remotes/origin/main');
-  run([unknown]);
-  assert.ok(existsSync(unknown.worktree), 'a failing git command keeps the folder');
+  for (const status of ['queued', 'gate_red']) {
+    const unknown = job(`unknown-${status}`, status, add(`unknown-${status}`));
+    git(unknown.worktree, 'update-ref', '-d', 'refs/remotes/origin/main');
+    run([unknown]);
+    assert.ok(existsSync(unknown.worktree), `a failing git command keeps the ${status} folder`);
+  }
 });
 
 test('dropWaitingWorktrees keeps an idle folder used by a running job, shared with an open job, outside WT_DIR, or of another status', (t) => {
@@ -366,12 +368,12 @@ test('dropWaitingWorktrees keeps an idle folder used by a running job, shared wi
     keep.push(path);
     jobs.push(job(status, status, path), job(`${status}-fix`, 'pr_open', path));
   }
-  for (const status of ['closed', 'queued', 'blocked']) {
+  for (const status of ['closed', 'queued', 'blocked', 'gate_red', 'merged']) {
     const path = add(`${status}-outside`, join(dir, 'elsewhere'));
     keep.push(path);
     jobs.push(job(`${status}-outside`, status, path));
   }
-  for (const status of ['gate_red', 'pr_open', 'merged']) {
+  for (const status of ['pr_open']) {
     const path = add(status);
     keep.push(path);
     jobs.push(job(status, status, path));
@@ -387,9 +389,40 @@ test('dropWaitingWorktrees removes a folder shared only with a finished job', (t
   assert.ok(!existsSync(path));
 });
 
+// 2026-W52 M3: W51 M4 released closed and queued folders but left the gate_red and merged class,
+// so launches were held again by idle folders three days after that fix.
+test('dropWaitingWorktrees releases clean gate_red and merged folders and keeps their branches', (t) => {
+  const { add, run, branches } = idleRepo(t);
+  const names = ['red', 'merged', 'review2'];
+  const jobs = [
+    job('gate-red', 'gate_red', add(names[0])),
+    job('merged', 'merged', add(names[1])),
+    // A merged review child keeps its folder because its own cleanup returns early for a parent.
+    { id: 'maint-w52-m1-review2', parent: 'maint-w52-m1', status: 'merged', worktree: add(names[2]) },
+  ];
+  run(jobs);
+  for (const [i, j] of jobs.entries()) {
+    assert.ok(!existsSync(j.worktree), `${j.id} folder is removed`);
+    assert.ok(branches().includes(`crew/${names[i]}`), `${j.id} branch is kept`);
+  }
+});
+
+test('dropWaitingWorktrees keeps a gate_red or merged folder shared with a queued fix', (t) => {
+  const { add, run } = idleRepo(t);
+  const jobs = [];
+  const keep = [];
+  for (const status of ['gate_red', 'merged']) {
+    const path = add(`${status}-parent`);
+    keep.push(path);
+    jobs.push(job(status, status, path), job(`${status}-cifix1`, 'queued', path));
+  }
+  run(jobs);
+  for (const path of keep) assert.ok(existsSync(path), `${path} is kept for its queued fix`);
+});
+
 test('dropWaitingWorktrees dry run only prints', (t) => {
   const { add, run, logs } = idleRepo(t);
-  const jobs = ['ready', 'closed', 'queued', 'blocked'].map((status) => job(status, status, add(status)));
+  const jobs = ['ready', 'closed', 'queued', 'blocked', 'gate_red', 'merged'].map((status) => job(status, status, add(status)));
   run(jobs, { DRY: true });
   for (const j of jobs) assert.ok(existsSync(j.worktree), `${j.id} is kept`);
   assert.deepEqual(logs, jobs.map((j) => `[dry-run] would remove the worktree of ${j.id}`));

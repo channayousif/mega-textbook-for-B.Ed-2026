@@ -1393,18 +1393,29 @@ function cleanup(j) {
  * 2026-10-27.
  *
  * Closed, queued and blocked jobs give their folder back too (2026-W51 M4), but only a spare one:
- * inside WT_DIR, shared with no other open job and with no uncommitted or untracked file. A queued
- * or blocked job must also have no commit ahead of origin/main, because prepareWorktree may reset
- * its branch when it rebuilds the folder. A git command that fails keeps the folder.
+ * inside WT_DIR, shared with no other unfinished job and with no uncommitted or untracked file. A
+ * queued or blocked job must also have no commit ahead of origin/main, because prepareWorktree may
+ * reset its branch when it rebuilds the folder. A git command that fails keeps the folder.
+ *
+ * A gate_red job and a merged job give their folder back on the same terms (2026-W52 M3). W51 M4
+ * ended the closed and queued class but left the red and merged one: a merged review child keeps
+ * its folder because recordReview never calls cleanup, and a job left red when its PR merged keeps
+ * one too. Those idle folders still held the launch floor three days after the M4 fix. The same
+ * guards apply: the folder must be clean and have no commit ahead of origin/main, and a folder
+ * shared with an unfinished job (a queued fix, a running or red job) is kept. The branch is never
+ * deleted.
  */
 function dropWaitingWorktrees(board) {
   const busy = new Set(board.jobs.filter((x) => x.status === 'running').map((x) => x.worktree));
   for (const j of board.jobs) {
-    if (!['ready', 'batched', 'closed', 'queued', 'blocked'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
+    if (!['ready', 'batched', 'closed', 'queued', 'blocked', 'gate_red', 'merged'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
     const waiting = ['ready', 'batched'].includes(j.status);
     if (!waiting) {
       if (!resolve(j.worktree).startsWith(`${resolve(WT_DIR)}${sep}`)) continue;
-      if (board.jobs.some((x) => x !== j && x.worktree === j.worktree && !TERMINAL.includes(x.status))) continue;
+      // A shared folder goes only when every job on it is finished: a merged or gate_red job
+      // sharing with a queued fix keeps the folder the fix will run in.
+      const onFolder = board.jobs.filter((x) => x.worktree === j.worktree);
+      if (onFolder.length > 1 && !onFolder.every((x) => TERMINAL.includes(x.status))) continue;
       const status = sh('git', ['status', '--porcelain', '--untracked-files=all'], j.worktree, { allowFail: true });
       if (!status.ok || status.out) continue;
       if (j.status !== 'closed') {
