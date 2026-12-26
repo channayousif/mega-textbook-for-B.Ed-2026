@@ -4,26 +4,26 @@ title: crew studio_media EFMP-301 unit 1
 stage: misc
 date: 2026-12-26
 surface: agent
-model: longcat
+model: claude_crew
 feature: efmp-301
 branch: crew/efmp-301-u01-studio_media-r1
 user: crew
 command: crew studio_media
-labels: ["crew", "claude", "studio_media"]
+labels: ["crew", "claude_crew", "studio_media"]
 links:
-  spec: specs/029-notebook-studio/spec.md
+  spec: specs/content/efmp-301/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-301/crew-efmp-301-u01-studio_media-r1.misc.prompt.md
  - specs/studio/efmp-301/media-unit-01.json
- - specs/studio/efmp-301/unit-01.json
  - specs/studio/efmp-301/unit-01-topic-01-mindmap-labels.json
+ - specs/studio/efmp-301/unit-01.json
  - static/studio/efmp-301/unit-01/topic-01/mindmap.en.json
  - static/studio/efmp-301/unit-01/topic-01/mindmap.ur.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -67,35 +67,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 the worker exited without committing any change
 <<<END DATA feedback>>>
 
+
 ## Response snapshot
 
-Carried `t1-en-audio-p1` from `planned` to `qa3-pass` (NotebookLM brief, downloaded, QG1 pass on the
-source and the encoded file, Kaggle encode with a brand card and thumbnail, QG2 transcript check
-against topic 1.1, private upload `HVlPRAdqfU4`, playlist and thumbnail set, QG3 pass), and took
-`t1-en-mindmap` through the short path to `placed` with its Urdu labels file and manifest rows.
-`place-media.mjs` wrote `static/studio/efmp-301/unit-01/topic-01/mindmap.en.json` and
-`mindmap.ur.json`; `check-studio-manifest` reports 5 manifests OK. `nlm.studio` then held on its
-hourly cap, so no further NotebookLM creation was made.
+EFMP-301 Unit 1 Study Studio: English audio brief for topic 1.1 taken to `qa3-pass` (private `HVlPRAdqfU4`) and the topic 1.1 mind map placed in English and Urdu, with ledger, manifest, labels and PHR committed.
 
 ## Outcome
 
-- ✅ Impact: EFMP-301 Unit 1 Study Studio advanced: 1 audio at `qa3-pass` (private on YouTube), 1 mind map pair `placed`; 14 items remain.
-- 🧪 Tests: `npm run check:content` passed (14 gates, after `npm run build:content-status`); `node scripts/check-studio-manifest.mjs` passed; media QG1 passed on both the source and the encoded file.
-- 📁 Files: ledger, unit manifest, one mind map labels file, two placed mind map files, this PHR.
-- 🔁 Next prompts: the crew requeues `efmp-301-u01-studio_media` after the nlm.studio reset.
-- 🧠 Reflection: the audio brief came back faithful but without the Ayesha opening or the three memory hooks the approved prompt asks for, so QG2 is `pass-with-notes`; the next audio prompts should put the hooks and the opening in the first lines.
+- Impact: studio_media for EFMP-301 Unit 1 by claude_crew (attempt 3).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 6 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t1-en-audio-p1` at `qa3-pass` (private `HVlPRAdqfU4`), `t1-en-mindmap` at `placed` with EN and UR files and manifest rows.
-- Checked (local / CI / live, or "not checked"): local `check:content` and `check-studio-manifest` passed; the upload was verified with `list_videos` (private, processed, thumbnail, both playlists). CI and the 390 px embed check were not run (no build, no PR).
-- Decisions the team must respect: nothing is public; only the owner's `crew approve-studio EFMP-301 1` and `studio_publish` may publish. Media files stay in `~/studio-media`, never in git.
-- Pending / next owner: 8 audio items and 2 unit videos still `planned`, 3 mind maps and 2 study guides still `planned`; the owner's spot-check sheet comes once the unit's audio and video are all at `qa3-pass`.
-- Paperclip issues affected: none.
+- Shipped / changed: EFMP-301 Unit 1 Study Studio: English audio brief for topic 1.1 taken to `qa3-pass` (private `HVlPRAdqfU4`) and the topic 1.1 mind map placed in English and Urdu, with ledger, manifest, labels and PHR committed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - nlm.studio holds until 2026-12-26T15:06:53.877Z; 4 of 6 daily NotebookLM creations are used today, so 2 remain after the reset.
+  - `t1-en-audio-p1` is private at https://youtu.be/HVlPRAdqfU4 and belongs on the owner's spot-check sheet; the unit is not ready for `sheet` until the other 9 audio/video items reach `qa3-pass`.
+  - the audio generator skipped the memory hooks and the Ayesha opening despite the approved prompt, so the next audio focus should lead with them and say each hook aloud verbatim.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the audio generator ignored the explicit memory-hook instruction in the approved prompt.
-- Graders run and results (PASS/FAIL): check:content PASS; check-studio-manifest PASS; media-qa PASS (source and encoded).
+- Failure modes observed: 2 earlier attempt(s); see the board history
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): put the hooks in the first two sentences of the audio focus and ask the model to say each one aloud verbatim.
+- Next experiment (smallest change to try): none
