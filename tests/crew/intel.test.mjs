@@ -93,6 +93,30 @@ test('reviewSignals reads a label closed by a period, a parenthetical or a file 
   assert.deepEqual(sigs('ASSESSMENT. '), ['ASSESSMENT']);
 });
 
+test('reviewSignals strips a cycle-2 number, a category after a parenthetical and a carried report status (2026-W52 M2)', () => {
+  const messages = [
+    'N1 sources: topic-02 says the December 2014 plan listed NACTA, which dates from 2008. Correct it.',
+    'N08 accessibility: the second SVG on each topic page has no alt text. Add it.',
+    'N05 assessment/readability: RRQ 6 requires the economic concept of opportunity cost. Add it.',
+    'N7 accessibility tooling: render-inspect reported two visible image defects because the figures are lazy-loaded. Check them.',
+    'F04 (carried, now confirmed against the originals) sources: the Khan (2015) excerpt attributes a claim it does not make. Repair it.',
+    'LATEST REPORT (b150e2a1), NOT FULLY REPAIRED: fig-U2-2 still prints "MAO College (1875)". Date it to 1877.',
+  ];
+  const signals = reviewSignals({ findings: messages.map((message) => ({ message })) }, 'g3:x', 't');
+  assert.deepEqual(signals.map((s) => s.text), [
+    'topic-02 says the December 2014 plan listed NACTA, which dates from 2008',
+    'the second SVG on each topic page has no alt text',
+    'RRQ 6 requires the economic concept of opportunity cost',
+    'render-inspect reported two visible image defects because the figures are lazy-loaded',
+    'the Khan (2015) excerpt attributes a claim it does not make',
+    'fig-U2-2 still prints "MAO College (1875)"',
+  ]);
+  // Six unrelated defects must fold into six clusters, not one cluster per label.
+  assert.equal(Object.keys(foldSignals({}, signals, 'slot')).length, 6);
+  // A label-only message keeps the old fallback behaviour.
+  assert.equal(findingClause('N08 accessibility: '), 'N08 accessibility');
+});
+
 test('boardSignals drops the handoff notes of intel_distill jobs but keeps their failures (2026-11-13 C2)', () => {
   const jobs = [
     { id: 'intel-2026-11-14', stage: 'intel_distill', feedback: 'the worker exited without committing any change',
