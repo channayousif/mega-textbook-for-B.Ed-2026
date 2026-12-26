@@ -4,7 +4,7 @@ title: crew illustrate GUHQ-400 unit 4
 stage: misc
 date: 2026-12-26
 surface: agent
-model: claude
+model: claude_crew
 feature: guhq-400
 branch: crew/guhq-400-u04-illustrate
 user: crew
@@ -13,20 +13,18 @@ labels: ["crew", "claude_crew", "illustrate"]
 links:
   spec: specs/content/guhq-400/content-spec.md
   ticket: null
-  adr: history/adr/0029-gemini-agy-raster-illustration-producer.md
+  adr: null
   pr: null
 files:
  - docs/semester-4/guhq-400/unit-04/index.mdx
  - docs/semester-4/guhq-400/unit-04/topic-01.mdx
  - docs/semester-4/guhq-400/unit-04/topic-02.mdx
+ - history/prompts/guhq-400/crew-guhq-400-u04-illustrate.misc.prompt.md
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-04/index.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-04/topic-01.mdx
  - i18n/ur/docusaurus-plugin-content-docs/current/semester-4/guhq-400/unit-04/topic-02.mdx
- - specs/content/guhq-400/figures/unit-04.md
  - specs/content/guhq-400/figures/unit-04.banner.md
- - static/img/figures/guhq-400/unit-04/fig-U4-5.webp
- - static/img/figures/guhq-400/unit-04/fig-U4-6.webp
- - static/img/figures/guhq-400/unit-04/fig-U4-7.webp
+ - specs/content/guhq-400/figures/unit-04.md
  - specs/content/guhq-400/reviews/unit-04/G2/20261226T135049639Z-gates.json
  - specs/content/guhq-400/reviews/unit-04/G2/logs-20261226T135049639Z/check-bloom-bands.txt
  - specs/content/guhq-400/reviews/unit-04/G2/logs-20261226T135049639Z/check-concept-graph.txt
@@ -37,10 +35,11 @@ files:
  - specs/content/guhq-400/reviews/unit-04/G2/logs-20261226T135049639Z/check-no-em-dash.txt
  - specs/content/guhq-400/reviews/unit-04/G2/logs-20261226T135049639Z/validate-content.txt
  - specs/content/guhq-400/tasks.md
- - history/prompts/guhq-400/crew-guhq-400-u04-illustrate.misc.prompt.md
+ - static/img/figures/guhq-400/unit-04/fig-U4-5.webp
+ - static/img/figures/guhq-400/unit-04/fig-U4-6.webp
+ - static/img/figures/guhq-400/unit-04/fig-U4-7.webp
 tests:
  - npm run check:content
- - node scripts/prepare-gate-evidence.mjs guhq-400 4
 ---
 
 ## Prompt
@@ -80,29 +79,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u04-translate, translate, claude_crew) `render-inspect.mjs` was not run (the brief forbids a local build); G5 should inspect the rendered Urdu at 1280x900, 360x780 and A4 print, and carry the religious-content check in content-spec drafting note 8.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Produced and placed the three GUHQ-400 Unit 4 raster illustrations with the Gemini image producer: the two topic scenes `fig-U4-6` and `fig-U4-7` and the unit banner `fig-U4-5`. Each WebP was read back against its manifest prompt and alt text before placement. The banner placed in both `index.mdx` pages (the two halves, study on the left and conduct through the doorway on the right, read clearly separate); the topic scenes placed in the English topic files at their markers and in the Urdu mirrors with translated alt text; the manifest and banner rows moved to `placed`.
+Produced and placed the three GUHQ-400 Unit 4 raster illustrations (banner and two topic scenes) from the Gemini producer in both locales, moved the manifest rows to placed, and refreshed the G2 evidence.
 
 ## Outcome
 
-- ✅ Impact: illustrate for GUHQ-400 Unit 4 by claude_crew (attempt 1). All three planned raster figures now render in both locales; no G3/G5 state changed and no unit prose edited.
-- 🧪 Tests: `npm run check:content` 14/14 gates PASS; G2 evidence prepared at `reviews/unit-04/G2/20261226T135049639Z-gates.json` with all eight draft gates PASS.
-- 📁 Files: 22 file(s), listed above.
-- 🔁 Next prompts: crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: The first gemini batch failed `fig-U4-6` with "Gemini made no image within 240 s"; the single-row retry with `--id fig-U4-6` succeeded, so the retry route works and is worth recording.
+- Impact: illustrate for GUHQ-400 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 22 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Unit 4 illustrations placed: `fig-U4-5` (banner, EN and UR index), `fig-U4-6` and `fig-U4-7` (EN topic files and UR mirrors), all from the Gemini producer; manifest and banner rows now `placed`.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` passed and the G2 evidence gates passed; CI not run (brief forbids pushing); rendered pages not inspected live.
-- Decisions the team must respect: image bytes are accepted for pedagogy and cultural accuracy by this job, but no review gate is certified; G3/G5 and publication stay open.
-- Pending / next owner: crew lead; the G2 en-draft row now points at the new evidence file.
+- Shipped / changed: Produced and placed the three GUHQ-400 Unit 4 raster illustrations (banner and two topic scenes) from the Gemini producer in both locales, moved the manifest rows to placed, and refreshed the G2 evidence.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The Urdu alt texts for `fig-U4-5`, `fig-U4-6` and `fig-U4-7` are new prose authored by this job and have not had G5 review; check their register against the topic pages.
+  - The Gemini lane hit one 240 s no-image timeout on `fig-U4-6`; a single-row `--id` retry succeeded and no quota hold was written, so the lane needs no special handling.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: one gemini image call timed out at 240 s and needed a single-row retry; the retry succeeded.
-- Graders run and results (PASS/FAIL): check:content PASS; G2 draft gates PASS.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
