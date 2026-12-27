@@ -138,7 +138,18 @@ export function phrSignals(text, source, at) {
 // minimum in `signal` and 17 open findings never reached a cluster (2026-12-11 digest C5;
 // 2026-W50 M3). Accept a `.` or `:` after the label, an optional parenthetical, and a file locator
 // as the label, then keep the clause that follows.
-const FINDING_LABEL = /^(?:(?:[FPR]|A-)\d+(?:,?\s+(?:blocking|uncertain|advisory))?(?:,?\s+[a-z][\w-]*)?|(?:sources|pedagogy|assessment|accessibility|authority|readability|structure|language)(?:\/\w+)?|Previous finding \d+|Prior finding \d+ (?:remains|(?:partly )?unresolved)|Carry-forward prior finding \d+|P\d+ carried|[\w][\w./-]*\.(?:mdx|md|markdown|txt|json|csv|ya?ml|html?|svg|png|webp|jpe?g|gif|pdf|tsx?|jsx?|mjs|cjs|css))(?:\s+\([^)\n]{0,80}\))?[.:]\s+/i;
+//
+// The 2026-12-23 C4, 2026-12-24 C4 and 2026-12-25 C3 digests counted 19 review signals in 24 hours
+// folded into `nn sources`, `latest report (<sha>), not fully repaired` and `fn (carried...)`; the
+// reports are GPKS-402 Unit 2 and Unit 6 and GENT-401 Unit 7. Three forms were still unread: a
+// cycle-2 number (`N1 sources:`, `N08 accessibility:`), a numbered label whose parenthetical
+// precedes the category (`F04 (carried, now confirmed against the originals) sources:`) and a
+// carried report status (`LATEST REPORT (b150e2a1), NOT FULLY REPAIRED:`). Accept an `N` number,
+// a category after the label or parenthetical (one word such as `sources`, a slashed pair such as
+// `assessment/readability`, or two words such as `accessibility tooling`) and a
+// `LATEST REPORT (<sha>), <STATUS>:` prefix, then keep the clause that follows
+// (maintenance M2 of 2026-W52).
+const FINDING_LABEL = /^(?:(?:[FPRN]|A-)\d+(?:,?\s+(?:blocking|uncertain|advisory))?(?:,?\s+[a-z][\w-]*(?:\/\w+)?)?|(?:sources|pedagogy|assessment|accessibility|authority|readability|structure|language)(?:\/\w+)?|Previous finding \d+|Prior finding \d+ (?:remains|(?:partly )?unresolved)|Carry-forward prior finding \d+|P\d+ carried|(?:LATEST|PREVIOUS) REPORT \([0-9a-f]+\),\s+[A-Z ]+|[\w][\w./-]*\.(?:mdx|md|markdown|txt|json|csv|ya?ml|html?|svg|png|webp|jpe?g|gif|pdf|tsx?|jsx?|mjs|cjs|css))(?:\s+\([^)\n]{0,80}\))?(?:\s+[a-z][\w-]*)?[.:]\s+/i;
 
 /** The clause of a finding's message that names the defect, after one leading label. */
 export function findingClause(message) {
