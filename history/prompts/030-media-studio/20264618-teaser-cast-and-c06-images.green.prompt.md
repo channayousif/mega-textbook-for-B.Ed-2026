@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1359
 files:
   - scripts/media/recipes.mjs
   - scripts/media/producers/gemini-web.mjs
