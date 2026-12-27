@@ -105,8 +105,13 @@ export function buildPrompt(recipe, script, shot, locale = 'ur') {
   const placed = recipe.scene?.required && shot.layout !== 'pip';
   const place = placed && script.scene ? `${stop(script.scene.place)} ` : '';
   const spec = placed ? [shot.count && ` In the frame: ${stop(shot.count)}`, shot.end && ` The shot ends on ${stop(shot.end)}`].filter(Boolean).join('') : '';
-  return recipe.prompt.head + place + (placed ? stop(shot.visual) : shot.visual.trim()) + spec + speech + recipe.prompt.tail;
+  const cast = placed ? castIn(script, shot).filter(([, look]) => !shot.visual.includes(look)).map(([who, look]) => ` The ${who}: ${stop(look)}`).join('') : '';
+  return recipe.prompt.head + place + (placed ? stop(shot.visual) : shot.visual.trim()) + cast + spec + speech + recipe.prompt.tail;
 }
+
+/** The people of `scene.cast` that a shot names, as [who, look]: the model sees one prompt at a time, so each needs the look again. */
+const namedIn = (who, shot) => new RegExp(`\\b${who}s?\\b`, 'i').exec([shot.visual, shot.count, shot.end].join(' '))?.[0].toLowerCase();
+const castIn = (script, shot) => Object.entries(script.scene?.cast ?? {}).flatMap(([who, look]) => (namedIn(who, shot) ? [[namedIn(who, shot), look]] : []));
 
 const stop = (t) => `${t.trim().replace(/[.\s]+$/, '')}.`;
 
@@ -129,7 +134,13 @@ export function sceneFindings(recipe, script) {
   for (const s of shots) {
     if (recipe.shot_spec?.required) for (const k of ['count', 'end']) if (!s[k]) f.push(`shot ${s.n}: ${k} is required by ${tag}`);
   }
-  const texts = [['scene.place', place], ...shots.map((s) => [`shot ${s.n}`, [s.visual, s.count, s.end].filter(Boolean).join(' ')])];
+  for (const [who, must] of Object.entries(recipe.scene?.cast_must_say ?? {})) {
+    const look = script.scene?.cast?.[who];
+    const named = shots.filter((s) => namedIn(who, s));
+    if (named.length && !look) f.push(`scene.cast.${who} is required by ${tag}: shots ${named.map((s) => s.n).join(', ')} show the ${who}, and the video model sees each prompt alone`);
+    else if (look && !new RegExp(must, 'i').test(look)) f.push(`scene.cast.${who} must say ${must}`);
+  }
+  const texts = [['scene.place', place], ...Object.entries(script.scene?.cast ?? {}).map(([who, look]) => [`scene.cast.${who}`, look]), ...shots.map((s) => [`shot ${s.n}`, [s.visual, s.count, s.end].filter(Boolean).join(' ')])];
   for (const { words, why } of recipe.refuse_in_visual ?? []) {
     for (const [at, text] of texts) {
       const m = text && new RegExp(words, 'i').exec(text);

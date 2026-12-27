@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, writeFileSync } from 'node:fs';
-import { pageState, imagePrompt, taskDone, modeState, GEMINI_CDP } from '../../scripts/media/producers/gemini-web.mjs';
+import { pageState, imagePrompt, taskDone, modeState, sameImage, ANSWER_IMG, GEMINI_CDP } from '../../scripts/media/producers/gemini-web.mjs';
 import { chromeLock } from '../../scripts/media/producers/cdp-lock.mjs';
 import { IMAGE_CHANNEL, CHANNELS } from '../../scripts/media/pacing.mjs';
 
@@ -50,4 +50,14 @@ test('modeState: Chat runs work with or without a switch on the page', () => {
   assert.equal(modeState(null, false), 'ok');
   assert.equal(modeState({ pressed: 'false' }, false), 'pending');
   assert.equal(modeState({ pressed: 'false' }, false, { final: true }), 'ok');
+});
+
+test('an uploaded reference is never taken for the new picture', async () => {
+  // C06-1 dashboard.png, 2026-12-27: the reference in the chat was saved as the result.
+  assert.match(ANSWER_IMG(new Set(['a.png'])), /closest\('user-query, rich-textarea'\).*\["a\.png"\]/);
+  const { default: sharp } = await import('sharp');
+  const pic = (left, w) => sharp({ create: { width: 640, height: 360, channels: 3, background: '#f4d9c0' } })
+    .composite([{ input: { create: { width: 200, height: 200, channels: 3, background: '#d2601a' } }, left, top: 80 }]).png().toBuffer().then((b) => sharp(b).resize(w).png().toBuffer());
+  assert.equal(await sameImage(await pic(40, 640), await pic(40, 480)), true);
+  assert.equal(await sameImage(await pic(40, 640), await pic(400, 640)), false);
 });

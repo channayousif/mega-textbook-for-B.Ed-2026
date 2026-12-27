@@ -87,7 +87,8 @@
   "scene": {
    "type": "object", "additionalProperties": false, "required": ["required"],
    "description": "teaser@6: the script names one place and one object (scene). The builder repeats the place in every full-frame shot; the object is in shot 1 and in at least object_min_share of the full-frame shots.",
-   "properties": { "required": { "type": "boolean" }, "object_min_share": { "type": "number", "minimum": 0, "maximum": 1 } }
+   "properties": { "required": { "type": "boolean" }, "object_min_share": { "type": "number", "minimum": 0, "maximum": 1 },
+    "cast_must_say": { "type": "object", "description": "People whose look the script must give in scene.cast, each with a word that look must contain.", "additionalProperties": { "type": "string" } } }
   },
   "shot_spec": {
    "type": "object", "additionalProperties": false, "required": ["required"],

@@ -51,7 +51,8 @@ Use a picture where the viewer should see a situation: the hook, a real-life exa
 definitions, comparisons, questions and exam tips as they are.
 1. In the script give the line `{"type": "picture", "picture": "signal.png", "move": "in", "text": "قاعدہ", "en": "rule"}`.
    `move` is `in`, `out`, `left` or `right`. To show only the example and then come back, add `"until": "یہ قاعدہ ہے"` (words
-   said once in the line) and put the card as a second drawing: the picture ends on those words. Up to three `items` come in on the words that name them.
+   said once in the line) and put the card as a second drawing: the picture ends on those words. Up to three `items` come in on the words that name them;
+   `"place": "left"` moves them off a head that stands on the right.
 2. List it under the script's `pictures`: `"signal.png": { "point", "brief", "alt", "sha256" }`. `point` says what the
    viewer understands from it that the words alone do not give. If you cannot write it, do not draw the picture.
 3. Write the brief like a shot: place, who and how many, where each thing stands, the one action, the light. No text in
@@ -59,7 +60,8 @@ definitions, comparisons, questions and exam tips as they are.
    same people, room and car in all pictures of a video: pass the first approved image to the next with `--ref`.
 4. `node scripts/generate-illustration.mjs --lecture <key> --picture signal.png` (media hours). Look at it, record the
    hash it prints, then run the check (`check <key> --draft` while images are still missing). The hash ties the image to the script approval, and `render` refuses another file.
-   The admin page shows only the picture's name, so send the owner the images with the script.
+   The admin page shows only the picture's name, so send the owner the images with the script. Count the people, and look for
+   lettering, forehead marks and hands. For a small mark, retouch those pixels and keep the first image in `pictures/originals/`.
 5. The presenter is hidden while a picture is up. The check allows about 20 s in a row and 35% of the talk. Rewrite
    that line's `do`, because gestures are not seen. Add pictures before recording: each change reopens the approval.
 

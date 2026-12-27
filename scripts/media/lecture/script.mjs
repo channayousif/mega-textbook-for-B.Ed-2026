@@ -74,6 +74,7 @@ function pictureProblems(script, lines, draft) {
     if (!all[s.picture]) out.push(`${at}: picture "${s.picture}" is not listed under "pictures"`);
     if (l.show.some((x) => x.type === 'fullscreen')) out.push(`${at}: you and a picture cannot both fill the screen`);
     if (s.move && !['in', 'out', 'left', 'right'].includes(s.move)) out.push(`${at}: move is in, out, left or right`);
+    if (s.place && s.place !== 'left') out.push(`${at}: place is left, or leave it out for the centre`);
     if ((s.items ?? []).length > 3) out.push(`${at}: more than 3 items over a picture`);
     if (run > PICTURE_RUN_S) out.push(`${at}: pictures hide you for about ${Math.round(run)} s in a row (${PICTURE_RUN_S} at most); come back on screen first`);
     if (s.until) run = 0;

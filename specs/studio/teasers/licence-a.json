@@ -17,7 +17,11 @@
  "visual_style": "Pakistani school settings, warm daylight. Women cover their hair with a dupatta; modest dress for all. No maps, flags, emblems, scripture or readable text. The presenter speaks to the camera in shots 1 and 8; in the others an unseen woman narrator speaks and nobody on screen talks.",
  "scene": {
   "place": "The sunlit courtyard of a Pakistani government school, a rope tied between a neem tree on the left and a whitewashed wall on the right",
-  "object": "wet cloth"
+  "object": "wet cloth",
+  "cast": {
+   "teacher": "a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair",
+   "pupil": "aged about ten, boys in plain grey shalwar kameez, girls in plain white shalwar kameez with a white dupatta covering their hair"
+  }
  },
  "narrator": {
   "name": "presenter and voice-over",

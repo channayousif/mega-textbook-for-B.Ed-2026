@@ -65,7 +65,7 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sa
     {beats.map((b) => {
       const total = b.to - b.from;
       const side = b.layout === 'corner';
-      if (b.layout === 'picture') return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps)}><Fade total={total * fps}><Picture s={b.cues ? { ...b.show, cues: b.cues } : b.show} total={total} /></Fade></Sequence>;
+      if (b.layout === 'picture') return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps) + OVERLAP}><Fade total={total * fps + OVERLAP} frames={OVERLAP}><Picture s={b.cues ? { ...b.show, cues: b.cues } : b.show} total={total + OVERLAP / fps} /></Fade></Sequence>;
       return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps)}>
         <Fade total={total * fps}><div style={side
           ? { position: 'absolute', left: 640, right: 70, top: 150, bottom: 60, display: 'grid', placeItems: 'center' }
@@ -78,7 +78,10 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sa
   </AbsoluteFill>;
 };
 
-const Fade: React.FC<{ total: number; children: React.ReactNode }> = ({ total, children }) => {
+/** Frames a picture stays, fading, over what comes next, so the presenter returns under it and the screen is never empty. */
+const OVERLAP = 14;
+
+const Fade: React.FC<{ total: number; frames?: number; children: React.ReactNode }> = ({ total, frames = 9, children }) => {
   const frame = useCurrentFrame();
-  return <AbsoluteFill style={{ opacity: interpolate(frame, [total - 9, total - 1], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>{children}</AbsoluteFill>;
+  return <AbsoluteFill style={{ opacity: interpolate(frame, [total - frames, total - 1], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>{children}</AbsoluteFill>;
 };

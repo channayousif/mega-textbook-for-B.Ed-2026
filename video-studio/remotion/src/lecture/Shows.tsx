@@ -186,7 +186,7 @@ export const Picture: React.FC<{ s: Show; total: number }> = ({ s, total }) => {
   const [inn, band] = [useIn(0), useIn(0.5)]; const p = useItems(s, 1, 2);
   return <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: C.paper, opacity: inn }}>
     <Img src={staticFile(`pictures/${s.picture}`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `translateX(${x}%) scale(${scale})` }} />
-    {s.items && <div dir="rtl" style={{ position: 'absolute', top: 60, left: 60, right: 60, display: 'flex', gap: 30, justifyContent: 'center' }}>{s.items.map((it, i) => (
+    {s.items && <div dir="rtl" style={{ position: 'absolute', top: 60, left: 60, right: 60, display: 'flex', gap: 30, justifyContent: s.place === 'left' ? 'flex-end' : 'center' }}>{s.items.map((it, i) => (
       <div key={it} style={{ ...rise(p[i], 24), background: C.white, border: `5px solid ${ACCENTS[i].line}`, borderRadius: 28, padding: '0 40px 12px' }}><Ur size={56}>{it}</Ur>{s.items_en?.[i] && <En size={34}>{s.items_en[i]}</En>}</div>))}</div>}
     {s.text && <div style={{ position: 'absolute', bottom: 70, right: 70 }}>
       <div style={{ ...rise(band, 24), background: C.white, border: `5px solid ${C.teal}`, borderRadius: 32, padding: '0 70px 18px' }}><Ur size={78}>{s.text}</Ur>{s.en && <En size={46}>{s.en}</En>}</div></div>}

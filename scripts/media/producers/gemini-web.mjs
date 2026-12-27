@@ -163,6 +163,16 @@ async function fetchBytes(s, url) {
   return Buffer.concat(parts);
 }
 
+/** The first new image in Gemini's answer. An uploaded reference also shows in the chat, inside the user's own message. */
+export const ANSWER_IMG = (before) => `[...document.querySelectorAll('main img')].find((x) => x.naturalWidth >= 400 && x.complete && !x.closest('user-query, rich-textarea') && !${JSON.stringify([...before])}.includes(x.src))`;
+
+/** True when two images are the same picture, at any size: a small grey copy of each is compared. */
+export async function sameImage(a, b) {
+  const { default: sharp } = await import('sharp');
+  const [x, y] = await Promise.all([a, b].map((f) => sharp(f).greyscale().resize(32, 32, { fit: 'fill' }).raw().toBuffer()));
+  return x.reduce((n, v, i) => n + Math.abs(v - y[i]), 0) / x.length < 3;
+}
+
 /** One image. `refs` are local reference images (cast sheets) dropped with the prompt. */
 export async function geminiImage({ brief, png, aspect = '16:9 landscape', refs = [], name = 'gemini', errors, waitMs = 4 * 60e3 }) {
   const { QuotaError, UnavailableError } = errors;
@@ -176,18 +186,20 @@ export async function geminiImage({ brief, png, aspect = '16:9 landscape', refs 
     if (state === 'limited') throw new QuotaError(name, 'Gemini usage limit reached');
     const before = new Set(await s.evaluate('[...document.images].map((i) => i.src)'));
     await dropFiles(s, stageOnDavinci(refs));
-    await typeAndSend(s, imagePrompt(brief, aspect) + (refs.length ? ' Keep the character exactly as in the attached reference image(s).' : ''));
+    await typeAndSend(s, imagePrompt(brief, aspect) + (refs.length ? ' Keep the character exactly as in the attached reference image(s), but make a new picture of the scene described; never return the attached image.' : ''));
     const t0 = Date.now(); let found = null;
     while (Date.now() - t0 < waitMs && !found) {
       await sleep(5000);
       const st = pageState(JSON.parse(await s.evaluate(STATE_JS)));
       if (st === 'limited') throw new QuotaError(name, 'Gemini image limit reached');
       if (st === 'signed-out') throw new UnavailableError(name, 'Gemini is signed out in this Chrome profile (sign in on the davinci desktop)');
-      found = await s.evaluate(`(() => { const i = [...document.querySelectorAll('main img')].find((x) => x.naturalWidth >= 400 && x.complete && !${JSON.stringify([...before])}.includes(x.src)); return i ? { w: i.naturalWidth, h: i.naturalHeight } : null; })()`);
+      found = await s.evaluate(`(() => { const i = ${ANSWER_IMG(before)}; return i ? { w: i.naturalWidth, h: i.naturalHeight } : null; })()`);
     }
     if (!found) throw new Error(`Gemini made no image within ${Math.round(waitMs / 1000)} s`);
-    const dataUrl = await s.evaluate(`(() => { const i = [...document.querySelectorAll('main img')].find((x) => x.naturalWidth >= 400 && !${JSON.stringify([...before])}.includes(x.src)); const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); return c.toDataURL('image/png'); })()`);
-    writeFileSync(png, Buffer.from(dataUrl.split(',')[1], 'base64'));
+    const dataUrl = await s.evaluate(`(() => { const i = ${ANSWER_IMG(before)}; const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); return c.toDataURL('image/png'); })()`);
+    const bytes = Buffer.from(dataUrl.split(',')[1], 'base64');
+    for (const r of refs) if (await sameImage(bytes, r)) throw new Error(`Gemini gave back the reference image ${basename(r)}, not a new picture`);
+    writeFileSync(png, bytes);
     return { model: `Gemini app image (${name}, ${found.w}x${found.h})` };
   } finally {
     s?.close();

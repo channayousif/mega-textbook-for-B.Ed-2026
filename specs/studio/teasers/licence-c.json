@@ -17,7 +17,11 @@
  "visual_style": "Pakistani school settings, warm daylight. Women cover their hair with a dupatta; modest dress for all. No maps, flags, emblems, scripture or readable text. The presenter speaks to the camera in shots 1 and 8; in the others an unseen woman narrator speaks and nobody on screen talks.",
  "scene": {
   "place": "A whitewashed government primary classroom in Sindh with two tall windows on the right and wooden benches on a bare floor",
-  "object": "brass bell"
+  "object": "brass bell",
+  "cast": {
+   "teacher": "a confident young Pakistani woman teacher in a teal shalwar kameez with a white dupatta covering her hair",
+   "pupil": "aged about eight, boys in plain grey shalwar kameez, girls in plain white shalwar kameez with a white dupatta covering their hair"
+  }
  },
  "narrator": {
   "name": "presenter and voice-over",
