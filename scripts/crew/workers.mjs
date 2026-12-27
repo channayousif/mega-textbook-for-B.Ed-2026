@@ -100,7 +100,8 @@ export const CLAUDE_CREW_ROUTING = Object.fromEntries(
 
 export function claudeCrewRouting(stage, env = process.env) {
   const key = String(stage || '').toUpperCase();
-  return env[`CREW_CLAUDE_CREW_MODEL_${key}`] || env.CREW_CLAUDE_CREW_MODEL || CLAUDE_CREW_ROUTING[stage] || CLAUDE_CREW_ROUTING.default;
+  // Max mode (maxmode.mjs) uses the per-stage table, so the global one-model override does not apply.
+  return env[`CREW_CLAUDE_CREW_MODEL_${key}`] || (env.CREW_MAX_MODE === '1' ? '' : env.CREW_CLAUDE_CREW_MODEL) || CLAUDE_CREW_ROUTING[stage] || CLAUDE_CREW_ROUTING.default;
 }
 
 /** `family` is the model family; review stages never use the author's family. */
@@ -446,11 +447,11 @@ export function resetMinutes(text, now = Date.now()) {
  * and not of an excluded family. Returns null when none is eligible, so the job
  * waits while jobs of other stages keep flowing.
  */
-export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {} }) {
+export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {}, extra = [] }) {
   const chain = STAGES[stage]?.chain;
   if (!chain) throw new Error(`unknown stage ${stage}`);
   const now = Date.now();
-  for (const name of chain) {
+  for (const name of [...chain, ...extra.filter((n) => !chain.includes(n))]) {
     const w = WORKERS[name];
     const h = health[name] || {};
     if (h.state === 'down') continue;

@@ -51,6 +51,7 @@ import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUs
 import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
+import { parseMaxArgs, startMax, stopMax, expireMax, parallelLimit, waivedFamilies, poolExtras, describe as describeMax } from './maxmode.mjs';
 import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { DECISIONS_URL } from './links.mjs';
@@ -935,7 +936,7 @@ function launch(board, j, worker) {
   console.log(`launched ${j.id} on ${worker}`);
 }
 
-function excludedFamilies(board, j) {
+function excludedFamilies(board, j, control = {}) {
   const of = STAGES[j.stage].reviewOf;
   if (!of) return [];
   if (of === 'parent') {
@@ -949,7 +950,7 @@ function excludedFamilies(board, j) {
   // A re-review after a repair also excludes the repairer: it must not check its own fixes.
   // An owner waiver (`waiveFamilies` on the job, set only on the owner's written word) lifts the exclusion for
   // the named families; the review stays advisory and the human G3 sign-off (ADR-0019) is unchanged.
-  const waived = new Set(j.waiveFamilies || []);
+  const waived = new Set([...(j.waiveFamilies || []), ...waivedFamilies(control)]);
   return [...new Set([...(producers.length ? producers : ['anthropic']), ...more.flatMap(producedBy)])].filter((f) => !waived.has(f));
 }
 
@@ -987,6 +988,11 @@ function resourceHold(control, events, queued) {
 function launchQueued(board, health, control, events) {
   const running = board.jobs.filter((j) => j.status === 'running');
   const busyUnits = new Set(board.jobs.filter((j) => ['running', 'gate_red', 'pr_open', 'ready', 'batched'].includes(j.status) && j.stage !== 'fix').map(unitKey));
+  const endedMax = expireMax(control);
+  if (endedMax) events.push('max mode ended: normal limits are back');
+  const maxOn = !!control.maxMode;
+  if (maxOn) process.env.CREW_MAX_MODE = '1'; else delete process.env.CREW_MAX_MODE;
+  const slots = () => parallelLimit(MAX_PARALLEL, control, { memMb: memAvailableMb(), diskMb: diskFreeMb(), minMemMb: MIN_FREE_MB, minDiskMb: MIN_FREE_DISK_MB });
   const queue = queueOrder(board, control);
   if (resourceHold(control, events, queue.length)) return 0;
   let launched = 0;
@@ -1020,7 +1026,7 @@ function launchQueued(board, health, control, events) {
   if (open) queue.sort((a, b) => rank(a) - rank(b));
   for (const j of queue) {
     const onLane = isLaneStage(j.stage);
-    if (!onLane && textRunning() >= MAX_PARALLEL) continue;
+    if (!onLane && textRunning() >= slots()) continue;
     if (OUTSIDE_SERVICE_STAGES.includes(j.stage) && !open) continue;
     if (j.stage === SOCIAL_STAGE && load('control').social !== 'on') continue; // switched off after queueing: wait
     let pick = null;
@@ -1057,7 +1063,7 @@ function launchQueued(board, health, control, events) {
         continue;
       }
     }
-    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [], lastStart });
+    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j, control), avoid: j.avoid || [], lastStart, extra: onLane || OUTSIDE_SERVICE_STAGES.includes(j.stage) ? [] : poolExtras(Object.keys(WORKERS), control) });
     if (!worker) { if (onLane) waits[j.id] = `no worker free (${STAGES[j.stage].chain.join(', ')} busy or cooling)`; continue; } // waits; other stages keep flowing
     const where = pick ? ` on lane ${pick.lane}${pick.producer ? ` (producer ${pick.producer})` : ''}` : '';
     if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}${where}`); running.push({ worker, stage: j.stage, lane: pick?.lane }); if (WORKERS[worker].minGapMin) lastStart[WORKERS[worker].account || worker] = Date.now(); if (pick) busyLanes.add(pick.lane); continue; }
@@ -1904,7 +1910,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1931,6 +1937,14 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     }
     if (v === 'metrics') return metricsTable(crewMetrics(board, decisions, { days: Number(arg) || 7 }));
     if (v === 'doctor') { const r = spawnSync(process.execPath, [join(ROOT, 'scripts/crew/doctor.mjs')], { encoding: 'utf8', timeout: 180000 }); return (r.stdout || r.stderr || 'crew doctor gave no output').trim(); }
+    if (v === 'max') {
+      const a = parseMaxArgs(arg);
+      if (a.error) return refuse(a.error);
+      if (a.action === 'status') return describeMax(control);
+      if (a.action === 'off') { stopMax(control); return 'max mode off: normal limits and the normal reviewer rule apply from the next tick.'; }
+      startMax(control, { ms: a.ms, waive: a.waive, via });
+      return `${describeMax(control)}. Resource floors still apply, so it never overrides low memory or disk. G3/G5 sign-off stays with you.`;
+    }
     if (v === 'pause') { control.paused = true; return 'paused: running jobs finish, no new jobs start. "crew resume" restarts.'; }
     if (v === 'resume') { control.paused = false; return 'resumed: queued jobs start at the next tick (within 15 min).'; }
     if (v.startsWith('priorit')) {
