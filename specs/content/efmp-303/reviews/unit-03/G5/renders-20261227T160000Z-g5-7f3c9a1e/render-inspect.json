@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-303",
+  "unit_no": 3,
+  "locale": "ur",
+  "base": "https://textbook.com.pk",
+  "route": "/ur/semester-2/efmp-303/unit-03",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U3-1",
+    "fig-U3-2",
+    "fig-U3-3",
+    "fig-U3-4",
+    "fig-U3-5",
+    "fig-U3-6",
+    "fig-U3-8",
+    "fig-U3-9",
+    "fig-U3-10"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "fig-U3-2.ur: text \"‫پانچ سالہ اور سالانہ منصوبوں کے ذ\" overlaps the wordmark",
+    "fig-U3-2.ur.dark: text \"‫پانچ سالہ اور سالانہ منصوبوں کے ذ\" overlaps the wordmark",
+    "fig-U3-6.ur: text \"‫استعمال: پانچ سالہ منصوبے، قومی خ\" overlaps the wordmark",
+    "fig-U3-6.ur: text \"‫استعمال: اسکول کی بہتری، مقامی پر\" overlaps the wordmark",
+    "fig-U3-6.ur.dark: text \"‫استعمال: پانچ سالہ منصوبے، قومی خ\" overlaps the wordmark",
+    "fig-U3-6.ur.dark: text \"‫استعمال: اسکول کی بہتری، مقامی پر\" overlaps the wordmark"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-27T16:04:35.788Z"
+}
