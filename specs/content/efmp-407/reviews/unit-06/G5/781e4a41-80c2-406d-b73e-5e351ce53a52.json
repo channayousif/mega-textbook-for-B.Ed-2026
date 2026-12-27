@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-407",
+  "unit_no": 6,
+  "stage": "G5",
+  "disposition": "revise",
+  "reviewer_id": "agent:claude",
+  "author_run_id": "commit:c23fdbe582aad6ad9c28bc3b97b1d904e7fdc013",
+  "reviewer_run_id": "781e4a41-80c2-406d-b73e-5e351ce53a52",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-12-27T22:37:00Z",
+  "completed_at": "2026-12-27T22:53:44.061Z",
+  "skill_digest": "b59ac0fcfe67bc4d2cebd6993ddbac56e1cc2d1e9eda55228b6d128e5dcabab8",
+  "input_manifest": {
+    ".claude/agents/g5-reviewer.md": "b63596b668dd8814fc7b34d59326171f7c789b8dc4e631e30c2c19fe05f2c68a",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g5.md": "5d910d072fad1d7453fde7bae84b7ca5486b2afe115a2090612d5f093ced5026",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b387e3b1eb57ea14f2235c7818508a5d09f5be3c6a6adcc32fbeeae040c7c60d",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "57cb7c1833d82819a3cb674823c9d4d56ca457071b4cefc2e065cb6b8e2b6350",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-3/efmp-407/course-overview.mdx": "fa8d666b933c5cc8da528038bd3ad666a0177460fa57d731e05a3dcb1d08ab34",
+    "docs/semester-3/efmp-407/unit-06/index.mdx": "09765575555c1fe2aab6f684abef83fdd847cabe36ea7294ccbb6cb21b84dfd4",
+    "docs/semester-3/efmp-407/unit-06/topic-01.mdx": "8a3fab2780a0b3c50e8d198cdf6887b5278e8584fb1dc5678cb4a9f886c52f2c",
+    "docs/semester-3/efmp-407/unit-06/topic-02.mdx": "49cbbda82f31f709984c8c93e82595c7b62758265f0034dc64d0c5dd02995756",
+    "docs/semester-3/efmp-407/unit-06/topic-03.mdx": "5c8afea59c417a326d514b0e5bbbf8309204d03fc07ccd26ac04fa60648491f6",
+    "docs/semester-3/efmp-407/unit-06/unit-assessment.mdx": "e0b77b8392193f12beb5955367e115c4135845c51e007a71b41fd11fbc67a50b",
+    "docs/semester-3/efmp-407/unit-06/unit-teacher-notes.mdx": "828089534ee8920edc8925db093e197478acb125426f902d96e8ddd7827008b4",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/index.mdx": "e59c1415a749fc8d99ac717fef73a0aa9291a0a08a9b4b16848e37a2d7ddbc2b",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-01.mdx": "b855b2ff535241dea8da858e49dc980a71362ed81dd3a09878c082afab72de37",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-02.mdx": "a28ad945cd0c113545515677e0dc66f9ca36d4cd63ce164a894343e3bce19964",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx": "fd2339b92f28fa79fc98f3bbeda378025b8bdeac52f5d975d3ce566e3acd42ca",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/unit-assessment.mdx": "6d1a93225b7017d9ac26b6ceaa16e7950d5b120b4629e0bf3eb3b8de36f458ed",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/unit-teacher-notes.mdx": "2aca6a0787793a32117d378c6a70577e6d70a34dfbf2a0ea30fb345722575f52",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "a1aabb0770a9b2c5b42bd2348136c894155334f72b742e7ee199fa0674401d6e",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "c347c1221f3375824b7cb819977d31ebcad010684f5a73d7b60dd4195d4d9323",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "d2882563ba852697dfbeb75d7620dcbb02cc914d11ac095f353d0b8573baa10e",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/efmp-407/authoring/unit-06.md": "f61a2f7ab70a2d696e02815771c18e884ef706ece1d0566a2d550b1a0f1fc725",
+    "specs/content/efmp-407/concepts/unit-06.md": "4facf8cf3d395c14b28ab17cee0b57a964120c2924823e33f3ff81932f91015c",
+    "specs/content/efmp-407/content-spec.md": "f759fb39fa4da766b3d5b8fa92dd6c903865a9d87d9baa985e7c345a4a1e6b84",
+    "specs/content/efmp-407/coverage/unit-06.md": "fbd5a21f4e5e49595220203ed5ffaadf15bae01f5afe681d5390e7409a197c10",
+    "specs/content/efmp-407/figures/unit-06.banner.md": "cea8e9c07f84de9a0286586d73e5358b4b40ce9da288bdeac4324cd48fa0dc9a",
+    "specs/content/efmp-407/figures/unit-06.illustration-notes.md": "bd42dbaf4a4488ac744cfb43da33c365c84786fee090148af977e90c2b5b608b",
+    "specs/content/efmp-407/figures/unit-06.md": "9bf8e7618c80d1f54211d20a4dc2e8b5ee19b1195fbab5e901fefe3d48a50888",
+    "specs/content/efmp-407/sources/texts/delmas-burbano-2011.md": "a23c34fe8ae485847c258e4e96fbf0071a692ebdf3b83ed8b5a3dbc3c8470cca",
+    "specs/content/efmp-407/sources/texts/pakistan-halal-act-2016.md": "583b4201e04bd2ac3bba834b522b35fa14722fe7ac54d21c03c471ddc9a90c39",
+    "specs/content/efmp-407/sources/unit-06.md": "2b55fed64725b3ed85c75fcf783f2bd5fcfaba32e430966c4795305e4445dac0",
+    "specs/content/style-guide.md": "1ebc9f46c5df216f27b626f77644e3f1f97ea6907890ce45755c63ca667f588d",
+    "specs/content/terminology.csv": "18c49d46f0bc9a5cb06fd7547a45acbca54606fd33213dc9e193888706992ca4",
+    "static/img/figures/efmp-407/unit-06/fig-U6-1.dark.svg": "2e32cc5718a3a0eab4d0c88723d23b2febf6f85930328d40510ab29332fde4c0",
+    "static/img/figures/efmp-407/unit-06/fig-U6-1.svg": "baa5ecd275cc294a488c7de2a0d5c3a1714d294c88a2c22d1c889f0f97bfadc6",
+    "static/img/figures/efmp-407/unit-06/fig-U6-1.ur.dark.svg": "a7cfb1aa31a041557e63e8158ff475d4e9bdbf743042f0650c3fc62279595dee",
+    "static/img/figures/efmp-407/unit-06/fig-U6-1.ur.svg": "b32db68028d7eabc324fc21e8d83667b1fa65af94ca831b535b26548a68a64e4",
+    "static/img/figures/efmp-407/unit-06/fig-U6-2.dark.svg": "594003ae3008364ca086606fa102843d9866952e1c548e8025eb5a1566e2c6ec",
+    "static/img/figures/efmp-407/unit-06/fig-U6-2.svg": "b4d464e1eeb53f169a2e482cb57b89a797019a2dd4b378e806367ca06e635c48",
+    "static/img/figures/efmp-407/unit-06/fig-U6-2.ur.dark.svg": "0014bb6113c09ecd81226dd7b5ce8fe5cc386386843c994d8c3b89420dd9f5d2",
+    "static/img/figures/efmp-407/unit-06/fig-U6-2.ur.svg": "d6e8252ba81752911a95251d8fb677388ad1897ef7ed71f44bb261ab535ee16d",
+    "static/img/figures/efmp-407/unit-06/fig-U6-3.dark.svg": "3d7c9faa8a8aa74f943d719016b6a67815583ffcd91aa2bf99578a57aa7d1b90",
+    "static/img/figures/efmp-407/unit-06/fig-U6-3.svg": "0bab70d100ec9359f4f938632d081861a204545ef374ac2555c48ff7eb01b9aa",
+    "static/img/figures/efmp-407/unit-06/fig-U6-3.ur.dark.svg": "7e3e2ce3054f927aaf99aa7b019e089d2a15805fc78a2c06395929a3962f021a",
+    "static/img/figures/efmp-407/unit-06/fig-U6-3.ur.svg": "38508ac5ce0db7816b20b54a0af9847839ca9bdb47bb01fd847f1ffc3366cf14",
+    "static/img/figures/efmp-407/unit-06/fig-U6-4.dark.svg": "1a35f7a98ab410f839bcd1c35e50445805c8eee81e1f0c8bc20587a43e4d8bff",
+    "static/img/figures/efmp-407/unit-06/fig-U6-4.svg": "9dc38358640e7dda0788708367e45cb03f1acb9d14b90c9d7b76bcd8139b66f5",
+    "static/img/figures/efmp-407/unit-06/fig-U6-4.ur.dark.svg": "12deba299f54efb772083850ece883af9bd62b9663cc40b80b2016bbcbf6c7a3",
+    "static/img/figures/efmp-407/unit-06/fig-U6-4.ur.svg": "16ca496b0c7e1dac7eea2811fdd5cc0538f47e54a36cb1076b5a87c5835bfa3d",
+    "static/img/figures/efmp-407/unit-06/fig-U6-5.dark.svg": "2243f4089a46b8ed3c740461d878bbd4cc70e112cd75cacc9a5a7cb4d22fc70e",
+    "static/img/figures/efmp-407/unit-06/fig-U6-5.svg": "25d0b0acd2791d19eee2ae430fb68938f1213c68f312f57848ec72788e09461f",
+    "static/img/figures/efmp-407/unit-06/fig-U6-5.ur.dark.svg": "acd44b9d5d4c81ea578ea7a68043615fba0ac1fcfd96fbd4ecad2416e130d0d5",
+    "static/img/figures/efmp-407/unit-06/fig-U6-5.ur.svg": "a9e753cd9a7a8ca7eca64230d4b06b2de2451ded03ad395edfa3591fbb7cf793",
+    "static/img/figures/efmp-407/unit-06/fig-U6-6.dark.svg": "872b591d5e4106dfb52254f44545da43bc93794482596a7ef79fca4c389d0e3a",
+    "static/img/figures/efmp-407/unit-06/fig-U6-6.svg": "56219db3769fa31e0c103419eb4b6f43d0e809601074c0ba2271cd31a87111a7",
+    "static/img/figures/efmp-407/unit-06/fig-U6-6.ur.dark.svg": "04466a565932b6249035818df31afe03647264d4f7976a2f16c6f2d9416ca4d0",
+    "static/img/figures/efmp-407/unit-06/fig-U6-6.ur.svg": "04e0aa65eef68ab8f89ff1af0f0acf9fab7c01b0132495cfc338e37d5f314d70",
+    "static/img/figures/efmp-407/unit-06/fig-U6-7.webp": "68f3d52937d298bd8aa841f36b278c436004205f3ca9c5bcf5287ea0f11921b0"
+  },
+  "g3_report": "specs/content/efmp-407/reviews/unit-06/G3/20261227T142212Z-g3-desk-7b4fda79.json",
+  "reviewed_commit": "3f654d73f6a089e20dcb42c41ce4848834fb91fe",
+  "rendered_input": {
+    "deployed_sha": "3f654d73f6a089e20dcb42c41ce4848834fb91fe",
+    "host": "https://textbook.com.pk",
+    "browser": "chromium 149.0.7827.0",
+    "views": [
+      "desktop 1280x900",
+      "narrow 360x780",
+      "A4 print emulation 794px (measurements, --no-pdf)"
+    ]
+  },
+  "rulings": {
+    "D-2026-0119": "bd6b9fe1855ecfe917be168cce9e60cbe4b9275ca37670cac85ae85208e804ad"
+  },
+  "supersedes": [],
+  "cycle": 1,
+  "limitations": [
+    "A4 print inspected by measurement only (--no-pdf per job brief); no print image.",
+    "Source texts were not re-opened except the ECCHR excerpt for S1; English source support was verified at G3 and the Urdu claims were checked for retained meaning against the English."
+  ],
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/index.mdx front matter clo_refs SLO:EFMP-407-6-1, SLO:EFMP-407-6-2 = docs/semester-3/efmp-407/unit-06/index.mdx",
+        "specs/content/efmp-407/reviews/unit-06/G3/20261227T142212Z-g3-desk-7b4fda79.json (G3 pass; 29/29 English-side digests identical to manifest.json)",
+        "specs/content/efmp-407/content-spec.md (bound, unchanged)"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "fail",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-02.mdx:71 vs docs/semester-3/efmp-407/unit-06/topic-02.mdx:71",
+        "specs/content/efmp-407/sources/texts/ecchr-2020-rina.md:13 (\"refused to sign before deadline\")",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md S1"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md coverage table",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/index.mdx ## اکائی کے نتیجہ ہائے تعلم (5 outcomes)",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/unit-assessment.mdx topic mapping paragraph (MCQ/RRQ 1-4, 5-7, 8-10; ERQ 1-5)"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/assessment-solutions.md",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/unit-assessment.mdx ## جوابات اور نمبر دہی کی رہنمائی (10/10 MCQ keys match blind solve; RRQ4 = 8 months)",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:105 vs docs/semester-3/efmp-407/unit-06/topic-03.mdx:105 (S2)"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/render-inspection-notes.md",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq-badge.png",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/n-assess-0.png",
+        "src/css/custom.css:1273,1275"
+      ]
+    },
+    {
+      "id": "completeness",
+      "status": "pass",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md coverage table and numbers list",
+        "static/img/figures/efmp-407/unit-06/fig-U6-1..6.ur.svg labels vs EN",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/unit-teacher-notes.mdx vs docs/semester-3/efmp-407/unit-06/unit-teacher-notes.mdx"
+      ]
+    },
+    {
+      "id": "semantics",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md S1-S5",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-02.mdx:71",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:41",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:105"
+      ]
+    },
+    {
+      "id": "terminology",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md ## Terminology bank and S3, R3",
+        "specs/content/terminology.csv (no consumption entry; Environment = ماحول)",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-01.mdx:79",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:41"
+      ]
+    },
+    {
+      "id": "register",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md ## Register R1-R3",
+        "specs/content/style-guide.md ## UR register rules (v4.7)",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-01.mdx:125-128",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-02.mdx:79,103,107-110",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:57-58,114-117"
+      ]
+    },
+    {
+      "id": "rtl",
+      "status": "fail",
+      "evidence": [
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/render-inspection-notes.md",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq-badge.png",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq3-6.png",
+        "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t01-top.png"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "S1 semantics/sources: i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-02.mdx:71 «اٹلی میں ثالثی RINA کے مجوزہ معاہدے پر دستخط کیے بغیر ختم ہوئی» reads as \"ended without signatures on RINA's proposed agreement\", turning the agreement into RINA's proposal and dropping who refused. EN 71 and the ECCHR excerpt (sources/texts/ecchr-2020-rina.md:13) say RINA did not sign. Repair: «اٹلی میں ثالثی ختم ہو گئی، اور RINA نے مجوزہ معاہدے پر دستخط نہیں کیے (ECCHR, 2020)۔»",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S2 semantics/assessment: i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:105 check item 2 asks why a conscious consumer «اگلے ہفتے ایسا کیوں نہیں کر سکتا» (cannot), while EN 105 says \"may buy ethically one week and not the next\" (flexibility, Szmigin et al. 2009). The item steers to inability. Repair: «سمجھائیں کہ باشعور صارف ایک ہفتے اخلاقی خریداری کیوں کرتا ہے اور اگلے ہفتے شاید نہ کرے۔»",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S3 semantics/terminology: i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/topic-03.mdx:41 «صرف اکثر خاندان کے لیے ذمہ داریوں سے تشکیل پاتا ہے» (EN 41 \"Consumption is often shaped by obligations to our families\"): at the head of the sentence «صرف» reads as \"only\". The unit uses «صرف» for both \"only\" (topic-01:83, 127; unit-assessment:22) and \"consumption\". Repair this sentence, e.g. «خریداری کے فیصلے (consumption) اکثر خاندان کی ذمہ داریوں سے بنتے ہیں».",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "Term decision for the owner: \"consumption\" has no entry in specs/content/terminology.csv. «صرف» is the Urdu economics word but collides with «صرف» = only (S3); «استعمال» or «کھپت» are everyday alternatives. Related: «ماحول سے جڑا صرف» for \"contextual consumption\" clashes with the bank term Environment = «ماحول». Not changed by this review; propose to the owner before the register rewrite.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "R1 register (style guide v4.7, D-2026-0119): the English term in brackets at first use per topic is missing throughout; the only bracketed English in the six UR pages is «فیئرٹریڈ (Fairtrade)» (topic-03:75). Missing e.g. green economy, social equity, linear/circular economy, sustainable consumption, immediate/contextual consumption (topic-01), greenwashing, internal CSR (topic-02), ethical consumerism, conscious consumers, behavioural spillover (topic-03). Full list in specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "R2 register (neutral address): masculine forms where EN is neutral: all 12 self-assessment lines («سکتا ہوں», topic-01:125-128, topic-02:107-110, topic-03:114-117; model unit EFMP-301 U4 uses «سکتا/سکتی ہوں»), topic-02:79 «میں کیا جانچ سکتا ہوں؟», topic-02:103 «پھر وہ ... رائے قائم کرتا ہے» (EN \"that person judges\"), topic-03:57-58, index «استاد ... مدد دے سکتا ہے», and fig-U6-5.ur.svg / fig-U6-5.ur.dark.svg start box «میں کچھ خریدنا چاہتا ہوں».",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "R3 register: the unit is in the pre-v4.7 academic-plain register (translated 2026-11-07); literal calques such as «ماحول سے جڑا صرف» (topic-01:79), «محرک کوئی کسوٹی نہیں» (topic-01:66), «اجتماعیت پسند ملکوں» (topic-02:45), «تشکیل پاتا ہے» (topic-03:41) need the everyday-Urdu rewrite that v4.7 schedules after the English review passes (G3 passed 2026-12-27). Every fact, number and hedge was found intact and must stay so.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "R-B1 rtl/accessibility (rendered, live SHA 3f654d73f): on /ur/.../unit-06/unit-assessment the MCQ number badge covers the first word of every Urdu stem (MCQ 1 «UN» for «UNEP», MCQ 2 hides «خطی», MCQ 3 «توانائی», MCQ 4 «لاڑکانہ», MCQ 5 «خیرات», MCQ 6 «(2011)»); see specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq-badge.png, d-assess-mcq3-6.png, n-assess-0.png. Cause: src/css/custom.css:1273 pads the left physically while the badge (1275) sits at inset-inline-start. Repair outside this unit's files: padding-inline-start: 3.25rem; padding-inline-end: 1rem. Affects every Urdu inline MCQ list, so it belongs to a site job.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "R-B2 rtl: at 360px the option key «الف» wraps into «ال» / «ف» (specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/n-assess-0.png); .self-check__key min-width 1.4rem (src/css/custom.css:1279). Suggest white-space: nowrap.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "R-A1 rtl: Latin citations ending in \"n.d.\" display as «(.UNEP, n.d)» and «(.Ellen MacArthur Foundation, n.d)» inside Urdu sentences (specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t01-top.png, d-t01-mid.png). 61 Urdu files carry the pattern; a corpus-level LTR isolate around citations is the fix, not a unit edit.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "S4: i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/index.mdx prerequisite «وصول شدہ رقم» (received) for EN \"amount charged\"; suggest «بل کی رقم».",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "S5 smaller shifts: topic-01:45 «ثابت نہیں ہوتا» weaker than EN \"is not what the ILO's modelling shows\"; topic-02:55 «ہدایت دی» weaker than EN \"required\"; unit-assessment RRQ 7 «معتبر سند» for EN \"valid certificate\"; topic-02 mixes «ثبوت» and «شہادت» for \"evidence\" beside «قطعی ثبوت» = proof.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/efmp-407/unit-06/index.mdx key_terms lists generic terms (Memory, Attention, Learning, Rubric) rather than this unit's terms; no reader impact.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Print: render-inspect ran with --no-pdf as the job brief requires, so A4 print was checked by measurement only (clippedElems=0, all print figures fit). topic-01 fig-U6-2.ur.svg measured w=2 in print emulation (lazy-load; it renders correctly on desktop and at 360px). Print appearance of that figure is unverified.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "G3 dependency: the accepted G3 is a human sign-off desk record (CMY, 2026-12-27) with no detached signature; its 29 English-side digests match this manifest exactly. The automatic G5 acceptance path needs a signed G3 report, so this report could not be accepted automatically even with a pass.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Provenance: the job supplied translator provenance commit:c23fdbe582aad6ad9c28bc3b97b1d904e7fdc013 (banner illustration, also edited the UR index). The Urdu mirror itself came from 2dac4b2ff (Codex GPT-6, PHR history/prompts/006-content-pipeline/20261158-efmp-407-unit-06-urdu-mirror.misc.prompt.md); UR SVG labels last changed in 89751596f. This reviewer (Claude, session 781e4a41) authored and translated none of these bytes.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/render-review.log"
+    },
+    {
+      "name": "figures:variants:check",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/figures-variants-check.log"
+    },
+    {
+      "name": "check:svg-style",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-svg-style.log"
+    },
+    {
+      "name": "measure-figure-text (12 .ur SVGs)",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/measure-figure-text-ur.log"
+    },
+    {
+      "name": "measure-figure-text --ci-fonts (12 .ur SVGs)",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/measure-figure-text-ur-ci-fonts.log"
+    },
+    {
+      "name": "build:content-status + check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-content.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/assessment-solutions.md": "da917744ef8e7f45baeb486a7435d14c91cd6f85069484f9527dd0fc6054f980",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-content.log": "2832d91ae57608190062f49c0bdf1af7c8ec8b85bfa05d05f3c9c163e5907c51",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-depth-gate.log": "33ba0df000dbc497bf92e69ece7082ca212944b0911185b325e52db8adc533a9",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-docs-sync.log": "7193fb1e05bcbab35e54426f79474feff42008e41a86e68817607966d49e176b",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-figures.log": "c924c05ed9d969bd798627389b7bab6c34cf17677ae91f6174718d21d7cea09c",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-no-answer-keys.log": "8412a3be2e43f7d85e2e81ae1b0269ecdbe7d052883583722b875b736ebc5a77",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-no-em-dash.log": "05a1f84d5a26605f7e2ff55fa08eb850e52c01a820e35d0013644e50e6c12db4",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/check-svg-style.log": "6f198698f5b2b538c81c5a1d9595363013ada103b44fffc83a7453ec73a9729a",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/figures-variants-check.log": "92237b58c7a5547e0fd66ae6a818648b620711ea562ae11d2748d908d20dc6ca",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/measure-figure-text-ur-ci-fonts.log": "793d4532cfed2ebc6fa79168629400771ebc1edfe074c58804df75abb724da07",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/measure-figure-text-ur.log": "971b3645cc1e97c15163246246c4da92f15f593aaf324550dee767ad64da8ecc",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/render-review.log": "951fdd5e04cc2711b5eb4b6c9988623430a6298e69532eb50c8254607f088c07",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/logs/validate-content.log": "ab18e1bd76c487365070ead46c21a3790355173b73ef103361684fd75d438928",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/manifest.json": "93063bc109acdb292471c70a42fd5884a5aa51b04fdda336c9cdb9b775a9d2b7",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/paired-comparison.md": "a3753519a6a1eb4253b02a590dc6776e16cc8e06dd7f4a1d3a1a138421bd1644",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/render-inspection-notes.md": "b16f7204db9a4806bc17e08385031760e1fd992f043f8a4ec086590a154cb730",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq-badge.png": "01016cc35889029e4509599021f0f46569841a636336e1b47c63aaf23a4ce985",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-mcq3-6.png": "2699c49ccaca26a5cbba745d5a945aa2ae7dd7889d607a11062f292c7257a8fe",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-assess-top.png": "7a80df5331731e3c44f88b4f605302938e5f9496328015208ff3900b68bcfab6",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t01-fig2.png": "a0505343abd938ece7b150d352a1f007dad3fdcb1207a286ea6f522fce1c887e",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t01-mid.png": "16e334d685a7923e44e354075a300718d6edbf169b30ee2f75f6474cd8285711",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t01-top.png": "b811809fbaa1187c90fd328c767ac672724a308bb299c12ea43eecd847674106",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/d-t03-fig6.png": "8a8a6e8c4b727c21ea9cbb8584200c77ab77538b8682ef098b8ffee0e6c4ec8d",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/n-assess-0.png": "2a05557d8e409125865118739143899aa891eb211b5c5a960cc6fd51418a5f96",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/n-assess-1.png": "57a6ecfaae527f74a3220d6bd03bc669d4150882a7c56569c5a109a08f5303fa",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/crops/n-t01-top.png": "ffec938d6d3b4ae7c4d2f475017f13cce4f14d99794baf8157eac3e0afa33fd8",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-index.png": "195da9c4e4a498ff506811de5fbb66c8333b5fb790e5e0e7c340125874435e6b",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-topic-01.png": "5534922e2f057fcb9a067e45ae3bf58e0887bfbbacbc51e9baeef5b07f750795",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-topic-02.png": "05799167278b2259a1ad0da7063167ece9612c641932363f9c5ea3c9a31415e8",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-topic-03.png": "61ae99c33511e1c2bbbeb1d2adc5209ca9e5294e09a0ff49680f2a54a9ad5a2e",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-unit-assessment.png": "96ca0c35e3b8f897b4c6227c0220a8daff0f59c35f9e9b0213d2f50ecfbd8ebb",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/desktop-unit-teacher-notes.png": "3ae507e3e2e39758c8fbfa9618c5af0abd11ed913a769e26f409776226a627bb",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-index.png": "f04b390989e8a5262090c17f41b3ce4380cbfaa0f414ea2741ba8f6ed40963d1",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-topic-01.png": "636b4874682590290df919508f59cf9e5c4ffdaca41002a147a982194a17e232",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-topic-02.png": "3bb029be326fd32878afa49aa7c9078f0dea68948b4254406888df2c6e950f83",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-topic-03.png": "f2231d3ef8ff73b90a6fb3d0945fd2955125bc2a597d1208d207de1c7a95d5b6",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-unit-assessment.png": "8fb63010b33fb88705efefc95eb0637ad048c6409585942406de9c83f887783c",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/narrow360-unit-teacher-notes.png": "85192b3366004f2a064f756a73ed830c67a7bc90e34ce6a6053a6d265fbe8c03",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/render-inspect.json": "c3a10392d04d5e299102b2f9a93e3bff96800fc0a7dc237d2a89d006a8897075",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/renders/render-inspect.log": "b7d82f05dfbf80dde3c07148d9d48b03a3042f1dee312c26123e5477fee25117",
+    "specs/content/efmp-407/reviews/unit-06/G5/781e4a41-80c2-406d-b73e-5e351ce53a52/summary.md": "b47ec197947e61247ed3ee5b9712c2770817a2ba7a7c7657e472bea123861160"
+  }
+}
