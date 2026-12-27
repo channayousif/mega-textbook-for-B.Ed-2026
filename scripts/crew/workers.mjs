@@ -170,10 +170,12 @@ export const WORKERS = {
   // free-limit error reach the log (without it the CLI retries silently and the job looks hung).
   // QUOTA POOLS: the free models share ONE unpublished usage limit (a third-party test on 2026-10-23: every
   // free model answered "Free usage limit reached" at once, and switching models did not help), so
-  // rotating through free models adds no capacity. The one exception is SubQ Savant, which the docs give
-  // "its own daily request limit". So there are exactly two workers, each its own health and cooldown:
-  // `opencode` on the shared pool (DeepSeek V4.1 Flash, zero retention, no training) and `opencode_subq`
-  // on the separate one. Only models whose terms do not train on prompts are allowed (OPENCODE_ALLOWED);
+  // rotating through free models adds no capacity. The one exception was SubQ Savant, which the docs gave
+  // "its own daily request limit"; Opencode retired it (2026-W52 M1, digest 2026-12-25 C1), so the subq
+  // lane now runs hy4-flash-free on the shared pool. The two workers remain because each still keeps its
+  // own health and cooldown, so a refusal on one lane does not cool the other.
+  // `opencode` (DeepSeek V4.1 Flash, zero retention, no training) and `opencode_subq` (HY4 Flash).
+  // Only models whose terms do not train on prompts are allowed (OPENCODE_ALLOWED);
   // never the stealth or Nemotron trial models. Free models come and go: when one is retired, set
   // CREW_OPENCODE_MODEL or CREW_OPENCODE_SUBQ_MODEL (`opencode models | grep opencode/`).
   opencode: {
@@ -188,9 +190,9 @@ export const WORKERS = {
   },
 };
 export const OPENCODE_MODEL = process.env.CREW_OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free';
-export const OPENCODE_SUBQ_MODEL = process.env.CREW_OPENCODE_SUBQ_MODEL || 'opencode/subq-savant-1.4-free';
+export const OPENCODE_SUBQ_MODEL = process.env.CREW_OPENCODE_SUBQ_MODEL || 'opencode/hy4-flash-free';
 /** Free models whose terms (docs.opencode.ai, 2026-12-22) do not train on prompts. */
-export const OPENCODE_ALLOWED = ['opencode/deepseek-v4.1-flash-free', 'opencode/hy4-flash-free', 'opencode/subq-savant-1.4-free'];
+export const OPENCODE_ALLOWED = ['opencode/deepseek-v4.1-flash-free', 'opencode/hy4-flash-free'];
 const opencodeCmd = (model) => (prompt) => ['opencode', ['run', '--auto', '--print-logs', '--log-level', 'ERROR', '-m', model, prompt]];
 WORKERS.opencode.cmd = opencodeCmd(OPENCODE_MODEL);
 WORKERS.opencode_subq.cmd = opencodeCmd(OPENCODE_SUBQ_MODEL);
@@ -303,8 +305,11 @@ export const QUOTA_RE = /rate.?limit|quota|usage limit|session limit|weekly limi
  * account" and agy "UNAUTHENTICATED (code 401)" spent all attempts of 3 jobs). 2026-12-04: agy's
  * "Eligibility check failed ... not eligible for Antigravity" and its headless sign-in prompt
  * ("authentication timed out") spent all three attempts of 14 jobs in one night.
+ * 2026-W52 M1 (digest 2026-12-25 C1): Opencode's retired-model refusal
+ * ("ProviderModelNotFoundError: Model not found: opencode/subq-savant-1.4-free") did not match, so
+ * every opencode_subq launch burned an attempt instead of cooling the worker and refunding it.
  */
-export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out/i;
+export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelnotfounderror|model not found:/i;
 
 /**
  * An exhausted IMAGE quota (agy's Gemini image model), reported by scripts/generate-illustration.mjs
