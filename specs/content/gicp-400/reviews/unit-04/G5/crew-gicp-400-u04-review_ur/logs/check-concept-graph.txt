@@ -1,0 +1,8 @@
+$ npm run check:concept-graph
+2026-12-27T15:53:48Z
+
+> bed-mega-textbook@0.1.0 check:concept-graph
+> node scripts/check-concept-graph.mjs
+
+✓ Concept graph is consistent (coverage, no orphans, acyclic, resolvable prerequisites, assessment linkage).
+exit_code=0
