@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "course_code": "GQUR-301",
+  "unit_no": 10,
+  "stage": "G5",
+  "disposition": "escalate",
+  "reviewer_id": "agent:claude-crew",
+  "author_run_id": "commit:29aea63f7ce0d1435272d5fead72e930d2e1f3c5",
+  "reviewer_run_id": "35ecbce9-7357-4b0b-8252-5a60453df39b",
+  "model": "LongCat-2.6-Flash-Preview",
+  "started_at": "2026-12-27T17:30:00Z",
+  "completed_at": "2026-12-27T17:52:15Z",
+  "skill_digest": "b59ac0fcfe67bc4d2cebd6993ddbac56e1cc2d1e9eda55228b6d128e5dcabab8",
+  "g3_report": "specs/content/gqur-301/reviews/unit-10/G3/20261227T142212Z-g3-desk-ffb98474.json",
+  "rulings": {
+    "D-2026-0001": "bfd5624024eb20bb942f84aa16e29fdb18bb0afd93455f00a066a8c3878f379d",
+    "D-2026-0119": "bd6b9fe1855ecfe917be168cce9e60cbe4b9275ca37670cac85ae85208e804ad"
+  },
+  "input_manifest": {
+    ".claude/agents/g5-reviewer.md": "b63596b668dd8814fc7b34d59326171f7c789b8dc4e631e30c2c19fe05f2c68a",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g5.md": "5d910d072fad1d7453fde7bae84b7ca5486b2afe115a2090612d5f093ced5026",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b387e3b1eb57ea14f2235c7818508a5d09f5be3c6a6adcc32fbeeae040c7c60d",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "f1cdf7c0f3d027badef7b2ee7a264efb4240f24762f684f7a3a9a0ce143f7502",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-2/gqur-301/course-overview.mdx": "518f10afdab81fefaf6a5885c2d3b787ed93cdf2b38902f49f4a529717592ae9",
+    "docs/semester-2/gqur-301/unit-10/_category_.json": "f33d87e47899c208d7f65602f688e0fad32ab0b0c27995fc2699e96fad94d8ba",
+    "docs/semester-2/gqur-301/unit-10/index.mdx": "fc51dae297b33b3901f928bd67964a0c1c867d0f05c397f57f697634743a950c",
+    "docs/semester-2/gqur-301/unit-10/topic-01.mdx": "d6d1d9e9b672425840f617344b141286d27564d2a9660006ed8bf6a51049b661",
+    "docs/semester-2/gqur-301/unit-10/topic-02.mdx": "d9d226f5efc888bf0e3cc6cf8bfe6f740132d80bf9c886af10748e1b63ba73f8",
+    "docs/semester-2/gqur-301/unit-10/unit-assessment.mdx": "0228408aed0b6355f5ce1dab4f098bffc8bfb6daf4c5ca098c5f157e2745912f",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/_category_.json": "546b1f2b740db469146f2c5424ba9ade6b969e57116502313143acefa004fa8d",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx": "4b660517b7a343f2f78d51f7ae4c25560e0444242db0e8237325db0b6ec101b2",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx": "6dd09573343994a98fa49ab7cb1d438d347dab0bfd17c2941691858c29f3a44f",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx": "025e348f40ff5c27ac185fb51674f27bf95e667230b345870f020359353fada4",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx": "224cae27811c01df238b1104f10e0d873a126568c46f394f51508845a6ab3f83",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "a1aabb0770a9b2c5b42bd2348136c894155334f72b742e7ee199fa0674401d6e",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "c347c1221f3375824b7cb819977d31ebcad010684f5a73d7b60dd4195d4d9323",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "d2882563ba852697dfbeb75d7620dcbb02cc914d11ac095f353d0b8573baa10e",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gqur-301/concepts/unit-10.md": "e74fbdae7892642163078fc6311daacf0645056034dae78f4e115a037499a717",
+    "specs/content/gqur-301/content-spec.md": "280df988a6d22328492a6e56a4a13e622723fc7a47909106135fe673463d0f77",
+    "specs/content/gqur-301/coverage/unit-10.md": "6664965e1084e1c63565e654cf5f3d961378a8775b844944a57b765d5e504a83",
+    "specs/content/gqur-301/figures/unit-10.banner.md": "d39e280ce6fa1b2f9a87fb9ffafdcaef8e54b89a1b9d5841a7fb7b01a37138b8",
+    "specs/content/gqur-301/figures/unit-10.md": "5f8e5ff17bbd3489308f5e38dfc73dac9ba9e17c1ec2137e53329b6218c9748c",
+    "specs/content/gqur-301/intake-2/evaluation.md": "50d9291f96dec50930fbb586f52689517bf067fdeb61537b89410965a7faa0e9",
+    "specs/content/gqur-301/intake-2/manifest.json": "b354a9a2e70df05d260d4ab5a19cb51957aec4131360727219f2bd5117f593a3",
+    "specs/content/gqur-301/intake-3/evaluation.md": "9ce7c3ca9d6935d717f15fe278e4644e170fa0aa25072cfc902792f27d61ee35",
+    "specs/content/gqur-301/intake-3/manifest.json": "91bb8a03506ea9c577877134105aedbabaab1a2d1fef68dc3e0c68a6292dda18",
+    "specs/content/gqur-301/sources/texts/lane2023.md": "87718470f09075da941680da4e586e38b8972b7b9d917b41f75cb80ba58c340c",
+    "specs/content/gqur-301/sources/unit-10.md": "7efe7168692e0978cc79b9603784c6b507d094c620915ff63644c9f85ff6e406",
+    "specs/content/style-guide.md": "1ebc9f46c5df216f27b626f77644e3f1f97ea6907890ce45755c63ca667f588d",
+    "specs/content/terminology.csv": "18c49d46f0bc9a5cb06fd7547a45acbca54606fd33213dc9e193888706992ca4",
+    "static/img/figures/gqur-301/unit-10/fig-U10-1.dark.svg": "33c44b30d49be64c152bba4c693902773d8962e6f8912bcb9fe15c555720dc1e",
+    "static/img/figures/gqur-301/unit-10/fig-U10-1.svg": "ba6972a2a5c72c07cb2a4953cd36568f3790867552db72482077190d66b82178",
+    "static/img/figures/gqur-301/unit-10/fig-U10-1.ur.dark.svg": "ffcab52dc19f522aef1f04753d9092de15ef800764cd4f5118948dd0218dc68b",
+    "static/img/figures/gqur-301/unit-10/fig-U10-1.ur.svg": "3e07266da5442d282c9bef58ddb094f232a303a75d070c965dc17272cfd7930b",
+    "static/img/figures/gqur-301/unit-10/fig-U10-2.dark.svg": "c656e1a033efbc096b5be8dc011e5af4996c3be220d9de7ff930c701bbc6eec2",
+    "static/img/figures/gqur-301/unit-10/fig-U10-2.svg": "43bcdab744fe9c4de922973b88b97d8434f5d3eea5e93766df8686b90e6bde4a",
+    "static/img/figures/gqur-301/unit-10/fig-U10-2.ur.dark.svg": "603dc12345d55dbc11b340a7d7af16ddc27fbdc42ce2b59244f5f4064e0d18d5",
+    "static/img/figures/gqur-301/unit-10/fig-U10-2.ur.svg": "4fc3ffe4851ca181363c55ba5178c59fb821d8a6178ccf03b47d3fabafc0bb2c",
+    "static/img/figures/gqur-301/unit-10/fig-U10-3.dark.svg": "602b5e58207dda383cb3f967d35eb70f37349ed4afe1fd7ca58850c63a9160e4",
+    "static/img/figures/gqur-301/unit-10/fig-U10-3.svg": "06865cc3b65b8f129a5e950659c42e34840b8ce7ba628b9ad5502e044defacf4",
+    "static/img/figures/gqur-301/unit-10/fig-U10-3.ur.dark.svg": "ad452b2f2d3b72e7ef6473bcec7e92719e2d954b4eccb9611b1fa9ddd35a1d24",
+    "static/img/figures/gqur-301/unit-10/fig-U10-3.ur.svg": "47208809bfc8e8b788401c3944a6c18c5b02f0ce1c67f33af7a62fee94d0f94d",
+    "static/img/figures/gqur-301/unit-10/fig-U10-4.dark.svg": "d0fa21d7ab1f7fd74bf44b97be03f707bf2644e3045e488423d3ea8cacc9250f",
+    "static/img/figures/gqur-301/unit-10/fig-U10-4.svg": "db8011cf90f9f337edb4e31b0454c6a54588528eea65e815c8ac21a02bac0cc2",
+    "static/img/figures/gqur-301/unit-10/fig-U10-4.ur.dark.svg": "c50e960466756d0a3190c9586fdf8b9e10348daa3e03a257e78c2ff74db96267",
+    "static/img/figures/gqur-301/unit-10/fig-U10-4.ur.svg": "0f5c01f831ed9da9b31d9d28b2e4a7cd446e57b9c68ef6290d38aed66fa855e7",
+    "static/img/figures/gqur-301/unit-10/fig-U10-5.webp": "34782787ffd7e9a3b961f8c2f6f4c17cce21acea810866dda1668c906029a38e",
+    "static/img/figures/gqur-301/unit-10/fig-U10-6.webp": "10269da343f23166d4fd9a852a2dace6a5372827d062e0d2a77a4e3fa48addf8",
+    "static/img/figures/gqur-301/unit-10/fig-U10-7.webp": "51e7422e79d81448292a4cac90475cd7bf510b0ff88f6391f2b91a4f63b3e136"
+  },
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gqur-301/content-spec.md#unit-10",
+        "Scheme-and-Course-guides/extracted-text/2nd 2026.txt (Chapter 10)",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx#L38-L44",
+        "specs/content/gqur-301/reviews/unit-10/G3/20261227T142212Z-g3-desk-ffb98474.json"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gqur-301/sources/unit-10.md",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L31",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L55",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L32",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L59",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L76",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L91",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L138-L139"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gqur-301/coverage/unit-10.md",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L43-L61",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L30-L91",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx#L32-L135"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "pass",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx#L28-L135",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx#L139-L227",
+        "docs/semester-2/gqur-301/unit-10/unit-assessment.mdx#L213-L303",
+        "Independent solve: MCQ A/B/C/C/B/B/B/A/B/B; RRQ 6 0.20/0.40/0.30/0.10; RRQ 7 1.30; ERQ 2 1.20; ERQ 3 10; ERQ 4 2.12 and 0.36"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "unverified",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-01.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-02.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-01.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-02.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-unit-assessment.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log",
+        "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/wordmark-bbox-check.log",
+        "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur.log",
+        "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur-ci-fonts.log"
+      ]
+    },
+    {
+      "id": "completeness",
+      "status": "pass",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx",
+        "Heading parity: index 5/5, topic-01 13/13, topic-02 14/14, unit-assessment 9/9; figure IDs and table line counts match"
+      ]
+    },
+    {
+      "id": "semantics",
+      "status": "pass",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx#L36 vs docs/semester-2/gqur-301/unit-10/index.mdx#L23-L29",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L31 vs docs/semester-2/gqur-301/unit-10/topic-01.mdx#L38-L43",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L45-L51 vs docs/semester-2/gqur-301/unit-10/topic-01.mdx#L62-L76",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L42 vs docs/semester-2/gqur-301/unit-10/topic-02.mdx#L55-L61",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L87 vs docs/semester-2/gqur-301/unit-10/topic-02.mdx#L127-L135",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/unit-assessment.mdx#L23-L24 vs docs/semester-2/gqur-301/unit-10/unit-assessment.mdx#L21-L38"
+      ]
+    },
+    {
+      "id": "terminology",
+      "status": "pass",
+      "evidence": [
+        "specs/content/terminology.csv",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx#L13-L25",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L31",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L45",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L55",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L32",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L76",
+        "specs/content/gqur-301/concepts/unit-10.md"
+      ]
+    },
+    {
+      "id": "register",
+      "status": "pass",
+      "evidence": [
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/index.mdx#L36-L57",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L21-L100",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-02.mdx#L22-L111",
+        "Everyday Urdu, short sentences, no gendered address; تشخیص names assessment and جانچ names an ordinary check"
+      ]
+    },
+    {
+      "id": "rtl",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-01.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-02.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-01.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-02.png",
+        "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log",
+        "static/img/figures/gqur-301/unit-10/fig-U10-3.ur.svg",
+        "Nastaliq legible, bidi punctuation and numerals correct, mirrored figure panels and RTL table order"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "uncertain",
+      "resolved": false,
+      "location": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log",
+      "message": "RENDER-REVIEW FALSE POSITIVE (accessibility). The mandatory render-review command exited 1 with four defects: fig-U10-1.ur, fig-U10-1.ur.dark, fig-U10-2.ur and fig-U10-2.ur.dark report a text-over-wordmark overlap. The check at scripts/render-inspect.mjs:382 tests only that the text right edge passes the wordmark left edge and that the vertical ranges overlap; it never tests the wordmark right edge. Because the Urdu wordmark is left-aligned at x=12, every note on the same line is flagged. Measured boxes: fig-U10-1.ur note x=263.8..516.2, wordmark x=12..104.4 (159.4px horizontal gap); fig-U10-2.ur note x=482.9..760, wordmark x=12..104.4 (378.5px gap). scripts/measure-figure-text.mjs, which uses full rectangle intersection, exits 0 for all eight Urdu SVG variants with and without --ci-fonts, and the desktop PNGs show a clear gap. No content repair is requested. The tool check needs an RTL-aware fix or owner adjudication before a pass can be recorded."
+    },
+    {
+      "id": "F2",
+      "severity": "advisory",
+      "resolved": false,
+      "location": "specs/content/gqur-301/concepts/unit-10.md",
+      "message": "UNBANKED CORE TERMS (terminology). The unit five core concept labels are consistent and correctly glossed in English on first use, but they are not in the frozen terminology bank: تصادفی متغیر (random variable), منفصل تصادفی متغیر (discrete random variable), مسلسل تصادفی متغیر (continuous random variable), احتمالی تقسیم (probability distribution), متوقع قدر (expected value). They are recorded as proposals in specs/content/gqur-301/concepts/unit-10.md and the translation handoff. Owner ruling is required; the bank was not edited."
+    },
+    {
+      "id": "F3",
+      "severity": "advisory",
+      "resolved": false,
+      "location": "specs/content/gqur-301/reviews/unit-10/G3/20261227T142212Z-g3-desk-ffb98474.json",
+      "message": "G3 DEPENDENCY STATUS (authority). The accepted G3 dependency is the owner sign-off desk report specs/content/gqur-301/reviews/unit-10/G3/20261227T142212Z-g3-desk-ffb98474.json, the last matching tracker row. Its input_manifest matches the current English inputs exactly (99 of 99 digests). It is a human desk report with reviewer_id CMY and no Ed25519 detached signature, so the automated acceptReport path cannot verify it; this report cites it as the dependency and records the limitation."
+    },
+    {
+      "id": "F4",
+      "severity": "advisory",
+      "resolved": true,
+      "location": "i18n/ur/docusaurus-plugin-content-docs/current/semester-2/gqur-301/unit-10/topic-01.mdx#L138-L139",
+      "message": "HAQ (1984) BIBLIOGRAPHIC-ONLY (sources). The Urdu Further reading retains the English disclosure that Haq (1984) is a guide-listed bibliographic reference, not a consulted full-text source, matching D-2026-0001. No substantive Urdu claim relies on it."
+    },
+    {
+      "id": "F5",
+      "severity": "advisory",
+      "resolved": false,
+      "location": "static/img/figures/gqur-301/unit-10/fig-U10-1.ur.svg",
+      "message": "FIGURE NOTE CLEARANCE (advisory). The Urdu note in fig-U10-1.ur sits at y=386 against the English y=366, and in fig-U10-2.ur at y=396 against the English y=360, reducing clearance above the wordmark. The measured boxes show no horizontal collision and the glyphs do not touch, so this is cosmetic; a future figure polish could raise the notes to the English baselines."
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/validate-content.log"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-depth-gate.log"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-figures.log"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-no-em-dash.log"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-no-answer-keys.log"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-docs-sync.log"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 1,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log",
+      "rendered_input": "a87c4d9c65aade4c88c0fba7783f82e2fb6cda05 (deployed SHA, equal to HEAD; unit diff empty)"
+    },
+    {
+      "name": "measure-figure-text",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur.log"
+    },
+    {
+      "name": "measure-figure-text-ci-fonts",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur-ci-fonts.log"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-content.log"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gqur-301/reviews/unit-10/G5/prep-35ecbce9-7357-4b0b-8252-5a60453df39b/manifest.json": "44b300ba19d65426437a62d1dd1c676813f5626de3796ff9054fa55082c7a1d7",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/build-content-status.log": "f5af7047d9efc866e3b8f0325ba2741ee8f1183f9d27d53246fc336d5e19be2b",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/validate-content.log": "0753463dcc4f70bfeed270f5eb8accdfb2113670791fc90775ea247c275de426",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-depth-gate.log": "b0c4eeaa24613853bc7dd1124721c3576b9c2ea0d83d804bb98a47c646579f2f",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-figures.log": "3d8e7e0311cc402d8ef731bc62cfd8efd8bb72907261a2ec1da4ed2ea4db7c3a",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-no-em-dash.log": "f94465f4c88bd3c3db4d995e7757fc7f08feae27e57c724a2eaafc8499ec2fe6",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-no-answer-keys.log": "f0ee94ebd65616731e5bb449760adcd16748423a49a96661d83133eac1ba81ee",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-docs-sync.log": "388691a97d7539a857dafad859d26a639e67f09402e7f0c242b4a09e4b62049b",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-content.log": "0c1cdf60ce2eb278d0343811867443db578d3da600a9a11bb2a14b47f033f79c",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log": "b3f65d14f1825b0a31d71fe49c8df68f84d5dfc63cadf12789bd565723e93d06",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur.log": "3a6c528016e7f35fc9449d039e832d27f5f6b518b5417d8e61089bc48dc6ccfa",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/measure-figure-text-ur-ci-fonts.log": "49d20f8cf022a5600d9d031ebc02295d094ceee659b774eb148212f04c434b85",
+    "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/wordmark-bbox-check.log": "67c79a1f69a4e6b9de7e88055e8cc8e6113b777070883c42cded1c2943977634",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-index.png": "6ad5f8ac6d627007d3c023a7e782be0274f8431a237d69faab2ea8395c118afa",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-01.png": "aeb2914cee0a96170fd428973fe488c368fb758cc8ee21d944e0d242754c5e8e",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-02.png": "d463463ca4aebc1f3436a0205569a62652a7b9d4ae80df42cd61b01d9805e73d",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-unit-assessment.png": "0d3e62ad8d65da67315fd80fbe93f5262fb4361fceea755ecfb7cf807b218a97",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-index.png": "8a2e6c2fca28648f8d43b164e8b9d5941f0852694202d25700b03029829fadd8",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-01.png": "a20f5f632db474d5444235e302144a8009acf8247f78337577b4e1318ee0dc10",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-topic-02.png": "4bcd7ba78c5e9c899b8fc41908fa2f5fc94fd39ef30c8622e0ca2bbf70616578",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/narrow360-unit-assessment.png": "948bf6922d12e076e1e8abc9f4a854eddfdab8507ae8a69866710b8aadc1987e",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/render-inspect.json": "50a653c103e84178b49c1e7cb23c324a18cd187862d8cd4a0a0d248c086aa6f9",
+    "specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/render-inspect.log": "c42908370f8bb6ebb85fd6dc434ea8ce009ce9c8f86c935ead40ed9b246a463b"
+  }
+}
