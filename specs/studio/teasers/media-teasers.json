@@ -6308,11 +6308,17 @@
    "id": "licence-a",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-28",
+     "note": "approved in the board-direct session after the cast was added"
     }
    },
    "clips": [
@@ -6400,6 +6406,62 @@
       "by": "claude",
       "notes": "Head covered, modest dress, three fingers raised, no text, camera marks, maps or flags; speech matches (QG2 0.94, digit 1 heard as the word). Notes: the teacher lip-syncs on camera although the line was meant as voice-over, and wears light blue instead of teal."
      }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-12-27T19:52:40.175Z",
+     "artifact_id": "2fff5d08-227f-48d2-9089-fe470ee77eed",
+     "media_id": "2fff5d08-227f-48d2-9089-fe470ee77eed",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-2-t2.mp4",
+     "sha256": "9ba196e2a074e1f074f945e19b82b72ebaf2ace3317ac69c0192bbaa5a103cb1",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مسئلہ انتظار صرف ایک سیکنڈ کا تھا رو کی ریسرچ ٹیچرز امومرن اتنا ہی رکھتے ہیں",
+      "missing": [
+       "عموما"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Claude QG2",
+      "notes": "Read at 12 frames. Teacher in teal, hair covered by a white dupatta; four pupils; the girl half raises her hand and lowers it, as written. Speech matches (QG2 0.94). Notes: the two girls wear no dupatta, as the girl in shot 1; the cloth hides the teacher face for about the first 4 s, so start the cut late."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-27T20:00:11.467Z",
+     "artifact_id": "c58debd0-da6f-434e-bd2f-3de2c06c15ed",
+     "media_id": "c58debd0-da6f-434e-bd2f-3de2c06c15ed",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-4-t1.mp4",
+     "sha256": "f342ad52d46dabd2354911d3d61f8c1be451272ce3d639f6fbb77f29e8b68efd",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "زیادہ بچے بولے اور جواب لمبے ہو گئے رو کو بھی تین سیکنڈز پر یہی ملا",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Claude QG2",
+      "notes": "Read at 8 frames. Four pupils at the start, the girl in a white dupatta, hands go up one after another, cloth swings; no text or camera marks. Speech matches (QG2 1.0). The push-in leaves three pupils in frame at the end."
+     }
     }
    ],
    "history": [
@@ -6435,6 +6497,10 @@
      "state": "scripted",
      "at": "2026-12-27T16:03:44.598Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.742Z"
     }
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32"
@@ -6444,11 +6510,17 @@
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-28",
+     "note": "approved in the board-direct session after the cast was added"
     }
    },
    "clips": [],
@@ -6485,6 +6557,10 @@
      "state": "scripted",
      "at": "2026-12-27T16:03:45.750Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.872Z"
     }
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94"
@@ -6494,11 +6570,17 @@
    "id": "licence-c",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-28",
+     "note": "approved in the board-direct session after the cast was added"
     }
    },
    "clips": [],
@@ -6535,6 +6617,10 @@
      "state": "scripted",
      "at": "2026-12-27T16:03:46.859Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.982Z"
     }
    ],
    "script_sha256": "b6e072f5e375dfb4d4f68e2a71c19abedf99ff2122d2e1f1096be9ecca711a5b"
