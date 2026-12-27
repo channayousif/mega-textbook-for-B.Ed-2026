@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "course_code": "GICP-400",
+  "unit_no": 4,
+  "stage": "G5",
+  "disposition": "revise",
+  "reviewer_id": "agent:g5-reviewer",
+  "author_run_id": "commit:c244062b261cd2544bca0b4d8581a164873f96f1",
+  "reviewer_run_id": "6be58322-7738-4da5-a966-bd97e057cb44",
+  "model": "claude-opus-5-6",
+  "started_at": "2026-12-27T15:53:11Z",
+  "completed_at": "2026-12-27T16:09:54.907Z",
+  "skill_digest": "b59ac0fcfe67bc4d2cebd6993ddbac56e1cc2d1e9eda55228b6d128e5dcabab8",
+  "input_manifest": {
+    ".claude/agents/g5-reviewer.md": "b63596b668dd8814fc7b34d59326171f7c789b8dc4e631e30c2c19fe05f2c68a",
+    ".claude/skills/review-unit/SKILL.md": "b926449d6efbae19221960dfc576d7b658dd5279e1a910ad180f30656896d1e1",
+    ".claude/skills/review-unit/references/g5.md": "5d910d072fad1d7453fde7bae84b7ca5486b2afe115a2090612d5f093ced5026",
+    ".specify/Course_guides_and_Scheme/300 Quantitative_Reasoning_I.docx": "580d82f52836f84a419abf2d827f3f227d657b3cc57b168567b4971c57eb18c6",
+    ".specify/Course_guides_and_Scheme/Applications of Information and Communication Technology (ICT).pdf": "0ab2d8e6b150cb6dac6408219b02d4757a77f567339cecf48147d8c9d4cc736a",
+    ".specify/Course_guides_and_Scheme/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    ".specify/Course_guides_and_Scheme/EFMP-301Education Psychology PTGR.docx": "12507c278b57cbd7c15e087737eba2447f7e1a435a374425bf339116a483e74b",
+    ".specify/Course_guides_and_Scheme/EFMP-302 Teaching Profession.pdf": "1770a578c077d0c47e92c918457efa345008b504504d7ecdf5557cfb80b34af4",
+    ".specify/Course_guides_and_Scheme/Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GENG-300 Functional English Outline.docx": "20edfd96da7e7b6411aa68e9c70f096301c20bf49d347116428293c6fdb3a7c1",
+    ".specify/Course_guides_and_Scheme/GNAS-401_Environmental_Science.docx": "cd3f04802d5b6710f60f906bcaa8b2ad53181de8ab7684dd54bf74bfbbf5f09f",
+    ".specify/Course_guides_and_Scheme/README.md": "523226653bbfbfb3ae05f53a6cd1f747fcd6355489648ba157823e6a8a05f17c",
+    ".specify/memory/constitution.md": "b387e3b1eb57ea14f2235c7818508a5d09f5be3c6a6adcc32fbeeae040c7c60d",
+    "Scheme-and-Course-guides/1st 2026.pdf": "1b5cec010d7ce1dda2c2ac302759cf2a2f3b2e0ee314c5990d66e9658a2c4bdf",
+    "Scheme-and-Course-guides/2nd 2026.pdf": "f0e2612d534e5dcfb2f8ea8a7127da6dbb1a66c55d0cd76cf458de5251b92025",
+    "Scheme-and-Course-guides/3rd 2026.docx": "b48be210462e6517ee4ce5ff8840113d8c82e7f42df8a7a944eededf1ed2c82d",
+    "Scheme-and-Course-guides/3rd 2026.pdf": "f0de34d0a166d0306afbb87aaca2caa58a077ca6024b26e192b6aa02e09eb028",
+    "Scheme-and-Course-guides/4TH SEMESTER.docx": "213fc7b89a9e35a58009dca508e0644e1272d242a98642c8793e4b0a8ceb8013",
+    "Scheme-and-Course-guides/5TH SEMESTER.docx": "b4857ee06f5954653560548038fb1de68bcbdc8de747fa0389e24938446e31fa",
+    "Scheme-and-Course-guides/6TH SEMESTER.docx": "8961dcf7ac4d479318e61e1ad777be37591eaa658474fee4c99462ab2f9e37a3",
+    "Scheme-and-Course-guides/7TH SEMESTER.docx": "06595f906795846bf315f7ffec71de4779520a69aa0c17b32b984cc07ff1bf07",
+    "Scheme-and-Course-guides/8th 2026.docx": "a2523865c091c83aa41c2b50ef794756bd37afc804d24858faec2d83e9f08423",
+    "Scheme-and-Course-guides/B.Ed (4-Year) 2025-2.docx": "74c9552f4aa27f3ecb414b8a351e2800393311342c31e36d1bf324357f57f233",
+    "Scheme-and-Course-guides/B.Ed 4 Year 2026 revised after board.docx": "d0e69ae3d5b4a230619d4767db717fe5a87ee0ccaa1c784df8a726cd71ad6ba8",
+    "Scheme-and-Course-guides/B.Ed 4 Year board.docx": "ca441fbf7bb56357e187f2d1e9df45c29e5a8d58c099997bced079af171cf635",
+    "Scheme-and-Course-guides/extracted-text/1st 2026.txt": "c253584626a1e0ddd48fe997cd2def7ccb3691630fcbc6852f9445ee0e46c244",
+    "Scheme-and-Course-guides/extracted-text/2nd 2026.txt": "358f5fcdb2bd91bc97bd28ecc0348d746a66f148f74a3f91904f0204f9eed098",
+    "Scheme-and-Course-guides/extracted-text/3rd 2026.txt": "a2fceaf32122c844af083ca9a9ca9555664a733ae86661d0943641bbfcbe819d",
+    "Scheme-and-Course-guides/extracted-text/4TH SEMESTER.txt": "eaf3b79d1a0bbf84ae6620b33b3acc954863e72ee12cfe7bb85ce01098388793",
+    "Scheme-and-Course-guides/extracted-text/5TH SEMESTER.txt": "d231fdabbd76ca3ee7195e063834ffb450217b34b091a1ef7f1e18d77f48e749",
+    "Scheme-and-Course-guides/extracted-text/6TH SEMESTER.txt": "12836c78b60729799c579686dd3030493a6191902559146e0086ceedec597f73",
+    "Scheme-and-Course-guides/extracted-text/7TH SEMESTER.txt": "a271329ba2a99b188f28ec3847b215fb94692c254ffadf855d30cb376c8f8213",
+    "Scheme-and-Course-guides/extracted-text/8th 2026.txt": "fc0af2099de540290643d0481b63dcf96bb65b8bcdb3f78a274f1e0d5dce5805",
+    "Scheme-and-Course-guides/extracted-text/B.Ed (4-Year) 2025-2.txt": "a5b1d2dd460118f9fa0162cf286aeafaea80beeac0d93c5f7dc8bfba2b4a7a88",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year 2026 revised after board.txt": "cc79bb0d1e8efde2a0f45a1882f3078029ae9a824b4ee09dca53934d0b59438c",
+    "Scheme-and-Course-guides/extracted-text/B.Ed 4 Year board.txt": "25f1bc71f5c94e19433e81ca8d2eaa9d48148a80203fb6f1023df9d3d75f8b4a",
+    "Scheme-and-Course-guides/extracted-text/README.md": "0078fab5db65c7cca6c266b8beab50d94c3d143e35a68c561a431604ed43fdce",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ChildDevpt_Sept13-1.txt": "cf312035ddc05c13fdfdd0c4e3a37a7b698b65abcccdfdc7ec251ec878ffb3eb",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomAssess_Sept13.txt": "377c95d6e1133b8f1a268a3795489e197136a5c286155c1014594a90c1c9b9b3",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/ClassroomMgmt_Sept13.txt": "d853d4109122e3e980888cf42a59ecea1f91683fb7e6644e762a6d443646f6a0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/EduPsy_Sept13.txt": "9bc73f506ed83838e817f28480aee958998afc448d3c629bdc50b68cae924069",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/FoundationsEd_Sept13.txt": "05622befc9188b359485b533e173d81466f58d8d53dd55981c6606f0bc0780e0",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/MethodsTeaching_Sept13.txt": "3792815056b86dd6abcb1eeca6b419d114d11f11245d5090db5ceecf70009efd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/SchoolCommTeacher_Sept13.txt": "18ba317f9f970239d382c72826216985c226c6178778d0c38f17dd0c521ea1fd",
+    "Scheme-and-Course-guides/extracted-text/course-guides-2025/TestDevEval_Sept13.txt": "121570dd292f775ad9b2052ee906c6318962e33d7c2bfff3e2d5882f457143cc",
+    "catalog/courses.json": "37ef2085bd3cfce1d47db8ee24ef8a0d1859ed7670eb6a689d4221f6bcd6c264",
+    "contracts/category.schema.json": "fe9c0e9379b1e3b5899aee1eb392bfcd43cd433b7d14ee4161a81608619874c9",
+    "contracts/content-spec-frontmatter.schema.json": "35f9e9a5a20e4a9aa350878ddbb96c500409d1ca5d69570e38f4b7c1f6175cd4",
+    "contracts/course-overview.schema.json": "c504ceb1e79cea1334713dac57f40cd19c7debaf2fe8786d5c1a6e9e72475fed",
+    "contracts/course-review.schema.json": "c38ffdddae710f7b452e461ad2732be524f57d42eab901b27995c4d8a53efb92",
+    "contracts/glossary.schema.json": "27803a935fe05ffa79e9a5b85e195df99ad6d47ed4cdd7229bae011b75eaad10",
+    "contracts/style-guide-frontmatter.schema.json": "a5f19abd9491e7a62e136116553b6965120895b178f7a5da799f3b2f2d882535",
+    "contracts/unit-frontmatter.schema.json": "ec507dee39308ea498072156405f5cea164f040d1400da9be8da60ea924c58d2",
+    "docs/semester-3/gicp-400/course-overview.mdx": "a50b5ea88cd222d473cdc9570c2155d33a85856b7987da5cbfa487df69892cbe",
+    "docs/semester-3/gicp-400/unit-04/index.mdx": "478acbc23c3a506bd6d194d270b2febc074a903656fb119db8d78cc9b1147b1f",
+    "docs/semester-3/gicp-400/unit-04/topic-01.mdx": "71083de3f1b3464566d6932c5c1e58d3c9c486c240702533d13e1a536254ce66",
+    "docs/semester-3/gicp-400/unit-04/topic-02.mdx": "fb66b6c0d407669d3a1ad116f1f7b437f5023739078c99484ac9b9a4f22a8b9a",
+    "docs/semester-3/gicp-400/unit-04/topic-03.mdx": "b7f3ad8d4a98067d8684343d6341488bcd020e22a10fa229632f4f2985b2f1ed",
+    "docs/semester-3/gicp-400/unit-04/unit-assessment.mdx": "c1d2f9d44c4d02923fb9484bd7fc95a25f6052c4c7f6dfefe43d9bbf407b456a",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/index.mdx": "15633dd63aa2a5b211fbeb7d97a6db8cb52240d75efb04ea77cae9c479e5086f",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx": "cd08a270f2b6d707ac9f366986c13574d59263e54f2c6d584943a9b9e8e30457",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx": "488406e6029e1315fddefdf9a01af62b35b88cf9d05647a8f7079ccaedea73ac",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-03.mdx": "ab5fc4c60e74808fa933913d91c0de0acd3c81ebbf4fb583ae79cf9fd3246812",
+    "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/unit-assessment.mdx": "98781b7a9d71a774bebfd4abb5e4a5e594a02c7b47380a15f5e3ae9bd1aa72f2",
+    "scripts/check-docs-sync.mjs": "49469802b8a42b8d23261b8b2e886135ed61bc0a3d202e00aae37d9f15209295",
+    "scripts/check-figures.mjs": "dfaa7045af0a9199dba81a06dab16963cce6221905c506afb73f60fb8ced9625",
+    "scripts/check-no-answer-keys.mjs": "a1aabb0770a9b2c5b42bd2348136c894155334f72b742e7ee199fa0674401d6e",
+    "scripts/check-no-em-dash.mjs": "39d302c1dc51b8fc41f24e096068802a28a7c424bed01656fe04c35bd44827c4",
+    "scripts/check-pipeline-gate.mjs": "49e6495c8727032a0d9bc326f9db61a653f891ea0c66ea6d20b01a4cac6ee6ee",
+    "scripts/check-unit-depth.mjs": "60c9be714e47a09e5c1370dd5e0feee4828ef5aa6417ca8dbea7580796982cdd",
+    "scripts/lib/content-roots.mjs": "8ce3a62bd80534181cf1d74fa92bc3ea2b5d937b3f528e96c2a3e20c5a87047a",
+    "scripts/lib/figure-manifest.mjs": "114e606c05b6a00615edbd60cd13347d1ee3d0c824af40dc888c283230e6f14e",
+    "scripts/lib/figure-palette.mjs": "37b8a3cf9d1481e07c080d9dab07fdbbd3eb6c69afb036ab454233157aa002a6",
+    "scripts/lib/gates.mjs": "33e46f435128a99f53a38c597b289d730c85b398a7f27b068392552540128622",
+    "scripts/lib/mdx-sections.mjs": "c138d35fed146c4e08615f932e13a90332c21618fcb147ace8e04be0ff0f78b3",
+    "scripts/lib/review-criteria.mjs": "ed41af2bc29b14e502526d74331c867ddc70689330d47e29165f3bd18715119c",
+    "scripts/lib/review-evidence.mjs": "c347c1221f3375824b7cb819977d31ebcad010684f5a73d7b60dd4195d4d9323",
+    "scripts/lib/tracker-rows.mjs": "ca41f81694768a1142f1a65d3d2b9766238508787f10e438b48a2367c6eb4eda",
+    "scripts/lib/unit-depth.mjs": "d2882563ba852697dfbeb75d7620dcbb02cc914d11ac095f353d0b8573baa10e",
+    "scripts/validate-content.mjs": "22eaaee128cd13f1756a1c1d4037a8ed7143cfc9f0428c12f49a8b4752fb7f93",
+    "specs/014-agent-review-governance/contracts/review-evidence.md": "bc42dfc3643347a63ae6cc7378b52a812196c1ef09e453572dd01e91ec7ad237",
+    "specs/content/gicp-400/authoring/unit-04.md": "3387453fe1252217cbc34d04c13c39b43338be67c6ec50f49065940ef308457c",
+    "specs/content/gicp-400/concepts/unit-04.md": "d7cae51c32c445b702000302f4022bb64314c651769ed4d299d55fcf2e4e5149",
+    "specs/content/gicp-400/content-spec.md": "24552e20ab7abe65b6f1df2313f0d0026dc9be941e78323e4ece5c4780df8a99",
+    "specs/content/gicp-400/coverage/unit-04.md": "f28a8321725a91d1b868e818a13ce1f62e6c79afc13762bcedf466be4164c323",
+    "specs/content/gicp-400/figures/unit-04.banner.md": "3570bdd97613f3bced2fd5423b0b84a2950a97f1285018b0e34f96dc8c9d8dfd",
+    "specs/content/gicp-400/figures/unit-04.md": "8adf2b2cbba85a02b2fcec08c0f31bffeed3511188da74ca8d5236360e6094ea",
+    "specs/content/gicp-400/sources/texts/pak-constitution-1973.md": "173c30b9d848f115316010aea7adbd52df6e79e1e77962e619f17715a6fff2b9",
+    "specs/content/gicp-400/sources/unit-04.md": "1c93f66bd40d1685a3b1d00d84852efe9fda16cf3652fe8e6d8b80ecf159039b",
+    "specs/content/gicp-400/translations/unit-04/handoff.md": "3168f3a1bffbd0220aa40bafcce59014d9cbcc362aec5136d373e0b4aa325d8b",
+    "specs/content/style-guide.md": "1ebc9f46c5df216f27b626f77644e3f1f97ea6907890ce45755c63ca667f588d",
+    "specs/content/terminology.csv": "18c49d46f0bc9a5cb06fd7547a45acbca54606fd33213dc9e193888706992ca4",
+    "static/img/figures/gicp-400/unit-04/fig-U4-1.dark.svg": "eac2146f0bca79b2d5d6cecfa6fe3bdfedc231702b22c7313065b1044511a15c",
+    "static/img/figures/gicp-400/unit-04/fig-U4-1.svg": "6dc6141c8d5ef32762458bedea0020dfefc9939512cc6f4e4d0ade5becbb4a96",
+    "static/img/figures/gicp-400/unit-04/fig-U4-1.ur.dark.svg": "105ef5da8640cb2e1d23b656e1c89152ca012b2bbfb4355a260608532837617b",
+    "static/img/figures/gicp-400/unit-04/fig-U4-1.ur.svg": "f0ebf9e747245ccd108ffd3645216c22ff4ee7d98bc8d9e5aa9656ed81f7816f",
+    "static/img/figures/gicp-400/unit-04/fig-U4-2.dark.svg": "fcd75ecdd986373d64914152f36ba2263c6945e36ec179eea7ce15903a8008c2",
+    "static/img/figures/gicp-400/unit-04/fig-U4-2.svg": "35482c11d3cf055010dfc45e308fa9093a00edda3fedc7941cebc3916b588e99",
+    "static/img/figures/gicp-400/unit-04/fig-U4-2.ur.dark.svg": "253851b21cd7137646de14897fa25a26febb086eec19dae506592e67df4ec233",
+    "static/img/figures/gicp-400/unit-04/fig-U4-2.ur.svg": "285bef41e755e8795650f0c2ecee0bda774a061ab8574ac94b3b0fa8b55e656e",
+    "static/img/figures/gicp-400/unit-04/fig-U4-3.dark.svg": "fa4ae496ad6d4a74303733b595d74499b0c18bcd8a39d3beca49966b2eff2e8d",
+    "static/img/figures/gicp-400/unit-04/fig-U4-3.svg": "6d61a14cbf3189ac15d4a97e903e403332218eef68147cbdf963e26c03771a2c",
+    "static/img/figures/gicp-400/unit-04/fig-U4-3.ur.dark.svg": "b1e2e2be71391adc66061b975da78a45192f65b9621ddf63bd7c07f6774bd8b4",
+    "static/img/figures/gicp-400/unit-04/fig-U4-3.ur.svg": "6b55c94de54e03a45fe5f2ff81ec1677a51749df9be54ece47a4c6959aed594a",
+    "static/img/figures/gicp-400/unit-04/fig-U4-4.dark.svg": "be7e21e414de73a304b36e6bb96a14968472b575a82ab83fd1d4044ac575abc8",
+    "static/img/figures/gicp-400/unit-04/fig-U4-4.svg": "dd0d9146ed0cc3dab656159e0c5baafb86d3f7151e1a16e8923f8049fce4bf50",
+    "static/img/figures/gicp-400/unit-04/fig-U4-4.ur.dark.svg": "3165387e1d0b0424cdccea1c7ed94c537ddc3ae38b25a4e96d3410b3207d142c",
+    "static/img/figures/gicp-400/unit-04/fig-U4-4.ur.svg": "c2d52e4002a720735d2dba906ef1fea77e638f6b0e93083c1fb825f9c65b1b0a",
+    "static/img/figures/gicp-400/unit-04/fig-U4-5.dark.svg": "a97c41a333977f605a47e31cdd202eea8ca0f2b017b7e91f320b08fc3c6d02c1",
+    "static/img/figures/gicp-400/unit-04/fig-U4-5.svg": "2fa52ad6893127a8282d2f6b6c794f5ac45d9ac29f743704d28a22391a456930",
+    "static/img/figures/gicp-400/unit-04/fig-U4-5.ur.dark.svg": "83e991e7cb1c71d792337fb252c7e9c7005833a962008ecdfa58158ba4b78a18",
+    "static/img/figures/gicp-400/unit-04/fig-U4-5.ur.svg": "3a1a6469091cebe524bfaf01d1bcb2548fa249362a3e4775e92a4450f558a436",
+    "static/img/figures/gicp-400/unit-04/fig-U4-6.dark.svg": "acefb8ed5214da3e9e7d9d0fee149622a195a2b56e2425d2cfe6af61b5997adb",
+    "static/img/figures/gicp-400/unit-04/fig-U4-6.svg": "b2217037207bbe19b2dc16143bf5d2e4ea0dd09cba1e4c35cae17f3a00627fbb",
+    "static/img/figures/gicp-400/unit-04/fig-U4-6.ur.dark.svg": "3352148d4a92e1e40a58df89413e4dce66af442e3a8e4315c664e5760850c54a",
+    "static/img/figures/gicp-400/unit-04/fig-U4-6.ur.svg": "a2fab3c9b746c7bb87aa105c2149ee1eb0536e12fa9ba7a57916264ec150b4f9",
+    "static/img/figures/gicp-400/unit-04/fig-U4-7.webp": "d70f17c196afdd7e8bcc670cb70b3e37a12dfab099f5edf9152976fe2b2f8211"
+  },
+  "g3_report": "specs/content/gicp-400/reviews/unit-04/G3/20261227T142212Z-g3-desk-40f81ca8.json",
+  "criteria": [
+    {
+      "id": "authority",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/summary.md",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/input-verification.txt"
+      ]
+    },
+    {
+      "id": "sources",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/summary.md",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/input-verification.txt",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx:128-139"
+      ]
+    },
+    {
+      "id": "coverage",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/summary.md",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-depth-gate.txt"
+      ]
+    },
+    {
+      "id": "assessment",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#A1",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/assessment-solutions.md",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx:123",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx:129",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-03.mdx:127",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/unit-assessment.mdx:138"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#P1",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-unit-assessment.png",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-probe.txt",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/measure-figure-text.txt"
+      ]
+    },
+    {
+      "id": "completeness",
+      "status": "pass",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/summary.md",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/validate-content.txt"
+      ]
+    },
+    {
+      "id": "semantics",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#S1-S5",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx:45",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx:37",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx:87",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx:57",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx:83"
+      ]
+    },
+    {
+      "id": "terminology",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#T1-T5",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-03.mdx:42",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-03.mdx:58",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-02.mdx:131",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/index.mdx:32",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-01.mdx:31"
+      ]
+    },
+    {
+      "id": "register",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#R1",
+        "specs/decisions/log.md D-2026-0119",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/index.mdx:40",
+        "i18n/ur/docusaurus-plugin-content-docs/current/semester-3/gicp-400/unit-04/topic-03.mdx:36"
+      ]
+    },
+    {
+      "id": "rtl",
+      "status": "fail",
+      "evidence": [
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md#P1",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-review.txt",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-probe.txt",
+        "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-unit-assessment.png",
+        "src/css/custom.css:1261",
+        "src/css/custom.css:1275"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "severity": "blocking",
+      "message": "S1 topic-02.mdx:45: the Urdu says the disagreements must not be abandoned; the English says the framework must not be.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S2 topic-01.mdx:37 (and topic-02.mdx:31): a transfer of power \"accepted by the major political forces\" becomes one made by them and acceptable to all.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S3 topic-02.mdx:87: \"less entitled to respectful treatment\" becomes \"deprived of the right to behave respectfully\"; the teacher's gender also changes mid-passage.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S4 topic-01.mdx:57, topic-03.mdx:74, unit-assessment.mdx:18 and :138: \"displaced\" uses the word the unit defines as suspension.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "S5 topic-02.mdx:83: \"scholars\" becomes a word that reads as religious scholars, inside the theocracy correction.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "T1 topic-03.mdx:42, topic-01.mdx:79 and :125, unit-assessment.mdx:155: \"replacement\" has no stable term and collides with \"change\".",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "T2 topic-03.mdx:58-101 and :130, unit-assessment.mdx:26: layer, practice and commitment each have two names.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "T3 topic-02.mdx:131, topic-03.mdx:50, unit-assessment.mdx:120 and :128: one word is used for commencement, enactment and compliance.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "T4 index.mdx:32 and :40, unit-assessment.mdx:28, topic headings: banked terms for learning outcome, summative assessment and self-assessment are not used.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "T5 topic-01.mdx:31: the martial law definition shows the English term on the live Urdu page.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "R1 whole unit: older academic register, missing bracketed English terms, calques and avoidable masculine forms (style guide v4.7, D-2026-0119).",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "A1 topic-01.mdx:123, topic-02.mdx:129, topic-03.mdx:127: rubric levels Secure and Developing are mistranslated.",
+      "resolved": false
+    },
+    {
+      "severity": "blocking",
+      "message": "P1 platform, src/css/custom.css:1261 and :1275: the question number covers the opening word of all 25 questions on the Urdu assessment page, because rtlcss flips the hand-written RTL padding back. Needs a platform fix, not a translation edit.",
+      "resolved": false
+    },
+    {
+      "severity": "uncertain",
+      "message": "The G3 dependency is an owner desk sign-off, which the validator does not accept as an agent G3 report; the owner needs to decide how G5 agent reports bind to desk sign-offs.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "Added or changed words, figure line spacing, range direction, reading-list layout and other minor points: see the Advisory section of findings.md.",
+      "resolved": false
+    },
+    {
+      "severity": "advisory",
+      "message": "citedKeysFor truncates hyphenated source keys, so four of the unit's source notes are not bound in the input manifest.",
+      "resolved": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "validate:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/validate-content.txt"
+    },
+    {
+      "name": "check:depth-gate",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-depth-gate.txt"
+    },
+    {
+      "name": "check:figures",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-figures.txt"
+    },
+    {
+      "name": "check:no-em-dash",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-no-em-dash.txt"
+    },
+    {
+      "name": "check:no-answer-keys",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-no-answer-keys.txt"
+    },
+    {
+      "name": "check:docs-sync",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-docs-sync.txt"
+    },
+    {
+      "name": "render-review",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-review.txt"
+    },
+    {
+      "name": "check:content",
+      "exit_code": 0,
+      "log_path": "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-content.txt"
+    }
+  ],
+  "evidence_manifest": {
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/assessment-solutions.md": "b90a8070950194ba1bf2a77e689fe6e128554a42f71e88e9f117e9b3e7cd7277",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/findings.md": "c90e5a7cc644b35b64abe8e496455bee1de0af6819d226222113ef73ac85a88d",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-bloom-bands.txt": "3a613b44912dbd5af02fc99ed2dee80959624270c1f973ceb4d4c0aabc26ce6e",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-concept-graph.txt": "e30ba68cf6342506d4c10b9b69fd2690b19a8d860a766d6174b1c6803da5d838",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-content.txt": "5d0f3ee138b4d6c6d2aa5f403c7d37d6d34655b013a2eb21a46e453298d39dc0",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-depth-gate.txt": "1605a513e0154e1a35dcee4e4270f1bb8a46a0810ee4c09092781218ba5880b9",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-docs-sync.txt": "94998c4fb09d1692ec62203a48fc336c73567bc6ff519a84a529c71935c35d24",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-figures.txt": "56a3ad326335221c38d3c6fbd8eed1849bdcbfde05b68dc4d8ccf4d7b38bca7d",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-no-answer-keys.txt": "983adac525fd2d7a8d4b9913e1ded5aabe159c0fd43ed4f748b4dfd67f4f352e",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/check-no-em-dash.txt": "1b7bf40c158d751ad5514c0456ff9a09df52241b442825b23f60c0eb24793683",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/input-verification.txt": "6bc0fffbdf95bff2b24ed1b1a191c11ec395a24b2980a27a843d0594d2691a76",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/measure-figure-text-ci-fonts.txt": "5806f8076aafdc33fedb23ae93815107c56e8f8f8b13ffdf1982b4522f7b5717",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/measure-figure-text.txt": "afb75aff30ebe0b8719a4c40f8b980e8e061b00cfc49279e9f330db0731af397",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-probe.txt": "2c43223155c4932bc12adfa8d5cf4d4f119224e7b874c66d7eef4f3aef255a4f",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/render-review.txt": "0740ffbde8eee14d574bf594feb54c04f87c4dac71d8cfbe4af69f38f49de2d0",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/logs/validate-content.txt": "d71686a85175dfebec9360636fff4b716ef7722e60a5cfe48e393307085e90a3",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/manifest.json": "f006fa6d1f56b34223920c2c6d44ce4d2bd8d8192aa118e28c0d327b84748553",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/render-probe.mjs": "32c5de52c8ca45e0a616e4e481d8d7a35834c1258b11611225ffe48c33ae9574",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-index.png": "a8885059d16ab3a4406eb055fa03fe1a38fb710e91e9a771e21cde5f5533d9e8",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-topic-01.png": "b3ffc21cae11e202bdb754772b89f82f02f778af691dd38559b5136d3a35356c",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-topic-02.png": "8192684863684d3874cc7183f9de836040af487fa5cf04822aa729050332c78f",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-topic-03.png": "1c41380c8ecd9d9275033061d005b7cb85ca4b196552d9f7c41332e339d4d8d1",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/desktop-unit-assessment.png": "75991e912dafc8b504adc080e96e60c2b3d010e33c20f03ae246124fbbe4d066",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-index-1.png": "72c143f55fc94a2d958c3682edea1395ff89fa7faf3af21d1c1eba3d7d7f79ab",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-01-1.png": "767e1045a6421439df2dadd62ff97472ef59e77d903ae4a5bf8857f5f1cfe302",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-01-2.png": "3365a5f50f244e1fae129e55786da201cf304028842bf1f344be43021602551e",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-02-1.png": "6a208ff807abd7b57b65cea6397b50ce247d9401ea3021eb058417f31cc87698",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-02-2.png": "1520d59688a17e96c01ecd0973c83b52ab9ca603a247cd05e7a71a2f8371dba8",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-03-1.png": "723e954f1deccbd2b0d291dc98e85f88423b4d814b2f270182dbc32404ac4b72",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure-topic-03-2.png": "4bdf88cfeef8471dab80e12cb0413b5add6dc55abfb6a3b608ab8350f898de79",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-index-1.png": "787a338f2d642b63dd60c6fdc182be43f026f8294a841765e0515178f5182268",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-01-1.png": "d99312b3f7f6f129140c8eb316a3068419f8c4bddcb8033490e8a318cecef400",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-01-2.png": "233e238bb3d82fb8375c463f0e142f2edc8dc4c8db6c53c98d5977d62ba51ed7",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-02-1.png": "3d3987c900888999fafbdcac1b19a1ca4ecc31c3f98bf79f4722dac0bc0f0ef3",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-02-2.png": "d2081d4a99cddaa39a2081bc595628b867af8c2ad112f13d3d328f2505ff1848",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-03-1.png": "5e846c4c471d5d22e0bbebd13f7bf642306e496c2ea7bc97b77e0b7bcc95228e",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/figure360-topic-03-2.png": "5be27518fd6a3734170b5648530d0800126d3da7f9b75627c18dd1fa9bf1ae50",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/narrow360-index.png": "c693d6d7bcc1f9287ae6815471de578cd7a95239e55f8b5acc2cf6e6d9d838e6",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/narrow360-topic-01.png": "2192d1474a5a49cb32598a24e94356137e8fad26925f8b5a5ba0c9d42c4d2b23",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/narrow360-topic-02.png": "140d29e1c1dc43ecb067feaab46e3f07098f8bd4c1277ede591b4db14fe68fce",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/narrow360-topic-03.png": "66b6782f0879b60e68d0666de254ccfdd8878067d523880731cfe77472fc5b49",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/narrow360-unit-assessment.png": "10d38d12a51f2fc000d7dc39ebc41884043d5ce854d60f44d8af9b22ae96a2fc",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-index.png": "ff50c9531b8aacf8e5506bade0e53f562602021057b4f5f3393e8507a9ade99f",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-topic-01.png": "a4ee31407e5b7b403339a535ee0f8cc6c630ed4aed1e2be052a969bccb619a39",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-topic-02.png": "18eb30a8197875e65d9dcc0c5f204b324d38dc0bb87445c5575372858bc8196a",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-topic-03.png": "6570e4097b92ab9fd1fd843fdfde226669ec1f0d99c0270e95e23c19aeb06cfe",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/print-unit-assessment.png": "2f7e98f04216894db8d5d9acb0462e49a01aae94a81b713c789cc0f2f871646e",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/render-inspect.json": "6291b2039d31a76712cd56a32675d773b23517f74ea29f366b371d810b1904b0",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/renders/render-inspect.log": "e1420842e60451a9a1300aa489979a1736392123ebdb98e2766c77cde161c0f3",
+    "specs/content/gicp-400/reviews/unit-04/G5/crew-gicp-400-u04-review_ur/summary.md": "609cf27c625579413d22ce1a30d2647b2acea9953912b346a1191e19a1d5bc17"
+  }
+}

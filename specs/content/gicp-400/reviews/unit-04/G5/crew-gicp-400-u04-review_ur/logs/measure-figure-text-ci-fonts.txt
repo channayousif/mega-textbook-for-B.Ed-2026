@@ -1,0 +1,9 @@
+$ node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/gicp-400/unit-04/*.ur.svg
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/gicp-400/unit-04/fig-U4-1.ur.svg (780x615, widest text ends at 754.6, wordmark at 12)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-2.ur.svg (780x575, widest text ends at 754, wordmark at 12)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-3.ur.svg (780x675, widest text ends at 754, wordmark at 12)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-4.ur.svg (780x665, widest text ends at 754.6, wordmark at 12)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-5.ur.svg (780x600, widest text ends at 754.3, wordmark at 12)
+✓ static/img/figures/gicp-400/unit-04/fig-U4-6.ur.svg (780x600, widest text ends at 754, wordmark at 12)
+exit_code=0
