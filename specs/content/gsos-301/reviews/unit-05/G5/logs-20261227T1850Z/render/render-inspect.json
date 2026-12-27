@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "course_code": "GSOS-301",
+  "unit_no": 5,
+  "locale": "ur",
+  "base": "https://textbook.com.pk",
+  "route": "/ur/semester-2/gsos-301/unit-05",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U5-1",
+    "fig-U5-2",
+    "fig-U5-3",
+    "fig-U5-4",
+    "fig-U5-6",
+    "fig-U5-7"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "topic-01: visible image did not load: /img/figures/gsos-301/unit-05/fig-U5-1.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-2.ur.svg",
+    "topic-01: image asset not served: /img/figures/gsos-301/unit-05/fig-U5-1.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-1.ur.dark.svg, /img/figures/gsos-301/unit-05/fig-U5-2.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-2.ur.dark.svg",
+    "topic-02: visible image did not load: /img/figures/gsos-301/unit-05/fig-U5-3.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-4.ur.svg",
+    "topic-02: image asset not served: /img/figures/gsos-301/unit-05/fig-U5-3.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-3.ur.dark.svg, /img/figures/gsos-301/unit-05/fig-U5-4.ur.svg, /img/figures/gsos-301/unit-05/fig-U5-4.ur.dark.svg",
+    "fig-U5-1: variant .ur not served",
+    "fig-U5-1: variant .ur.dark not served",
+    "fig-U5-2: variant .ur not served",
+    "fig-U5-2: variant .ur.dark not served",
+    "fig-U5-3: variant .ur not served",
+    "fig-U5-3: variant .ur.dark not served",
+    "fig-U5-4: variant .ur not served",
+    "fig-U5-4: variant .ur.dark not served"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-27T18:51:15.855Z"
+}
