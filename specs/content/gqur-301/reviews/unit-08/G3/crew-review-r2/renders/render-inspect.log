@@ -1,0 +1,121 @@
+### render-inspect  GQUR-301 Unit 8
+### route: /semester-2/gqur-301/unit-08  pages: 6  placed figures: 9
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-27T20:04:00.523Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-08/fig-U8-7.webp natural=1344x756 shown=true loading=lazy alt="In a Sindh college of education, three student teachers on one side swap places in a line "
+   heading order: no skipped levels
+
+-- topic-01: headings=15 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-08/fig-U8-8.webp natural=1344x756 shown=true loading=lazy alt="At a morning assembly in a Hyderabad primary school, a girl and a boy change places in a l"
+   img /img/figures/gqur-301/unit-08/fig-U8-1.svg natural=249x150 shown=true loading=lazy alt="The six different orders in which three pupils, Ali, Sana and Bilal, can stand in a line, "
+   img /img/figures/gqur-301/unit-08/fig-U8-1.dark.svg natural=0x0 shown=false loading=lazy alt="The six different orders in which three pupils, Ali, Sana and Bilal, can stand in a line, "
+   img /img/figures/gqur-301/unit-08/fig-U8-2.svg natural=249x150 shown=true loading=lazy alt="A table of the permutation formula P(n, r) = n! divided by (n - r)! with four school examp"
+   img /img/figures/gqur-301/unit-08/fig-U8-2.dark.svg natural=0x0 shown=false loading=lazy alt="A table of the permutation formula P(n, r) = n! divided by (n - r)! with four school examp"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://onlinestatbook.com/2/probability/permutati | https://openstax.org/books/precalculus-2e/pages/11
+
+-- topic-02: headings=14 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-08/fig-U8-9.webp natural=1344x756 shown=true loading=lazy alt="In a Nawabshah girls' school staff room, a senior teacher sweeps her hand across three tea"
+   img /img/figures/gqur-301/unit-08/fig-U8-3.svg natural=249x150 shown=true loading=lazy alt="Two panels comparing arrangements and a committee. On the left, the same three pupils make"
+   img /img/figures/gqur-301/unit-08/fig-U8-3.dark.svg natural=0x0 shown=false loading=lazy alt="Two panels comparing arrangements and a committee. On the left, the same three pupils make"
+   img /img/figures/gqur-301/unit-08/fig-U8-4.svg natural=249x150 shown=true loading=lazy alt="A table of the combination formula C(n, r) = n! divided by r! times (n - r)! with five sch"
+   img /img/figures/gqur-301/unit-08/fig-U8-4.dark.svg natural=0x0 shown=false loading=lazy alt="A table of the combination formula C(n, r) = n! divided by r! times (n - r)! with five sch"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://onlinestatbook.com/2/probability/permutati | https://openstax.org/books/precalculus-2e/pages/11
+
+-- topic-03: headings=14 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/gqur-301/unit-08/fig-U8-10.webp natural=1344x756 shown=true loading=lazy alt="In a Jamshoro teacher-training college, two student teachers each insist that all their co"
+   img /img/figures/gqur-301/unit-08/fig-U8-5.svg natural=195x150 shown=true loading=lazy alt="A flowchart for choosing a counting method among distinct items. If order does not matter "
+   img /img/figures/gqur-301/unit-08/fig-U8-5.dark.svg natural=0x0 shown=false loading=lazy alt="A flowchart for choosing a counting method among distinct items. If order does not matter "
+   img /img/figures/gqur-301/unit-08/fig-U8-6.svg natural=249x150 shown=true loading=lazy alt="A table of six solved school counting problems, each labelled with whether order matters, "
+   img /img/figures/gqur-301/unit-08/fig-U8-6.dark.svg natural=0x0 shown=false loading=lazy alt="A table of six solved school counting problems, each labelled with whether order matters, "
+   heading order: no skipped levels
+   advisory bare-URL link text: https://openstax.org/books/precalculus-2e/pages/11 | https://onlinestatbook.com/2/probability/permutati
+
+-- unit-assessment: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+-- unit-teacher-notes: headings=11 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=3 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-03: docHorizontalOverflow=0px tables=2 figures=3 spill=8
+   table[0] client=328 scroll=493 fits=false lastHeader="Example" scroller=TABLE. (client=328 scroll=493 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=780 scroller=FIGURE.figure
+   figure[2] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+-- unit-teacher-notes: docHorizontalOverflow=0px tables=2 figures=0 spill=8
+   table[0] client=328 scroll=389 fits=false lastHeader="Focus" scroller=TABLE. (client=328 scroll=389 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=328 scroll=328 fits=true lastHeader="How to address" scroller=NONE
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-08/fig-U8-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-08/fig-U8-8.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-1.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-2.svg w=762 right=778 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/gqur-301/unit-08/fig-U8-9.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-3.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-4.svg w=762 right=778 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=5 answerHeadings=["Checking that an answer makes sense​"]
+   printfig /img/figures/gqur-301/unit-08/fig-U8-10.webp w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-5.svg w=709 right=754 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-6.svg w=762 right=778 fits
+   printfig /img/figures/gqur-301/unit-08/fig-U8-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+-- unit-teacher-notes @print: clippedElems=0 figureImgs=0 answerHeadings=[]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U8-1.light [diagram] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+   fig-U8-1.dark [diagram] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+   fig-U8-2.light [table] viewBox=780x470 texts=21 wordmark@x=671.7 -> clean
+   fig-U8-2.dark [table] viewBox=780x470 texts=21 wordmark@x=671.7 -> clean
+   fig-U8-3.light [diagram] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+   fig-U8-3.dark [diagram] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+   fig-U8-4.light [table] viewBox=780x470 texts=24 wordmark@x=671.7 -> clean
+   fig-U8-4.dark [table] viewBox=780x470 texts=24 wordmark@x=671.7 -> clean
+   fig-U8-5.light [flowchart] viewBox=780x600 texts=31 wordmark@x=671.7 -> clean
+   fig-U8-5.dark [flowchart] viewBox=780x600 texts=31 wordmark@x=671.7 -> clean
+   fig-U8-6.light [table] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+   fig-U8-6.dark [table] viewBox=780x470 texts=34 wordmark@x=671.7 -> clean
+
+### finished: 2026-12-27T20:04:39.369Z
+### defects: 0
+### exit_code: 0
