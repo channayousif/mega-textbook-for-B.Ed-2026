@@ -1,0 +1,10 @@
+$ node scripts/measure-figure-text.mjs <8 Urdu SVGs>
+✓ static/img/figures/efmp-303/unit-04/fig-U4-1.ur.dark.svg (780x450, widest text ends at 698.2, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-1.ur.svg (780x450, widest text ends at 698.2, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-2.ur.dark.svg (780x470, widest text ends at 692.1, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-2.ur.svg (780x470, widest text ends at 692.1, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-3.ur.dark.svg (780x470, widest text ends at 718, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-3.ur.svg (780x470, widest text ends at 718, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-4.ur.dark.svg (780x470, widest text ends at 597.4, wordmark at 12)
+✓ static/img/figures/efmp-303/unit-04/fig-U4-4.ur.svg (780x470, widest text ends at 597.4, wordmark at 12)
+exit_code=0

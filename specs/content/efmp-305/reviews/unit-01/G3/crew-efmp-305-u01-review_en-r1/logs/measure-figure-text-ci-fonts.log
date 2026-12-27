@@ -1,0 +1,19 @@
+$ measure-figure-text --ci-fonts
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/efmp-305/unit-01/fig-U1-1.dark.svg (960x510, widest text ends at 945.6, wordmark at 844.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-1.svg (960x510, widest text ends at 945.6, wordmark at 844.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-1.ur.dark.svg (960x510, widest text ends at 876.2, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-1.ur.svg (960x510, widest text ends at 876.2, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-2.dark.svg (1080x690, widest text ends at 1065.7, wordmark at 964.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-2.svg (1080x690, widest text ends at 1065.7, wordmark at 964.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-2.ur.dark.svg (1080x690, widest text ends at 1048, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-2.ur.svg (1080x690, widest text ends at 1048, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-3.dark.svg (1000x790, widest text ends at 985.2, wordmark at 884.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-3.svg (1000x790, widest text ends at 985.2, wordmark at 884.3)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-3.ur.dark.svg (1000x790, widest text ends at 882.8, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-3.ur.svg (1000x790, widest text ends at 882.8, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-4.dark.svg (960x650, widest text ends at 945.6, wordmark at 844.4)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-4.svg (960x650, widest text ends at 945.6, wordmark at 844.4)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-4.ur.dark.svg (960x650, widest text ends at 797, wordmark at 15)
+✓ static/img/figures/efmp-305/unit-01/fig-U1-4.ur.svg (960x650, widest text ends at 797, wordmark at 15)
+exit=0
