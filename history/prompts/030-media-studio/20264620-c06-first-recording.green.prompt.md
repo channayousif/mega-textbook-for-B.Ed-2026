@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: 1339
   adr: null
-  pr: 
+  pr: 1362
 files:
   - scripts/media/lecture/align.mjs
   - scripts/media/lecture/edit.mjs
