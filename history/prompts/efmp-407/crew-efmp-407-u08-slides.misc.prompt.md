@@ -2,14 +2,14 @@
 id: crew-efmp-407-u08-slides
 title: crew slides EFMP-407 unit 8
 stage: misc
-date: 2026-12-28
+date: 2026-12-27
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-407
 branch: crew/efmp-407-u08-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/efmp-407/content-spec.md
   ticket: null
@@ -21,18 +21,10 @@ files:
  - static/studio/slides/efmp-407/unit-08.en.pptx
  - static/studio/slides/efmp-407/unit-08.ur.pptx
 tests:
- - node scripts/build-studio-index.mjs
- - node scripts/studio/figure-pngs.mjs specs/studio/slides/efmp-407/unit-08.json .crew/slides-png
- - uv run --with python-pptx python scripts/studio/slides-pptx.py specs/studio/slides/efmp-407/unit-08.json en .crew/slides-png static/studio/slides/efmp-407/unit-08.en.pptx
- - uv run --with python-pptx python scripts/studio/slides-pptx.py specs/studio/slides/efmp-407/unit-08.json ur .crew/slides-png static/studio/slides/efmp-407/unit-08.ur.pptx
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of .crew/brief.md:
 
 # Crew job efmp-407-u08-slides
 
@@ -67,26 +59,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-407-u08-flashcards, flashcards, qwen) If a repair rewords a quoted sentence in Unit 8, mirror it into this deck: the SMC composition clause, the SIP benefits clause, the four reporting purposes, and the "enthusiasm fades within days" monitoring clause.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFMP-407 Unit 8 bilingual slide outline (13 outline slides, 14 with the title slide), its English and Urdu PowerPoint files and this PHR.
+Added the EFMP-407 Unit 8 bilingual slide outline (13 slides), its English and Urdu PowerPoint exports, and a PHR, with all 14 content gates passing.
 
 ## Outcome
 
-- ✅ Impact: slides for EFMP-407 Unit 8 by claude.
-- 🧪 Tests: build-studio-index did not skip the unit; npm run check:content passed (14 of 14 gates).
-- 📁 Files: 4 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: figure PNGs were written under .crew/ instead of /tmp, because the brief forbids /tmp.
+- Impact: slides for EFMP-407 Unit 8 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFMP-407 Unit 8 bilingual slide outline and English and Urdu PowerPoint files.
-- Checked (local / CI / live, or "not checked"): local checks pass (build-studio-index clean, 14 of 14 content gates); CI and live not checked (no push, no PR, no local build).
-- Decisions the team must respect: the deck certifies nothing; G3/G5 stay open and unsigned.
-- Pending / next owner: crew lead (PR and merge).
-- Notes for the next job on this unit: the Urdu mirror is still draft, so if G4/G5 rewords a term, update specs/studio/slides/efmp-407/unit-08.json and re-export both pptx. fig-U8-5 is a placed raster banner, so it has no figure slide.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-407 Unit 8 bilingual slide outline (13 slides), its English and Urdu PowerPoint exports, and a PHR, with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - figure PNGs live in `.crew/slides-png` (worktree), not `/tmp/slides-png`; the brief's `/tmp` path conflicts with its no-`/tmp` rule.
+  - running `build-studio-index.mjs` on main rewrites 26 `static/studio/flashcards/*.json` because the committed static decks lag `glossary.json`; I left those alone, so the next job will see the same dirty diff.
+  - the Urdu mirror is still draft; if G4/G5 rewords a term, update `specs/studio/slides/efmp-407/unit-08.json` and re-export both pptx.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
