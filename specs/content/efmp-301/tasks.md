@@ -186,6 +186,11 @@ unit. Units 2-12 are authored under Spec 022 on branch `022-author-efmp-301`.
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 8 | G3 en-review | ▢ | agent:agy2 | advisory cycle2: pass (unsigned under ADR-0019); all prior blocking/advisory findings verified resolved (RRQ-10 3/4/3, ERQ 400-500 word limit, MCQ key balance, source/synthesis scope, figure prompt tagline); production render-inspect (deployed SHA 624d699e) 0 defects; report specs/content/efmp-301/reviews/unit-08/G3/crew-cycle2-20261217.json |
 | Unit 9 | G3 en-review | ▢ | agent:agy-g3-reviewer | advisory cycle 2: pass; all prior cycle-2 findings verified resolved (MCQ 4/3/3 spread and balanced keys 2a/3b/3c/2d, Apply/Analyze demand in MCQ-03/09 and RRQ-08/10, 4-assessment alignment, fig-U9-1 board examination label, teacher-notes Practical work authored attribution, topic-03 qualified dual-use and motivation/confidence claims, topic-02 two-phase activity timing, single-score reliability uncertainty and ERQ-2/rubric anchors); render-review exit 0 against deployed SHA 4dffdd2a (0 defects, 12 PNGs); all content gates and measure-figure-text (default and --ci-fonts) pass; advisory only: bare-URL Further Reading links match repo convention, second-and-final ADR-0019 cycle, no certification; report specs/content/efmp-301/reviews/unit-09/G3/agy-cycle2-20261217.json |
+| Unit 2 | G3 en-review | ✅ | CMY | review:specs/content/efmp-301/reviews/unit-02/G3/20261227T142212Z-g3-desk-d44d66fe.json |
+| Unit 8 | G3 en-review | ✅ | CMY | review:specs/content/efmp-301/reviews/unit-08/G3/20261227T142212Z-g3-desk-cc51f149.json |
+| Unit 9 | G3 en-review | ✅ | CMY | review:specs/content/efmp-301/reviews/unit-09/G3/20261227T142212Z-g3-desk-6e16e819.json |
+| Unit 11 | G3 en-review | ✅ | CMY | review:specs/content/efmp-301/reviews/unit-11/G3/20261227T142212Z-g3-desk-75232ed8.json |
+| Unit 12 | G3 en-review | ✅ | CMY | review:specs/content/efmp-301/reviews/unit-12/G3/20261227T142212Z-g3-desk-eb65499f.json |
 
 ## Re-restructure in progress (2026-09-11)
 

@@ -145,3 +145,4 @@ recorded resolved and F3 (no Urdu `.ur.svg` figure variants anywhere in EFMP-304
 | Unit 6 | G3 en-review | ▢ | | figure fix 2026-11-23 (D-2026-0098): fig-U6-6 label "Action" was unreadable on its dark box; fixed; the review above predates it; needs a fresh G3 run |
 | Unit 2 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 2 | G3 en-review | ✅ | CMY | review:specs/content/efmp-304/reviews/unit-02/G3/20261227T142212Z-g3-desk-c4e28119.json |

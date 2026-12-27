@@ -125,3 +125,5 @@ G1 unit-spec drafted (pending G0 intake approval).
 | Unit 4 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 6 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 5 | G3 en-review | ✅ | CMY | review:specs/content/gsos-301/reviews/unit-05/G3/20261227T142212Z-g3-desk-347dc90a.json |
+| Unit 6 | G3 en-review | ✅ | CMY | review:specs/content/gsos-301/reviews/unit-06/G3/20261227T142212Z-g3-desk-44217435.json |
