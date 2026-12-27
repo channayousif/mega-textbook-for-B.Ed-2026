@@ -5719,3 +5719,20 @@ three GQUR-300 terms of D-2026-0119 in `terminology.csv`. The GQUR-300 pages tak
 unit is rewritten.
 
 **Limits:** certifies no content and signs no gate. G2 evidence is refreshed once in the same pull request.
+
+---
+
+## D-2026-0121 - Compare teaser@6 with teaser@5 on three Shorts each
+
+**Date:** 2026-12-27. **Decided by:** the owner (board-direct), who answered "Yes" to drafting three teaser@6
+scripts to compare with three teaser@5 Shorts, and to adding picture scenes to the C06-1 lecture script.
+
+**Decision:**
+- LICENCE-A, LICENCE-B and LICENCE-C are rewritten on teaser@6 (one object, one place, one connected story). This
+  replaces their teaser@5 scripts, which the owner had not approved, so it amends the pilot list of D-2026-0115.
+- They are compared with the teaser@5 scripts GCCE-400, LICENCE and LICENCE-E: failed takes as soon as the clips are
+  reviewed; views, average viewed and retention seven days after publication. The groups are small and the topics
+  differ, so the result is a direction, not a finding.
+- C06-1 gains six full-screen pictures (spec 041, FR-13).
+
+**Limits:** teaser@5 stays the default. No script is approved, no credit spent and no video published by this entry.

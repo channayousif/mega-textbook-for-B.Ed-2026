@@ -50,14 +50,15 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
 Use a picture where the viewer should see a situation: the hook, a real-life example, an action in order. Keep
 definitions, comparisons, questions and exam tips as they are.
 1. In the script give the line `{"type": "picture", "picture": "signal.png", "move": "in", "text": "قاعدہ", "en": "rule"}`.
-   `move` is `in`, `out`, `left` or `right`. Up to three `items` come in on the words that name them.
+   `move` is `in`, `out`, `left` or `right`. To show only the example and then come back, add `"until": "یہ قاعدہ ہے"` (words
+   said once in the line) and put the card as a second drawing: the picture ends on those words. Up to three `items` come in on the words that name them.
 2. List it under the script's `pictures`: `"signal.png": { "point", "brief", "alt", "sha256" }`. `point` says what the
    viewer understands from it that the words alone do not give. If you cannot write it, do not draw the picture.
 3. Write the brief like a shot: place, who and how many, where each thing stands, the one action, the light. No text in
    the image; Remotion writes every word. Keep the top fifth and the lower right corner calm for the labels. Use the
    same people, room and car in all pictures of a video: pass the first approved image to the next with `--ref`.
 4. `node scripts/generate-illustration.mjs --lecture <key> --picture signal.png` (media hours). Look at it, record the
-   hash it prints, then run the check. The hash ties the image to the script approval, and `render` refuses another file.
+   hash it prints, then run the check (`check <key> --draft` while images are still missing). The hash ties the image to the script approval, and `render` refuses another file.
    The admin page shows only the picture's name, so send the owner the images with the script.
 5. The presenter is hidden while a picture is up. The check allows about 20 s in a row and 35% of the talk. Rewrite
    that line's `do`, because gestures are not seen. Add pictures before recording: each change reopens the approval.

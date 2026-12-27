@@ -6324,9 +6324,14 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.167Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:46:11.322Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "366fa95fd8e5b7621ac585133468351266d591613cbd935515f52e2372dc0bd3"
+   "script_sha256": "ef7f011af6ea01f52300217da5b87e8d226ab95ef3e1536f9e85320c49ad0be0"
   },
   {
    "key": "licence-b-ur",
@@ -6349,9 +6354,14 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.509Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:47:28.333Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "5f3bb1fdf7ea5dec2d858174dd02b7837aff32b9355b2c1d6ee33f0431089125"
+   "script_sha256": "c5c220ff3c5f97138df9d79e9c3e6dee5d22001acc7f0229b8d446d75df1ed57"
   },
   {
    "key": "licence-c-ur",
@@ -6374,9 +6384,14 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.873Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:46:11.923Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "90d6b997856a12dc9bbb1e002c809db8287fa52c3a20814a5ebac15ee0a186c0"
+   "script_sha256": "a2e96247372b2f4dd57050f7aa079c5b280aeb4efdf3856042185b0bb0db3e57"
   },
   {
    "key": "licence-d-ur",

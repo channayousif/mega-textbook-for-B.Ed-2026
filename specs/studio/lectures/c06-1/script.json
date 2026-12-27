@@ -53,16 +53,22 @@
           "say": "پہلے حاضری۔ پھر کاپیاں۔ پھر شور رکنے کا انتظار۔ اور پھر پچھلی قطار سے آواز آتی ہے: میری پنسل نہیں مل رہی!",
           "show": [
             {
-              "type": "list",
+              "type": "picture",
+              "picture": "noise.png",
+              "move": "in",
               "items": [
                 "حاضری",
                 "کاپیاں",
-                "شور",
-                "گم شدہ پنسل"
+                "شور"
+              ],
+              "items_en": [
+                "register",
+                "notebooks",
+                "noise"
               ]
             }
           ],
-          "do": "Count on your fingers. Say the last part in a pupil's worried voice, with a smile.",
+          "do": "You are not seen on this line, the picture is. Speed up a little with each task, then say the last part in a pupil's worried voice.",
           "source": "illustration"
         },
         {
@@ -179,12 +185,18 @@
           "say": "جواب آپ کے اپنے گھر میں ہے۔ چائے بناتے وقت کوئی ترکیب نہیں پڑھتا۔ ہاتھ خود چلتے ہیں۔ یہی معمول ہے، یعنی routine۔",
           "show": [
             {
+              "type": "picture",
+              "picture": "tea.png",
+              "move": "in",
+              "until": "یہی معمول ہے"
+            },
+            {
               "type": "keyword",
               "text": "معمول",
               "en": "routine"
             }
           ],
-          "do": "Mime stirring a cup of tea. Smile, and pause one second.",
+          "do": "A picture shows until \"یہی معمول ہے\"; then you are back in the corner. Speak slowly over it, then smile on the last words.",
           "source": "illustration"
         }
       ]
@@ -220,13 +232,19 @@
           "say": "پہلا لفظ۔ سگنل پر سرخ بتی ہو تو رکنا ہے۔ یہ قاعدہ ہے، یعنی rule۔ قاعدہ بتاتا ہے کہ کیا توقع ہے اور کس بات کی اجازت ہے۔ جماعت میں، جیسے: دوسروں کا احترام کرو۔",
           "show": [
             {
+              "type": "picture",
+              "picture": "signal.png",
+              "move": "in",
+              "until": "یہ قاعدہ ہے"
+            },
+            {
               "type": "card",
               "text": "قاعدہ",
               "en": "rule",
               "note": "کیا؟ دوسروں کا احترام کرو"
             }
           ],
-          "do": "Hold up your palm: stop.",
+          "do": "A picture shows until \"یہ قاعدہ ہے\"; then you are back in the corner. Hold up your palm there: stop.",
           "source": "Rules, procedures and routines"
         },
         {
@@ -234,13 +252,29 @@
           "say": "دوسرا لفظ۔ گاڑی چلانا سیکھتے وقت پہلے سیٹ بیلٹ، پھر چابی، پھر گیئر۔ یہ طریقہ ہے، یعنی procedure۔ کام قدم بہ قدم کرنے کا راستہ۔ جماعت میں، جیسے ہوم ورک جمع کرانا: کاپی کھولو، آگے دو، پہلی میز پر ڈھیر بنا دو۔",
           "show": [
             {
+              "type": "picture",
+              "picture": "dashboard.png",
+              "move": "right",
+              "until": "یہ طریقہ ہے",
+              "items": [
+                "سیٹ بیلٹ",
+                "چابی",
+                "گیئر"
+              ],
+              "items_en": [
+                "seat belt",
+                "key",
+                "gear"
+              ]
+            },
+            {
               "type": "card",
               "text": "طریقہ",
               "en": "procedure",
               "note": "کیسے؟ کاپی کھولو، آگے دو، ڈھیر بناؤ"
             }
           ],
-          "do": "Show belt, key and gear with your hands, one at a time.",
+          "do": "A picture shows until \"یہ طریقہ ہے\". Leave a short gap after belt, key and gear, so each label can appear. Then count the three homework steps on your fingers.",
           "source": "Rules, procedures and routines"
         },
         {
@@ -248,13 +282,19 @@
           "say": "تیسرا لفظ۔ کچھ مہینوں بعد ہاتھ خود گیئر پر پہنچ جاتا ہے، سوچنا نہیں پڑتا۔ یہ معمول ہے، یعنی routine۔ وہی طریقہ، مگر اتنی مشق کے بعد کہ بچے بغیر کہے خود کرتے ہیں۔",
           "show": [
             {
+              "type": "picture",
+              "picture": "gear-hand.png",
+              "move": "in",
+              "until": "یہ معمول ہے"
+            },
+            {
               "type": "card",
               "text": "معمول",
               "en": "routine",
               "note": "خود بخود، بغیر کہے"
             }
           ],
-          "do": "Move your hand to the gear without looking. Stress the words \"بغیر کہے\".",
+          "do": "A picture shows until \"یہ معمول ہے\"; then you are back in the corner. Stress the words \"بغیر کہے\".",
           "source": "Rules, procedures and routines"
         },
         {
@@ -429,11 +469,13 @@
           "say": "مثال لیں: توجہ حاصل کرنے کا معمول۔ آپ ہاتھ اٹھاتے ہیں۔ بچے دیکھتے ہیں، اپنا ہاتھ اٹھاتے ہیں، اور خاموش ہو جاتے ہیں۔",
           "show": [
             {
-              "type": "scene",
+              "type": "picture",
+              "picture": "hand-up.png",
+              "move": "out",
               "text": "ہاتھ اوپر = خاموشی"
             }
           ],
-          "do": "Raise your hand and hold it up for two seconds.",
+          "do": "You are not seen on this line, the picture is. Lower your voice step by step, so the last word is almost a whisper.",
           "source": "illustration"
         },
         {
@@ -611,5 +653,43 @@
         }
       ]
     }
-  ]
+  ],
+  "pictures": {
+    "noise.png": {
+      "point": "the lost minutes are many small jobs happening at once, not one big problem",
+      "brief": "A government primary classroom in Sindh with whitewashed walls, two tall windows on the left and wooden benches in rows; pupils in grey shalwar kameez or white uniform with dupattas. Seen from the front at standing height. Exactly one woman teacher at the left holding an open plain register, eleven pupils: two in front passing a leaning pile of plain closed notebooks, four in the middle talking across the benches, one small boy at the back right on his knees looking under his bench for a pencil. Morning light from the left.",
+      "alt": "A teacher holds the register while pupils pass notebooks, talk, and one boy looks under his bench for a pencil.",
+      "sha256": null
+    },
+    "tea.png": {
+      "point": "the hands do the steps while the mind is elsewhere, which is what a routine feels like",
+      "brief": "A simple Pakistani home kitchen at eye level. Exactly one woman in her thirties with a teal shalwar kameez and a cream dupatta over her hair stands in the centre at a small gas stove, one hand pouring milk into a steaming steel pan of tea, the other already reaching for two cups, while she looks away and laughs with one small girl at the door on the left. Warm afternoon light.",
+      "alt": "A woman makes tea without looking at her hands while she laughs with a child.",
+      "sha256": null
+    },
+    "signal.png": {
+      "point": "a rule is one clear line that everyone obeys the same way",
+      "brief": "A wide side view of a street in Hyderabad, Sindh. Exactly one small old orange hatchback car, facing right, stopped just behind a white stop line in the centre; the driver, a Pakistani woman in her thirties with a teal shalwar kameez and a cream dupatta over her hair, waits with both hands on the wheel. One traffic light on the right with only the red lamp lit. The road ahead is empty. Low sand-coloured houses and one neem tree behind, soft morning light.",
+      "alt": "An orange car waits behind the stop line at a red traffic light on an empty road.",
+      "sha256": null
+    },
+    "dashboard.png": {
+      "point": "a procedure is separate steps in a fixed order",
+      "brief": "The same small old orange hatchback car with a plain interior as in the reference image, driven by the same Pakistani woman in her thirties with a teal shalwar kameez and a cream dupatta over her hair. Seen from the passenger side inside the car. Three things stand clearly apart from right to left: her right hand clicking the seat belt, a key in the ignition in the middle, and the gear lever at the left. She concentrates like a learner, looking down at her hands. The steering wheel is on the right, as in Pakistan. The car stands still outside a house, clear daylight.",
+      "alt": "A learner driver fastens her seat belt, with the key and the gear lever beside her.",
+      "sha256": null
+    },
+    "gear-hand.png": {
+      "point": "after practice the hand finds the gear while the eyes stay on the road",
+      "brief": "The same small old orange hatchback car with a plain interior as in the reference image, driven by the same Pakistani woman in her thirties with a teal shalwar kameez and a cream dupatta over her hair. Seen from the back seat between the front seats. Her left hand rests easily on the gear lever in the lower centre left, her right hand on the wheel, on the right side of the car as in Pakistan. Her eyes look straight ahead through the windscreen at an open road lined with trees. Relaxed shoulders, golden evening light.",
+      "alt": "A driver changes gear without looking, her eyes on the road.",
+      "sha256": null
+    },
+    "hand-up.png": {
+      "point": "one silent signal replaces repeated calls for quiet",
+      "brief": "A government primary classroom in Sindh with whitewashed walls, two tall windows on the left and wooden benches in rows; pupils in grey shalwar kameez or white uniform with dupattas. The same room as in the reference image, now calm, seen from the back at standing height. Exactly one woman teacher at the front in the centre with one hand raised and her mouth closed, eleven pupils seated upright, each with one hand raised, all looking at her. Quiet even morning light.",
+      "alt": "A teacher raises one hand and every pupil silently raises a hand too.",
+      "sha256": null
+    }
+  }
 }

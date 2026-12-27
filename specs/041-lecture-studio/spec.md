@@ -42,7 +42,8 @@ notes and approves the preview, and sees the series plan.
 
 - **FR-13** (owner's request, 2026-12-27) A line may be shown as a full-screen illustration instead of words. The presenter
   is hidden for that line only, at most about 20 seconds in a row and 35% of the talk. Each picture says what it adds
-  to the words, carries no text of its own, and is approved with the script through its sha256.
+  to the words, carries no text of its own, and is approved with the script through its sha256. A picture may cover only the example in a line
+  (`until`); the presenter then returns with the card.
 
 ## Research behind the format
 Guo, Kim and Rubin (2014): median watching time peaks near 6 minutes; a visible, informal presenter

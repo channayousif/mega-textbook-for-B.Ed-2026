@@ -163,6 +163,14 @@ export function cuesFor(line, words, first, last) {
   return out;
 }
 
+/** When the words that end a picture are said (its `until`), in seconds of the recording, or null. */
+export function turnFor(line, words, first, last) {
+  const until = line.show.find((s) => s.until)?.until;
+  if (!until) return null;
+  const p = places(until, charsOf(words.slice(first, last + 1)), 0.75)[0];
+  return p ? r3(words[first + p.first].start) : null;
+}
+
 /**
  * The cut list. `lines`: script lines with their section's pause. `files`: [{ name, sha256, duration,
  * words, quiet }] in recording order. `old`: the rows of an earlier cut list; a locked row is kept while
@@ -187,6 +195,7 @@ export function cutList(lines, recordings, old = []) {
     const [from, to] = edges(f.words, pick.first, pick.last, f.quiet, f.duration);
     const row = { id: l.id, file: f.name, file_sha256: f.sha256, score: +pick.score.toFixed(3), takes: free[n].filter((p) => p.score >= OK).length, parts: parts(from, to, f.quiet) };
     const cues = cuesFor(l, f.words, pick.first, pick.last); if (cues) row.cues = cues;
+    const turn = turnFor(l, f.words, pick.first, pick.last); if (turn !== null) row.turn = turn;
     const still = l.pause_s ?? (l.show?.some((s) => s.type === 'endcard') ? CLOSING : 0);
     if (still) {
       const end = row.parts.at(-1)[1]; const next = f.words[pick.last + 1]?.start ?? f.duration;
