@@ -2038,7 +2038,7 @@
    "id": "2026-12-24-feature",
    "kind": "feature",
    "date": "2026-12-24",
-   "state": "approved",
+   "state": "posted",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -2086,9 +2086,10 @@
      "at": "2026-12-25T10:06:58.882Z"
     },
     "linkedin": {
-     "state": "failed",
-     "error": "paced: social.linkedin: hourly cap of 1 reached; next at 2026-12-25T12:14:53.154Z",
-     "at": "2026-12-25T10:06:58.882Z"
+     "state": "posted",
+     "post_id": "urn:li:share:7543078396851994624",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7543078396851994624/",
+     "at": "2026-12-27T22:20:33.631Z"
     }
    }
   }
