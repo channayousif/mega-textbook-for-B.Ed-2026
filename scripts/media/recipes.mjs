@@ -101,7 +101,42 @@ export function buildPrompt(recipe, script, shot, locale = 'ur') {
   const tpl = shot.layout === 'pip' && recipe.prompt.pip ? recipe.prompt.pip
     : isPresenterShot(recipe, shot.n, total) ? recipe.prompt.presenter : recipe.prompt.voice_over;
   const speech = tpl.replace('{line}', line);
-  return recipe.prompt.head + shot.visual.trim() + speech + recipe.prompt.tail;
+  // teaser@6: one place, repeated word for word, then the count and the end frame. A circle shot has its own wall.
+  const placed = recipe.scene?.required && shot.layout !== 'pip';
+  const place = placed && script.scene ? `${stop(script.scene.place)} ` : '';
+  const spec = placed ? [shot.count && ` In the frame: ${stop(shot.count)}`, shot.end && ` The shot ends on ${stop(shot.end)}`].filter(Boolean).join('') : '';
+  return recipe.prompt.head + place + (placed ? stop(shot.visual) : shot.visual.trim()) + spec + speech + recipe.prompt.tail;
+}
+
+const stop = (t) => `${t.trim().replace(/[.\s]+$/, '')}.`;
+
+/** teaser@6 rules: one place, one object, a count and an end frame in every shot, and no prop that invites writing. */
+export function sceneFindings(recipe, script) {
+  const f = [];
+  const tag = `${recipe.name}@${recipe.version}`;
+  const shots = (script.shots ?? []).filter((s) => s.layout !== 'pip');
+  const { place, object } = script.scene ?? {};
+  if (recipe.scene?.required) {
+    if (!place || !object) f.push(`scene.place and scene.object are required by ${tag} (one place, one everyday object)`);
+    else {
+      const has = (s) => s.visual.toLowerCase().includes(object.toLowerCase());
+      if (shots[0] && !has(shots[0])) f.push(`shot 1 must show the ${object}: ${tag} opens on the object`);
+      const need = Math.ceil(shots.length * (recipe.scene.object_min_share ?? 0));
+      const seen = shots.filter(has).length;
+      if (seen < need) f.push(`the ${object} is in ${seen} of ${shots.length} full-frame shots, ${tag} needs ${need}`);
+    }
+  }
+  for (const s of shots) {
+    if (recipe.shot_spec?.required) for (const k of ['count', 'end']) if (!s[k]) f.push(`shot ${s.n}: ${k} is required by ${tag}`);
+  }
+  const texts = [['scene.place', place], ...shots.map((s) => [`shot ${s.n}`, [s.visual, s.count, s.end].filter(Boolean).join(' ')])];
+  for (const { words, why } of recipe.refuse_in_visual ?? []) {
+    for (const [at, text] of texts) {
+      const m = text && new RegExp(words, 'i').exec(text);
+      if (m) f.push(`${at}: "${m[0]}" - ${why}`);
+    }
+  }
+  return f;
 }
 
 /** QG0 findings a recipe adds to a script: the shot count it allows, word budget per locale, camera
@@ -136,6 +171,7 @@ export function recipeFindings(recipe, script) {
     const shot = script.shots?.find((s) => s.n === b.shot);
     if (shot && shot.beat !== b.beat) f.push(`shot ${b.shot} must be the ${b.beat} beat for ${recipe.name}@${recipe.version} (has ${shot.beat})`);
   }
+  f.push(...sceneFindings(recipe, script));
   if (recipe.hook || recipe.pip || recipe.captions || recipe.ask || recipe.comment_question) f.push(...hookFirstFindings(recipe, script, total));
   return f;
 }

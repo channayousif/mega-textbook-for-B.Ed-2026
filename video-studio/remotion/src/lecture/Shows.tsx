@@ -175,9 +175,28 @@ const Answer: React.FC<{ s: Show }> = ({ s }) => {
     <Ur size={112} color={C.white}>{s.text}</Ur>{s.en && <En size={50} color={C.white}>{s.en}</En>}<div style={{ ...rise(n, 20) }}><Ur size={56} color={C.white}>{s.note}</Ur></div></div>;
 };
 
+/** A full-screen illustration with a slow move. Its words are drawn here, never in the image: the term in
+ *  the lower right, and up to three items that come in on the words that name them. */
+export const Picture: React.FC<{ s: Show; total: number }> = ({ s, total }) => {
+  const frame = useCurrentFrame(); const { fps } = useVideoConfig();
+  const t = interpolate(frame, [0, total * fps], [0, 1], clamp);
+  const move = s.move ?? 'in';
+  const scale = move === 'in' ? 1 + 0.08 * t : move === 'out' ? 1.08 - 0.08 * t : 1.08;
+  const x = move === 'left' ? 3.5 - 7 * t : move === 'right' ? 7 * t - 3.5 : 0;
+  const [inn, band] = [useIn(0), useIn(0.5)]; const p = useItems(s, 1, 2);
+  return <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: C.paper, opacity: inn }}>
+    <Img src={staticFile(`pictures/${s.picture}`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `translateX(${x}%) scale(${scale})` }} />
+    {s.items && <div dir="rtl" style={{ position: 'absolute', top: 60, left: 60, right: 60, display: 'flex', gap: 30, justifyContent: 'center' }}>{s.items.map((it, i) => (
+      <div key={it} style={{ ...rise(p[i], 24), background: C.white, border: `5px solid ${ACCENTS[i].line}`, borderRadius: 28, padding: '0 40px 12px' }}><Ur size={56}>{it}</Ur>{s.items_en?.[i] && <En size={34}>{s.items_en[i]}</En>}</div>))}</div>}
+    {s.text && <div style={{ position: 'absolute', bottom: 70, right: 70 }}>
+      <div style={{ ...rise(band, 24), background: C.white, border: `5px solid ${C.teal}`, borderRadius: 32, padding: '0 70px 18px' }}><Ur size={78}>{s.text}</Ur>{s.en && <En size={46}>{s.en}</En>}</div></div>}
+  </div>;
+};
+
 export const ShowView: React.FC<{ s: Show; index: number; total: number; pause: number }> = ({ s, index, total, pause }) => {
   switch (s.type) {
     case 'none': return null;
+    case 'picture': return <Picture s={s} total={total} />;
     case 'keyword': return <KeyWord s={s} />;
     case 'counter': return <Counter s={s} />;
     case 'card': return <Card s={s} i={index} />;

@@ -42,7 +42,7 @@ revise to the note. Never record an approval no brief names.
 
 1. **Intake.** `node scripts/media/pack/intake.mjs <course> <unit> <topic>`. Prefer topics that passed
    G3: the disclosure line says the content was written and reviewed by faculty.
-2. **Angle.** Write `angle.md` with `specs/studio/prompts/pack/angle.md`.
+2. **Angle.** Choose the moment, object and titles with the `youtube-performance` skill. Write `angle.md` with `specs/studio/prompts/pack/angle.md`.
 3. **Script.** Write `script.md` with `specs/studio/prompts/pack/script.md` (front matter: titles,
    summary, tags, thumbnail text, pinned comment, platform captions). Blocks tagged
    `[SHORT-CANDIDATE] hook: ...`; skits use the cast (`specs/studio/characters/`) at most 15 words a

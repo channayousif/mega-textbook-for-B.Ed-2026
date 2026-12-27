@@ -21,7 +21,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 /** LECTURES_DIR lets the edit engine be tried on a stand-in script outside the repository. */
 export const LECTURES = process.env.LECTURES_DIR || join(ROOT, 'specs', 'studio', 'lectures');
 export const SHOW_TYPES = ['answer', 'bar', 'board', 'calendar', 'card', 'checklist', 'clock', 'columns', 'counter', 'crosslist',
-  'endcard', 'fullscreen', 'icons', 'keyword', 'list', 'progress', 'question', 'quote', 'scene', 'steps', 'strike', 'task'];
+  'endcard', 'fullscreen', 'icons', 'keyword', 'list', 'picture', 'progress', 'question', 'quote', 'scene', 'steps', 'strike', 'task'];
 const DASHES = /[\u2014\u2015\u2E3A\u2E3B]/;
 /** First-person verbs that fix the speaker's gender; the scripts say "ہم" or drop the subject instead. */
 const GENDERED = /(?<=^|\s)(?:کروں|بتاؤں|سکھاؤں|دکھاؤں|رہا|رہی)\s+(?:گا|گی|ہوں)(?=[\s۔،؟!]|$)/u;
@@ -53,6 +53,38 @@ export function minutes(script) {
   return talk + script.sections.reduce((n, s) => n + (s.pause_s ?? 0), 0) / 60;
 }
 
+/** Seconds a run of pictures may keep the presenter off the screen, and the share of the talk pictures may take. */
+export const PICTURE_RUN_S = 20;
+export const PICTURE_SHARE = 0.35;
+const PICTURE_FILE = /^[a-z0-9][a-z0-9-]*\.(webp|png|jpg)$/;
+
+/** Full-screen pictures: each is declared with its brief, alt text and hash, so approving the script approves the images. */
+function pictureProblems(script, lines) {
+  const out = []; const used = new Set(); const all = script.pictures ?? {};
+  const secs = (l) => (words(l.say) / script.pace_wpm) * 60;
+  let run = 0; let total = 0;
+  for (const l of lines) {
+    const s = (l.show ?? []).find((x) => x.type === 'picture'); const at = `line ${l.id}`;
+    if (!s) { run = 0; continue; }
+    used.add(s.picture); run += secs(l); total += secs(l);
+    if (!all[s.picture]) out.push(`${at}: picture "${s.picture}" is not listed under "pictures"`);
+    if (l.show.some((x) => x.type === 'fullscreen')) out.push(`${at}: you and a picture cannot both fill the screen`);
+    if (s.move && !['in', 'out', 'left', 'right'].includes(s.move)) out.push(`${at}: move is in, out, left or right`);
+    if ((s.items ?? []).length > 3) out.push(`${at}: more than 3 items over a picture`);
+    if (run > PICTURE_RUN_S) out.push(`${at}: pictures hide you for about ${Math.round(run)} s in a row (${PICTURE_RUN_S} at most); come back on screen first`);
+  }
+  const talk = lines.reduce((n, l) => n + secs(l), 0);
+  if (total > talk * PICTURE_SHARE) out.push(`pictures take ${Math.round((100 * total) / talk)}% of the talk (${PICTURE_SHARE * 100}% at most)`);
+  for (const [name, p] of Object.entries(all)) {
+    if (!PICTURE_FILE.test(name)) out.push(`picture "${name}": use a plain file name such as signal.webp`);
+    if (!used.has(name)) out.push(`picture "${name}" is not used`);
+    if (!p.point) out.push(`picture "${name}": say in "point" what the viewer understands from it that the words alone do not give`);
+    if (!p.brief || !p.alt) out.push(`picture "${name}": needs a brief and an alt text`);
+    if (!/^[0-9a-f]{64}$/.test(p.sha256 ?? '')) out.push(`picture "${name}": no sha256 yet; make the image, look at it, then record its hash`);
+  }
+  return out;
+}
+
 /** Problems in a script, as sentences. `page` is the text of its source page. */
 export function check(script, page) {
   const out = [];
@@ -75,7 +107,7 @@ export function check(script, page) {
     for (const s of l.show ?? []) if (s.items_en && s.items_en.length !== s.items?.length) out.push(`${at}: items_en must have one entry for each item`);
     if (DASHES.test(JSON.stringify(l))) out.push(`${at}: em dash`);
   });
-  out.push(...termProblems(script, lines));
+  out.push(...termProblems(script, lines), ...pictureProblems(script, lines));
   for (const l of lines) if ((l.show ?? []).filter((s) => s.type !== 'fullscreen').length > 1) out.push(`line ${l.id}: only one drawing at a time`);
   if (script.sections[0]?.layout !== 'full') out.push('the hook must be full screen');
   if (script.sections.filter((s) => s.pause_s >= 5).length < 2) out.push('needs two pause-and-answer moments of 5 seconds');
@@ -97,7 +129,7 @@ export function load(key) {
 }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const EFFECT = { fullscreen: 'You fill the screen', question: 'Question card', answer: 'Answer', keyword: 'Key word', steps: 'Steps, one at a time', card: 'Card', board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', checklist: 'Ticks', crosslist: 'Crosses', endcard: 'End card' };
+const EFFECT = { fullscreen: 'You fill the screen', picture: 'Picture fills the screen, you are not seen', question: 'Question card', answer: 'Answer', keyword: 'Key word', steps: 'Steps, one at a time', card: 'Card', board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', checklist: 'Ticks', crosslist: 'Crosses', endcard: 'End card' };
 const showCell = (l) => l.show.map((s) => `<p><b>${esc(EFFECT[s.type] ?? s.type)}</b>${s.text ? `<bdi lang="ur">${esc(s.text)}</bdi>` : ''}${s.en ? `<i>${esc(s.en)}</i>` : ''}${s.items?.length ? `<bdi lang="ur">${s.items.map(esc).join('، ')}</bdi>` : ''}${s.items_en?.length ? `<i>${s.items_en.map(esc).join(' · ')}</i>` : ''}${s.note ? `<bdi lang="ur">${esc(s.note)}</bdi>` : ''}</p>`).join('');
 
 /** The printable three-column shooting script. `font` is the Nastaliq woff2 as base64. */

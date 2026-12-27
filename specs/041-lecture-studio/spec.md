@@ -40,6 +40,10 @@ notes and approves the preview, and sees the series plan.
 - **FR-12** Edit engine: the last complete take of a line wins; a missing or broken line is asked for again, never
   guessed. Picture and voice stay within one frame of each other. A test video is marked and cannot reach the page.
 
+- **FR-13** (owner's request, 2026-12-27) A line may be shown as a full-screen illustration instead of words. The presenter
+  is hidden for that line only, at most about 20 seconds in a row and 35% of the talk. Each picture says what it adds
+  to the words, carries no text of its own, and is approved with the script through its sha256.
+
 ## Research behind the format
 Guo, Kim and Rubin (2014): median watching time peaks near 6 minutes; a visible, informal presenter
 holds attention better than slides alone. Brame (2016) and Szpunar (2013): questions between short parts

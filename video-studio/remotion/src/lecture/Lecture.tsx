@@ -1,7 +1,7 @@
 import { loadFont } from '@remotion/fonts';
 import React from 'react';
 import { AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
-import { ShowView, Ur } from './Shows';
+import { Picture, ShowView, Ur } from './Shows';
 import { C, CORNER, H, LATIN, type LectureProps, URDU, W } from './theme';
 
 let fonts = false;
@@ -12,14 +12,15 @@ function useFonts() {
   loadFont({ family: LATIN, url: staticFile('fonts/Nunito-latin-variable.woff2'), weight: '200 1000' });
 }
 
-/** Where the presenter is: 0 in the corner, 1 full screen, moving over half a second at each change. */
-function usePresence(beats: LectureProps['beats']) {
+/** How far one layout is in: 0 or 1, moving over half a second at each change. 'full' moves the presenter
+ *  from the corner to the whole screen; 'picture' hides them behind a full-screen picture. */
+function usePresence(beats: LectureProps['beats'], layout: 'full' | 'picture') {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  let v = beats[0]?.layout === 'full' ? 1 : 0;
+  let v = beats[0]?.layout === layout ? 1 : 0;
   for (let i = 1; i < beats.length; i++) {
-    const to = beats[i].layout === 'full' ? 1 : 0;
-    const was = beats[i - 1].layout === 'full' ? 1 : 0;
+    const to = beats[i].layout === layout ? 1 : 0;
+    const was = beats[i - 1].layout === layout ? 1 : 0;
     if (to !== was) v += (to - was) * spring({ frame: frame - Math.round(beats[i].from * fps), fps, config: { damping: 200, stiffness: 90 } });
   }
   return v;
@@ -52,17 +53,19 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sa
   useFonts();
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
-  const full = usePresence(beats);
+  const full = usePresence(beats, 'full');
+  const hidden = usePresence(beats, 'picture');
   const now = beats.find((b) => frame < b.to * fps) ?? beats[beats.length - 1];
   const cards = beats.filter((b) => b.show.type === 'card').map((b) => b.id);
   return <AbsoluteFill style={{ background: C.paper }}>
-    <div style={{ position: 'absolute', inset: '0 0 auto 0', height: 118, background: C.deep, transform: `translateY(${-118 * full}px)` }}>
+    <div style={{ position: 'absolute', inset: '0 0 auto 0', height: 118, background: C.deep, transform: `translateY(${-118 * Math.max(full, hidden)}px)` }}>
       <Ur size={46} color={C.white} style={{ textAlign: 'right', padding: '6px 70px' }}>{now.title}</Ur>
       <Img src={staticFile('kit/horizontal-reverse.svg')} style={{ position: 'absolute', left: 70, top: 32, height: 54 }} /></div>
-    <Presenter full={full} camera={camera} label={placeholder} />
+    <AbsoluteFill style={{ opacity: 1 - hidden }}><Presenter full={full} camera={camera} label={placeholder} /></AbsoluteFill>
     {beats.map((b) => {
       const total = b.to - b.from;
       const side = b.layout === 'corner';
+      if (b.layout === 'picture') return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps)}><Fade total={total * fps}><Picture s={b.cues ? { ...b.show, cues: b.cues } : b.show} total={total} /></Fade></Sequence>;
       return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps)}>
         <Fade total={total * fps}><div style={side
           ? { position: 'absolute', left: 640, right: 70, top: 150, bottom: 60, display: 'grid', placeItems: 'center' }

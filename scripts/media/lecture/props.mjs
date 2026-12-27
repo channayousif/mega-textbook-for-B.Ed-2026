@@ -15,11 +15,11 @@ export function inRow(row, t) {
   return null;
 }
 
-/** The effect to draw and the layout of a line: "fullscreen" is a layout, not a drawing. */
+/** The effect to draw and the layout of a line: "fullscreen" is a layout, not a drawing; a picture takes the whole screen. */
 export function viewOf(line) {
   const full = line.show.some((s) => s.type === 'fullscreen');
   const drawn = line.show.filter((s) => s.type !== 'fullscreen');
-  return { layout: full ? 'full' : line.section.layout, show: drawn[0] ?? { type: 'none' } };
+  return { layout: full ? 'full' : drawn[0]?.type === 'picture' ? 'picture' : line.section.layout, show: drawn[0] ?? { type: 'none' } };
 }
 
 /** Lines of the script that the cut list covers, on one timeline: [{ line, row, from, to }]. */
