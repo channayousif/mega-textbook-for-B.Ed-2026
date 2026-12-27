@@ -4,12 +4,12 @@ title: crew review_ur GQUR-301 unit 10
 stage: misc
 date: 2026-12-27
 surface: agent
-model: LongCat-2.6-Flash-Preview
+model: claude_crew
 feature: gqur-301
 branch: crew/gqur-301-u10-review_ur
 user: crew
 command: crew review_ur
-labels: ["crew", "claude-crew", "review_ur"]
+labels: ["crew", "claude_crew", "review_ur"]
 links:
   spec: specs/content/gqur-301/content-spec.md
   ticket: null
@@ -19,7 +19,6 @@ files:
  - history/prompts/gqur-301/crew-gqur-301-u10-review_ur.misc.prompt.md
  - specs/content/gqur-301/reviews/unit-10/G5/35ecbce9-7357-4b0b-8252-5a60453df39b.json
  - specs/content/gqur-301/reviews/unit-10/G5/35ecbce9-7357-4b0b-8252-5a60453df39b.summary.md
- - specs/content/gqur-301/reviews/unit-10/G5/prep-35ecbce9-7357-4b0b-8252-5a60453df39b/manifest.json
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/build-content-status.log
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-content.log
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/check-depth-gate.log
@@ -32,6 +31,7 @@ files:
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/validate-content.log
  - specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/wordmark-bbox-check.log
+ - specs/content/gqur-301/reviews/unit-10/G5/prep-35ecbce9-7357-4b0b-8252-5a60453df39b/manifest.json
  - specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-index.png
  - specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-01.png
  - specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/desktop-topic-02.png
@@ -44,9 +44,6 @@ files:
  - specs/content/gqur-301/reviews/unit-10/G5/renders-35ecbce9-7357-4b0b-8252-5a60453df39b/render-inspect.log
 tests:
  - npm run check:content
- - node scripts/review-evidence.mjs validate specs/content/gqur-301/reviews/unit-10/G5/35ecbce9-7357-4b0b-8252-5a60453df39b.json
- - scripts/heavy.sh node scripts/render-inspect.mjs GQUR-301 10 --locale ur --base https://textbook.com.pk --no-pdf
- - scripts/heavy.sh node scripts/measure-figure-text.mjs static/img/figures/gqur-301/unit-10/fig-U10-1.ur.svg static/img/figures/gqur-301/unit-10/fig-U10-2.ur.svg static/img/figures/gqur-301/unit-10/fig-U10-3.ur.svg static/img/figures/gqur-301/unit-10/fig-U10-4.ur.svg
 ---
 
 ## Prompt
@@ -77,29 +74,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Added an advisory G5 escalation report for GQUR-301 Unit 10 with its input manifest, deterministic gate logs, production render log and PNGs, and a readable summary. All substantive criteria pass; the report escalates because `render-review` exits 1 on four RTL wordmark false positives in `fig-U10-1.ur` and `fig-U10-2.ur`. No content, tracker or registry changes.
+Added an advisory G5 escalation report for GQUR-301 Unit 10 with its input manifest, gate logs, production render evidence and summary, committed on the branch without signing or ticking G5.
 
 ## Outcome
 
-- ✅ Impact: review_ur for GQUR-301 Unit 10 by claude-crew (attempt 1).
-- 🧪 Tests: `npm run check:content` passed all 14 gates; `review-evidence.mjs validate` passed; `measure-figure-text.mjs` passed all eight Urdu SVG variants with and without `--ci-fonts`; `render-inspect.mjs` exited 1 on the four false positives.
-- 📁 Files: 26 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: the render tool's wordmark check is LTR-only; the Urdu wordmark is left-aligned, so every note on the same line is flagged. The content itself needs no repair.
+- Impact: review_ur for GQUR-301 Unit 10 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 26 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added an advisory G5 escalation report for GQUR-301 Unit 10 with its evidence and a readable summary, committed without signing or ticking G5.
-- Checked (local / CI / live, or "not checked"): local `check:content` PASS; production render inspection at deployed SHA `a87c4d9c65aade4c88c0fba7783f82e2fb6cda05` (equal to HEAD) produced desktop, 360px and A4 print evidence; CI not run (no PR).
-- Decisions the team must respect: G5 stays advisory until a qualified sign-off; this branch does not certify anything. The five core concept terms remain unbanked proposals for the owner.
-- Pending / next owner: the render tool maintainer should make the wordmark check RTL-aware (add the wordmark right edge to the condition at `scripts/render-inspect.mjs:382`), or the owner should adjudicate the false positive. A fresh G5 review can then record a pass.
-- Paperclip issues affected: none (no issue supplied).
+- Shipped / changed: Added an advisory G5 escalation report for GQUR-301 Unit 10 with its input manifest, gate logs, production render evidence and summary, committed on the branch without signing or ticking G5.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `scripts/render-inspect.mjs:382` flags every RTL note as a wordmark overlap; add the wordmark right edge to the condition, then rerun `render-review`.
+  - the five core concept terms (تصادفی متغیر, منفصل تصادفی متغیر, مسلسل تصادفی متغیر, احتمالی تقسیم, متوقع قدر) still need owner promotion into `terminology.csv`.
+  - the G3 dependency is the unsigned CMY desk report `20261227T142212Z-g3-desk-ffb98474.json`; its 99 English digests match current inputs.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: RTL wordmark false positive in `render-inspect.mjs`.
-- Graders run and results (PASS/FAIL): check:content PASS; review-evidence validate PASS; measure-figure-text PASS; render-inspect FAIL (false positive).
-- Prompt variant (if applicable): crew brief v1.
-- Next experiment (smallest change to try): fix the RTL wordmark condition and rerun `render-inspect.mjs` on the same unit.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
