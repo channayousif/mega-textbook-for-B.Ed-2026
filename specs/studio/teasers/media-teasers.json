@@ -6321,7 +6321,93 @@
      "note": "approved in the board-direct session after reading the review page"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-27T14:06:20.881Z",
+     "artifact_id": "99d1c127-9741-456a-a2f0-c9de5128d8dd",
+     "media_id": "99d1c127-9741-456a-a2f0-c9de5128d8dd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-1-t1.mp4",
+     "sha256": "8170d59ab2933ae000442eabf0a22e76d6ebf95a56c0c6661bbac5e801d5dbf3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سوال پوچھا اور جواب خود دے دیا تیز ہوا میں کپڑے جلدی کیوں سوکتے ہیں کلاس خاموش رہی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Courtyard, neem tree, rope and white cloth; teacher in teal with white dupatta, modest dress, pupils seated. No text, camera marks, maps or flags in the strip. Transcript matches the line (QG2 1.0); QG1 pass."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-27T14:13:57.610Z",
+     "artifact_id": "3b485226-0daa-4a85-823c-209c03b3c098",
+     "media_id": "3b485226-0daa-4a85-823c-209c03b3c098",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-2-t1.mp4",
+     "sha256": "bf435e78df1e7b51cc8eff39c95ab8ce8c334f44e5d23808feff9e70dfe4a5bf",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مسئلہ انتظار صرف ایک سیکنڈ کا تھا رو کی ریسرچ ٹیچرز امومرن اتنا ہی رکھتے ہیں",
+      "missing": [
+       "عموما"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress: the teacher is bareheaded in all eight frames (script requires a dupatta over her hair). Also three pupils instead of four and a multicolour outfit instead of teal. No text, camera marks, maps or flags; speech matches bar a slur on umooman (QG2 0.94). Retake."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-27T14:21:26.161Z",
+     "artifact_id": "b0ce116d-0ca3-425f-997e-b1f7c08ce553",
+     "media_id": "b0ce116d-0ca3-425f-997e-b1f7c08ce553",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-3-t1.mp4",
+     "sha256": "d52526d174e9a49dc14c5d00581256e3a73fae7e43c1ca9b0bc79c795fe35564",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ون وہی سوال پھر پوچھیں اور دل میں گنیں ایک دو تین اب کیا ہوا؟",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Head covered, modest dress, three fingers raised, no text, camera marks, maps or flags; speech matches (QG2 0.94, digit 1 heard as the word). Notes: the teacher lip-syncs on camera although the line was meant as voice-over, and wears light blue instead of teal."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
