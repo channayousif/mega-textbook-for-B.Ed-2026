@@ -61,6 +61,7 @@ import { activeQuota as activeMediaQuota, recordQuota as recordMediaQuota } from
 import { briefRules, fence } from './brief.mjs';
 import { closePrDecisions, closeLandedDecisions } from './decisions.mjs';
 import { readReviewerToken, reviewerEnv, mergeArgs, approveArgs, commentArgs, crewApprovalBody, prsToReview, prReviewJob, prReviewAction, prReviewBody } from './reviewer.mjs';
+import { prStateAction, closeFixOnClosedPr } from './pr-state.mjs';
 
 const ROOT = resolve(new URL('../..', import.meta.url).pathname);
 const MAX_PARALLEL = Number(process.env.CREW_MAX_PARALLEL || 3);
@@ -871,6 +872,36 @@ function crewPush(wt, args) {
   try { return sh('git', ['push', ...args], wt); } finally { guardPush(wt); }
 }
 
+/** The state of a job's PR, or null when gh cannot tell (then the job keeps its old behaviour). */
+function prViewState(n) {
+  const v = sh('gh', ['pr', 'view', String(n), '--json', 'state'], ROOT, { allowFail: true });
+  if (!v.ok) return null;
+  try { return JSON.parse(v.out).state || null; } catch { return null; }
+}
+
+/**
+ * Retire a fix job whose PR is already merged or closed (2026-W52 M4; digests 2026-12-24 C1 and
+ * 2026-12-25 C4): the child is closed, the parent is marked merged or closed, and the worktree
+ * they share is removed so the branch is free. The caller must then neither launch nor retry the
+ * job. A conflict job (id `-conflict`) is excluded by the callers: it still needs the merge fix.
+ */
+function retireFixForPr(board, j, state, events = []) {
+  const res = closeFixOnClosedPr(board, j, state);
+  if (!res) return false;
+  log(board, j, `PR #${j.pr} is ${state.toLowerCase()}; fix job closed, not launched or retried`);
+  if (res.parent) log(board, res.parent, `PR #${res.parent.prNumber || j.pr} is ${state.toLowerCase()}; no further fix`);
+  // A fix usually shares its parent's folder. Remove each distinct folder once, unless another
+  // live job still uses it (a conflict job may work there before this fix).
+  const folders = new Set([j, res.parent].filter(Boolean).map((x) => x.worktree).filter(Boolean));
+  for (const wt of folders) {
+    if (!existsSync(wt)) continue;
+    if (board.jobs.some((x) => x !== j && x !== res.parent && x.worktree === wt && ACTIVE.includes(x.status))) continue;
+    sh('git', ['worktree', 'remove', '--force', wt], ROOT, { allowFail: true });
+  }
+  if (res.parent) events.push(`⏹ ${j.id}: PR #${j.pr} is ${state.toLowerCase()}; fix job and its parent closed`);
+  return true;
+}
+
 function launch(board, j, worker) {
   j.worker = worker;
   j.family = familyOf(worker);
@@ -1009,6 +1040,18 @@ function launchQueued(board, health, control, events) {
     if (busyUnits.has(unitKey(j)) && j.stage !== 'fix' && !j.parent) { if (onLane) waits[j.id] = 'its unit is busy with another job'; continue; }
     // Children of one parent (a review and a fix) share its worktree: one at a time.
     if (j.parent && running.some((r) => r.parent === j.parent)) continue;
+    // A CI fix can outlive its PR: once the PR merges or is closed the branch is deleted and every
+    // push is rejected, so the job would burn all its attempts (2026-W52 M4; digests 2026-12-24 C1
+    // and 2026-12-25 C4). Retire it and its parent now. Conflict, review and PR-less fix jobs keep
+    // their old behaviour.
+    if (j.stage === 'fix' && j.pr && !j.id.includes('-conflict')) {
+      const state = prViewState(j.pr);
+      if (state && prStateAction(state) !== 'continue') {
+        if (DRY) { console.log(`[dry-run] ${j.id}: PR #${j.pr} is ${state.toLowerCase()}; would close the fix and its parent`); continue; }
+        retireFixForPr(board, j, state, events);
+        continue;
+      }
+    }
     const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [], lastStart });
     if (!worker) { if (onLane) waits[j.id] = `no worker free (${STAGES[j.stage].chain.join(', ')} busy or cooling)`; continue; } // waits; other stages keep flowing
     const where = pick ? ` on lane ${pick.lane}${pick.producer ? ` (producer ${pick.producer})` : ''}` : '';
@@ -1197,7 +1240,7 @@ function finishReview(j, logText) {
   return { ok: true, summary: summary.replace(/\u2014/g, ' - '), verdict: v };
 }
 
-function finishSuccess(board, j, logText) {
+function finishSuccess(board, j, logText, events = []) {
   if (REVIEW_STAGES.has(j.stage)) return finishReview(j, logText);
   const wt = j.worktree;
   if (sh('git', ['status', '--porcelain'], wt).out.replace(/^.. (\.crew|node_modules).*$/gm, '').trim()) {
@@ -1240,7 +1283,17 @@ function finishSuccess(board, j, logText) {
   writePhr(j, summary.replace(/\u2014/g, ' - '));
   sh('git', ['add', 'history/prompts'], wt);
   sh('git', ['commit', '-q', '-m', `docs(phr): crew ${j.id}`], wt, { allowFail: true });
-  crewPush(wt, ['-q', '-u', 'origin', `HEAD:${j.branch}`, '--force-with-lease']);
+  try {
+    crewPush(wt, ['-q', '-u', 'origin', `HEAD:${j.branch}`, '--force-with-lease']);
+  } catch (e) {
+    // The PR may have merged or closed while the fix ran: its branch is deleted, so the push is
+    // rejected (`stale info`). Retire the fix and its parent instead of burning the attempts
+    // (2026-W52 M4; digests 2026-12-24 C1 and 2026-12-25 C4).
+    const state = j.parent && j.pr && !j.id.includes('-conflict') ? prViewState(j.pr) : null;
+    if (!state || prStateAction(state) === 'continue') throw e;
+    retireFixForPr(board, j, state, events);
+    return { ok: true, closed: true, summary: `push rejected; PR #${j.pr} is ${state.toLowerCase()}` };
+  }
   j.summary = summary;
   const prJob = j.parent ? board.jobs.find((p) => p.id === j.parent) : j;
   if (prJob) prJob.pushedAt = now();
@@ -1338,9 +1391,12 @@ function reapOne(board, health, events, j) {
   }
   const waitedOut = timedOutAfterHandoff({ code, stage: j.stage, tail, ahead });
   if (waitedOut) log(board, j, 'timed out after its CREW-HANDOFF with work committed; landing the round');
-  const result = code === 0 || waitedOut ? finishSuccess(board, j, logText) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
+  const result = code === 0 || waitedOut ? finishSuccess(board, j, logText, events) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
   if (result.ok) {
     health[j.worker] = healthAfterSuccess(health[j.worker]);
+    // A fix whose PR was already merged or closed retired itself in finishSuccess: no retry, and
+    // reap must not reopen the parent as if the fix had landed.
+    if (result.closed) return;
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
     if (j.stage === 'pr_review') { recordPrReview(board, j, result.verdict, result.summary, events); return; }
     if (j.parent) {
