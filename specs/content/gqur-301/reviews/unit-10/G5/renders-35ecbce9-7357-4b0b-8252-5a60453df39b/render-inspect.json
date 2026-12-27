@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "course_code": "GQUR-301",
+  "unit_no": 10,
+  "locale": "ur",
+  "base": "https://textbook.com.pk",
+  "route": "/ur/semester-2/gqur-301/unit-10",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U10-1",
+    "fig-U10-2",
+    "fig-U10-3",
+    "fig-U10-4",
+    "fig-U10-6",
+    "fig-U10-7"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "fig-U10-1.ur: text \"قریب ترین عدد تک لکھنے سے اصل مقدا\" overlaps the wordmark",
+    "fig-U10-1.ur.dark: text \"قریب ترین عدد تک لکھنے سے اصل مقدا\" overlaps the wordmark",
+    "fig-U10-2.ur: text \"رجسٹر میں مکمل سالوں میں درج عمر ا\" overlaps the wordmark",
+    "fig-U10-2.ur.dark: text \"رجسٹر میں مکمل سالوں میں درج عمر ا\" overlaps the wordmark"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-27T17:39:04.435Z"
+}
