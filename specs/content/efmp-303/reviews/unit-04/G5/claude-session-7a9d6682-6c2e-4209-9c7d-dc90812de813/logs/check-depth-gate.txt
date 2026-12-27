@@ -1,0 +1,8 @@
+$ npm run check:depth-gate
+started 2026-12-27T16:24:33Z HEAD a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+
+> bed-mega-textbook@0.1.0 check:depth-gate
+> node scripts/check-unit-depth.mjs
+
+✓ Depth gate passed (concept coverage, required blocks, formative floor, reading-minutes band, coverage↔sources consistency).
+exit_code=0
