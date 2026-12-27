@@ -323,7 +323,8 @@
     {
       "name": "render-review",
       "exit_code": 1,
-      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log"
+      "log_path": "specs/content/gqur-301/reviews/unit-10/G5/logs-35ecbce9-7357-4b0b-8252-5a60453df39b/render-review.log",
+      "rendered_input": "a87c4d9c65aade4c88c0fba7783f82e2fb6cda05 (deployed SHA, equal to HEAD; unit diff empty)"
     },
     {
       "name": "measure-figure-text",
