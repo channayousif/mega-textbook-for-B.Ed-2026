@@ -1,0 +1,9 @@
+$ node selfcheck-probe.mjs renders
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+started 2026-12-27T16:36:48.511Z
+semester-2/efmp-303/unit-04 {"h3":["Multiple-choice questions (MCQs)​","Restricted-response questions (RRQs)​","Extended-response questions (ERQs)​"],"slot":0,"cards":0,"selfCheck":1,"noteMentionsCheck":true} rpc[status,rows] [[200,10]]
+ur/semester-2/efmp-303/unit-04 {"h3":["کثیرالانتخاب سوالات​","محدود جواب کے سوالات​","تفصیلی جواب کے سوالات​"],"slot":0,"cards":0,"selfCheck":1,"noteMentionsCheck":true} rpc[status,rows] [[200,10]]
+ur/semester-1/efmp-301/unit-04 {"h3":["کثیر الاختیاری سوالات (MCQs)​","مختصر جواب والے سوالات (RRQs)​","تفصیلی سوالات (ERQs)​"],"slot":1,"cards":25,"selfCheck":1,"noteMentionsCheck":true} rpc[status,rows] [[200,10]]
+fig-U4-7 at 360px [["/img/figures/efmp-303/unit-04/fig-U4-7.webp",true,1376]]
+finished 2026-12-27T16:37:11.654Z
+exit_code=0

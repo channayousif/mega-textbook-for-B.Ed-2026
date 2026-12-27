@@ -1,0 +1,25 @@
+$ npm run check:content
+started 2026-12-27T16:24:42Z HEAD a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+
+> bed-mega-textbook@0.1.0 check:content
+> node scripts/run-gates.mjs content
+
+Running 14 content gates
+
+  validate:content        PASS  1.4s
+  check:pipeline-gate     PASS  70.5s
+  check:depth-gate        PASS  1.4s
+  check:figures           PASS  14.1s
+  check:svg-style         PASS  3.5s
+  check:no-em-dash        PASS  6.6s
+  check:no-answer-keys    PASS  2.3s
+  check:concept-graph     PASS  0.6s
+  check:bloom-bands       PASS  0.5s
+  check:source-floor      PASS  0.7s
+  check:licence           PASS  0.9s
+  licence:map:check       PASS  0.7s
+  check:content-status    PASS  1.4s
+  check:docs-sync         PASS  0.3s
+
+All content gates passed.
+exit_code=0

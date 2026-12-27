@@ -1,0 +1,10 @@
+$ npm run check:no-em-dash
+started 2026-12-27T17:24:53Z HEAD 7cf3f2b8e4af2e9b7617007eed15a159f50a83cd
+
+
+> bed-mega-textbook@0.1.0 check:no-em-dash
+> node scripts/check-no-em-dash.mjs
+
+✓ no em dash in authored content (scanned: docs, licence, guides, i18n, specs/content, glossary.json)
+
+exit_code=0

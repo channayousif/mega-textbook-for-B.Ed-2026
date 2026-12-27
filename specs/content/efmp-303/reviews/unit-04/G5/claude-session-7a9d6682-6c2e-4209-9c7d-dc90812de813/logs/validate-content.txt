@@ -1,0 +1,8 @@
+$ npm run validate:content
+started 2026-12-27T16:24:31Z HEAD a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+
+> bed-mega-textbook@0.1.0 validate:content
+> node scripts/validate-content.mjs
+
+✓ Content validation passed.
+exit_code=0

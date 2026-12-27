@@ -1,0 +1,10 @@
+$ npm run build:content-status
+started 2026-12-27T17:22:32Z HEAD 897364bcc07c7c56676d32a0a53077a3cba88b0d
+
+
+> bed-mega-textbook@0.1.0 build:content-status
+> node scripts/report-content-status.mjs
+
+✓ Wrote content status for 26 course(s) to static/content-status.json
+
+exit_code=0
