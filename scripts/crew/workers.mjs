@@ -84,6 +84,26 @@ export function qwenRouting(stage, env = process.env) {
   return env[`CREW_QWEN_MODEL_${key}`] || env.CREW_QWEN_MODEL || QWEN_ROUTING[stage] || QWEN_ROUTING.default;
 }
 
+/**
+ * The `claude_crew` worker's LongCat model per stage (owner, 2026-12-25): LongCat-2.5 where judgement
+ * dominates, LongCat-2.6-Flash-Preview (0.5x usage against the 5M daily token quota) for the
+ * brief-following chores. The judgement set is QWEN_ROUTING's max tier, so both workers agree on what
+ * counts as judgement work and a stage added there follows here. A stage not listed uses `default`.
+ * Override one stage without a code change: CREW_CLAUDE_CREW_MODEL_<STAGE>=LongCat-2.5 (stage name
+ * upper-cased). CREW_CLAUDE_CREW_MODEL overrides every stage; a per-stage value overrides it.
+ */
+export const CLAUDE_CREW_FULL = 'LongCat-2.5';
+export const CLAUDE_CREW_LIGHT = 'LongCat-2.6-Flash-Preview';
+export const CLAUDE_CREW_ROUTING = Object.fromEntries(
+  Object.entries(QWEN_ROUTING).map(([stage, model]) => [stage, stage !== 'default' && model === 'qwen4-max' ? CLAUDE_CREW_FULL : CLAUDE_CREW_LIGHT]),
+);
+
+export function claudeCrewRouting(stage, env = process.env) {
+  const key = String(stage || '').toUpperCase();
+  // Max mode (maxmode.mjs) uses the per-stage table, so the global one-model override does not apply.
+  return env[`CREW_CLAUDE_CREW_MODEL_${key}`] || (env.CREW_MAX_MODE === '1' ? '' : env.CREW_CLAUDE_CREW_MODEL) || CLAUDE_CREW_ROUTING[stage] || CLAUDE_CREW_ROUTING.default;
+}
+
 /** `family` is the model family; review stages never use the author's family. */
 /**
  * Least privilege for tools (Feature 040, FR-010, #1099): the YouTube, Flow and NotebookLM MCP
@@ -150,7 +170,7 @@ export const WORKERS = {
   claude_crew: {
     family: 'longcat',
     maxConcurrent: 2,
-    cmd: (prompt, stage) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions', ...denyArgs(stage)]],
+    cmd: (prompt, stage) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions', '--model', claudeCrewRouting(stage), ...denyArgs(stage)]],
   },
   // Qwen Code on the owner's Alibaba ModelStudio token plan (ADR-0030 amendment 2026-11-30). `--yolo`
   // is required, not a shortcut: a headless text run under auto or ask-permissions drops the shell,
@@ -427,11 +447,11 @@ export function resetMinutes(text, now = Date.now()) {
  * and not of an excluded family. Returns null when none is eligible, so the job
  * waits while jobs of other stages keep flowing.
  */
-export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {} }) {
+export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {}, extra = [] }) {
   const chain = STAGES[stage]?.chain;
   if (!chain) throw new Error(`unknown stage ${stage}`);
   const now = Date.now();
-  for (const name of chain) {
+  for (const name of [...chain, ...extra.filter((n) => !chain.includes(n))]) {
     const w = WORKERS[name];
     const h = health[name] || {};
     if (h.state === 'down') continue;
