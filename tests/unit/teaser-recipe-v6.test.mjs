@@ -5,13 +5,14 @@ import { checkScript, loadScript } from '../../scripts/notebook-studio/teaser.mj
 import { buildPrompt, loadRecipe, sceneFindings, CURRENT_TEASER_RECIPE } from '../../scripts/media/recipes.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+const LOOK = 'a woman in a teal shalwar kameez with a white dupatta covering her hair';
 const PLACE = 'The sunlit courtyard of a Pakistani government school with one old brass water tap on a whitewashed wall';
 
 /** The most watched Short (EFMP-409) in the teaser@6 shape, eight shots. */
 function v6() {
   const s = structuredClone(loadScript('efmp-409', ROOT));
   s.recipe = { name: 'teaser', version: 6 };
-  s.scene = { place: PLACE, object: 'water tap' };
+  s.scene = { place: PLACE, object: 'water tap', cast: { teacher: LOOK } };
   s.shots = Array.from({ length: 8 }, (_, i) => ({
     n: i + 1, beat: i ? 'value' : 'hook', count: 'one teacher, two pupils, one water tap', end: 'one drop hanging from the tap',
     visual: `Slow push-in on the dripping water tap while the teacher points at it, step ${i + 1}`,
@@ -43,6 +44,17 @@ describe('teaser@6: one object, one place', () => {
     }
     s.shots[2].layout = 'pip';
     expect(buildPrompt(r, s, s.shots[2])).not.toContain(PLACE);
+  });
+  it('gives the look of each person in every full-frame shot that names them, once', () => {
+    const s = v6(); s.scene.cast.pupil = 'aged about ten, in a plain grey school uniform';
+    s.shots[4] = { ...s.shots[4], visual: 'Slow push-in on the dripping water tap', count: 'one water tap' };
+    s.shots[5].visual = `Slow push-in on the water tap as ${LOOK} points at it`;
+    const p = (n) => buildPrompt(r, s, s.shots[n - 1]);
+    expect(p(2)).toContain(`The teacher: ${LOOK}. The pupils: aged about ten, in a plain grey school uniform. In the frame:`);
+    expect(p(5)).not.toMatch(/dupatta|uniform/);
+    expect(p(6).split(LOOK)).toHaveLength(2);
+    expect(found((x) => { delete x.scene.cast; })).toMatch(/scene\.cast\.teacher is required by teaser@6: shots 1, 2, 3/);
+    expect(found((x) => { x.scene.cast.teacher = 'a woman in a teal shalwar kameez'; })).toMatch(/must say dupatta/);
   });
   it('needs the object in shot 1 and in half the shots', () => {
     expect(found((s) => { s.shots[0].visual = 'Slow push-in on a teacher in the courtyard'; })).toMatch(/shot 1 must show the water tap/);

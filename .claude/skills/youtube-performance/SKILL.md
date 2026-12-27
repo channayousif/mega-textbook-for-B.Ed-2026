@@ -53,6 +53,9 @@ Start from a moment a teacher recognises, not from a unit title. Go on only when
 
 ## 4. Spend fewer takes
 - One place, one object, one cast for the whole video. Say the place in the same words in every shot.
+- The model sees one prompt at a time: a person described in shot 1 is a stranger in shot 2. Give the same look in every
+  shot (`scene.cast`). LICENCE-A shot 2 came back bareheaded because it said only "the teacher" (2026-12-27).
+- Make two shots first, one with the presenter and one without. Check dress, count and lips on every frame, then make the rest.
 - Give each shot an exact count and an end frame. Give distances, heights and times in numbers, never "slowly".
 - Real pages, tables and forms are screenshots or Remotion graphics. Never ask a video or image model for them.
 - When a take fails for lettering or drawn marks, do not repeat the same prompt more than once. Move the information to

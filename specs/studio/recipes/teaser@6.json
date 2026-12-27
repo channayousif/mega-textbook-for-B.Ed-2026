@@ -152,7 +152,10 @@
  "comment_question": true,
  "scene": {
   "required": true,
-  "object_min_share": 0.5
+  "object_min_share": 0.5,
+  "cast_must_say": {
+   "teacher": "dupatta covering her hair"
+  }
  },
  "shot_spec": {
   "required": true

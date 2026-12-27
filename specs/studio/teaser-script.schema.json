@@ -23,7 +23,8 @@
     "scene": {
       "type": "object", "additionalProperties": false, "required": ["place", "object"],
       "description": "teaser@6: the one place (repeated word for word in every full-frame shot) and the one everyday object the Short is built around, named as the visuals name it.",
-      "properties": { "place": { "type": "string", "minLength": 30, "maxLength": 300 }, "object": { "type": "string", "minLength": 3, "maxLength": 40 } }
+      "properties": { "place": { "type": "string", "minLength": 30, "maxLength": 300 }, "object": { "type": "string", "minLength": 3, "maxLength": 40 },
+        "cast": { "type": "object", "description": "How each person looks, by the word the shots use for them (teacher, pupil, boy). The builder adds the look to every full-frame shot that names them.", "additionalProperties": { "type": "string", "minLength": 15, "maxLength": 220 } } }
     },
     "narrator": {
       "type": "object", "additionalProperties": false,

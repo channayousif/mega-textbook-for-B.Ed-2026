@@ -45,7 +45,9 @@ illustrations only, by D-2026-0094, which lets the crew draft and upload private
   A local sample: `assemble-teaser.mjs <id> ur <out.mp4> <shots...> --script <file.json>`.
 - **teaser@6 (candidate, not the default).** teaser@5 plus "one object, one place", from the shape of the two most
   watched Shorts. The script adds `scene: { place, object }` and gives each full-frame shot a `count` (exactly who and
-  what is in the frame) and an `end` (the last picture). Do not write the place into `visual`: the builder puts it in
+  what is in the frame) and an `end` (the last picture). `scene.cast` gives the look of each person by the word the shots use
+  (`teacher`, `pupil`, `boy`); the builder adds it to every shot that names them, and QG0 refuses a teacher without it.
+  `visual_style` is never sent to the model. Do not write the place into `visual`: the builder puts it in
   front of every full-frame shot. The object must be in shot 1 and in at least half of them. QG0 refuses sheets, sticky
   notes, posters, cards and filming words in those shots; show a real page in a `pip` shot instead. Tell one story:
   problem, try, result, then the name of the idea. Use it when the owner asks, or for the comparison batch; the
