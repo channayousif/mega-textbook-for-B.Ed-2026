@@ -1,0 +1,88 @@
+# G5 render-review host inspection record
+
+Course: EFMP-303
+Unit: 3
+Locale: ur
+Gate: G5 (independent Urdu review)
+Reviewer: agent:g5-reviewer
+Run: claude-g5-20261227T155826Z
+Date: 2026-12-27
+
+## Rendered input identity
+
+- Deployed SHA (CI-built from main): ceadc00c974557a5cf8e74ef7655601a2c0c7c37
+  (2026-12-27 18:42:29 +0500, merge of PR #1356)
+- Review branch HEAD: a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+- Diff check:
+  `git diff --quiet ceadc00c974557a5cf8e74ef7655601a2c0c7c37 HEAD -- docs/semester-2/efmp-303/unit-03 i18n/ur/docusaurus-plugin-content-docs/current/semester-2/efmp-303/unit-03 static/img/figures/efmp-303/unit-03/`
+  exit 0 (empty). The live site is therefore the correct rendered input for this unit.
+
+## Inspection command
+
+`scripts/heavy.sh node scripts/render-inspect.mjs EFMP-303 3 --locale ur --base https://textbook.com.pk --no-pdf --out specs/content/efmp-303/reviews/unit-03/G5/renders-20261227T160000Z-g5-7f3c9a1e`
+
+- Base: https://textbook.com.pk (production, CI-built from main)
+- Browser: chromium 149.0.7827.0
+- Pages: index, topic-01, topic-02, topic-03, unit-assessment, unit-teacher-notes
+- Placed figures: 9
+- Viewports: desktop 1280x900, narrow 360x780, A4 print 794x1123
+- Automated exit code: 1 (six geometry flags, analysed below)
+- Log: specs/content/efmp-303/reviews/unit-03/G5/renders-20261227T160000Z-g5-7f3c9a1e/render-inspect.log
+- JSON: specs/content/efmp-303/reviews/unit-03/G5/renders-20261227T160000Z-g5-7f3c9a1e/render-inspect.json
+
+## What the automated run found
+
+Desktop 1280x900: all six pages render; 0 broken images, 0 not-served images,
+0 missing alt, 0 horizontal document overflow, heading order has no skipped levels.
+Two bare-URL links per topic are advisory (the same APA Further reading URLs the G3
+report already recorded as cosmetic).
+
+Narrow 360x780: 0px document horizontal overflow on every page. The one prose table
+per topic fits (client 289, scroll 289, no scroller). The 780px SVG figures scroll
+inside `.figure` (client 275, scroll 780, scroller FIGURE.figure); they remain
+reachable by horizontal scroll. This is an advisory narrow-viewport observation, not
+a clipping defect.
+
+A4 print 794px: 0 clipped elements on every page; every figure image fits within the
+print width (right edge 749px or 778px, under the 794px page). No print clipping.
+
+SVG text geometry: six flags, all of the form "text ... overlaps the wordmark":
+- fig-U3-2.ur and fig-U3-2.ur.dark: the source caption line at y=446, x=740
+  (text-anchor=end), bbox x=481.0..740.5, bottom=453.8.
+- fig-U3-6.ur and fig-U3-6.ur.dark: the two "استعمال:" labels at y=444,
+  bboxes 489.8..670.2 and 108.3..291.7.
+
+## Manual verification of the six geometry flags
+
+The Urdu figures place the `textbook.com.pk` wordmark at the bottom-left
+(`x="12" y="460" text-anchor="start"`, class `wm`, 11px) and the source captions at
+the bottom-right (`x="740" text-anchor="end"`). The flagged caption bboxes start at
+x=481.0 (fig-U3-2) and x=108.3 / x=489.8 (fig-U3-6). The wordmark bbox starts at
+x=12 and is about 84px wide at 11px, so it ends near x=96. No flagged caption
+starts before x=108.3, so none of the six boxes intersects the wordmark box.
+
+The render-inspect check at scripts/render-inspect.mjs:382 is one-sided:
+`rec.r > wmB.x - 2 && rec.y < wmB.y + wmB.height && rec.bot > wmB.y`. It tests only
+that the text's right edge is to the right of the wordmark's left edge, which is
+true for any text on the same baseline band to the right of a bottom-left wordmark.
+The English figures put the wordmark at the bottom-right (`x="768"
+text-anchor="end"`), so the same check does not fire there. The six Urdu flags are
+therefore false positives of the check's LTR assumption, not content defects.
+
+Visual confirmation: the rendered desktop-topic-01.png and desktop-topic-02.png
+show the wordmark at the bottom-left of each Urdu figure and the caption block at
+the bottom-right, with clear space between them. The Urdu Nastaliq text is shaped,
+legible and reads right-to-left; the fig-U3-3 flowchart reads 1-2-3 on the top row
+and 4-5-6 on the bottom row with the feedback loop from 6 to 1; the fig-U3-4 table
+reads Type, Scope, Who does it, Time frame, Example from right to left.
+
+## Conclusion
+
+No actual RTL, shaping, bidi, clipping, wrapping or reading-sequence defect was
+found in the rendered Urdu unit. The six automated geometry flags are recorded as
+false positives of the one-sided wordmark check, with the SVG bbox arithmetic and
+the rendered PNGs as evidence. The narrow-viewport horizontal scroll of the 780px
+SVG figures is recorded as an advisory observation. The public unit-assessment page
+withholds the answers section by design (src/remark/withhold-answers.mjs), so the
+ERQ rubric tables are not part of the public render; their source formatting is
+reviewed from the bound MDX.
