@@ -1,0 +1,125 @@
+{
+ "label": "Educational Psychology",
+ "children": [
+  {
+   "label": "تعریف اور حدود",
+   "children": [
+    {
+     "label": "تعلیمی ماحول میں mind اور behaviour کا مطالعہ",
+     "children": []
+    },
+    {
+     "label": "محض schools پر لاگو psychology نہیں",
+     "children": []
+    },
+    {
+     "label": "صرف لکھی ہوئی teaching experience نہیں",
+     "children": []
+    },
+    {
+     "label": "common sense فیصلہ نہیں کر سکتا: کہاوتیں ایک دوسرے کے خلاف ہیں",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "تین حصوں والا دائرہ کار",
+   "children": [
+    {
+     "label": "سیکھنے والا (learner)",
+     "children": [
+      {
+       "label": "readiness اور پہلے سے موجود knowledge",
+       "children": []
+      },
+      {
+       "label": "Motivation",
+       "children": []
+      },
+      {
+       "label": "گھر کا background",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "سیکھنے کا عمل (learning process)",
+     "children": [
+      {
+       "label": "Attention اور memory",
+       "children": []
+      },
+      {
+       "label": "سمجھنا (understanding)",
+       "children": []
+      },
+      {
+       "label": "transfer کا مسئلہ",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "سیکھنے کا ماحول (learning situation)",
+     "children": [
+      {
+       "label": "lesson کا ترتیب",
+       "children": []
+      },
+      {
+       "label": "کلاس روم کا ماحول",
+       "children": []
+      },
+      {
+       "label": "استاد اور assessment",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "سائنسی مقام",
+   "children": [
+    {
+     "label": "دعوے ایسے کہ شہادت انہیں غلط ثابت کر سکے",
+     "children": []
+    },
+    {
+     "label": "شہادت جمع کرنے کے طریقے",
+     "children": [
+      {
+       "label": "Observation (طریقہ وار دیکھنا)",
+       "children": []
+      },
+      {
+       "label": "Experiment (ایک چیز بدل کر دیکھنا)",
+       "children": []
+      },
+      {
+       "label": "Case study (گہرا مطالعہ)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "عملی استعمال (Ayesha کا معاملہ)",
+   "children": [
+    {
+     "label": "اسٹاف روم کی تہمتیں (Weak, Lazy, Cannot do maths)",
+     "children": []
+    },
+    {
+     "label": "استاد کا مشاہدہ (روزمرہ کی math بمقابلہ blackboard کی symbols)",
+     "children": []
+    },
+    {
+     "label": "روزمرہ کی concepts کو notation سے جوڑنا",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

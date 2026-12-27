@@ -3,12 +3,87 @@
  "unit": 1,
  "items": [
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-26",
+     "metrics": {
+      "duration_s": 87.539229,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-26",
+     "metrics": {
+      "duration_s": 87.539,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 87.5
+      },
+      "loudness": {
+       "integrated_lufs": -17.2,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-26",
+     "notes": "Faithful to the text: the two boundaries, the three-part scope, sixty pupils in a hot room, observation/experiment/case study, the common-sense contradiction, and judgement that can be checked. No wrong facts and no quiz answers. Missing from the approved prompt: the Ayesha opening situation and the three memory hooks (LPS, OEC, WLC) were not spoken, and the brief never names the course or topic."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-26",
+     "notes": "HVlPRAdqfU4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.048Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-26T14:06:53.933Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-26T14:09:22.375Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-26T14:09:58.172Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-26T14:15:01.955Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-26T14:15:26.768Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-26T14:16:01.011Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-26T14:16:22.374Z"
     }
    ],
    "topic": 1,
@@ -19,7 +94,14 @@
    "alt": "Audio brief, about two minutes, on the learner, process and situation, three ways of gathering evidence, and why the field is a scientific study.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-audio-p1"
+   "key": "t1-en-audio-p1",
+   "artifact_id": "fb4a0660-3ab3-4a25-9f63-3b6c98ceef0c",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.m4a",
+   "sha256": "00872c4ad51b5149f22c9d72bdf400b48af0a7bde0c52267d4ab06d926b26b1c",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "HVlPRAdqfU4",
+   "uploaded_at": "2026-12-26T14:12:00Z"
   },
   {
    "state": "planned",
@@ -191,12 +273,35 @@
    "key": "t1-ur-video"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-26",
+     "notes": "Every node checked against topic 1.1. Two labels corrected: the common-sense node now says the proverbs contradict each other, and the staff-room node uses the text words Weak, Lazy, Cannot do maths. All other nodes (two boundaries, three-part scope, three methods, Ayesha case) are in the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.144Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-26T14:17:13.976Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-26T14:17:14.055Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-26T14:17:41.627Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-26T14:17:41.678Z"
     }
    ],
    "topic": 1,
@@ -206,7 +311,11 @@
    "alt": "Mind map of the scope of educational psychology and how it gathers evidence.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-mindmap"
+   "key": "t1-en-mindmap",
+   "artifact_id": "a356ae38-d0f3-45d8-bc67-49735f34173b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-mindmap.json",
+   "sha256": "c0d05a60db3236a8dfb984ca6147088bc4cc9b8450ee0d0992966e4aab7ea7f6",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/mindmap.en.json"
   },
   {
    "state": "planned",
