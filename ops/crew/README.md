@@ -164,9 +164,11 @@ is healthy, the review waits while every other kind of job keeps flowing.
    To keep disk free, every tick releases job worktrees; branches are always kept. A `ready` or
    `batched` job's folder goes unless a running job uses it. A `closed` job's folder goes only
    when it is clean (no uncommitted or untracked file; ignored files such as `.crew/` do not
-   count), and a `queued` or `blocked` job's folder only when it is clean and has no commit ahead
-   of `origin/main`. These last three are also kept when another open job shares the folder or it
-   is outside `~/crew-wt` (`CREW_WORKTREE_DIR`). `tick --dry-run` only prints what would go.
+   count), and a `queued`, `blocked`, `gate_red` or `merged` job's folder only when it is clean
+   and has no commit ahead of `origin/main`. That last rule reaches a merged review child, whose
+   own cleanup skips it. These are also kept when another unfinished job shares the folder (a
+   queued fix, a running or red job) or it is outside `~/crew-wt` (`CREW_WORKTREE_DIR`).
+   `tick --dry-run` only prints what would go.
 
 `BOARD.md` opens with a **Resume here** block (`scripts/crew/resume.mjs`): whether launches are
 flowing, what needs the owner (open decisions, held jobs, G3 sign-offs), what needs the lead
