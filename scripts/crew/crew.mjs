@@ -947,7 +947,10 @@ function excludedFamilies(board, j) {
   const producers = producedBy(first);
   // Legacy units were produced by the Claude-based Paperclip authors, so Claude may not review them.
   // A re-review after a repair also excludes the repairer: it must not check its own fixes.
-  return [...new Set([...(producers.length ? producers : ['anthropic']), ...more.flatMap(producedBy)])];
+  // An owner waiver (`waiveFamilies` on the job, set only on the owner's written word) lifts the exclusion for
+  // the named families; the review stays advisory and the human G3 sign-off (ADR-0019) is unchanged.
+  const waived = new Set(j.waiveFamilies || []);
+  return [...new Set([...(producers.length ? producers : ['anthropic']), ...more.flatMap(producedBy)])].filter((f) => !waived.has(f));
 }
 
 /** Queued jobs in launch order: owner priority, then stage, then age. */
