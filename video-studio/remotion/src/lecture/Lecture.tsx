@@ -29,6 +29,9 @@ function usePresence(beats: LectureProps['beats'], layout: 'full' | 'picture') {
 /** The presenter stands in the left third of a 16:9 frame, so graphics have the right of the full screen. */
 const STAND = 0.31;
 const CORNER_ZOOM = 1.25;
+/** A presenter who sat nearer the middle would be under the graphics, so 'full' becomes a split screen this wide. */
+const CENTRED = 0.4;
+const HALF = 900;
 
 const Person: React.FC<{ label: string }> = ({ label }) => (
   <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{ background: '#fbfbfa' }}>
@@ -38,18 +41,19 @@ const Person: React.FC<{ label: string }> = ({ label }) => (
 );
 
 /** The recording, moving between the corner and the whole screen. Only position, size and crop change. */
-const Presenter: React.FC<{ full: number; camera: string | null; label: string }> = ({ full, camera, label }) => {
+const Presenter: React.FC<{ full: number; camera: string | null; label: string; stand: number }> = ({ full, camera, label, stand }) => {
   const at = (a: number, b: number) => interpolate(full, [0, 1], [a, b]);
-  const [w, h] = [at(CORNER.width, W), at(CORNER.height, H)];
+  const split = stand > CENTRED;
+  const [w, h] = [at(CORNER.width, split ? HALF : W), at(CORNER.height, H)];
   const [ih, iw] = [at(CORNER.height * CORNER_ZOOM, H), at(CORNER.height * CORNER_ZOOM, H) * (W / H)];
-  // In the corner the crop is centred on the presenter; full screen shows the frame as recorded.
-  const left = at(CORNER.width / 2 - STAND * CORNER.height * CORNER_ZOOM * (W / H), 0);
+  // In the corner the crop is centred on the presenter; full screen shows the frame as recorded, or its middle.
+  const left = at(CORNER.width / 2 - stand * CORNER.height * CORNER_ZOOM * (W / H), split ? HALF / 2 - stand * W : 0);
   return <div style={{ position: 'absolute', left: at(CORNER.left, 0), top: at(CORNER.top, 0), width: w, height: h, borderRadius: at(CORNER.radius, 0), overflow: 'hidden', background: '#fbfbfa', outline: `${at(6, 0)}px solid ${C.teal}` }}>
     <div style={{ position: 'absolute', left: Math.min(0, left), top: at(-40, 0), width: iw, height: ih }}>
       {camera ? <OffthreadVideo muted src={staticFile(camera)} style={{ width: '100%', height: '100%' }} /> : <Person label={label} />}</div></div>;
 };
 
-export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sample }) => {
+export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sample, stand = STAND }) => {
   useFonts();
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
@@ -61,7 +65,7 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sa
     <div style={{ position: 'absolute', inset: '0 0 auto 0', height: 118, background: C.deep, transform: `translateY(${-118 * Math.max(full, hidden)}px)` }}>
       <Ur size={46} color={C.white} style={{ textAlign: 'right', padding: '6px 70px' }}>{now.title}</Ur>
       <Img src={staticFile('kit/horizontal-reverse.svg')} style={{ position: 'absolute', left: 70, top: 32, height: 54 }} /></div>
-    <AbsoluteFill style={{ opacity: 1 - hidden }}><Presenter full={full} camera={camera} label={placeholder} /></AbsoluteFill>
+    <AbsoluteFill style={{ opacity: 1 - hidden }}><Presenter full={full} camera={camera} label={placeholder} stand={stand} /></AbsoluteFill>
     {beats.map((b) => {
       const total = b.to - b.from;
       const side = b.layout === 'corner';

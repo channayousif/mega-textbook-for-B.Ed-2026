@@ -40,11 +40,11 @@ export function turnOf(line, row, until) {
   return (talk * Math.max(1, line.say.indexOf(until))) / line.say.length;
 }
 
-export function lectureProps(script, rows, { camera = null, sample = false } = {}) {
+export function lectureProps(script, rows, { camera = null, sample = false, stand } = {}) {
   const t = timeline(script, rows);
   if (!t.length) throw new Error('the cut list has no lines');
   return {
-    duration_s: t.at(-1).to, camera, placeholder: 'نمونہ', ...(sample ? { sample: true } : {}),
+    duration_s: t.at(-1).to, camera, placeholder: 'نمونہ', ...(sample ? { sample: true } : {}), ...(stand ? { stand } : {}),
     beats: t.flatMap(({ line, row, from, to }) => {
       const cues = row.cues?.map((c) => inRow(row, c));
       const beat = { id: line.id, from, to, title: line.section.title_ur, ...viewOf(line), ...(line.pause_s ? { pause_s: line.pause_s } : {}),

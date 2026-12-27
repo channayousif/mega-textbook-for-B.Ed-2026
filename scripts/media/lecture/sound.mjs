@@ -23,12 +23,14 @@ export function readLoudness(stderr) {
 
 const HDR = new Set(['smpte2084', 'arib-std-b67']);
 /** Phone picture to constant 30 fps, 16:9, normal colour. ffmpeg turns a rotated phone file itself. */
-export function pictureFilters({ transfer, height }, { width: W, height: H }, { exposure = 0, temperature = 6500 } = {}, full = false) {
+export function pictureFilters({ transfer, height }, { width: W, height: H }, { exposure = 0, gamma = 1, temperature = 6500 } = {}, full = false) {
   return [
     'fps=30',
     ...(HDR.has(transfer) ? ['zscale=t=linear:npl=100', 'format=gbrpf32le', 'zscale=p=bt709', 'tonemap=hable:desat=0', 'zscale=t=bt709:m=bt709:r=tv'] : []),
     `scale=${W}:${H}:force_original_aspect_ratio=increase:flags=lanczos`, `crop=${W}:${H}`,
     ...(exposure ? [`exposure=exposure=${Number(exposure)}`] : []),
+    // Lifts a face that is dark against a bright wall; exposure would burn the wall out.
+    ...(gamma !== 1 ? [`eq=gamma=${Number(gamma)}:gamma_weight=0.6`] : []),
     ...(temperature !== 6500 ? [`colortemperature=temperature=${Number(temperature)}`] : []),
     // 720p is enlarged 1.5 times when the presenter fills the screen.
     ...(full && height < 1080 ? ['unsharp=5:5:0.4:5:5:0'] : []),
