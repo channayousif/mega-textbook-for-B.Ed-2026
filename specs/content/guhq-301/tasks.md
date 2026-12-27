@@ -75,6 +75,7 @@ English-only authoring from the approved Unit 1, Unit 2, Unit 3, Unit 4, Unit 5 
 | Unit 7 | G5 ur-review | ▢ | | Awaiting translation and independent review; authored concept labels also need checking |
 | Unit 7 | G6 assets | ▣ | | Three English schematic SVGs placed with derived dark variants; measure-figure-text verified |
 | Unit 7 | G7 publish | ▢ | | No publication or deployment performed by this job |
+| Unit 7 | G3 en-review | ✅ | CMY | review:specs/content/guhq-301/reviews/unit-07/G3/20261227T142212Z-g3-desk-5aa393f7.json |
 
 Reading estimates use final visible text at about 190-200 words per minute. Unit 1: index 3, Topic 1.1 12, Topic 1.2 13, assessment 12, total 40 minutes, at the top of the approved 25-40 depth budget band. Unit 2: index 3, Topic 2.1 12, Topic 2.2 10, Topic 2.3 10, Topic 2.4 11, assessment 12, total 58 minutes (40-60 band). Assessment contains 10 MCQs, 10 RRQs and 5 ERQs with self-study guidance in its final bounded section. Default weighting remains 60% summative and 40% formative. The guide supplies no unit-level teaching strategies, so no separate unit teacher-notes page was written.
 
