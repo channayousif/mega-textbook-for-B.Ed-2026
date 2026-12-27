@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1360
 files:
   - specs/studio/teasers/media-teasers.json
   - specs/studio/lectures/c06-1/script.approval.json
