@@ -28,6 +28,10 @@
  * ~/studio-media/cast/ (outside git) for the owner to review before a sheet is locked. `--ref` attaches an
  * approved image as a reference (used by the Gemini producers, D-2026-0105; others ignore it).
  *
+ * Lecture mode (Feature 041): `--lecture <key> --picture <name> [--ref <png>]...` makes one full-screen picture of a
+ * lecture from the `brief` under `pictures` in specs/studio/lectures/<key>/script.json, with the house style. The PNG
+ * goes to ~/studio-media/lectures/<key>/pictures/ (outside git); the run prints its sha256 for the script file.
+ *
  * It never places a figure or marks it `placed`: that happens only after a human or Claude has
  * inspected the image for pedagogy, cultural accuracy and absence of text (ADR-0029 point 3).
  *
@@ -40,6 +44,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, openSync, closeSync, unlinkSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { join, resolve } from 'node:path';
 import { homedir } from 'node:os';
 import { parseManifest } from './lib/figure-manifest.mjs';
@@ -71,10 +76,14 @@ function die(msg) {
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const opt = (name) => (args.indexOf(name) >= 0 ? args[args.indexOf(name) + 1] : null);
-const [course, unitArg] = args.filter((a, i) => !a.startsWith('--') && !['--id', '--producer', '--cast', '--view', '--ref'].includes(args[i - 1]));
+const [course, unitArg] = args.filter((a, i) => !a.startsWith('--') && !['--id', '--producer', '--cast', '--view', '--ref', '--lecture', '--picture'].includes(args[i - 1]));
 const castSlug = opt('--cast');
 if (castSlug && !/^[a-z][a-z0-9-]{1,30}$/.test(castSlug)) die(`bad --cast slug ${castSlug}`);
-if (!castSlug && (!course || !unitArg)) die('usage: <course> <unit> [--id fig-UN-M] [--producer auto|agy|agy2|gflow|gflow2|codex|meta] [--dry-run]');
+const lecture = opt('--lecture');
+if (lecture && (castSlug || !/^[a-e]\d{2}-\d$/.test(lecture) || !/^[a-z0-9][a-z0-9-]*\.png$/.test(opt('--picture') ?? ''))) die('usage: --lecture <key> --picture <name>.png [--ref <png>]');
+/** Cast and lecture runs have no figure manifest and keep their PNG outside git. */
+const loose = castSlug || lecture;
+if (!loose && (!course || !unitArg)) die('usage: <course> <unit> [--id fig-UN-M] [--producer auto|agy|agy2|gflow|gflow2|codex|meta] [--dry-run]');
 const producerArg = opt('--producer') || 'auto';
 if (producerArg !== 'auto' && !PRODUCERS.includes(producerArg)) die(`unknown --producer ${producerArg}; use auto, ${PRODUCERS.join(', ')}`);
 const LOCK = producerArg === 'auto' ? AUTO_LOCK : producerLock(producerArg);
@@ -83,12 +92,13 @@ const CONFLICTS = producerArg === 'auto' ? PRODUCERS.map(producerLock) : [AUTO_L
 
 const pad = String(Number(unitArg)).padStart(2, '0');
 const courseDir = (course ?? 'cast').toLowerCase();
-const manifestFile = castSlug ? null : join(ROOT, 'specs/content', courseDir, 'figures', `unit-${pad}${flag('--banner') ? '.banner' : ''}.md`);
-if (!castSlug && !existsSync(manifestFile)) die(`no manifest at ${manifestFile}`);
+const manifestFile = loose ? null : join(ROOT, 'specs/content', courseDir, 'figures', `unit-${pad}${flag('--banner') ? '.banner' : ''}.md`);
+if (!loose && !existsSync(manifestFile)) die(`no manifest at ${manifestFile}`);
 
-const castDir = join(process.env.MEGA_BOOK_CAST_DIR || join(homedir(), 'studio-media', 'cast'));
-const stagingDir = castSlug ? castDir : join(ROOT, 'specs/content', courseDir, 'figures', '.staging');
-const outDir = castSlug ? castDir : join(ROOT, 'static/img/figures', courseDir, `unit-${pad}`);
+const castDir = lecture ? join(process.env.LECTURE_MEDIA || join(homedir(), 'studio-media', 'lectures'), lecture, 'pictures')
+  : join(process.env.MEGA_BOOK_CAST_DIR || join(homedir(), 'studio-media', 'cast'));
+const stagingDir = loose ? castDir : join(ROOT, 'specs/content', courseDir, 'figures', '.staging');
+const outDir = loose ? castDir : join(ROOT, 'static/img/figures', courseDir, `unit-${pad}`);
 
 /** The one-row job for --cast: the character's verbatim block plus the cast style token. */
 function castRow(slug) {
@@ -107,8 +117,20 @@ function castRow(slug) {
   return { id: `cast-${slug}-${view.split(',')[0].replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`, kind: 'illustration', status: 'prompt-only', prompt: 'portrait', castBrief, refs };
 }
 
-const rows = castSlug ? [castRow(castSlug)] : parseManifest(readFileSync(manifestFile, 'utf8')) || [];
-const todo = rows.filter((r) => r.kind === 'illustration' && r.status === 'prompt-only' && (castSlug || !opt('--id') || r.id === opt('--id')));
+/** The one-row job for --lecture: the picture's brief, composed for a 16:9 frame that Remotion writes on. */
+function lectureRow(key, name) {
+  const file = join(ROOT, 'specs/studio/lectures', key, 'script.json');
+  if (!existsSync(file)) die(`no lecture ${key}`);
+  const brief = JSON.parse(readFileSync(file, 'utf8')).pictures?.[name]?.brief;
+  if (!brief) die(`${key} has no brief for picture ${name}`);
+  const refs = args.flatMap((a, i) => (a === '--ref' ? [resolve(args[i + 1])] : []));
+  for (const f of refs) if (!existsSync(f)) die(`no reference image ${f}`);
+  const prompt = `${brief} Landscape. Keep the top fifth and the lower right corner of the picture calm, with no face, hand or key object there: labels are added later.`;
+  return { id: name.replace(/\.[a-z]+$/, ''), kind: 'illustration', status: 'prompt-only', prompt, castBrief: sceneBrief(HOUSE_STYLE, { prompt }, '16:9 landscape'), refs };
+}
+
+const rows = lecture ? [lectureRow(lecture, opt('--picture'))] : castSlug ? [castRow(castSlug)] : parseManifest(readFileSync(manifestFile, 'utf8')) || [];
+const todo = rows.filter((r) => r.kind === 'illustration' && r.status === 'prompt-only' && (loose || !opt('--id') || r.id === opt('--id')));
 if (todo.length === 0) {
   console.log('Nothing to generate: no prompt-only illustration rows match.');
   process.exit(0);
@@ -169,7 +191,7 @@ const allOut = () => `✗ image quota exhausted on every producer (QUOTA_EXHAUST
 if (flag('--dry-run')) {
   const first = candidates()[0];
   console.log(`producers: ${producerStatus({ reachable })}; next: ${first || 'none'}`);
-  for (const r of todo) console.log(`would generate ${r.id} (${aspectOf(r.prompt)}) with ${first || 'no producer'} -> ${castSlug ? join(castDir, `${r.id}-<producer>.png`) : `static/img/figures/${courseDir}/unit-${pad}/${r.id}.webp`}`);
+  for (const r of todo) console.log(`would generate ${r.id} (${aspectOf(r.prompt)}) with ${first || 'no producer'} -> ${loose ? join(castDir, `${r.id}-<producer>.png`) : `static/img/figures/${courseDir}/unit-${pad}/${r.id}.webp`}`);
   process.exit(first ? 0 : 3);
 }
 
@@ -255,6 +277,11 @@ try {
           process.exitCode = 3;
           break;
         }
+      }
+      if (lecture) {
+        const sha = createHash('sha256').update(readFileSync(png)).digest('hex');
+        console.log(`✓ ${row.id}: generated in ${made.seconds}s by ${made.producer} (${made.model}) -> ${png}\n  Look at it, then set "sha256": "${sha}" for this picture in the script.`);
+        continue;
       }
       if (row.castBrief) {
         // Cast images are reviewed as PNGs; a locked sheet is optimised and placed later (T009).

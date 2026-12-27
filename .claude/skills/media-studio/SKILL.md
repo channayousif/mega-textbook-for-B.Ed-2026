@@ -87,6 +87,9 @@ A used recipe is never edited; a change is a new version. A teaser script names 
   logo shoutout pill (`branding`) in place of the follow ask. Pace, budget and presenter rules carry
   over from teaser@3 unchanged.
 
+- `teaser@6` (candidate, 2026-12-27): teaser@5 with one place, one object, a count and an end frame in every full-frame
+  shot, and no prop that invites writing (studio-teaser skill). Not the default.
+
 ## Producers
 
 One contract (`scripts/media/producers/index.mjs`): a producer returns

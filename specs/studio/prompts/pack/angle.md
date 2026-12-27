@@ -11,6 +11,7 @@ Write angle.md with these sections:
 3. Gap: what typical videos on this topic miss that this topic page covers (classroom application, a common mistake, large-class reality).
 4. Title options: 5 titles, each at most 60 characters, promise or question first, keyword early, no all-caps.
 5. Blocks: 3-5 teaching blocks in the page's order, each with one concept, one example from the page, one classroom application, one common mistake.
-6. Short ideas: one per block, naming the Short type (concept in 30 s, common mistake, myth vs fact, quick quiz, classroom scenario, exam or licence tip, before/after) and its first spoken line.
+6. Opening moment: one classroom situation a teacher recognises and the one everyday object that carries it through the video (an illustration, never presented as a finding).
+7. Short ideas: one per block, naming the Short type (concept in 30 s, common mistake, myth vs fact, quick quiz, classroom scenario, exam or licence tip, before/after) and its first spoken line.
 Every claim must be traceable to topic.json or one of its sources; mark any you cannot trace and drop it.
 ```

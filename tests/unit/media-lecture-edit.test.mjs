@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { cutList, edges, linesWithPause, norm, parts, places, charsOf, settle, silences } from '../../scripts/media/lecture/align.mjs';
 import { lectureProps, rowFrames, subtitles } from '../../scripts/media/lecture/props.mjs';
-import { chunkPoints, describe as describeFile, problemsOf } from '../../scripts/media/lecture/edit.mjs';
+import { checkPicture, chunkPoints, describe as describeFile, problemsOf } from '../../scripts/media/lecture/edit.mjs';
 import { level, pictureFilters, readLoudness, voiceFilters } from '../../scripts/media/lecture/sound.mjs';
 import { checksFrom, previewProblem } from '../../scripts/media/lecture/sync.mjs';
 import { SHOW_TYPES, check, load } from '../../scripts/media/lecture/script.mjs';
@@ -94,7 +94,7 @@ describe('the timeline', () => {
   const p = lectureProps(l.script, rows, { camera: 'camera.mp4' });
   it('covers the pilot from first line to last without a gap', () => {
     expect(retake).toEqual([]);
-    expect(p.beats).toHaveLength(34);
+    expect(p.beats.filter((b) => !b.id.endsWith('b'))).toHaveLength(34);
     p.beats.slice(1).forEach((b, i) => expect(b.from).toBe(p.beats[i].to));
     expect(Math.round(p.duration_s * 30)).toBe(rows.reduce((n, r) => n + rowFrames(r), 0));
   });
@@ -104,6 +104,19 @@ describe('the timeline', () => {
     expect(b('17').pause_s).toBe(5);
     expect(b('6').cues).toHaveLength(5);
     b('6').cues.reduce((was, c) => { expect(c).toBeGreaterThan(was); return c; }, 0);
+  });
+  it('ends a picture on the words that end it, and brings the presenter back with the card', () => {
+    const b = (id) => p.beats.find((x) => x.id === id);
+    for (const [id, type] of [['10', 'keyword'], ['12', 'card'], ['13', 'card'], ['14', 'card']]) {
+      const line = linesWithPause(l.script).find((x) => x.id === id); const row = rows.find((r) => r.id === id);
+      expect(row.turn, id).toBeGreaterThan(row.parts[0][0]);
+      expect([b(id).layout, b(`${id}b`).layout, b(`${id}b`).show.type]).toEqual(['picture', 'corner', type]);
+      const before = line.say.split(line.show[0].until)[0].trim().split(/\s+/).length * 0.4;
+      expect(Math.abs(b(id).to - b(id).from - before), id).toBeLessThan(0.8);
+    }
+    b('13').cues.forEach((c) => expect(c).toBeLessThan(b('13').to - b('13').from));
+    const unheard = rows.map(({ turn, ...r }) => r);
+    expect(lectureProps(l.script, unheard).beats).toHaveLength(p.beats.length);
   });
   it('writes subtitles in order from the script words', () => {
     const s = subtitles(l.script, rows);
@@ -127,6 +140,36 @@ describe('the script rules of 2026-12-25', () => {
     expect(broken((s) => { at(s, '12').say = 'یہ قاعدہ ہے۔'; })).toMatch(/first use of "قاعدہ" needs its English/);
     expect(broken((s) => { delete at(s, '17').show[0].items_en; })).toMatch(/line 17: "طریقہ" is on screen without its English/);
     expect(broken((s) => { delete s.terms; })).toMatch(/no terms listed/);
+  });
+});
+
+describe('full-screen pictures', () => {
+  const l = load('c06-1');
+  const pic = (over = {}) => ({ point: 'stopping is not a choice', brief: 'A car stops at a red signal', alt: 'A car waiting at a red signal', sha256: 'a'.repeat(64), ...over });
+  const at = (s, id) => s.sections.flatMap((x) => x.lines).find((x) => x.id === id);
+  const drawn = (ids, over) => { const s = structuredClone(l.script); s.pictures = { 'signal.png': pic(over) }; for (const x of s.sections.flatMap((q) => q.lines)) if (x.show[0].type === 'picture') x.show = [{ type: 'keyword', text: 'مثال' }]; for (const id of ids) at(s, id).show = [{ type: 'picture', picture: 'signal.png', text: 'قاعدہ', en: 'rule' }]; return s; };
+  const wrong = (ids, over) => check(drawn(ids, over), l.page).join('\n');
+  it('takes the whole screen for its line and gives the presenter back after it', () => {
+    const s = drawn(['12']); expect(check(s, l.page)).toEqual([]);
+    const rows = linesWithPause(s).map((x) => ({ id: x.id, file: 'a.mp4', parts: [[0, 4]] }));
+    const { beats } = lectureProps(s, rows); const b = (id) => beats.find((x) => x.id === id);
+    expect(b('12')).toMatchObject({ layout: 'picture', show: { type: 'picture', picture: 'signal.png' } });
+    expect([b('11').layout, b('13').layout]).toEqual(['corner', 'corner']);
+  });
+  it('refuses a picture with no point, no hash or no listing, and one that hides the presenter too long', () => {
+    expect(wrong(['12'], { point: '' })).toMatch(/say in "point"/);
+    expect(wrong(['12'], { sha256: null })).toMatch(/no sha256 yet/);
+    const cut = drawn(['12']); Object.assign(at(cut, '12').show[0], { until: 'یہ لفظ نہیں' });
+    expect(check(cut, l.page).join('\n')).toMatch(/"until" must be words said once[\s\S]*one other drawing follows it/);
+    expect(wrong(['12', '13'])).toMatch(/line 13: pictures hide you for about \d+ s in a row/);
+    expect(wrong(['2', '6', '8', '10', '12', '14', '16', '20', '22', '24', '26', '30'])).toMatch(/pictures take \d+% of the talk/);
+    const s = drawn(['12']); s.pictures = {};
+    expect(check(s, l.page).join()).toMatch(/not listed under "pictures"/);
+  });
+  it('renders only the picture that was approved', () => {
+    const self = new URL(import.meta.url).pathname;
+    expect(() => checkPicture(self, 'b'.repeat(64))).toThrow(/not the approved picture/);
+    expect(() => checkPicture('/nowhere/x.png', 'b'.repeat(64))).toThrow(/no picture/);
   });
 });
 

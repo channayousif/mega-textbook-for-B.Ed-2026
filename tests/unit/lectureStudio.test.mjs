@@ -41,7 +41,8 @@ describe('where a lecture is', () => {
 describe('the pilot script', () => {
   const l = load('c06-1');
   it('passes its own checks', () => {
-    expect(check(l.script, l.page)).toEqual([]);
+    // Draft: its pictures are described but not made yet (sync.mjs push still refuses it).
+    expect(check(l.script, l.page, { draft: true })).toEqual([]);
     expect(minutes(l.script)).toBeGreaterThan(5);
   });
   it('is refused when a line has no source, is too long or uses a gendered verb', () => {

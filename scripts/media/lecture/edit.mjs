@@ -11,7 +11,7 @@
  * Add --sample to work on a script the owner has not approved, for tests only: the picture then says so,
  * and sync.mjs refuses to put it on the page.
  *
- * Media lives in ~/studio-media/lectures/<key>/{raw,work,out} and never enters git; the cut list,
+ * Media lives in ~/studio-media/lectures/<key>/{raw,work,out,pictures} and never enters git; the cut list,
  * specs/studio/lectures/<key>/edit.json, does. To correct a cut by hand, change its "parts" and set
  * "locked": true on that row; align then leaves it alone. The recording is only cut, framed and
  * corrected for light, colour and sound (FR-5). Nothing here uploads or publishes a video. Run cut and
@@ -50,7 +50,7 @@ const seconds = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-sho
 
 const frameCount = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], { encoding: 'utf8' }).trim());
 
-export const place = (key) => { const d = join(MEDIA, key); return { raw: join(d, 'raw'), work: join(d, 'work'), out: join(d, 'out') }; };
+export const place = (key) => { const d = join(MEDIA, key); return { raw: join(d, 'raw'), work: join(d, 'work'), out: join(d, 'out'), pictures: join(d, 'pictures') }; };
 
 /** Loudness of a file in dB, one value every STEP seconds, from its first audio track. */
 export function levels(file) {
@@ -216,13 +216,20 @@ function cut(l, where, partial) {
   console.log(`camera ${seconds(camera).toFixed(2)} s, voice ${seconds(voice).toFixed(2)} s, loudness ${m.input_i} to -16 LUFS`);
 }
 
+/** The picture on disk must be the one the owner approved with the script. */
+export function checkPicture(file, sha256) {
+  if (!existsSync(file)) throw new Error(`no picture ${file}`);
+  if (createHash('sha256').update(readFileSync(file)).digest('hex') !== sha256) throw new Error(`${basename(file)} is not the approved picture; record its new hash in the script and ask again`);
+}
+
 /** The folder Remotion serves: the site's own fonts and logo, and the camera file. */
-function stage(dir, camera) {
+function stage(dir, camera, pictures = {}, from = '') {
   rmSync(dir, { recursive: true, force: true });
-  for (const d of ['fonts', 'kit']) mkdirSync(join(dir, d), { recursive: true });
+  for (const d of ['fonts', 'kit', 'pictures']) mkdirSync(join(dir, d), { recursive: true });
   for (const f of ['NotoNastaliqUrdu-Regular.woff2', 'Nunito-latin-variable.woff2']) copyFileSync(join(ROOT, 'static', 'fonts', f), join(dir, 'fonts', f));
   copyFileSync(join(ROOT, 'static', 'img', 'kit', 'horizontal-reverse.svg'), join(dir, 'kit', 'horizontal-reverse.svg'));
   if (camera) copyFileSync(camera, join(dir, 'camera.mp4'));
+  for (const [name, p] of Object.entries(pictures)) { checkPicture(join(from, name), p.sha256); copyFileSync(join(from, name), join(dir, 'pictures', name)); }
 }
 
 /** Everything the Kaggle kernel needs in one file. Not named .tar: Kaggle unpacks archives itself. */
@@ -246,7 +253,7 @@ async function render(l, where, { from, to }) {
   const part = from !== undefined || to !== undefined; const a = Math.max(0, from ?? 0); const b = Math.min(props.duration_s, to ?? props.duration_s);
   if (!(b > a)) throw new Error('--to must be after --from');
   mkdirSync(where.out, { recursive: true });
-  const pub = join(where.work, 'public'); stage(pub, join(where.work, 'camera.mp4'));
+  const pub = join(where.work, 'public'); stage(pub, join(where.work, 'camera.mp4'), l.script.pictures, where.pictures);
   const silent = join(where.work, 'silent.mp4');
   if (b - a <= LOCAL_SECONDS) {
     const pf = join(where.work, 'props.json'); writeJson(pf, props);

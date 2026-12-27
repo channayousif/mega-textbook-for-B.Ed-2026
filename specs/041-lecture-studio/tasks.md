@@ -10,4 +10,5 @@
 - [ ] T008 Owner's 30-second test: sound, light, Urdu recognition; adjust the checklist (#1338)
 - [ ] T009 Pilot C06-1 from recording to approved final (#1339)
 - [ ] T010 Publish path: metadata, chapters, private upload, embed on the topic page (#1340)
+- [x] T012 Full-screen picture layout, its script checks, hash-bound images and the image mode (FR-13)
 - [ ] T011 Series list across the five licence headings, after the pilot is approved (#1341)

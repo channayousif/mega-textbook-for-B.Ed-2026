@@ -15,11 +15,11 @@ export function inRow(row, t) {
   return null;
 }
 
-/** The effect to draw and the layout of a line: "fullscreen" is a layout, not a drawing. */
+/** The effect to draw and the layout of a line: "fullscreen" is a layout, not a drawing; a picture takes the whole screen. */
 export function viewOf(line) {
   const full = line.show.some((s) => s.type === 'fullscreen');
   const drawn = line.show.filter((s) => s.type !== 'fullscreen');
-  return { layout: full ? 'full' : line.section.layout, show: drawn[0] ?? { type: 'none' } };
+  return { layout: full ? 'full' : drawn[0]?.type === 'picture' ? 'picture' : line.section.layout, show: drawn[0] ?? { type: 'none' } };
 }
 
 /** Lines of the script that the cut list covers, on one timeline: [{ line, row, from, to }]. */
@@ -32,15 +32,28 @@ export function timeline(script, rows) {
   });
 }
 
+/** Seconds into a line when its picture ends: where the words were heard, or their place in the text. */
+export function turnOf(line, row, until) {
+  const heard = row.turn === undefined ? null : inRow(row, row.turn);
+  if (heard) return heard;
+  const talk = row.parts.reduce((n, [a, b]) => n + (b - a), 0);
+  return (talk * Math.max(1, line.say.indexOf(until))) / line.say.length;
+}
+
 export function lectureProps(script, rows, { camera = null, sample = false } = {}) {
   const t = timeline(script, rows);
   if (!t.length) throw new Error('the cut list has no lines');
   return {
     duration_s: t.at(-1).to, camera, placeholder: 'نمونہ', ...(sample ? { sample: true } : {}),
-    beats: t.map(({ line, row, from, to }) => {
+    beats: t.flatMap(({ line, row, from, to }) => {
       const cues = row.cues?.map((c) => inRow(row, c));
-      return { id: line.id, from, to, title: line.section.title_ur, ...viewOf(line), ...(line.pause_s ? { pause_s: line.pause_s } : {}),
+      const beat = { id: line.id, from, to, title: line.section.title_ur, ...viewOf(line), ...(line.pause_s ? { pause_s: line.pause_s } : {}),
         ...(cues?.length && cues.every((c) => c !== null) ? { cues: cues.map((c) => +c.toFixed(3)) } : {}) };
+      const [picture, after] = line.show;
+      if (!picture?.until || !after) return [beat];
+      // The picture covers the example; the presenter comes back with the second drawing on the words of `until`.
+      const at = frames(from + turnOf(line, row, picture.until)) / FPS;
+      return [{ ...beat, to: at }, { id: `${line.id}b`, from: at, to, title: beat.title, layout: line.section.layout, show: after }];
     }),
   };
 }
