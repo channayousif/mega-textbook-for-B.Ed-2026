@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-304",
+  "unit_no": 2,
+  "locale": "ur",
+  "base": "https://textbook.com.pk",
+  "route": "/ur/semester-2/efmp-304/unit-02",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "topic-04",
+    "unit-assessment"
+  ],
+  "figures": [
+    "fig-U2-1",
+    "fig-U2-2",
+    "fig-U2-3",
+    "fig-U2-4",
+    "fig-U2-5",
+    "fig-U2-6",
+    "fig-U2-7",
+    "fig-U2-8"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "fig-U2-4.ur: text \"معلوماتی سوال میں جانچ کافی ہو سکت\" overlaps the wordmark",
+    "fig-U2-4.ur.dark: text \"معلوماتی سوال میں جانچ کافی ہو سکت\" overlaps the wordmark",
+    "fig-U2-6.ur: text \"⁧اعداد مقدمے کی قسم ہیں، قوت کا نش\" overlaps the wordmark",
+    "fig-U2-6.ur.dark: text \"⁧اعداد مقدمے کی قسم ہیں، قوت کا نش\" overlaps the wordmark",
+    "fig-U2-8.ur: text \"صرف پہلی قطار کے مقدمات کی نتیجے ک\" overlaps the wordmark",
+    "fig-U2-8.ur.dark: text \"صرف پہلی قطار کے مقدمات کی نتیجے ک\" overlaps the wordmark"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-27T16:38:08.111Z"
+}
