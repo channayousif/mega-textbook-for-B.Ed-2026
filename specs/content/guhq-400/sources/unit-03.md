@@ -19,7 +19,7 @@ Sources consulted on 2026-12-12. Every Qur'anic verse the unit quotes or cites (
 - badawi-abdelhaleem-2008: the work is a real Brill dictionary (Open Library OL16977011W), but no copy was available to the author, so the vocabulary support claimed for U3-06 is title-level only and needs the G3 reviewer's confirmation.
 - fehm-ul-quran-urdu: the guide names a category of Urdu translations and commentaries, not one work; no single edition was available, so the support claimed for U3-06, U3-07 is title-level only and needs the G3 reviewer's confirmation.
 - ibn-kathir-tafsir: the print work is real (Open Library OL10746660W), and its English abridgement is open on Quran.com, but no print copy was available to the author; the notes on U3-07, U3-08 were read from the open Quran.com tafsir view and need the G3 reviewer's confirmation.
-- maududi-tafhim: the print work is real (Open Library OL21232467W), but no copy was available to the author; the support for U3-08 is title-level only (fig-U3-8 cites Tafsir Ibn Kathir for 2:83, which was read) and needs the G3 reviewer's confirmation.
+- maududi-tafhim: the print work is real (Open Library OL21232467W), but no copy was available to the author; the support for U3-08 is title-level only (the Topic 3.4 table cites Tafsir Ibn Kathir for 2:83, which was read) and needs the G3 reviewer's confirmation.
 
 ## Mapped-reading limits
 
