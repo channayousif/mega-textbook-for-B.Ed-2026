@@ -6633,7 +6633,8 @@
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
    "encoded_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg",
+   "blocked": "QG1 visual check fails, not uploaded: end card clips the page path at both ends (endCardSvg in scripts/notebook-studio/assemble-teaser.mjs, outside the media job scope). The card also ellipsizes the headline and comment_question. Fix the assembler, re-assemble, then unblock."
   },
   {
    "key": "licence-b-ur",
