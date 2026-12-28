@@ -1,0 +1,302 @@
+{
+ "course": "GUHQ-400",
+ "unit": 3,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Past passive (fiʿl māḍī majhūl)",
+     "definition": "The past-tense verb when the doer is not named. In Form I its first radical takes a ḍamma and its second a kasra, giving the pattern fuʿila."
+    },
+    {
+     "term": "Fuʿila",
+     "definition": "The Form I past passive pattern: a ḍamma on the first radical and a kasra on the second, while the root letters stay the same."
+    },
+    {
+     "term": "Ḍamma",
+     "definition": "The vowel the first radical takes in a Form I past passive, where the active past has a fatḥa, as in qīla beside qāla."
+    },
+    {
+     "term": "Kasra",
+     "definition": "The vowel the second radical takes in a Form I past passive, where the active past has a fatḥa, as in qīla beside qāla."
+    },
+    {
+     "term": "Fuʿʿila",
+     "definition": "The Form II passive pattern, with a doubled middle radical, as in kuwwira (81:1) and suʿʿira (81:12)."
+    },
+    {
+     "term": "Deputy subject (nāʾib al-fāʿil)",
+     "definition": "The direct object of the active verb that steps into the subject's place when the doer is removed. It carries the verb's person, number and gender."
+    },
+    {
+     "term": "Doer",
+     "definition": "The one who performs the action. The passive removes the doer from the sentence and puts the object in the subject's seat instead."
+    },
+    {
+     "term": "Present passive",
+     "definition": "A passive verb in the present tense, such as yurzaqūna in 3:169, which begins with yu- and carries the passive pattern."
+    }
+   ],
+   "ur": [
+    {
+     "term": "ماضی مجہول",
+     "definition": "وہ ماضی کا فعل ہے جس میں فاعل کا نام نہیں لیا جاتا۔ باب اول میں پہلا جذری حرف ضرب لیتا ہے اور دوسرا کسرہ، یعنی صیغہ fuʿila۔"
+    },
+    {
+     "term": "fuʿila",
+     "definition": "باب اول کے ماضی مجہول کا صیغہ: پہلے جذری حرف پر ضرب اور دوسرے پر کسرہ، جب کہ جڑ کے حروف وہی رہتے ہیں۔"
+    },
+    {
+     "term": "ضرب",
+     "definition": "وہ حرکت جو باب اول کے ماضی مجہول میں پہلے جذری حرف پر آتی ہے، جہاں ماضی معروف میں فتحہ ہوتا ہے، جیسے قِيلَ کے مقابلے میں قَالَ۔"
+    },
+    {
+     "term": "کسرہ",
+     "definition": "وہ حرکت جو باب اول کے ماضی مجہول میں دوسرے جذری حرف پر آتی ہے، جہاں ماضی معروف میں فتحہ ہوتا ہے، جیسے قِيلَ کے مقابلے میں قَالَ۔"
+    },
+    {
+     "term": "fuʿʿila",
+     "definition": "باب دوم کا مجہول صیغہ، جس میں درمیانی جذری حرف دو ہو جاتا ہے: kuwwira (81:1) اور suʿʿira (81:12)۔"
+    },
+    {
+     "term": "نائب فاعل",
+     "definition": "معروف فعل کا مفعول جو فاعل کے ہٹائے جانے پر فاعل کی جگہ آ بیٹھتا ہے۔ فعل کی شخص، عدد اور جنس اسی پر جا سوار ہوتی ہے۔"
+    },
+    {
+     "term": "فاعل",
+     "definition": "کام کرنے والا۔ مجہول فاعل کو جملے سے نکال دیتا ہے اور مفعول کو فاعل کی جگہ بٹھا دیتا ہے۔"
+    },
+    {
+     "term": "مضارع مجہول",
+     "definition": "مضارع کا مجہول فعل، جیسے 3:169 میں يُرْزَقُونَ، جو yu- سے شروع ہوتا ہے اور مجہول صیغہ لے کر چلتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Imperative (fiʿl amr)",
+     "definition": "The command form that tells someone to do an action. It is built from the jussive of the present tense by dropping the subject prefix and adding the imperative lām."
+    },
+    {
+     "term": "Jussive",
+     "definition": "The form of the present tense that the imperative is built from. The subject prefix is dropped and the imperative lām is added to it."
+    },
+    {
+     "term": "Imperative lām",
+     "definition": "The lām (li- or la-) added to the jussive to build the imperative. It looks like the lām of purpose but does a different job."
+    },
+    {
+     "term": "Lām of purpose (lām al-taʿlīl)",
+     "definition": "A particle that looks like the imperative lām but does a different job: after a verb of wanting or asking it gives a reason, as in 'so that he writes'."
+    },
+    {
+     "term": "Vocative",
+     "definition": "A clue that may name the audience of a command, such as 'O mankind' (2:21), 'O Prophet' (33:28) or 'O you who believe' (4:59)."
+    },
+    {
+     "term": "Pronoun",
+     "definition": "A clue that may name the audience, such as the -kum in rabbakum (2:21), a plural masculine pronoun addressing a group of men and women."
+    },
+    {
+     "term": "Context",
+     "definition": "A clue that may name the audience when no vocative is given, as in 20:44, a command to the Prophet and his brother Aaron."
+    },
+    {
+     "term": "Audience",
+     "definition": "The person or group a command addresses, read from a vocative, a pronoun or the context. It is part of the meaning of the command."
+    }
+   ],
+   "ur": [
+    {
+     "term": "فعل امر",
+     "definition": "حکم کی صورت جو کسی سے کوئی کام کرنے کو کہتی ہے۔ یہ مضارع کے مجزوم صیغے سے فاعل کا سابقہ ہٹا کر امر کا لام لگا کر بنایا جاتا ہے۔"
+    },
+    {
+     "term": "مجزوم",
+     "definition": "مضارع کی وہ صورت جس سے فعل امر بنتا ہے: اس سے فاعل بتانے والا سابقہ ہٹا دیا جاتا ہے اور امر کا لام لگایا جاتا ہے۔"
+    },
+    {
+     "term": "امر کا لام",
+     "definition": "وہ لام (li- یا la-) جو مجزوم سے فعل امر بنانے کے لیے لگتا ہے۔ یہ لام التعلیل جیسا لگتا ہے، مگر اس کا کام مختلف ہے۔"
+    },
+    {
+     "term": "لام التعلیل",
+     "definition": "امر کے لام جیسا لگنے والا حرف، مگر کام مختلف کرتا ہے: چاہتے یا پوچھتے فعل کے بعد یہ وجہ بتاتا ہے، 'تاکہ وہ لکھے'۔"
+    },
+    {
+     "term": "نداء",
+     "definition": "وہ اشاریہ جو حکم کا مخاطب بتا سکتا ہے، جیسے 'اے لوگو' (2:21)، 'اے نبی' (33:28) یا 'اے لوگو جو ایمان لائے' (4:59)۔"
+    },
+    {
+     "term": "ضمیر",
+     "definition": "وہ اشاریہ جو مخاطب بتا سکتا ہے، جیسے 'رَبَّكُمُ' (2:21) کا -كُم، جو جمع مذکر کا ضمیر ہے اور مردوں اور عورتوں کے گروہ کو خطاب کرتا ہے۔"
+    },
+    {
+     "term": "سیاق",
+     "definition": "وہ اشاریہ جو نداء نہ ہونے پر مخاطب بتاتا ہے، جیسے 20:44 رسول اور ان کے بھائی ہارون کو خطاب کرتی ہے۔"
+    },
+    {
+     "term": "مخاطب",
+     "definition": "وہ شخص یا گروہ جسے حکم خطاب کرتی ہے، اور یہ نداء، ضمیر یا سیاق سے پڑھا جاتا ہے۔ یہ حکم کے معنی کا حصہ ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Conditional clause (jumla sharṭiyya)",
+     "definition": "A clause that joins a condition (sharṭ) to an answer (jawāb al-sharṭ). The condition is the situation, and the answer is what follows from it."
+    },
+    {
+     "term": "Condition (sharṭ)",
+     "definition": "The situation in a conditional clause, introduced by idhā, in, man or law. Two conditions can share one answer, and one can nest inside another."
+    },
+    {
+     "term": "Answer (jawāb al-sharṭ)",
+     "definition": "What follows from the condition in a conditional clause. It often comes at the end of the sentence, as al-waṣiyyatu does in 2:180."
+    },
+    {
+     "term": "Idhā (إِذَا)",
+     "definition": "A conditional particle that introduces a time or situation, usually with a past verb, as in 'إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ' (2:180)."
+    },
+    {
+     "term": "Law (لَوْ)",
+     "definition": "A conditional particle that introduces a condition that did not happen, with a past verb, as in 'وَلَوْ شَآءَ ٱللَّهُ' (2:20)."
+    },
+    {
+     "term": "Vocative (nidāʾ)",
+     "definition": "A particle that calls a person or a group. The simplest is yā ('O'), with ayyuha or ayyatuhā often added before a definite noun; it names the audience of the command that follows."
+    },
+    {
+     "term": "Ayyuha (أَيُّهَا)",
+     "definition": "A vocative particle added before a definite noun, as in 'يَا أَيُّهَا ٱلنَّاسُ' (2:21) and 'يَا أَيُّهَا ٱلَّذِينَ ءَامَنُوا۟' (2:282)."
+    },
+    {
+     "term": "Inna (إِنَّ)",
+     "definition": "'Indeed, truly': an advanced particle that adds emphasis and often begins a sentence, as in 'إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ' (2:20)."
+    },
+    {
+     "term": "Ḥattā (حَتَّىٰ)",
+     "definition": "'Until' or 'so that': an advanced particle that marks a limit or a purpose, as in 2:187."
+    },
+    {
+     "term": "Theme-based vocabulary",
+     "definition": "A cluster of family words around each of four themes: Tawhid, Nubuwwah, Akhirah and Adab. The words in a cluster are not synonyms; learning it means learning the difference between the words."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شرطیہ جملہ",
+     "definition": "وہ جملہ جو ایک شرط کو ایک جواب سے جوڑتا ہے۔ شرط صورتِ حال ہے، اور جواب وہ ہے جو اس کے نتیجے میں ہوتا ہے۔"
+    },
+    {
+     "term": "شرط",
+     "definition": "شرطیہ جملے کی صورتِ حال، جسے إِذَا، إِنْ، مَنْ یا لَوْ سے شروع کیا جاتا ہے۔ دو شرطیں ایک جواب کا حصہ ہو سکتی ہیں، اور ایک دوسرے کے اندر بس سکتی ہے۔"
+    },
+    {
+     "term": "جواب",
+     "definition": "وہ بات جو شرط کے نتیجے میں ہوتی ہے۔ یہ اکثر جملے کے آخر میں آتی ہے، جیسے 2:180 میں ٱلْوَصِيَّةُ ('وصیت')۔"
+    },
+    {
+     "term": "إِذَا",
+     "definition": "شرطیہ حرف جو زمان یا صورتِ حال شروع کرتا ہے، اکثر ماضی فعل کے ساتھ، جیسے 'إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ' (2:180)۔"
+    },
+    {
+     "term": "لَوْ",
+     "definition": "شرطیہ حرف جو ایسی شرط شروع کرتا ہے جو پوری نہیں ہوئی، ماضی فعل کے ساتھ، جیسے 'وَلَوْ شَآءَ ٱللَّهُ' (2:20)۔"
+    },
+    {
+     "term": "نداء",
+     "definition": "وہ حرف جو کسی شخص یا گروہ کو پکارتا ہے۔ سب سے سادہ يَا ('اے') ہے، اور معرف اسم سے پہلے أَيُّهَا یا أَيَّتُهَا لگتا ہے؛ یہ اگلے حکم کا مخاطب بتاتا ہے۔"
+    },
+    {
+     "term": "أَيُّهَا",
+     "definition": "نداء کا حرف جو معرف اسم سے پہلے لگتا ہے، جیسے 'يَا أَيُّهَا ٱلنَّاسُ' (2:21) اور 'يَا أَيُّهَا ٱلَّذِينَ ءَامَنُوا۟' (2:282)۔"
+    },
+    {
+     "term": "إِنَّ",
+     "definition": "'بے شک، حقیقت میں': اعلیٰ حرف جو تاکید کا اضافہ کرتا ہے اور اکثر جملہ شروع کرتا ہے، جیسے 'إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ' (2:20)۔"
+    },
+    {
+     "term": "حَتَّىٰ",
+     "definition": "'یہاں تک کہ' یا 'تاکہ': اعلیٰ حرف جو ایک حد یا مقصد نشان زد کرتا ہے، جیسے 2:187 میں۔"
+    },
+    {
+     "term": "موضوعی الفاظ",
+     "definition": "چار موضوعات، توحید، نبوت، آخرت اور ادب، کے گرد جمع ہونے والے خاندانِ الفاظ۔ یہ مترادفات کی فہرست نہیں؛ خاندان سیکھنا الفاظ کے آپس کے فرق کو سیکھنا ہے۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Context (siyāq)",
+     "definition": "The verses before and after a passage, and the situation it speaks about. Reading the context is the third step in reading a passage."
+    },
+    {
+     "term": "Tafsir",
+     "definition": "A scholarly note consulted to see how scholars have read a passage, such as Tafsir Ibn Kathir on Quran.com. It is the fourth step in reading a passage."
+    },
+    {
+     "term": "Purpose clause",
+     "definition": "A clause that states the purpose of a command, such as laʿallakum tattaqūna ('that you may become righteous') in 2:21."
+    },
+    {
+     "term": "Relative clause",
+     "definition": "A clause joined by a relative pronoun, such as alladhī khalaqakum ('who created you') in 2:21."
+    },
+    {
+     "term": "Tawhid",
+     "definition": "The oneness of Allah: that there is no god but He, that He is the Creator, the Provider and the Lord, and that He alone is worshipped."
+    },
+    {
+     "term": "Nubuwwah",
+     "definition": "Prophethood: that Allah sent messengers to guide people, and that Muhammad is one messenger among them."
+    },
+    {
+     "term": "Akhirah",
+     "definition": "The Hereafter: that death is not the end, that there is a reckoning, and that the final return is to Allah."
+    },
+    {
+     "term": "Adab",
+     "definition": "Morals and conduct: how a believer speaks, treats parents and neighbours, keeps trusts and acts justly."
+    }
+   ],
+   "ur": [
+    {
+     "term": "سیاق",
+     "definition": "پچھلی اور اگلی آیات، اور وہ صورتِ حال جس کے بارے میں متن بات کرتا ہے۔ کسی متن کو پڑھنے کا یہ تیسرا قدم ہے۔"
+    },
+    {
+     "term": "تفسیر",
+     "definition": "علماء کے نوٹ جن سے رجوع کیا جاتا ہے تاکہ دیکھا جا سکے کہ انہوں نے متن کو کیسے پڑھا، جیسے Quran.com پر تفسیر ابن کثیر۔ یہ چوتھا قدم ہے۔"
+    },
+    {
+     "term": "مقصد والا جملہ",
+     "definition": "وہ جملہ جو حکم کا مقصد بتاتا ہے، جیسے 2:21 میں لَعَلَّكُمْ تَتَّقُونَ ('تاکہ تم پرہیزگار بنو')۔"
+    },
+    {
+     "term": "موصول جملہ",
+     "definition": "موصول ضمیر سے جڑا ہوا جملہ، جیسے 2:21 میں ٱلَّذِى خَلَقَكُمْ ('جس نے تمہیں پیدا کیا')۔"
+    },
+    {
+     "term": "توحید",
+     "definition": "اللہ کی یکتائی: یہ کہ اس کے سوا کوئی معبود نہیں، یہ خالق، روزی دینے والا اور رب ہے، اور اسی کی عبادت ہوتی ہے۔"
+    },
+    {
+     "term": "نبوت",
+     "definition": "نبوت کا سلسلہ: یہ کہ اللہ نے لوگوں کو ہدایت دینے کے لیے رسول بھیجے، اور محمد ان میں سے ایک رسول ہیں۔"
+    },
+    {
+     "term": "آخرت",
+     "definition": "آخرت: یہ کہ موت آخر نہیں، یہ کہ حساب ہے، اور یہ کہ آخری لوٹ اللہ کی طرف ہے۔"
+    },
+    {
+     "term": "ادب",
+     "definition": "اخلاق اور سلوک: یہ کہ مؤمن کیسے بولتا ہے، والدین اور پڑوسیوں کے ساتھ کیسے سلوک کرتا ہے، امانت کیسے سنبھالتا ہے اور کس طرح انصاف کرتا ہے۔"
+    }
+   ]
+  }
+ }
+}
