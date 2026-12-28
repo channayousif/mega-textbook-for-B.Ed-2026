@@ -1,0 +1,117 @@
+{
+  "course": "EFMP-305",
+  "unit": 1,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "Foundations of Inclusive Education", "ur": "شمولیتی تعلیم کی بنیادیات" },
+  "subtitle": { "en": "EFMP-305 Inclusive Education, Unit 1", "ur": "EFMP-305 شمولیتی تعلیم، یونٹ 1" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 1.1: Meaning, concept and the inclusion spectrum", "ur": "موضوع 1.1: معنی، تصور اور شمولیت کا سپیکٹرم" } },
+    { "kind": "points", "topic": 1, "title": { "en": "What inclusive education means", "ur": "شمولیتی تعلیم کا مطلب" },
+      "points": {
+        "en": [
+          "All learners take part fully in the ordinary classroom and curriculum",
+          "It is a way of thinking about the whole school system",
+          "The question is how to change the school so every child belongs",
+          "All means all: not only children with disabilities",
+          "The system changes, not only the child"
+        ],
+        "ur": [
+          "تمام متعلمین عام جماعت اور عام نصاب میں مکمل طور پر حصہ لیتے ہیں",
+          "یہ پورے تعلیمی نظام کے بارے میں سوچنے کا طریقہ ہے",
+          "سوال یہ ہے کہ اسکول کو کیسے بدلیں کہ ہر بچہ اس کا حصہ بنے",
+          "سب کا مطلب سب ہے، صرف معذور بچے نہیں",
+          "نظام بدلتا ہے، صرف بچہ نہیں"
+        ] } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Segregation, integration and inclusion", "ur": "علیحدگی، یکجائی اور شمولیت" },
+      "figure": "/img/figures/efmp-305/unit-01/fig-U1-1",
+      "caption": { "en": "Three approaches on a spectrum: separate settings, partial placement with adjustment, full participation with system change.", "ur": "ایک سپیکٹرم پر تین طریقے: الگ ماحول، جزوی شمولیت کے ساتھ ڈھلنا، اور نظام کی تبدیلی کے ساتھ مکمل شرکت۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Three approaches to difference", "ur": "فرق سے نمٹنے کے تین طریقے" },
+      "points": {
+        "en": [
+          "Segregation: learners with differences are educated in separate settings",
+          "Integration: placed in the ordinary school, but the child must adapt",
+          "Inclusion: the school itself changes so every learner can take part"
+        ],
+        "ur": [
+          "علیحدگی: مختلف ضروریات والے متعلمین کو الگ ماحول میں تعلیم دی جاتی ہے",
+          "یکجائی: عام اسکول میں جگہ ملتی ہے، مگر بچے کو خود کو ڈھالنا پڑتا ہے",
+          "شمولیت: خود اسکول بدلتا ہے تاکہ ہر متعلم شریک ہو سکے"
+        ] } },
+    { "kind": "points", "topic": 1, "title": { "en": "Equality, equity and the spectrum", "ur": "مساوات، انصاف اور سپیکٹرم" },
+      "points": {
+        "en": [
+          "Equality gives everyone the same treatment",
+          "Equity gives each learner what they need to take part and succeed",
+          "Equity is the principle that drives inclusion",
+          "Most schools sit between segregation and inclusion",
+          "The direction of travel matters more than the current position"
+        ],
+        "ur": [
+          "مساوات ہر متعلم کو یکساں سلوک دیتی ہے",
+          "انصاف ہر متعلم کو وہ دیتا ہے جو اسے شریک ہونے اور کامیاب ہونے کے لیے چاہیے",
+          "انصاف ہی وہ اصول ہے جو شمولیت کو ممکن بناتا ہے",
+          "زیادہ تر اسکول علیحدگی اور شمولیت کے درمیان کہیں ہوتے ہیں",
+          "موجودہ پوزیشن سے زیادہ سفر کی سمت اہم ہے"
+        ] } },
+    { "kind": "section", "topic": 2, "title": { "en": "Topic 1.2: Principles and the case for inclusion in Pakistan", "ur": "موضوع 1.2: اصول اور پاکستان میں شمولیت کی ضرورت" } },
+    { "kind": "figure", "topic": 2, "title": { "en": "Six principles of inclusion", "ur": "شمولیت کے چھ اصول" },
+      "figure": "/img/figures/efmp-305/unit-01/fig-U1-3",
+      "caption": { "en": "Six principles connected to the inclusive school at the centre.", "ur": "مرکز میں شمولیتی اسکول سے جڑے چھ اصول۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "The principles in plain words", "ur": "اصول سادہ الفاظ میں" },
+      "points": {
+        "en": [
+          "Diversity is valued, and all learners participate",
+          "The system adapts and barriers are removed",
+          "Collaboration is essential: no teacher builds an inclusive class alone",
+          "Every learner can succeed, and the teacher plans for it"
+        ],
+        "ur": [
+          "تنوع کی قدر کی جاتی ہے اور تمام متعلمین شریک ہوتے ہیں",
+          "نظام موافقت کرتا ہے اور رکاوٹیں دور کی جاتی ہیں",
+          "باہمی تعاون ناگزیر ہے: کوئی استاد اکیلا شمولیتی جماعت نہیں بناتا",
+          "ہر متعلم کامیاب ہو سکتا ہے، اور استاد اس کی منصوبہ بندی کرتا ہے"
+        ] } },
+    { "kind": "points", "topic": 2, "title": { "en": "Why inclusion matters in Pakistan", "ur": "پاکستان میں شمولیت کیوں اہم ہے" },
+      "points": {
+        "en": [
+          "The scale of exclusion is large and many pupils are left behind",
+          "Rights and law: Pakistan ratified the UNCRPD, and Sindh passed its 2018 Act",
+          "Social cohesion: a diverse society needs empathy and cooperation"
+        ],
+        "ur": [
+          "اخراج کا پیمانہ بڑا ہے اور بہت سے شاگرد پیچھے رہ جاتے ہیں",
+          "حقوق اور قانون: پاکستان نے UNCRPD کی توثیق کی اور سندھ نے 2018 کا قانون بنایا",
+          "سماجی ہم آہنگی: متنوع معاشرے کو ہمدردی اور تعاون چاہیے"
+        ] } },
+    { "kind": "points", "topic": 2, "title": { "en": "Common misconceptions", "ur": "عام غلط فہمیاں" },
+      "points": {
+        "en": [
+          "Inclusion does not mean placing every child in a class with no support",
+          "Some inclusive changes cost almost nothing",
+          "\"It is not for schools like ours\" turns a resource gap into inaction",
+          "Inclusion is a direction of travel, not a destination",
+          "It is not only about disability"
+        ],
+        "ur": [
+          "شمولیت کا مطلب مدد کے بغیر ہر بچے کو ایک جماعت میں رکھنا نہیں",
+          "کچھ شمولیتی تبدیلیاں تقریباً بغیر خرچ کے ہو جاتی ہیں",
+          "\"یہ ہمارے جیسے اسکولوں کے لیے نہیں\" وسائل کی کمی کو عمل نہ کرنے کا عذر بنا دیتا ہے",
+          "شمولیت ایک سمت کا نام ہے، کوئی منزل نہیں",
+          "اس کا تعلق صرف معذوری سے نہیں"
+        ] } },
+    { "kind": "summary", "title": { "en": "Unit 1 in brief", "ur": "یونٹ 1 مختصراً" },
+      "points": {
+        "en": [
+          "Inclusion changes the school; integration asks the child to adapt",
+          "Equity gives each learner what they need",
+          "Six principles guide inclusive practice",
+          "Inclusion is urgent in Pakistan for reasons of scale, rights and cohesion"
+        ],
+        "ur": [
+          "شمولیت اسکول کو بدلتی ہے؛ یکجائی بچے سے ڈھلنے کا تقاضا کرتی ہے",
+          "انصاف ہر متعلم کو وہ دیتا ہے جس کی اسے ضرورت ہے",
+          "چھ اصول شمولیتی عمل کی رہنمائی کرتے ہیں",
+          "پاکستان میں شمولیت پیمانے، حقوق اور ہم آہنگی کی وجہ سے فوری ضرورت ہے"
+        ] } }
+  ]
+}
