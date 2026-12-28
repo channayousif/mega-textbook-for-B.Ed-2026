@@ -1,0 +1,256 @@
+{
+  "course": "GUHQ-400",
+  "unit": 2,
+  "topics": {
+    "1": {
+      "en": [
+        {
+          "term": "Past tense (fiʿl māḍī)",
+          "definition": "The form of the verb that names an action that has already happened. It is the form found in a dictionary, and it carries its subject at the end of the verb."
+        },
+        {
+          "term": "Prefix",
+          "definition": "A part placed at the start of a verb to mark its subject. The past tense has no subject prefix; its subject is carried at the end instead."
+        },
+        {
+          "term": "Root",
+          "definition": "The three letters from which a verb is built. The root stays the same when the pattern changes, as in the past razaqa and the present yarzuqu."
+        },
+        {
+          "term": "Past stem",
+          "definition": "The bare third person singular masculine past form, built from the root letters. The feminine third person singular adds a tāʾ to this stem."
+        },
+        {
+          "term": "Fatḥa",
+          "definition": "The vowel carried by the last letter of the bare past stem, as in ʿalima, khalaqa and ḍaraba. It is the ending of the third person masculine singular past form."
+        },
+        {
+          "term": "Tāʾ",
+          "definition": "The letter added at the end of the past stem to mark the feminine third person singular, as in ʿalimat and khalaqat. It is the same tāʾ that marks a feminine noun or adjective."
+        },
+        {
+          "term": "Pattern",
+          "definition": "The form the root letters take in a verb, with their vowels. The root stays the same while the pattern changes, as between razaqa and yarzuqu."
+        },
+        {
+          "term": "Hidden pronoun",
+          "definition": "A subject that is not a separate word but is contained inside the verb. In a verse, the subject is often a noun before the verb or a hidden pronoun inside it."
+        },
+        {
+          "term": "Ending",
+          "definition": "The last part of a verb, where the past tense carries its subject. Reading the ending is what lets you tell āmana from āmanū and yaʿlamu from ʿalima."
+        }
+      ],
+      "ur": [
+        {
+          "term": "ماضی (fiʿl māḍī)",
+          "definition": "فعل کی وہ صیغہ جو ایسے عمل کی نشاندہی کرتی ہے جو پہلے ہو چکا ہے۔ یہی وہ صیغہ ہے جو لغت میں ملتی ہے، اور یہ اپنا فاعل فعل کے آخر میں رکھتی ہے۔"
+        },
+        {
+          "term": "سابقہ",
+          "definition": "فعل کے شروع میں فاعل کی علامت کے طور پر لگایا جانے والا حصہ۔ ماضی میں کوئی فاعلی سابقہ نہیں؛ اس کا فاعل اس کے بجائے آخر میں آتا ہے۔"
+        },
+        {
+          "term": "مادّہ",
+          "definition": "وہ تین حروف جن سے فعل بنایا جاتا ہے۔ وزن بدلنے پر مادّہ وہی رہتا ہے، جیسے ماضی کے *razaqa* اور مضارع کے *yarzuqu* میں۔"
+        },
+        {
+          "term": "ماضی کا ساق",
+          "definition": "خالص تیسرا شخص مذکر واحد ماضی، جو حروفِ مادّہ سے بنتا ہے۔ تیسرا شخص مؤنث واحد اس ساق میں ایک *tāʾ* جوڑتا ہے۔"
+        },
+        {
+          "term": "fatḥa",
+          "definition": "خالص ماضی کے ساق کے آخری حرف پر آنے والی حرکت، جیسے *ʿalima*، *khalaqa* اور *ḍaraba* میں۔ یہ تیسرے شخص مذکر واحد ماضی کا آخر ہے۔"
+        },
+        {
+          "term": "tāʾ",
+          "definition": "ماضی کے ساق کے آخر میں جوڑا جانے والا حرف جو تیسرا شخص مؤنث واحد ظاہر کرتا ہے، جیسے *ʿalimat* اور *khalaqat* میں۔ یہی وہ *tāʾ* ہے جو مؤنث اسم یا صفت کی علامت بھی ہے۔"
+        },
+        {
+          "term": "وزن",
+          "definition": "فعل میں حروفِ مادّہ کی وہ شکل جو ان کی حرکتوں کے ساتھ بنتی ہے۔ مادّہ وہی رہتا ہے جبکہ وزن بدل جاتا ہے، جیسے *razaqa* اور *yarzuqu* کے درمیان۔"
+        },
+        {
+          "term": "چھپا ضمیر",
+          "definition": "ایسا فاعل جو الگ لفظ نہیں بلکہ فعل کے اندر موجود ہوتا ہے۔ آیت میں فاعل اکثر فعل سے پہلے آنے والی اسم یا اس کے اندر چھپا ضمیر ہوتی ہے۔"
+        },
+        {
+          "term": "آخر",
+          "definition": "فعل کا آخری حصہ، جہاں ماضی اپنا فاعل رکھتی ہے۔ آخر پڑھنے سے ہی *āmana* کو *āmanū* سے اور *yaʿlamu* کو *ʿalima* سے الگ کیا جا سکتا ہے۔"
+        }
+      ]
+    },
+    "2": {
+      "en": [
+        {
+          "term": "Plural",
+          "definition": "The number a verb speaks with when it refers to three or more people. The past tense marks the masculine plural with -ū."
+        },
+        {
+          "term": "Dual",
+          "definition": "A separate number that always means exactly two, not a small plural. In 5:75, kānā speaks about two people, the Messiah and his mother."
+        },
+        {
+          "term": "Masculine plural",
+          "definition": "The third person masculine plural past form, made by adding -ū to the past stem: qālū, kafarū, ḍarabū. The wāw is the plural marker and the subject pronoun."
+        },
+        {
+          "term": "Masculine dual",
+          "definition": "The third person masculine dual past form, made by adding -ā to the past stem: qālā, kafarā, kānā. The alif is the dual marker and the subject pronoun together."
+        },
+        {
+          "term": "Feminine dual",
+          "definition": "The dual form that adds the same -ā to the feminine stem, as in qālatā."
+        },
+        {
+          "term": "Pause form",
+          "definition": "The form a word takes when it is paused on. In the masculine plural past, the nūn is dropped in pause form."
+        },
+        {
+          "term": "Ḍamma",
+          "definition": "The vowel that is usually written before the -ū ending of the masculine plural past."
+        },
+        {
+          "term": "Wāw",
+          "definition": "The letter after the alif in the masculine plural past, where it marks the plural and is also the subject pronoun, as in qālū."
+        },
+        {
+          "term": "Alif",
+          "definition": "In the masculine dual past, the alif is the dual marker and the subject pronoun together, as in qālā and kānā."
+        },
+        {
+          "term": "Subject pronoun",
+          "definition": "The ending itself acting as the subject of a verb. A plural or dual verb can have no separate subject word because the ending is the subject pronoun."
+        }
+      ],
+      "ur": [
+        {
+          "term": "جمع",
+          "definition": "وہ عدد جس کے ساتھ فعل تین یا اس سے زیادہ لوگوں کے بارے میں بات کرتا ہے۔ ماضی مذکر جمع کو *-ū* سے نشان دیتی ہے۔"
+        },
+        {
+          "term": "تثنیہ",
+          "definition": "ایک الگ عدد جس کا مطلب ہمیشہ بالکل دو ہوتا ہے، یہ چھوٹا جمع نہیں۔ 5:75 میں *kānā* دو لوگوں کے بارے میں بات کرتا ہے، مسیح اور ان کی والدہ۔"
+        },
+        {
+          "term": "مذکر جمع",
+          "definition": "تیسرے شخص کی مذکر جمع ماضی کی صیغہ، جو ماضی کے ساق میں *-ū* جوڑ کر بنتی ہے: *qālū*، *kafarū*، *ḍarabū*۔ *wāw* جمع کی علامت اور فاعلی ضمیر ہے۔"
+        },
+        {
+          "term": "مذکر تثنیہ",
+          "definition": "تیسرے شخص کی مذکر تثنیہ ماضی کی صیغہ، جو ماضی کے ساق میں *-ā* جوڑ کر بنتی ہے: *qālā*، *kafarā*، *kānā*۔ *alif* تثنیہ کی علامت اور فاعلی ضمیر، دونوں ایک ساتھ ہیں۔"
+        },
+        {
+          "term": "مؤنث تثنیہ",
+          "definition": "وہ تثنیہ صیغہ جو مؤنث کے ساق میں وہی *-ā* جوڑتی ہے، جیسے *qālatā*۔"
+        },
+        {
+          "term": "وقف کی صورت",
+          "definition": "وہ صورت جس میں وقف پر لفظ پڑھا جاتا ہے۔ مذکر جمع ماضی میں وقف کی صورت میں *nūn* چھپ جاتا ہے۔"
+        },
+        {
+          "term": "ḍamma",
+          "definition": "وہ حرکت جو عموماً مذکر جمع ماضی کے *-ū* آخر سے پہلے لکھی جاتی ہے۔"
+        },
+        {
+          "term": "wāw",
+          "definition": "مذکر جمع ماضی میں *alif* کے بعد آنے والا حرف، جو جمع کی علامت ہے اور فعل کا فاعلی ضمیر بھی، جیسے *qālū* میں۔"
+        },
+        {
+          "term": "alif",
+          "definition": "مذکر تثنیہ ماضی میں *alif* تثنیہ کی علامت اور فاعلی ضمیر، دونوں ایک ساتھ ہیں، جیسے *qālā* اور *kānā* میں۔"
+        },
+        {
+          "term": "فاعلی ضمیر",
+          "definition": "وہ آخر جو خود فعل کا فاعل ہوتا ہے۔ جمع یا تثنیہ فعل کا الگ فاعل اسم نہیں ہو سکتا، کیونکہ آخر ہی فاعلی ضمیر ہے۔"
+        }
+      ]
+    },
+    "3": {
+      "en": [
+        {
+          "term": "First person",
+          "definition": "The person of the speaker. It adds -tu for the singular and -nā for the plural, and it has no gender."
+        },
+        {
+          "term": "Second person",
+          "definition": "The person spoken to. It adds -ta, -ti, -tum, -tunna and -tumā, and it is the only person that changes with the gender of the person spoken to."
+        },
+        {
+          "term": "First person singular (-tu)",
+          "definition": "The first person singular past ending, added to the past stem as in katabtu (I wrote) and samiʿtu (I heard)."
+        },
+        {
+          "term": "First person plural (-nā)",
+          "definition": "The first person plural past ending, added to the past stem as in katabnā (we wrote), samiʿnā (we heard) and arsalnā."
+        },
+        {
+          "term": "Second person masculine singular (-ta)",
+          "definition": "The second person singular ending for one man, as in katabta (you wrote, to a man)."
+        },
+        {
+          "term": "Second person feminine singular (-ti)",
+          "definition": "The second person singular ending for one woman, as in katabti (you wrote, to a woman)."
+        },
+        {
+          "term": "Second person masculine plural (-tum)",
+          "definition": "The second person ending for a group of men, as in katabtum (you wrote) and ḍarabtum (when you go forth)."
+        },
+        {
+          "term": "Second person feminine plural (-tunna)",
+          "definition": "The second person ending added to the past stem for a group of women."
+        },
+        {
+          "term": "Second person dual (-tumā)",
+          "definition": "The second person ending added to the past stem for two people."
+        },
+        {
+          "term": "Past-tense paradigm",
+          "definition": "The complete set of fourteen past-tense forms of one root, each with its ending and meaning, as built for ك ت ب in the activity."
+        }
+      ],
+      "ur": [
+        {
+          "term": "پہلا شخص",
+          "definition": "متکلم کا شخص۔ یہ واحد کے لیے *-tu* اور جمع کے لیے *-nā* جوڑتا ہے، اور اس میں کوئی جنس نہیں۔"
+        },
+        {
+          "term": "دوسرا شخص",
+          "definition": "وہ شخص جس سے خطاب کیا جائے۔ یہ *-ta*، *-ti*، *-tum*، *-tunna* اور *-tumā* جوڑتا ہے، اور یہی اکیلا شخص ہے جو مخاطب کی جنس کے ساتھ بدلتا ہے۔"
+        },
+        {
+          "term": "پہلا شخص واحد (-tu)",
+          "definition": "پہلے شخص واحد کا ماضی کا آخر، جو ماضی کے ساق میں جوڑا جاتا ہے، جیسے *katabtu* (میں نے لکھا) اور *samiʿtu* (میں نے سنا)۔"
+        },
+        {
+          "term": "پہلا شخص جمع (-nā)",
+          "definition": "پہلے شخص جمع کا ماضی کا آخر، جو ماضی کے ساق میں جوڑا جاتا ہے، جیسے *katabnā* (ہم نے لکھا)، *samiʿnā* (ہم نے سنا) اور *arsalnā*۔"
+        },
+        {
+          "term": "دوسرا شخص مذکر واحد (-ta)",
+          "definition": "ایک مرد کے لیے دوسرے شخص واحد کا آخر، جیسے *katabta* (تم نے لکھا، مرد سے)۔"
+        },
+        {
+          "term": "دوسرا شخص مؤنث واحد (-ti)",
+          "definition": "ایک عورت کے لیے دوسرے شخص واحد کا آخر، جیسے *katabti* (تم نے لکھا، عورت سے)۔"
+        },
+        {
+          "term": "دوسرا شخص مذکر جمع (-tum)",
+          "definition": "مردوں کے گروہ کے لیے دوسرے شخص کا آخر، جیسے *katabtum* (تم نے لکھا) اور *ḍarabtum* (جب تم نکلتے ہو)۔"
+        },
+        {
+          "term": "دوسرا شخص مؤنث جمع (-tunna)",
+          "definition": "عورتوں کے گروہ کے لیے ماضی کے ساق میں جوڑا جانے والا دوسرے شخص کا آخر۔"
+        },
+        {
+          "term": "دوسرا شخص تثنیہ (-tumā)",
+          "definition": "دو لوگوں کے لیے ماضی کے ساق میں جوڑا جانے والا دوسرے شخص کا آخر۔"
+        },
+        {
+          "term": "ماضی کی گردان",
+          "definition": "ایک مادّہ کی ماضی کی مکمل چودہ صیغوں کا مجموعہ، ہر ایک کی علامت اور معنی کے ساتھ، جیسا کہ سرگرمی میں ك ت ب کے لیے بنایا گیا۔"
+        }
+      ]
+    }
+  }
+}
