@@ -1,0 +1,162 @@
+{
+ "course": "GUHQ-400",
+ "unit": 4,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Tafsir",
+     "definition": "The effort to explain the meanings of the Qur'an. It draws on five sources in order of strength: the Qur'an itself, the Sunnah, the reports of the companions, the Arabic language, and reasoned scholarship."
+    },
+    {
+     "term": "Tafsir bi'l-ma'thur",
+     "definition": "Explanation built on transmitted reports, one of the two kinds scholars name beside tafsir bi'l-ra'y. Both are disciplined work, and both have limits."
+    },
+    {
+     "term": "Tafsir bi'l-ra'y",
+     "definition": "Explanation built on reasoned study of the text and the language, the other kind scholars name beside tafsir bi'l-ma'thur. Both are disciplined work, and both have limits."
+    },
+    {
+     "term": "Theme-based tafsir",
+     "definition": "Reading that follows one theme across a passage instead of stopping at each word. The theme is a thread found by asking what the passage keeps returning to, not a label stuck on after reading."
+    },
+    {
+     "term": "Tawhid",
+     "definition": "The oneness of Allah, one of the four themes of theme-based tafsir named in the course, beside Nubuwwah, Akhirah and Adab."
+    },
+    {
+     "term": "Nubuwwah",
+     "definition": "Prophethood, one of the four themes named in the course, beside Tawhid, Akhirah and Adab. A theme is a thread followed across a passage."
+    },
+    {
+     "term": "Akhirah",
+     "definition": "The Last Day and its recompense, one of the four themes named in the course. Surah Al-Asr (103:1-3) is read under it because it speaks of a standing before Allah in which most people are in loss."
+    },
+    {
+     "term": "Adab",
+     "definition": "Morals and conduct, one of the four themes named in the course. In Surah Al-Asr the way out of loss is belief joined to righteous deeds and to mutual counsel in truth and patience."
+    },
+    {
+     "term": "Asbab al-nuzul",
+     "definition": "The reported circumstances in which a verse or surah was revealed. They anchor the meaning in a real situation, but the ruling is derived from the generality of the wording, not the particularity of the occasion."
+    }
+   ],
+   "ur": [
+    {
+     "term": "تفسیر",
+     "definition": "قرآن کے معانی سمجھانے کی کوشش۔ یہ پانچ مآخذ پر کھڑی ہے، درجۂ قوت کی ترتیب میں: قرآن خود، سنت، صحابہ کرام کی روایات، عربی زبان، اور منطقی علم۔"
+    },
+    {
+     "term": "تفسیر بِالماثور",
+     "definition": "منتقل شدہ روایات پر مبنی وضاحت، اور یہ علما کے نام دینے والی دو قسموں میں سے ایک ہے، جس کے ساتھ تفسیر بِالرأی آتی ہے۔ دونوں نظم شدہ کام ہیں اور دونوں کی حدود ہیں۔"
+    },
+    {
+     "term": "تفسیر بِالرأی",
+     "definition": "متن اور زبان پر مبنی منطقی مطالعہ، جو علما کے نام دینے والی دو قسموں میں دوسری ہے، پہلی تفسیر بِالماثور ہے۔ دونوں نظم شدہ کام ہیں اور دونوں کی حدود ہیں۔"
+    },
+    {
+     "term": "موضوعاتی تفسیر",
+     "definition": "وہ مطالعہ جو ہر لفظ پر ٹک کرے بغیر ایک موضوع کو متن بھر میں چلتا ہوا دیکھتا ہے۔ موضوع ایک دھاگہ ہے جو یہ پوچھ کر ملتا ہے کہ متن بار بار کس بات کی طرف لوٹتا ہے، نہ کہ کوئی لیبل جو پڑھنے کے بعد چسپاں کر دیا جائے۔"
+    },
+    {
+     "term": "توحید",
+     "definition": "اللہ کی یگانگت، جو کورس میں نام لیے گئے موضوعاتی تفسیر کے چار موضوعات میں سے ایک ہے، اس کے ساتھ نبوت، آخرت اور ادب آتے ہیں۔"
+    },
+    {
+     "term": "نبوت",
+     "definition": "پیغمبری، جو کورس میں نام لیے گئے چار موضوعات میں سے ایک ہے، اس کے ساتھ توحید، آخرت اور ادب آتے ہیں۔ موضوع ایک دھاگہ ہے جو متن بھر میں چلتا ہے۔"
+    },
+    {
+     "term": "آخرت",
+     "definition": "قیامت کا دن اور اس کا بدلہ، جو کورس میں نام لیے گئے چار موضوعات میں سے ایک ہے۔ سورہ العصر (103:1-3) اسی کے تحت پڑھی جاتی ہے کیونکہ یہ اللہ کے سامنے کھڑے ہونے کی بات کرتی ہے جس میں اکثر لوگ نقصان میں ہیں۔"
+    },
+    {
+     "term": "ادب",
+     "definition": "اخلاق اور سلوک، جو کورس میں نام لیے گئے چار موضوعات میں سے ایک ہے۔ سورہ العصر میں نقصان سے نکلنے کا راستہ ایمان ہے جو نیک کاموں اور حق و صبر کی باہمی تلقین سے جڑا ہے۔"
+    },
+    {
+     "term": "اسباب النزول",
+     "definition": "وہ منتقل شدہ حالات جن میں کوئی آیت یا سورہ نازل ہوئی۔ یہ معنی کو ایک حقیقی صورتحال میں جڑتے ہیں، مگر حکم لفظ کی عموم سے نکلتا ہے، صرف مناسبت کی خصوص سے نہیں۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Application",
+     "definition": "Moving from knowing the meaning of a passage to acting on it. The Qur'an does not separate the two: Surah Al-Asr pairs belief with righteous deeds and with advising one another to truth and patience (103:3)."
+    },
+    {
+     "term": "Three spheres of conduct",
+     "definition": "The home, the school and society, the three places a teaching walks into instead of staying in the mosque. A teaching bears on conduct in all three."
+    },
+    {
+     "term": "At home",
+     "definition": "One of the three spheres of conduct. The patience the surah commands in public is needed with parents and siblings: keeping promises, speaking the truth in small family dealings, and guarding the prayer at its time."
+    },
+    {
+     "term": "In school",
+     "definition": "One of the three spheres of conduct. Surah Al-Hujurat speaks to school life: investigate a report before acting on it, make settlement between two quarrelling pupils with justice, and do not ridicule a classmate or give an offensive nickname."
+    },
+    {
+     "term": "In society",
+     "definition": "One of the three spheres of conduct. The measure of a person's worth is not birth or wealth but taqwa, and the teaching sets a duty to treat the orphan, the poor and the stranger with dignity."
+    },
+    {
+     "term": "The teacher's life",
+     "definition": "The teacher is the lesson the pupils read most often. A punctual, fair, patient and sincere teacher shows the meaning of the surahs before it is explained, while a careless one teaches a contradiction harder than the textbook."
+    },
+    {
+     "term": "Taqwa",
+     "definition": "The measure of a person's worth, not birth or wealth: 'indeed the most noble of you in the sight of Allah is the most righteous of you' (49:13)."
+    },
+    {
+     "term": "Making show of deeds",
+     "definition": "Doing a good deed so that people see it. Surah Al-Ma'un names it in 107:4-6 beside heedlessness in prayer, and the topic warns that a teacher who shows off in good work teaches a contradiction."
+    },
+    {
+     "term": "Heedlessness of prayer",
+     "definition": "Praying while heedless of the prayer, named in Surah Al-Ma'un (107:4-6) beside making show of deeds. A teacher who is careless in prayer teaches the same contradiction."
+    }
+   ],
+   "ur": [
+    {
+     "term": "عمل",
+     "definition": "متن کا معنی جاننے سے اس پر عمل کرنے تک پہنچنا۔ قرآن ان دونوں کو الگ نہیں کرتا: سورہ العصر میں ایمان کے ساتھ نیک کام اور ایک دوسرے کو حق و صبر کی تلقین جوڑی گئی ہے (103:3)۔"
+    },
+    {
+     "term": "عمل کے تین میدان",
+     "definition": "گھر، مدرسہ اور معاشرہ، یہ تین جگہیں ہیں جن تک کوئی تعلیم چل آتی ہے، مسجد میں نہیں رکتی۔ ہر ایک میں تعلیم کا عمل پر اثر ہوتا ہے۔"
+    },
+    {
+     "term": "گھر میں",
+     "definition": "عمل کے تین میدانوں میں سے ایک۔ سورہ جو صبر عوام میں حکم دیتی ہے، وہی صبر والدین اور بہن بھائی کے ساتھ بھی درکار ہے: وعدے پر قائم رہنا، چھوٹے خاندانی معاملات میں سچ بولنا، اور نماز اپنے وقت پر قائم رکھنا۔"
+    },
+    {
+     "term": "مدرسے میں",
+     "definition": "عمل کے تین میدانوں میں سے ایک۔ سورہ الحجرات مدرسے کی زندگی سے کہتی ہے: خبر پر عمل سے پہلے چھان بین کرنا، دو الجھے ہوئے شاگردوں کے درمیان انصاف سے صلح کرانا، اور ہم جماعت کا مذاق نہ اڑانا یا اسے بے ادب لقب نہ دینا۔"
+    },
+    {
+     "term": "معاشرے میں",
+     "definition": "عمل کے تین میدانوں میں سے ایک۔ انسان کی قدر کی پیمائش خاندان یا دولت سے نہیں، بلکہ تقویٰ سے ہے، اور یہ تعلیم یتیم، مسکین اور اجنبی کے ساتھ عزت سے سلوک کا فرض بناتی ہے۔"
+    },
+    {
+     "term": "معلم کی زندگی",
+     "definition": "معلم وہ درس ہے جو شاگرد سب سے زیادہ پڑھتے ہیں۔ وقت کا پابند، منصف، صبر کرنے والا اور ایماندار معلم سورتوں کا معنی تشریح سننے سے پہلے دکھا دیتا ہے، جب کہ غفلت کرنے والا معلم ایسا تضاد سکھاتا ہے جو ٹیکسٹ بک سے بھی سخت ہے۔"
+    },
+    {
+     "term": "تقویٰ",
+     "definition": "وہ پیمانہ جس سے انسان کی قدر ناپی جاتی ہے، نہ خاندان اور نہ دولت سے: بے شک اللہ کے نزدیک تم میں سب سے عزت والا تم میں سے سب سے پرہیزگار ہے (49:13)۔"
+    },
+    {
+     "term": "دکھاوٹی",
+     "definition": "نیک کام کو ایسے کرنا کہ لوگ دیکھیں۔ سورہ الماعون اسے 107:4-6 میں نماز میں غفلت کے ساتھ نام لیتی ہے، اور موضوع بتاتا ہے کہ نیک کام میں دکھاوٹی کرنے والا معلم تضاد سکھاتا ہے۔"
+    },
+    {
+     "term": "نماز سے غفلت",
+     "definition": "نماز پڑھتے وقت اس سے بے خبر رہنا، جو سورہ الماعون (107:4-6) میں دکھاوٹی کے ساتھ نام لی گئی ہے۔ نماز میں غفلت کرنے والا معلم بھی وہی تضاد سکھاتا ہے۔"
+    }
+   ]
+  }
+ }
+}
