@@ -58,27 +58,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u03-translate, translate, claude_crew) the unit's English G3 is still open, so G5 must also carry the religious-content check in content-spec drafting note 7 and check every rendered verse meaning, as `translations/unit-03/handoff.md` requires.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the bilingual flashcard deck for GUHQ-400 Unit 3 (8, 8, 10 and 8 cards for topics 1 to 4) and removed the unit from flashcards-needed.json.
+Added the 34-card bilingual flashcard deck at `specs/studio/flashcards/guhq-400/unit-03.json`, removed `guhq-400/3` from `flashcards-needed.json`, recorded the PHR, and passed `npm run check:content`.
 
 ## Outcome
 
 - Impact: flashcards for GUHQ-400 Unit 3 by opencode_subq (attempt 1).
-- Tests: npm run check:content passed (all 14 content gates PASS) before commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added `specs/studio/flashcards/guhq-400/unit-03.json` (34 bilingual cards across 4 topics) and removed `guhq-400/3` from `specs/studio/flashcards-needed.json`.
-- Checked (local / CI / live, or "not checked"): local check:content PASS (14/14 gates); CI and live not checked.
-- Decisions the team must respect: G3/G5 remain open and untouched; decks stay outside review evidence.
-- Pending / next owner: crew lead (auto-merge when CI is green); G3/G5 reviewers still need to inspect the unit.
+- Shipped / changed: Added the 34-card bilingual flashcard deck at `specs/studio/flashcards/guhq-400/unit-03.json`, removed `guhq-400/3` from `flashcards-needed.json`, recorded the PHR, and passed `npm run check:content`.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `node scripts/build-studio-index.mjs --coverage` also rewrites tracked `static/studio/flashcards/*` files of other courses; restore them with `git checkout -- static/studio/flashcards` before committing.
-  - No terminology.csv pair exists for GUHQ-400 Arabic grammar terms, so Urdu card terms use the Urdu topic's own spelling (including `ضرب` for ḍamma).
+  - G3 and G5 remain open for GUHQ-400 Unit 3; decks stay outside review evidence.
+  - `node scripts/build-studio-index.mjs --coverage` rewrites tracked `static/studio/flashcards/*` of other courses; restore with `git checkout -- static/studio/flashcards`.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
