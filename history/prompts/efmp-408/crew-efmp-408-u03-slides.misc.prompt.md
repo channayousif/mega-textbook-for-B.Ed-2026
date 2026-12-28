@@ -4,23 +4,23 @@ title: crew slides EFMP-408 unit 3
 stage: misc
 date: 2026-12-28
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-408
 branch: crew/efmp-408-u03-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/efmp-408/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-408/crew-efmp-408-u03-slides.misc.prompt.md
  - specs/studio/slides/efmp-408/unit-03.json
  - static/studio/slides/efmp-408/unit-03.en.pptx
  - static/studio/slides/efmp-408/unit-03.ur.pptx
 tests:
- - node scripts/build-studio-index.mjs
  - npm run check:content
 ---
 
@@ -62,27 +62,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFMP-408 Unit 3 bilingual slide deck: a 16-slide outline (title plus 16 slides: four section slides, two points slides per topic, three figure slides and one summary) and English and Urdu PowerPoint exports.
+Added the EFMP-408 Unit 3 bilingual slide outline and English and Urdu PowerPoint decks, committed with their PHR after all content gates passed.
 
 ## Outcome
 
-- ✅ Impact: slides for EFMP-408 Unit 3 by claude_crew (attempt 1).
-- 🧪 Tests: node scripts/build-studio-index.mjs (no "skipped slides") and npm run check:content (all 14 gates pass) in the job worktree.
-- 📁 Files: 3 files, listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: no failures observed; the deck restates the topic explanations without new claims.
+- Impact: slides for EFMP-408 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/slides/efmp-408/unit-03.json`, `static/studio/slides/efmp-408/unit-03.en.pptx`, `static/studio/slides/efmp-408/unit-03.ur.pptx`.
-- Checked (local / CI / live, or "not checked"): local only. `check:content` passed locally; CI and the live site were not checked. The web decks were generated under `static/studio/slides/efmp-408/` but are git-ignored.
-- Decisions the team must respect: no G3/G5 status changed and nothing certified; figure slides use fig-U3-1, fig-U3-6 and fig-U3-3.
-- Pending / next owner: crew lead (auto-merge when CI is green).
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-408 Unit 3 bilingual slide outline and English and Urdu PowerPoint decks, committed with their PHR after all content gates passed.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The deck has no figure slide for topic 3.4; if one is wanted, `fig-U3-8` fits but needs a points slide dropped to stay within 16 slides.
+  - Rebuilding the Urdu deck after any `fig-U3-*` SVG edit requires regenerating its `.ur.png` via `figure-pngs.mjs` first.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
 - Failure modes observed: none
-- Graders run and results (PASS/FAIL): check:content PASS; build-studio-index no skipped slides
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
