@@ -598,12 +598,35 @@
    "asset_path": "/studio/efmp-301/unit-01/topic-02/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.3: readiness and prior knowledge as the best predictor with the readiness dynamic and the Sana case, the motivation dimension with self-protection against laziness and boredom against failure and the Kiran case, language and home background with the Hina case, and the ability misconception with its self-fulfilling labels and the correct perspective. No node contradicts the text and no correction was needed."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.261Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T02:11:29.754Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T02:12:08.894Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T02:12:08.983Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T02:12:09.044Z"
     }
    ],
    "topic": 3,
@@ -613,7 +636,11 @@
    "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-en-mindmap"
+   "key": "t3-en-mindmap",
+   "artifact_id": "c4335ac3-bd50-4fa3-b30e-d3698c478877",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "c05840c18b7fecbbf8bad2d8ab8daf090451ca65e756629191be0430363df104",
+   "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.en.json"
   },
   {
    "state": "planned",
