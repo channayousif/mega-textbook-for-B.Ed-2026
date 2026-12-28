@@ -60,24 +60,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u01-studio_media-r5, studio_media, claude_crew) after 19:00Z create `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-ur-video`, `t1-ur-studyguide` (all `--profile second`; refresh the second login from davinci's second Chrome first, and check pacing before a retry because a failed create still spends an hourly slot). `t2-ur-audio-p1` still records its old `artifact_id` `ad92513a`; set `e9aadc1b` on its next advance.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Advanced `t2-ur-audio-p1` to `qa3-pass` with a private YouTube upload (`rC5JvlNKfFk`), created and placed the Urdu unit study guide (`t1-ur-studyguide`, `placed`), and created, downloaded, QG1-checked, encoded and QG2-checked the Urdu unit video (`t1-ur-video`, `qa2-pass`), committing the ledger, manifest, placed study guide and PHR.
+Uploaded t2-ur-audio-p1 private to qa3-pass, placed the Urdu unit study guide, and brought t1-ur-video to qa2-pass with QG1, encode and QG2, committing the ledger, manifest, study guide and PHR.
 
 ## Outcome
 
-- Impact: studio_media for EFMP-301 Unit 1 by claude_crew.
-- Tests: npm run check:content passed in the job worktree (14 of 14 content gates).
+- Impact: studio_media for EFMP-301 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: uploaded `t2-ur-audio-p1` private to `qa3-pass` (`rC5JvlNKfFk`); created and placed the Urdu unit study guide; created, encoded and QG2-checked `t1-ur-video` to `qa2-pass`; committed the ledger, manifest, placed study guide and this PHR.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` passed; live upload verified private, titled and in the two playlists through `list_videos` and `update_video`; CI not run because the branch is not pushed.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; every upload stays private, and only the owner's `crew publish` makes a video public.
+- Shipped / changed: Uploaded t2-ur-audio-p1 private to qa3-pass, placed the Urdu unit study guide, and brought t1-ur-video to qa2-pass with QG1, encode and QG2, committing the ledger, manifest, study guide and PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1` and `t1-ur-video` are all `qa2-pass` and need private uploads; next `youtube.upload` slot is 2026-12-28T22:50:16Z, one an hour, 4 a Pacific day.
+  - `t2-ur-audio-p1` now records artifact `e9aadc1b-1c5c-4be5-b64a-5d488467926b`; the Urdu study guide is on notebook `901b89dd` (second profile) and the Urdu video on `8ee5c722` (default profile).
+  - the default `nlm` login expired mid-run and was refreshed with `node scripts/media/nlm-health.mjs`; run it again before the next NotebookLM batch.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
