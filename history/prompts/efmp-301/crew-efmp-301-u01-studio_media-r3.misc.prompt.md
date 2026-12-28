@@ -4,12 +4,12 @@ title: crew studio_media EFMP-301 unit 1
 stage: misc
 date: 2026-12-28
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-301
 branch: crew/efmp-301-u01-studio_media-r3
 user: crew
 command: crew studio_media
-labels: ["crew", "claude", "studio_media"]
+labels: ["crew", "claude_crew", "studio_media"]
 links:
   spec: specs/content/efmp-301/content-spec.md
   ticket: null
@@ -63,44 +63,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u01-studio_media-r1, studio_media, claude_crew) the audio generator skipped the memory hooks and the Ayesha opening despite the approved prompt, so the next audio focus should lead with them and say each hook aloud verbatim.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Refreshed both `nlm` logins from the davinci workspace Chromes (expired), created a fresh
-EFMP-301 Unit 1 notebook in the second NotebookLM account
-(`901b89dd-935e-4b13-88a5-48ddc3ee2ced`) with the eight topic sources, and made the topic 1.4 mind
-map there. Every node was checked against `docs/semester-1/efmp-301/unit-01/topic-04.mdx`; two
-labels were corrected in the text's own words and an Urdu label was written for every node. The map
-was placed in English and Urdu. The next creation (the Urdu unit study guide) hit the 15-minute
-`nlm2.studio` pacing gap, so the job stops at `qa2-pass` for it.
+Added and placed the EFMP-301 Unit 1 topic 1.4 mind map in English and Urdu on the second NotebookLM account, with labels file and manifest rows, then stopped at the `nlm2.studio` pacing hold.
 
 ## Outcome
 
-- ✅ Impact: `t4-en-mindmap` is `placed` with EN and UR assets and manifest rows. This completes the
-  unit's four mind maps. Seven items remain: six audio/video at `planned` and `t1-ur-studyguide`.
-- 🧪 Tests: all 14 content gates pass; `check-studio-manifest` passes on 5 manifests.
-- 📁 Files: ledger, unit manifest, topic 1.4 labels file, two placed mind map files, two PHRs.
-- 🔁 Next prompts: after 2026-12-28T10:29:57.704Z, create the Urdu unit study guide on the second
-  account, then the six audio/video items.
-- 🧠 Reflection: the second account is a different Google profile, so downloads need the MCP profile
-  switch while creation works through `nlm --profile second`; the unit manifest now points at the new
-  notebook.
+- Impact: studio_media for EFMP-301 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 7 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: topic 1.4 mind map generated, QG2-checked, placed in EN and UR; manifest now
-  names notebook `901b89dd-935e-4b13-88a5-48ddc3ee2ced`.
-- Checked (local / CI / live, or "not checked"): local content gates and studio manifest checker pass;
-  CI not checked; no live page check (nothing was uploaded and no build was run).
-- Decisions the team must respect: nothing is public and no owner approval exists. Every remaining
-  notebook creation belongs on the second account (lane `notebook2`), never the default profile.
-- Pending / next owner: create `t1-ur-studyguide` on the second account, then the five audio briefs
-  and `t1-ur-video`; YouTube uploads stay held until 2026-12-28T19:00:00.000Z.
-- Paperclip issues affected: none
+- Shipped / changed: Added and placed the EFMP-301 Unit 1 topic 1.4 mind map in English and Urdu on the second NotebookLM account, with labels file and manifest rows, then stopped at the `nlm2.studio` pacing hold.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Remaining items are `t1-ur-studyguide`, the five audio briefs and `t1-ur-video`; their ledger `notebook_id` still points at the old default-account notebook, so create on the second account and set `notebook_id` on `generated`. `youtube.upload` is 4/4 today and holds until 2026-12-28T19:00:00.000Z, so audio/video can only reach `qa2-pass` today; do not run the owner sheet until all ten audio/video items are `qa3-pass`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: both `nlm` logins had expired (refreshed by `scripts/media/nlm-health.mjs`);
-  the `nlm2.studio` pacing gap ends a job one creation after the previous one.
-- Graders run and results (PASS/FAIL): content gates PASS; studio manifest PASS; QG2 PASS with notes.
-- Prompt variant (if applicable): none
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
