@@ -45,7 +45,7 @@ Title, description, chapters, thumbnail and subtitles for the upload are ready. 
 ## Handoff (for CEO and agents)
 
 - Shipped / changed: recording checklist, skill section "Corrections carried from C06-1", `youtube.json`, FR-8 (unlisted at the owner's word).
-- Checked (local / CI / live, or "not checked"): lecture unit tests and typecheck; thumbnail looked at; master hash matches the render. The changed page text was not opened in a browser. Upload not done when this was written: media hours open at 15:00 PKT.
+- Checked (local / CI / live, or "not checked"): lecture unit tests; typecheck shows 3 errors, none in files this branch changes; thumbnail looked at; master hash matches the render. The changed page text was not opened in a browser. Upload not done when this was written: media hours open at 15:00 PKT.
 - Decisions the team must respect: the owner accepts C06-1 as it is, line 29 included. Upload is unlisted, not public.
 - Pending / next owner: Claude uploads after 15:00 PKT through the governed door (key `lecture-c06-1-ur`) and records the video ID in `youtube.json`. The owner decides when it goes public.
 - Paperclip issues affected: none.
