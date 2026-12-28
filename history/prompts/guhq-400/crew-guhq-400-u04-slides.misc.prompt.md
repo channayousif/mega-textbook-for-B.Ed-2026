@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-400/crew-guhq-400-u04-slides.misc.prompt.md
  - specs/studio/slides/guhq-400/unit-04.json
  - static/studio/slides/guhq-400/unit-04.en.pptx
  - static/studio/slides/guhq-400/unit-04.ur.pptx
@@ -58,26 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u04-illustrate, illustrate, claude_crew) The Gemini lane hit one 240 s no-image timeout on `fig-U4-6`; a single-row `--id` retry succeeded and no quota hold was written, so the lane needs no special handling.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added a bilingual 14-slide deck for GUHQ-400 Unit 4 (two section slides, six points slides, four figure slides, one summary) with its English and Urdu .pptx files.
+Added the GUHQ-400 Unit 4 bilingual slide deck (14-slide outline plus English and Urdu .pptx) with its prompt record.
 
 ## Outcome
 
-- ✅ Impact: Unit 4 now has a slide deck outline and both downloads.
-- 🧪 Tests: all 14 content gates passed; build-studio-index printed no "skipped slides".
-- 📁 Files: the three files listed above and this record.
-- 🔁 Next prompts: the crew planner derives the unit's next stage after merge.
-- 🧠 Reflection: build-studio-index rewrites tracked flashcard files for other courses; they were restored.
+- Impact: slides for GUHQ-400 Unit 4 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Unit 4 slide outline and EN/UR decks.
-- Checked (local / CI / live, or "not checked"): local content gates passed and four figure PNGs were read; the .pptx pages were not rendered; CI and live not checked.
-- Decisions the team must respect: none new.
-- Pending / next owner: crew lead (PR). A later content job may fix the Urdu page wording noted below.
-- Notes: the Urdu unit index reads "آپ یہ کر سکے چاہیے"; Urdu topic 4.1 writes the exegete's name in Arabic-script form "مرايش شهاب", worth checking; in fig-U4-1.ur the stacked lines sit tightly in the boxes.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GUHQ-400 Unit 4 bilingual slide deck (14-slide outline plus English and Urdu .pptx) with its prompt record.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `node scripts/build-studio-index.mjs` rewrites tracked `static/studio/flashcards/*` even without `--coverage`; restore with `git checkout -- static/studio/flashcards`.
+  - Possible Urdu wording faults for a later content job: unit index "آپ یہ کر سکے چاہیے", and the exegete's name "مرايش شهاب" in topic 4.1; text lines in `fig-U4-1.ur` also sit tightly.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
