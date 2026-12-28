@@ -33,7 +33,9 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
 6. **Preview.** `sync.mjs preview <key> <out/preview.mp4> --round <n>`. It is a small copy of `out/master.mp4`, so
    approving it approves that exact video; do not render again. Then
    pull the notes, which carry the second they belong to. Two rounds are planned.
-7. **Final.** After approval, `sync.mjs clear <key>` removes the preview file. Upload private only.
+7. **Final.** After approval, `sync.mjs clear <key>` removes the preview file. Upload private, or unlisted when the owner says so,
+   never public. Keep title, description and chapters in `youtube.json` beside the script, and upload through the governed door in
+   `media-studio` with the key `lecture-<key>-ur`.
 
 ## Script style (owner, 2026-12-25)
 - Never mention the guide ("گائیڈ کہتی ہے"). Say the idea; keep its source in `source`.
@@ -72,3 +74,11 @@ bright wall takes `"gamma": 1.35` under `picture`. Pace is corrected by shorteni
 speeds the video up with the pitch kept, only when the owner asks (FR-5).
 After `cut`, transcribe `voice.wav` again and compare it with the script: it shows lost words and restarts left inside a line.
 Render a short sample first, and read every still before showing it.
+
+## Corrections carried from C06-1 to the next video (owner accepted C06-1 as a beginning, 2026-12-28)
+- Read the recording checklist (page and shooting sheet) with the owner before they record; it now holds these lessons.
+- After `align`, compare every line with the script the same day and ask at once for lines with a missing word, so they can
+  be said again in the same light. In C06-1 line 29 lacks "یا design", line 9 lacks "خود سے" and line 30 has an extra word.
+- Write shorter sentences where the recording showed pauses inside a line. Aim for 130 words a minute as spoken, so that
+  no speed-up is needed.
+- Look at the YouTube response before writing the next script, and change one thing at a time (`youtube-performance`, section 5).

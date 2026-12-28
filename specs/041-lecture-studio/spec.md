@@ -31,7 +31,7 @@ notes and approves the preview, and sees the series plan.
   faster, voice and picture together, with the pitch kept (2026-12-28; C06-1 plays at 1.15).
 - **FR-6** On screen: key words only (12 words at most), five items at most, no music under teaching.
 - **FR-7** Two pause-and-answer moments of at least 5 seconds. Never the page's own practice questions.
-- **FR-8** Uploads are private. Making a video public stays with the owner.
+- **FR-8** Uploads are private, or unlisted at the owner's word (2026-12-28, C06-1). Making a video public stays with the owner.
 - **FR-9** The page works at 360 px and passes the WCAG 2.1 AA check, teleprompter included.
 - **FR-10** A script never refers to "the guide" ("گائیڈ کہتی ہے"); it states the idea itself. The source of each
   line stays in the script file, and the video description credits it. The script check refuses such a line.
