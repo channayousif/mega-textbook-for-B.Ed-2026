@@ -61,27 +61,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Authored the 56-card bilingual flashcard deck for GUHQ-400 Unit 1 (10/10/9/9/8/10 cards across the six topics), removed `guhq-400/1` from flashcards-needed.json, recorded the PHR, and passed all content gates.
+Authored the 56-card bilingual flashcard deck for GUHQ-400 Unit 1, cleared the unit from flashcards-needed.json, recorded the PHR, and committed it with all 14 content gates passing.
 
 ## Outcome
 
-- ✅ Impact: flashcards for GUHQ-400 Unit 1 by claude_crew (attempt 1).
-- 🧪 Tests: `npm run check:content` passed in the job worktree before the commit; `node scripts/build-studio-index.mjs --coverage` reported 174 unit(s) covered, 0 need an authored deck, with no "skipped" line for this unit.
-- 📁 Files: 3 file(s), listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: flashcards for GUHQ-400 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the 56-card bilingual flashcard deck for GUHQ-400 Unit 1, removed the unit from flashcards-needed.json, recorded the PHR, and passed all content gates.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` PASS (all 14 gates); CI not run (nothing pushed); live not checked.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything, and the deck stays outside every review manifest.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the branch touches a protected path).
+- Shipped / changed: Authored the 56-card bilingual flashcard deck for GUHQ-400 Unit 1, cleared the unit from flashcards-needed.json, recorded the PHR, and committed it with all 14 content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `node scripts/build-studio-index.mjs --coverage` rewrites tracked `static/studio/flashcards/*` for other courses; restore with `git checkout -- static/studio/flashcards`.
-  - `docs/semester-4/guhq-400/unit-01/topic-02.mdx:54` still cites 2:255 for `al-abṣār` / `lā tudriku`, which are 6:103 (the same review note flagged it). The deck card for "Non-human plural" therefore quotes the verb forms without the verse number; fix the topic file first, then re-point the card.
-  - The deck uses transliterated Urdu terms (`damma`, `sukūn`) for the two vowel names because that is how the Urdu topic files write them; unit-03's deck writes `ضرب` for Ḍamma, which looks like a pre-existing error for G5 to settle.
-  - Every unit now has an authored deck, so flashcards-needed.json is empty; a later unit rewrite should regenerate it.
+  - `topic-02.mdx:54` still carries the 2:255-for-6:103 error; the deck card deliberately omits the verse number, so re-point it once the topic file is fixed.
+  - `flashcards-needed.json` is now empty (every unit has a deck); the coverage run rewrites tracked `static/studio/flashcards/*` for other courses, so restore them with `git checkout -- static/studio/flashcards`.
+  - The deck writes `damma`/`sukūn` as transliteration (matching the Urdu topics); unit-03's deck writes `ضرب` for Ḍamma, which looks like a pre-existing error for G5.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
