@@ -6308,7 +6308,7 @@
    "id": "licence-a",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "assembled",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6625,9 +6625,15 @@
     {
      "state": "clips-qa",
      "at": "2026-12-28T00:37:15.420Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-28T02:02:05.669Z"
     }
    ],
-   "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32"
+   "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-b-ur",
