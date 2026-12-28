@@ -290,14 +290,14 @@
    "uploaded_at": "2026-12-27T23:38:00Z"
   },
   {
-   "state": "encoded",
+   "state": "qa2-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
      "by": "media-qa.mjs",
      "date": "2026-12-28",
      "metrics": {
-      "duration_s": 91.138322,
+      "duration_s": 81.13,
       "video": null,
       "loudness": null,
       "silences": 0,
@@ -310,21 +310,27 @@
      "by": "media-qa.mjs --stage encoded",
      "date": "2026-12-28",
      "metrics": {
-      "duration_s": 91.166667,
+      "duration_s": 81.166667,
       "video": {
        "codec": "h264",
        "width": 1920,
        "height": 1080,
-       "duration_s": 91.166667
+       "duration_s": 81.166667
       },
       "loudness": {
-       "integrated_lufs": -16.3,
+       "integrated_lufs": -16.2,
        "true_peak_dbfs": -1.5
       },
       "silences": 0,
       "longest_silence_s": 0,
       "black_runs": 0
      }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Regenerated from the topic-02 Urdu source only. Opens on the Sukkur in-service session with the forty teachers, names Mr Iqbal, Mrs Naz and Mr Junaid and their three responses, and teaches T-M-L, C-P-C and I-A-A exactly. No wrong facts, no quiz answers; the brief names educational psychology but not the course code or topic number."
     }
    },
    "history": [
@@ -347,6 +353,10 @@
     {
      "state": "encoded",
      "at": "2026-12-28T13:21:46.342Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T16:02:19.949Z"
     }
    ],
    "topic": 2,
@@ -360,10 +370,9 @@
    "key": "t2-ur-audio-p1",
    "artifact_id": "ad92513a-e3bc-4b29-a5d3-fe6a0f80d455",
    "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.m4a",
-   "sha256": "7b643b6b93f250636bfe303a2f3a29500dd45c5f6dfc409992dbf23492da4f2d",
+   "sha256": "98230c44b7cb5f61c47c0a19ef2b27bc6f7272ae3df6f30062de9d6150e6fd94",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4.thumb.jpg",
-   "blocked": "QG2 revise: the brief opens on topic 1.1's Ayesha case, not topic 1.2's Sukkur in-service session, and never names the Sukkur teachers or the topic; regenerate from the topic-02 source only."
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4.thumb.jpg"
   },
   {
    "state": "qa3-pass",
