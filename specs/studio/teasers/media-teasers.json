@@ -6308,7 +6308,7 @@
    "id": "licence-a",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6319,6 +6319,10 @@
      "by": "owner",
      "date": "2026-12-28",
      "note": "approved in the board-direct session after the cast was added"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
     }
    },
    "clips": [
@@ -6462,6 +6466,118 @@
       "by": "Claude QG2",
       "notes": "Read at 8 frames. Four pupils at the start, the girl in a white dupatta, hands go up one after another, cloth swings; no text or camera marks. Speech matches (QG2 1.0). The push-in leaves three pupils in frame at the end."
      }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-28T00:00:28.103Z",
+     "artifact_id": "59990299-4474-48a8-9bcd-712a21c5b705",
+     "media_id": "59990299-4474-48a8-9bcd-712a21c5b705",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-5-t1.mp4",
+     "sha256": "ea32a18b3b934f89f08123a921e56894f236ce3bb53619e2b899ef0e43ed2730",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو سوال مشکل ہو تو دس سیکنڈز دیں جیسے کہ پہلے سوچیں ہاتھ ابھی نہیں",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at strip: four pupils seated with folded hands, one boy looking up, cloth swaying on rope; girl and teacher hair covered, modest dress. No text, camera marks, maps or flags. Speech matches (QG2 0.94)."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-28T00:16:08.358Z",
+     "artifact_id": "6d5bb008-d86b-4d68-9f3c-46d3d350a65e",
+     "media_id": "6d5bb008-d86b-4d68-9f3c-46d3d350a65e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-6-t1.mp4",
+     "sha256": "7f37db0d015a5fab7c0b10788e6e7674492f689c175ccebf5af56315d607dc3d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری، بچہ جواب دے تو فورا نہ بولیں، پھر رکیں، وہ خود بات بڑھا سکتا ہے۔",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Read at 8 frames: teacher in teal with white dupatta over her hair throughout, boys in grey, girl pupils with dupatta; no text, camera marks, maps or flags; speech matches (QG2 0.94). Notes: two boys appear instead of one, and the teacher lips move on a voice-over shot."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-28T00:23:53.624Z",
+     "artifact_id": "943f9e3e-b774-4f14-a78c-baaef10d6935",
+     "media_id": "943f9e3e-b774-4f14-a78c-baaef10d6935",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-7-t1.mp4",
+     "sha256": "c26fe4c51e12ed6ce8a78a075de92bddd213ad090af5bd6e952865ea440b45f1",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی کہاں ہوتی ہے نام پہلے لینے میں نام سنتے ہی باقی کلاس سوچنا چھوڑ دیتی ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at 8 frames: teacher in teal with dupatta over hair, whip-pan to three pupils looking away; all hair covered or modest; no text, camera marks, maps or flags; transcript matches the line (QG2 pass)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-28T00:30:10.610Z",
+     "artifact_id": "c62b094a-c1dc-4e9f-b638-f09a023cca42",
+     "media_id": "c62b094a-c1dc-4e9f-b638-f09a023cca42",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-8-t1.mp4",
+     "sha256": "1d9bfa5dd5135d475a279f71325d94998effeac2f76bf380e126e5cd620abedc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس انتظار کا نام ہے ویٹ ٹائم سوال تین سیکنڈ پھر نام روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at 8 frames: presenter in teal with white dupatta over her hair (head covered in every frame), dry cloth and raised-hand pupils behind, speaks to camera; no text, camera marks, maps or flags; transcript matches the line (QG2 1.0)."
+     }
     }
    ],
    "history": [
@@ -6501,6 +6617,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-27T19:50:46.742Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-28T00:37:15.262Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-28T00:37:15.420Z"
     }
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32"
