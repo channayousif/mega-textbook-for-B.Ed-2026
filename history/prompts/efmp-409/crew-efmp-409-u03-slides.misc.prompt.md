@@ -2,20 +2,21 @@
 id: crew-efmp-409-u03-slides
 title: crew slides EFMP-409 unit 3
 stage: misc
-date: 2026-12-29
+date: 2026-12-28
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-409
 branch: crew/efmp-409-u03-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/efmp-409/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-409/crew-efmp-409-u03-slides.misc.prompt.md
  - specs/studio/slides/efmp-409/unit-03.json
  - static/studio/slides/efmp-409/unit-03.en.pptx
  - static/studio/slides/efmp-409/unit-03.ur.pptx
@@ -58,27 +59,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-409-u03-repair_en, repair_en, claude_crew) Render and print inspection stays unverified; it needs this commit deployed (or an owner-run build) and a permitted render job.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFMP-409 Unit 3 bilingual slide deck (16-slide outline plus English and Urdu .pptx).
+Added the EFMP-409 Unit 3 bilingual 16-slide outline with English and Urdu PowerPoint exports and its PHR, all committed on the branch.
 
 ## Outcome
 
-- Impact: slides for EFMP-409 Unit 3 by claude (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
-- Files: 3 file(s), listed above.
+- Impact: slides for EFMP-409 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFMP-409 Unit 3 bilingual slide deck (16-slide outline plus English and Urdu .pptx).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything.
+- Shipped / changed: Added the EFMP-409 Unit 3 bilingual 16-slide outline with English and Urdu PowerPoint exports and its PHR, all committed on the branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The unit has six topics, so the deck uses one points slide per topic plus three figure slides and one summary to stay inside the 16-slide envelope (the same shape as guhq-400/unit-01).
-  - `node scripts/build-studio-index.mjs` rewrites tracked `static/studio/flashcards/*` for other courses; restore with `git checkout -- static/studio/flashcards`.
-  - Scratch figure PNGs live in `.crew/slides-png` (git-ignored), not `/tmp`, per the no-/tmp rule.
+  - The unit has six topics, so the 16-slide envelope fits one points slide per topic plus three figure slides and a summary (the same shape as `guhq-400/unit-01`); if a reviewer expects two points slides per topic, that is the trade-off to revisit.
+  - Figure PNG scratch files are in `.crew/slides-png` (git-ignored); regenerate with `scripts/heavy.sh node scripts/studio/figure-pngs.mjs specs/studio/slides/efmp-409/unit-03.json .crew/slides-png`.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
