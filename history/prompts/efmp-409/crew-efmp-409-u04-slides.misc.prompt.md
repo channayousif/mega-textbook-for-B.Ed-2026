@@ -2,7 +2,7 @@
 id: crew-efmp-409-u04-slides
 title: crew slides EFMP-409 unit 4
 stage: misc
-date: 2026-12-29
+date: 2026-12-28
 surface: agent
 model: claude_crew
 feature: efmp-409
@@ -62,24 +62,23 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFMP-409 Unit 4 bilingual 15-slide outline with English and Urdu PowerPoint exports and its PHR, all committed on the branch. The deck covers the three topics (knowledge in the Qur'an and Hadith, the Charter of Medina and the Last Sermon, As-Suffa), with a figure slide for each topic's core schematic (fig-U4-2, fig-U4-4, fig-U4-5).
+Added the EFMP-409 Unit 4 bilingual 15-slide outline with English and Urdu PowerPoint exports, all content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFMP-409 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14/14 gates); node scripts/build-studio-index.mjs reported no skipped slides for this unit; both .pptx exports opened with 16 slides each.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFMP-409 Unit 4 bilingual 15-slide outline with English and Urdu PowerPoint exports and its PHR, all committed on the branch.
+- Shipped / changed: Added the EFMP-409 Unit 4 bilingual 15-slide outline with English and Urdu PowerPoint exports, all content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck uses three figure slides (fig-U4-2 knowledge concept map, fig-U4-4 six principles, fig-U4-5 As-Suffa cycle); fig-U4-1, fig-U4-3 and fig-U4-6 are not in the deck because they support rather than carry a topic's core idea.
-  - Figure PNG scratch files are in `.crew/slides-png` (git-ignored); regenerate with `scripts/heavy.sh node scripts/studio/figure-pngs.mjs specs/studio/slides/efmp-409/unit-04.json .crew/slides-png`.
+  - The deck intentionally uses three figure slides (knowledge concept map, six principles table, As-Suffa cycle); fig-U4-1, fig-U4-3 and fig-U4-6 support rather than carry a topic's core idea. PNG scratch files stay in `.crew/slides-png` (git-ignored).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
