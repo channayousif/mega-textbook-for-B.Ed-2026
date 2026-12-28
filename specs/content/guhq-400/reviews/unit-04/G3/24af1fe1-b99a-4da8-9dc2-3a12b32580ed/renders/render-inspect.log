@@ -1,0 +1,85 @@
+### render-inspect  GUHQ-400 Unit 4
+### route: /semester-4/guhq-400/unit-04  pages: 4  placed figures: 6
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-28T00:50:48.788Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-400/unit-04/fig-U4-5.webp natural=1344x756 shown=true loading=lazy alt="In the reading room of a Hyderabad college of education student teachers study closed refe"
+   heading order: no skipped levels
+
+-- topic-01: headings=12 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=2 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-400/unit-04/fig-U4-6.webp natural=1344x756 shown=true loading=lazy alt="In a Sukkur girls' school a trainee teacher points along a row of five coloured cards join"
+   img /img/figures/guhq-400/unit-04/fig-U4-1.svg natural=300x96 shown=true loading=lazy alt="Flowchart of the steps of careful interpretation: read the Arabic text, check a reliable t"
+   img /img/figures/guhq-400/unit-04/fig-U4-1.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart of the steps of careful interpretation: read the Arabic text, check a reliable t"
+   img /img/figures/guhq-400/unit-04/fig-U4-2.svg natural=272x150 shown=true loading=lazy alt="Table of one longer passage, Surah Al-Asr (103:1-3), with its translation, the tafsir poin"
+   img /img/figures/guhq-400/unit-04/fig-U4-2.dark.svg natural=0x0 shown=false loading=lazy alt="Table of one longer passage, Surah Al-Asr (103:1-3), with its translation, the tafsir poin"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://quran.com | https://doi.org/10.6007/ijarbss/v12-i6/13322
+
+-- topic-02: headings=11 imgs=5 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-400/unit-04/fig-U4-7.webp natural=1200x675 shown=true loading=lazy alt="In a Dadu school courtyard at break a boy tears his paratha in half for a classmate with n"
+   img /img/figures/guhq-400/unit-04/fig-U4-3.svg natural=217x150 shown=true loading=lazy alt="Concept map linking Qur'anic teachings from the course to conduct at home, in school and i"
+   img /img/figures/guhq-400/unit-04/fig-U4-3.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map linking Qur'anic teachings from the course to conduct at home, in school and i"
+   img /img/figures/guhq-400/unit-04/fig-U4-4.svg natural=285x150 shown=true loading=lazy alt="Table of practical lessons for a teacher from the passages studied, each with its surah an"
+   img /img/figures/guhq-400/unit-04/fig-U4-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table of practical lessons for a teacher from the passages studied, each with its surah an"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://quran.com
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=3 spill=8
+   table[0] client=289 scroll=451 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=451 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=3 spill=8
+   table[0] client=289 scroll=488 fits=false lastHeader="Missing (0)" scroller=TABLE. (client=289 scroll=488 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/guhq-400/unit-04/fig-U4-5.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-400/unit-04/fig-U4-6.webp w=709 right=754 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-1.svg w=709 right=754 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-2.svg w=762 right=778 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=5 answerHeadings=[]
+   printfig /img/figures/guhq-400/unit-04/fig-U4-7.webp w=709 right=754 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-3.svg w=709 right=754 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-4.svg w=762 right=778 fits
+   printfig /img/figures/guhq-400/unit-04/fig-U4-4.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U4-1.light [flowchart] viewBox=780x250 texts=13 wordmark@x=675.7 -> clean
+   fig-U4-1.dark [flowchart] viewBox=780x250 texts=13 wordmark@x=675.7 -> clean
+   fig-U4-2.light [table] viewBox=780x430 texts=26 wordmark@x=675.7 -> clean
+   fig-U4-2.dark [table] viewBox=780x430 texts=26 wordmark@x=675.7 -> clean
+   fig-U4-3.light [concept-map] viewBox=780x540 texts=20 wordmark@x=675.7 -> clean
+   fig-U4-3.dark [concept-map] viewBox=780x540 texts=20 wordmark@x=675.7 -> clean
+   fig-U4-4.light [table] viewBox=780x410 texts=22 wordmark@x=675.7 -> clean
+   fig-U4-4.dark [table] viewBox=780x410 texts=22 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-28T00:51:20.831Z
+### defects: 0
+### exit_code: 0
