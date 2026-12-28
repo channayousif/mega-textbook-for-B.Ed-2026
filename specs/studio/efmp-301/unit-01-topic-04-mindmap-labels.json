@@ -1,0 +1,42 @@
+{
+  "_note": "Feature 029. EN label corrections (source-checked against docs/semester-1/efmp-301/unit-01/topic-04.mdx) and UR labels (owner register 2026-11-09: simple everyday Urdu, English terms kept in Latin letters). Written by Claude; Urdu-reader review required before wider rollout.",
+  "en_fix": {
+    "Marks obscure guidance": "A mark makes pupils stop reading the feedback",
+    "Drives pupil values": "Assessment teaches pupils what to value"
+  },
+  "ur": {
+    "Shaping Teaching, Assessment, and Reflection": "تدریس، تشخیص اور خود احتسابی کی تشکیل",
+    "Teaching-Learning Cycle": "تدریس اور سیکھنے کا دائرہ",
+    "Plan": "منصوبہ بندی",
+    "Teach": "تدریس",
+    "Assess": "تشخیص",
+    "Reflect (Most Skipped)": "خود احتسابی (سب سے زیادہ چھوڑی جاتی ہے)",
+    "Planning": "منصوبہ بندی",
+    "Start from prior knowledge": "پہلے سے موجود knowledge سے شروع کرو",
+    "Respect working memory limits": "working memory کی حدود کا لحاظ کرو",
+    "Model moves with worked examples": "حل شدہ مثال سے کام پہلے دکھاؤ",
+    "Decide 'the one thing'": "'وہ ایک چیز' طے کرو",
+    "Classroom Management": "جماعت کا انتظام",
+    "Psychological task": "نفسیاتی کام",
+    "Identify function of misbehaviour": "بدتمیزی کا مقصد پہچانو",
+    "Pitch tasks appropriately": "کام اتنی آسانی سے دو کہ شروع ہو سکے",
+    "Psychological environment": "نفسیاتی ماحول",
+    "Make it safe to be wrong": "غلط ہونے کو محفوظ جگہ بناؤ",
+    "Avoid visible impatience": "ظاہری بے صبری سے بچو",
+    "Assessment & Feedback": "تشخیص اور feedback",
+    "Formative Assessment": "formative assessment",
+    "Find out while actionable": "عمل کر سکنے کے وقت میں پتہ لگاؤ",
+    "In-lesson checks vs end tests": "سبق کے درمیان پوچھنا بمقابلہ آخری امتحان",
+    "Effective Feedback": "موثر feedback",
+    "Directs next steps": "اگلا قدم بتاتا ہے",
+    "A mark makes pupils stop reading the feedback": "number لگنے سے شاگرد feedback پڑھنا چھوڑ دیتے ہیں",
+    "Assessment teaches pupils what to value": "تشخیص شاگردوں کو بتاتی ہے کہ کس چیز کی اہمیت ہے",
+    "The Reflective Teacher": "خود احتسابی استاد",
+    "Classroom as research site": "جماعت کو research کی جگہ بنانا",
+    "Continuous Professional Development (CPD)": "Continuous Professional Development (CPD)",
+    "Effective Reflection": "موثر خود احتسابی",
+    "Requires testable predictions": "ایسا اندازہ ہو جسے پرکھا جا سکے",
+    "Avoids mere mood recording": "صرف mood لکھنا نہیں"
+  },
+  "ur_title": "موضوع 1.4 mind map"
+}

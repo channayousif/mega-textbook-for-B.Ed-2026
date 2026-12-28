@@ -1,0 +1,139 @@
+{
+ "label": "Shaping Teaching, Assessment, and Reflection",
+ "children": [
+  {
+   "label": "Teaching-Learning Cycle",
+   "children": [
+    {
+     "label": "Plan",
+     "children": []
+    },
+    {
+     "label": "Teach",
+     "children": []
+    },
+    {
+     "label": "Assess",
+     "children": []
+    },
+    {
+     "label": "Reflect (Most Skipped)",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Planning",
+   "children": [
+    {
+     "label": "Start from prior knowledge",
+     "children": []
+    },
+    {
+     "label": "Respect working memory limits",
+     "children": []
+    },
+    {
+     "label": "Model moves with worked examples",
+     "children": []
+    },
+    {
+     "label": "Decide 'the one thing'",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Classroom Management",
+   "children": [
+    {
+     "label": "Psychological task",
+     "children": [
+      {
+       "label": "Identify function of misbehaviour",
+       "children": []
+      },
+      {
+       "label": "Pitch tasks appropriately",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Psychological environment",
+     "children": [
+      {
+       "label": "Make it safe to be wrong",
+       "children": []
+      },
+      {
+       "label": "Avoid visible impatience",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Assessment & Feedback",
+   "children": [
+    {
+     "label": "Formative Assessment",
+     "children": [
+      {
+       "label": "Find out while actionable",
+       "children": []
+      },
+      {
+       "label": "In-lesson checks vs end tests",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Effective Feedback",
+     "children": [
+      {
+       "label": "Directs next steps",
+       "children": []
+      },
+      {
+       "label": "A mark makes pupils stop reading the feedback",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Assessment teaches pupils what to value",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "The Reflective Teacher",
+   "children": [
+    {
+     "label": "Classroom as research site",
+     "children": []
+    },
+    {
+     "label": "Continuous Professional Development (CPD)",
+     "children": []
+    },
+    {
+     "label": "Effective Reflection",
+     "children": [
+      {
+       "label": "Requires testable predictions",
+       "children": []
+      },
+      {
+       "label": "Avoids mere mood recording",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -659,12 +659,35 @@
    "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.4: the plan-teach-assess-reflect cycle with reflect as the skipped step, the four planning moves (start from what they know, working memory and attention limits, model the move with a worked example, decide the one thing), management as a psychological task (what the behaviour is getting the pupil, pitch the task so it can be started) and as a psychological environment (safe to be wrong, no visible impatience), formative assessment that finds out while a teacher can still act, feedback that names the next step, what assessment teaches pupils to value, and the reflective teacher (classroom as the place claims are tested, CPD, reflection with a testable prediction rather than a recorded mood). Two labels corrected: Marks obscure guidance now reads A mark makes pupils stop reading the feedback, and Drives pupil values now reads Assessment teaches pupils what to value, both in the text words. No node contradicts the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.350Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T10:14:46.351Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T10:14:46.402Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T10:14:50.012Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T10:15:08.458Z"
     }
    ],
    "topic": 4,
@@ -673,8 +696,12 @@
    "title": "Topic 1.4 - Shaping teaching, assessment and reflection",
    "alt": "Mind map of planning, classroom management, assessment, feedback and reflection.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-en-mindmap"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t4-en-mindmap",
+   "artifact_id": "3821e6a0-e886-4b7b-a6a2-eeec97baf3fa",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-mindmap.json",
+   "sha256": "98d6d99158ed73e93ba55bf3f0f018b47d4a48a0770a5574e6706627aee201af",
+   "asset_path": "/studio/efmp-301/unit-01/topic-04/mindmap.en.json"
   },
   {
    "state": "placed",
