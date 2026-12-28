@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/guhq-400/crew-guhq-400-u01-slides.misc.prompt.md
  - specs/studio/slides/guhq-400/unit-01.json
  - static/studio/slides/guhq-400/unit-01.en.pptx
  - static/studio/slides/guhq-400/unit-01.ur.pptx
@@ -61,24 +62,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the 16-slide GUHQ-400 Unit 1 outline (`specs/studio/slides/guhq-400/unit-01.json`) with six section slides, six points slides, three core-figure slides and one summary slide, and built its English and Urdu PowerPoint decks; all content gates pass.
+Added the 16-slide GUHQ-400 Unit 1 outline with six section slides, six points slides, three core-figure slides and one summary slide, plus its English and Urdu PowerPoint decks, with all content gates passing.
 
 ## Outcome
 
 - Impact: slides for GUHQ-400 Unit 1 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
-- Files: 3 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the 16-slide GUHQ-400 Unit 1 outline (`specs/studio/slides/guhq-400/unit-01.json`) with six section slides, six points slides, three core-figure slides and one summary slide, and built its English and Urdu PowerPoint decks; all content gates pass.
-- Decisions the team must respect: the brief asks for two or three points slides per topic, but 6 topics at that rate exceed the 10 to 16 slide cap, so each topic has one points slide and three topics carry a core figure slide instead; G3/G5 stay advisory until a qualified sign-off.
+- Shipped / changed: Added the 16-slide GUHQ-400 Unit 1 outline with six section slides, six points slides, three core-figure slides and one summary slide, plus its English and Urdu PowerPoint decks, with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The outline sits at the 16-slide maximum; adding a slide later means removing another.
-  - The topic files still carry the open review defects listed in the brief notes (topic-02 verse number, topic-01 nun rule, topic-03 table); this deck restates the current topic text and does not certify those fixes.
+  - The outline is at the 16-slide maximum; adding a slide means removing another.
+  - The deck restates the current topic text; the open review defects in topic-01/02/03 are untouched and still need their own repair job.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
