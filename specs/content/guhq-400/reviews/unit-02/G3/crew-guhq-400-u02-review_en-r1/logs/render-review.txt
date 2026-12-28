@@ -1,0 +1,34 @@
+Rendered-page inspection record, GUHQ-400 Unit 2, English (G3 cycle 2)
+started: 2026-12-28T07:26:27Z
+Deployed SHA (~/deploy/deployed-sha): 0014efd873ca3b9a56f54c6698c0a6cc3bc94ece
+Review HEAD: ceb8edb605ec0355e05fcf0a9ef33bd5e6a0a72e
+
+$ git diff --quiet 0014efd873ca3b9a56f54c6698c0a6cc3bc94ece HEAD -- docs/semester-4/guhq-400/unit-02/ static/img/figures/guhq-400/unit-02/
+exit_code: 1
+
+$ git diff --stat 0014efd873ca3b9a56f54c6698c0a6cc3bc94ece HEAD -- docs/semester-4/guhq-400/unit-02/ static/img/figures/guhq-400/unit-02/
+ static/img/figures/guhq-400/unit-02/fig-U2-1.dark.svg    | 3 ++-
+ static/img/figures/guhq-400/unit-02/fig-U2-1.svg         | 3 ++-
+ static/img/figures/guhq-400/unit-02/fig-U2-1.ur.dark.svg | 3 ++-
+ static/img/figures/guhq-400/unit-02/fig-U2-1.ur.svg      | 3 ++-
+ static/img/figures/guhq-400/unit-02/fig-U2-3.dark.svg    | 5 +++--
+ static/img/figures/guhq-400/unit-02/fig-U2-3.svg         | 5 +++--
+ static/img/figures/guhq-400/unit-02/fig-U2-3.ur.dark.svg | 5 +++--
+ static/img/figures/guhq-400/unit-02/fig-U2-3.ur.svg      | 5 +++--
+ static/img/figures/guhq-400/unit-02/fig-U2-4.dark.svg    | 5 ++---
+ static/img/figures/guhq-400/unit-02/fig-U2-4.svg         | 5 ++---
+ static/img/figures/guhq-400/unit-02/fig-U2-4.ur.dark.svg | 4 ++--
+ static/img/figures/guhq-400/unit-02/fig-U2-4.ur.svg      | 4 ++--
+ static/img/figures/guhq-400/unit-02/fig-U2-5.dark.svg    | 4 +++-
+ static/img/figures/guhq-400/unit-02/fig-U2-5.svg         | 4 +++-
+ static/img/figures/guhq-400/unit-02/fig-U2-5.ur.dark.svg | 4 +++-
+ static/img/figures/guhq-400/unit-02/fig-U2-5.ur.svg      | 4 +++-
+ 16 files changed, 40 insertions(+), 26 deletions(-)
+
+Result: render-review UNAVAILABLE. The production build at the deployed SHA does not contain the reviewed figure bytes
+(fig-U2-1, fig-U2-3, fig-U2-4, fig-U2-5 in light, dark and Urdu variants were redrawn by ce8ac3f6d after deploy),
+so the live site is not the reviewed input. Per the job brief, scripts/render-inspect.mjs was NOT run, no site was built
+or served, and no narrow-view (360 px) or A4 print inspection of the reviewed input was performed.
+Figure geometry was checked only from SVG source coordinates and scripts/measure-figure-text.mjs (see measure-figure-text.txt).
+Raster figures fig-U2-7 to fig-U2-10 were viewed as committed files (unchanged since deploy), not as rendered pages.
+exit_code: 1
