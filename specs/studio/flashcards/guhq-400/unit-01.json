@@ -1,0 +1,490 @@
+{
+ "course": "GUHQ-400",
+ "unit": 1,
+ "topics": {
+  "1": {
+   "en": [
+    {
+     "term": "Ism (اسم)",
+     "definition": "An ism names a thing or an idea. It can be a noun, as in kitāb (book), a pronoun, as in huwa (he), or an adjective, as in kabīr (big)."
+    },
+    {
+     "term": "Fiʿl (فعل)",
+     "definition": "A fiʿl tells an action or an event: kataba, he wrote."
+    },
+    {
+     "term": "Harf (حرف)",
+     "definition": "A harf is a particle that has no meaning on its own, such as the preposition fī (in) or the conjunction wa (and)."
+    },
+    {
+     "term": "Mudhakkar (مذکر)",
+     "definition": "The masculine gender, as in muʿallim, a male teacher. Arabic nouns, adjectives, pronouns and verbs carry a gender."
+    },
+    {
+     "term": "Muʾannath (مؤنث)",
+     "definition": "The feminine gender, as in muʿallimah, a female teacher."
+    },
+    {
+     "term": "Jamʿ (جمع)",
+     "definition": "The plural, one of the three values of number, beside mufrad (singular) and musannā (dual, for exactly two)."
+    },
+    {
+     "term": "Detached pronoun (منفصل ضمیر)",
+     "definition": "A pronoun that stands alone: huwa (he), hiya (she), hum (they)."
+    },
+    {
+     "term": "Attached pronoun (متصل ضمیر)",
+     "definition": "A pronoun joined to the end of a word: kitābuka (your book), yadayhim (their hands). Attached pronouns attach to verbs in Topic 1.6."
+    },
+    {
+     "term": "Present tense (fiʿl muḍāriʿ)",
+     "definition": "Built from the past stem with a prefix that marks the person and sometimes a suffix that marks number or gender. It describes an action happening now, a habit, or a future event."
+    },
+    {
+     "term": "Jussive (مجزوم)",
+     "definition": "One of the three moods of the present tense, marked by a sukūn on the last letter, as in lam yaʿlam and lā taʿlam. The indicative (marfūʿ, ḍamma) is the default, and the subjunctive (manṣūb, fatḥa) follows an and lan."
+    }
+   ],
+   "ur": [
+    {
+     "term": "اسم",
+     "definition": "اسم کسی چیز یا خیال کا نام ہے۔ یہ کتاب (kitāb) جیسا اسم، huwa (وہ) جیسا ضمیر یا kabīr (بڑا) جیسی صفت ہو سکتا ہے۔"
+    },
+    {
+     "term": "فعل",
+     "definition": "فعل کسی کام یا واقعے کو بتاتا ہے: kataba، اس نے لکھا۔"
+    },
+    {
+     "term": "حرف",
+     "definition": "حرف ایک ایسا لفظ ہے جس کا اپنے ہی کوئی معنی نہیں، جیسے حرفِ جر (fī، میں) یا حرفِ عطف (wa، اور)۔"
+    },
+    {
+     "term": "مذکر",
+     "definition": "مرد کا لہجا، جیسے muʿallim، مرد استاد۔ عربی اسماء، صفات، ضمائر اور افعال میں جنس ہوتی ہے۔"
+    },
+    {
+     "term": "مؤنث",
+     "definition": "عورت کا لہجا، جیسے muʿallimah، عورت استادہ۔"
+    },
+    {
+     "term": "جمع",
+     "definition": "عدد کی تین قیمتوں میں ایک: واحد (mufrad) اور تثنیہ (musannā، صرف دو کے لیے) کے ساتھ۔"
+    },
+    {
+     "term": "منفصل ضمیر",
+     "definition": "وہ ضمیر جو اکیلا کھڑا ہوتا ہے: huwa (وہ)، hiya (وہ مؤنث)، hum (وہ سب)۔"
+    },
+    {
+     "term": "متصل ضمیر",
+     "definition": "وہ ضمیر جو کسی لفظ کے آخر میں جڑ جاتا ہے: kitābuka (تیری کتاب)، yadayhim (ان کے ہاتھ)۔ موضوع 1.6 میں یہ افعال سے جڑتے ہیں۔"
+    },
+    {
+     "term": "مضارع",
+     "definition": "ماضی کے ساق سے بنی صیغہ، جس میں شخص بتانے والا سابقہ اور عدد یا جنس بتانے والا لاحقہ جوڑا جاتا ہے۔ یہ ابھی ہو رہے عمل، عادت یا آئندہ واقعے کی بات کرتا ہے۔"
+    },
+    {
+     "term": "مجزوم",
+     "definition": "مضارع کی تین وجہوں میں ایک، جس کی علامت آخری حرف پر sukūn ہے، جیسے lam yaʿlam اور lā taʿlam۔ مرفوع (ḍamma) ہمیشہ کا صیغہ ہے اور منصوب (fatḥa) an اور lan کے بعد آتا ہے۔"
+    }
+   ]
+  },
+  "2": {
+   "en": [
+    {
+     "term": "Base form (yaʿlamu)",
+     "definition": "The form the paradigm starts from: yaʿlamu, he knows. The verb grows from it by adding prefixes and suffixes."
+    },
+    {
+     "term": "Prefix",
+     "definition": "The part placed at the start of a present-tense verb that marks the person: ي is third person, ت is second person or third person feminine, ا is I and ن is we."
+    },
+    {
+     "term": "Suffix",
+     "definition": "The part added at the end of the verb that marks the number or the feminine: ونَ is a masculine plural, نَ a feminine plural and انِ a dual."
+    },
+    {
+     "term": "Non-human plural",
+     "definition": "The plural of a non-human thing, as in al-abṣār (visions). It takes a feminine singular verb, lā tudriku, where a learner might expect the masculine plural lā yudrikūna."
+    },
+    {
+     "term": "Paradigm (گردان)",
+     "definition": "The full table of the present-tense forms of one root, each with its marker and its meaning. The root ع ل م fills ten forms."
+    },
+    {
+     "term": "Dual",
+     "definition": "The number for exactly two. Its present-tense form takes the suffix انِ."
+    },
+    {
+     "term": "Feminine plural",
+     "definition": "The form for a group of women, or for a feminine plural audience. It takes the suffix نَ."
+    },
+    {
+     "term": "Subjunctive (منصوب)",
+     "definition": "The mood a present-tense verb takes after particles such as an, marked by a fatḥa: yaktuba in 2:282."
+    },
+    {
+     "term": "Jussive (مجزوم)",
+     "definition": "The mood marked by a sukūn, as in li-yaktub (2:282), where the imperative lām makes the verb mean let him write."
+    },
+    {
+     "term": "Root (مادّہ)",
+     "definition": "The letters a word is built from, usually three, placed on a pattern. The root ع ل م carries the idea of knowing and stays visible in the paradigm."
+    }
+   ],
+   "ur": [
+    {
+     "term": "بنیادی صیغہ",
+     "definition": "گردان کی وہ صیغہ جس سے شروع ہوتا ہے: yaʿlamu، وہ جانتا ہے۔ اسی سے فعل سابقہ اور لاحقہ جوڑ کر بڑھتا ہے۔"
+    },
+    {
+     "term": "سابقہ",
+     "definition": "فعلِ مضارع کے شروع میں جوڑا جانے والا حصہ جو شخص بتاتا ہے: ي تیسرا شخص، ت دوسرا شخص یا تیسرا شخص مؤنث، ا میں، ن ہم۔"
+    },
+    {
+     "term": "لاحقہ",
+     "definition": "فعل کے آخر میں عدد یا مؤنث بتانے والا حصہ: ونَ مذکر جمع، نَ مؤنث جمع اور انِ تثنیہ۔"
+    },
+    {
+     "term": "غیر عاقل جمع",
+     "definition": "غیر انسانی چیز کی جمع، جیسے al-abṣār (بصارتیں)۔ یہ مؤنث واحد فعل لیتی ہے: lā tudriku، جہاں سیکھنے والا مذکر جمع lā yudrikūna توقع کرے گا۔"
+    },
+    {
+     "term": "گردان",
+     "definition": "ایک مادّے کے مضارع کی تمام صیغوں کا جدول، ہر ایک کی علامت اور معنی کے ساتھ۔ مادّہ ع ل م دس صیغوں کو پُر کرتا ہے۔"
+    },
+    {
+     "term": "تثنیہ",
+     "definition": "صرف دو کا عدد۔ اس کی مضارع صیغہ انِ لاحقہ لیتی ہے۔"
+    },
+    {
+     "term": "مؤنث جمع",
+     "definition": "عورتوں کے گروہ، یا مؤنث جمع مخاطب کا صیغہ۔ یہ نَ لاحقہ لیتا ہے۔"
+    },
+    {
+     "term": "منصوب",
+     "definition": "وہ وجہ جو an جیسے حروف کے بعد مضارع فعل پر آتی ہے، اس کی علامت fatḥa ہے: 2:282 میں yaktuba۔"
+    },
+    {
+     "term": "مجزوم",
+     "definition": "وہ وجہ جس کی علامت sukūn ہے، جیسے 2:282 کے li-yaktub میں، جہاں لام الامر کا مطلب پھر وہ لکھے ہے۔"
+    },
+    {
+     "term": "مادّہ",
+     "definition": "وہ حروف جن سے لفظ بنایا جاتا ہے، عام طور پر تین، اور جو کسی وزن پر رکھا جاتا ہے۔ مادّہ ع ل م جاننے کا خیال رکھتا ہے اور گردان میں نظر آتا رہتا ہے۔"
+    }
+   ]
+  },
+  "3": {
+   "en": [
+    {
+     "term": "Command (amr)",
+     "definition": "The instruction that asks someone to do an action. In the Qur'an it often appears as a bare imperative, as in sabbiḥi (87:1), or with the imperative lām, as in 106:3."
+    },
+    {
+     "term": "Prohibition (nahy)",
+     "definition": "The instruction that tells someone not to do an action. It is always the particle lā followed by a present-tense verb in the jussive mood."
+    },
+    {
+     "term": "Lā of prohibition (lā al-nahy)",
+     "definition": "The lā before a jussive verb, meaning do not. It is the particle that builds every prohibition."
+    },
+    {
+     "term": "Negation (lā al-nafy)",
+     "definition": "The lā before an ordinary present-tense verb in the indicative, meaning does not or did not, as in lā taʾkhudhuhu sinatun (2:255)."
+    },
+    {
+     "term": "Jussive (مجزوم)",
+     "definition": "The mood the prohibition uses, marked by a sukūn. It is the same mood the imperative lām uses."
+    },
+    {
+     "term": "Imperative lām",
+     "definition": "The lām that turns a present-tense verb into a command for a third person, as in falyabudū (106:3)."
+    },
+    {
+     "term": "Audience",
+     "definition": "The person or group a command or a prohibition is addressed to. The prohibition changes its form for the five audiences in the table."
+    },
+    {
+     "term": "Object",
+     "definition": "The thing the action falls on, as al-mukadhibīna, the deniers, in 68:8. A prohibition is one instruction with one verb."
+    },
+    {
+     "term": "Form",
+     "definition": "The pattern a verb is built on, named by a number. In 68:8 tuṭiʿi is a Form IV verb and in 2:168 tattabiʿū is Form VIII, and both are jussive."
+    }
+   ],
+   "ur": [
+    {
+     "term": "امر (amr)",
+     "definition": "وہ حکم جو کسی سے کام کروانا چاہتا ہے۔ قرآن میں یہ اکثر براہِ راست امر کے طور پر آتا ہے، جیسے sabbiḥi (87:1)، یا لام الامر سے، جیسے 106:3۔"
+    },
+    {
+     "term": "نہی (nahy)",
+     "definition": "وہ تعليم جو کسی سے کام نہ کروانا چاہتی ہے۔ یہ ہمیشہ منفی حرف لا اور مجزوم وجہ میں آنے والا مضارع فعل سے بنتی ہے۔"
+    },
+    {
+     "term": "نہی کا لا (lā al-nahy)",
+     "definition": "مجزوم فعل سے پہلے آنے والا لا، جس کا مطلب مت ہے۔ ہر نہی اسی حرف سے بنتی ہے۔"
+    },
+    {
+     "term": "نفی (lā al-nafy)",
+     "definition": "عام مضارع فعل مرفوع وجہ میں سے پہلے آنے والا لا، جس کا مطلب نہیں کرتا یا نہیں کیا: 2:255 کا lā taʾkhudhuhu sinatun۔"
+    },
+    {
+     "term": "مجزوم",
+     "definition": "وہ وجہ جو نہی استعمال کرتی ہے، اس کی علامت sukūn ہے۔ لام الامر بھی وہی وجہ استعمال کرتی ہے۔"
+    },
+    {
+     "term": "لام الامر",
+     "definition": "وہ لام جو مضارع فعل کو تیسرے شخص کا حکم بناتی ہے، جیسے falyabudū (106:3)۔"
+    },
+    {
+     "term": "مخاطب",
+     "definition": "وہ شخص یا گروہ جس سے حکم یا نہی کی جاتی ہے۔ نہی جدول کے پانچوں مخاطبوں کے لیے اپنا صیغہ بدلتی ہے۔"
+    },
+    {
+     "term": "مفعول",
+     "definition": "وہ چیز جس پر عمل گرتا ہے، جیسے 68:8 میں al-mukadhibīna، منکرین۔ نہی ایک حکم ہے جس میں ایک فعل ہے۔"
+    },
+    {
+     "term": "باب",
+     "definition": "وہ وزن جس پر فعل بنایا جاتا ہے اور جسے عدد سے نام دیا جاتا ہے۔ 68:8 میں tuṭiʿi باب چہارم اور 2:168 میں tattabiʿū باب ہشتم ہے، دونوں مجزوم۔"
+    }
+   ]
+  },
+  "4": {
+   "en": [
+    {
+     "term": "Condition (sharṭ)",
+     "definition": "The clause that states the situation in a conditional sentence, as idhā ḥaḍara aḥadakum al-mawtu in 2:180."
+    },
+    {
+     "term": "Answer (jawāb al-sharṭ)",
+     "definition": "The clause that states what follows from the condition, as al-waṣiyyatu, a bequest, in 2:180. A verse can carry more than one condition."
+    },
+    {
+     "term": "Idhā (إِذَا)",
+     "definition": "A time word used as a condition, meaning when. It usually takes a past-tense verb, as in 2:180 and 83:30."
+    },
+    {
+     "term": "In (إِنْ)",
+     "definition": "A conditional particle meaning if. It takes a verb, often past or jussive, as in in taraka khayran (2:180)."
+    },
+    {
+     "term": "Man (مَنْ)",
+     "definition": "A conditional noun meaning whoever. It takes a verb, often past, as in faman kāna minkum marīḍan (2:184)."
+    },
+    {
+     "term": "Law (لَوْ)",
+     "definition": "A conditional particle meaning if, usually with a past-tense verb, as in wa-law shāʾa Allāh (2:20)."
+    },
+    {
+     "term": "Masdar (مصدر)",
+     "definition": "A verbal noun, the noun form of a verb, as kitāba (writing) from kataba."
+    },
+    {
+     "term": "Masdar mu'awwal (مصدر مؤول)",
+     "definition": "The interpreted verbal noun: an plus a present-tense verb in the subjunctive, read as if it were a masdar. Because it acts like a noun it can be a subject or an object."
+    },
+    {
+     "term": "Habitual past",
+     "definition": "The meaning of a present-tense verb in the answer clause of idhā, describing what used to happen whenever the condition was met: yataghāmazūna in 83:30."
+    }
+   ],
+   "ur": [
+    {
+     "term": "شرط (sharṭ)",
+     "definition": "شرطیہ جملے میں وہ جملہ جو صورتحال بیان کرتا ہے، جیسے 2:180 میں إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ۔"
+    },
+    {
+     "term": "جواب (jawāb al-sharṭ)",
+     "definition": "وہ جملہ جو بتاتا ہے کہ شرط پر کیا ہوتا ہے، جیسے 2:180 کی al-waṣiyyatu، وصیت۔ ایک آیت میں ایک سے زیادہ شرطیں ہو سکتی ہیں۔"
+    },
+    {
+     "term": "إِذَا (idhā)",
+     "definition": "وقت کا لفظ جو شرط کے طور پر استعمال ہوتا ہے، جب کا مطلب۔ اس کے بعد عام طور پر ماضی فعل آتا ہے، جیسے 2:180 اور 83:30۔"
+    },
+    {
+     "term": "إِنْ (in)",
+     "definition": "شرطیہ حرف، اگر کا مطلب، جو فعل لیتا ہے، اکثر ماضی یا مجزوم: 2:180 کا إِن تَرَكَ خَيْرًا۔"
+    },
+    {
+     "term": "مَنْ (man)",
+     "definition": "شرطیہ اسم، جو کوئی کا مطلب، جو فعل لیتی ہے، اکثر ماضی: 2:184 کا فَمَن كَانَ مِنكُم مَّرِيضًا۔"
+    },
+    {
+     "term": "لَوْ (law)",
+     "definition": "شرطیہ حرف اگر، جو عام طور پر ماضی فعل لیتا ہے: 2:20 کا وَلَوْ شَاءَ ٱللَّهُ۔"
+    },
+    {
+     "term": "مصدر",
+     "definition": "فعل کا اسم، جیسے kataba سے kitāba (لکھنا)۔"
+    },
+    {
+     "term": "مصدر مؤول",
+     "definition": "مفسر مصدر: an اور منصوب وجہ والا مضارع فعل، جو مصدر کی طرح مفسر کیا جاتا ہے۔ چونکہ یہ اسم کی طرح کام کرتا ہے، فاعل یا مفعول ہو سکتا ہے۔"
+    },
+    {
+     "term": "عادتی ماضی",
+     "definition": "إِذَا کے جواب والے حصے میں مضارع فعل کی وہ معنی جو بتاتی ہے کہ جب بھی شرط پوری ہوتی تھی کیا ہوتا تھا: 83:30 کا yataghāmazūna۔"
+    }
+   ]
+  },
+  "5": {
+   "en": [
+    {
+     "term": "Lām",
+     "definition": "A prefix that joins a present-tense verb and always puts it into the subjunctive mood. Which lām it is decides how the sentence is translated."
+    },
+    {
+     "term": "Lām of purpose (lām al-taʿlīl)",
+     "definition": "The lām meaning so that, in order to or to, as in li-yabluwani (27:40). It answers the question why, and it takes the subjunctive."
+    },
+    {
+     "term": "Lām of denial (lām al-juhūd)",
+     "definition": "The lām that follows a negative word and strengthens the denial, often translated never, as in li-yaghfira (4:137). It takes the subjunctive."
+    },
+    {
+     "term": "Imperative lām (lām al-amr)",
+     "definition": "The lām that makes a command for a third person or for oneself, as in falyabudū (106:3). It puts the verb in the jussive, not the subjunctive."
+    },
+    {
+     "term": "Assertive lām (lām al-taʾkīd)",
+     "definition": "The lām in phrases such as laqad. It adds emphasis and does not change the verb's mood."
+    },
+    {
+     "term": "Subjunctive",
+     "definition": "The mood a lām always produces, marked by a fatḥa. Both the lām of purpose and the lām of denial take it."
+    },
+    {
+     "term": "Cause fāʾ (fāʾ al-sabiyya)",
+     "definition": "The fa that works like the purpose lām, as in fa-tanfaʿahu (80:4). Like the purpose lām it puts the following verb in the subjunctive."
+    },
+    {
+     "term": "Jussive",
+     "definition": "The mood of the verb after the imperative lām, marked by a sukūn, as in 106:3."
+    }
+   ],
+   "ur": [
+    {
+     "term": "لام",
+     "definition": "ایک سابقہ جو مضارع فعل سے جڑتی ہے اور اسے ہمیشہ منصوب وجہ میں کھڑا کرتی ہے۔ یہ کون سی لام ہے اسی سے جملے کا ترجمہ طے ہوتا ہے۔"
+    },
+    {
+     "term": "لام التعلیل",
+     "definition": "وہ لام جو تاکہ، اس لیے کہ یا کے لیے کا معنی دیتی ہے، جیسے 27:40 کے li-yabluwani۔ یہ کیوں کا جواب دیتی ہے اور منصوب فعل لیتی ہے۔"
+    },
+    {
+     "term": "لام الجحود",
+     "definition": "منفی لفظ کے بعد آنے والی لام جو انکار کو مضبوط کرتی ہے، اکثر کبھی نہیں: 4:137 کا li-yaghfira۔ یہ بھی منصوب فعل ہے۔"
+    },
+    {
+     "term": "لام الامر",
+     "definition": "وہ لام جو تیسرے شخص یا اپنے لیے حکم بناتی ہے: 106:3 کا falyabudū۔ یہ فعل کو منصوب نہیں، مجزوم کرتی ہے۔"
+    },
+    {
+     "term": "لام التاكید",
+     "definition": "وہ لام جو لَقَدْ جیسے فقروں میں آتی ہے اور تأکید ڈالتی ہے؛ یہ فعل کی وجہ نہیں بدلتی۔"
+    },
+    {
+     "term": "منصوب",
+     "definition": "وہ وجہ جو لام ہمیشہ پیدا کرتی ہے، اس کی علامت fatḥa ہے۔ لام التعلیل اور لام الجحود دونوں اسی وجہ کے ساتھ آتی ہیں۔"
+    },
+    {
+     "term": "فاء السببیہ",
+     "definition": "وہ fa جو لام التعلیل کی طرح کام کرتا ہے: 80:4 کا fa-tanfaʿahu۔ یہ بھی اپنے بعد کا فعل منصوب کرتا ہے۔"
+    },
+    {
+     "term": "مجزوم",
+     "definition": "لام الامر کے بعد کا فعل جس وجہ میں ہوتا ہے، اس کی علامت sukūn ہے: 106:3۔"
+    }
+   ]
+  },
+  "6": {
+   "en": [
+    {
+     "term": "Object (mafʿūl bih)",
+     "definition": "The thing a verb acts on, as mā in yaʿlamu mā bayna aydīhim (2:255). It is usually in the accusative case, and the order is verb then object."
+    },
+    {
+     "term": "Attached pronoun",
+     "definition": "A pronoun attached to the end of a verb instead of standing apart. The suffix kum in yumītukum (2:28) is the object, you."
+    },
+    {
+     "term": "Object pronoun",
+     "definition": "A pronoun that attaches to a verb as its object, as hu (Him) in takhudhuhu (2:255) and ni (me) in li-yabluwani. It is in the accusative."
+    },
+    {
+     "term": "Subject pronoun",
+     "definition": "A pronoun attached to a verb as its subject, like the wāw in yaʿlamūna. It is in the nominative, not the accusative."
+    },
+    {
+     "term": "Passive voice (majḥūl)",
+     "definition": "The form used when the doer is not named, as turjaʿūna in 2:28. Its first letter carries a ḍamma and the second a sukūn."
+    },
+    {
+     "term": "Deputy subject (nāʾib al-fāʿil)",
+     "definition": "The object of the active sentence that moves into the subject's place in the passive, as the wāw in turjaʿūna."
+    },
+    {
+     "term": "Active voice",
+     "definition": "The form that names the doer, as yarzuqu (He provides) at 2:212. Its first letter carries a fatḥa, unlike the passive."
+    },
+    {
+     "term": "Doer",
+     "definition": "The one who acts. In the passive the doer is not the subject: in turjaʿūna the people, not Allah, are the subject."
+    },
+    {
+     "term": "Ḍamma",
+     "definition": "The vowel on the first letter of a present passive, as in yu- or tu- followed by the stem, as in yurzaqūna (3:169)."
+    },
+    {
+     "term": "Sukūn",
+     "definition": "The vowel on the second letter of a present passive, after the ḍamma on the first: yu- or tu- plus the stem."
+    }
+   ],
+   "ur": [
+    {
+     "term": "مفعول (mafʿūl bih)",
+     "definition": "وہ چیز جس پر فعل اثر ڈالتا ہے، جیسے 2:255 کا mā، جو کچھ۔ یہ عام طور پر نصب حالت میں ہوتا ہے اور ترتیب فعل پھر مفعول کی ہے۔"
+    },
+    {
+     "term": "متصل ضمیر",
+     "definition": "ضمیر جو اکیلے کھڑے ہونے کے بجائے فعل کے آخر سے جڑ جاتا ہے۔ 2:28 کے yumītukum میں لاحقہ kum مفعول، تم، ہے۔"
+    },
+    {
+     "term": "مفعولی ضمیر",
+     "definition": "وہ ضمیر جو فعل سے مفعول کے طور پر جڑتا ہے: 2:255 کا hu، اس کو، اور 27:40 کا ni، مجھے۔ یہ نصب میں ہوتا ہے۔"
+    },
+    {
+     "term": "فاعلی ضمیر",
+     "definition": "فعل سے فاعل کے طور پر جڑنے والا ضمیر، جیسے yaʿlamūna میں wāw۔ یہ مرفوع میں ہوتا ہے، نصب میں نہیں۔"
+    },
+    {
+     "term": "مجہول صیغہ (مجہول)",
+     "definition": "وہ صیغہ جو اس وقت استعمال ہوتی ہے جب کرنے والے کا نام نہ لیا جائے، جیسے 2:28 کا turjaʿūna۔ اس کا پہلا حرف damma اور دوسرا sukūn رکھتا ہے۔"
+    },
+    {
+     "term": "نائب فاعل",
+     "definition": "معروف جملے کا مفعول جو مجہول میں فاعل کی جگہ لے لیتا ہے، جیسے turjaʿūna میں wāw۔"
+    },
+    {
+     "term": "معروف",
+     "definition": "وہ صیغہ جو کرنے والے کا نام دیتی ہے: 2:212 کا yarzuqu، وہ رزق دیتا ہے۔ اس کے پہلے حرف پر fatḥa ہے، مجہول کی طرح نہیں۔"
+    },
+    {
+     "term": "فاعل",
+     "definition": "وہ شخص جو عمل کرتا ہے۔ مجہول میں کرنے والا فاعل کی جگہ نہیں لیتا: turjaʿūna میں اللہ، کرنے والا، فاعل نہیں، لوگ ہیں۔"
+    },
+    {
+     "term": "damma",
+     "definition": "مضارع مجہول کے پہلے حرف پر آنے والی حرکت: yu- یا tu- کے بعد ساق، جیسے 3:169 کا yurzaqūna۔"
+    },
+    {
+     "term": "sukūn",
+     "definition": "مضارع مجہول کے دوسرے حرف پر والی حرکت، پہلے حرف کے damma کے بعد: yu- یا tu- اور پھر ساق۔"
+    }
+   ]
+  }
+ }
+}
