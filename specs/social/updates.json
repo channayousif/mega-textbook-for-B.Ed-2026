@@ -2092,6 +2092,244 @@
      "at": "2026-12-27T22:20:33.631Z"
     }
    }
+  },
+  {
+   "id": "2026-12-28-content",
+   "kind": "content",
+   "date": "2026-12-28",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "figures",
+     "ids": [
+      "figures:GUHQ-400:4",
+      "figures:GUHQ-400:3",
+      "figures:GUHQ-400:2",
+      "figures:GUHQ-400:1"
+     ],
+     "card_en": "GUHQ-400 Fehm-e-Quran - II: 19 new diagrams",
+     "card_ur": "GUHQ-400 فہمِ قرآن - II: 19 نئے خاکے",
+     "en": "19 new pictures and diagrams in GUHQ-400 Fehm-e-Quran - II make the ideas easier to see and understand.",
+     "ur": "GUHQ-400 فہمِ قرآن - II میں 19 نئی تصاویر اور خاکے بات کو دیکھ کر سمجھنا آسان بناتے ہیں۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2026-12-26T18:50:40+05:00"
+    },
+    {
+     "type": "updated",
+     "ids": [
+      "updated:GUHQ-400:3",
+      "updated:GUHQ-400:2"
+     ],
+     "card_en": "GUHQ-400 Fehm-e-Quran - II: 2 units improved",
+     "card_ur": "GUHQ-400 فہمِ قرآن - II: 2 یونٹ بہتر",
+     "en": "2 units of GUHQ-400 Fehm-e-Quran - II were revised and improved.",
+     "ur": "GUHQ-400 فہمِ قرآن - II کے 2 یونٹوں میں نظرثانی کر کے انہیں بہتر بنایا گیا۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2026-12-28T09:40:32+05:00"
+    },
+    {
+     "type": "review",
+     "ids": [
+      "review:EFMP-301:11:G3",
+      "review:EFMP-301:12:G3",
+      "review:EFMP-301:2:G3",
+      "review:EFMP-301:8:G3",
+      "review:EFMP-301:9:G3"
+     ],
+     "card_en": "EFMP-301 Educational Psychology: 5 units reviewed",
+     "card_ur": "EFMP-301 تعلیمی نفسیات: 5 یونٹوں کی نظرثانی مکمل",
+     "en": "5 units of EFMP-301 Educational Psychology have completed their review.",
+     "ur": "EFMP-301 تعلیمی نفسیات کے 5 یونٹوں کی نظرثانی مکمل ہو گئی ہے۔",
+     "link": "/semester-1/efmp-301/",
+     "date": "2026-12-27T19:37:12+05:00"
+    },
+    {
+     "type": "review",
+     "ids": [
+      "review:EFMP-302:2:G3",
+      "review:EFMP-302:6:G3"
+     ],
+     "card_en": "EFMP-302 Teaching Profession: 2 units reviewed",
+     "card_ur": "EFMP-302 پیشہ تدریس: 2 یونٹوں کی نظرثانی مکمل",
+     "en": "2 units of EFMP-302 Teaching Profession have completed their review.",
+     "ur": "EFMP-302 پیشہ تدریس کے 2 یونٹوں کی نظرثانی مکمل ہو گئی ہے۔",
+     "link": "/semester-1/efmp-302/",
+     "date": "2026-12-27T19:37:12+05:00"
+    },
+    {
+     "type": "review",
+     "ids": [
+      "review:EFMP-303:3:G3",
+      "review:EFMP-303:4:G3",
+      "review:EFMP-303:5:G3"
+     ],
+     "card_en": "EFMP-303: 3 units reviewed",
+     "card_ur": "EFMP-303: 3 یونٹوں کی نظرثانی مکمل",
+     "en": "3 units of EFMP-303 Educational Policies and Plans of Pakistan have completed their review.",
+     "ur": "EFMP-303 پاکستان کی تعلیمی پالیسیاں اور منصوبے کے 3 یونٹوں کی نظرثانی مکمل ہو گئی ہے۔",
+     "link": "/semester-2/efmp-303/",
+     "date": "2026-12-27T19:37:12+05:00"
+    }
+   ],
+   "more": 10,
+   "items": [
+    "figures:GUHQ-400:4",
+    "figures:GUHQ-400:3",
+    "figures:GUHQ-400:2",
+    "figures:GUHQ-400:1",
+    "updated:GUHQ-400:3",
+    "updated:GUHQ-400:2",
+    "review:EFMP-301:11:G3",
+    "review:EFMP-301:12:G3",
+    "review:EFMP-301:2:G3",
+    "review:EFMP-301:8:G3",
+    "review:EFMP-301:9:G3",
+    "review:EFMP-302:2:G3",
+    "review:EFMP-302:6:G3",
+    "review:EFMP-303:3:G3",
+    "review:EFMP-303:4:G3",
+    "review:EFMP-303:5:G3",
+    "review:EFMP-304:2:G3",
+    "review:EFMP-305:3:G3",
+    "review:EFMP-407:1:G3",
+    "review:EFMP-407:2:G3",
+    "review:EFMP-407:6:G3",
+    "review:GICP-400:4:G3",
+    "review:GICP-400:6:G3",
+    "review:GICT-300:1:G3",
+    "review:GNAS-301:1:G3",
+    "review:GQUR-300:2:G3",
+    "review:GQUR-300:4:G3",
+    "review:GQUR-300:6:G3",
+    "review:GQUR-301:10:G3",
+    "review:GQUR-301:13:G3",
+    "review:GSOS-301:5:G3",
+    "review:GSOS-301:6:G3",
+    "review:GUHQ-301:7:G3"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-28T10:08:00.567Z",
+   "since": "2026-12-24T10:03:05.184Z",
+   "card": "~/studio-media/social/2026-12-28-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-28-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2026-12-28T10:11:22.984Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122121649929545614",
+     "url": "https://www.facebook.com/1404300426106517_122121649929545614",
+     "at": "2026-12-28T10:11:39.893Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18081754058751687",
+     "url": "https://www.instagram.com/p/DhfQhUmGtoT/",
+     "at": "2026-12-28T10:11:39.893Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7543257351647199232",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7543257351647199232/",
+     "at": "2026-12-28T10:11:39.893Z"
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-feature",
+   "kind": "feature",
+   "date": "2026-12-28",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1349"
+     ],
+     "en": "Lecture videos: a new editing tool turns a teacher's recording into a finished video with cleaner sound, for our licence exam lectures.",
+     "ur": "لیکچر ویڈیوز: ایک نیا editing tool استاد کی recording سے صاف آواز والی مکمل ویڈیو بناتا ہے، ہمارے licence امتحان کے لیکچرز کے لیے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1349,
+     "card_en": "Lecture videos: a new tool to edit recordings, with cleaner sound",
+     "card_ur": "لیکچر ویڈیوز: recording کی editing کا نیا tool، صاف آواز کے ساتھ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1342"
+     ],
+     "en": "Lecture Studio: our team has a new private workspace to write, check and record licence exam lectures, with a teleprompter.",
+     "ur": "Lecture Studio: ہماری ٹیم کے لیے licence امتحان کے لیکچر لکھنے، چیک کرنے اور record کرنے کی نئی نجی جگہ، teleprompter کے ساتھ۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1342,
+     "card_en": "Lecture Studio: a team workspace to script and record lectures",
+     "card_ur": "Lecture Studio: لیکچر لکھنے اور record کرنے کی ٹیم کی جگہ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1311"
+     ],
+     "en": "Contact page: you can now send us a message through a simple form, in English or Urdu. Email and phone are still there too.",
+     "ur": "رابطہ صفحہ: اب آپ ایک آسان form سے ہمیں انگریزی یا اردو میں پیغام بھیج سکتے ہیں۔ ای میل اور فون بھی موجود ہیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1311,
+     "card_en": "Contact page: send us a message through a new form",
+     "card_ur": "رابطہ صفحہ: نئے form سے ہمیں پیغام بھیجیں"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1310"
+     ],
+     "en": "Self-check questions: separate buttons now let you write your own answer or see guidance on how to approach the question.",
+     "ur": "Self-check سوالات: اب اپنا جواب لکھنے اور سوال حل کرنے کی رہنمائی دیکھنے کے لیے الگ الگ بٹن ہیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1310,
+     "card_en": "Self-checks: separate buttons to write an answer or see guidance",
+     "card_ur": "Self-check: جواب لکھنے اور رہنمائی دیکھنے کے الگ بٹن"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1309"
+     ],
+     "en": "Home and signup pages: partner logos are easier to read, signup shows how many courses and units are open, and search engines get clearer course details.",
+     "ur": "ہوم اور signup صفحے: partner logos پڑھنے میں آسان، signup پر دستیاب courses اور units کی تعداد، اور search engines کے لیے course کی واضح معلومات۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1309,
+     "card_en": "Home and signup: clearer partner logos and course counts",
+     "card_ur": "ہوم اور signup: واضح partner logos اور courses کی تعداد"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1349",
+    "pr:1342",
+    "pr:1311",
+    "pr:1310",
+    "pr:1309"
+   ],
+   "link": "/",
+   "collected_at": "2026-12-28T10:08:00.567Z",
+   "since": "2026-12-24T10:03:05.184Z",
+   "card": "~/studio-media/social/2026-12-28-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2026-12-28-feature.jpg"
   }
  ]
 }
