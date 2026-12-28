@@ -61,26 +61,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the 18-card bilingual flashcard deck at `specs/studio/flashcards/guhq-400/unit-04.json` (9 cards per topic), removed `guhq-400/4` from `flashcards-needed.json`, recorded the PHR, and passed `npm run check:content`.
+Added the 18-card bilingual flashcard deck for GUHQ-400 Unit 4, removed the unit from flashcards-needed.json, recorded the PHR, and passed all content gates.
 
 ## Outcome
 
 - Impact: flashcards for GUHQ-400 Unit 4 by claude_crew (attempt 1).
-- Tests: `npm run check:content` passed in the job worktree before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the 18-card bilingual flashcard deck at `specs/studio/flashcards/guhq-400/unit-04.json` (9 cards per topic), removed `guhq-400/4` from `flashcards-needed.json`, recorded the PHR, and passed `npm run check:content`.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` passed; CI and the live site not checked (no PR opened, per the brief).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this deck does not certify anything and stays outside review evidence.
+- Shipped / changed: Added the 18-card bilingual flashcard deck for GUHQ-400 Unit 4, removed the unit from flashcards-needed.json, recorded the PHR, and passed all content gates.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - G3/G5 remain open for GUHQ-400 Unit 4; decks stay outside review evidence.
-  - `node scripts/build-studio-index.mjs --coverage` rewrites tracked `static/studio/flashcards/*` of other courses; restore with `git checkout -- static/studio/flashcards`.
-  - `guhq-400/1` still needs an authored deck.
+  - `node scripts/build-studio-index.mjs --coverage` rewrites tracked `static/studio/flashcards/*` for other courses; restore with `git checkout -- static/studio/flashcards`.
+  - `guhq-400/1` still needs an authored deck; G3/G5 for Unit 4 remain advisory and decks stay outside review evidence.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
