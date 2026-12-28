@@ -104,7 +104,7 @@
    "uploaded_at": "2026-12-26T14:12:00Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -145,6 +145,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-28",
      "notes": "Faithful to topic 1.1: Ayesha copying every step yet unable to solve one question, the staff-room labels Weak, Lazy, Cannot do maths (W-L-C), the Learner, Process, Situation scope (L-P-S), the Observe, Experiment, Case study methods (O-E-C), and educational psychology as evidence-tested rather than common sense. Ends with one teacher action: check what pupils already know before a new lesson. No wrong facts and no quiz answers. It names educational psychology and B.Ed students but not the course code EFMP-301 or the topic title, and it leaves out the two boundaries (not simply applied psychology, not just written experience) and the proverbs that contradict each other."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "Sp9DifxfN7o is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist."
     }
    },
    "history": [
@@ -171,6 +177,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-28T13:05:11.488Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T19:10:47.652Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T19:10:51.784Z"
     }
    ],
    "topic": 1,
@@ -186,7 +200,9 @@
    "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.m4a",
    "sha256": "8e4cf25fa13874ea01bc62f7cec56f34bb48cd8d4ff3fd2b0c8e1b4bf634880b",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "Sp9DifxfN7o",
+   "uploaded_at": "2026-12-28T19:10:47Z"
   },
   {
    "state": "qa3-pass",
@@ -561,12 +577,73 @@
    "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 98.057868,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 98.058,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 98
+      },
+      "loudness": {
+       "integrated_lufs": -17.1,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful to topic 1.4: Miss Farah and the fifty-two pupils whose copying was perfect while the homework showed nothing learned, the P-T-A-R cycle and the skipped Reflect step needing a checkable prediction, the K-L-M-O planning moves (start from what they know with the puddle, respect attention limits, model aloud, decide the one thing in forty minutes), and F-O-N-S (assessment to find out while you can still act, feedback that names the next step). Ends with one teacher action: three ungraded questions ten minutes before the bell. No wrong facts and no quiz answers. It does not name the course code EFMP-301 or the topic title, and it leaves out the management-as-psychology section, the reflection-as-diary misconception and the CPD obligation; the ASR renders one word as Bexte (next day)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.851Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T19:11:07.489Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T19:14:55.235Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T19:15:55.479Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T19:22:30.171Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T19:23:05.472Z"
     }
    ],
    "topic": 4,
@@ -577,15 +654,81 @@
    "alt": "Audio brief, about two minutes, on lesson planning, classroom management, assessment and feedback, and reflection that can be tested.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-en-audio-p1"
+   "key": "t4-en-audio-p1",
+   "artifact_id": "23a31037-feb0-47c0-96bb-50cb087cf6f1",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.m4a",
+   "sha256": "31995c700ca169feb6fb8cbe5ebbc14f985f8f4451cc0aa7cab6251f93c7483f",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 120.720544,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 120.721,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 120.666667
+      },
+      "loudness": {
+       "integrated_lufs": -16.6,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful to the Urdu topic 1.4: Miss Farah and the quiet class whose perfect copying hid that the arrows were reversed and nothing was understood, the P-T-A-R cycle (پلان، ٹیچ، اسیس، ریفلیکٹ) with Reflect the step everyone skips, the K-L-M-O planning moves (start from what pupils know, respect the limits of memory and attention, model before asking, focus on the one thing in forty minutes), and F.O.N.S (find out in the middle of the lesson, feedback that names the next step rather than marks). Ends with one teacher action: three questions in the middle of the lesson instead of at the end. No wrong facts and no quiz answers. Technical terms stay in English per register v2. It does not name the course code EFMP-301 or the topic number, says Miss Farah where the topic says محترمہ فرح, and leaves out the management-as-psychology section, the reflection-as-diary misconception and the CPD obligation."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.988Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T19:26:13.308Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T19:30:34.272Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T19:31:45.344Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T19:40:07.517Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T19:40:40.532Z"
     }
    ],
    "topic": 4,
@@ -596,7 +739,12 @@
    "alt": "دو منٹ کا مختصر بریف: سبق کی منصوبہ بندی، جماعت کا انتظام، assessment اور feedback، اور ایسی reflection جسے پرکھا جا سکے۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-ur-audio-p1"
+   "key": "t4-ur-audio-p1",
+   "artifact_id": "8ffcd888-7ecb-4f1d-8e34-ad7864ca867b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.m4a",
+   "sha256": "ed65337aa3980c1d65595156a78312fdfef7de146717d15f35e20bb5408c4bf4",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.yt.mp4.thumb.jpg"
   },
   {
    "state": "qa3-pass",
