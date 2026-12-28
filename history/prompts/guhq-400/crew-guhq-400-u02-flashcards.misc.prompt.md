@@ -58,26 +58,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u02-plan_illustrations, plan_illustrations, claude) Placing the images changes the topic files and figures manifest, so the illustrate job must rerun `prepare-gate-evidence.mjs guhq-400 2` and repoint the G2 row.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Authored the bilingual GUHQ-400 Unit 2 flashcard deck (9/10/10 cards across topics 2.1, 2.2 and 2.3), removed the unit from specs/studio/flashcards-needed.json, and left all 14 content gates passing.
+Authored the bilingual GUHQ-400 Unit 2 flashcard deck (9/10/10 cards for topics 2.1 to 2.3), removed the unit from flashcards-needed.json, added its PHR, and passed all 14 content gates.
 
 ## Outcome
 
 - Impact: flashcards for GUHQ-400 Unit 2 by opencode (attempt 1).
-- Tests: npm run check:content passed in the job worktree.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Authored the bilingual GUHQ-400 Unit 2 flashcard deck (9/10/10 cards across topics 2.1, 2.2 and 2.3) and removed guhq-400/2 from specs/studio/flashcards-needed.json.
+- Shipped / changed: Authored the bilingual GUHQ-400 Unit 2 flashcard deck (9/10/10 cards for topics 2.1 to 2.3), removed the unit from flashcards-needed.json, added its PHR, and passed all 14 content gates.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
-- Notes for the next job on this unit:
-  - No terminology.csv pair existed for these terms, so Urdu card terms follow the Urdu topic wording (Arabic script for grammar terms and the topic's Latin transliteration for the letter and vowel names).
-  - The glossary-derived build rewrote tracked static/studio/flashcards files for other courses; those unrelated changes were reverted and only the two in-scope specs files are committed.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
