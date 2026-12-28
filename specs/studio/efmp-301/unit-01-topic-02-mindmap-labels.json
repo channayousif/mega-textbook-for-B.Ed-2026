@@ -1,0 +1,36 @@
+{
+  "_note": "Feature 029. EN label corrections (source-checked against docs/semester-1/efmp-301/unit-01/topic-02.mdx) and UR labels (owner register 2026-11-09: simple everyday Urdu, English terms kept in Latin letters). Written by Claude; Urdu-reader review required before wider rollout.",
+  "en_fix": {
+    "Mr Iqbal: Total Avoidance": "Mr Iqbal: ignored it",
+    "Mrs Naz: Uncritical Implementation": "Mrs Naz: adopted it wholesale",
+    "Mr Junaid: Scientific and Ethical Adaption": "Mr Junaid: adapted it by changing one thing"
+  },
+  "ur": {
+    "Educational Psychology in Education": "تعلیمی نفسیات اور تعلیم",
+    "Teacher's Need for Psychology": "استاد کو نفسیات کی ضرورت",
+    "Rapid Decision-Making": "روزمرہ کے تیز فیصلے",
+    "Tested Ideas over Chance Guesswork": "staff-room اندازوں کے بجائے tested ideas",
+    "Precise Vocabulary for Discussion": "بحث کے لیے واضح الفاظ",
+    "Habit of Questioning Assumptions": "خیال کرو کہ تم غلط ہو سکتے ہو، اسے پوچھنے کی عادت",
+    "Professional Standards Requirement": "پیشہ ورانہ معیارات کی ضرورت",
+    "Psychology's Contributions to Education": "نفسیات تعلیم کو کیا دیتی ہے",
+    "Tested Learning Theories": "ٹیسٹ شدہ learning theories",
+    "Research and Investigation Methods": "مطالعہ اور تحقیق کے طریقے",
+    "Shared Precise Language": "مشترکہ اور واضح language",
+    "Education's Contributions to Psychology": "تعلیم psychology کو کیا واپس دیتی ہے",
+    "Real Classroom Conditions": "اصل جماعت کے ماحول",
+    "Practical Questions and Problems": "عملی سوالات اور مسائل",
+    "Testing and Correcting Theories": "تھیوریوں کی جانچ اور اصلاح",
+    "Nature of the Field (Applied vs. Pure)": "شعبہ کی قسم (applied بمقابلہ pure)",
+    "Judged by Practical Usefulness": "عملی فائدے سے پیمائش",
+    "Context-Dependent Application": "ماحول پر منحصر استعمال",
+    "Ethical Weight on Student Safety": "طالب علم کی حفاظت پر اخلاقی وزن",
+    "Two-Way Reciprocal Loop": "دونوں طرفہ loop",
+    "Classroom Application Example (Sukkur Case)": "جماعت میں عملی مثال (Sukkur کا معاملہ)",
+    "Testing Effect Finding": "testing effect کا نتیجہ",
+    "Mr Iqbal: ignored it": "Mr Iqbal: اسے نظر انداز کر دیا",
+    "Mrs Naz: adopted it wholesale": "Mrs Naz: بغیر سوچے پوری ترتیب اپنا لی",
+    "Mr Junaid: adapted it by changing one thing": "Mr Junaid: ایک چیز بدل کر اپنایا"
+  },
+  "ur_title": "موضوع 1.2 mind map"
+}
