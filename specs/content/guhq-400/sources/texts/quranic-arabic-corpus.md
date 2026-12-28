@@ -36,10 +36,10 @@ From the imperative documentation page, read 2026-12-12.
 
 ## Unit 3 locators and evidence
 
-Consulted again 2026-12-12 for GUHQ-400 Unit 3. Word-by-word and dependency pages for 2:13, 2:21, 2:43, 2:83, 2:180, 2:184, 2:187, 2:280, 2:282, 2:283, 3:169, 33:28, 33:33, 33:45, 39:53, 81:1, 81:8, 81:9, 81:10, 81:11 and 81:12 returned HTTP 200.
+Consulted again 2026-12-12 for GUHQ-400 Unit 3. Word-by-word and dependency pages for 2:13, 2:21, 2:43, 2:83, 2:180, 2:184, 2:187, 2:280, 2:282, 2:283, 3:169, 33:28, 33:33, 33:45, 39:53, 81:1, 81:8, 81:9, 81:10, 81:11 and 81:12 returned HTTP 200. The 3:43 word-by-word page was read on 2026-12-28.
 
 The passive relation is labelled on the verb and its subject: 2:13 qīla, 81:9 qutilat, 81:1 kuwwirat, 81:8 suʾilat, 81:10 nushirat, 81:11 kushitat and 81:12 suʿʿirat all carry the passive (MAJHUL) tag, with the deputy subject in the subject relation. 3:169 shows qutilū (plural passive) and yurzaqūna (present passive).
 
-The imperative pages label 2:21 uʿbudū, 2:43 aqīmū and ātū, 2:83 qūlū, 2:283 lṭanẓur, 33:33 qarna, 20:44 qūlā, 112:1 qul and 33:28 qul as imperative verbs with their subject pronouns.
+The imperative pages label 2:21 uʿbudū, 2:43 aqīmū and ātū, 2:83 qūlū, 3:43 uqnutī, 33:33 qarna, 20:44 qūlā, 112:1 qul and 33:28 qul as imperative verbs with their subject pronouns.
 
 The conditional and vocative relations label 2:180 idhā, 2:280 in, 2:184 man, 2:20 law, and the vocatives of 2:21, 2:282, 33:32 and 39:53. The particle pages confirm inna, lakin, ḥattā, qad, sawfa, lan and innamā.
