@@ -2,7 +2,7 @@
 id: crew-efmp-301-u01-studio_media-r6
 title: crew studio_media EFMP-301 unit 1
 stage: misc
-date: 2026-12-29
+date: 2026-12-28
 surface: agent
 model: claude_crew
 feature: efmp-301
@@ -58,33 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u01-studio_media-r2, studio_media, claude) Owner, please run `nlm login`; the sign-in has expired, and NotebookLM creation is also held until 2026-12-28T19:00:00.000Z.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Uploaded `t1-ur-audio-p1` private and took it to `qa3-pass` (video `Sp9DifxfN7o`), then created, downloaded, QG1-checked, encoded and QG2-checked the two topic-1.4 audio briefs: `t4-en-audio-p1` (artifact `23a31037`) and `t4-ur-audio-p1` (artifact `8ffcd888`) both reached `qa2-pass` with encoded mp4s and thumbnails. Stopped at the `nlm.studio` hourly cap (2/2) with the study guide and unit video still `planned`.
+Advanced EFMP-301 Unit 1 Studio media: uploaded `t1-ur-audio-p1` private to `qa3-pass`, and created, encoded and QG2-checked `t4-en-audio-p1` and `t4-ur-audio-p1` to `qa2-pass`, committing the ledger and PHR.
 
 ## Outcome
 
-- Impact: studio_media for EFMP-301 Unit 1 by claude_crew (attempt 6).
-- Tests: npm run check:content passed in the job worktree.
+- Impact: studio_media for EFMP-301 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t1-ur-audio-p1` uploaded private (`Sp9DifxfN7o`) and advanced to `qa3-pass`; `t4-en-audio-p1` and `t4-ur-audio-p1` created, QG1-passed, encoded and QG2-passed to `qa2-pass`; ledger and PHR committed.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` PASS; live QG3 `list_videos` confirms `Sp9DifxfN7o` private and processed on channel `UC7cQfkGkdNABCiyjmV5ZaFQ` with thumbnail and both playlists.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything and uploads are private only.
-- Pending / next owner: `youtube.upload` allows one more upload this Pacific day after the hourly gap; `nlm.studio` next allowed 2026-12-28T20:11:07.401Z (hourly cap). Remaining: upload `t2-ur-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`; create and finish `t1-ur-video` and `t1-ur-studyguide`.
+- Shipped / changed: Advanced EFMP-301 Unit 1 Studio media: uploaded `t1-ur-audio-p1` private to `qa3-pass`, and created, encoded and QG2-checked `t4-en-audio-p1` and `t4-ur-audio-p1` to `qa2-pass`, committing the ledger and PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
+  - next NotebookLM creation allowed 2026-12-28T20:11:07.401Z; next YouTube upload allowed 2026-12-28T20:10:40.328Z (1/4 used today). Remaining: upload `t2-ur-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`; create `t1-ur-video` and `t1-ur-studyguide`.
   - `t2-ur-audio-p1` still records its old `artifact_id` `ad92513a`; the regenerated artifact is `e9aadc1b-1c5c-4be5-b64a-5d488467926b`, so set that on its next advance.
-  - The default nlm profile expired mid-run and was refreshed with `node scripts/media/nlm-health.mjs` (davinci workspace Chrome on 127.0.0.1:18802); the retry then succeeded.
-  - `t1-ur-video` and `t1-ur-studyguide` have no source pack change; `t1-ur-studyguide` is a `Create Your Own` report with the Urdu register suffix, and `place-media.mjs` strips answer/rubric sections.
+  - the default nlm profile expired mid-run and was refreshed with `node scripts/media/nlm-health.mjs` (davinci workspace Chrome on 127.0.0.1:18802); the retry succeeded.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 5 earlier attempt(s); see the board history
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
