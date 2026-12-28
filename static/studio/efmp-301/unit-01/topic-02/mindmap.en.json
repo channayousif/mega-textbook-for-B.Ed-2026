@@ -1,0 +1,107 @@
+{
+ "label": "Educational Psychology in Education",
+ "children": [
+  {
+   "label": "Teacher's Need for Psychology",
+   "children": [
+    {
+     "label": "Rapid Decision-Making",
+     "children": []
+    },
+    {
+     "label": "Tested Ideas over Chance Guesswork",
+     "children": []
+    },
+    {
+     "label": "Precise Vocabulary for Discussion",
+     "children": []
+    },
+    {
+     "label": "Habit of Questioning Assumptions",
+     "children": []
+    },
+    {
+     "label": "Professional Standards Requirement",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Psychology's Contributions to Education",
+   "children": [
+    {
+     "label": "Tested Learning Theories",
+     "children": []
+    },
+    {
+     "label": "Research and Investigation Methods",
+     "children": []
+    },
+    {
+     "label": "Shared Precise Language",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Education's Contributions to Psychology",
+   "children": [
+    {
+     "label": "Real Classroom Conditions",
+     "children": []
+    },
+    {
+     "label": "Practical Questions and Problems",
+     "children": []
+    },
+    {
+     "label": "Testing and Correcting Theories",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Nature of the Field (Applied vs. Pure)",
+   "children": [
+    {
+     "label": "Judged by Practical Usefulness",
+     "children": []
+    },
+    {
+     "label": "Context-Dependent Application",
+     "children": []
+    },
+    {
+     "label": "Ethical Weight on Student Safety",
+     "children": []
+    },
+    {
+     "label": "Two-Way Reciprocal Loop",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Classroom Application Example (Sukkur Case)",
+   "children": [
+    {
+     "label": "Testing Effect Finding",
+     "children": [
+      {
+       "label": "Mr Iqbal: ignored it",
+       "children": []
+      },
+      {
+       "label": "Mrs Naz: adopted it wholesale",
+       "children": []
+      },
+      {
+       "label": "Mr Junaid: adapted it by changing one thing",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
