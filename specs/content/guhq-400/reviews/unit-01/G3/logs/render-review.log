@@ -1,0 +1,6 @@
+render-review: UNAVAILABLE
+Reason: Production build at https://textbook.com.pk is not the reviewed input.
+Deployed SHA (~/deploy/deployed-sha): 8e76a0df4f08034c5fb010dccda44af21eb69be8
+Current HEAD: f951b2444b0cf461ba5f5c416daaf985d768ceca
+Check: `git diff --quiet "$(cat ~/deploy/deployed-sha)" HEAD -- docs/semester-4/guhq-400/unit-01/ static/img/figures/guhq-400/unit-01/` exited non-zero (DIFFERS_FROM_DEPLOYED).
+Per review-unit skill and crew brief, local build/serve is prohibited in review jobs and live-site inspection is skipped when the diff is non-empty; render-review is recorded as unavailable and the unit is escalated for missing rendered-page and print inspection evidence.
