@@ -40,6 +40,101 @@
     "verdict": "pass-with-notes",
     "notes": "Every node checked against topic 1.1. Two labels corrected: the common-sense node now says the proverbs contradict each other, and the staff-room node uses the text words Weak, Lazy, Cannot do maths. All other nodes (two boundaries, three-part scope, three methods, Ayesha case) are in the text."
    }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.2 - How psychology and education meet",
+   "artifact_id": "20435187-8f13-4dde-9b25-fc20a3d4476d",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-02/mindmap.en.json",
+   "alt": "Mind map of what psychology and education give each other and why the field is applied.",
+   "generated_at": "2026-12-28",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-28",
+    "verdict": "pass-with-notes",
+    "notes": "Every node checked against topic 1.2. The tree covers the teacher need (rapid decisions, tested ideas, precise vocabulary, questioning assumptions, professional standards), what psychology contributes (tested theories, methods, language), what education returns (conditions, problems, corrections), the applied-versus-pure character with its ethical weight and the two-way loop, and the Sukkur case with its three teachers. Three labels corrected: the three teachers now use the text words (ignored it, adopted it wholesale, adapted it by changing one thing). No node contradicts the text."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.2 mind map",
+   "artifact_id": "20435187-8f13-4dde-9b25-fc20a3d4476d",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-02/mindmap.ur.json",
+   "alt": "Mind map of what psychology and education give each other and why the field is applied.",
+   "generated_at": "2026-12-28",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-28",
+    "verdict": "pass-with-notes",
+    "notes": "Every node checked against topic 1.2. The tree covers the teacher need (rapid decisions, tested ideas, precise vocabulary, questioning assumptions, professional standards), what psychology contributes (tested theories, methods, language), what education returns (conditions, problems, corrections), the applied-versus-pure character with its ethical weight and the two-way loop, and the Sukkur case with its three teachers. Three labels corrected: the three teachers now use the text words (ignored it, adopted it wholesale, adapted it by changing one thing). No node contradicts the text."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "status": "placed",
+   "audience": "all",
+   "title": "Introduction to Educational Psychology: Unit 1 Study Guide",
+   "artifact_id": "85b3cf8f-2ddb-416d-bd11-18cf9e281125",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.en.md",
+   "alt": "Study guide for the whole unit: the field and its scope, psychology and education, differences between learners, and teaching, assessment and reflection.",
+   "generated_at": "2026-12-28",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-28",
+    "verdict": "pass-with-notes",
+    "notes": "Every section checked against the four unit-1 topic files: the definition and two boundaries, the common-sense proverbs, the general-versus-educational comparison table (four questions), the three-part scope, the three methods with one limit each, the Ayesha case as a transfer failure, what psychology contributes (tested theories, methods, language) and what education returns (conditions, problems, corrections), the ethical constraint, the Sukkur three teachers, the learner-difference table and the three pupils, planning, management, formative assessment and feedback, the observation table, reflection and CPD, and Miss Farah water-cycle lesson. No quiz answers. One note: the guide names NPST Standard 2 (Human Growth and Development) and Standard 9 (Continuous Professional Development); the topic text names both standards but gives no numbers, so those numbers are an addition the source does not make."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.3 - The learners in front of you",
+   "artifact_id": "c4335ac3-bd50-4fa3-b30e-d3698c478877",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.en.json",
+   "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
+   "generated_at": "2026-12-28",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-28",
+    "verdict": "pass",
+    "notes": "Every node checked against topic 1.3: readiness and prior knowledge as the best predictor with the readiness dynamic and the Sana case, the motivation dimension with self-protection against laziness and boredom against failure and the Kiran case, language and home background with the Hina case, and the ability misconception with its self-fulfilling labels and the correct perspective. No node contradicts the text and no correction was needed."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.3 mind map",
+   "artifact_id": "c4335ac3-bd50-4fa3-b30e-d3698c478877",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.ur.json",
+   "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
+   "generated_at": "2026-12-28",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-28",
+    "verdict": "pass",
+    "notes": "Every node checked against topic 1.3: readiness and prior knowledge as the best predictor with the readiness dynamic and the Sana case, the motivation dimension with self-protection against laziness and boredom against failure and the Kiran case, language and home background with the Hina case, and the ability misconception with its self-fulfilling labels and the correct perspective. No node contradicts the text and no correction was needed."
+   }
   }
  ]
 }

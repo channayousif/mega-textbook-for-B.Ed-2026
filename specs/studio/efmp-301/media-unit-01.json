@@ -123,12 +123,87 @@
    "key": "t1-ur-audio-p1"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 111.571882,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 111.572,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 111.5
+      },
+      "loudness": {
+       "integrated_lufs": -16.8,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful to topic 1.2: the Sukkur in-service session, the three teachers (Ignore, Adopt, Adapt), psychology contributes Theories, Methods, Language and education returns Conditions, Problems, Corrections, the relationship as a loop, and the honest case for the subject. Names the course and the topic. No wrong facts, no quiz answers. One flaw: the voice repeated the sentence about a magic rule twice in a row."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "5JDMhotD-cs is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist (PLBPGR4jAnhh4)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.303Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-27T23:51:08.467Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-27T23:54:53.952Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T00:19:20.672Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T00:36:08.209Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T00:36:12.170Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T00:36:59.231Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T00:37:06.112Z"
     }
    ],
    "topic": 2,
@@ -139,7 +214,14 @@
    "alt": "Audio brief, about two minutes, on what psychology gives education, what classrooms give back, and why the field is applied.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t2-en-audio-p1"
+   "key": "t2-en-audio-p1",
+   "artifact_id": "471b43af-3a2c-4544-a557-7f6333003c66",
+   "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.m4a",
+   "sha256": "7a4511d1d56235383693bda0d9d0ac8f8b5345ac9cccce273187d420666d3b68",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "5JDMhotD-cs",
+   "uploaded_at": "2026-12-27T23:38:00Z"
   },
   {
    "state": "planned",
@@ -161,12 +243,87 @@
    "key": "t2-ur-audio-p1"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 95.968073,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 96,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 96
+      },
+      "loudness": {
+       "integrated_lufs": -17.1,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful to topic 1.3: Mr Bilal and the three pupils, the three dimensions of difference (Readiness, Motivation, Language), the three pupils (Sana missing the earlier chapter, Kiran bored, Hina silent on a language cost), boredom and failure looking identical from the front, and the Not Ability misconception. Names the course and the topic. No wrong facts, no quiz answers. Ends with the two-question move. A short filler at the very end only."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "jUQJjR7NUu4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.557Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T00:09:38.322Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T00:14:06.761Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T00:22:55.526Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T00:51:26.019Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T00:51:26.147Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T03:03:51.269Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T03:04:08.497Z"
     }
    ],
    "topic": 3,
@@ -177,7 +334,14 @@
    "alt": "Audio brief, about two minutes, on readiness and prior knowledge, motivation and interest, and language and home background.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-en-audio-p1"
+   "key": "t3-en-audio-p1",
+   "artifact_id": "80253748-f759-4b39-83a0-3c434c0c931a",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.m4a",
+   "sha256": "c25f84cea61029dea0c5b633e7e27e388191722cb2f2a3a68f32ee9846513f23",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "jUQJjR7NUu4",
+   "uploaded_at": "2026-12-28T03:03:50Z"
   },
   {
    "state": "planned",
@@ -237,12 +401,92 @@
    "key": "t4-ur-audio-p1"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 586.652154,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 586.583333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.680476,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 586.7,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 586.583333
+      },
+      "loudness": {
+       "integrated_lufs": -16.2,
+       "true_peak_dbfs": -1.4
+      },
+      "silences": 1,
+      "longest_silence_s": 3.687458,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful whole-unit overview of EFMP-301 Unit 1: it opens on the Miss Shazia and Ayesha situation and returns to it at the end, then takes the four topics in order (what the field studies and its three-part scope and three methods; the Sukkur testing finding and the three teachers; Mr Bilal and the three pupils; Miss Farah water-cycle lesson and the plan-teach-assess-reflect cycle). Names the course and the unit. No wrong facts and no quiz answers; the added sentence about Miss Shazia trying the roti approach next is the topic own recommendation. A few words are garbled by the transcription engine (Rukhsana, Sukkur, Sindhi)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "_N94Y-dpai8 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLBPGR4jAnhh4 (EFMP-301 English course playlist)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.035Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T00:52:03.661Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:03:16.446Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T01:10:14.135Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T01:26:00.902Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:27:17.637Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T01:47:39.928Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T01:47:49.252Z"
     }
    ],
    "topic": 1,
@@ -252,7 +496,14 @@
    "alt": "Video overview of the whole unit: what educational psychology is, how psychology and education meet, how learners differ, and how these ideas shape teaching.",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-video"
+   "key": "t1-en-video",
+   "artifact_id": "46d6a76b-92d0-42cc-a783-938cfd46a3e9",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.mp4",
+   "sha256": "9f18a519e3d6dd15c0eee0ef1219b75c76bc7a54e7f31a045f67b0c5254f551e",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg",
+   "youtube_id": "_N94Y-dpai8",
+   "uploaded_at": "2026-12-28T01:47:00Z"
   },
   {
    "state": "planned",
@@ -318,12 +569,35 @@
    "asset_path": "/studio/efmp-301/unit-01/topic-01/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.2. The tree covers the teacher need (rapid decisions, tested ideas, precise vocabulary, questioning assumptions, professional standards), what psychology contributes (tested theories, methods, language), what education returns (conditions, problems, corrections), the applied-versus-pure character with its ethical weight and the two-way loop, and the Sukkur case with its three teachers. Three labels corrected: the three teachers now use the text words (ignored it, adopted it wholesale, adapted it by changing one thing). No node contradicts the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.215Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T01:53:08.692Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:53:44.329Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:53:44.426Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T01:53:49.500Z"
     }
    ],
    "topic": 2,
@@ -333,15 +607,42 @@
    "alt": "Mind map of what psychology and education give each other and why the field is applied.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t2-en-mindmap"
+   "key": "t2-en-mindmap",
+   "artifact_id": "20435187-8f13-4dde-9b25-fc20a3d4476d",
+   "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-mindmap.json",
+   "sha256": "91164ba75d8288bb4675f01b40530bbc50cd7d7395b4c287cd9ab572eafbb40e",
+   "asset_path": "/studio/efmp-301/unit-01/topic-02/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.3: readiness and prior knowledge as the best predictor with the readiness dynamic and the Sana case, the motivation dimension with self-protection against laziness and boredom against failure and the Kiran case, language and home background with the Hina case, and the ability misconception with its self-fulfilling labels and the correct perspective. No node contradicts the text and no correction was needed."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.261Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T02:11:29.754Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T02:12:08.894Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T02:12:08.983Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T02:12:09.044Z"
     }
    ],
    "topic": 3,
@@ -351,7 +652,11 @@
    "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-en-mindmap"
+   "key": "t3-en-mindmap",
+   "artifact_id": "c4335ac3-bd50-4fa3-b30e-d3698c478877",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "c05840c18b7fecbbf8bad2d8ab8daf090451ca65e756629191be0430363df104",
+   "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.en.json"
   },
   {
    "state": "planned",
@@ -372,12 +677,35 @@
    "key": "t4-en-mindmap"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every section checked against the four unit-1 topic files: the definition and two boundaries, the common-sense proverbs, the general-versus-educational comparison table (four questions), the three-part scope, the three methods with one limit each, the Ayesha case as a transfer failure, what psychology contributes (tested theories, methods, language) and what education returns (conditions, problems, corrections), the ethical constraint, the Sukkur three teachers, the learner-difference table and the three pupils, planning, management, formative assessment and feedback, the observation table, reflection and CPD, and Miss Farah water-cycle lesson. No quiz answers. One note: the guide names NPST Standard 2 (Human Growth and Development) and Standard 9 (Continuous Professional Development); the topic text names both standards but gives no numbers, so those numbers are an addition the source does not make."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.531Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T01:10:39.990Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:15:42.507Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:15:42.601Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T01:53:49.500Z"
     }
    ],
    "topic": 1,
@@ -387,7 +715,11 @@
    "alt": "Study guide for the whole unit: the field and its scope, psychology and education, differences between learners, and teaching, assessment and reflection.",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-studyguide"
+   "key": "t1-en-studyguide",
+   "artifact_id": "85b3cf8f-2ddb-416d-bd11-18cf9e281125",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-studyguide.md",
+   "sha256": "77a714a0647482bd7323da2d1c43fd70bfcf3123ac13ef10c1d5b1d9374ef061",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.en.md"
   },
   {
    "state": "planned",
