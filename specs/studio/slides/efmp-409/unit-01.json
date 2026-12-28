@@ -1,0 +1,58 @@
+{
+  "course": "EFMP-409",
+  "unit": 1,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "Philosophy of Education", "ur": "فلسفۂ تعلیم" },
+  "subtitle": { "en": "EFMP-409 Foundations of Education, Unit 1", "ur": "EFMP-409 تعلیم کی بنیادیں، یونٹ 1" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 1.1: What education and philosophy mean", "ur": "موضوع 1.1: تعلیم اور فلسفے کا مفہوم" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Education: narrow and broad meanings", "ur": "تعلیم: محدود اور وسیع مفہوم" },
+      "points": {
+        "en": ["The word comes from Latin educare, to bring up, and educere, to lead out", "Narrow: deliberate teaching in schools, colleges and universities", "Broad: any experience that shapes a person's mind, character or body", "Schooling is one part of education, not the whole of it", "Judging by years in school misses most of what education is"],
+        "ur": ["لفظ لاطینی educare (پرورش کرنا) اور educere (باہر نکالنا) سے ماخوذ ہے", "محدود مفہوم: اسکولوں، کالجوں اور جامعات میں باقاعدہ و دانستہ تدریس", "وسیع مفہوم: ہر وہ تجربہ جو انسان کے ذہن، کردار یا جسم کو سنوارتا ہے", "اسکول جانا تعلیم کا ایک حصہ ہے، پوری تعلیم نہیں", "صرف اسکول کے سالوں سے تعلیم کا اندازہ لگانا اصل مفہوم چھوٹ جاتا ہے"]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "Definitions across traditions", "ur": "مختلف روایات میں تعریفیں" },
+      "points": {
+        "en": ["Pestalozzi: the natural, harmonious development of a child's innate powers", "Dewey: education as a continuous reconstruction of experience", "Curren: the promotion of desirable forms of learning and personal development", "Muslim terms: tarbiyah (nurturing), ta'lim (teaching), ta'dib (right conduct)", "Most agree education is growth in a good direction, shown in conduct"],
+        "ur": ["پیسٹالوزی: بچے کی پیدائشی صلاحیتوں کی فطری اور ہم آہنگ نشوونما", "ڈیوی: تجربے کی مسلسل تشکیلِ نو", "کرن: سیکھنے اور ذاتی نشوونما کی مطلوبہ صورتوں کا فروغ", "اسلامی اصطلاحات: تربیت (پرورش)، تعلیم (سکھانا)، تادیب (حسنِ عمل)", "اکثر سب اس بات پر متفق ہیں کہ تعلیم اچھی سمت میں نشوونما ہے، جو عمل میں ظاہر ہو"]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Five ways of defining education", "ur": "تعلیم کی تعریف کے پانچ زاویے" },
+      "figure": "/img/figures/efmp-409/unit-01/fig-U1-1",
+      "caption": { "en": "Word origin, the narrow and broad meanings, Western thinkers and the Muslim terms, each with a Sindh example.", "ur": "لفظی ماخذ، محدود اور وسیع مفہوم، مغربی مفکرین اور اسلامی اصطلاحات، ہر ایک کے ساتھ سندھ کی مثال۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Philosophy and its three branches", "ur": "فلسفہ اور اس کی تین شاخیں" },
+      "points": {
+        "en": ["Philosophy is the love of wisdom, a search rather than finished answers", "Metaphysics asks what is real: what a child is and what is worth studying", "Epistemology asks what is true and how pupils should come to know", "Axiology asks what is good, through ethics and aesthetics", "Logic, the rules of correct reasoning, is the tool all three branches use"],
+        "ur": ["فلسفہ حکمت کی محبت ہے: جستجو، مکمل جوابات نہیں", "مابعد الطبیعیات: حقیقت کیا ہے، بچہ کیا ہے، کیا پڑھنا لائق ہے", "علمیات: سچ کیا ہے اور طلبہ کو علم کیسے حاصل کرنا چاہیے", "قدرِیات: کیا اچھا ہے، اخلاقیات اور جمالیات کے ذریعے", "منطق، درست استدلال کے اصول، تینوں شاخوں کا آلہ ہے"]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Three branches, three school questions", "ur": "تین شاخیں، تین اسکولی سوالات" },
+      "figure": "/img/figures/efmp-409/unit-01/fig-U1-2",
+      "caption": { "en": "Each branch of philosophy becomes a practical question for a teacher.", "ur": "فلسفے کی ہر شاخ استاد کے لیے ایک عملی سوال بن جاتی ہے۔" } },
+    { "kind": "section", "topic": 2, "title": { "en": "Topic 1.2: How philosophy shapes education", "ur": "موضوع 1.2: فلسفہ تعلیم کو کیسے تشکیل دیتا ہے" } },
+    { "kind": "points", "topic": 2, "title": { "en": "From philosophy to the classroom", "ur": "فلسفے سے کمرۂ جماعت تک" },
+      "points": {
+        "en": ["Philosophy is the thinking side; education is the doing side", "A view of reality, knowledge and values shapes the aims of education", "Aims shape the curriculum and the method, and together the roles", "Classroom results test and refine the philosophy in return", "Two water-cycle lessons show the chain at work in one school"],
+        "ur": ["فلسفہ فکری پہلو ہے؛ تعلیم عملی پہلو", "حقیقت، علم اور اقدار کا زاویۂ نظر تعلیم کے مقاصد کو تشکیل دیتا ہے", "مقاصد نصاب اور طریقۂ تدریس کو طے کرتے ہیں، ان سب سے کردار بھی", "بدلے میں کمرۂ جماعت کے نتائج فلسفے کو پرکھتے اور اصلاح کرتے ہیں", "آبی چکر کے دو اسباق اسی سلسلے کو ایک اسکول میں دکھاتے ہیں"]
+      } },
+    { "kind": "figure", "topic": 2, "title": { "en": "The chain from philosophy to the classroom", "ur": "فلسفے سے کمرۂ جماعت تک کا سلسلہ" },
+      "figure": "/img/figures/efmp-409/unit-01/fig-U1-3",
+      "caption": { "en": "Five steps from a philosophy's view of reality, knowledge and values to classroom roles, with results feeding back.", "ur": "فلسفے کے حقیقت، علم اور اقدار کے نظریے سے کمرۂ جماعت کے کرداروں تک پانچ مراحل، اور نتائج واپس رہنمائی دیتے ہیں۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "Scope and importance", "ur": "دائرہ کار اور اہمیت" },
+      "points": {
+        "en": ["Education is formal, non-formal and informal, across a whole life", "It works on the mind, the body, character, feelings and faith", "Education matters for the individual, for society and for the nation", "Philosophy makes aims clear and helps judge new ideas", "It brings consistency and helps weigh hard choices"],
+        "ur": ["تعلیم زندگی بھر رسمی، نیم رسمی اور غیر منظم انداز میں ہوتی ہے", "یہ ذہن، جسم، کردار، جذبات اور روحانیت سب پر اثر انداز ہوتی ہے", "تعلیم فرد، معاشرہ اور قوم کے لیے اہم ہے", "فلسفہ مقاصد واضح کرتا ہے اور نئے خیالات پرکھنے میں مدد دیتا ہے", "یہ تدریس میں تسلسل لاتا ہے اور مشکل فیصلوں میں رہنمائی کرتا ہے"]
+      } },
+    { "kind": "points", "topic": 2, "title": { "en": "Aims, objectives and five aims", "ur": "مقاصد، اہداف اور پانچ مقاصد" },
+      "points": {
+        "en": ["An aim is a broad, long-term purpose; an objective is a lesson target", "Individual aim: develop each child's full potential", "Social and vocational aims: live together, and earn honestly", "Moral and spiritual aims: build character, nurture faith", "Aims compete and must be balanced; passing exams is a tool, not the aim"],
+        "ur": ["مقصد وسیع اور طویل مدتی غایت ہے؛ ہدف ایک سبق کا مخصوص حد", "انفرادی مقصد: ہر بچے کی مکمل صلاحیتوں کو نکھارنا", "معاشرتی اور پیشہ ورانہ مقاصد: مل جل کر رہنا اور دیانت دارانہ روزگار", "اخلاقی اور روحانی مقاصد: اچھا کردار بنانا اور ایمان کی آبیاری", "مقاصد باہم لڑتے ہیں اور توازن ضروری ہے؛ امتحان پاس کرنا آلہ ہے، مقصد نہیں"]
+      } },
+    { "kind": "figure", "topic": 2, "title": { "en": "Five aims of education", "ur": "تعلیم کے پانچ مقاصد" },
+      "figure": "/img/figures/efmp-409/unit-01/fig-U1-4",
+      "caption": { "en": "Each aim with what it means and an example from a Pakistani school.", "ur": "ہر مقصد کے ساتھ اس کا مفہوم اور پاکستانی اسکول کی مثال۔" } },
+    { "kind": "summary", "title": { "en": "Education, philosophy and their aims", "ur": "تعلیم، فلسفہ اور ان کے مقاصد" },
+      "points": {
+        "en": ["Education is wider than schooling: any experience that shapes a person", "Philosophy asks what is real, true and good, and each becomes a school question", "A philosophy reaches the classroom through aims, curriculum, method and roles", "Education has individual, social, vocational, moral and spiritual aims", "Aims compete and need balance; examinations check progress, they are not the aim"],
+        "ur": ["تعلیم اسکول سے زیادہ وسیع ہے: ہر وہ تجربہ جو انسان کو سنوارتا ہے", "فلسفہ پوچھتا ہے حقیقت، سچ اور خیر کیا ہے، اور ہر سوال اسکولی سوال بنتا ہے", "فلسفہ مقاصد، نصاب، طریقہ اور کرداروں کے ذریعے کمرۂ جماعت تک پہنچتا ہے", "تعلیم کے انفرادی، معاشرتی، پیشہ ورانہ، اخلاقی اور روحانی مقاصد ہیں", "مقاصد باہم لڑتے ہیں اور توازن مانگتے ہیں؛ امتحان پیش رفت جانچتے ہیں، مقصد نہیں"]
+      } }
+  ]
+}
