@@ -2,27 +2,26 @@
 id: crew-efmp-409-u01-slides
 title: crew slides EFMP-409 unit 1
 stage: misc
-date: 2026-12-29
+date: 2026-12-28
 surface: agent
-model: claude
+model: claude_crew
 feature: efmp-409
 branch: crew/efmp-409-u01-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/efmp-409/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/efmp-409/crew-efmp-409-u01-slides.misc.prompt.md
  - specs/studio/slides/efmp-409/unit-01.json
  - static/studio/slides/efmp-409/unit-01.en.pptx
  - static/studio/slides/efmp-409/unit-01.ur.pptx
- - history/prompts/efmp-409/crew-efmp-409-u01-slides.misc.prompt.md
 tests:
- - node scripts/build-studio-index.mjs (pass, no skipped slides)
- - npm run check:content (pass, 14 of 14 gates)
+ - npm run check:content
 ---
 
 ## Prompt
@@ -60,35 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-409-u01-review_en, review_en, claude_crew) The Islamic material (Qur'an 96:1-5, 39:9; tarbiyah, ta'lim, ta'dib) was checked against the bound notes and the live Susanti article, but content-spec drafting note 8 still requires a qualified scholar.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Read the EFMP-409 Unit 1 English topics (topic-01, topic-02) and their Urdu mirrors, the four placed schematic SVGs (fig-U1-1 table, fig-U1-2 concept map, fig-U1-3 flowchart, fig-U1-4 table) and the fig-U1-5 illustration, plus the model outline at `specs/studio/slides/efmp-301/unit-04.json`.
-
-Wrote `specs/studio/slides/efmp-409/unit-01.json`: title "Philosophy of Education" (UR "فلسفۂ تعلیم"), subtitle naming EFMP-409 Foundations of Education and Unit 1, and 13 slides (2 sections, 6 points slides, 4 figure slides, 1 summary). Every point restates the topic Summary or Explanation in plain words, within 5 points of 110 characters in both languages, with no long dashes. The figure slides use fig-U1-1, fig-U1-2 (topic 1) and fig-U1-3, fig-U1-4 (topic 2), all placed schematics; fig-U1-5 is an illustration and gets no figure slide.
-
-Ran `node scripts/build-studio-index.mjs` (484 topics, no "skipped slides"), rendered the eight figure PNGs with `scripts/heavy.sh node scripts/studio/figure-pngs.mjs` into `.crew/slides-png` (not `/tmp`, per the worktree rule), and built both decks with `slides-pptx.py` (14 slides each, title plus 13).
-
-`npm run build:content-status` then `npm run check:content`: all 14 gates passed. Restored the unrelated generated flashcard JSON that `build-studio-index.mjs` rewrote, so the commit carries only this unit's outline and decks.
+Added the EFMP-409 Unit 1 bilingual slide outline and its EN and UR PowerPoint decks, with a PHR, all committed on the branch.
 
 ## Outcome
 
-- ✅ Impact: EFMP-409 Unit 1 now has a bilingual web slide outline and EN and UR PowerPoint decks for the Studio panel.
-- 🧪 Tests: `build-studio-index.mjs` clean; `check:content` 14/14 pass.
-- 📁 Files: outline plus the two pptx files, and this PHR.
-- 🔁 Next prompts: a later phase can build the HTML deck with `npm run build`; no action from this job.
-- 🧠 Reflection: the brief's `/tmp/slides-png` path conflicts with the standing never-use-`/tmp` rule; the worktree `.crew/` path was used instead.
+- Impact: slides for EFMP-409 Unit 1 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `specs/studio/slides/efmp-409/unit-01.json`, `static/studio/slides/efmp-409/unit-01.en.pptx`, `static/studio/slides/efmp-409/unit-01.ur.pptx`.
-- Checked (local / CI / live, or "not checked"): local outline validation, studio index build and all content gates pass; CI not run; the deck was not opened in a browser and the pptx files were not opened in PowerPoint.
-- Decisions the team must respect: none new; the deck introduces no claims beyond the two topic files.
-- Pending / next owner: none for this job. The unit's G3/G5 gates and the render/A4 inspection remain open under the earlier review jobs.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFMP-409 Unit 1 bilingual slide outline and its EN and UR PowerPoint decks, with a PHR, all committed on the branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - The brief's `/tmp/slides-png` path conflicts with the repo's never-use-`/tmp` rule, so the deck build used `.crew/slides-png`; regenerate with that path if the PPTX needs rebuilding.
+  - Figure PNGs are rendered from the existing SVGs; no SVG was added or edited, so `measure-figure-text` was not needed.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none.
-- Graders run and results (PASS/FAIL): `build-studio-index.mjs` PASS; `check:content` PASS.
-- Prompt variant (if applicable): none
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
