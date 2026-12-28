@@ -1,6 +1,6 @@
 /**
  * Lecture sound and picture correction as ffmpeg filters (Feature 041, T007). FR-5: corrected for light,
- * colour and sound only; nothing here changes the voice's pitch or speed, or the presenter's face or body.
+ * colour and sound only; nothing here changes the voice's pitch, or the presenter's face or body.
  */
 /** afftdn gives the sound back 1200 samples (25 ms at 48 kHz) late, measured; this takes it off again. */
 const ON_TIME = 'atrim=start_sample=1200,asetpts=N/SR/TB,apad=pad_len=1200';

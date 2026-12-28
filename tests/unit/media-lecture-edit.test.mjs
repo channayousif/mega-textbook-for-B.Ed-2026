@@ -63,6 +63,13 @@ describe('matching the recording to the script', () => {
     expect(pictureFilters({ height: 720 }, size, { gamma: 1.35 })).toContain('eq=gamma=1.35');
     expect(pictureFilters({ height: 720 }, size)).not.toContain('eq=');
   });
+  it('plays faster with everything in step and the answer pause at its full length', () => {
+    const { script } = load('c06-1'); const lines = linesWithPause(script); const q = lines.find((x) => x.pause_s);
+    const rows = [{ id: lines[0].id, parts: [[0, 11.5]] }, { id: q.id, parts: [[20, 31.5]], hold_s: 2, freeze_s: 3 }];
+    const { beats, duration_s } = lectureProps(script, rows, { speed: 1.15 });
+    expect(beats[0].to).toBeCloseTo(10, 1); expect(duration_s).toBeCloseTo(25, 1);
+    expect(subtitles(script, rows, 1.15).at(-1).end).toBeCloseTo(20, 1);
+  });
   it('never plays the join of two lines twice', () => {
     const words = [...speak(A, 0), ...speak(B, len(A) - 0.1)];
     const { rows } = cutList([line('1', A), line('2', B)], [file(words, { quiet: [{ start: len(A) - 0.15, end: len(A) + 0.35 }] })]);

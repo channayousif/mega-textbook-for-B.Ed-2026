@@ -10,8 +10,8 @@ notes and approves the preview, and sees the series plan.
 
 ## Owner decisions
 - Everyday Urdu with English terms. 6 to 8 minutes, one idea per video.
-- Animated slides fill the screen; the presenter is in a corner on a white background and fills the
-  screen for the hook, the questions and the close.
+- Animated slides fill the screen. The presenter is only ever in a small circle, and is hidden behind full-screen
+  pictures (2026-12-28; before, they also filled the screen, where a 720p recording looked soft).
 - Pilot: C06, video 1, "Rule, procedure or routine?".
 - Raw recordings go to a private Google Drive folder, never through the page.
 - Script style and no reference to the guide (FR-10, FR-11), and recording at 720p (2026-12-25). Slides are still
@@ -27,7 +27,8 @@ notes and approves the preview, and sees the series plan.
 - **FR-4** Recordings, previews and finals never enter git. The bucket holds only the small preview, and
   the file is deleted after approval.
 - **FR-5** The recording is only cut, framed, and corrected for light, colour and sound. No change to
-  face, body or voice, no synthetic copy, no words that were not said.
+  face, body or voice, no synthetic copy, no words that were not said. At the owner's word a video may play up to 25%
+  faster, voice and picture together, with the pitch kept (2026-12-28; C06-1 plays at 1.15).
 - **FR-6** On screen: key words only (12 words at most), five items at most, no music under teaching.
 - **FR-7** Two pause-and-answer moments of at least 5 seconds. Never the page's own practice questions.
 - **FR-8** Uploads are private. Making a video public stays with the owner.

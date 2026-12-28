@@ -2,6 +2,7 @@
   "key": "c06-1",
   "script_sha256": "93790e2cd8faf118a113ed5f1ee398cd4a1c71af349020130550f0be4aa88534",
   "stand": 0.5,
+  "speed": 1.15,
   "noise": "light",
   "picture": {
     "exposure": 0,

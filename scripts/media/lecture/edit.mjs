@@ -14,8 +14,9 @@
  * Media lives in ~/studio-media/lectures/<key>/{raw,work,out,pictures} and never enters git; the cut list,
  * specs/studio/lectures/<key>/edit.json, does. To correct a cut by hand, change its "parts" and set
  * "locked": true on that row; align then leaves it alone. Add "draft": true for a faulty line that a test
- * video may use until it is recorded again. If the presenter sat in the middle and not in the left third,
- * set "stand": 0.5, so the graphics keep off the face. The recording is only cut, framed and
+ * video may use until it is recorded again. If the presenter was not in the middle of
+ * the frame, set "stand" (0 is the left edge, 1 the right), so the circle is centred on the face.
+ * "speed": 1.15 plays voice and picture faster together with the pitch kept; only at the owner's word. The recording is only cut, framed and
  * corrected for light, colour and sound (FR-5). Nothing here uploads or publishes a video. Run cut and
  * render through scripts/heavy.sh.
  */
@@ -28,7 +29,7 @@ import { fileURLToPath } from 'node:url';
 import { captionFile, toSrt } from '../pack/captions.mjs';
 import { fileSha, runOnKaggle } from '../kaggle-encode.mjs';
 import { FPS, cutList, linesWithPause, silences } from './align.mjs';
-import { lectureProps, subtitles } from './props.mjs';
+import { forSpeed, lectureProps, subtitles } from './props.mjs';
 import { load } from './script.mjs';
 import { level, measure, pictureFilters, readLoudness } from './sound.mjs';
 
@@ -165,7 +166,7 @@ async function align(l, where) {
   const { rows, retake, look } = cutList(linesWithPause(l.script), heard, old?.script_sha256 === l.sha256 ? old.lines : []);
   writeJson(cutFile(l), {
     key: l.script.key, script_sha256: l.sha256, ...(l.approved ? {} : { sample: true }),
-    ...(old?.stand ? { stand: old.stand } : {}), noise: old?.noise ?? 'light', picture: old?.picture ?? { exposure: 0, temperature: 6500 }, lines: rows, retake_lines: retake, look_at: look,
+    ...(old?.stand ? { stand: old.stand } : {}), ...(old?.speed ? { speed: old.speed } : {}), noise: old?.noise ?? 'light', picture: old?.picture ?? { exposure: 0, temperature: 6500 }, lines: rows, retake_lines: retake, look_at: look,
   });
   const twice = rows.filter((r) => r.takes > 1).map((r) => r.id);
   const drafts = rows.filter((r) => r.draft).length;
@@ -185,7 +186,7 @@ function readCut(l) {
 }
 /** `stand` (where the face is across the frame, 0 to 1) changes the render only, not the cut. */
 const renderDigest = (e) => `${digestOf(e)}${e.stand ? `-${e.stand}` : ''}`;
-const digestOf = (e) => createHash('sha256').update(JSON.stringify([e.lines, e.noise, e.picture])).digest('hex');
+const digestOf = (e) => createHash('sha256').update(JSON.stringify([e.lines, e.noise, e.picture, ...(e.speed ? [e.speed] : [])])).digest('hex');
 
 /** Each piece is cut on its own and then joined, so a long lecture never needs much memory. */
 function cut(l, where, partial) {
@@ -197,8 +198,9 @@ function cut(l, where, partial) {
   const size = used.every((n) => files[n].height >= 1080) ? { width: 1920, height: 1080 } : { width: 1280, height: 720 };
   const full = new Set(lectureProps(l.script, e.lines).beats.filter((b) => b.layout === 'full').map((b) => b.id));
   const dir = join(where.work, 'pieces'); rmSync(dir, { recursive: true, force: true }); mkdirSync(dir, { recursive: true });
-  const names = []; let total = 0;
-  for (const r of e.lines) r.parts.forEach(([a, b], i) => {
+  const names = []; let total = 0; const speed = e.speed ?? 1;
+  if (!(speed >= 1 && speed <= 1.25)) throw new Error('speed is 1 to 1.25; faster no longer sounds like the presenter');
+  for (const r of forSpeed(e.lines, speed)) r.parts.forEach(([a, b], i) => {
     const last = i === r.parts.length - 1;
     const real = Math.round((b - a) * FPS) + (last ? Math.round((r.hold_s ?? 0) * FPS) : 0); const n = real + (last ? Math.round((r.freeze_s ?? 0) * FPS) : 0);
     const t = n / FPS; const name = String(names.length).padStart(3, '0'); total += n;
@@ -213,9 +215,10 @@ function cut(l, where, partial) {
   });
   for (const x of ['mp4', 'wav']) writeFileSync(join(dir, `${x}.txt`), names.map((n) => `file '${n}.${x}'\n`).join(''));
   const [camera, joined, voice] = ['camera.mp4', 'joined.wav', 'voice.wav'].map((n) => join(where.work, n));
-  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'mp4.txt'), '-map', '0:v', '-c', 'copy', '-movflags', '+faststart', camera]);
-  if (frameCount(camera) !== total) throw new Error(`the camera file has ${frameCount(camera)} pictures, not ${total}; the voice would drift`);
-  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'wav.txt'), '-map', '0:a', '-c', 'copy', joined]);
+  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'mp4.txt'), '-map', '0:v', ...(speed === 1 ? ['-c', 'copy'] : ['-vf', `setpts=PTS/${speed},fps=${FPS},tpad=stop=-1:stop_mode=clone`, '-frames:v', String(Math.round(total / speed)), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', '-bf', '0', '-video_track_timescale', '30000']), '-movflags', '+faststart', camera]);
+  const want = Math.round(total / speed);
+  if (frameCount(camera) !== want) throw new Error(`the camera file has ${frameCount(camera)} pictures, not ${want}; the voice would drift`);
+  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'wav.txt'), '-map', '0:a', ...(speed === 1 ? ['-c', 'copy'] : ['-af', `atempo=${speed},apad,atrim=end=${(want / FPS).toFixed(5)}`, '-c:a', 'pcm_s16le']), joined]);
   const m = readLoudness(ffmpeg(['-i', joined, '-af', measure(e.noise), '-f', 'null', '-']));
   ffmpeg(['-v', 'error', '-i', joined, '-af', level(e.noise, m), '-c:a', 'pcm_s16le', voice]);
   rmSync(dir, { recursive: true, force: true }); rmSync(joined, { force: true });
@@ -256,7 +259,7 @@ function bundle(where, props) {
 async function render(l, where, { from, to }) {
   const e = readCut(l); const done = join(where.work, 'cut.json');
   if (!existsSync(done) || readJson(done).digest !== digestOf(e)) throw new Error('the cut list changed; run cut again');
-  const props = lectureProps(l.script, e.lines, { camera: 'camera.mp4', sample: !!e.sample, stand: e.stand });
+  const props = lectureProps(l.script, e.lines, { camera: 'camera.mp4', sample: !!e.sample, stand: e.stand, speed: e.speed });
   const part = from !== undefined || to !== undefined; const a = Math.max(0, from ?? 0); const b = Math.min(props.duration_s, to ?? props.duration_s);
   if (!(b > a)) throw new Error('--to must be after --from');
   mkdirSync(where.out, { recursive: true });
@@ -279,7 +282,7 @@ async function render(l, where, { from, to }) {
   rmSync(silent, { force: true });
   if (!part) {
     ffmpeg(['-v', 'error', '-i', master, '-vf', 'scale=-2:480', '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', '900k', '-bufsize', '1800k', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', join(where.out, 'preview.mp4')]);
-    writeFileSync(join(where.out, 'captions.ur.srt'), toSrt(subtitles(l.script, e.lines)));
+    writeFileSync(join(where.out, 'captions.ur.srt'), toSrt(subtitles(l.script, e.lines, e.speed)));
     writeJson(join(where.out, 'render.json'), { key: l.script.key, sample: !!e.sample, digest: renderDigest(e), master_sha256: await fileSha(master), preview_sha256: await fileSha(join(where.out, 'preview.mp4')) });
   }
   console.log(`${master} (${seconds(master).toFixed(1)} s)`);

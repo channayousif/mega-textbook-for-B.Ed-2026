@@ -66,8 +66,9 @@ definitions, comparisons, questions and exam tips as they are.
    that line's `do`, because gestures are not seen. Add pictures before recording: each change reopens the approval.
 
 ## Layout
-The presenter stands in the left third of the frame, so full-screen graphics go on the right. If they sat in the
-middle, set `"stand": 0.5` in `edit.json`: those parts become a split screen. A dark face against a bright wall takes
-`"gamma": 1.35` under `picture`. Pace is corrected by shortening pauses, never by speeding up the voice (FR-5). After `cut`,
-transcribe `voice.wav` again and compare it with the script: it shows lost words and restarts left inside a line. In the
-corner the crop is centred on them. Render a short sample first, and read every still before showing it.
+The presenter is always in a small circle at the lower left, never enlarged, and is hidden behind full-screen pictures (owner,
+2026-12-28). If they were not in the middle of the frame, set `"stand"` in `edit.json` (0 left, 1 right). A dark face against a
+bright wall takes `"gamma": 1.35` under `picture`. Pace is corrected by shortening pauses first; `"speed": 1.15`
+speeds the video up with the pitch kept, only when the owner asks (FR-5).
+After `cut`, transcribe `voice.wav` again and compare it with the script: it shows lost words and restarts left inside a line.
+Render a short sample first, and read every still before showing it.
