@@ -7008,7 +7008,35 @@
      "note": "approved in the board-direct session after the cast was added"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-29T03:56:16.753Z",
+     "artifact_id": "b0427dbc-574a-4af5-a418-bc94b305907e",
+     "media_id": "b0427dbc-574a-4af5-a418-bc94b305907e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-1-t1.mp4",
+     "sha256": "2e509fc34e6616e3c194c9b233af0fada799cab34fa6fab31b0000a48d02f978",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "گھنٹی بجی اور کلاس میں شور مچ گیا روٹین بتائی تو تھی پھر غلطی کہاں ہوئی؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; teacher dress and pupil dupattas correct; no text, map, flag or camera marks. Notes: more than the eight pupils asked for; they jump with arms up rather than scatter; the bell reads as a knob-topped desk bell in the close half."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
