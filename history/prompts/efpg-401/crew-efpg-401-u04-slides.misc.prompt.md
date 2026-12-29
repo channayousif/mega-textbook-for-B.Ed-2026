@@ -62,24 +62,23 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the bilingual EFPG-401 Unit 4 slide outline and its English and Urdu .pptx decks, plus the PHR, committed on the job branch.
+Added the bilingual 11-slide EFPG-401 Unit 4 outline plus its English and Urdu .pptx decks and PHR, committed on the job branch with all content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPG-401 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual EFPG-401 Unit 4 slide outline (11 slides) and its English and Urdu .pptx decks, plus the PHR, committed on the job branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything. The unit has one topic, so the deck uses five points slides to reach the brief's ten-slide floor and all three placed schematics as figure slides; the outline note records this.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the commit touches a protected path).
+- Shipped / changed: Added the bilingual 11-slide EFPG-401 Unit 4 outline plus its English and Urdu .pptx decks and PHR, committed on the job branch with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - No unit MDX or specs/content file changed, so prepare-gate-evidence is not needed for this job.
-  - fig-U4-4 and fig-U4-5 are raster and cannot be figure slides; the deck uses fig-U4-1/2/3.
+  - Unit 4 has a single topic, so the deck uses five points slides and all three schematics to reach the brief's ten-slide floor; the outline `note` records this. fig-U4-4 and fig-U4-5 are raster and can never be figure slides.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
