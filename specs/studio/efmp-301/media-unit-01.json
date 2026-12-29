@@ -306,7 +306,7 @@
    "uploaded_at": "2026-12-27T23:38:00Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -347,6 +347,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-28",
      "notes": "Regenerated from the topic-02 Urdu source only. Opens on the Sukkur in-service session with the forty teachers, names Mr Iqbal, Mrs Naz and Mr Junaid and their three responses, and teaches T-M-L, C-P-C and I-A-A exactly. No wrong facts, no quiz answers; the brief names educational psychology but not the course code or topic number."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "rC5JvlNKfFk is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist PLZVdgN09a2qs."
     }
    },
    "history": [
@@ -373,6 +379,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-28T16:02:19.949Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T21:40:57.686Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T21:40:57.783Z"
     }
    ],
    "topic": 2,
@@ -384,11 +398,13 @@
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
    "key": "t2-ur-audio-p1",
-   "artifact_id": "ad92513a-e3bc-4b29-a5d3-fe6a0f80d455",
+   "artifact_id": "e9aadc1b-1c5c-4be5-b64a-5d488467926b",
    "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.m4a",
    "sha256": "98230c44b7cb5f61c47c0a19ef2b27bc6f7272ae3df6f30062de9d6150e6fd94",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "rC5JvlNKfFk",
+   "uploaded_at": "2026-12-28T21:40:36Z"
   },
   {
    "state": "qa3-pass",
@@ -852,12 +868,78 @@
    "uploaded_at": "2026-12-28T01:47:00Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 457.525986,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 457.458333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.617166,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 457.6,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 457.458333
+      },
+      "loudness": {
+       "integrated_lufs": -16.3,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 1,
+      "longest_silence_s": 3.621312,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful whole-unit overview of EFMP-301 Unit 1 in Urdu: it opens on Ms Shazia and Ayesha, returns to it at the end, then takes the four topics in order (the field and its three-part scope and three methods with the sixty-pupil hot room; the Sukkur training session and the three teachers; Mr Bilal and the three pupils Sana, Kiran and Hina; Miss Farah water-cycle lesson and the plan-teach-assess-reflect cycle). No wrong facts and no quiz answers. It names the first unit of educational psychology but not the course code EFMP-301 or the topic numbers; the ASR garbles a few names (Ayesha, Sana, Hina)."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.077Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T21:52:17.775Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T21:52:17.834Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T21:53:12.886Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T21:55:14.227Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T21:56:35.545Z"
     }
    ],
    "topic": 1,
@@ -867,7 +949,12 @@
    "alt": "پورے یونٹ کا اردو ویڈیو جائزہ: تعلیمی نفسیات کیا ہے، نفسیات اور تعلیم کا ملاپ، سیکھنے والوں کے فرق، اور تدریس پر ان کا اثر۔",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-ur-video"
+   "key": "t1-ur-video",
+   "artifact_id": "adbcf2dc-cd77-4b1f-82db-f87a88ea1b3e",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.mp4",
+   "sha256": "923a8c3bcec2746981640eb4394888bae5aad949ea69b7bbce54bc26441e9d9e",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
   },
   {
    "state": "placed",
@@ -1095,12 +1182,35 @@
    "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Every section checked against the four Urdu topic files: the definition and two boundaries, the common-sense proverbs, the three-part scope, the three methods with one limit each, the Ayesha case as a transfer failure, what psychology contributes (tested theories, methods, language) and what education returns (conditions, problems, corrections), the ethical constraint, the Sukkur three teachers, the learner-difference table and the three pupils, planning, management, formative assessment and feedback, the observation table, reflection and CPD, and Miss Farah water-cycle lesson. No quiz answers. One note: it says Hina stammers in English; the topic says she goes silent when speaking aloud, a language cost rather than a speech difficulty. Urdu follows register v2 with technical terms kept in English."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.648Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T21:42:48.890Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T21:42:49.004Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T21:42:49.181Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T21:42:52.752Z"
     }
    ],
    "topic": 1,
@@ -1109,8 +1219,12 @@
    "title": "تعلیمی نفسیات کا تعارف: یونٹ 1 اسٹڈی گائیڈ",
    "alt": "پورے یونٹ کی اردو اسٹڈی گائیڈ: شعبہ اور اس کا دائرہ کار، نفسیات اور تعلیم، سیکھنے والوں کے فرق، اور تدریس، جائزہ اور reflection۔",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-ur-studyguide"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t1-ur-studyguide",
+   "artifact_id": "aa91c08f-20bf-48d4-a638-fb7a6909d539",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-studyguide.md",
+   "sha256": "830b43f549b51320fa0cb1dc8e232ca01aef450e5adf4da60e5b12ec365a3f68",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.ur.md"
   }
  ]
 }
