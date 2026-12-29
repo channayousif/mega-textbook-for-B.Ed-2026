@@ -1,0 +1,428 @@
+{
+  "course": "EFPG-401",
+  "unit": 3,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest. The unit has six topics, so the mandated structure (a section slide and two points slides per topic, plus one summary) already fills nineteen slides before any figure, three over the brief's ten to sixteen range; the deck runs to twenty-five with one core-idea schematic per topic, inside the thirty-slide ceiling validateOutline enforces. Each topic's core-idea schematic is its procedure or tool diagram: fig-U3-2 (3.1 four lesson phases), fig-U3-4 (3.2 direct-association triad), fig-U3-5 (3.3 drill-stage flowchart), fig-U3-7 (3.4 substitution table), fig-U3-9 (3.5 four-pillar concept map) and fig-U3-11 (3.6 word-family tree). The other placed schematics stay in-text figures: fig-U3-1, fig-U3-3 and fig-U3-12 are the method, method and affix summary tables, fig-U3-6 and fig-U3-10 list the drill and activity types the points slides already name, and fig-U3-8 is the gradation diagram whose tiers topic 3.4 states in words. fig-U3-13 is the unit banner and fig-U3-14 to fig-U3-17 are webp illustrations with no .svg twin, so they can never be figure slides.",
+  "title": {
+    "en": "Methods of Teaching English",
+    "ur": "انگریزی کی تدریس کے طریقے"
+  },
+  "subtitle": {
+    "en": "EFPG-401 Methods of Teaching English, Unit 3",
+    "ur": "EFPG-401 انگریزی کی تدریس کے طریقے، یونٹ 3"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 3.1: The grammar-translation method",
+        "ur": "موضوع 3.1: قواعد و ترجمہ کا طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What the method does",
+        "ur": "یہ طریقہ کیا کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "A teacher-centered method built on explicit deductive grammar rules",
+          "Words are learned from bilingual lists and sentences translated both ways",
+          "It grew from teaching classical Greek and Latin, not from oral practice",
+          "It remains widespread in Pakistan because of large classes and exams"
+        ],
+        "ur": [
+          "استاد مرکز طریقہ، واضح استنباطی قواعدی اصولوں پر قائم",
+          "الفاظ دو لسانی فہرستوں سے اور جملے دونوں طرف ترجمے جاتے ہیں",
+          "یہ کلاسیکی یونانی اور لاطینی سکھانے سے نکلا، زبانی مشق سے نہیں",
+          "بڑی جماعتوں اور امتحانات کی وجہ سے یہ پاکستان میں وسیع ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Four phases of a grammar-translation lesson",
+        "ur": "قواعد و ترجمہ کے سبق کے چار مراحل"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-2",
+      "caption": {
+        "en": "Explicit rule, bilingual word list, model examples, then translation practice.",
+        "ur": "واضح اصول، دو لسانی الفاظ کی فہرست، نمونے کی مثالیں، پھر ترجمے کی مشق۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Strengths and limits",
+        "ur": "خوبیاں اور حدود"
+      },
+      "points": {
+        "en": [
+          "It gives clear grammatical knowledge and helps reading comprehension",
+          "It needs little equipment and suits large, crowded classes",
+          "Used alone, it leaves pupils unable to speak or understand speech",
+          "Interactive methods are needed to build oral communicative competence"
+        ],
+        "ur": [
+          "یہ واضح قواعدی علم دیتا ہے اور پڑھ کر سمجھنے میں مدد دیتا ہے",
+          "اسے کم وسائل چاہیے اور بڑی بھری ہوئی جماعتوں کے لیے موزوں ہے",
+          "تنہا استعمال طلبہ کو بولنے اور بولی زبان سمجھنے سے قاصر چھوڑتا ہے",
+          "زبانی ترسیلی اہلیت کے لیے باہمی طریقوں کی ضرورت ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 3.2: The direct method",
+        "ur": "موضوع 3.2: براہِ راست طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "How meaning is carried",
+        "ur": "معنی کیسے پہنچائی جاتی ہے"
+      },
+      "points": {
+        "en": [
+          "Words are linked directly to real objects, pictures and actions",
+          "The mother tongue is not used as a bridge during the lesson",
+          "Listening and speaking come before reading and writing",
+          "Grammar is induced from examples rather than explained as rules"
+        ],
+        "ur": [
+          "الفاظ کو براہِ راست حقیقی اشیا، تصاویر اور حرکات سے جوڑا جاتا ہے",
+          "سبق کے دوران مادری زبان کو پل کے طور پر استعمال نہیں کیا جاتا",
+          "سننا اور بولنا، پڑھنے اور لکھنے سے پہلے آتے ہیں",
+          "قواعد مثالوں سے استقرائی طور پر لیے جاتے ہیں، اصولوں کی وضاحت سے نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Meaning without translation",
+        "ur": "ترجمے کے بغیر معنی"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-4",
+      "caption": {
+        "en": "English words connect directly to real objects, pictures and actions.",
+        "ur": "انگریزی الفاظ کا براہِ راست ربط حقیقی اشیا، تصاویر اور حرکات سے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Classroom demands",
+        "ur": "جماعت کے تقاضے"
+      },
+      "points": {
+        "en": [
+          "It breaks the habit of mental translation and builds spoken confidence",
+          "Realia and mime suit young learners in Grades 1 to 5",
+          "Abstract words and complex tenses are hard to demonstrate",
+          "It demands fluent spoken English and confident class management"
+        ],
+        "ur": [
+          "یہ ذہنی ترجمے کی عادت توڑتا ہے اور بولنے کا اعتماد پیدا کرتا ہے",
+          "حقیقی اشیا اور خاموش اداکاری پہلی سے پانچویں جماعت کے چھوٹے بچوں کے لیے موزوں ہے",
+          "مجرد الفاظ اور پیچیدہ زمانے دکھانا مشکل ہوتا ہے",
+          "اس کے لیے روان انگریزی اور جماعت سنبھالنے کا اعتماد درکار ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 3.3: The audio-lingual approach",
+        "ur": "موضوع 3.3: سمعی و زبانی طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Habit formation",
+        "ur": "عادت کی تشکیل"
+      },
+      "points": {
+        "en": [
+          "Learning is habit formation through stimulus, response and reinforcement",
+          "Listening comes first, then speaking, reading and writing",
+          "New patterns enter through memorised dialogues",
+          "Rapid drills keep the frame fixed while slots change"
+        ],
+        "ur": [
+          "سیکھنا محرک، ردِعمل اور تقویت کے ذریعے عادت کی تشکیل ہے",
+          "پہلے سننا، پھر بولنا، پڑھنا اور لکھنا",
+          "نئے نمونے یاد کیے گئے مکالموں کے ذریعے آتے ہیں",
+          "تیز مشقیں ڈھانچہ برقرار رکھتی ہیں اور خانے بدلتی ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Five stages of a dialogue drill",
+        "ur": "مکالماتی مشق کے پانچ مراحل"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-5",
+      "caption": {
+        "en": "Listen, repeat, substitute, transform, then use the frame to communicate.",
+        "ur": "سننا، دہرانا، متبادل لانا، تبدیل کرنا، پھر ڈھانچے کو ابلاغ میں استعمال کرنا۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Strengths and limits",
+        "ur": "خوبیاں اور حدود"
+      },
+      "points": {
+        "en": [
+          "Choral drills give every pupil speaking time and lower anxiety",
+          "Errors are corrected at once so bad habits do not harden",
+          "Mechanical practice does not create creative conversation",
+          "Drills are a step towards real communication, not the goal"
+        ],
+        "ur": [
+          "اجتماعی مشقیں ہر شاگرد کو بولنے کا وقت دیتی ہیں اور گھبراہٹ کم کرتی ہیں",
+          "غلطیاں فوراً درست کی جاتی ہیں تاکہ بری عادتیں پختہ نہ ہوں",
+          "میکانکی مشق تخلیقی گفتگو پیدا نہیں کرتی",
+          "مشقیں حقیقی ابلاغ کی طرف قدم ہیں، منزل نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 3.4: The structural approach",
+        "ur": "موضوع 3.4: ساختیاتی طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Selection and gradation",
+        "ur": "انتخاب اور درجہ بندی"
+      },
+      "points": {
+        "en": [
+          "Structures are chosen for frequency, simplicity, teachability and productivity",
+          "They are graded from simple patterns to complex ones",
+          "English follows Subject-Verb-Object; Urdu and Sindhi follow SOV",
+          "Pattern practice replaces abstract rule recitation"
+        ],
+        "ur": [
+          "ساختیں کثرت، سادگی، قابلِ تدریس ہونے اور پیداواریت کے لحاظ سے چنی جاتی ہیں",
+          "انہیں سادہ نمونوں سے پیچیدہ تک درجہ بند کیا جاتا ہے",
+          "انگریزی میں فاعل-فعل-مفعول، اردو اور سندھی میں SOV ترتیب",
+          "نمونوں کی مشق مجرد اصولوں کو دہرانے کی جگہ لیتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "A substitution table",
+        "ur": "متبادل جدول"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-7",
+      "caption": {
+        "en": "One item from each column builds a grammatical sentence.",
+        "ur": "ہر کالم سے ایک جزو مل کر قواعدی جملہ بناتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "The substitution table",
+        "ur": "متبادل جدول"
+      },
+      "points": {
+        "en": [
+          "The substitution table is the approach's main teaching tool",
+          "Each column holds one grammatical slot for pupils to fill",
+          "Reading across the columns yields error-free sentences",
+          "It controls word order and prevents mother tongue interference"
+        ],
+        "ur": [
+          "متبادل جدول اس طریقے کا بنیادی تدریسی آلہ ہے",
+          "ہر کالم میں ایک نحوی خانہ ہوتا ہے جو طلبہ پر کرتے ہیں",
+          "کالموں کو افقی پڑھنے سے غلطی سے پاک جملے بنتے ہیں",
+          "یہ ترتیبِ الفاظ کو کنٹرول کرتا ہے اور مادری زبان کی مداخلت روکتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 5,
+      "title": {
+        "en": "Topic 3.5: The communicative approach",
+        "ur": "موضوع 3.5: ترسیلی طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "What CLT asks for",
+        "ur": "CLT کیا مانگتا ہے"
+      },
+      "points": {
+        "en": [
+          "The goal is communicative competence, not reciting rules",
+          "Grammar is taught as a tool inside real communicative contexts",
+          "An information gap makes partners need each other's words",
+          "Fluency comes before accuracy while meaning is being made"
+        ],
+        "ur": [
+          "ہدف قواعد دہرانا نہیں، ترسیلی اہلیت ہے",
+          "قواعد کو حقیقی ترسیلی سیاق کے اندر ایک آلے کے طور پر پڑھایا جاتا ہے",
+          "معلوماتی خلا ساتھیوں کو ایک دوسرے کے الفاظ چاہیے دلاتا ہے",
+          "معنی بننے کے وقت درستی سے پہلے روانی آتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 5,
+      "title": {
+        "en": "Four pillars of communicative teaching",
+        "ur": "ترسیلی تدریس کے چار ستون"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-9",
+      "caption": {
+        "en": "Real purpose, information gap, pair work and fluency before accuracy.",
+        "ur": "حقیقی مقصد، معلوماتی خلا، جوڑی کا کام اور درستی سے پہلے روانی۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "Pair work in a large class",
+        "ur": "بڑی جماعت میں جوڑی کا کام"
+      },
+      "points": {
+        "en": [
+          "Pair work and small groups raise student talk time",
+          "Fixed benches mean turning to a partner, not moving furniture",
+          "Clear signals bring attention back after noisy tasks",
+          "Scaffolded tasks turn passive grammar into active speech"
+        ],
+        "ur": [
+          "جوڑی کا کام اور چھوٹے گروہ شاگردوں کے بولنے کا وقت بڑھاتے ہیں",
+          "جامد بنچ کا مطلب ہے ساتھی کی طرف مڑنا، فرنیچر ہٹانا نہیں",
+          "شور والے کام کے بعد توجہ واپس لانے کے لیے واضح اشارے درکار ہیں",
+          "معاونت یافتہ کام غیر فعال قواعد کو فعال گفتگو میں بدلتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 6,
+      "title": {
+        "en": "Topic 3.6: Word building",
+        "ur": "موضوع 3.6: الفاظ سازی"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 6,
+      "title": {
+        "en": "Three ways words grow",
+        "ur": "الفاظ بڑھنے کے تین طریقے"
+      },
+      "points": {
+        "en": [
+          "A base root stands alone with its own dictionary meaning",
+          "Prefixes change meaning or polarity, not the part of speech",
+          "Suffixes often change the part of speech of a word",
+          "Compounding joins two base words into a new one"
+        ],
+        "ur": [
+          "بنیادی مادّہ اکیلا کھڑا ہوتا ہے اور اس کا اپنا لغوی معنی ہوتا ہے",
+          "سابقے معنی یا رخ بدلتے ہیں، قسمِ کلام نہیں",
+          "لاحقے اکثر لفظ کی قسمِ کلام بدل دیتے ہیں",
+          "ترکیب دو بنیادی الفاظ کو ملا کر نیا لفظ بناتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 6,
+      "title": {
+        "en": "One root, a family of words",
+        "ur": "ایک مادّہ، الفاظ کا خاندان"
+      },
+      "figure": "/img/figures/efpg-401/unit-03/fig-U3-11",
+      "caption": {
+        "en": "Prefixes and suffixes branch from a single base root.",
+        "ur": "سابقے اور لاحقے ایک ہی بنیادی مادّے سے شاخیں بناتے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 6,
+      "title": {
+        "en": "Why it helps pupils",
+        "ur": "یہ طلبہ کیسے مدد دیتا ہے"
+      },
+      "points": {
+        "en": [
+          "Morphological awareness lets pupils decode unfamiliar words",
+          "Word families grow faster than isolated word lists",
+          "Knowing roots reduces common spelling errors",
+          "Pupils move from memorising lists to building words"
+        ],
+        "ur": [
+          "علمِ اشکال کی آگاہی طلبہ کو نامانوس الفاظ پڑھنے دیتی ہے",
+          "الفاظ کے خاندان الگ تھلگ فہرستوں سے تیز بڑھتے ہیں",
+          "مادّوں کی سمجھ عام ہجوں کی غلطیاں کم کرتی ہے",
+          "طلبہ فہرستیں یاد کرنے سے الفاظ بنانے کی طرف منتقل ہوتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Methods in one view",
+        "ur": "طریقے ایک نقطہ نظر میں"
+      },
+      "points": {
+        "en": [
+          "Grammar-Translation: rules and translation, strong in reading",
+          "Direct: meaning through objects and actions, no translation",
+          "Audio-Lingual: habit through dialogue and pattern drills",
+          "Structural: sentence patterns and substitution tables",
+          "Communicative and word building: real use and word families"
+        ],
+        "ur": [
+          "قواعد و ترجمہ: اصول اور ترجمہ، پڑھنے میں مضبوط",
+          "براہِ راست: معنی اشیا اور حرکات سے، ترجمے کے بغیر",
+          "سمعی و زبانی: مکالمے اور نمونہ جاتی مشقوں سے عادت",
+          "ساختیاتی: جملوں کے نمونے اور متبادل جدول",
+          "ترسیلی اور الفاظ سازی: حقیقی استعمال اور الفاظ کے خاندان"
+        ]
+      }
+    }
+  ]
+}
