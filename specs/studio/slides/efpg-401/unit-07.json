@@ -1,0 +1,250 @@
+{
+  "course": "EFPG-401",
+  "unit": 7,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Assessment",
+    "ur": "تشخیص"
+  },
+  "subtitle": {
+    "en": "EFPG-401 Teaching of English, Unit 7",
+    "ur": "EFPG-401 انگریزی کی تدریس، یونٹ 7"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 7.1: Constructing objective-type tests",
+        "ur": "موضوع 7.1: معروضی ٹیسٹ کی تیاری"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What is an objective-type test?",
+        "ur": "معروضی ٹیسٹ کیا ہے؟"
+      },
+      "points": {
+        "en": [
+          "Each item has one fixed answer that a marker checks without personal judgement.",
+          "Quick to mark, and easy to mark the same way for every pupil.",
+          "Useful for facts, vocabulary, grammar rules and simple understanding.",
+          "Less good for long written answers, speaking or creative work.",
+          "They can test understanding and application, not only memory."
+        ],
+        "ur": [
+          "معروضی ٹیسٹ (objective-type test) میں ہر سوال کا ایک طے شدہ جواب ہوتا ہے، ذاتی رائے کے بغیر۔",
+          "جانچ تیز ہوتی ہے اور ہر طالب علم کو ایک ہی طریقے سے نمبر دینا آسان ہوتا ہے۔",
+          "حقائق، ذخیرہ الفاظ، گرامر کے قواعد اور بنیادی تفہیم کی جانچ کے لیے مفید۔",
+          "طویل تحریری جوابات، بول چال یا تخلیقی کام کی جانچ کے لیے کم موزوں۔",
+          "یہ صرف یادداشت نہیں، تفہیم اور عملی اطلاق کو بھی جانچ سکتے ہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Start from the lesson outcome",
+        "ur": "سبق کے نتیجے سے شروع کریں"
+      },
+      "points": {
+        "en": [
+          "Start from the lesson outcomes, not from the textbook page.",
+          "Ask what the pupil should be able to do, then write an item that asks them to do it.",
+          "Multiple choice has a stem and four options; one option is the key.",
+          "True/false gives a statement; matching gives two columns to join.",
+          "Fill in the blank gives a sentence with a gap to complete."
+        ],
+        "ur": [
+          "درسی کتاب کے صفحے سے نہیں، سبق کے نتائج (lesson outcomes) سے شروع کریں۔",
+          "پہلے دیکھیں کہ طالب علم کو کیا کرنا آنا چاہیے، پھر سوال میں وہی کام کروائیں۔",
+          "کثیر الانتخابی (multiple choice) سوال میں بنیادی عبارت اور چار متبادل، ایک درست۔",
+          "درست یا غلط (true/false) میں ایک بیان؛ جوڑ ملانا (matching) میں دو کالم ہوتے ہیں۔",
+          "خالی جگہ پر کرنا (fill in the blank): جملے کی خالی جگہ مکمل کرنی ہوتی ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Four objective item types",
+        "ur": "معروضی سوالات کی چار اقسام"
+      },
+      "figure": "/img/figures/efpg-401/unit-07/fig-U7-1",
+      "caption": {
+        "en": "Each of the four item types has its own rule for writing it well.",
+        "ur": "چاروں اقسام میں سے ہر ایک کو لکھنے کا اپنا اصول ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Rules for writing good items",
+        "ur": "اچھے سوال لکھنے کے اصول"
+      },
+      "points": {
+        "en": [
+          "Multiple choice: clear stem, one fixed key, plausible distractors, parallel options.",
+          "True/false: clearly true or clearly false, and a balance of both.",
+          "In true/false items, avoid words such as \"always\", \"never\" and \"only\".",
+          "Matching: equal columns, clear instructions and only one match for each item.",
+          "Fill in the blank: one fixed answer per gap; never blank the first word."
+        ],
+        "ur": [
+          "کثیر الانتخابی: واضح عبارت، ایک درست جواب، قرینِ قیاس غلط متبادل، متوازی متبادلات۔",
+          "درست یا غلط: بیان واضح طور پر درست یا غلط ہو، اور دونوں میں توازن رکھیں۔",
+          "درست یا غلط میں \"ہمیشہ\"، \"کبھی نہیں\" اور \"صرف\" جیسے الفاظ سے بچیں۔",
+          "جوڑ ملانا: دونوں کالم برابر، ہدایات واضح، اور ہر سوال کا صرف ایک جوڑ۔",
+          "خالی جگہ: ہر جگہ کا ایک ہی جواب؛ جملے کا پہلا لفظ خالی نہ چھوڑیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Writing a multiple-choice item",
+        "ur": "کثیر الانتخابی سوال لکھنا"
+      },
+      "figure": "/img/figures/efpg-401/unit-07/fig-U7-2",
+      "caption": {
+        "en": "Outcome, stem, key, three distractors, then check the item.",
+        "ur": "نتیجہ، بنیادی عبارت، درست جواب، تین غلط متبادل، پھر سوال کی جانچ۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 7.2: Constructing subjective-type tests",
+        "ur": "موضوع 7.2: انشائی ٹیسٹ کی تیاری"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "What is a subjective-type test?",
+        "ur": "انشائی ٹیسٹ کیا ہے؟"
+      },
+      "points": {
+        "en": [
+          "The pupil writes a longer answer; the marker judges it with a rubric or mark scheme.",
+          "Good for measuring writing, speaking, comprehension and thinking.",
+          "Harder and slower to mark than objective items.",
+          "Reliability depends on how clear the rubric is.",
+          "A good test matches the lesson outcomes; many pupils failing is not a sign of quality."
+        ],
+        "ur": [
+          "انشائی ٹیسٹ (subjective-type test) میں لمبا جواب لکھا جاتا ہے اور معیار کے مطابق جانچا جاتا ہے۔",
+          "تحریر، تقریر، تفہیم اور سوچ کی پیمائش کے لیے اچھا ہے۔",
+          "معروضی سوالات کے مقابلے میں نمبر دینا مشکل ہے اور زیادہ وقت لگتا ہے۔",
+          "اعتمادیّت (reliability) اس پر منحصر ہے کہ معیارِ جانچ کتنا واضح ہے۔",
+          "اچھا ٹیسٹ سبق کے نتائج سے ملتا ہے؛ زیادہ طلبہ کا فیل ہونا اچھائی کی نشانی نہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Objective and subjective tests",
+        "ur": "معروضی اور انشائی ٹیسٹ"
+      },
+      "figure": "/img/figures/efpg-401/unit-07/fig-U7-3",
+      "caption": {
+        "en": "They measure different things and are not rivals.",
+        "ur": "دونوں مختلف چیزیں جانچتے ہیں اور ایک دوسرے کے مخالف نہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Three parts of a subjective item",
+        "ur": "انشائی سوال کے تین حصے"
+      },
+      "points": {
+        "en": [
+          "Start from the same lesson outcomes, but ask the pupil to produce language.",
+          "Task: what the pupil must do and how long the answer should be.",
+          "Model answer: what a good answer looks like.",
+          "Marking rubric: which features are marked and how many marks each carries.",
+          "A mark scheme gives a short model answer and the points to look for."
+        ],
+        "ur": [
+          "انہی تدریسی نتائج سے شروع کریں، مگر طالب علم سے خود زبان لکھوائیں۔",
+          "کام (task): کیا کرنا ہے اور جواب کتنا لمبا ہونا چاہیے۔",
+          "نمونے کا جواب (model answer): اچھا جواب کیسا ہوتا ہے۔",
+          "معیارِ جانچ (marking rubric): کن خصوصیات پر نمبر ہیں اور ہر ایک کے کتنے۔",
+          "نمبروں کی اسکیم (mark scheme) مختصر نمونہ جواب اور دیکھنے والے نکات دیتی ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "An analytic rubric",
+        "ur": "تجزیاتی معیارِ جانچ"
+      },
+      "points": {
+        "en": [
+          "It breaks the answer into criteria and gives each one a mark range.",
+          "Content, 0 to 5 marks; organisation, 0 to 4 marks.",
+          "Vocabulary, 0 to 3 marks; grammar and spelling, 0 to 3 marks.",
+          "It makes the teacher's judgement explicit and consistent.",
+          "Two teachers can mark the same essay and get almost the same result."
+        ],
+        "ur": [
+          "تجزیاتی معیارِ جانچ (analytic rubric) جواب کو حصوں میں بانٹ کر ہر ایک کی نمبر حد دیتا ہے۔",
+          "مواد (content): 0 تا 5 نمبر؛ ترتیب (organisation): 0 تا 4 نمبر۔",
+          "ذخیرہ الفاظ (vocabulary): 0 تا 3 نمبر؛ گرامر اور املا: 0 تا 3 نمبر۔",
+          "یہ استاد کے فیصلے کو ختم نہیں کرتا، اسے واضح اور یکساں بناتا ہے۔",
+          "دو اساتذہ ایک ہی مضمون جانچ کر تقریباً ایک جیسا نتیجہ پا سکتے ہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "An essay question with its rubric",
+        "ur": "انشائی سوال اور معیارِ جانچ"
+      },
+      "figure": "/img/figures/efpg-401/unit-07/fig-U7-4",
+      "caption": {
+        "en": "One task, judged by four criteria, each with its own mark range.",
+        "ur": "ایک کام، چار معیارات، اور ہر معیار کی اپنی نمبر حد۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Summary: two kinds of test",
+        "ur": "خلاصہ: ٹیسٹ کی دو قسمیں"
+      },
+      "points": {
+        "en": [
+          "Objective tests have one fixed answer per item: quick and fair to mark.",
+          "Write each objective item from the lesson outcome.",
+          "Subjective tests ask for longer answers, judged against a rubric.",
+          "A subjective item has a task, a model answer and an analytic rubric.",
+          "Marking can be fair when the rubric is clear and applied consistently."
+        ],
+        "ur": [
+          "معروضی ٹیسٹ میں ہر سوال کا ایک طے شدہ جواب ہے: جانچ تیز اور منصفانہ۔",
+          "ہر معروضی سوال سبق کے نتیجے سے تیار کریں۔",
+          "انشائی ٹیسٹ میں لمبا جواب لکھا جاتا ہے، جسے معیارِ جانچ سے پرکھتے ہیں۔",
+          "انشائی سوال میں کام، نمونے کا جواب اور تجزیاتی معیارِ جانچ ہوتے ہیں۔",
+          "واضح معیار مستقل مزاجی سے لاگو ہو تو انشائی جانچ منصفانہ ہو سکتی ہے۔"
+        ]
+      }
+    }
+  ]
+}
