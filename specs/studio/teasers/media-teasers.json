@@ -6641,7 +6641,7 @@
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "clips-qa",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6652,9 +6652,288 @@
      "by": "owner",
      "date": "2026-12-28",
      "note": "approved in the board-direct session after the cast was added"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-29",
+     "notes": "Passing take per shot: 1 t3 (crop of t1), 2 to 8 t1. Contact sheets and transcripts reviewed."
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-28T21:50:58.022Z",
+     "artifact_id": "ba32de0c-3d86-4ec9-92d6-327faded2d20",
+     "media_id": "ba32de0c-3d86-4ec9-92d6-327faded2d20",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t1.mp4",
+     "sha256": "d40e9b02d6251f8c7df45db681719dfd6453be9518052bad0ac257313fd7ec4c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچہ کہتا ہے مجھے پرواں نہیں ٹیسٹ آیا مگر اس کا بیگ بند ہی رہا کیوں؟",
+      "missing": [
+       "پروا"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn gibberish subtitle at the bottom of the frame in the last two seconds (from about 6 s). Dress, setting, object and speech are right (QG2 0.938)."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-28T21:59:28.970Z",
+     "artifact_id": "ab62ccab-bbad-464a-acca-3d5132d534fb",
+     "media_id": "ab62ccab-bbad-464a-acca-3d5132d534fb",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-2-t1.mp4",
+     "sha256": "2a75f0db074de5616a4afc6ed412fcd207238cde2867ce96384b2ed3b5cbcb9d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کیا وہ سست ہے؟ ضروری نہیں شاید ڈر ہے کہ فیل ہوا تو سب اسے کمزور سمجھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Two classmates visible, not three. Uniforms, room and bag right, no lettering; full line spoken (QG2 1)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-28T22:08:00.741Z",
+     "artifact_id": "d7fed3dd-d950-44a1-8e7c-6079ac650506",
+     "media_id": "d7fed3dd-d950-44a1-8e7c-6079ac650506",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-3-t1.mp4",
+     "sha256": "8861191661d8af5dfe53d50a48cfefe5dd95705bb58515eb8fc3b8f579ffe24e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس لیے وہ کوشش ہی نہیں کرتا جیسے کہ میں نے تو پڑھا ہی نہیں تھا",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Three boys, one bag, no lettering, full line spoken (QG2 1). The bag ends in front of the bench rather than half hidden under it; the boy wears strap shoes."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-12-28T22:35:12.186Z",
+     "artifact_id": "d54bda1b-f62f-4bce-897c-2b50a58eeb5c",
+     "media_id": "d54bda1b-f62f-4bce-897c-2b50a58eeb5c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t2.mp4",
+     "sha256": "825c3a8041a2c52789dd0a8136c7c3600dd45fca54aafc3be40b792196fc5f4b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچہ کہتا ہے مجھے پرواں نہیں ٹیسٹ آیا مگر اس کا بیگ بند ہی رہا کیوں؟",
+      "missing": [
+       "پروا"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Veo drew a camera interface (REC dot, corner brackets, battery icon) over the whole clip."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-28T22:44:40.306Z",
+     "artifact_id": "168c00f2-ef53-4045-80db-5fbac007b34f",
+     "media_id": "168c00f2-ef53-4045-80db-5fbac007b34f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-4-t1.mp4",
+     "sha256": "d95aeba8cc4fbe4f2fc686dc51b87f374cd5ccec29c5c0ceab619517d227dc4c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یہ ڈر کیسے کم ہو؟ سٹیپ ون سب کے سامنے پوزیشن نہ سنائیں مقابلہ یہ ڈر بڑھاتا ہے",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Teacher and pupils in the right dress, plain whiteboard, no lettering; full line spoken (QG2 0.944, the only miss is the digit heard as a word)."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-28T22:54:04.385Z",
+     "artifact_id": "29ab06dd-8e86-489e-b8e0-5549fcc4c6b2",
+     "media_id": "29ab06dd-8e86-489e-b8e0-5549fcc4c6b2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-5-t1.mp4",
+     "sha256": "3a4789f806ae541fe1b4cbf553b9f1371a77fc33c6f28f8c75a12d47798c15ce",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو، ایسا کام دیں جو نہ بہت آسان ہو نہ ناممکن، بس تھوڑی کوشش مانگے",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Five blocks, one bag, teacher and boy in the right dress, no lettering; full line spoken (QG2 0.938, digit heard as a word)."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 3,
+     "at": "2026-12-28T22:56:33.737Z",
+     "artifact_id": "crop-of-licence-b-ur-s1-t1",
+     "model": "veo_lite (t1 cropped to 88% height to remove a drawn subtitle)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t3.mp4",
+     "sha256": "5c1b7f5f2c053a3b26aeb9498e2e0d8c49f55920823aa3fef637aa8323787501",
+     "source": "crop",
+     "producer": "ffmpeg",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Crop of take 1 removes the drawn subtitle; contact sheet clean, dress and setting right, audio copied from take 1 (QG2 0.938, the miss is a spelling variant of one word), QG1 pass."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-28T23:03:24.848Z",
+     "artifact_id": "0d511084-1856-44d1-ab02-d27ce1b37de4",
+     "media_id": "0d511084-1856-44d1-ab02-d27ce1b37de4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-6-t1.mp4",
+     "sha256": "23b5e7e3b050646e7c4bb5b243f45b461d122be8065f0244f968afe2507deedc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری فیڈبیک اکیلے میں دیں اور کوشش کی بات کریں جیسے کہ تم نے طریقہ بدلا",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Tower has more than five blocks and the teacher leans rather than kneels; small lip movements while smiling under the voice-over. No lettering; full line spoken (QG2 0.941)."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-28T23:10:26.837Z",
+     "artifact_id": "9af148c9-e53d-4ed1-8ef3-4af3110e9a81",
+     "media_id": "9af148c9-e53d-4ed1-8ef3-4af3110e9a81",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-7-t1.mp4",
+     "sha256": "96b56da727e42b8d521c540960736a6ef50a34d5c6863db8d1db238dcf129215",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ پور غلطی پر پوچھیں اس سے کیا پتا چلا ڈر گیا تو بیگ بھی کھلا",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Six blocks rather than five, and the bag stays off the bench while the boy opens it. No lettering. Whisper heard Step four as Step por, so the owner should listen to that word (QG2 0.938)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-28T23:35:52.701Z",
+     "artifact_id": "812e16e5-729e-407d-810b-e3d1dd295f11",
+     "media_id": "812e16e5-729e-407d-810b-e3d1dd295f11",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-8-t1.mp4",
+     "sha256": "42c43d58a778a9c1b18f2fbe70970fef8c9ed884a1b0ee12ea2553236427e74d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایسا بچہ failure avoider ہے یعنی ناکامی سے بچنے والا سست نہیں روز ایک teacher tip subscribe کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Teacher and boy in the right dress, no lettering, full line with the subscribe ask spoken (QG2 1). One brief ghosted frame around 5 s as the picture moves in."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6692,6 +6971,14 @@
     {
      "state": "script-approved",
      "at": "2026-12-27T19:50:46.872Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-28T23:41:22.264Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-28T23:41:22.378Z"
     }
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94"
