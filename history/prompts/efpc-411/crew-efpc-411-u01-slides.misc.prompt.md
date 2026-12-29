@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efpc-411/crew-efpc-411-u01-slides.misc.prompt.md
  - specs/studio/slides/efpc-411/unit-01.json
  - static/studio/slides/efpc-411/unit-01.en.pptx
  - static/studio/slides/efpc-411/unit-01.ur.pptx
@@ -61,25 +62,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the EFPC-411 Unit 1 bilingual 16-slide outline with its English and Urdu PowerPoint exports, all content gates passing.
+Added the bilingual 16-slide EFPC-411 Unit 1 outline with English and Urdu PowerPoint exports, all content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPC-411 Unit 1 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree; both decks export 17 slides (title plus 16) with three figure images each.
-- Files: 3 file(s), listed above.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the EFPC-411 Unit 1 bilingual 16-slide outline with its English and Urdu PowerPoint exports, all content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this job does not certify anything.
+- Shipped / changed: Added the bilingual 16-slide EFPC-411 Unit 1 outline with English and Urdu PowerPoint exports, all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck uses three figure slides: fig-U1-2 (ethics, Topic 1.1), fig-U1-3 (focus areas, Topic 1.2) and fig-U1-5 (observation cycle, Topic 1.3). The other five placed schematics support rather than carry a topic's core idea, so they have no slide.
-  - `node scripts/build-studio-index.mjs` rewrites 30 committed `static/studio/flashcards/<course>/unit-NN.json` files with a trailing newline only; they were reverted before the commit, so a later job may see them dirty again after running the builder.
-  - The PPTX files were verified structurally (17 slides, three embedded figure PNGs) but LibreOffice in this environment refused to load any `.pptx` (`source file could not be loaded`), so no PowerPoint visual pass was possible. The web decks were screenshotted with Playwright instead.
+  - The deck uses three figure slides only: fig-U1-2 (Topic 1.1 ethics), fig-U1-3 (Topic 1.2 focus areas), fig-U1-5 (Topic 1.3 cycle); the other five placed schematics support rather than carry a core idea.
+  - `node scripts/build-studio-index.mjs` rewrites 30 committed `static/studio/flashcards/**` files with a trailing newline only; I reverted them, and they may reappear dirty after any later run.
+  - PPTX exports were checked for slide count, text and embedded figures but not visually in PowerPoint in this environment.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
