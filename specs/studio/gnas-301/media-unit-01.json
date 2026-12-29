@@ -1,0 +1,450 @@
+{
+ "course": "GNAS-301",
+ "unit": 1,
+ "items": [
+  {
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 97.08263,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 97.083,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 97
+      },
+      "loudness": {
+       "integrated_lufs": -16.9,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the definition of environmental science, the four spheres with the cup-of-tea example, the nature-is-far-away misconception and the 99 per cent WHO figure. It does not cover the five scope areas or the crust, mantle and core, and it never names GNAS-301 or Topic 1.1. The phrase unhealthy air is a little stronger than the topic wording air that exceeds guideline levels. No wrong facts, no self-check or summative answers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-30",
+     "notes": "Private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the EN audio podcast playlist PLLdTwYdZvUFc and the GNAS-301 English course playlist PLPtmuJg-dZSs; synthetic-media disclosure set."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.865Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-29T22:52:42.301Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-29T22:55:24.486Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-29T22:56:00.198Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-29T23:04:48.922Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-29T23:05:08.080Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T23:05:54.924Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T23:07:05.694Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "What Environmental Science Studies, and the Planet It Studies",
+   "alt": "Two-minute audio brief on what environmental science studies, its five scope areas and Earth's four spheres.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-audio-p1",
+   "artifact_id": "7c918e97-b0dc-43de-a20e-c99b3cc62d9d",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.m4a",
+   "sha256": "d4cec425c9297f6897a6540372d6e0c0c3577c8bd52a89fd46bab29d74ad9eaa",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "h94mupsyDp4",
+   "uploaded_at": "2026-12-29T23:05:52Z"
+  },
+  {
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 85.495873,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 85.5,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 85.5
+      },
+      "loudness": {
+       "integrated_lufs": -17,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the definition of environmental science, the four spheres (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات), the cup-of-tea example, the resource-rate question and the nature-is-far-away misconception, with Pakistan smog as the local case. It omits the five scope areas and the WHO 99 per cent figure. The transcript renders several Urdu terms oddly (کرہ as قررہ, ماحولیاتی as ماہولیاتی), which is the transcriber, not the brief. No wrong facts, no self-check or summative answers."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.915Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-29T23:07:47.461Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-29T23:11:59.868Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-29T23:12:33.902Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-29T23:16:23.120Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-29T23:16:50.718Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحولیاتی سائنس کیا پڑھتی ہے، اور جو سیارہ وہ پڑھتی ہے",
+   "alt": "ماحولیاتی سائنس کے پانچ شعبوں اور زمین کے چار کروں پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-audio-p1",
+   "artifact_id": "c36c258f-2859-49e2-8f3e-05b472ac9257",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.m4a",
+   "sha256": "05b4112be9ff775678eb473dce3930a6d2a58bb5191fef0fe521189e33554078",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4.thumb.jpg"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.963Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "People, Activities and Environmental Problems",
+   "alt": "Two-minute audio brief on the human-activity nexus and the global, regional and local scales of environmental problems.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.006Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "انسان، سرگرمیاں اور ماحولیاتی مسائل",
+   "alt": "انسانی سرگرمیوں کے تعلق اور ماحولیاتی مسائل کے عالمی، علاقائی اور مقامی پیمانوں پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.050Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "Ecosystems and Natural Resources",
+   "alt": "Two-minute audio brief on ecosystems, ecosystem services, their threats and renewable and non-renewable resources.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.100Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحولیاتی نظام اور قدرتی وسائل",
+   "alt": "ماحولیاتی نظاموں، ان کی خدمات، خطرات اور قابلِ تجدید و ناقابلِ تجدید وسائل پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.148Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "Protecting the Environment: The Individual's Part",
+   "alt": "Two-minute audio brief on the five-step individual action path and why one person's actions count.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.190Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحول کی حفاظت: فرد کا حصہ",
+   "alt": "فرد کے پانچ مرحلوں والے عمل کے راستے اور انفرادی اعمال کی اہمیت پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.232Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "video",
+   "title": "Environmental Science and Ecosystems: Unit Overview",
+   "alt": "Unit overview video covering the four topics of GNAS-301 Unit 1 and how they connect.",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-video"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.275Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "title": "ماحولیاتی سائنس اور ماحولیاتی نظام: یونٹ کا جائزہ",
+   "alt": "جی این اے ایس 301 کے یونٹ 1 کے چاروں موضوعات اور ان کے تعلقات پر یونٹ کا جائزہ ویڈیو۔",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-video"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.316Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.1 mind map",
+   "alt": "Mind map of environmental science: its definition, five scope areas and Earth's four spheres.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.358Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.2 mind map",
+   "alt": "Mind map of the human-environment nexus and the global, regional and local issue scales.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.402Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.3 mind map",
+   "alt": "Mind map of ecosystems, ecosystem services, threats, conservation and natural resources.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.445Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.4 mind map",
+   "alt": "Mind map of the five-step individual action path from noticing to influencing others.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-en-mindmap"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.489Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "title": "GNAS-301 Unit 1 Study Guide",
+   "alt": "Student study guide for the whole unit: key concepts, cases, frameworks and glossary.",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-studyguide"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.560Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "studyguide",
+   "title": "GNAS-301 یونٹ 1 اسٹڈی گائیڈ",
+   "alt": "پورے یونٹ کا اسٹڈی گائیڈ: اہم تصورات، مثالیں، فریم ورک اور الفاظ۔",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-studyguide"
+  }
+ ]
+}
