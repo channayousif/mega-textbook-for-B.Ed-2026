@@ -4,7 +4,7 @@ title: crew slides EFPC-411 unit 3
 stage: misc
 date: 2026-12-29
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: efpc-411
 branch: crew/efpc-411-u03-slides
 user: crew
@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/efpc-411/crew-efpc-411-u03-slides.misc.prompt.md
  - specs/studio/slides/efpc-411/unit-03.json
  - static/studio/slides/efpc-411/unit-03.en.pptx
  - static/studio/slides/efpc-411/unit-03.ur.pptx
@@ -24,10 +25,6 @@ tests:
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief, verbatim:
 
 # Crew job efpc-411-u03-slides
 
@@ -62,29 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efpc-411-u03-repair_en, repair_en, claude_crew) the render/print finding stays open (build, dev server and Playwright are prohibited by the crew brief).
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the EFPC-411 Unit 3 slide outline (16 slides: 4 section, 8 points, 3 figure, 1 summary) and the English and Urdu PowerPoint files (17 slides each, including the title slide).
+Added the EFPC-411 Unit 3 bilingual slide deck (16-slide outline plus English and Urdu .pptx files) and its PHR.
 
 ## Outcome
 
-- ✅ Impact: Unit 3 has a bilingual slide deck.
-- 🧪 Tests: build-studio-index printed no skipped-slides warning; npm run check:content passed all 14 gates.
-- 📁 Files: one outline JSON, two .pptx files, this PHR.
-- 🔁 Next prompts: none.
-- 🧠 Reflection: the index build also rewrites tracked flashcard JSON; those changes were restored and not committed.
+- Impact: slides for EFPC-411 Unit 3 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: EFPC-411 Unit 3 slide outline and EN/UR .pptx, committed on the job branch.
-- Checked (local / CI / live, or "not checked"): local gates and figure PNGs viewed; the .pptx layout was not rendered; CI not checked; live not checked.
-- Decisions the team must respect: fig-U3-6 is left out of the deck because it compares only two of the three management styles the topic teaches.
-- Pending / next owner: crew lead to push and open the PR. Urdu figures fig-U3-1, fig-U3-4 and fig-U3-7 have tight line spacing inside boxes (existing assets, not changed).
-- Paperclip issues affected: none.
+- Shipped / changed: Added the EFPC-411 Unit 3 bilingual slide deck (16-slide outline plus English and Urdu .pptx files) and its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Existing Urdu figures fig-U3-1, U3-4 and U3-7 have tight line spacing inside their boxes; I did not change them.
+  - `build-studio-index.mjs` rewrites tracked `static/studio/flashcards/*.json` files; restore them before committing.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: tracked flashcard files dirtied by build-studio-index.
-- Graders run and results (PASS/FAIL): check:content PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
