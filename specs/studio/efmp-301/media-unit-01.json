@@ -508,7 +508,7 @@
    "uploaded_at": "2026-12-28T03:03:50Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -549,6 +549,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-28",
      "notes": "Covers topic 1.3 faithfully: Mr Bilal six years on the same Class 7 science lesson, Sana, Kiran and Hina and their three unrelated reasons, the R-M-L dimensions, the M-B-S labels and the Not Ability misconception, and the two-minute start-of-lesson check as the one change. No wrong facts and no quiz answers. The brief does not name the course code or topic number; the outro music is rendered as repeated noise by the ASR, and a re-check of the last twelve seconds transcribes cleanly."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "V3LRVPsJSoA is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLH7WvExVOw8U success; upload-done added it to the EFMP-301 Urdu playlist PLZVdgN09a2qs. YouTube processing status is not returned by list_videos and was not checked."
     }
    },
    "history": [
@@ -575,6 +581,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-28T17:06:27.117Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T00:21:21.354Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T00:23:10.660Z"
     }
    ],
    "topic": 3,
@@ -590,7 +604,9 @@
    "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.m4a",
    "sha256": "cc4ccb1424575837b79686d7b0501f70b9f4475ac31d33e3bb97553812d7b086",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "V3LRVPsJSoA",
+   "uploaded_at": "2026-12-29T00:21:21Z"
   },
   {
    "state": "qa2-pass",
