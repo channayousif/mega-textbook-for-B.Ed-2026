@@ -1,0 +1,229 @@
+{
+  "course": "EFPG-401",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summary and explanation (EN and UR); no new claims. Outside every review manifest. The unit has one long topic with six teaching sections, so the mandated section, points and summary structure alone cannot reach the brief's ten-slide floor; the deck runs to eleven slides with five points slides, one per teaching section, and all three placed schematics as figure slides, each carrying the topic's core idea (fig-U4-1 form-meaning-use concept map, fig-U4-2 deductive and inductive comparison table, fig-U4-3 rule-to-use flowchart). fig-U4-4 is a raster illustration and fig-U4-5 a raster banner, so neither can be a figure slide.",
+  "title": {
+    "en": "Teaching of Grammar",
+    "ur": "گرائمر کی تدریس"
+  },
+  "subtitle": {
+    "en": "EFPG-401 Methods of Teaching English, Unit 4",
+    "ur": "EFPG-401 انگریزی کی تدریس کے طریقے، یونٹ 4"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 4.1: The functional approach to teaching grammar",
+        "ur": "موضوع 4.1: گرائمر کی تدریس کا فعلی طریقہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Grammar as a resource for meaning",
+        "ur": "گرائمر مفہوم سازی کا وسیلہ"
+      },
+      "points": {
+        "en": [
+          "Grammar is taught as rules to memorise, so pupils cannot use it when they speak or write",
+          "The functional approach begins with meaning and use instead of rules",
+          "Its purpose is to help pupils say what they mean, in the right situation, to the right person",
+          "Grammar-translation teaches form first and often leaves meaning and use out",
+          "It builds on the communicative approach: grammar for communication, not a grammar test"
+        ],
+        "ur": [
+          "گرائمر اصولوں کی فہرست کے طور پر پڑھائی جاتی ہے، اس لیے طلبہ بولتے یا لکھتے وقت اسے استعمال نہیں کر پاتے",
+          "فعلی طریقہ اصولوں کے بجائے معنی اور استعمال سے شروع ہوتا ہے",
+          "اس کا مقصد طلبہ کو مناسب صورتِ حال میں اور متعلقہ شخص کے سامنے اپنا مطلب کہنے میں مدد دینا ہے",
+          "گرائمر-ترجمہ سب سے پہلے صورت سکھاتا ہے اور اکثر معنی اور استعمال کو نظر انداز کرتا ہے",
+          "یہ ابلاغی طریقے پر قائم ہے: گرائمر بات چیت کے لیے، امتحان پاس کرنے کے لیے نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "The three dimensions of a grammar item",
+        "ur": "گرائمر کے جزو کی تین جہتیں"
+      },
+      "figure": "/img/figures/efpg-401/unit-04/fig-U4-1",
+      "caption": {
+        "en": "The present continuous analysed into form, meaning and use.",
+        "ur": "فعل حال جاری کا صورت، معنی اور استعمال میں تجزیہ۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Form, meaning and use together",
+        "ur": "صورت، معنی اور استعمال ایک ساتھ"
+      },
+      "points": {
+        "en": [
+          "Every grammar point is asked about its form, its meaning and its use",
+          "Larsen-Freeman calls this the three-dimensional model of grammar",
+          "A grammar item is not learned until a pupil can handle all three",
+          "Present continuous form: subject plus am, is or are plus the -ing verb",
+          "Its meaning is an action happening now; its use is describing a picture or scene"
+        ],
+        "ur": [
+          "ہر گرائمر کے نکتے کے بارے میں اس کی صورت، معنی اور استعمال پوچھا جاتا ہے",
+          "لارسن-فری مین اسے گرائمر کا سہ جہتی ماڈل کہتے ہیں",
+          "گرائمر کا جزو اس وقت تک سیکھا نہیں جاتا جب تک طالب علم تینوں جہتیں نہ سنبھال لے",
+          "فعل حال جاری کی صورت: فاعل مع am، is یا are اور فعل کی -ing حالت",
+          "اس کا معنی ابھی ہو رہا عمل ہے؛ استعمال تصویر یا منظر کی وضاحت"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Knowing the rule is not using it",
+        "ur": "اصول جاننا استعمال کرنا نہیں"
+      },
+      "points": {
+        "en": [
+          "Memorising a rule gives declarative knowledge, knowledge about the language",
+          "Using language in speech and writing needs procedural knowledge, knowing how",
+          "Speaking happens in real time and leaves no time to recall a rule",
+          "So the functional approach gives many chances to use the structure in meaning",
+          "It does not remove grammar; it changes the order and the purpose"
+        ],
+        "ur": [
+          "اصول یاد کرنا بیانی علم دیتا ہے، جو زبان کے بارے میں علم ہے",
+          "بول چال اور تحریر میں زبان استعمال کرنے کے لیے عملی علم درکار ہے",
+          "بول چال بر وقت ہوتی ہے اور اصول یاد کرنے کا وقت نہیں دیتی",
+          "اس لیے فعلی طریقہ بامعنی صورتوں میں ساخت استعمال کرنے کے وافر مواقع دیتا ہے",
+          "یہ گرائمر ختم نہیں کرتا، بلکہ اس کی ترتیب اور مقصد بدل دیتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Two ways to present a grammar point",
+        "ur": "گرائمر کا نکتہ پیش کرنے کے دو طریقے"
+      },
+      "points": {
+        "en": [
+          "Deductive presentation states the rule first, then gives examples",
+          "Inductive presentation gives examples first and pupils work out the rule",
+          "Both are useful; a good teacher chooses according to class, structure and time",
+          "Deductive is quick and suits a simple structure, older class or short lesson",
+          "Inductive builds understanding and curiosity but needs careful guidance"
+        ],
+        "ur": [
+          "استنباطی پیشکش میں پہلے اصول بیان ہوتا ہے، پھر مثالیں",
+          "استقرائی پیشکش میں پہلے مثالیں ہوتی ہیں اور طلبہ خود اصول نکالتے ہیں",
+          "دونوں مفید ہیں؛ اچھا استاد جماعت، ساخت اور وقت کے مطابق چنتا ہے",
+          "استنباطی تیز ہے اور آسان ساخت، بڑی عمر یا مختصر سبق کے لیے موزوں",
+          "استقرائی فہم اور تجسس بڑھاتی ہے لیکن محتاط رہنمائی مانگتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Deductive and inductive compared",
+        "ur": "استنباطی اور استقرائی کا تقابل"
+      },
+      "figure": "/img/figures/efpg-401/unit-04/fig-U4-2",
+      "caption": {
+        "en": "Starting point, pupils' first task, teacher's role, best use and a common risk.",
+        "ur": "شروعات کا نقطہ، طلبہ کا پہلا کام، استاد کا کردار، موزونیت اور عام خطرہ۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Practice from control to freedom",
+        "ur": "مشق پابندی سے آزادی تک"
+      },
+      "points": {
+        "en": [
+          "Practice moves along a path from control to freedom",
+          "Controlled practice keeps the structure fixed so pupils focus on accuracy",
+          "Meaningful practice asks pupils to use the structure for a purpose",
+          "A task gives primary focus to meaning and measures success by a non-linguistic outcome",
+          "A picture description pair task needs the grammar to find differences"
+        ],
+        "ur": [
+          "مشق پابندی سے آزادی کی راستے پر آگے بڑھتی ہے",
+          "محدود مشق ساخت کو طے شدہ رکھتی ہے تاکہ طلبہ درستگی پر توجہ دیں",
+          "بامعنی مشق طلبہ سے کسی مقصد کے لیے ساخت استعمال کرنے کو کہتی ہے",
+          "ٹاسک معنی پر بنیادی توجہ دیتا ہے اور کامیابی غیر لسانی حاصل سے جانچی جاتی ہے",
+          "تصویر کی وضاحت کا جوڑی کا کام فرق تلاش کرنے کے لیے گرائمر مانگتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "The path from rule to use",
+        "ur": "اصول سے استعمال تک کا راستہ"
+      },
+      "figure": "/img/figures/efpg-401/unit-04/fig-U4-3",
+      "caption": {
+        "en": "Notice the structure, understand form, meaning and use, practise, then use freely.",
+        "ur": "ساخت پر غور کرنا، صورت معنی اور استعمال سمجھنا، مشق، پھر آزاد استعمال۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "A lesson that puts meaning first",
+        "ur": "ایسا سبق جو معنی پہلے رکھتا ہے"
+      },
+      "points": {
+        "en": [
+          "Context first: the teacher describes a picture using the present continuous",
+          "Pupils notice the pattern and the teacher helps them state the rule",
+          "The teacher checks meaning and use with simple questions",
+          "Controlled practice follows, then a free task with a real outcome",
+          "The rule is taught, but as the last step in understanding, not the first"
+        ],
+        "ur": [
+          "پہلے سیاق: استاد تصویر کی وضاحت فعل حال جاری میں کرتا ہے",
+          "طلبہ نمونہ پر غور کرتے ہیں اور استاد اصول بیان کرنے میں مدد دیتا ہے",
+          "استاد آسان سوالات سے معنی اور استعمال کی جانچ کرتا ہے",
+          "پھر محدود مشق، اور آخر میں حقیقی نتیجے والا آزاد کام",
+          "اصول سکھایا جاتا ہے، لیکن فہم کے آخری مرحلے کے طور پر، پہلے کے طور پر نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "The functional approach in one view",
+        "ur": "فعلی طریقہ ایک نقطہ نظر میں"
+      },
+      "points": {
+        "en": [
+          "Grammar is a resource for making meaning, not a list of rules to memorise",
+          "Every grammar point has form, meaning and use; all three must be in place",
+          "Present deductively with the rule first or inductively with examples first",
+          "Practise from controlled exercises to meaningful communicative tasks",
+          "Saying a rule is not the same as using it"
+        ],
+        "ur": [
+          "گرائمر یاد کرنے والے اصولوں کی فہرست نہیں، مفہوم سازی کا وسیلہ ہے",
+          "ہر گرائمر کے نکتے کی صورت، معنی اور استعمال ہوتی ہے؛ تینوں موجود ہونے چاہیے",
+          "استنباطی انداز میں پہلے اصول، استقرائی انداز میں پہلے مثالیں",
+          "مشق محدود مشقوں سے بامعنی ابلاغی کاموں تک بڑھے",
+          "اصول کو زبانی دہرانا اسے استعمال کرنے جیسا نہیں"
+        ]
+      }
+    }
+  ]
+}
