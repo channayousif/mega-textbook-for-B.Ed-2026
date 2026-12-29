@@ -4,22 +4,22 @@ title: crew slides EFPG-401 unit 3
 stage: misc
 date: 2026-12-29
 surface: agent
-model: claude
+model: claude_crew
 feature: efpg-401
 branch: crew/efpg-401-u03-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/efpg-401/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/efpg-401/crew-efpg-401-u03-slides.misc.prompt.md
  - specs/studio/slides/efpg-401/unit-03.json
  - static/studio/slides/efpg-401/unit-03.en.pptx
  - static/studio/slides/efpg-401/unit-03.ur.pptx
- - history/prompts/efpg-401/crew-efpg-401-u03-slides.misc.prompt.md
 tests:
  - npm run check:content
 ---
@@ -62,24 +62,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the bilingual EFPG-401 Unit 3 slide deck (outline, English and Urdu .pptx) and its PHR, committed on the job branch.
+Added the bilingual EFPG-401 Unit 3 slide outline and its English and Urdu .pptx decks, plus the PHR, committed on the job branch.
 
 ## Outcome
 
-- Impact: slides for EFPG-401 Unit 3 by claude (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Impact: slides for EFPG-401 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual EFPG-401 Unit 3 slide deck (25-slide outline, English and Urdu .pptx) and its PHR, committed on the job branch.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything. The deck runs to 25 slides because six topics times a section and two points slides already passes the brief's ten to sixteen range; the outline note records this and the core-idea figure choices.
-- Pending / next owner: crew lead (auto-merge when CI is green, unless the commit touches a protected path).
+- Shipped / changed: Added the bilingual EFPG-401 Unit 3 slide outline and its English and Urdu .pptx decks, plus the PHR, committed on the job branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck's figure slides use fig-U3-2, fig-U3-4, fig-U3-5, fig-U3-7, fig-U3-9 and fig-U3-11; the remaining placed schematics stay in-text figures, as recorded in the outline note.
-  - No topic MDX or specs/content file was changed, so no gate evidence was regenerated.
+  - The deck's 25 slides exceed the brief's 10-16 range by design; the outline note documents the reason. Figure slides use fig-U3-2/4/5/7/9/11; the remaining placed schematics stay in-text figures.
+  - No unit MDX or specs/content file changed, so the next job still needs to run prepare-gate-evidence if it edits those files.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
