@@ -14,6 +14,8 @@
 //     Facebook Reels, TikTok and LinkedIn. A platform the teaser ledger already records is done.
 //   - Study Studio videos that are public or placed (specs/studio/<course>/media-unit-NN.json) are
 //     landscape lessons, so they go to Facebook (Page video) and LinkedIn.
+//   - licence lectures that are public (published_at in specs/studio/lectures/<key>/youtube.json) go to Facebook
+//     and LinkedIn; their Shorts (shorts.json) go to all four platforms.
 //   - content pack lessons and Shorts listed in a pack's links.json go out the same way.
 // TikTok's API only saves an inbox draft: the owner taps Post in the app.
 //
@@ -27,6 +29,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFile
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { outFile, publishedLectures, topicUrl } from '../media/lecture/youtube-package.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE = 'https://textbook.com.pk';
@@ -34,7 +37,7 @@ export const STATE_FILE = () => process.env.CROSSPOSTS_FILE || join(homedir(), '
 export const GAP_MS = 5 * 3600e3; // owner, 2026-12-12: at least five hours between posts on a platform
 export const SHORT_PLATFORMS = ['instagram', 'facebook', 'tiktok', 'linkedin'];
 export const LESSON_PLATFORMS = ['facebook', 'linkedin'];
-export const KEY_RE = /^(teaser|studio|pack):[a-z0-9#:-]+$/i;
+export const KEY_RE = /^(teaser|studio|pack|lecture):[a-z0-9#:-]+$/i;
 const MAX_TRIES = 3;
 const home = (p) => String(p ?? '').replace(/^~(?=\/)/, homedir());
 const readJson = (f, fallback) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return fallback; } };
@@ -58,11 +61,34 @@ export function videoCaption({ title, code, courseTitle, unit, youtubeId, url, l
   ].join('\n\n');
 }
 
+/** The caption for a licence lecture or one of its Shorts. Pure. */
+export function lectureCaption({ yt, script }, text = yt.share_text) {
+  const ur = script.language === 'ur';
+  return [ur ? script.title_ur : script.title_en, text, `${ur ? 'پورا موضوع مفت پڑھیں' : 'Read the full topic free'}: ${topicUrl(script)}`, '#TeachingLicence #TeacherEducation #textbookcompk'].join('\n\n');
+}
+
+/** A public lecture and its public Shorts as cross-post candidates. Pure apart from `exists`. */
+export function lectureCandidates({ key, lang, yt, script, shorts = [] }, exists = existsSync) {
+  const base = { done: [], course: 'LICENCE', locale: lang };
+  const own = { ...base, key: `lecture:${key}-${lang}`, kind: 'lesson', vertical: false, platforms: LESSON_PLATFORMS, file: outFile(key, 'master.mp4'), youtube_id: yt.youtube_id, title: script.title_ur, caption: lectureCaption({ yt, script }) };
+  const cut = shorts.filter((s) => s.youtube_id && s.published_at).map((s) => ({ ...base, key: `lecture:${key}-${s.id}-${lang}`, kind: 'short', vertical: true, platforms: SHORT_PLATFORMS,
+    file: outFile(key, `${s.id}.mp4`), youtube_id: s.youtube_id, title: s.title, caption: lectureCaption({ yt, script }, `${s.title}\nYouTube: https://youtu.be/${yt.youtube_id}`) }));
+  return [own, ...cut].filter((c) => exists(c.file));
+}
+
+/** Offer a lecture that has just turned public. It waits in the queue for the owner like every other video. */
+export async function offerLecture(p, { file = STATE_FILE() } = {}) {
+  const c = lectureCandidates(p);
+  if (!c.length) return `no video file for ${p.key} on this host; not queued`;
+  saveState(syncState(readState(file), c, new Date().toISOString()), file);
+  return `${c[0].key} is in the queue; it posts after "crew crosspost ${c[0].key}"`;
+}
+
 /**
  * Every video that may be cross-posted, from the repository ledgers. Pure apart from `exists`.
  * @returns {{key, kind, vertical, platforms, done, file, youtube_id, title, caption, course, locale}[]}
  */
-export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], courses = [], teaserMeta = () => null, exists = existsSync }) {
+export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], lectures = [], courses = [], teaserMeta = () => null, exists = existsSync }) {
   const course = (code) => courses.find((c) => c.code === code) ?? {};
   const out = [];
   for (const t of teasers) {
@@ -102,6 +128,7 @@ export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], c
         caption: videoCaption({ title, code, courseTitle: c.title_en ?? '', unit: p.unit, youtubeId: yid, url, locale: 'en' }) });
     }
   }
+  for (const l of lectures) out.push(...lectureCandidates(l, exists));
   return out.filter((x) => KEY_RE.test(x.key) && x.platforms.some((pl) => !x.done.includes(pl)));
 }
 
@@ -185,7 +212,8 @@ export async function repoCandidates() {
   }
   const { socialMeta, loadScript } = await import('../notebook-studio/teaser.mjs');
   const teaserMeta = (t) => { try { return socialMeta(loadScript(t.id), t.locale, 'instagram'); } catch { return null; } };
-  return candidatesFrom({ teasers, studioLedgers, packs, courses: courses(), teaserMeta });
+  const lectures = publishedLectures().map((l) => ({ ...l, shorts: readJson(join(sd, 'lectures', l.key, 'shorts.json'), {}).shorts ?? [] }));
+  return candidatesFrom({ teasers, studioLedgers, packs, lectures, courses: courses(), teaserMeta });
 }
 
 async function lastPacedPost(platform) {

@@ -11,6 +11,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { allLedgers } from './media-ledger.mjs';
+import { publishedLectures } from '../media/lecture/youtube-package.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const SITE = 'https://textbook.com.pk';
@@ -97,9 +98,26 @@ function teaserTitle(i, root) {
   const t = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).locales?.[i.locale]?.youtube_title : null;
   return clean(t ?? `${String(i.id).toUpperCase()} #Shorts`);
 }
+/** Public licence lectures (Feature 041) in the shape of a media ledger, so descriptions can link them. */
+export function lectureLedger(root = ROOT) {
+  const items = publishedLectures(join(root, 'specs', 'studio', 'lectures')).map(({ key, lang, yt }) => ({ key, kind: 'video', state: 'public', locale: lang, title: yt.title, youtube_id: yt.youtube_id }));
+  return { course: 'licence', items };
+}
+
+/** Public lectures to link from another licence video's description. */
+export const lectureLinks = (locale, { exclude = [], max = 3, root = ROOT } = {}) => videoLinks('licence', locale, { exclude, max, ledgers: [lectureLedger(root)] });
+
+/** A lecture's own description with links to the other public lectures, placed above its last line. */
+export function lectureDescription(yt, links) {
+  if (!links.length) return yt.description;
+  const at = yt.description.lastIndexOf('\n\nSubscribe:');
+  const list = `\n\n${T.ur.videos}\n${links.map((v) => `${v.title} | ${v.url}`).join('\n')}`;
+  return at < 0 ? yt.description + list : yt.description.slice(0, at) + list + yt.description.slice(at);
+}
+
 /** Published videos to link: same course and locale first (video before audio), then other teasers. */
 export function videoLinks(course, locale, { exclude = [], skipTeaserOf = null, teasers = true, max = 6, root = ROOT, ledgers } = {}) {
-  const all = ledgers ?? allLedgers(root);
+  const all = ledgers ?? [...allLedgers(root), lectureLedger(root)];
   const rows = [];
   for (const L of all) {
     for (const i of L.items ?? []) {

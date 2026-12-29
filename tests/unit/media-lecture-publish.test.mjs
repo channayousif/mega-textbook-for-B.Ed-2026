@@ -1,0 +1,170 @@
+// Feature 041, FR-14 and FR-15: what goes out with a lecture, without the network.
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { begin, get } from '../../scripts/media/actions.mjs';
+import { Hold, once, ownComment, ownTrack, publishGate } from '../../scripts/media/youtube.mjs';
+import { keyFacts, playlistMeta, afterUpload } from '../../scripts/media/playlists.mjs';
+import { clock, lectureGate, packageDigest, packageProblems, parseKey, pauseQuestions, srtProblems } from '../../scripts/media/lecture/youtube-package.mjs';
+import { runSteps, steps, studioSteps } from '../../scripts/media/lecture/after-publish.mjs';
+import { Handoff, handoffText, pageProblem, realtimeFrom } from '../../scripts/media/lecture/studio.mjs';
+import { approveLecture, withdrawLecture } from '../../scripts/crew/media.mjs';
+import { KEY_RE, lectureCandidates } from '../../scripts/social/crossposts.mjs';
+import { lectureDescription } from '../../scripts/notebook-studio/describe.mjs';
+
+const read = (f) => JSON.parse(readFileSync(new URL(`../../specs/studio/lectures/c06-1/${f}`, import.meta.url), 'utf8'));
+const yt = read('youtube.json'); const script = read('script.json');
+const K = 'lecture-c06-1-ur';
+const pkg = (over = {}) => ({ key: 'c06-1', lang: 'ur', yt: { ...yt, ...over }, script, srt: null, digest: packageDigest({ ...yt, ...over }), problems: [] });
+const srt = (cues) => cues.map(([a, b, t], i) => `${i + 1}\n00:00:${a} --> 00:00:${b}\n${t}\n`).join('\n');
+const tiny = { sections: [{ id: 'a', lines: [{ id: '1', say: 'پہلا جملہ۔ دوسرا جملہ۔' }] }] };
+
+let dir; const env = { ...process.env };
+beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'publish-')); process.env.MEGA_BOOK_ACTIONS_FILE = join(dir, 'actions.json'); process.env.MEGA_BOOK_MEDIA_PACING_FILE = join(dir, 'pacing.json'); process.env.CREW_STATE_DIR = dir; });
+afterEach(() => { rmSync(dir, { recursive: true, force: true }); process.env = { ...env }; vi.restoreAllMocks(); });
+
+describe('the texts that go out with a lecture', () => {
+  it('C06-1 is complete and its comment asks a question of the script', () => {
+    expect(packageProblems(yt, { script })).toEqual([]);
+    expect(pauseQuestions(script)).toContain('کیا رہ گیا تھا؟');
+  });
+  it('names each thing that is missing or wrong', () => {
+    const bad = (over) => packageProblems({ ...yt, ...over }, { script }).join('\n');
+    expect(bad({ pinned_comment: 'سوال؟' })).toMatch(/topic link[\s\S]*pause section/);
+    expect(bad({ community_poll: { question: 'x؟', options: ['ایک'] } })).toMatch(/2 to 4 options/);
+    expect(bad({ community_poll: { question: 'x؟', options: ['ا'.repeat(66), 'ب'] } })).toMatch(/65 characters/);
+    expect(bad({ share_text: 'دیکھیں' })).toMatch(/video link/);
+    expect(bad({ cards: [{ at: '09:00', youtube_id: 'x' }] })).toMatch(/time in the video[\s\S]*youtube_id and why/);
+    expect(bad({ end_screen: { ...yt.end_screen, start: '05:00' } })).toMatch(/last 5 to 20 seconds/);
+    expect(bad({ thumbnails: [{ file: 'a.jpg', sha256: 'a'.repeat(64), text: 'پہلی' }, { file: 'b.jpg', sha256: 'b'.repeat(64), text: 'ایک دو تین چار پانچ' }] })).toMatch(/more than 4 words/);
+  });
+  it('compares the subtitles with the script word by word', () => {
+    expect(srtProblems(srt([['00,000', '02,000', 'پہلا جملہ۔'], ['01,980', '04,000', 'دوسرا جملہ۔']]), tiny, 4)).toEqual([]);
+    expect(srtProblems(srt([['00,000', '02,000', 'پہلا جملہ۔']]), tiny, 4)[0]).toMatch(/leave the script at word 3/);
+    expect(srtProblems(srt([['00,000', '02,000', 'پہلا جملہ۔'], ['01,000', '09,000', 'دوسرا جملہ۔']]), tiny, 4)).toHaveLength(2);
+    expect(packageProblems(yt, { script, srt: 'other' }).join()).toMatch(/not the one that was read/);
+  });
+  it('reads keys and times', () => {
+    expect(parseKey('lecture-c06-1-short-01-ur')).toEqual({ key: 'c06-1', short: 'short-01', lang: 'ur' });
+    expect(parseKey('efmp-301-ur')).toBeNull();
+    expect([clock('05:32'), clock('1:00:05'), clock('5')]).toEqual([332, 3605, null]);
+  });
+});
+
+describe('the owner\'s yes', () => {
+  it('is tied to the exact texts and the exact video', () => {
+    const a = {}; const p = pkg();
+    expect(lectureGate(a, K, { digest: p.digest, youtube_id: yt.youtube_id }).ok).toBe(false);
+    approveLecture(a, K, { pkg: p, via: 'discord', at: 'x' });
+    expect(publishGate(a, { lecture: K, digest: p.digest }, yt.youtube_id)).toEqual({ ok: true, key: `lecture:${K}` });
+    expect(publishGate(a, { lecture: K, digest: p.digest }, 'other').ok).toBe(false);
+    const changed = pkg({ pinned_comment: `${yt.pinned_comment} ` });
+    expect(lectureGate(a, K, { digest: changed.digest, youtube_id: yt.youtube_id }).why).toMatch(/changed after/);
+    expect(withdrawLecture(a, K, 'wait', { via: 'cli', at: 'y' })).toMatch(/took back/);
+    expect(lectureGate(a, K, { digest: p.digest, youtube_id: yt.youtube_id }).ok).toBe(false);
+  });
+  it('cannot be given to a package with problems', () => {
+    expect(() => approveLecture({}, K, { pkg: { ...pkg(), problems: ['x: missing'] } })).toThrow(/not ready/);
+  });
+});
+
+describe('an outward change happens once', () => {
+  const free = async () => null;
+  it('records what YouTube already has instead of sending it again', async () => {
+    const call = vi.fn();
+    const r = await once('youtube.captions', `${K}:ur`, {}, { find: async () => ({ caption_id: 'c1' }), call, wait: free });
+    expect(r).toEqual({ state: 'found', outcome: { caption_id: 'c1' } }); expect(call).not.toHaveBeenCalled();
+    expect((await once('youtube.captions', `${K}:ur`, {}, { find: vi.fn(), call, wait: free })).state).toBe('done');
+    expect(call).not.toHaveBeenCalled();
+  });
+  it('sends once, and a second run does nothing', async () => {
+    const call = vi.fn(async () => ({ comment_id: 'x' })); const o = { find: async () => null, call, wait: free };
+    expect((await once('youtube.comment', K, {}, o)).state).toBe('new');
+    expect((await once('youtube.comment', K, {}, o)).state).toBe('done');
+    expect(call).toHaveBeenCalledTimes(1);
+  });
+  it('waits after an attempt that never reported back, then looks before trying again', async () => {
+    begin('youtube.comment', K, {}); const call = vi.fn(async () => ({ comment_id: 'x' })); const o = { find: async () => null, call, wait: free };
+    await expect(once('youtube.comment', K, {}, o)).rejects.toThrow(Hold);
+    expect((await once('youtube.comment', K, {}, { ...o, nowMs: Date.now() + 3600e3 })).state).toBe('new');
+  });
+  it('a refusal or a step that was never sent can be retried; a broken connection stays unknown', async () => {
+    const run = (key, e) => once('youtube.comment', key, {}, { find: async () => null, call: async () => { throw e; }, wait: free }).catch(() => get(`youtube.comment:${key}`).state);
+    expect(await run('a', new Error('POST /commentThreads -> 403 no'))).toBe('failed');
+    expect(await run('b', new Handoff('x'))).toBe('failed');
+    expect(await run('c', new Handoff('x', { unsent: false }))).toBe('intent');
+    expect(await run('d', new Error('socket closed'))).toBe('intent');
+  });
+  it('a pacing hold sends nothing and writes nothing', async () => {
+    const call = vi.fn();
+    await expect(once('youtube.comment', K, {}, { find: async () => null, call, wait: async () => 'paced: later' })).rejects.toThrow(Hold);
+    expect(call).not.toHaveBeenCalled(); expect(get(`youtube.comment:${K}`)).toBeNull();
+  });
+  it('YouTube\'s automatic captions do not count as ours, and only the channel\'s comment does', () => {
+    const t = (trackKind, language) => ({ id: trackKind, snippet: { trackKind, language } });
+    expect(ownTrack([t('asr', 'ur')], 'ur')).toBeNull();
+    expect(ownTrack([t('asr', 'hi'), t('standard', 'ur')], 'ur').id).toBe('standard');
+    const c = (who, textOriginal) => ({ snippet: { topLevelComment: { snippet: { authorChannelId: { value: who }, textOriginal } } } });
+    expect(ownComment([c('UCother', 'a b')], 'a b')).toBeNull();
+    expect(ownComment([c('UC7cQfkGkdNABCiyjmV5ZaFQ', 'a\n b')], 'a b')).not.toBeNull();
+  });
+});
+
+describe('the publish hour', () => {
+  const doors = (over = {}) => ({ videoStatus: async () => ({ privacyStatus: 'public' }), publish: vi.fn(async () => 'published'), lecturePlaylist: async () => 'ok', captions: async () => 'ok', comment: vi.fn(async () => 'ok'), refresh: async () => 'ok', queue: async () => 'ok', ...over });
+  it('runs in the planned order and does not publish a video that is already public', async () => {
+    const d = doors(); const out = [];
+    expect(await runSteps(steps(pkg({ refresh_descriptions: ['licence-c-ur'] }), d), (x) => out.push(x))).toEqual({ failed: 0 });
+    expect(out.map((x) => x.split(':')[0])).toEqual(['public', 'playlist', 'captions', 'comment', 'description of licence-c-ur', 'cross-posts']);
+    expect(d.publish).not.toHaveBeenCalled();
+  });
+  it('sends nothing more when the video could not be made public', async () => {
+    const d = doors({ videoStatus: async () => ({ privacyStatus: 'unlisted' }), publish: async () => { throw new Error('refused: no yes'); } });
+    expect(await runSteps(steps(pkg(), d), () => {})).toEqual({ failed: 1 }); expect(d.comment).not.toHaveBeenCalled();
+  });
+  it('stops at a hold, but goes on after another step fails', async () => {
+    const held = doors({ captions: async () => { throw new Hold('later'); } });
+    expect((await runSteps(steps(pkg(), held), () => {})).held).toBe('captions'); expect(held.comment).not.toHaveBeenCalled();
+    const broken = doors({ captions: async () => { throw new Error('x'); } });
+    expect(await runSteps(steps(pkg(), broken), () => {})).toEqual({ failed: 1 }); expect(broken.comment).toHaveBeenCalled();
+  });
+  it('lists only the Studio steps the lecture needs', () => {
+    expect(studioSteps({ ...yt, cards: [], thumbnails: [] }, 'c06-1').map((s) => s.step)).toEqual(['pin', 'poll', 'end-screen', 'realtime']);
+    expect(studioSteps({ ...yt, cards: [{ at: '00:10', youtube_id: 'x' }], thumbnails: [{}, {}] }, 'c06-1').map((s) => s.step)).toContain('compare');
+  });
+});
+
+describe('playlist, cross-posts and links', () => {
+  it('knows a lecture key and leaves the playlist until the video is public', async () => {
+    expect(keyFacts(K)).toEqual({ code: 'LICENCE-LECTURES', lang: 'ur' });
+    expect(playlistMeta('LICENCE-LECTURES', 'ur', []).title).toBe('Teaching Licence lectures (Urdu)');
+    expect(await afterUpload(K, 'abc')).toMatch(/waits until the video is public/);
+  });
+  it('offers the lecture to Facebook and LinkedIn, and a public Short to all four', () => {
+    const c = lectureCandidates({ key: 'c06-1', lang: 'ur', yt, script, shorts: [{ id: 'short-01', title: 't', youtube_id: 'abc', published_at: 'x' }, { id: 'short-02', title: 't' }] }, () => true);
+    expect(c.map((x) => x.key)).toEqual(['lecture:c06-1-ur', 'lecture:c06-1-short-01-ur']);
+    expect(c[0].platforms).toEqual(['facebook', 'linkedin']); expect(c[1].platforms).toHaveLength(4);
+    expect(c.every((x) => KEY_RE.test(x.key))).toBe(true);
+  });
+  it('puts links to other lectures above the last line of a description', () => {
+    const d = lectureDescription({ description: 'a\n\nSubscribe: x' }, [{ title: 't', url: 'u' }]);
+    expect(d).toMatch(/^a\n\n▶️[^\n]*\nt \| u\n\nSubscribe: x$/);
+    expect(lectureDescription({ description: 'a' }, [])).toBe('a');
+  });
+});
+
+describe('YouTube Studio on the davinci desktop', () => {
+  it('stops for a sign-in or a check, never on a normal page', () => {
+    expect(pageProblem({ url: 'https://accounts.google.com/v3/signin' })).toMatch(/sign-in/);
+    expect(pageProblem({ text: 'Verify it’s you' })).toMatch(/check/);
+    expect(pageProblem({ url: 'https://studio.youtube.com/video/x/edit', text: 'Video details' })).toBeNull();
+  });
+  it('tells the owner what to do and how to record it', () => {
+    expect(handoffText('pin', 'c06-1', 'no "Pin" control', '/p.png')).toMatch(/VNC[\s\S]*\/p\.png[\s\S]*studio\.mjs done pin c06-1/);
+  });
+  it('reads the overview cards', () => {
+    expect(realtimeFrom(['Impressions Since published 200', 'Click-through rate Since published 5.0%', 'How viewers found this video Views Browse 60%'])).toMatchObject({ impressions: '200', click_through_rate: '5.0%', sources: ['How viewers found this video Views Browse 60%'] });
+  });
+});
+

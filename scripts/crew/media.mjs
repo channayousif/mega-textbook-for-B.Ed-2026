@@ -300,6 +300,25 @@ export function approvePublish(approvals, key, { item, via, at }) {
 }
 
 /**
+ * `crew publish lecture-<key>-<lang>` (Feature 041, FR-14): the owner watched the lecture and read what goes out
+ * with it. The yes covers making it public and the drafted comment, poll, subtitles, end screen and thumbnails,
+ * and is tied to their digest, so a changed text needs a new yes. Nothing runs by itself: the lecture session
+ * runs `after-publish.mjs run`. `crew reject` with a note takes the yes back.
+ */
+export function approveLecture(approvals, key, { pkg, via, at }) {
+  if (pkg.problems.length) throw new Error(`${key} is not ready: ${pkg.problems.join('; ')}`);
+  if (!pkg.yt.youtube_id) throw new Error(`${key} is not uploaded yet`);
+  (approvals.lectures ??= {})[key] = { at, via, youtube_id: pkg.yt.youtube_id, sha256: pkg.digest };
+  return `recorded your yes for ${key} (https://youtu.be/${pkg.yt.youtube_id}, texts ${pkg.digest.slice(0, 12)}): public, comment, poll, subtitles, end screen. It goes out with after-publish.mjs run ${pkg.key}`;
+}
+export function withdrawLecture(approvals, key, note, { via, at }) {
+  if (!note) throw new Error('usage: crew reject <lecture key> <what must change>');
+  delete approvals.lectures?.[key];
+  (approvals.lectureRejects ??= {})[key] = { note, at, via };
+  return `took back the yes for ${key}. Steps already sent stay as they are; your note is kept`;
+}
+
+/**
  * `crew approve-studio <course> <unit> [except <key>...]`: the owner watched the private Study Studio
  * items of a unit (the spot-check, studio-media step 9). Items named after `except` stay private
  * and are blocked for a redo with `crew reject-studio`.

@@ -10,5 +10,34 @@
   "video_language": "ur",
   "made_for_kids": false,
   "contains_synthetic_media": true,
-  "master_sha256": "2d1480005a482f329f2ae6c3bfc90590cdecc6d4ebcc2f2a826dcf559a2f37d9"
+  "master_sha256": "2d1480005a482f329f2ae6c3bfc90590cdecc6d4ebcc2f2a826dcf559a2f37d9",
+  "published_at": "2026-12-29T07:31:35Z",
+  "duration_s": 351.7,
+  "pinned_comment": "ایک استاد نے پیر کو بتایا کہ کاپیاں کیسے جمع کرانی ہیں۔ جمعرات کو پھر شور مچ گیا۔ کیا رہ گیا تھا؟\n\nاپنا جواب نیچے لکھیں۔ اور یہ بھی بتائیں کہ آپ نے اپنی جماعت میں کون سا معمول آزمایا۔\n\nپورا موضوع اور مشق کے سوال، مفت:\nhttps://textbook.com.pk/licence/pedagogy/c-classroom-management/routines-schedules-time/",
+  "community_poll": {
+    "question": "گھنٹی بجتی ہے، اور بچے بغیر کہے قطار بنا لیتے ہیں۔ یہ قاعدہ ہے، طریقہ ہے، یا معمول؟",
+    "options": [
+      "قاعدہ (rule)",
+      "طریقہ (procedure)",
+      "معمول (routine)"
+    ]
+  },
+  "share_text": "سبق شروع ہونے سے پہلے ہی وقت کہاں چلا جاتا ہے؟ چھ منٹ کی یہ ویڈیو دیکھیں: https://youtu.be/tR4fSH7tA0o",
+  "cards": [],
+  "end_screen": {
+    "start": "05:32",
+    "video": "best_for_viewer",
+    "playlist": null,
+    "subscribe": true,
+    "template": "1 video, 1 subscribe",
+    "position": 2,
+    "why": "top corners: the card and the presenter keep the middle and the lower left; no playlist until it holds a second lecture"
+  },
+  "captions": {
+    "lang": "ur",
+    "sha256": "702b78a8bfc8d512e04f19a1814d50425d52e140886ae18f28f533aa2adc44bb",
+    "note": "Same words as the script. The voice leaves out \"خود سے\" (line 9) and \"یا design\" (line 29) and adds a \"صرف\" (line 30); accepted by the owner, 2026-12-28"
+  },
+  "thumbnails": [],
+  "refresh_descriptions": []
 }
