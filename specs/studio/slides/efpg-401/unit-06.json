@@ -1,0 +1,369 @@
+{
+  "course": "EFPG-401",
+  "unit": 6,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "A.V. Aids in Teaching of English",
+    "ur": "انگریزی کی تدریس میں سمعی و بصری وسائل"
+  },
+  "subtitle": {
+    "en": "EFPG-401 Teaching of English, Unit 6",
+    "ur": "EFPG-401 انگریزی کی تدریس، یونٹ 6"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 6.1: Why AV aids matter",
+        "ur": "موضوع 6.1: سمعی و بصری وسائل کیوں اہم ہیں"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What counts as an audio-visual aid",
+        "ur": "سمعی و بصری وسیلہ کیا ہے"
+      },
+      "points": {
+        "en": [
+          "Any picture, object, sound, video or projection that helps pupils understand a lesson.",
+          "\"Audio\" is everything pupils hear; \"visual\" is everything they see.",
+          "It is a mistake to think that aids need money and electricity.",
+          "A chart on brown paper, a flash card or a real mango costs almost nothing."
+        ],
+        "ur": [
+          "کوئی بھی تصویر، شے، آواز، ویڈیو یا پردے پر دکھائی جانے والی چیز جو سبق سمجھنے میں مدد دے۔",
+          "\"سمعی\" وہ سب کچھ ہے جو شاگرد سنتے ہیں، اور \"بصری\" وہ سب کچھ جو وہ دیکھتے ہیں۔",
+          "یہ سمجھنا غلط ہے کہ ان وسائل کے لیے پیسہ اور بجلی چاہیے۔",
+          "بھورے کاغذ کا چارٹ، فلش کارڈ یا ایک اصلی آم تقریباً مفت ہوتا ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Four benefits of an aid",
+        "ur": "وسیلے کے چار فائدے"
+      },
+      "figure": "/img/figures/efpg-401/unit-06/fig-U6-1",
+      "caption": {
+        "en": "Audio-visual aids help with attention, meaning, memory and participation.",
+        "ur": "سمعی و بصری وسائل توجہ، معنی، یادداشت اور شرکت میں مدد دیتے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "How an aid helps learning",
+        "ur": "وسیلہ سیکھنے میں کیسے مدد دیتا ہے"
+      },
+      "points": {
+        "en": [
+          "Attention: a picture or real object is more interesting than words on a board.",
+          "Meaning: a new English word is tied to a thing the pupil can see.",
+          "Memory: the picture or object helps the pupil recall the word later.",
+          "Participation: pupils want to point, hold the object and answer."
+        ],
+        "ur": [
+          "توجہ: تصویر یا اصلی چیز تختے پر لکھے الفاظ سے زیادہ دلچسپ ہوتی ہے۔",
+          "معنی: نیا انگریزی لفظ اس چیز سے جڑتا ہے جو شاگرد دیکھ سکتا ہے۔",
+          "یادداشت: تصویر یا چیز بعد میں لفظ یاد کرنے کا سہارا بنتی ہے۔",
+          "شرکت: شاگرد اشارہ کرنا، چیز تھامنا اور جواب دینا چاہتے ہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 6.2: Charts, pictures, flash cards and real objects",
+        "ur": "موضوع 6.2: چارٹ، تصاویر، فلش کارڈ اور حقیقی اشیاء"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Five low-cost aids",
+        "ur": "پانچ کم خرچ وسائل"
+      },
+      "points": {
+        "en": [
+          "Charts, models, pictures, flash cards, and toys and real objects.",
+          "They need no plug or screen, so they suit crowded classrooms without electricity.",
+          "A chart lets the whole class look at one thing while it practises.",
+          "Real objects are the strongest aid: pupils can hold, smell and describe them.",
+          "An aid matches how hard the idea is, not how old the pupil is."
+        ],
+        "ur": [
+          "چارٹ، ماڈل، تصاویر، فلش کارڈ، اور کھلونے اور اصلی چیزیں۔",
+          "انہیں پلگ یا اسکرین نہیں چاہیے، اس لیے یہ بجلی کے بغیر بھری کلاس کے لیے موزوں ہیں۔",
+          "چارٹ پوری کلاس کو مشق کے دوران ایک ہی چیز دکھاتا ہے۔",
+          "اصلی چیزیں سب سے مضبوط وسیلہ ہیں: شاگرد انہیں تھام، سونگھ اور بیان کر سکتے ہیں۔",
+          "وسیلہ خیال کی مشکل کے مطابق ہوتا ہے، شاگرد کی عمر کے مطابق نہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Teaching new words with flash cards",
+        "ur": "فلش کارڈ سے نئے الفاظ سکھانا"
+      },
+      "points": {
+        "en": [
+          "Show the picture and ask what it is before saying the English word.",
+          "Say the word clearly twice while pointing to the picture.",
+          "Have the class, then a few pupils, repeat it.",
+          "Ask a question so that pupils use the word in a sentence.",
+          "Review the cards at the start of the next lesson."
+        ],
+        "ur": [
+          "تصویر دکھائیں اور انگریزی لفظ بتانے سے پہلے پوچھیں کہ یہ کیا ہے۔",
+          "تصویر کی طرف اشارہ کرتے ہوئے لفظ دو بار صاف صاف کہیں۔",
+          "پہلے پوری کلاس سے، پھر چند شاگردوں سے لفظ دہرائیں۔",
+          "ایسا سوال پوچھیں کہ شاگرد لفظ کو جملے میں استعمال کریں۔",
+          "اگلے سبق کے شروع میں کارڈ دوبارہ دکھا کر دہرائی کریں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "The flash-card routine",
+        "ur": "فلش کارڈ کی مشق"
+      },
+      "figure": "/img/figures/efpg-401/unit-06/fig-U6-4",
+      "caption": {
+        "en": "Show, say, repeat, use in a sentence, and review the next day.",
+        "ur": "دکھائیں، کہیں، دہرائیں، جملے میں استعمال کریں، اور اگلے دن دوبارہ دیکھیں۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 6.3: Radio, audio players and the language laboratory",
+        "ur": "موضوع 6.3: ریڈیو، آڈیو پلیئر اور زبان لیبارٹری"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Hearing English from other voices",
+        "ur": "دوسری آوازوں سے انگریزی سننا"
+      },
+      "points": {
+        "en": [
+          "An audio aid is anything pupils hear other than the live voice of the teacher.",
+          "Radio brings natural English at normal speed and needs only batteries.",
+          "A radio broadcast cannot be paused, so keep the task simple.",
+          "A phone or speaker can repeat one sentence as often as pupils need."
+        ],
+        "ur": [
+          "سمعی وسیلہ استاد کی براہ راست آواز کے علاوہ سنائی دینے والی کوئی بھی چیز ہے۔",
+          "ریڈیو قدرتی رفتار کی اصلی انگریزی سناتا ہے اور اسے صرف بیٹری چاہیے۔",
+          "ریڈیو نشریات کو روکا نہیں جا سکتا، اس لیے کام سادہ رکھیں۔",
+          "فون یا اسپیکر ایک جملہ شاگردوں کی ضرورت کے مطابق بار بار سنا سکتا ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "One aid, one clear job",
+        "ur": "ایک وسیلہ، ایک واضح کام"
+      },
+      "points": {
+        "en": [
+          "More aids in one lesson do not mean better learning.",
+          "Before listening: show a picture, ask questions and give the task.",
+          "While listening: play for the main idea, then again for a detail.",
+          "After listening: compare in pairs, confirm answers and speak."
+        ],
+        "ur": [
+          "ایک سبق میں زیادہ وسائل کا مطلب بہتر سیکھنا نہیں۔",
+          "سننے سے پہلے: تصویر دکھائیں، سوال پوچھیں اور کام بتائیں۔",
+          "سنتے وقت: پہلے مرکزی خیال کے لیے، پھر تفصیل کے لیے چلائیں۔",
+          "سننے کے بعد: ساتھی سے موازنہ کریں، جواب پکے کریں اور بولیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Inside a language laboratory",
+        "ur": "زبان لیبارٹری کے اندر"
+      },
+      "figure": "/img/figures/efpg-401/unit-06/fig-U6-6",
+      "caption": {
+        "en": "From the console the teacher can hear and speak to one pupil or the whole room.",
+        "ur": "استاد کنسول سے ایک شاگرد یا پورے کمرے کو سن اور ان سے بات کر سکتا ہے۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 6.4: Television, video and film",
+        "ur": "موضوع 6.4: ٹیلی وژن، ویڈیو اور فلم"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "What video adds",
+        "ur": "ویڈیو سے کیا ملتا ہے"
+      },
+      "points": {
+        "en": [
+          "Pupils see the situation while they hear the English that belongs to it.",
+          "Faces, gestures and tone help pupils guess meaning.",
+          "Showing a video is not teaching on its own; it is entertainment.",
+          "Give a reason to watch, check understanding and ask pupils to use the language."
+        ],
+        "ur": [
+          "شاگرد منظر دیکھتے ہوئے اس سے متعلق انگریزی سنتے ہیں۔",
+          "چہرے کے تاثرات، اشارے اور لہجہ معنی کا اندازہ لگانے میں مدد دیتے ہیں۔",
+          "صرف ویڈیو دکھانا تدریس نہیں؛ یہ محض تفریح ہے۔",
+          "دیکھنے کی وجہ دیں، سمجھ جانچیں اور شاگردوں سے زبان استعمال کروائیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Five stages of a video lesson",
+        "ur": "ویڈیو سبق کے پانچ مراحل"
+      },
+      "points": {
+        "en": [
+          "Preview: show a still or ask a question, and pre-teach one or two words.",
+          "Watch: play a short clip, ideally under three minutes.",
+          "Check: ask about the main idea and then about a detail.",
+          "Discuss: ask a question that has no single right answer.",
+          "Follow up: a speaking or writing task using the language of the clip."
+        ],
+        "ur": [
+          "پہلے: تصویر دکھائیں یا سوال پوچھیں، اور ایک دو الفاظ پہلے سکھائیں۔",
+          "دیکھیں: مختصر کلپ چلائیں، بہتر ہے کہ تین منٹ سے کم ہو۔",
+          "جانچ: پہلے مرکزی خیال اور پھر تفصیل کے بارے میں پوچھیں۔",
+          "بحث: ایسا سوال پوچھیں جس کا کوئی ایک درست جواب نہ ہو۔",
+          "بعد میں: کلپ کی زبان والا بولنے یا لکھنے کا کام دیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "The video lesson sequence",
+        "ur": "ویڈیو سبق کی ترتیب"
+      },
+      "figure": "/img/figures/efpg-401/unit-06/fig-U6-7",
+      "caption": {
+        "en": "Preview task, watch, check, discuss and follow up, then the next clip.",
+        "ur": "پہلے کا کام، دیکھنا، جانچ، بحث اور بعد کی سرگرمی، پھر اگلی کلپ۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 5,
+      "title": {
+        "en": "Topic 6.5: Projected aids",
+        "ur": "موضوع 6.5: پروجیکٹڈ وسائل"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "Four projected aids",
+        "ur": "چار پروجیکٹڈ وسائل"
+      },
+      "points": {
+        "en": [
+          "Slides show single images; a filmstrip shows pictures in a fixed order.",
+          "The overhead projector needs no computer, and you can write on it in class.",
+          "The multimedia projector shows slides, pictures and video.",
+          "It depends on electricity, a screen and a device to play from."
+        ],
+        "ur": [
+          "سلائیڈ ایک ایک تصویر دکھاتی ہے؛ فلم اسٹرپ مقررہ ترتیب میں تصاویر دکھاتی ہے۔",
+          "اوور ہیڈ پروجیکٹر کو کمپیوٹر نہیں چاہیے اور سبق کے دوران اس پر لکھ سکتے ہیں۔",
+          "ملٹی میڈیا پروجیکٹر سلائیڈ، تصاویر اور ویڈیو دکھاتا ہے۔",
+          "اس کے لیے بجلی، پردہ اور سلائیڈ چلانے کا آلہ چاہیے۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "Clear slides and sensible choices",
+        "ur": "صاف سلائیڈ اور سوچا سمجھا انتخاب"
+      },
+      "points": {
+        "en": [
+          "A clear slide has one idea, a few words and one picture.",
+          "A crowded slide makes pupils read instead of listen.",
+          "Rule of thumb: six words and one picture; if you need more, use two slides.",
+          "Use the aid the school has and you can use well; a chart also works."
+        ],
+        "ur": [
+          "صاف سلائیڈ میں ایک خیال، چند الفاظ اور ایک تصویر ہوتی ہے۔",
+          "بھری ہوئی سلائیڈ شاگردوں کو سننے کے بجائے پڑھنے پر لگا دیتی ہے۔",
+          "عام اصول: چھ الفاظ اور ایک تصویر؛ زیادہ چاہیے تو دو سلائیڈیں بنائیں۔",
+          "وہ وسیلہ چنیں جو اسکول میں ہو اور آپ اچھی طرح چلا سکیں؛ چارٹ بھی چلے گا۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 5,
+      "title": {
+        "en": "Clear slide or crowded slide",
+        "ur": "صاف سلائیڈ یا بھری ہوئی سلائیڈ"
+      },
+      "figure": "/img/figures/efpg-401/unit-06/fig-U6-10",
+      "caption": {
+        "en": "One idea, few words and a picture work better than long sentences.",
+        "ur": "ایک خیال، چند الفاظ اور ایک تصویر لمبے جملوں سے بہتر ہیں۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Summary: aids that make English real",
+        "ur": "خلاصہ: انگریزی کو حقیقی بنانے والے وسائل"
+      },
+      "points": {
+        "en": [
+          "Aids hold attention, build meaning, support memory and invite participation.",
+          "Low-cost charts, flash cards and real objects need no electricity.",
+          "Recordings give pupils other voices: give each recording one clear job.",
+          "A video teaches only with a preview, a check, a discussion and a follow-up.",
+          "Projected aids share one rule: one idea, a few words and one picture."
+        ],
+        "ur": [
+          "وسائل توجہ کھینچتے، معنی بناتے، یادداشت کو سہارا دیتے اور شرکت بڑھاتے ہیں۔",
+          "کم خرچ چارٹ، فلش کارڈ اور اصلی چیزوں کو بجلی نہیں چاہیے۔",
+          "ریکارڈنگ شاگردوں کو دوسری آوازیں سناتی ہے: ہر ریکارڈنگ کو ایک واضح کام دیں۔",
+          "ویڈیو تب سکھاتی ہے جب پہلے کا کام، جانچ، بحث اور بعد کی سرگرمی ہو۔",
+          "پروجیکٹڈ وسائل کا ایک ہی اصول ہے: ایک خیال، چند الفاظ اور ایک تصویر۔"
+        ]
+      }
+    }
+  ]
+}
