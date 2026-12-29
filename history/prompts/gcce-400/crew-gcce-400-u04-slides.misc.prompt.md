@@ -2,7 +2,7 @@
 id: crew-gcce-400-u04-slides
 title: crew slides GCCE-400 unit 4
 stage: misc
-date: 2026-12-30
+date: 2026-12-29
 surface: agent
 model: claude_crew
 feature: gcce-400
@@ -62,25 +62,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the GCCE-400 Unit 4 bilingual slide outline and its English and Urdu .pptx exports, with the PHR, all content gates passing.
+Added the GCCE-400 Unit 4 bilingual slide outline plus English and Urdu PowerPoint exports, with a PHR, all content gates passing, committed on crew/gcce-400-u04-slides.
 
 ## Outcome
 
 - Impact: slides for GCCE-400 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GCCE-400 Unit 4 bilingual slide outline and its English and Urdu .pptx exports, with the PHR, all content gates passing.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything.
-- Pending / next owner: crew lead.
+- Shipped / changed: Added the GCCE-400 Unit 4 bilingual slide outline plus English and Urdu PowerPoint exports, with a PHR, all content gates passing, committed on crew/gcce-400-u04-slides.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck reuses five placed schematics (fig-U4-1 to fig-U4-5) as figure slides; the unit banner illustration fig-U4-6 is not used.
-  - The open render-inspect findings from the repair job are unchanged; this job added no content to the unit.
-- Paperclip issues affected: none.
+  - The deck reuses the five placed schematics; the unit banner illustration fig-U4-6 is intentionally absent.
+  - The open render-inspect item from the repair job (lazy loading of fig-U4-2/4/5 against a redeployed SHA) is unchanged and still belongs to the review job.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
