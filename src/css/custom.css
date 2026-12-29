@@ -414,6 +414,28 @@ html[data-theme='dark'] .answer-note > summary {
   color: var(--ifm-color-emphasis-700);
 }
 
+/* Licence practice pages: write a CRQ/ERQ answer and self-score it (src/components/CrqWorkspace.tsx). */
+.crq-workspace { margin: 0.75rem 0 1.5rem; }
+.crq-workspace__answer .answer-note__text { min-height: 10rem; }
+.crq-workspace__intro { margin: 0.5rem 0; font-size: 0.95em; }
+.crq-workspace__scroll { overflow-x: auto; }
+.crq-workspace__table { display: table; width: 100%; margin: 0.25rem 0 0.5rem; font-size: 0.95em; }
+.crq-workspace__part > th { text-align: start; background: var(--ifm-color-emphasis-100); }
+.crq-workspace__marks { white-space: nowrap; }
+.crq-workspace__score {
+  width: 4.5rem;
+  min-height: 36px;
+  padding: 0.2rem 0.4rem;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+}
+.crq-workspace__max { color: var(--ifm-color-emphasis-700); }
+.crq-workspace__total { margin: 0.25rem 0; font-weight: 700; }
+.crq-workspace__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 0.25rem 0 0; }
+
 /* Reader preferences, set on <html> by ReadingToolbar. */
 html[data-text-size='1'] {
   --reading-font-size: 1.25rem;
