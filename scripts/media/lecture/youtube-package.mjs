@@ -8,7 +8,8 @@
  *   cards                 [{ at: "mm:ss", youtube_id, why }] where the script names an earlier video; [] when it names none
  *   end_screen            { start, video, playlist, subscribe, template, position }
  *   captions              { lang, sha256, note } of out/captions.<lang>.srt, after it was read against the script
- *   thumbnails            [{ file, text, sha256 }] for Test & Compare; the first is the one on the video
+ *   thumbnails            [{ file, lines, picture, side, sha256 }] for Test & Compare, made by thumbnail.mjs lecture <key>;
+ *                         the first is the one on the video (`set_on` when it was set before these rules)
  *   refresh_descriptions  published licence videos whose descriptions get this video's link
  *
  * Pure apart from loadPackage. Do not import it from any content gate (FR-018 of Feature 030).
@@ -117,7 +118,7 @@ export function packageProblems(yt, { script, srt = null } = {}) {
   }
   for (const [i, t] of (yt.thumbnails ?? []).entries()) {
     if (!t.file || !/^[0-9a-f]{64}$/.test(t.sha256 ?? '')) out.push(`thumbnails ${i + 1}: needs file and sha256`);
-    if (i && flat(t.text).split(' ').length > 4) out.push(`thumbnails ${i + 1}: more than 4 words`);
+    if (!t.set_on && flat(t.lines?.join(' ')).split(' ').length > 4) out.push(`thumbnails ${i + 1}: more than 4 words`);
   }
   if ((yt.thumbnails ?? []).length > 3) out.push('thumbnails: Test & Compare takes 3 at most');
   return out;

@@ -44,11 +44,15 @@ export function turnOf(line, row, until) {
   return (talk * Math.max(1, line.say.indexOf(until))) / line.say.length;
 }
 
+/** The last seconds a YouTube end screen may cover. */
+export const END_ROOM_S = 20;
+
 export function lectureProps(script, rows, { camera = null, sample = false, stand, speed = 1 } = {}) {
   const t = timeline(script, rows, speed);
   if (!t.length) throw new Error('the cut list has no lines');
+  const roomFrom = +Math.max(0, t.at(-1).to - END_ROOM_S).toFixed(3);
   return {
-    duration_s: t.at(-1).to, camera, placeholder: 'نمونہ', ...(sample ? { sample: true } : {}), ...(stand ? { stand } : {}),
+    duration_s: t.at(-1).to, end_room_from: roomFrom, camera, placeholder: 'نمونہ', ...(sample ? { sample: true } : {}), ...(stand ? { stand } : {}),
     beats: t.flatMap(({ line, row, from, to }) => {
       const cues = row.cues?.map((c) => inRow(row, c));
       const beat = { id: line.id, from, to, title: line.section.title_ur, ...viewOf(line), ...(line.pause_s ? { pause_s: line.pause_s } : {}),

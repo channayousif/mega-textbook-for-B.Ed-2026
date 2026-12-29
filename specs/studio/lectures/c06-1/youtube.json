@@ -38,6 +38,38 @@
     "sha256": "702b78a8bfc8d512e04f19a1814d50425d52e140886ae18f28f533aa2adc44bb",
     "note": "Same words as the script. The voice leaves out \"خود سے\" (line 9) and \"یا design\" (line 29) and adds a \"صرف\" (line 30); accepted by the owner, 2026-12-28"
   },
-  "thumbnails": [],
+  "thumbnails": [
+    {
+      "file": "thumbnail.jpg",
+      "lines": [
+        "سبق کا وقت",
+        "کہاں جاتا ہے؟"
+      ],
+      "set_on": "2026-12-28",
+      "sha256": "15d2eafbdf1e8dd937a1e6a0db36f334561a1fccc75569dffd7720833d2341b2"
+    },
+    {
+      "file": "thumbnail-2.jpg",
+      "picture": "hand-up.png",
+      "side": "left",
+      "lines": [
+        "ایک ہاتھ",
+        "پوری خاموشی"
+      ],
+      "sha256": "b2be3345e39eca82cccda235c2cb289f80a76e0b725a98d84f91ea6b180921a9",
+      "panel": 680
+    },
+    {
+      "file": "thumbnail-3.jpg",
+      "picture": "tea.png",
+      "side": "right",
+      "lines": [
+        "چائے جیسا",
+        "معمول؟"
+      ],
+      "sha256": "489bc5b217a1f2c21867eb7c7d10551fd17232e10570c3aada8d0f08cfb46104",
+      "panel": 600
+    }
+  ],
   "refresh_descriptions": []
 }

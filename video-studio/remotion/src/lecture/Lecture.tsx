@@ -36,11 +36,21 @@ const Presenter: React.FC<{ camera: string | null; label: string; stand: number 
 const AREA = { left: 340, right: 80, top: 140, bottom: 40 };
 const GROW: Record<string, number> = { board: 1.12, columns: 1.12, keyword: 1.4, counter: 1.4, answer: 1.35, card: 1.35, task: 1.35, endcard: 1.35, strike: 1.4, quote: 1.35 };
 
-export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sample, stand = 0.5 }) => {
+/**
+ * While YouTube's end screen is up the drawing moves to the upper left and shrinks. The right third and the lower edge stay
+ * empty for the video and subscribe elements, so the lesson still ends on its result (FR-16).
+ */
+const END_AREA = { left: 80, width: 1080, height: 620 };
+const AREA_W = W - AREA.left - AREA.right;
+const AREA_H = H - AREA.top - AREA.bottom;
+const END_SCALE = Math.min(END_AREA.width / AREA_W, END_AREA.height / AREA_H);
+
+export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sample, stand = 0.5, end_room_from }) => {
   useFonts();
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
   const hidden = useHidden(beats);
+  const room = end_room_from === undefined ? 0 : spring({ frame: frame - Math.round(end_room_from * fps), fps, config: { damping: 200, stiffness: 60 } });
   const now = beats.find((b) => frame < b.to * fps) ?? beats[beats.length - 1];
   const cards = beats.filter((b) => b.show.type === 'card').map((b) => b.id);
   return <AbsoluteFill style={{ background: C.paper }}>
@@ -52,7 +62,8 @@ export const Lecture: React.FC<LectureProps> = ({ beats, camera, placeholder, sa
       const total = b.to - b.from;
       if (b.layout === 'picture') return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps) + OVERLAP}><Fade total={total * fps + OVERLAP} frames={OVERLAP}><Picture s={b.cues ? { ...b.show, cues: b.cues } : b.show} total={total + OVERLAP / fps} /></Fade></Sequence>;
       return <Sequence key={b.id} from={Math.round(b.from * fps)} durationInFrames={Math.round(total * fps)}>
-        <Fade total={total * fps}><div style={{ position: 'absolute', ...AREA, display: 'grid', placeItems: 'center' }}>
+        <Fade total={total * fps}><div style={{ position: 'absolute', ...AREA, display: 'grid', placeItems: 'center', transformOrigin: 'top left',
+          transform: `translate(${(END_AREA.left + (END_AREA.width - AREA_W * END_SCALE) / 2 - AREA.left) * room}px, 0) scale(${1 + (END_SCALE - 1) * room})` }}>
           <div style={{ maxWidth: (W - AREA.left - AREA.right) / (GROW[b.show.type] ?? 1.22), transform: `scale(${GROW[b.show.type] ?? 1.22})` }}><ShowView s={b.cues ? { ...b.show, cues: b.cues } : b.show} index={Math.max(0, cards.indexOf(b.id))} total={total} pause={b.pause_s ?? 0} /></div></div></Fade>
       </Sequence>;
     })}

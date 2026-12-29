@@ -45,6 +45,16 @@ notes and approves the preview, and sees the series plan.
   is hidden for that line only, at most about 20 seconds in a row and 35% of the talk. Each picture says what it adds
   to the words, carries no text of its own, and is approved with the script through its sha256. A picture may cover only the example in a line
   (`until`); the presenter then returns with the card.
+- **FR-14** (owner's request, 2026-12-30) What goes out with a video is written before publish day in `youtube.json` and checked: comment, poll,
+  share text, cards, end screen, subtitles, thumbnails, older descriptions to refresh. One recorded yes (`crew publish lecture-<key>-<lang>`) covers
+  exactly those texts and files. The publish-hour run then sends each step once, paced, in the action ledger. A lecture joins the public
+  licence-lecture playlist only when it is public.
+- **FR-15** Steps without an API run in YouTube Studio on the davinci desktop, one at a time. The script presses only controls it knows by name, keeps
+  a picture outside git, and hands the step to the owner when a control is missing or Google asks for a check.
+- **FR-16** The last 20 seconds keep the right third and the lower edge free for YouTube's end screen.
+- **FR-17** Lecture analytics at 2, 7 and 28 days, and the realtime view, are written outside git only.
+- **FR-18** The comment check only reads. Replies are the owner's to post.
+- **FR-19** A Short cut from a lecture is 20 to 40 seconds of whole script lines, and the owner watches it before it is uploaded.
 
 ## Research behind the format
 Guo, Kim and Rubin (2014): median watching time peaks near 6 minutes; a visible, informal presenter
