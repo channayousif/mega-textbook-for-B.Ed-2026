@@ -2,20 +2,21 @@
 id: crew-gcce-400-u03-slides
 title: crew slides GCCE-400 unit 3
 stage: misc
-date: 2026-12-30
+date: 2026-12-29
 surface: agent
-model: claude
+model: claude_crew
 feature: gcce-400
 branch: crew/gcce-400-u03-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/gcce-400/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/gcce-400/crew-gcce-400-u03-slides.misc.prompt.md
  - specs/studio/slides/gcce-400/unit-03.json
  - static/studio/slides/gcce-400/unit-03.en.pptx
  - static/studio/slides/gcce-400/unit-03.ur.pptx
@@ -61,24 +62,23 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the GCCE-400 Unit 3 bilingual slide deck (13-slide outline plus English and Urdu .pptx).
+Added the GCCE-400 Unit 3 bilingual slide outline and its English and Urdu .pptx exports, with the PHR, all content gates passing.
 
 ## Outcome
 
-- Impact: slides for GCCE-400 Unit 3 by claude (attempt 1).
-- Tests: npm run check:content passed in the job worktree before the commit.
-- Files: 3 file(s), listed above.
+- Impact: slides for GCCE-400 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GCCE-400 Unit 3 bilingual slide deck (13-slide outline plus English and Urdu .pptx).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this work certifies nothing.
+- Shipped / changed: Added the GCCE-400 Unit 3 bilingual slide outline and its English and Urdu .pptx exports, with the PHR, all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu figure labels flagged by the earlier refresh job are unchanged here; the deck only reuses their captions, so a figure/G5 job still owns them.
-  - `node scripts/build-studio-index.mjs` rewrites tracked `static/studio/flashcards/*` for other courses; restore with `git checkout -- static/studio/flashcards`.
+  - The Urdu figure labels flagged by the earlier refresh job ("سندھورتا", "ایمانت داری", "اجماعی چارہ جا") are unchanged; the deck only reuses captions, so a figure/G5 job still owns them.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
