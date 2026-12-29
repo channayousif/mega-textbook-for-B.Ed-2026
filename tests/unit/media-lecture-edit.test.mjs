@@ -21,6 +21,7 @@ describe('matching the recording to the script', () => {
     expect(norm('40')).toBe(norm('چالیس'));
     expect(norm('كاپي،')).toBe(norm('کاپی'));
     expect(norm('روٹین')).toBe('routine');
+    expect(norm('ٹائنی')).toBe('tiny');
   });
   it('finds a line although recognition split or joined its words', () => {
     const c = charsOf(speak('شکریہ پہ لے حاضری لیں پھر کاپیاں جمعکریں اور شور رکنے کا انتظار کریں اچھا', 0));
@@ -47,8 +48,35 @@ describe('matching the recording to the script', () => {
     expect(cutList([line('1', A)], [f], [mine]).rows[0]).toBe(mine);
     expect(cutList([line('1', A)], [{ ...f, sha256: 'b' }], [mine]).rows[0]).not.toBe(mine);
   });
+  it('uses a draft row only until the line is recorded properly', () => {
+    const f = file(speak(B, 0)); const mine = { id: '1', file: 'a.mp4', file_sha256: 'a', locked: true, draft: true, parts: [[1, 2]] };
+    const gap = cutList([line('1', A)], [f], [mine]);
+    expect(gap.rows).toEqual([mine]); expect(gap.retake).toEqual(['1']);
+    const good = cutList([line('1', A)], [f, file(speak(A, 0), { name: 'b.mp4', sha256: 'b' })], [mine]);
+    expect(good.rows[0].file).toBe('b.mp4'); expect(good.retake).toEqual([]);
+  });
+  it('passes on where the presenter sat, and lifts the shadows only when asked', () => {
+    const { script } = load('c06-1'); const id = linesWithPause(script)[0].id; const rows = [{ id, parts: [[0, 3]] }];
+    expect(lectureProps(script, rows, { stand: 0.5 }).stand).toBe(0.5);
+    expect(lectureProps(script, rows)).not.toHaveProperty('stand');
+    const size = { width: 1280, height: 720 };
+    expect(pictureFilters({ height: 720 }, size, { gamma: 1.35 })).toContain('eq=gamma=1.35');
+    expect(pictureFilters({ height: 720 }, size)).not.toContain('eq=');
+  });
+  it('plays faster with everything in step and the answer pause at its full length', () => {
+    const { script } = load('c06-1'); const lines = linesWithPause(script); const q = lines.find((x) => x.pause_s);
+    const rows = [{ id: lines[0].id, parts: [[0, 11.5]] }, { id: q.id, parts: [[20, 31.5]], hold_s: 2, freeze_s: 3 }];
+    const { beats, duration_s } = lectureProps(script, rows, { speed: 1.15 });
+    expect(beats[0].to).toBeCloseTo(10, 1); expect(duration_s).toBeCloseTo(25, 1);
+    expect(subtitles(script, rows, 1.15).at(-1).end).toBeCloseTo(20, 1);
+  });
+  it('never plays the join of two lines twice', () => {
+    const words = [...speak(A, 0), ...speak(B, len(A) - 0.1)];
+    const { rows } = cutList([line('1', A), line('2', B)], [file(words, { quiet: [{ start: len(A) - 0.15, end: len(A) + 0.35 }] })]);
+    expect(rows[1].parts[0][0]).toBeGreaterThanOrEqual(rows[0].parts.at(-1)[1]);
+  });
   it('shortens a long pause, keeps a short one, and never cuts into the next word', () => {
-    expect(parts(0, 10, [{ start: 2, end: 5 }, { start: 7, end: 7.5 }])).toEqual([[0, 2.2667], [4.7667, 10]].map(([a, b]) => [expect.closeTo(a, 1), expect.closeTo(b, 1)]));
+    expect(parts(0, 10, [{ start: 2, end: 5 }, { start: 7, end: 7.5 }])).toEqual([[0, 2.1667], [4.8333, 10]]);
     const w = speak('ایک دو تین', 0);
     const [a, b] = edges(w, 1, 1, [], 5);
     expect(a).toBeGreaterThanOrEqual(w[0].end); expect(b).toBeLessThanOrEqual(w[2].start);

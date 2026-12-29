@@ -10,9 +10,10 @@ export const useIn = (at = 0) => {
   const { fps } = useVideoConfig();
   return spring({ frame: frame - Math.round(at * fps), fps, config: { damping: 200, stiffness: 120 } });
 };
-/** When each item comes in: at the word that names it, or evenly when the cut list has no such times. */
-const useItems = (s: Show, first = 0.2, gap = 1.2) => {
-  const t = (i: number) => s.cues?.[i] ?? first + i * gap;
+/** When each item comes in: at the word that names it, or evenly when the cut list has no such times. The first comes
+ *  at once, so a slide never starts empty; a picture is not empty and waits for the word (`wait`). */
+const useItems = (s: Show, first = 0.2, gap = 1.2, wait = false) => {
+  const t = (i: number) => (i === 0 && !wait ? undefined : s.cues?.[i]) ?? first + i * gap;
   return [useIn(t(0)), useIn(t(1)), useIn(t(2)), useIn(t(3)), useIn(t(4))];
 };
 const rise = (p: number, by = 40): React.CSSProperties => ({ opacity: p, transform: `translateY(${(1 - p) * by}px)` });
@@ -183,7 +184,7 @@ export const Picture: React.FC<{ s: Show; total: number }> = ({ s, total }) => {
   const move = s.move ?? 'in';
   const scale = move === 'in' ? 1 + 0.08 * t : move === 'out' ? 1.08 - 0.08 * t : 1.08;
   const x = move === 'left' ? 3.5 - 7 * t : move === 'right' ? 7 * t - 3.5 : 0;
-  const [inn, band] = [useIn(0), useIn(0.5)]; const p = useItems(s, 1, 2);
+  const [inn, band] = [useIn(0), useIn(0.5)]; const p = useItems(s, 1, 2, true);
   return <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: C.paper, opacity: inn }}>
     <Img src={staticFile(`pictures/${s.picture}`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `translateX(${x}%) scale(${scale})` }} />
     {s.items && <div dir="rtl" style={{ position: 'absolute', top: 60, left: 60, right: 60, display: 'flex', gap: 30, justifyContent: s.place === 'left' ? 'flex-end' : 'center' }}>{s.items.map((it, i) => (

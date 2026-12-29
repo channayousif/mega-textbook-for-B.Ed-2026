@@ -9,24 +9,31 @@ export const FPS = 30;
 /** Below OK a line is recorded again; between OK and SURE it is used but listed for a manual look. */
 export const OK = 0.72;
 export const SURE = 0.85;
-const LONG_PAUSE = 0.8;
-const KEPT_PAUSE = 0.5;
+/** Pauses inside a line, from the first real recording: longer than the first sounds slow, so it becomes the second. */
+const LONG_PAUSE = 0.5;
+const KEPT_PAUSE = 0.35;
 /** Seconds of the presenter's last look kept after the closing words, so the video does not stop dead. */
 const CLOSING = 3;
 
 const UNITS = ['صفر', 'ایک', 'دو', 'تین', 'چار', 'پانچ', 'چھ', 'سات', 'آٹھ', 'نو', 'دس', 'گیارہ', 'بارہ', 'تیرہ', 'چودہ', 'پندرہ', 'سولہ', 'سترہ', 'اٹھارہ', 'انیس', 'بیس'];
 const NUMBERS = { ...Object.fromEntries(UNITS.map((w, i) => [i, w])), 30: 'تیس', 40: 'چالیس', 45: 'پینتالیس', 50: 'پچاس', 60: 'ساٹھ', 70: 'ستر', 80: 'اسی', 90: 'نوے', 100: 'سو' };
 /** English words the scripts use, as speech recognition may write them in Urdu letters. */
-const SPOKEN = { روٹین: 'routine', روٹینز: 'routine', پروسیجر: 'procedure', پروسیجرز: 'procedure', رول: 'rule', رولز: 'rule', ٹائنی: 'tiny', ایڈمنسٹریٹو: 'administrative', ایکشنز: 'actions', ڈیزائن: 'design', ڈسٹنگوش: 'distinguish', ٹیکسٹ: 'text', بک: 'book' };
+const SPOKEN = { روٹین: 'routine', روٹینز: 'routine', پروسیجر: 'procedure', پروسیجرز: 'procedure', رول: 'rule', رولز: 'rule', ٹائنی: 'tiny', ایڈمنسٹریٹو: 'administrative', ایڈمنیسٹریٹیو: 'administrative', ایڈمنسٹریٹیو: 'administrative', ایکشنز: 'actions', ڈیزائن: 'design', ڈسٹنگوش: 'distinguish', ڈسٹنگویش: 'distinguish', ٹیکسٹ: 'text', بک: 'book' };
+
+const SPOKEN_AS = new Map();
 
 /** One word as compared: letter variants, marks, punctuation, digits and borrowed words made equal. */
-export function norm(word) {
-  const w = word.normalize('NFKC').toLowerCase()
+function letters(word) {
+  return word.normalize('NFKC').toLowerCase()
     .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u200B-\u200F]/g, '')
     .replace(/[يى]/g, 'ی').replace(/ئ/g, 'ی').replace(/ك/g, 'ک').replace(/[هةۂۃھ]/g, 'ہ').replace(/[أإآ]/g, 'ا').replace(/ؤ/g, 'و')
     .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06F0)).replace(/[^\p{L}\p{N}]/gu, '');
+}
+for (const [k, v] of Object.entries(SPOKEN)) SPOKEN_AS.set(letters(k), v);
+export function norm(word) {
+  const w = letters(word);
   if (/^\d+$/.test(w) && NUMBERS[Number(w)]) return norm(NUMBERS[Number(w)]);
-  return SPOKEN[w] ?? w;
+  return SPOKEN_AS.get(w) ?? w;
 }
 
 /** The recording as one string of characters, each knowing its word. Word breaks are not trusted. */
@@ -174,7 +181,7 @@ export function turnFor(line, words, first, last) {
 /**
  * The cut list. `lines`: script lines with their section's pause. `files`: [{ name, sha256, duration,
  * words, quiet }] in recording order. `old`: the rows of an earlier cut list; a locked row is kept while
- * its file is unchanged.
+ * its file is unchanged. One marked `draft` as well is used only until the line is recorded properly.
  */
 export function cutList(lines, recordings, old = []) {
   const files = recordings.map((f) => ({ ...f, words: settle(f.words, f.quiet, f.duration) }));
@@ -186,11 +193,12 @@ export function cutList(lines, recordings, old = []) {
     && Math.min(x.to, p.to) - Math.max(x.from, p.from) > 0.5 * Math.min(x.to - x.from, p.to - p.from)))));
   lines.forEach((l, n) => {
     const kept = old.find((r) => r.id === l.id && r.locked && files.some((f) => f.name === r.file && f.sha256 === r.file_sha256));
-    if (kept) { rows.push(kept); return; }
+    if (kept && !kept.draft) { rows.push(kept); return; }
     const whole = free[n].filter((p) => complete(l.say, chars[p.file], p));
     const best = Math.max(0, ...whole.map((p) => p.score));
     const pick = whole.filter((p) => p.score >= best - 0.06).sort((a, b) => a.file - b.file || a.from - b.from).pop();
-    if (!pick) { retake.push(l.id); return; }
+    // A draft row fills the gap in a test video; the line is still asked for again.
+    if (!pick) { retake.push(l.id); if (kept) rows.push(kept); return; }
     const f = files[pick.file];
     const [from, to] = edges(f.words, pick.first, pick.last, f.quiet, f.duration);
     const row = { id: l.id, file: f.name, file_sha256: f.sha256, score: +pick.score.toFixed(3), takes: free[n].filter((p) => p.score >= OK).length, parts: parts(from, to, f.quiet) };
@@ -204,6 +212,12 @@ export function cutList(lines, recordings, old = []) {
     }
     if (pick.score < SURE) look.push(l.id);
     rows.push(row);
+  });
+  // Two lines said without a break: the second starts where the first ends, so no sound is heard twice.
+  rows.forEach((r, i) => {
+    const end = rows[i - 1]?.parts.at(-1)[1];
+    if (!i || r.locked || rows[i - 1].file !== r.file || r.parts[0][0] >= end || r.parts.at(-1)[1] <= end) return;
+    r.parts = r.parts.filter(([, b]) => b > end + 0.1).map(([a, b]) => [Math.max(a, end), b]);
   });
   return { rows, retake, look };
 }
