@@ -4,12 +4,12 @@ title: crew studio_media EFMP-301 unit 1
 stage: misc
 date: 2026-12-29
 surface: agent
-model: claude_crew
+model: claude
 feature: efmp-301
 branch: crew/efmp-301-u01-studio_media-r8
 user: crew
 command: crew studio_media
-labels: ["crew", "claude_crew", "studio_media"]
+labels: ["crew", "claude", "studio_media"]
 links:
   spec: specs/content/efmp-301/content-spec.md
   ticket: null
@@ -20,14 +20,9 @@ files:
  - specs/studio/efmp-301/media-unit-01.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Text of .crew/brief.md:
 
 # Crew job efmp-301-u01-studio_media-r8
 
@@ -63,29 +58,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (efmp-301-u01-studio_media-r6, studio_media, claude_crew) `t2-ur-audio-p1` still records its old `artifact_id` `ad92513a`; the regenerated artifact is `e9aadc1b-1c5c-4be5-b64a-5d488467926b`, so set that on its next advance.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Uploaded `t3-ur-audio-p1` private as V3LRVPsJSoA (thumbnail, synthetic-media disclosure, Urdu podcast and course playlists) and advanced it to qa3-pass. `youtube.upload` then held on the hourly cap until 2026-12-29T01:34:35Z, so the run stopped.
+Uploaded the EFMP-301 Unit 1 topic 3 Urdu audio brief privately, advanced it to `qa3-pass` and committed the ledger and PHR; three uploads wait on the YouTube hourly cap.
 
 ## Outcome
 
-- ✅ Impact: one more Study Studio item at qa3-pass; three uploads remain.
-- 🧪 Tests: npm run check:content passed; check-studio-manifest passed.
-- 📁 Files: media-unit-01.json and this PHR.
-- 🔁 Next prompts: resume after the upload hold.
-- 🧠 Reflection: list_videos can lag about a minute behind a new upload, so an empty first result is not a failed upload.
+- Impact: studio_media for EFMP-301 Unit 1 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t3-ur-audio-p1` uploaded private (V3LRVPsJSoA), qa3-pass.
-- Checked (local / CI / live, or "not checked"): local content gates and studio manifest check passed; CI not checked; live site not checked (nothing published); YouTube processing status not checked.
-- Decisions the team must respect: every upload stays private until the owner approves.
-- Pending / next owner: crew uploads `t4-en-audio-p1`, `t4-ur-audio-p1` and `t1-ur-video`, then the owner sheet.
-- Paperclip issues affected: none.
+- Shipped / changed: Uploaded the EFMP-301 Unit 1 topic 3 Urdu audio brief privately, advanced it to `qa3-pass` and committed the ledger and PHR; three uploads wait on the YouTube hourly cap.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `t4-en-audio-p1`, `t4-ur-audio-p1` and `t1-ur-video` are `qa2-pass` and need private upload, one an hour; next slot is 2026-12-29T01:34:35Z. All other items are `qa3-pass` or `placed`; when the last three pass, run `media-ledger.mjs sheet EFMP-301 1`.
+  - `list_videos` can take about a minute to show a new upload, so check again before treating an empty result as a failure.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: list_videos returned no match right after the upload.
-- Graders run and results (PASS/FAIL): check:content PASS; check-studio-manifest PASS.
-- Prompt variant (if applicable): none
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
