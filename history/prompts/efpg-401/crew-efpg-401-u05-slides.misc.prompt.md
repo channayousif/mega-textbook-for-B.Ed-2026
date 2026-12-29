@@ -62,19 +62,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the bilingual 29-slide EFPG-401 Unit 5 outline plus its English and Urdu .pptx decks and PHR, committed on the job branch with all content gates passing.
+Added the bilingual EFPG-401 Unit 5 slide outline and its English and Urdu PowerPoint decks, committed with the PHR on the job branch, with all content gates passing.
 
 ## Outcome
 
 - Impact: slides for EFPG-401 Unit 5 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14 gates, all PASS).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the bilingual 29-slide EFPG-401 Unit 5 outline (7 topic sections, 2 points slides per topic, 7 figure slides, 1 summary) plus its English and Urdu .pptx decks and this PHR, committed on the job branch with all content gates passing.
+- Shipped / changed: Added the bilingual EFPG-401 Unit 5 slide outline and its English and Urdu PowerPoint decks, committed with the PHR on the job branch, with all content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
-- Notes for the next job on this unit: the deck has 29 slides because the unit has 7 topics; the brief's "10 to 16 slides" assumes fewer topics and cannot hold with a section slide plus two points slides per topic.
+- Notes for the next job on this unit:
+  - The deck has 29 slides, not 10-16: the unit has 7 topics, and the brief's own rule (section per topic + 2 points slides per topic + summary) already needs 22, before figure slides. Kept the established efpg-401 pattern (one figure slide per topic, as in units 1-4).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
