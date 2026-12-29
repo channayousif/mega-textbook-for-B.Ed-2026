@@ -916,7 +916,7 @@
    "uploaded_at": "2026-12-28T01:47:00Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -962,6 +962,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-29",
      "notes": "Faithful whole-unit overview of EFMP-301 Unit 1 in Urdu: it opens on Ms Shazia and Ayesha, returns to it at the end, then takes the four topics in order (the field and its three-part scope and three methods with the sixty-pupil hot room; the Sukkur training session and the three teachers; Mr Bilal and the three pupils Sana, Kiran and Hina; Miss Farah water-cycle lesson and the plan-teach-assess-reflect cycle). No wrong facts and no quiz answers. It names the first unit of educational psychology but not the course code EFMP-301 or the topic numbers; the ASR garbles a few names (Ayesha, Sana, Hina)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Claude QG3 list_videos check",
+     "date": "2026-12-29",
+     "notes": "Private, on channel textbookdotcomdotpk, in EFMP-301 Urdu playlist, thumbnail and synthetic-media disclosure set. Embed check not run in crew job."
     }
    },
    "history": [
@@ -988,6 +994,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-28T21:56:35.545Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T20:34:51.825Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T20:34:55.919Z"
     }
    ],
    "topic": 1,
@@ -1002,7 +1016,9 @@
    "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.mp4",
    "sha256": "923a8c3bcec2746981640eb4394888bae5aad949ea69b7bbce54bc26441e9d9e",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
+   "youtube_id": "VpfRmapyPno",
+   "uploaded_at": "2026-12-29T20:40:00.000Z"
   },
   {
    "state": "placed",
