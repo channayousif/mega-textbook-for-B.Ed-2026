@@ -7035,6 +7035,149 @@
       "by": "claude",
       "notes": "Speech matches the line; teacher dress and pupil dupattas correct; no text, map, flag or camera marks. Notes: more than the eight pupils asked for; they jump with arms up rather than scatter; the bell reads as a knob-topped desk bell in the close half."
      }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-29T10:05:31.580Z",
+     "artifact_id": "042c7202-2b2f-4b01-a038-b15f2e091801",
+     "media_id": "042c7202-2b2f-4b01-a038-b15f2e091801",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-2-t1.mp4",
+     "sha256": "1e48c3d30977619777f73eb5eea092b8985840c76759e2b68c1b9f8f7e0df66c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روتین کا صرف احلان ہوا تھا مشک نہیں مشک کے بغیر روتین بس ایک خواہش ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells elaan and mashq by sound). Teacher and girl pupils dressed as cast; no text, map, flag or camera marks. Notes: around seconds 4 to 5 the teacher holds a second brass bell in the other hand (count asked for one); pupils sit at desks more than they bump into benches."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-29T10:12:04.487Z",
+     "artifact_id": "7b63884a-d1ee-4231-adce-2b6f501ddf2a",
+     "media_id": "7b63884a-d1ee-4231-adce-2b6f501ddf2a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-3-t1.mp4",
+     "sha256": "4c930e6d4aa49602f33444782145fd9605cf075591d530103e4cb9dc8af1fb8e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ون ایک چھوٹا کام چن کر سکھائیں جیسے کہ غنٹی بجے تو سب اپنے گروپ میں جائیں",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 1 is spoken as one; ghanti is transcribed with ghain, owner to listen. Dress correct; no text, map, flag or camera marks. Notes: the teacher lips move as if speaking although the line is a voice-over and the script asked for mouth closed."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-29T10:18:07.513Z",
+     "artifact_id": "5e3dad26-eeba-4030-ad99-489c0ce7daa1",
+     "media_id": "5e3dad26-eeba-4030-ad99-489c0ce7daa1",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-4-t1.mp4",
+     "sha256": "3990969872edd3552823e4d52b3333fa447520ce0f4cff0199bcd23a05d17aff",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.933,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو خود کر کے دکھائیں غنٹی، کھڑے ہونا اور خاموشی سے اپنی جگہ جانا",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 2 is spoken as two; ghanti is transcribed with ghain, owner to listen. Teacher dress correct; no text, map, flag or camera marks. Notes: some background girls have braids and uncovered hair; more than eight pupils; the teacher lips move and they end with a finger on the lips."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-29T10:24:53.904Z",
+     "artifact_id": "7ef8cbff-e25d-49dd-97aa-f37416b35715",
+     "media_id": "7ef8cbff-e25d-49dd-97aa-f37416b35715",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-5-t1.mp4",
+     "sha256": "43ff2d65b9c7287c7c4ee6e7e483ea248e365929580472bec278d83bfdf2f798",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری بچوں سے مشک کرائیں اور ساتھ فیڈبیک دیں جیسے کہ سب خاموشی سے چلے شاباش",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 3 is spoken as three. Teacher dress correct; no text, map, flag or camera marks. Notes: one of the girls in the line has a braid and uncovered hair; four pupils rather than eight; the teacher ends with palms pressed together."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-29T10:32:28.088Z",
+     "artifact_id": "2b3a86a6-afd4-45ec-a3bd-50eecd4a0da5",
+     "media_id": "2b3a86a6-afd4-45ec-a3bd-50eecd4a0da5",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t1.mp4",
+     "sha256": "fa76b3011c2093015a797b6b770f65fbb516dc3adc91626498c277a9caa49cc4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress against the approved cast: the featured girl pupil has uncovered hair with braids and the dupatta on the shoulders for the whole shot. Speech matches the line; no text, map, flag or camera marks. Retake needed."
+     }
     }
    ],
    "history": [
