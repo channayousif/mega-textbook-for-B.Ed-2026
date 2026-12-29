@@ -6641,7 +6641,7 @@
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "clips-qa",
+   "state": "assembled",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6979,9 +6979,16 @@
     {
      "state": "clips-qa",
      "at": "2026-12-28T23:41:22.378Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-29T01:47:13.188Z"
     }
    ],
-   "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94"
+   "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",
+   "encoded_file": "~/studio-media/teasers/licence-b/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg",
+   "blocked": "Visual QG1 fails, not uploaded (assembler code, outside the media job scope): (1) hook text clipped top and bottom: hookSvg in kinetic-captions.mjs makes 4 lines, taller than HOOK_BAND.h 420; (2) end card clips the page path at both ends and ellipsizes the headline and comment_question (endCardSvg/questionSvg in assemble-teaser.mjs); (3) thumbnail badge text overflows its box into the ribbon (thumbnail.mjs, long licence title). Numeric QA passed (45.6 s, -15.7 LUFS). Fix the code, re-assemble (no new clips needed), then unblock."
   },
   {
    "key": "licence-c-ur",
