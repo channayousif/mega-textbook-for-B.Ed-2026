@@ -1,0 +1,274 @@
+{
+ "course": "EFPC-411",
+ "unit": 2,
+ "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+ "title": {
+  "en": "School Placement Observation Tasks",
+  "ur": "اسکول پلیسمنٹ کے مشاہداتی کام"
+ },
+ "subtitle": {
+  "en": "EFPC-411 School Observation, Unit 2",
+  "ur": "EFPC-411 اسکول کا مشاہدہ، یونٹ 2"
+ },
+ "slides": [
+  {
+   "kind": "section",
+   "topic": 1,
+   "title": {
+    "en": "Topic 2.1: Reading a school and a classroom",
+    "ur": "موضوع 2.1: اسکول اور کلاس روم کو پڑھنا"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 1,
+   "title": {
+    "en": "The school: environment and routines",
+    "ur": "اسکول: ماحول، معمولات اور نظام الاوقات"
+   },
+   "points": {
+    "en": [
+     "The school environment is the physical setting: visible and factual.",
+     "Note building, water and safety, resources, display and discipline.",
+     "A tidy new building shows resources, not learning.",
+     "Routines protect learning time and reveal the school's priorities.",
+     "Compare the printed timetable with what actually happens."
+    ],
+    "ur": [
+     "اسکول کا ماحول (school environment) وہ مادی فضا ہے جو نظر آتی ہے اور حقائق کے ساتھ لکھی جا سکتی ہے۔",
+     "عمارت، پانی اور حفاظت، تعلیمی وسائل، کلاس کی نمائش اور نظم و ضبط کا نظام نوٹ کریں۔",
+     "صاف ستھری نئی عمارت وسائل کا ثبوت ہے، سیکھنے کا نہیں۔",
+     "معمولات (routines) سیکھنے کا وقت بچاتے اور اسکول کی ترجیحات دکھاتے ہیں۔",
+     "چھپے ہوئے ٹائم ٹیبل کا اصل عمل سے موازنہ کریں۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 1,
+   "title": {
+    "en": "The classroom: interaction, seating and climate",
+    "ur": "کلاس روم: تعامل، بٹھک اور ماحول"
+   },
+   "points": {
+    "en": [
+     "Climate asks whether pupils seem safe, willing to try and willing to be wrong.",
+     "Interaction is the pattern of who speaks to whom, how often and about what.",
+     "Record teacher to pupil (T-P), pupil to pupil (P-P) and pupil to teacher (P-T) on a seating map.",
+     "Seating is a tool, not a verdict: judge it by what it makes easy or hard."
+    ],
+    "ur": [
+     "کلاس کا ماحول (climate): کیا طلبہ محفوظ ہیں، کوشش کرتے ہیں اور غلطی سے نہیں ڈرتے؟",
+     "تعامل (interaction) یہ ہے کہ کون کس سے، کتنی بار اور کس بارے میں بات کرتا ہے۔",
+     "بٹھک کے نقشے پر استاد سے شاگرد (T-P)، شاگرد سے شاگرد (P-P) اور شاگرد سے استاد (P-T) لکھیں۔",
+     "بٹھک ایک آلہ ہے، فیصلہ نہیں: دیکھیں کہ یہ کس کام کو آسان یا مشکل بناتی ہے۔"
+    ]
+   }
+  },
+  {
+   "kind": "figure",
+   "topic": 1,
+   "title": {
+    "en": "A seating map with interaction codes",
+    "ur": "تعاملی کوڈز کے ساتھ بٹھک کا نقشہ"
+   },
+   "figure": "/img/figures/efpc-411/unit-02/fig-U2-1",
+   "caption": {
+    "en": "The observer marks each desk and records who speaks to whom.",
+    "ur": "مشاہدہ کار نشستیں نشان زد کرتا ہے اور لکھتا ہے کہ کون کس سے بات کرتا ہے۔"
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 2,
+   "title": {
+    "en": "Topic 2.2: Observing teaching",
+    "ur": "موضوع 2.2: تدریس کا مشاہدہ کرنا"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 2,
+   "title": {
+    "en": "Several lessons give a fairer picture",
+    "ur": "کئی اسباق زیادہ منصفانہ تصویر دیتے ہیں"
+   },
+   "points": {
+    "en": [
+     "One lesson is a sample of one; observe three to four lessons in different subjects.",
+     "Where you can, hold the class steady and vary the subject.",
+     "Record the same focus areas every time, so you can compare lesson with lesson.",
+     "Describe a pattern in evidence, not the teacher in adjectives."
+    ],
+    "ur": [
+     "ایک سبق صرف ایک نمونہ ہے؛ مختلف مضامین میں تین سے چار اسباق دیکھیں۔",
+     "جہاں ممکن ہو، جماعت ایک ہی رکھیں اور مضمون بدلیں۔",
+     "ہر بار ایک ہی پہلو لکھیں، تاکہ سبق کا سبق سے موازنہ ہو سکے۔",
+     "استاد کو صفتوں سے نہیں، بلکہ نمونے کو شواہد سے بیان کریں۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 2,
+   "title": {
+    "en": "Four focus areas of a lesson",
+    "ur": "سبق کے چار اہم پہلو"
+   },
+   "points": {
+    "en": [
+     "Objectives: what pupils will be able to do by the end, not what the teacher will cover.",
+     "Methods and strategies: record what was actually done, not a label.",
+     "Teaching aids: note what was used and how.",
+     "Participation: count how many pupils answer, who they are and how many are off task.",
+     "A plan is a promise; record what pupils do during the lesson."
+    ],
+    "ur": [
+     "مقاصد (objectives): آخر میں طلبہ کیا کر سکیں گے، نہ کہ استاد کیا پڑھائے گا۔",
+     "طریقے اور حکمت عملیاں (strategies): جو واقعی ہوا وہ لکھیں، صرف کوئی لیبل نہیں۔",
+     "تدریسی معاونات (teaching aids): نوٹ کریں کہ کیا استعمال ہوا اور کیسے۔",
+     "شرکت (participation): گنیں کہ کتنے اور کون سے طلبہ جواب دیتے ہیں، اور کتنے کام سے ہٹے ہیں۔",
+     "منصوبہ ایک وعدہ ہے؛ وہ لکھیں جو طلبہ سبق کے دوران کرتے ہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "figure",
+   "topic": 2,
+   "title": {
+    "en": "The stages of a lesson",
+    "ur": "سبق کے مراحل"
+   },
+   "figure": "/img/figures/efpc-411/unit-02/fig-U2-4",
+   "caption": {
+    "en": "Track the lesson from opening to closure, noting what the teacher and pupils do at each stage.",
+    "ur": "آغاز سے اختتام تک ہر مرحلے پر استاد اور طلبہ کا عمل نوٹ کریں۔"
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 3,
+   "title": {
+    "en": "Topic 2.3: Observing management and assessment",
+    "ur": "موضوع 2.3: جماعتی انتظام اور تشخیص کا مشاہدہ"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 3,
+   "title": {
+    "en": "Managing the class",
+    "ur": "جماعت کا انتظام"
+   },
+   "points": {
+    "en": [
+     "Management is everything that makes learning possible; discipline is only one part.",
+     "Watch discipline techniques, time management, pupil behaviour and engagement.",
+     "Time on task is the share of the lesson in which pupils do the learning activity.",
+     "Record what pupils do, not what you think of them.",
+     "A quiet class is not always a well-managed class."
+    ],
+    "ur": [
+     "انتظام (classroom management) سیکھنے کو ممکن بنانے والا ہر کام ہے؛ نظم و ضبط اس کا ایک حصہ ہے۔",
+     "نظم و ضبط کے طریقے، وقت کا انتظام، طلبہ کا رویہ اور مشغولیت دیکھیں۔",
+     "کام پر صرف وقت (time on task) سبق کا وہ حصہ ہے جس میں طلبہ سیکھنے کا کام کرتے ہیں۔",
+     "وہ لکھیں جو طلبہ کرتے ہیں، نہ کہ آپ ان کے بارے میں کیا سوچتے ہیں۔",
+     "خاموش کلاس ہمیشہ منظم کلاس نہیں ہوتی۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 3,
+   "title": {
+    "en": "Assessment methods in use",
+    "ur": "تشخیص کے استعمال ہونے والے طریقے"
+   },
+   "points": {
+    "en": [
+     "Assessment is any way a teacher finds out what pupils learned and then acts on it.",
+     "Formative assessment changes teaching; summative assessment reviews learning at the end.",
+     "Look for oral questions, observation of work, short quizzes, homework checks and written tests.",
+     "Record what the teacher did with the result: feedback turns assessment into learning."
+    ],
+    "ur": [
+     "تشخیص (assessment): استاد کا جاننا کہ طلبہ نے کیا سیکھا، اور پھر اس پر عمل کرنا۔",
+     "تشکیلی (formative) تشخیص تدریس بدلتی ہے؛ مجموعی (summative) آخر میں جائزہ لیتی ہے۔",
+     "زبانی سوالات، کام کا مشاہدہ، مختصر کوئز، ہوم ورک کی جانچ اور تحریری امتحان دیکھیں۔",
+     "لکھیں کہ نتیجے کے ساتھ کیا کیا گیا: تاثرات (feedback) جانچ کو سیکھنے میں بدلتے ہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 4,
+   "title": {
+    "en": "Topic 2.4: Professionalism, inclusion and the whole lesson",
+    "ur": "موضوع 2.4: پیشہ ورانہ رویہ، شمولیت اور مکمل سبق"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 4,
+   "title": {
+    "en": "Professional conduct and inclusion",
+    "ur": "پیشہ ورانہ رویہ اور شمولیت"
+   },
+   "points": {
+    "en": [
+     "Watch punctuality, respectful language, fairness, talk about pupils and dealings with parents.",
+     "Professional conduct is about trust, not being strict and formal.",
+     "Inclusive practice makes sure every pupil can take part and learn; it is wider than disability.",
+     "Look for many ways to take part, inclusive seating, response to needs, unbiased talk and access."
+    ],
+    "ur": [
+     "وقت کی پابندی، باادب زبان، انصاف، طلبہ کا ذکر اور والدین سے برتاؤ دیکھیں۔",
+     "پیشہ ورانہ رویہ (professional conduct) اعتماد کی بات ہے، سختی یا رسمی پن کی نہیں۔",
+     "شمولیتی تدریس (inclusion) ہر طالب علم کی شرکت اور سیکھنا یقینی بناتی ہے؛ یہ معذوری سے وسیع ہے۔",
+     "شرکت کے کئی طریقے، سب کو شامل کرتی بٹھک، ضرورت کا خیال، بے تعصب گفتگو اور رسائی دیکھیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 4,
+   "title": {
+    "en": "One complete lesson, start to end",
+    "ur": "آغاز سے اختتام تک ایک مکمل سبق"
+   },
+   "points": {
+    "en": [
+     "A single lesson is the smallest unit in which all parts of teaching must work together.",
+     "Record it as a timeline: write the time, the event and its focus area.",
+     "Add a time-on-task tally, an interaction count and an inclusion note."
+    ],
+    "ur": [
+     "ایک سبق وہ سب سے چھوٹی اکائی ہے جس میں تدریس کے تمام حصوں کو مل کر چلنا ہوتا ہے۔",
+     "اسے ٹائم لائن (timeline) کی صورت میں لکھیں: وقت، واقعہ اور متعلقہ پہلو۔",
+     "کام پر صرف وقت کی شماری، تعامل کی گنتی اور شمولیت کا نوٹ بھی شامل کریں۔"
+    ]
+   }
+  },
+  {
+   "kind": "summary",
+   "title": {
+    "en": "Placement observation: record evidence",
+    "ur": "پلیسمنٹ مشاہدہ: شواہد لکھیں"
+   },
+   "points": {
+    "en": [
+     "Record the school and classroom factually before judging quality.",
+     "Observe several lessons with the same four focus areas.",
+     "Record management and assessment as behaviour and evidence, not atmosphere or reputation.",
+     "Ask whether the lesson reaches every pupil, and how the teacher treats people."
+    ],
+    "ur": [
+     "معیار پر فیصلے سے پہلے اسکول اور کلاس روم کو حقائق کے ساتھ لکھیں۔",
+     "ایک ہی چار پہلوؤں کے ساتھ کئی اسباق دیکھیں۔",
+     "انتظام اور تشخیص کو رویے اور شواہد میں لکھیں، صرف فضا یا شہرت سے نہیں۔",
+     "دیکھیں کہ سبق ہر طالب علم تک پہنچتا ہے یا نہیں، اور استاد لوگوں سے کیسے پیش آتا ہے۔"
+    ]
+   }
+  }
+ ]
+}
