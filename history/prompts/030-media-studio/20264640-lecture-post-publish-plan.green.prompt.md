@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: 1340
   adr: null
-  pr: null
+  pr: 1399
 files:
   - scripts/media/lecture/youtube-package.mjs
   - scripts/media/lecture/after-publish.mjs
