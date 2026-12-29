@@ -609,7 +609,7 @@
    "uploaded_at": "2026-12-29T00:21:21Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -650,6 +650,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-29",
      "notes": "Faithful to topic 1.4: Miss Farah and the fifty-two pupils whose copying was perfect while the homework showed nothing learned, the P-T-A-R cycle and the skipped Reflect step needing a checkable prediction, the K-L-M-O planning moves (start from what they know with the puddle, respect attention limits, model aloud, decide the one thing in forty minutes), and F-O-N-S (assessment to find out while you can still act, feedback that names the next step). Ends with one teacher action: three ungraded questions ten minutes before the bell. No wrong facts and no quiz answers. It does not name the course code EFMP-301 or the topic title, and it leaves out the management-as-psychology section, the reflection-as-diary misconception and the CPD obligation; the ASR renders one word as Bexte (next day)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "CFBluSErPV0 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
     }
    },
    "history": [
@@ -676,6 +682,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-28T19:23:05.472Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T02:18:28.443Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T02:20:09.554Z"
     }
    ],
    "topic": 4,
@@ -691,7 +705,9 @@
    "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.m4a",
    "sha256": "31995c700ca169feb6fb8cbe5ebbc14f985f8f4451cc0aa7cab6251f93c7483f",
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4",
-   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "CFBluSErPV0",
+   "uploaded_at": "2026-12-29T02:18:28Z"
   },
   {
    "state": "qa2-pass",
