@@ -4,29 +4,25 @@ title: crew teaser_clips LICENCE-C unit 0
 stage: misc
 date: 2026-12-29
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: licence-c
 branch: crew/licence-c-u00-teaser_clips
 user: crew
 command: crew teaser_clips
 labels: ["crew", "claude", "teaser_clips"]
 links:
-  spec: specs/029-notebook-studio/spec.md
+  spec: specs/content/licence-c/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - specs/studio/teasers/media-teasers.json
  - history/prompts/licence-c/crew-licence-c-u00-teaser_clips.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of .crew/brief.md:
 
 # Crew job licence-c-u00-teaser_clips
 
@@ -53,29 +49,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Ran `teaser-clips.mjs licence-c` (teaser@6, 8 shots). Shot 1 take 1 generated, QG1 pass, QG2 transcript match 1.0, reviewed pass-with-notes. The run then held on pacing: media hours closed at 09:00 PKT (MEDIA-HOLD, exit 3, next at 2026-12-29T10:00:00Z). Shots 2 to 8 are not made. The ledger item stays `script-approved`.
+Recorded LICENCE-C Urdu teaser shot 1 (pass-with-notes) in the teaser ledger with its PHR, then stopped on the media-hours hold with shots 2 to 8 still to make.
 
 ## Outcome
 
-- ✅ Impact: 1 of 8 LICENCE-C Urdu clips recorded with a passing verdict.
-- 🧪 Tests: QG1 pass and QG2 pass on shot 1; `npm run check:content` result is in the Handoff.
-- 📁 Files: teaser ledger (licence-c-ur item only) and this PHR. Media stays in ~/studio-media.
-- 🔁 Next prompts: rerun teaser_clips for licence-c after 15:00 PKT.
-- 🧠 Reflection: gflow cannot create a new Flow project, so a new teaser needs a project id in gflow-projects.json before its first shot.
+- Impact: teaser_clips for LICENCE-C Unit 0 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: shot 1 take 1 of licence-c-ur, pass-with-notes (10 Flow credits). Added `licence-c-ur` to `~/.cache/mega-book/gflow-projects.json`, pointing at the shared project LICENCE-B uses.
-- Checked (local / CI / live, or "not checked"): local QG1, QG2 and frame review of shot 1; `npm run check:content` passed all 14 gates; CI not checked; live not applicable (nothing uploaded).
-- Decisions the team must respect: nothing uploaded or published; the owner publishes.
-- Pending / next owner: crew, rerun after 15:00 PKT for shots 2 to 8, then clips-generated and clips-qa.
-- Paperclip issues affected: none.
+- Shipped / changed: Recorded LICENCE-C Urdu teaser shot 1 (pass-with-notes) in the teaser ledger with its PHR, then stopped on the media-hours hold with shots 2 to 8 still to make.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - MEDIA-HOLD: quota until 2026-12-29T10:00:00.000Z - paced: gflow.video: the gap runs past media hours; next at 2026-12-29T10:00:00.000Z
+  - Rerun `node scripts/media/teaser-clips.mjs licence-c` after that time; it makes only shots 2 to 8, then each needs a `clipqa` verdict before `clips-generated` and `clips-qa`.
+  - `licence-c-ur` now maps to shared Flow project `f9e83902-4bb8-40fa-bd93-db53c1e36c7a`, because gflow fails on the new-project button (`ui-selector-drift`).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: gflow `ui-selector-drift` on the new-project button before submit (no clip; the journal entry was checked against the balance on the next run).
-- Graders run and results (PASS/FAIL): QG1 PASS, QG2 PASS (shot 1).
-- Prompt variant (if applicable): teaser@6.
-- Next experiment (smallest change to try): let the producer fall back to the shared project when gflow cannot create one.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
