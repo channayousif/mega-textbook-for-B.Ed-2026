@@ -1,0 +1,120 @@
+{
+  "course": "EFMP-409",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "Islamic Perspectives on Education", "ur": "تعلیم کے اسلامی نقطہ ہائے نظر" },
+  "subtitle": { "en": "EFMP-409 Foundations of Education, Unit 4", "ur": "EFMP-409 تعلیم کی بنیادیں، یونٹ 4" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 4.1: Knowledge in the Qur'an and Hadith", "ur": "موضوع 4.1: قرآن اور حدیث میں علم" } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Knowledge at the centre", "ur": "مرکز میں علم" },
+      "figure": "/img/figures/efmp-409/unit-04/fig-U4-2",
+      "caption": { "en": "Knowledge draws seeking, reflecting, teaching, acting and sharing into one life of learning.", "ur": "علم طلب، تفکر، تدریس، عمل اور اشاعت کو سیکھنے کی ایک زندگی میں جمع کرتا ہے۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "The first revelation commands reading", "ur": "پہلی وحی پڑھنے کا حکم دیتی ہے" },
+      "points": {
+        "en": ["Surah Al-Alaq opens with a command to read in the name of the Lord who created.",
+               "It names the pen as the tool through which God teaches.",
+               "The passage says God taught humanity what it did not know.",
+               "So knowledge is not an extra added to faith; the teacher is a means, not the final authority."],
+        "ur": ["سورۃ العلق اپنے پیدا کرنے والے رب کے نام سے پڑھنے کے حکم سے شروع ہوتی ہے۔",
+               "اس نے قلم کو وہ ذریعہ بتایا جس کے ذریعے اللہ تعلیم دیتا ہے۔",
+               "یہ کلام کہتا ہے کہ اللہ نے انسان کو وہ سکھایا جو وہ نہیں جانتا تھا۔",
+               "لہٰذا علم ایمان پر اضافی نہیں، اور استاد ذریعہ ہے، حتمی سند نہیں۔"]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "The Qur'an asks a learner to seek and reflect", "ur": "قرآن متعلم سے تلاش اور تفکر مانگتا ہے" },
+      "points": {
+        "en": ["The Qur'an speaks of knowledge, ilm, and its forms hundreds of times, not as a marginal topic.",
+               "It asks whether those who know and those who do not know can be equal.",
+               "It teaches the prayer for more knowledge and calls wisdom an overflowing benefit.",
+               "It repeatedly calls people to look at creation and reflect on the signs in it."],
+        "ur": ["قرآن علم اور اس کے مشتقات کا سینکڑوں بار ذکر کرتا ہے، یہ کوئی حاشیائی موضوع نہیں۔",
+               "یہ پوچھتا ہے کہ جاننے والے اور نہ جاننے والے کیا برابر ہو سکتے ہیں۔",
+               "یہ مزید علم کی دعا سکھاتا ہے اور حکمت کو بڑی خیر کہتا ہے۔",
+               "یہ بار بار لوگوں کو کائنات پر نظر ڈالنے اور نشانیوں پر غور کرنے کی دعوت دیتا ہے۔"]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "The Hadith honour the seeker of knowledge", "ur": "احادیث طالبِ علم کی توقیر کرتی ہیں" },
+      "points": {
+        "en": ["Seeking knowledge is made a duty on every Muslim, not a hobby.",
+               "The seeker's effort is honoured, and learning is joined to teaching.",
+               "Knowledge taught to others outlives the teacher.",
+               "They do not separate religious from worldly knowledge; they invite reading, looking and questioning."],
+        "ur": ["علم حاصل کرنا ہر مسلمان پر فرض بن گیا، محض شوق نہیں۔",
+               "طالبِ علم کی جدوجہد کی عزت ہے، اور سیکھنا سکھانے سے جوڑا گیا ہے۔",
+               "دوسروں کو سکھایا گیا علم استاد کے بعد بھی باقی رہتا ہے۔",
+               "یہ مآخذ دینی اور دنیاوی علم میں تفریق نہیں کرتے، بلکہ پڑھنے اور سوال کرنے کی دعوت دیتے ہیں۔"]
+      } },
+    { "kind": "section", "topic": 2, "title": { "en": "Topic 4.2: The Charter of Medina and the Last Sermon", "ur": "موضوع 4.2: میثاقِ مدینہ اور خطبۂ وداع" } },
+    { "kind": "figure", "topic": 2, "title": { "en": "Six principles, six classroom rules", "ur": "چھ اصول، چھ کمرۂ جماعت کے ضوابط" },
+      "figure": "/img/figures/efmp-409/unit-04/fig-U4-4",
+      "caption": { "en": "The Charter and the Sermon each protect a value a classroom can put into a rule.", "ur": "میثاق اور خطبہ دونوں ایسی قدر کا تحفظ کرتے ہیں جو کمرۂ جماعت ضابطے میں بدل سکتی ہے۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "Meesaq-e-Madina: one community, shared rules", "ur": "میثاقِ مدینہ: ایک برادری، مشترکہ ضوابط" },
+      "points": {
+        "en": ["The Charter of Medina was drawn up after the Hijrah of 622 CE to organise one city as a community.",
+               "It joined the Muhajirun, the Ansar, the Jewish tribes and other groups under shared rules.",
+               "It protected religious freedom, shared defence, justice and the rule of law.",
+               "It is called the foundation stone of education because those values found a school as well as a state."],
+        "ur": ["میثاقِ مدینہ 622ء میں ہجرت کے بعد ایک شہر کو برادری بنانے کے لیے لکھا گیا۔",
+               "اس نے مہاجرین، انصار، یہودی قبائل اور دیگر گروہوں کو مشترکہ ضوابط پر جوڑا۔",
+               "اس نے مذہبی آزادی، مشترکہ دفاع، انصاف اور قانون کی حکمرانی کا تحفظ کیا۔",
+               "اسے تعلیم کا سنگِ بنیاد کہا جاتا ہے کیونکہ یہ اقدار ریاست کے ساتھ اسکول کی بھی بنیاد ہیں۔"]
+      } },
+    { "kind": "points", "topic": 2, "title": { "en": "Khutbat-ul-Wida: a public act of teaching", "ur": "خطبۂ وداع: تدریس کا عوامی عمل" },
+      "points": {
+        "en": ["The Last Sermon was delivered at Arafat in 632 CE during the Farewell Pilgrimage.",
+               "It addressed men and women together and summed up faith, conduct, law and rights.",
+               "Its teachings include equality, the sanctity of life and property, and the return of trusts.",
+               "It joins justice over custom to holding fast to the Qur'an and the Sunnah."],
+        "ur": ["خطبۂ وداع 632ء میں حجۃ الوداع کے موقع پر میدانِ عرفات میں دیا گیا۔",
+               "یہ مردوں اور عورتوں دونوں سے خطاب کرتا ہے اور عقیدے، اخلاق، قانون اور حقوق کا خلاصہ ہے۔",
+               "اس کی تعلیمات میں مساوات، جان و مال کی حرمت اور امانتوں کی واپسی شامل ہیں۔",
+               "یہ رسم و رواج پر انصاف کی بالادستی کو قرآن و سنت سے وابستگی سے جوڑتا ہے۔"]
+      } },
+    { "kind": "points", "topic": 2, "title": { "en": "From a principle to a classroom rule", "ur": "اصول سے کمرۂ جماعت کے ضابطے تک" },
+      "points": {
+        "en": ["Each principle can become a classroom rule or habit, not a copy of the historical document.",
+               "Equality means no pupil is favoured for family or punished for neighbourhood.",
+               "Accountability means the monitor, the librarian and the representative answer for what is in their care.",
+               "The application must fit the context: analysis, not imitation."],
+        "ur": ["ہر اصول کمرۂ جماعت کا ضابطہ یا عادت بن سکتا ہے، تاریخی دستاویز کی نقل نہیں۔",
+               "مساوات کا مطلب ہے کہ کسی بچے کو خاندان کی وجہ سے رعایت نہیں، محلے کی وجہ سے سزا نہیں۔",
+               "احتساب کا مطلب ہے کہ مانیٹر، لائبریرین اور نمائندہ اپنی ذمہ داریوں کے جوابدہ ہیں۔",
+               "اطلاق مقامی ماحول کے مطابق ہونا چاہیے: تجزیہ، تقلید نہیں۔"]
+      } },
+    { "kind": "section", "topic": 3, "title": { "en": "Topic 4.3: As-Suffa, the first institution of learning", "ur": "موضوع 4.3: اصحابِ صفہ، تعلیم کا پہلا ادارہ" } },
+    { "kind": "figure", "topic": 3, "title": { "en": "The As-Suffa study circle", "ur": "صفہ کا تعلیمی حلقہ" },
+      "figure": "/img/figures/efmp-409/unit-04/fig-U4-5",
+      "caption": { "en": "A teacher, learners, practice, outreach and daily life, moving in one circle.", "ur": "معلم، متعلمین، عمل، اشاعت اور روزمرہ زندگی، ایک ہی حلقے میں۔" } },
+    { "kind": "points", "topic": 3, "title": { "en": "A shaded platform that became a school", "ur": "سایہ دار چبوترہ جو اسکول بن گیا" },
+      "points": {
+        "en": ["As-Suffa was a raised, shaded platform at the back of the Prophet's Mosque in Medina.",
+               "After the Hijrah it became the home of companions who had no family or house in the city.",
+               "They lived with their teacher, studied the Qur'an and the Sunnah, and were trained to teach others.",
+               "That is why it is called the first institute of learning in Islam."],
+        "ur": ["صفہ مدینہ میں مسجدِ نبوی کے پیچھے ایک بلند اور سایہ دار چبوترہ تھا۔",
+               "ہجرت کے بعد یہ ان صحابہ کا مسکن بنا جن کا شہر میں کوئی گھر یا خاندان نہ تھا۔",
+               "وہ اپنے معلم کے ساتھ رہتے، قرآن و سنت پڑھتے اور دوسروں کو سکھانے کی تربیت پاتے تھے۔",
+               "اسی لیے اسے اسلام کا پہلا تعلیمی ادارہ کہا جاتا ہے۔"]
+      } },
+    { "kind": "points", "topic": 3, "title": { "en": "The circle, the method and what transfers", "ur": "حلقہ، طریقہ اور جو منتقل ہوتا ہے" },
+      "points": {
+        "en": ["Teaching happened in a circle, so everyone could see everyone and the teacher could see who was lost.",
+               "A session joined listening, memorising, questioning, example and practice.",
+               "The curriculum joined the Qur'an and the Sunnah, reading and writing, and the duties of daily life.",
+               "Small groups, peer teaching and practice transfer to a present-day classroom."],
+        "ur": ["تدریس حلقے میں ہوتی تھی، اس لیے سب ایک دوسرے کو دیکھ سکتے تھے اور استاد الجھن والے کو جان سکتا تھا۔",
+               "نشست میں سننا، حفظ کرنا، سوال کرنا، عملی نمونہ اور مشق شامل تھے۔",
+               "نصاب نے قرآن و سنت، پڑھنا لکھنا اور روزمرہ فرائض کو یکجا کیا۔",
+               "چھوٹے گروہ، ہم جولی تدریس اور عملی مشق آج کے کمرۂ جماعت میں منتقل ہو سکتے ہیں۔"]
+      } },
+    { "kind": "summary", "title": { "en": "Three foundations for a classroom", "ur": "کمرۂ جماعت کی تین بنیادیں" },
+      "points": {
+        "en": ["The first revelation and the Hadith make reading and seeking knowledge a duty for every Muslim.",
+               "The Charter and the Sermon give shared rules, equality, justice and accountability.",
+               "As-Suffa joins small groups, example, practice and teaching others.",
+               "A teacher can restate these principles as classroom rules without copying the sources."],
+        "ur": ["پہلی وحی اور احادیث ہر مسلمان پر پڑھنا اور علم حاصل کرنا فرض بناتی ہیں۔",
+               "میثاق اور خطبہ مشترکہ ضوابط، مساوات، انصاف اور احتساب دیتے ہیں۔",
+               "صفہ چھوٹے گروہ، عملی نمونہ، مشق اور دوسروں کی تعلیم کو جوڑتا ہے۔",
+               "استاد ان اصولوں کو مآخذ کی نقل کیے بغیر کمرۂ جماعت کے ضوابط بنا سکتا ہے۔"]
+      } }
+  ]
+}
