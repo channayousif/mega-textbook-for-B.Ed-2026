@@ -21,7 +21,6 @@ files:
  - static/studio/slides/gcce-400/unit-05.en.pptx
  - static/studio/slides/gcce-400/unit-05.ur.pptx
 tests:
- - node scripts/build-studio-index.mjs
  - npm run check:content
 ---
 
@@ -63,26 +62,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the GCCE-400 Unit 5 bilingual slide outline and its English and Urdu .pptx exports. The deck has 16 slides: three topic sections, two points slides per topic, a figure slide for each of the six placed schematics (fig-U5-1 to fig-U5-6, using the -r2 files where placed), and one summary. All points restate the English and Urdu topic summaries and explanations; no topic MDX or specs/content file was edited. `node scripts/build-studio-index.mjs` printed no skipped slides for this unit, and `npm run check:content` passed all 14 gates. Figure PNGs were rendered into `.crew/slides-png` (the brief's `/tmp/slides-png` path was replaced with a worktree path to keep the no-/tmp rule).
+Added the GCCE-400 Unit 5 bilingual slide outline and its English and Urdu PowerPoint exports, with all content gates passing.
 
 ## Outcome
 
 - Impact: slides for GCCE-400 Unit 5 by claude_crew (attempt 1).
-- Tests: npm run check:content passed (14/14 gates) in the job worktree; build-studio-index reported no skipped slides.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GCCE-400 Unit 5 bilingual slide outline and its English and Urdu .pptx exports, with the PHR, all content gates passing.
-- Checked (local / CI / live, or "not checked"): local check:content PASS; build-studio-index PASS; PowerPoint exports built (17 slides each). CI and live not checked (no push, no deploy).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this commit does not certify anything.
-- Pending / next owner: crew lead.
+- Shipped / changed: Added the GCCE-400 Unit 5 bilingual slide outline and its English and Urdu PowerPoint exports, with all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The deck uses all six placed schematics as figure slides, including the `-r2` sources table, stages diagram and timeline.
-  - The open F1 source gap for the Lawyers' Movement is unchanged; the deck restates the topic text and adds no new claims.
-- Paperclip issues affected: none.
+  - The deck restates the current topic text only, so the open F1 source gap for the Lawyers' Movement is unchanged and the deck adds no new claims. All six placed schematics, including the `-r2` sources table, stages diagram and timeline, are used as figure slides.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
