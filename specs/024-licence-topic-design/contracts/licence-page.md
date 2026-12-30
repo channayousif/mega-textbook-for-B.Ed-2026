@@ -91,6 +91,19 @@ Front matter: `title`, `description`, `page_kind: practice`, `heading`, `transla
 - `## Answers and marking guidance` (final section), with a `### CRQ n` rubric per CRQ and a
   `### ERQ 1` rubric with per-part marks.
 
+### The CRQ workspace reads this page
+
+`src/components/CrqWorkspace.tsx` adds an answer box and a self-marking panel under each item of a
+practice page, both locales. It has no data of its own and reads the rendered page, so a change to
+any of these needs a matching change there (and in `tests/e2e/licence-crq-workspace.spec.ts`):
+
+- the `## Practice questions` and `## Answers and marking guidance` headings, and the `### CRQ n` /
+  `### ERQ 1` markers in both;
+- the rubric shapes: a table with a `Marks` / `نمبر` column (second column if neither), or a bold
+  label ending in its marks, such as `**1. Definition of society (4 marks)**`;
+- saved marks are matched by part and criterion text, so rewording a criterion clears a reader's
+  mark for that row.
+
 ## Urdu mirror
 
 Same file name under the Urdu base. It must have the same `page_kind`, `heading`,

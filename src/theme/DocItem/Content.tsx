@@ -19,6 +19,7 @@ import { setUrduMissing, useUrduAvailability } from '@site/src/lib/urduAvailabil
 import StudioPanel from '@site/src/components/Studio/StudioPanel';
 import TopicCharts from '@site/src/components/Studio/TopicCharts';
 import SelfCheck from '@site/src/components/SelfCheck';
+import { useCrqWorkspace } from '@site/src/components/CrqWorkspace';
 import { useSidebarBreadcrumbs } from '@docusaurus/plugin-content-docs/client';
 
 /**
@@ -289,6 +290,8 @@ export default function DocItemContentWrapper(props: Props): React.ReactElement 
   const { pathname } = useLocation();
   const minutes = typeof frontMatter?.est_reading_minutes === 'number' ? frontMatter.est_reading_minutes : null;
   useAnswerNotes(locale, pathname);
+  // Licence practice pages: write a CRQ/ERQ answer and self-score it on the page's own rubric, no MDX edits.
+  useCrqWorkspace(locale, pathname, frontMatter?.page_kind === 'practice' && pathname.includes('/licence/'));
 
   // Feature 034 T020 (#807): does this page have an Urdu file? The navbar toggle greys out its
   // Urdu segment when not, and an Urdu-route page served from the English source says so.
