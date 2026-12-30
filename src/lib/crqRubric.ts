@@ -75,18 +75,48 @@ export function clampScore(value: unknown, max: number): number {
   return Math.min(max, Math.floor(n));
 }
 
+/**
+ * One storage id per rubric row, built from its part and criterion text rather than its position,
+ * so adding or reordering a row never moves a reader's marks to another criterion. A repeated row
+ * gets a number.
+ */
+export function rowIds(items: readonly RubricItem[]): string[] {
+  const seen = new Map<string, number>();
+  return items.map((item) => {
+    const base = `${item.part ?? ''}|${item.criterion}`;
+    const n = (seen.get(base) ?? 0) + 1;
+    seen.set(base, n);
+    return n > 1 ? `${base}|${n}` : base;
+  });
+}
+
+/** Saved marks as `{ rowId: marks }`; anything unreadable counts as no marks. */
+export function parseScores(raw: string | null): Record<string, number> {
+  try {
+    const value: unknown = JSON.parse(raw ?? '');
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
+    return Object.fromEntries(Object.entries(value).filter((e): e is [string, number] => typeof e[1] === 'number'));
+  } catch {
+    return {};
+  }
+}
+
 /** The reader's total: each saved score clamped to its row's maximum. */
-export function scoreTotal(items: readonly RubricItem[], scores: readonly unknown[]): number {
-  return items.reduce((sum, item, i) => sum + clampScore(scores[i], item.max), 0);
+export function scoreTotal(items: readonly RubricItem[], scores: Readonly<Record<string, number>>): number {
+  const ids = rowIds(items);
+  return items.reduce((sum, item, i) => sum + clampScore(scores[ids[i]], item.max), 0);
 }
 
-/** Per-device storage keys, scoped to the page path and the item. */
+const pagePath = (pathname: string): string => pathname.replace(/\/+$/, '');
+
+/** The written answer is shared by both languages of a page, so switching language keeps it. */
 export function answerKey(pathname: string, label: string): string {
-  return `crq-answer:${pathname}:${label}`;
+  return `crq-answer:${pagePath(pathname).replace(/^\/ur(?=\/)/, '')}:${label}`;
 }
 
+/** Marks stay per language: they are keyed by criterion text, which differs between the two. */
 export function scoreKey(pathname: string, label: string): string {
-  return `crq-score:${pathname}:${label}`;
+  return `crq-score:${pagePath(pathname)}:${label}`;
 }
 
 export function wordCount(text: string): number {

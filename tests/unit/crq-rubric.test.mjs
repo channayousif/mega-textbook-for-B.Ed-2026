@@ -7,6 +7,8 @@ import {
   marksColumn,
   maxTotal,
   parseMarks,
+  parseScores,
+  rowIds,
   scoreKey,
   scoreTotal,
   splitMarkedLine,
@@ -79,13 +81,29 @@ describe('crqRubric', () => {
     expect(clampScore(9, 3)).toBe(3);
     expect(clampScore('-1', 3)).toBe(0);
     expect(clampScore('abc', 3)).toBe(0);
-    expect(scoreTotal(items, [3, '9', null])).toBe(7);
-    expect(scoreTotal(items, [])).toBe(0);
+    const [a, b] = rowIds(items);
+    expect(scoreTotal(items, { [a]: 3, [b]: 9 })).toBe(7);
+    expect(scoreTotal(items, {})).toBe(0);
+  });
+
+  it('keeps marks with their criterion when rows move, and numbers repeated rows', () => {
+    const items = [
+      { criterion: 'a', max: 3, part: null },
+      { criterion: 'b', max: 4, part: '(a)' },
+    ];
+    const saved = { [rowIds(items)[1]]: 4 };
+    expect(scoreTotal([...items].reverse(), saved)).toBe(4);
+    expect(scoreTotal([{ criterion: 'new', max: 5, part: null }, ...items], saved)).toBe(4);
+    expect(new Set(rowIds([items[0], items[0]])).size).toBe(2);
+    expect(parseScores('{"a":2,"b":"x"}')).toEqual({ a: 2 });
+    expect(parseScores('[1,2]')).toEqual({});
+    expect(parseScores(null)).toEqual({});
   });
 
   it('keys storage by page and item, and counts words', () => {
-    expect(answerKey('/licence/pedagogy/d-assessment-and-test-dev/practice/', 'CRQ 1')).toBe('crq-answer:/licence/pedagogy/d-assessment-and-test-dev/practice/:CRQ 1');
-    expect(scoreKey('/ur/licence/x/', 'ERQ 1')).toBe('crq-score:/ur/licence/x/:ERQ 1');
+    expect(answerKey('/licence/pedagogy/d-assessment-and-test-dev/practice/', 'CRQ 1')).toBe('crq-answer:/licence/pedagogy/d-assessment-and-test-dev/practice:CRQ 1');
+    expect(answerKey('/ur/licence/x/', 'ERQ 1')).toBe(answerKey('/licence/x', 'ERQ 1'));
+    expect(scoreKey('/ur/licence/x/', 'ERQ 1')).toBe('crq-score:/ur/licence/x:ERQ 1');
     expect(wordCount('  A rubric   is a guide. ')).toBe(5);
     expect(wordCount('   ')).toBe(0);
   });

@@ -1,5 +1,5 @@
 ---
-id: 20264630
+id: 20264650
 title: Licence practice pages get a CRQ workspace (write an answer, self-score on the rubric)
 stage: green
 date: 2026-12-29
@@ -14,7 +14,7 @@ links:
   spec: specs/024-licence-topic-design/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: https://github.com/channayousif/mega-textbook-for-B.Ed-2026/pull/1400
 files:
   - src/lib/crqRubric.ts
   - src/components/CrqWorkspace.tsx

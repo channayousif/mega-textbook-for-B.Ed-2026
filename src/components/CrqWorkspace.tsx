@@ -6,6 +6,8 @@ import {
   itemLabel,
   marksColumn,
   maxTotal,
+  parseScores,
+  rowIds,
   scoreKey,
   scoreTotal,
   splitMarkedLine,
@@ -159,6 +161,8 @@ function answerBox(locale: Locale, key: string, label: string): HTMLElement {
   const summary = el('summary', undefined, T.write[locale]);
   const area = el('textarea', 'answer-note__text');
   area.rows = 8;
+  // The answer is shared with the other language's page, so let the text set its own direction.
+  area.dir = 'auto';
   area.placeholder = T.placeholder[locale];
   area.setAttribute('aria-label', `${T.write[locale]}: ${label}`);
   const status = el('span', 'answer-note__status');
@@ -185,14 +189,8 @@ function answerBox(locale: Locale, key: string, label: string): HTMLElement {
 function markBox(locale: Locale, key: string, label: string, items: RubricItem[], guidanceId: string | null): HTMLElement {
   const details = el('details', 'answer-guide crq-workspace__mark');
   details.append(el('summary', undefined, T.mark[locale]), el('p', 'crq-workspace__intro', T.intro[locale]));
-  let scores: unknown[] = [];
-  try {
-    const raw = readStore(key);
-    scores = raw ? (JSON.parse(raw) as unknown[]) : [];
-  } catch {
-    scores = [];
-  }
-  if (!Array.isArray(scores)) scores = [];
+  let scores = parseScores(readStore(key));
+  const ids = rowIds(items);
   const max = maxTotal(items);
   const total = el('p', 'crq-workspace__total');
   total.setAttribute('aria-live', 'polite');
@@ -224,11 +222,13 @@ function markBox(locale: Locale, key: string, label: string, items: RubricItem[]
     input.step = '1';
     input.inputMode = 'numeric';
     input.setAttribute('aria-label', `${item.criterion}: ${T.yourMarks[locale]} ${T.outOf[locale](item.max)}`);
-    const saved = clampScore(scores[i], item.max);
+    const saved = clampScore(scores[ids[i]], item.max);
     if (saved > 0) input.value = String(saved);
     input.addEventListener('input', () => {
-      scores[i] = clampScore(input.value, item.max);
-      writeStore(key, scores.some((s) => clampScore(s, Number.MAX_SAFE_INTEGER) > 0) ? JSON.stringify(scores) : '');
+      const v = clampScore(input.value, item.max);
+      if (v > 0) scores[ids[i]] = v;
+      else delete scores[ids[i]];
+      writeStore(key, Object.keys(scores).length ? JSON.stringify(scores) : '');
       showTotal();
     });
     input.addEventListener('change', () => {
@@ -253,14 +253,14 @@ function markBox(locale: Locale, key: string, label: string, items: RubricItem[]
   const clear = el('button', 'button button--sm button--secondary', T.clear[locale]);
   clear.type = 'button';
   clear.addEventListener('click', () => {
-    scores = [];
+    scores = {};
     for (const input of inputs) input.value = '';
     writeStore(key, '');
     showTotal();
   });
   actions.append(clear);
 
-  if (scores.length) details.open = true;
+  if (Object.keys(scores).length) details.open = true;
   showTotal();
   const wrap = el('div', 'crq-workspace__scroll');
   wrap.append(table);
