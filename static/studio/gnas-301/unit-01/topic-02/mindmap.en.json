@@ -1,0 +1,150 @@
+{
+ "label": "People, Activities and Environmental Problems",
+ "children": [
+  {
+   "label": "The Anthropogenic Nexus",
+   "children": [
+    {
+     "label": "Definition of Anthropogenic",
+     "children": []
+    },
+    {
+     "label": "4-Step Nexus Chain",
+     "children": [
+      {
+       "label": "1. Human Activity",
+       "children": []
+      },
+      {
+       "label": "2. Environmental Response",
+       "children": []
+      },
+      {
+       "label": "3. Harm Returned to Humans",
+       "children": []
+      },
+      {
+       "label": "4. Human Response",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Key Human Activities",
+     "children": [
+      {
+       "label": "Farming",
+       "children": []
+      },
+      {
+       "label": "Industry",
+       "children": []
+      },
+      {
+       "label": "Transport",
+       "children": []
+      },
+      {
+       "label": "Energy Use",
+       "children": []
+      },
+      {
+       "label": "Waste Disposal",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Worked Example: Sindh Field",
+     "children": [
+      {
+       "label": "Activity: Canal Irrigation",
+       "children": []
+      },
+      {
+       "label": "Response: Water Table Rise & Salinity",
+       "children": []
+      },
+      {
+       "label": "Harm: Reduced Crop Yields",
+       "children": []
+      },
+      {
+       "label": "Human Action: Land Abandonment / Tube Wells",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Scales of Environmental Issues",
+   "children": [
+    {
+     "label": "Global Issues",
+     "children": [
+      {
+       "label": "Climate Change (3.6B People Susceptible)",
+       "children": []
+      },
+      {
+       "label": "Biodiversity Loss (1M Species Threatened)",
+       "children": []
+      },
+      {
+       "label": "Ozone Depletion",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Regional Issues",
+     "children": [
+      {
+       "label": "Winter Smog in South Asia",
+       "children": []
+      },
+      {
+       "label": "Indus River Basin Stress",
+       "children": []
+      },
+      {
+       "label": "Himalayan Glacier Melt",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Local Issues",
+     "children": [
+      {
+       "label": "Garbage Burning Heaps",
+       "children": []
+      },
+      {
+       "label": "Contaminated Water Pumps",
+       "children": []
+      },
+      {
+       "label": "Traffic Noise & Dust",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Interconnectedness of Scales",
+     "children": [
+      {
+       "label": "Local Actions Feed Global Issues",
+       "children": []
+      },
+      {
+       "label": "Global Impacts Felt Most Locally",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
