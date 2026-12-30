@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1411
 files:
   - scripts/social/fb-groups.mjs
   - scripts/social/crossposts.mjs
