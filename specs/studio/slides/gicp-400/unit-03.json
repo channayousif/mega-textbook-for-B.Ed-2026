@@ -1,0 +1,211 @@
+{
+  "course": "GICP-400",
+  "unit": 3,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Constitution-Making, 1947–1962",
+    "ur": "آئین سازی، 1947 تا 1962"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 3",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 3"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": { "en": "Topic 3.1: From independence to the 1956 Constitution", "ur": "موضوع 3.1: آزادی سے 1956 کے آئین تک" }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": { "en": "Four milestones, 1947-1956", "ur": "چار سنگِ میل، 1947 تا 1956" },
+      "figure": "/img/figures/gicp-400/unit-03/fig-U3-1",
+      "caption": {
+        "en": "An interim framework came first, then guiding principles, a crisis and the first constitution.",
+        "ur": "پہلے عبوری ڈھانچہ، پھر رہنما اصول، ایک بحران اور اس کے بعد پہلا آئین۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": { "en": "The interim constitution", "ur": "عبوری آئین" },
+      "points": {
+        "en": [
+          "Pakistan did not start in a legal vacuum",
+          "The 1935 Act, as adapted, served as the interim constitution from 1947 to 1956",
+          "British parliamentary control ended; Pakistan stayed a dominion until 1956",
+          "The Constituent Assembly both drafted the constitution and made ordinary laws",
+          "Law-making subjects were split into federal, provincial and concurrent lists"
+        ],
+        "ur": [
+          "پاکستان کا آغاز کسی قانونی خلا میں نہیں ہوا",
+          "ترمیم شدہ ایکٹ 1935 نے 1947 سے 1956 تک عبوری آئین کا کام کیا",
+          "برطانوی پارلیمان کا کنٹرول ختم ہوا؛ پاکستان 1956 تک ڈومینین رہا",
+          "دستور ساز اسمبلی آئین بھی تیار کرتی تھی اور عام قوانین بھی بناتی تھی",
+          "قانون سازی کے موضوعات وفاقی، صوبائی اور مشترکہ فہرستوں میں تقسیم تھے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": { "en": "The Objectives Resolution, 1949", "ur": "قراردادِ مقاصد، 1949" },
+      "points": {
+        "en": [
+          "Adopted by the First Constituent Assembly on 12 March 1949",
+          "Sovereignty belongs to Allah alone; authority is a sacred trust",
+          "The state uses its authority through the people's chosen representatives",
+          "It promised fundamental rights, minority safeguards and a free judiciary",
+          "It was a guide of principles, not an enforceable constitution"
+        ],
+        "ur": [
+          "پہلی دستور ساز اسمبلی نے 12 مارچ 1949 کو منظور کی",
+          "حاکمیت صرف اللہ کی ہے؛ اقتدار ایک مقدس امانت ہے",
+          "ریاست اپنا اختیار عوام کے منتخب نمائندوں کے ذریعے استعمال کرتی ہے",
+          "بنیادی حقوق، اقلیتوں کے تحفظ اور آزاد عدلیہ کا وعدہ کیا گیا",
+          "یہ اصولوں کی رہنما تھی، قابلِ نفاذ آئین نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": { "en": "Principles and later texts", "ur": "اصول اور بعد کے متون" },
+      "figure": "/img/figures/gicp-400/unit-03/fig-U3-2",
+      "caption": {
+        "en": "The Resolution's principles appear again in the constitutions of 1956, 1962 and 1973.",
+        "ur": "قرارداد کے اصول 1956، 1962 اور 1973 کے آئینوں میں دوبارہ نظر آتے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": { "en": "Deadlock and the 1956 Constitution", "ur": "تعطل اور 1956 کا آئین" },
+      "points": {
+        "en": [
+          "Representation, language and the role of Islam caused years of delay",
+          "One Unit merged the western areas; East and West then had equal seats",
+          "It set up a parliamentary Islamic Republic with a single-chamber assembly",
+          "Courts could enforce fundamental rights; Urdu and Bengali were state languages",
+          "It was abrogated under martial law on 7 October 1958"
+        ],
+        "ur": [
+          "نمائندگی، زبان اور اسلام کے کردار پر اختلاف سے برسوں تاخیر ہوئی",
+          "ون یونٹ نے مغربی علاقے ملا دیے؛ مشرق اور مغرب کو برابر نشستیں ملیں",
+          "یک ایوانی اسمبلی والی پارلیمانی اسلامی جمہوریہ قائم ہوئی",
+          "بنیادی حقوق عدالت سے نافذ ہو سکتے تھے؛ اردو اور بنگالی ریاستی زبانیں بنیں",
+          "7 اکتوبر 1958 کو مارشل لا کے تحت منسوخ ہوا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": { "en": "Topic 3.2: The 1962 Constitution", "ur": "موضوع 3.2: 1962 کا آئین" }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": { "en": "A presidential system", "ur": "صدارتی نظام" },
+      "points": {
+        "en": [
+          "Ayub Khan issued it in 1962 after direct military rule began in 1958",
+          "The President was head of state and head of government",
+          "Ministers answered to the President and could not sit in the Assembly",
+          "The Assembly had one chamber, with seats divided equally between the wings",
+          "The Assembly could not reject or reduce recurring spending"
+        ],
+        "ur": [
+          "1958 سے براہِ راست فوجی حکومت کے بعد ایوب خان نے 1962 میں جاری کیا",
+          "صدر سربراہِ مملکت بھی تھا اور سربراہِ حکومت بھی",
+          "وزرا صدر کو جوابدہ تھے اور اسمبلی کی نشست نہیں رکھ سکتے تھے",
+          "ایک ایوانی اسمبلی کی نشستیں دونوں بازوؤں میں برابر تقسیم تھیں",
+          "اسمبلی جاری اخراجات کو مسترد یا کم نہیں کر سکتی تھی"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": { "en": "Where power sat in 1962", "ur": "1962 میں طاقت کہاں تھی" },
+      "figure": "/img/figures/gicp-400/unit-03/fig-U3-4",
+      "caption": {
+        "en": "Power centred on the President; citizens voted only for local electors.",
+        "ur": "طاقت کا مرکز صدر تھا؛ شہری صرف مقامی انتخاب کنندگان کو ووٹ دیتے تھے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": { "en": "Indirect elections and rights", "ur": "بالواسطہ انتخابات اور حقوق" },
+      "points": {
+        "en": [
+          "80,000 Basic Democrats, half from each wing, formed the electoral college",
+          "They elected the President and the national and provincial assemblies",
+          "The original text had no court-enforceable fundamental rights",
+          "Public protest led to the First Amendment of 1964, which restored them",
+          "The advice of the Islamic council did not bind the courts or lawmakers"
+        ],
+        "ur": [
+          "80,000 بنیادی جمہوری ارکان، ہر بازو سے آدھے، انتخابی ادارہ تھے",
+          "یہی صدر اور قومی و صوبائی اسمبلیوں کو منتخب کرتے تھے",
+          "اصل متن میں عدالت سے قابلِ نفاذ بنیادی حقوق نہیں تھے",
+          "عوامی احتجاج کے بعد 1964 کی پہلی ترمیم سے حقوق بحال ہوئے",
+          "اسلامی کونسل کی سفارشات محض مشاورتی تھیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": { "en": "1956 and 1962 compared", "ur": "1956 اور 1962 کا موازنہ" },
+      "figure": "/img/figures/gicp-400/unit-03/fig-U3-3",
+      "caption": {
+        "en": "The main contrast is a parliamentary system in 1956 and a presidential one in 1962.",
+        "ur": "بنیادی فرق 1956 کا پارلیمانی اور 1962 کا صدارتی نظام ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": { "en": "Why the 1962 system ended", "ur": "1962 کا نظام کیوں ختم ہوا" },
+      "points": {
+        "en": [
+          "Most adults had no direct vote for national office",
+          "Alienation in East Pakistan and economic disparity deepened discontent",
+          "A nationwide uprising followed in 1968 and 1969",
+          "On 25 March 1969 Ayub Khan unconstitutionally handed power to the army chief",
+          "Yahya Khan imposed martial law and abrogated the constitution"
+        ],
+        "ur": [
+          "زیادہ تر بالغ قومی عہدوں کے لیے براہِ راست ووٹ نہیں دے سکتے تھے",
+          "مشرقی پاکستان کی بیگانگی اور معاشی ناہمواری نے بے چینی بڑھائی",
+          "1968 اور 1969 میں ملک گیر بغاوت ہوئی",
+          "25 مارچ 1969 کو ایوب خان نے غیر آئینی طور پر اقتدار آرمی چیف کو دیا",
+          "یحییٰ خان نے مارشل لا لگایا اور آئین منسوخ کر دیا"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": { "en": "What to carry into class", "ur": "جماعت کے لیے اہم باتیں" },
+      "points": {
+        "en": [
+          "Pakistan had a legal framework from its first day",
+          "The Objectives Resolution set principles; it was not itself a constitution",
+          "1956 was parliamentary, with equal seats for East and West Pakistan",
+          "1962 was presidential, with indirect elections",
+          "Keep the causes of discontent separate from the legal act that ended 1962"
+        ],
+        "ur": [
+          "پاکستان کے پاس پہلے دن سے قانونی ڈھانچہ موجود تھا",
+          "قراردادِ مقاصد نے اصول دیے؛ وہ خود آئین نہیں تھی",
+          "1956 کا نظام پارلیمانی تھا اور مشرق و مغرب کی نشستیں برابر تھیں",
+          "1962 کا نظام صدارتی تھا اور انتخابات بالواسطہ تھے",
+          "بے چینی کے اسباب کو 1962 کے آئین کے قانونی خاتمے سے الگ سمجھیں"
+        ]
+      }
+    }
+  ]
+}
