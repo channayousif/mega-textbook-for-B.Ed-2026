@@ -5736,3 +5736,15 @@ scripts to compare with three teaser@5 Shorts, and to adding picture scenes to t
 - C06-1 gains six full-screen pictures (spec 041, FR-13).
 
 **Limits:** teaser@5 stays the default. No script is approved, no credit spent and no video published by this entry.
+
+---
+
+## D-2026-0122 - Media hours lifted for two days
+
+**Date:** 2026-12-30. **Decided by:** the owner (board-direct): "remove posting hours restriction for two days".
+
+**Decision:** media hours (15:00-09:00 PKT) do not apply from 2026-12-30 09:06 PKT to 2027-01-01 09:06 PKT. It is set in
+the host's override file (`~/.config/mega-book/media-limits.json`), not in code, and a scheduled job puts the hours back.
+
+**Limits:** the window is one setting for every media channel, so generation is open in those hours too. The gaps, the
+hourly and daily caps, the five hours between cross-posts on a platform and every approval stay as they are.

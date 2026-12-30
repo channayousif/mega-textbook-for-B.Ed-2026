@@ -13,9 +13,8 @@
  * or Google asks for a check, it stops and hands the step over (exit 5): the owner finishes it on the davinci
  * desktop, then `done` records it. It never types a password or answers a check.
  *
- * Seen on the real pages, 2026-12-30, without changing anything: the end screen, cards, Experiments and text poll
- * forms, and the analytics page. Not yet seen: the menu that pins a comment, the state after a template is chosen,
- * and the thumbnail upload; the first real run of those may hand over. Cards are always handed over for now.
+ * All steps but cards ran for real on C06-1, 2026-12-30. Choosing one named video or playlist for the end screen, and
+ * cards, are still always handed over.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -42,6 +41,9 @@ export function pageProblem({ url = '', text = '' }) {
   if (/don.t have permission|oops, something went wrong/i.test(text)) return 'YouTube Studio did not open this video for the channel';
   return null;
 }
+
+/** Whether the end screen form shows an element, by the start of its name on a line of its own. Pure. */
+export const endScreenHolds = (text, label) => String(text).split('\n').some((l) => l.trim().startsWith(label));
 
 /** What the owner reads when a step is handed over. Pure. */
 export function handoffText(step, key, why, picture) {
@@ -139,6 +141,8 @@ const WORK = {
       if (!flat(q).includes(flat(p.yt.community_poll.question)) || JSON.stringify(o) !== JSON.stringify(options)) throw new Handoff('the poll form does not hold the approved text');
       await s.press('Post', { sent });
     },
+    // The form keeps the text for a moment, so only a freshly loaded page shows that the post is there.
+    check: async (s, p) => { await s.send('Page.navigate', { url: POSTS }); await sleep(10000); await s.ev('window.scrollTo(0,300)'); await sleep(1500); return WORK.poll.done(s, p); },
   },
   'end-screen': {
     url: (p) => details(p.yt.youtube_id),
@@ -148,7 +152,12 @@ const WORK = {
       const e = p.yt.end_screen;
       await s.press(e.template, { nth: e.position });
       if (e.playlist || !['best_for_viewer', 'most_recent'].includes(e.video)) throw new Handoff('choosing one video or playlist is done by hand');
-      await s.press(e.video === 'best_for_viewer' ? 'Best for viewer' : 'Most recent upload');
+      // A template already holds "Best for viewer" (seen 2026-12-30); the choice only has to be made when it does not.
+      const [label, option] = e.video === 'best_for_viewer' ? ['Video: Best for viewer', 'Best for viewer'] : ['Video: Most recent upload', 'Most recent upload'];
+      const form = () => s.ev('return all.filter(vis).map(lab).join("\\n")');
+      if (!endScreenHolds(await form(), label)) await s.press(option);
+      const now = await form();
+      if (!endScreenHolds(now, label) || (e.subscribe !== false && !endScreenHolds(now, 'Subscribe:'))) throw new Handoff('the end screen form does not hold the approved elements');
       await s.press('Save', { sent });
     },
     check: async (s) => !(await s.find('Discard changes', { waitS: 2 })),
@@ -172,9 +181,19 @@ const WORK = {
         await s.send('DOM.setFileInputFiles', { files: [f], backendNodeId: ask.params.backendNodeId });
         await sleep(5000);
       }
-      await s.press('Set test', { sent });
+      // "Set test" only fills the form of the page; the test starts with the page's own Save (seen 2026-12-30).
+      await s.press('Set test');
+      if (await s.find('Set test', { waitS: 2 })) throw new Handoff('the test form did not close');
+      await s.press('Save', { sent });
     },
-    check: async (s) => !(await s.find('Set test', { waitS: 2 })),
+    // Saved means the page has nothing left to save; the picture then shows the test as YouTube holds it.
+    check: async (s, p) => {
+      for (let i = 0; i < 20 && await s.find('Undo changes', { waitS: 0 }); i += 1) await sleep(2000);
+      if (await s.find('Undo changes', { waitS: 0 })) return false;
+      await s.send('Page.navigate', { url: details(p.yt.youtube_id) }); await sleep(10000);
+      await s.press('Experiments'); await sleep(3000);
+      return !(await s.find('Set test', { waitS: 1 })) && !(await s.find('Select', { waitS: 1 }));
+    },
   },
 };
 
