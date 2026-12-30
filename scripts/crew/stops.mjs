@@ -17,7 +17,7 @@ export const STOP_GROUPS = {
   publish: ['youtube.publish'],
   flow: ['gflow.video', 'gflow.image', 'gflow2.video', 'gflow2.image'],
   nlm: ['nlm.studio', 'nlm2.studio'],
-  social: ['social.facebook', 'social.instagram', 'social.linkedin', 'social.tiktok'],
+  social: ['social.facebook', 'social.instagram', 'social.linkedin', 'social.tiktok', 'social.facebook-group'],
   merge: [],
 };
 export const STOP_NAMES = [...Object.keys(STOP_GROUPS), 'all'];

@@ -90,6 +90,8 @@ export const DEFAULTS = {
     'social.instagram': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3, dailySlot: 1 },
     'social.linkedin': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3, dailySlot: 1 },
     'social.tiktok': { gapMs: 2 * HOUR, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 3 },
+    // Facebook groups: the owner presses Post; 5 groups a day over all videos (D-2026-0123).
+    'social.facebook-group': { gapMs: 60 * MIN, jitterMs: 10 * MIN, perHourCount: 1, perDayCount: 5 },
   },
 };
 export const CHANNELS = Object.keys(DEFAULTS.channels);

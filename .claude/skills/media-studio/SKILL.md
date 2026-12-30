@@ -160,7 +160,8 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
   - Publish: `youtube.mjs publish <youtube_id> --studio <COURSE>#<unit>:<item>` or `--teaser
     <key>`, never `update_video privacy_status`. It refuses without the owner's recorded approval.
   - Lectures: `publish --lecture <key>`, `captions`, `comment` and `playlist` need the owner's `crew publish lecture-<key>-<lang>`; they run
-    from `lecture/after-publish.mjs` (see `studio-lecture`, "Publish day").
+    from `lecture/after-publish.mjs` (see `studio-lecture`, "Publish day"). The same yes covers the lecture's Facebook Page and LinkedIn posts. In
+    Facebook groups the owner presses Post; `scripts/social/fb-groups.mjs` only fills in the text.
   - `youtube.mjs pending` lists actions whose outcome is still unknown.
   The playlist and thumbnail `update_video` right after an upload belong to that upload.
 - **Publishing is one video at a time** (D-2026-0108): `youtube.mjs publish` paces each switch on

@@ -4,7 +4,8 @@
  *
  *   pinned_comment        the channel's own first comment: a question from a pause section of the script, plus the topic link
  *   community_poll        { question, options: 2 to 4 }; the video link is added when it is posted
- *   share_text            one line for WhatsApp and Facebook, with the video link
+ *   share_text            one line for WhatsApp, the Facebook Page and LinkedIn, with the video link
+ *   group_texts           five wordings for the owner's Facebook groups, each a classroom question with the video link
  *   cards                 [{ at: "mm:ss", youtube_id, why }] where the script names an earlier video; [] when it names none
  *   end_screen            { start, video, playlist, subscribe, template, position }
  *   captions              { lang, sha256, note } of out/captions.<lang>.srt, after it was read against the script
@@ -40,6 +41,13 @@ export function clock(s) {
 export const topicUrl = (script) => `https://textbook.com.pk/${script.source_page.replace(/\.mdx$/, '')}/`;
 export const videoUrl = (yt) => `https://youtu.be/${yt.youtube_id}`;
 export const pollText = (yt) => `${yt.community_poll.question}\n\n${videoUrl(yt)}`;
+/** The Facebook Page and LinkedIn text of a lecture or one of its Shorts. */
+export function lectureCaption({ yt, script }, text = yt.share_text) {
+  const ur = script.language === 'ur';
+  return [ur ? script.title_ur : script.title_en, text, `${ur ? 'پورا موضوع مفت پڑھیں' : 'Read the full topic free'}: ${topicUrl(script)}`, '#TeachingLicence #TeacherEducation #textbookcompk'].join('\n\n');
+}
+/** Facebook group posts of one video: five a day at most, so five wordings never repeat on a day. */
+export const GROUP_TEXTS = 5;
 export const captionsFile = (key, lang) => join(MEDIA, key, 'out', `captions.${lang}.srt`);
 export const outFile = (key, name) => join(MEDIA, key, 'out', name);
 
@@ -99,6 +107,19 @@ export function packageProblems(yt, { script, srt = null } = {}) {
     if (/\n/.test(yt.share_text)) out.push('share_text: one line');
     if (yt.youtube_id && !yt.share_text.includes(videoUrl(yt))) out.push(`share_text: needs the video link ${videoUrl(yt)}`);
   }
+  const g = Array.isArray(yt.group_texts) ? yt.group_texts : [];
+  if (g.length !== GROUP_TEXTS) out.push(`group_texts: ${GROUP_TEXTS} wordings for the Facebook groups`);
+  if (new Set(g.map(flat)).size !== g.length) out.push('group_texts: two wordings are the same');
+  const digits = new Set(flat(allLines(script).map((l) => l.say).join(' ')).match(/[\d۰-۹]+/g) ?? []);
+  g.forEach((t, i) => {
+    const name = `group_texts ${i + 1}`;
+    if (!text(name, t, 300)) return;
+    if (/\n/.test(t)) out.push(`${name}: one line`);
+    if (yt.youtube_id && !t.includes(videoUrl(yt))) out.push(`${name}: needs the video link ${videoUrl(yt)}`);
+    const own = t.replace(/https?:\S+/g, '');
+    if (!own.includes('؟') && !own.includes('?')) out.push(`${name}: ask a question`);
+    for (const n of own.match(/[\d۰-۹]+/g) ?? []) if (!digits.has(n)) out.push(`${name}: the number ${n} is not in the script`);
+  });
   if (!Array.isArray(yt.cards)) out.push('cards: a list, or [] when the script names no earlier video');
   else {
     if (yt.cards.length > 5) out.push('cards: YouTube takes 5 at most');
@@ -125,8 +146,8 @@ export function packageProblems(yt, { script, srt = null } = {}) {
 }
 
 /** What the owner's yes covers. Any change to these needs a new yes. */
-const COVERED = ['upload_key', 'youtube_id', 'pinned_comment', 'community_poll', 'share_text', 'cards', 'end_screen', 'captions', 'thumbnails', 'refresh_descriptions'];
-export const packageDigest = (yt) => sha(JSON.stringify(COVERED.map((k) => yt[k] ?? null)));
+const COVERED = ['upload_key', 'youtube_id', 'pinned_comment', 'community_poll', 'share_text', 'group_texts', 'cards', 'end_screen', 'captions', 'thumbnails', 'refresh_descriptions'];
+export const packageDigest = (yt, script) => sha(JSON.stringify([...COVERED.map((k) => yt[k] ?? null), lectureCaption({ yt, script })]));
 
 export function loadPackage(k) {
   const p = parseKey(k);
@@ -136,7 +157,7 @@ export function loadPackage(k) {
   const yt = JSON.parse(readFileSync(file, 'utf8')); const script = JSON.parse(readFileSync(join(dir, 'script.json'), 'utf8'));
   if (yt.upload_key !== k) throw new Error(`${file} is for ${yt.upload_key}, not ${k}`);
   const srtFile = captionsFile(p.key, p.lang); const srt = existsSync(srtFile) ? readFileSync(srtFile, 'utf8') : null;
-  return { ...p, file, yt, script, srt, srtFile, digest: packageDigest(yt), problems: packageProblems(yt, { script, srt }) };
+  return { ...p, file, yt, script, srt, srtFile, digest: packageDigest(yt, script), problems: packageProblems(yt, { script, srt }) };
 }
 
 /** Lectures that are public, read from the repository: [{ key, lang, yt, script }]. */

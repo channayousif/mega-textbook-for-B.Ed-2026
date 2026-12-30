@@ -26,7 +26,7 @@ import { CHANNEL, Hold, approvedLecture, once } from '../youtube.mjs';
 import { fullKey } from './after-publish.mjs';
 import { loadPackage, outFile, pollText } from './youtube-package.mjs';
 
-const CDP = process.env.STUDIO_CDP_URL || 'http://127.0.0.1:18802';
+export const CDP = process.env.STUDIO_CDP_URL || 'http://127.0.0.1:18802';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const STEPS = ['pin', 'poll', 'end-screen', 'cards', 'compare'];
 export const REALTIME_DIR = join(homedir(), '.cache', 'mega-book', 'lecture-analytics');
@@ -66,7 +66,8 @@ const off=(e)=>!!e.disabled||e.getAttribute('aria-disabled')==='true';
 const ctl=(e)=>/^(button|input|textarea)$/i.test(e.tagName)||/button|menuitem|option|tab|textbox|radio|gridcell/.test(e.getAttribute('role')||'')||e.isContentEditable;
 const named=(n)=>all.filter((e)=>ctl(e)&&vis(e)&&lab(e)===n);`;
 
-async function openPage(url) {
+/** A page in the davinci Chrome. `close` shuts the tab; `leave` lets go and keeps it open for the owner. */
+export async function openPage(url) {
   const tab = await (await fetch(`${CDP}/json/new?${encodeURIComponent(url)}`, { method: 'PUT' })).json();
   const ws = new WebSocket(tab.webSocketDebuggerUrl.replace(/\/\/[^/]+/, `//${new URL(CDP).host}`));
   let id = 0; const waiting = new Map(); const heard = [];
@@ -97,6 +98,7 @@ async function openPage(url) {
   };
   s.type = async (text) => { await send('Input.insertText', { text }); await sleep(800); };
   s.shot = async (file) => { writeFileSync(file, Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64')); return file; };
+  s.leave = () => ws.close();
   s.close = async () => { ws.close(); await fetch(`${CDP}/json/close/${tab.id}`).catch(() => {}); };
   return s;
 }

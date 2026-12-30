@@ -5748,3 +5748,21 @@ the host's override file (`~/.config/mega-book/media-limits.json`), not in code,
 
 **Limits:** the window is one setting for every media channel, so generation is open in those hours too. The gaps, the
 hourly and daily caps, the five hours between cross-posts on a platform and every approval stay as they are.
+
+---
+
+## D-2026-0123 - A lecture's one yes covers its cross-posts, and the owner sends each Facebook group post
+
+**Date:** 2026-12-30. **Decided by:** the owner (board-direct), in answer to four questions and by approving the plan.
+
+**Decision:**
+1. For licence lectures, `crew publish lecture-<key>-<lang>` is also the yes for the Facebook Page and LinkedIn posts, whose exact
+   text the owner reads first. This amends row 2 of D-2026-0111 for lectures only. Lecture Shorts and all other videos keep their own yes.
+2. A public lecture is then shared in teacher groups the owner has joined and chosen. The script fills in the text; **the owner presses Post**.
+3. At most five groups a day over all videos, at least an hour apart, each group once a video, no wording twice on a day.
+
+**Basis:** Facebook ended its Groups API in April 2024 (TechCrunch, 5 February 2024; Meta's developer forum), and Meta's spam rules can limit an
+account that repeats the same content at a low rate too.
+
+**Limits:** the group list is private and stays outside git. The script reads the joined-groups page and the post box only. After a Facebook
+warning it stops until the owner says to go on.
