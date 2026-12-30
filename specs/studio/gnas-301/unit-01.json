@@ -40,6 +40,158 @@
     "verdict": "pass-with-notes",
     "notes": "Every node matches topic-01 and its Summary: the definition and the human-environment interaction, the interdisciplinary meeting point (chemistry, biology, physics, geography, social sciences), the five scope areas, the four spheres with the topic Pakistani examples (monsoon winds; Indus river system and Arabian Sea; Thar coal seams and wheat soil; Indus Delta mangroves), the crust/mantle/core layering with the crust as the resource layer, and the three national pressures. One label corrected in en_fix: the node Karachi AQI & smog issues named smog for Karachi, which topic-01 does not; the topic gives city air crossing unhealthy levels and uses smog only as a Lahore headline in the activity, so the node is now City air quality and AQI (Karachi). Two omissions only (the common misconception and the WHO 99 per cent figure), which a mind map need not carry. Urdu labels for every node follow the placed Urdu topic register (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات، پرت، مینٹل، مرکز) with English technical terms kept. No quiz answers or rubric content."
    }
+  },
+  {
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.2 mind map",
+   "artifact_id": "8a4ecf4e-f622-41ec-b2ba-d76526558fc2",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-02/mindmap.en.json",
+   "alt": "Mind map of the human-environment nexus and the global, regional and local issue scales.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the four-step anthropogenic nexus with its definition, the five key activities, the lower Sindh canal-irrigation worked chain, and the three scales with the topic examples (3.6 billion people susceptible; one million species at risk; ozone recovering under a global agreement; South Asian winter smog, Indus basin stress, Himalayan glacier melt; burning heaps, contaminated hand pumps, traffic noise and dust) plus the two-way connection between scales. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (انسانی ساختہ، آبگشتگی اور شورہ زدگی، کرہ، سموگ) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 2,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.2 - انسان، سرگرمیاں اور ماحولیاتی مسائل",
+   "artifact_id": "8a4ecf4e-f622-41ec-b2ba-d76526558fc2",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-02/mindmap.ur.json",
+   "alt": "Mind map of the human-environment nexus and the global, regional and local issue scales.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass",
+    "notes": "Every node matches topic-02: the four-step anthropogenic nexus with its definition, the five key activities, the lower Sindh canal-irrigation worked chain, and the three scales with the topic examples (3.6 billion people susceptible; one million species at risk; ozone recovering under a global agreement; South Asian winter smog, Indus basin stress, Himalayan glacier melt; burning heaps, contaminated hand pumps, traffic noise and dust) plus the two-way connection between scales. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (انسانی ساختہ، آبگشتگی اور شورہ زدگی، کرہ، سموگ) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.3 mind map",
+   "artifact_id": "ef0ce1eb-5043-45d6-af57-f3caff04cb38",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-03/mindmap.en.json",
+   "alt": "Mind map of ecosystems, ecosystem services, threats, conservation and natural resources.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: biotic and abiotic parts, one-way energy flow and material cycling, the Pakistani ecosystem types with Keenjhar Lake and the Indus Delta mangroves, the ecosystem services, the five threats, the four conservation tools, the renewable and non-renewable resources with their Pakistani examples, the rate-of-use and depletion-and-replacement management principles, and the lower Sindh groundwater case with metering, drip irrigation, recharge ponds and crop choice. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (ماحولیاتی نظام، قابلِ تجدید، ناقابلِ تجدید، دلدلی زمین، ٹپک آبپاشی) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 3,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.3 - ماحولیاتی نظام اور قدرتی وسائل",
+   "artifact_id": "ef0ce1eb-5043-45d6-af57-f3caff04cb38",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-03/mindmap.ur.json",
+   "alt": "Mind map of ecosystems, ecosystem services, threats, conservation and natural resources.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass",
+    "notes": "Every node matches topic-03: biotic and abiotic parts, one-way energy flow and material cycling, the Pakistani ecosystem types with Keenjhar Lake and the Indus Delta mangroves, the ecosystem services, the five threats, the four conservation tools, the renewable and non-renewable resources with their Pakistani examples, the rate-of-use and depletion-and-replacement management principles, and the lower Sindh groundwater case with metering, drip irrigation, recharge ponds and crop choice. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (ماحولیاتی نظام، قابلِ تجدید، ناقابلِ تجدید، دلدلی زمین، ٹپک آبپاشی) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "Topic 1.4 mind map",
+   "artifact_id": "a4009ac8-82cc-4ce7-ab27-a1790c95e782",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-04/mindmap.en.json",
+   "alt": "Mind map of the five-step individual action path from noticing to influencing others.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-04: the cumulative-impact principle, the sustainability test, the individual-action-versus-policy distinction, the five-step path with its examples, the one-week audit and the two-bin practicum trial. One label corrected in en_fix: Apply water-energy-food nexus and rate concept named a water-energy-food nexus the topic does not use; topic-04 says the tools are the nexus and the rate question, so the node now reads Apply the nexus and rate question. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (پائیداری، غور کریں، جانیں، کم کریں، دوبارہ استعمال اور ری سائیکل، دوسروں کو راستہ دکھائیں) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 4,
+   "locale": "ur",
+   "kind": "mindmap",
+   "status": "placed",
+   "audience": "all",
+   "title": "موضوع 1.4 - ماحول کی حفاظت: فرد کا حصہ",
+   "artifact_id": "a4009ac8-82cc-4ce7-ab27-a1790c95e782",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-04/mindmap.ur.json",
+   "alt": "Mind map of the five-step individual action path from noticing to influencing others.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass-with-notes",
+    "notes": "Every node matches topic-04: the cumulative-impact principle, the sustainability test, the individual-action-versus-policy distinction, the five-step path with its examples, the one-week audit and the two-bin practicum trial. One label corrected in en_fix: Apply water-energy-food nexus and rate concept named a water-energy-food nexus the topic does not use; topic-04 says the tools are the nexus and the rate question, so the node now reads Apply the nexus and rate question. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (پائیداری، غور کریں، جانیں، کم کریں، دوبارہ استعمال اور ری سائیکل، دوسروں کو راستہ دکھائیں) with English technical terms kept."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "status": "placed",
+   "audience": "all",
+   "title": "GNAS-301 Unit 1 Study Guide",
+   "artifact_id": "be8a9858-8125-4692-91d0-9e6b92b38ba9",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/studyguide.en.md",
+   "alt": "Student study guide for the whole unit: key concepts, cases, frameworks and glossary.",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass-with-notes",
+    "notes": "The guide covers all four topics: the five scope areas and four spheres with the Earth layers, the anthropogenic nexus and the lower Sindh irrigation chain, the three issue scales with the WHO figures, ecosystem structure and services with the mangroves and 35 per cent wetland loss, the renewable and non-renewable resources with the lower Sindh groundwater case, and the five-step action path with the two-bin practicum trial. The built-in quiz, answer key and essay prompts are removed by the post-processor, so no answers are published. One note for the owner: the glossary defines sustainability with the standard future-generations wording, while topic-04 defines it as the test of whether an action can continue without exhausting what it depends on; both are correct and the guide states the topic version in the body."
+   }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "studyguide",
+   "status": "placed",
+   "audience": "all",
+   "title": "GNAS-301 یونٹ 1 اسٹڈی گائیڈ",
+   "artifact_id": "517339ca-8493-4fbc-8ee4-64b25a06eae0",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/studyguide.ur.md",
+   "alt": "پورے یونٹ کا اسٹڈی گائیڈ: اہم تصورات، مثالیں، فریم ورک اور الفاظ۔",
+   "generated_at": "2026-12-30",
+   "review": {
+    "by": "Claude content check against the topic text (QG2)",
+    "date": "2026-12-30",
+    "verdict": "pass-with-notes",
+    "notes": "Covers all four topics in simple everyday Urdu with the technical terms kept in English: the five scope areas and four spheres with the Earth layers, the anthropogenic nexus and the lower Sindh irrigation chain, the three issue scales with the WHO figures, ecosystem structure, services, threats and conservation, the renewable and non-renewable resources with the lower Sindh groundwater case, and the five-step action path with the two-bin practicum trial. No quiz, answer key or rubric section. Three notes for the owner: the topic 1.4 sub-headings are numbered 4.4.x instead of 1.4.x; the phrase سودا سلف is garbled (the topic means shopping, سودا بازاری); and the glossary defines sustainability with the standard future-generations wording while topic-04 defines it as the rate test, which the body states correctly."
+   }
   }
  ]
 }
