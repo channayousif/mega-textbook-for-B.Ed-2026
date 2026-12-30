@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gicp-400/crew-gicp-400-u01-slides.misc.prompt.md
  - specs/studio/slides/gicp-400/unit-01.json
  - static/studio/slides/gicp-400/unit-01.en.pptx
  - static/studio/slides/gicp-400/unit-01.ur.pptx
@@ -24,10 +25,6 @@ tests:
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief, verbatim:
 
 # Crew job gicp-400-u01-slides
 
@@ -62,35 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u01-review_en-r1, review_en, agy) G3 remains open and advisory under escalate disposition: sources and accessibility are unverified due to unbound Hassan full text and execution prohibitions on build/browser tooling.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Wrote the GICP-400 Unit 1 slide outline (title slide plus 12 slides: two section slides, three figure
-slides for fig-U1-1, fig-U1-2 and fig-U1-3, six points slides and one summary) and built the English and
-Urdu PowerPoint files. No topic MDX and nothing under specs/content/ was edited.
+Added the GICP-400 Unit 1 slide outline and its English and Urdu PowerPoint decks, plus the PHR, on the crew branch.
 
 ## Outcome
 
-- ✅ Impact: Unit 1 has a web slide deck (built at site build time) and downloadable .pptx in both languages.
-- 🧪 Tests: npm run check:content, all 14 gates passed; build-studio-index reported no skipped slides.
-- 📁 Files: one outline and two .pptx files.
-- 🔁 Next prompts: none.
-- 🧠 Reflection: build-studio-index also rewrites tracked static/studio/flashcards files; restore them after running it.
+- Impact: slides for GICP-400 Unit 1 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: slide outline and decks for GICP-400 Unit 1, committed on the crew branch.
-- Checked (local / CI / live, or "not checked"): local content gates passed; figure PNGs viewed for the Urdu
-  fig-U1-1 and fig-U1-3 and the English fig-U1-2; PowerPoint layout not checked (LibreOffice here could not
-  load the file); web deck layout, CI and live not checked.
-- Decisions the team must respect: none.
-- Pending / next owner: a translation or G5 pass should check the Urdu label "پاکستان کے نظریے" used as a
-  standalone name (topic 1.2 heading and fig-U1-3, fig-U1-4); the slide title uses "پاکستان کا نظریہ". The
-  Urdu fig-U1-1 has tightly spaced lines in its value and article boxes.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GICP-400 Unit 1 slide outline and its English and Urdu PowerPoint decks, plus the PHR, on the crew branch.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - A translation or G5 pass should check "پاکستان کے نظریے" used as a standalone name (topic 1.2 heading, fig-U1-3, fig-U1-4); the slide title uses "پاکستان کا نظریہ".
+  - The Urdu fig-U1-1 has tightly spaced lines in its value and article boxes.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none in the gates.
-- Graders run and results (PASS/FAIL): check:content PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
