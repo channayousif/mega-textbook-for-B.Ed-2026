@@ -1,6 +1,6 @@
 ---
 id: crew-gnas-301-u01-studio_media-r2
-title: crew studio_media GNAS-301 unit 1 r2
+title: crew studio_media GNAS-301 unit 1
 stage: misc
 date: 2026-12-30
 surface: agent
@@ -16,14 +16,14 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gnas-301/crew-gnas-301-u01-studio_media-r2.misc.prompt.md
  - specs/studio/gnas-301/media-unit-01.json
- - specs/studio/gnas-301/unit-01.json
  - specs/studio/gnas-301/unit-01-topic-01-mindmap-labels.json
+ - specs/studio/gnas-301/unit-01.json
  - static/studio/gnas-301/unit-01/topic-01/mindmap.en.json
  - static/studio/gnas-301/unit-01/topic-01/mindmap.ur.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -70,31 +70,29 @@ the worker exited without committing any change
 
 ## Response snapshot
 
-Advanced GNAS-301 Unit 1 Study Studio by creating and placing `t1-en-mindmap` (with its Urdu mirror), then stopped at the `nlm.studio` pacing hold and the `youtube.upload` daily cap.
+Created, QG2-checked and placed the GNAS-301 Unit 1 Topic 1.1 mind map with its Urdu mirror and labels file, then stopped at the nlm.studio and youtube.upload holds.
 
 ## Outcome
 
-- Impact: studio_media for GNAS-301 Unit 1 by claude_crew (attempt 4).
-- Tests: `npm run check:content` 14 gates PASS; `node scripts/check-studio-manifest.mjs` 6 manifests OK.
-- Files: 5 file(s), listed above.
-- Next prompts: resume after 2026-12-30T19:00:00Z (00:00 PKT), when the upload daily cap resets.
+- Impact: studio_media for GNAS-301 Unit 1 by claude_crew (attempt 3).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 6 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: GNAS-301 Unit 1 `t1-en-mindmap` generated with NotebookLM (scoped to the `Topic 1.1 (en)` source), QG2-checked node by node against `docs/semester-1/gnas-301/unit-01/topic-01.mdx`, given one `en_fix` (the Karachi smog node, which the topic does not support), Urdu labels for all 39 nodes in `specs/studio/gnas-301/unit-01-topic-01-mindmap-labels.json`, advanced `planned` -> `generated` -> `downloaded` -> `qa2-pass`, and placed with `place-media.mjs` into `static/studio/gnas-301/unit-01/topic-01/mindmap.en.json` and `mindmap.ur.json`, with both manifest rows in the new `specs/studio/gnas-301/unit-01.json`.
-- Checked (local / CI / live, or "not checked"): local gates PASS; manifest check PASS; live playback and the topic-page embed not checked (the media is a JSON/Markdown asset, not a video, and no site build was run).
-- Decisions the team must respect: every upload stays private until the owner replies `crew approve-studio GNAS-301 1`; mind maps and study guides are never uploaded.
-- Pending / next owner: the crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Shipped / changed: Created, QG2-checked and placed the GNAS-301 Unit 1 Topic 1.1 mind map with its Urdu mirror and labels file, then stopped at the nlm.studio and youtube.upload holds.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `t2-en-audio-p1` is at `qa2-pass` with its encoded mp4 and thumbnail ready; upload it first at 2026-12-30T19:00:00Z (00:00 PKT) when the `youtube.upload` daily cap resets.
-  - `nlm.studio` was held from 2026-12-30T03:53:54.996Z until the 09:00 PKT media-hours close; the next fresh creation quota is 2026-12-30T19:00:00Z (00:00 PKT, daily cap 6).
-  - Still to create after this job: 5 audio briefs (`t2-ur`, `t3-en`, `t3-ur`, `t4-en`, `t4-ur`), 2 unit videos (`t1-en-video`, `t1-ur-video`), 3 mind maps (`t2`, `t3`, `t4`) and 2 study guides (`t1-en-studyguide`, `t1-ur-studyguide`).
+  - next upload slot 2026-12-30T19:00:00Z (00:00 PKT); upload t2-en-audio-p1 first, then create t2-ur-audio-p1, t3/t4 audio, the two unit videos, mind maps t2-t4 and both study guides; nlm.studio resets to 6 creations at the same instant
+  - t1-en-mindmap is placed with an en_fix on the Karachi smog node, so any later check of topic-01 fidelity should compare against the corrected label, not NotebookLM's raw output
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: the previous attempt exited without committing; this attempt committed its one placed item. `nlm.studio` only had a six-minute window left before the 09:00 PKT media-hours close, so one creation was the practical maximum.
-- Graders run and results (PASS/FAIL): `npm run check:content` PASS (14/14); `check-studio-manifest.mjs` PASS (6 manifests).
+- Failure modes observed: 2 earlier attempt(s); see the board history
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
