@@ -1,0 +1,282 @@
+{
+  "course": "GCCE-400",
+  "unit": 6,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Digital Citizenship and Technology",
+    "ur": "ڈیجیٹل شہریت اور ٹیکنالوجی"
+  },
+  "subtitle": {
+    "en": "GCCE-400 Civics and Community Engagement, Unit 6",
+    "ur": "GCCE-400 شہریات اور سماجی شمولیت، یونٹ 6"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 6.1: Digital platforms and civic engagement",
+        "ur": "موضوع 6.1: ڈیجیٹل پلیٹ فارمز اور شہری سرگرمی"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Digital citizenship and platforms",
+        "ur": "ڈیجیٹل شہریت اور پلیٹ فارمز"
+      },
+      "points": {
+        "en": [
+          "Digital citizenship is taking part in digital society safely, ethically and constructively",
+          "Digital platforms are online services that carry communication and public life",
+          "Digital civic engagement is civic engagement carried out through these platforms",
+          "Forms include e-petitions, citizen portals, campaigns, community groups and online volunteering",
+          "They are new ways to use old rights: free speech and forming associations"
+        ],
+        "ur": [
+          "ڈیجیٹل شہریت ڈیجیٹل معاشرے میں محفوظ، اخلاقی اور تعمیری طور پر حصہ لینا ہے",
+          "ڈیجیٹل پلیٹ فارمز آن لائن خدمات ہیں جو مواصلات اور عوامی زندگی کا ذریعہ ہیں",
+          "ان پلیٹ فارمز کے ذریعے ہونے والی شہری سرگرمی ڈیجیٹل شہری سرگرمی ہے",
+          "صورتیں: آن لائن درخواستیں، سٹیزن پورٹلز، مہمات، کمیونٹی گروپس اور رضاکارانہ خدمات",
+          "یہ پرانے حقوق کے نئے ذرائع ہیں: اظہارِ رائے کی آزادی اور انجمن سازی"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Forms of digital civic engagement",
+        "ur": "ڈیجیٹل شہری سرگرمی کی صورتیں"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-1",
+      "caption": {
+        "en": "Five common forms of digital civic engagement, each with a Pakistani example.",
+        "ur": "ڈیجیٹل شہری سرگرمی کی پانچ عام صورتیں، ہر ایک کی پاکستانی مثال کے ساتھ۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Is online action real civic engagement?",
+        "ur": "کیا آن لائن عمل حقیقی شہری سرگرمی ہے؟"
+      },
+      "points": {
+        "en": [
+          "Test: does it try to improve shared life or a public decision, through a digital platform?",
+          "Platforms make participation faster, wider and cheaper",
+          "They also spread misinformation, harden echo chambers and can expose personal data",
+          "People who cannot get online are left out",
+          "Online action is real civic engagement, but often only the first step"
+        ],
+        "ur": [
+          "جانچ: کیا یہ ڈیجیٹل پلیٹ فارم سے مشترکہ زندگی یا عوامی فیصلہ بہتر کرنے کی کوشش ہے؟",
+          "پلیٹ فارمز شرکت کو تیز تر، وسیع اور کم خرچ بناتے ہیں",
+          "یہ غلط معلومات پھیلاتے، ہم خیال حلقے سخت کرتے اور ذاتی ڈیٹا ظاہر کر سکتے ہیں",
+          "جو لوگ آن لائن نہیں آ سکتے وہ باہر رہ جاتے ہیں",
+          "آن لائن عمل حقیقی شہری سرگرمی ہے، لیکن اکثر صرف پہلا قدم"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Opportunities and risks",
+        "ur": "مواقع اور خطرات"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-2",
+      "caption": {
+        "en": "Four opportunities and four risks of digital platforms for civic participation.",
+        "ur": "شہری شرکت کے لیے ڈیجیٹل پلیٹ فارمز کے چار مواقع اور چار خطرات۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 6.2: Cyber ethics and responsible social media",
+        "ur": "موضوع 6.2: سائبر اخلاقیات اور ذمہ دار سوشل میڈیا"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Cyber ethics: five principles",
+        "ur": "سائبر اخلاقیات: پانچ اصول"
+      },
+      "points": {
+        "en": [
+          "Cyber ethics is ordinary ethics applied to right and wrong conduct online",
+          "Honesty: do not invent, fake or quietly change information",
+          "Respect: disagree with an idea, not a person's dignity",
+          "Responsibility and privacy: answer for what you share; ask consent for personal details",
+          "Self-protection: keep passwords and identity numbers away from strangers"
+        ],
+        "ur": [
+          "سائبر اخلاقیات آن لائن درست اور غلط طرزِ عمل پر عام اخلاقیات کا اطلاق ہے",
+          "دیانت داری: معلومات نہ گھڑیں اور خاموشی سے ردوبدل نہ کریں",
+          "احترام: خیال سے اختلاف کریں، انسان کے وقار سے نہیں",
+          "ذمہ داری اور رازداری: اپنے شیئر کے جواب دہ ہوں؛ ذاتی معلومات کے لیے رضامندی لیں",
+          "خود کی حفاظت: اجنبیوں کو پاس ورڈ اور شناختی نمبر نہ دیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Before you share",
+        "ur": "شیئر کرنے سے پہلے"
+      },
+      "points": {
+        "en": [
+          "Misinformation spreads false or misleading information, with or without intent to deceive",
+          "In a Pakistani study, specific, repeated feedback helped people spot fake news",
+          "Nothing posted online is truly private: treat it as public and permanent",
+          "Sharing is an act: you publish the post and lend it your name"
+        ],
+        "ur": [
+          "غلط معلومات غلط یا گمراہ کن معلومات کا پھیلنا ہے، ارادہ دھوکے کا ہو یا نہ ہو",
+          "پاکستان کی ایک تحقیق میں مخصوص اور بار بار فیڈ بیک نے جعلی خبر پہچاننے میں مدد دی",
+          "آن لائن کچھ بھی مکمل نجی نہیں: اسے عوامی اور مستقل سمجھیں",
+          "شیئر کرنا ایک عمل ہے: آپ پوسٹ شائع کرتے اور اسے اپنا نام دیتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Five checks before sharing",
+        "ur": "شیئر کرنے سے پہلے پانچ جانچیں"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-3",
+      "caption": {
+        "en": "Check the source, the date and the evidence, consider the harm, then decide.",
+        "ur": "ذریعہ، تاریخ اور ثبوت دیکھیں، نقصان پر غور کریں، پھر فیصلہ کریں۔"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Responsible choices and their principles",
+        "ur": "ذمہ دارانہ انتخاب اور ان کے اصول"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-4",
+      "caption": {
+        "en": "Four online situations, the responsible choice in each and the ethical principle it shows.",
+        "ur": "چار آن لائن صورتحالیں، ہر ایک میں ذمہ دارانہ انتخاب اور اس سے ظاہر ہونے والا اخلاقی اصول۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 6.3: Digital divides and citizenship in Pakistan",
+        "ur": "موضوع 6.3: پاکستان میں ڈیجیٹل تقسیم اور شہریت"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Four kinds of digital divide",
+        "ur": "ڈیجیٹل تقسیم کی چار اقسام"
+      },
+      "points": {
+        "en": [
+          "The digital divide is the gap between those who can use digital tools well and those who cannot",
+          "Access: no device, no signal or no electricity",
+          "Usage: no skills or confidence to use a phone well",
+          "Socioeconomic: income, education, gender and age shape who gets online",
+          "Geographic: cities have better networks than villages and remote areas"
+        ],
+        "ur": [
+          "ڈیجیٹل آلات اچھی طرح استعمال کر سکنے اور نہ کر سکنے والوں کا فرق ڈیجیٹل تقسیم ہے",
+          "رسائی: نہ آلہ، نہ سگنل، یا نہ بجلی",
+          "استعمال: فون درست طریقے سے چلانے کی مہارت یا اعتماد نہ ہونا",
+          "سماجی و معاشی: آمدنی، تعلیم، صنف اور عمر طے کرتی ہیں کہ کون آن لائن آتا ہے",
+          "جغرافیائی: دیہات اور دور دراز علاقوں کی نسبت شہروں میں نیٹ ورک بہتر ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Four divides",
+        "ur": "چار تقسیمیں"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-5",
+      "caption": {
+        "en": "The access, usage, socioeconomic and geographic divides.",
+        "ur": "رسائی، استعمال، سماجی و معاشی اور جغرافیائی تقسیم۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "What the divide does to citizenship",
+        "ur": "تقسیم شہریت پر کیا اثر ڈالتی ہے"
+      },
+      "points": {
+        "en": [
+          "ICT infrastructure and access are reported as the leading determinants in Pakistan",
+          "Online education widened a divide that already existed",
+          "Offline citizens cannot sign e-petitions, track complaints or join school groups",
+          "The divide decides who can take part, be heard and reach public services",
+          "Access has grown a great deal, but it is still unequal"
+        ],
+        "ur": [
+          "تحقیق کے مطابق پاکستان میں بنیادی اسباب آئی سی ٹی ڈھانچہ اور رسائی ہیں",
+          "آن لائن تعلیم نے پہلے سے موجود خلیج کو مزید وسیع کیا",
+          "آف لائن شہری نہ آن لائن درخواست پر دستخط، نہ شکایت کی پیروی کر سکتا ہے",
+          "یہ تقسیم طے کرتی ہے کہ کون شرکت کرے، کس کی آواز سنی جائے اور کسے خدمات ملیں",
+          "رسائی کافی بڑھی ہے، مگر اب بھی غیر مساوی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Barriers to ICT use",
+        "ur": "آئی سی ٹی کے استعمال کی رکاوٹیں"
+      },
+      "figure": "/img/figures/gcce-400/unit-06/fig-U6-6",
+      "caption": {
+        "en": "Six barriers to ICT use in Pakistan reported by Shair and colleagues.",
+        "ur": "شیر اور ان کے ساتھیوں کی بیان کردہ پاکستان میں آئی سی ٹی کے استعمال کی چھ رکاوٹیں۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Digital citizenship and technology in brief",
+        "ur": "ڈیجیٹل شہریت اور ٹیکنالوجی کا خلاصہ"
+      },
+      "points": {
+        "en": [
+          "Digital platforms carry civic engagement and bring both opportunities and risks",
+          "Online action counts, but judge it by what it leads to",
+          "Cyber ethics means honesty, respect, responsibility, privacy and self-protection",
+          "Check source, date, evidence and harm, then decide whether to share",
+          "Unequal access online means unequal citizenship online"
+        ],
+        "ur": [
+          "ڈیجیٹل پلیٹ فارمز شہری سرگرمی آگے بڑھاتے ہیں اور مواقع اور خطرات دونوں لاتے ہیں",
+          "آن لائن عمل شمار ہوتا ہے، مگر اسے اس کے نتیجے سے پرکھیں",
+          "سائبر اخلاقیات: دیانت، احترام، ذمہ داری، رازداری اور خود کی حفاظت",
+          "ذریعہ، تاریخ، ثبوت اور نقصان دیکھیں، پھر شیئر کرنے کا فیصلہ کریں",
+          "آن لائن غیر مساوی رسائی کا مطلب غیر مساوی آن لائن شہریت ہے"
+        ]
+      }
+    }
+  ]
+}
