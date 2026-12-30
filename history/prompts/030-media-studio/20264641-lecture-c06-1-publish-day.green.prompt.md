@@ -14,7 +14,7 @@ links:
   spec: specs/041-lecture-studio/spec.md
   ticket: 1340
   adr: null
-  pr: null
+  pr: 1408
 files:
   - scripts/media/lecture/studio.mjs
   - scripts/media/playlists.mjs
