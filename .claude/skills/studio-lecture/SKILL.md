@@ -10,7 +10,7 @@ description: >-
 
 # Studio lecture
 
-Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Shared media rules are in
+Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-19 are the rules. Shared media rules are in
 `media-studio`; topic, title and hook rules are in `youtube-performance`. For generated lessons without a presenter use `studio-pack` instead.
 
 ## Steps
@@ -36,6 +36,27 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-9 are the rules. Sh
 7. **Final.** After approval, `sync.mjs clear <key>` removes the preview file. Upload private, or unlisted when the owner says so,
    never public. Keep title, description and chapters in `youtube.json` beside the script, and upload through the governed door in
    `media-studio` with the key `lecture-<key>-ur`.
+8. **After the upload.** Follow "Publish day" below.
+
+## Publish day
+1. Fill the post-publish fields of `youtube.json` (`scripts/media/lecture/youtube-package.mjs` lists them; copy C06-1). The comment asks a
+   question of a pause section in the script's own words. The poll asks the other one. Quote no number that is not in the script.
+2. Read `out/captions.ur.srt` against the script **and** the cut list, write down words the voice left out, then record its sha256.
+3. `scripts/heavy.sh node scripts/notebook-studio/thumbnail.mjs lecture <key>` makes the thumbnail versions: at most four words, `panel` narrow
+   enough to keep off every face. Look at each, and at its phone-size preview.
+4. `node scripts/media/lecture/after-publish.mjs check <key>` prints everything. Show it to the owner; their yes is `crew publish lecture-<key>-ur`
+   and covers exactly these texts and files. Any change needs a new yes. Never record it yourself.
+5. `after-publish.mjs run <key>`: public, playlist, subtitles, comment, older descriptions, cross-post queue, share text. Exit 4 is a pacing
+   hold: run it again later. What YouTube already has is recorded, not sent twice (the uploader MCP may have added the subtitles already).
+6. The Studio steps it prints, one at a time: `studio.mjs pin|poll|end-screen|cards|compare <key>`. Exit 5 is a handoff: give the owner the message
+   and the picture, and run `studio.mjs done <step> <key>` once they have finished it. Look at every picture it saves.
+7. If the owner made the video public by hand, set `published_at` in `youtube.json` and run step 5 all the same.
+8. After 1 to 2 hours `studio.mjs realtime <key>`; at 2, 7 and 28 days `analytics.mjs <key>` (YouTube's numbers run two to three days
+   behind). Now and then `node scripts/media/comments.mjs`, which only reads; the owner posts the replies.
+9. `shorts.mjs propose <key>`, then correct the choice by hand: a Short must open on a hook and end on its result. `shorts.mjs cut` makes the draft
+   the owner watches. There is no `crew publish` for lecture Shorts yet.
+
+The last 20 seconds of every new lecture keep the right side and lower edge free for the end screen, so write the recap and the task to fall there.
 
 ## Script style (owner, 2026-12-25)
 - Never mention the guide ("گائیڈ کہتی ہے"). Say the idea; keep its source in `source`.

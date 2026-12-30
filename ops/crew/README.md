@@ -283,6 +283,8 @@ Install line (crontab):
   (off by default), `crew approve-script <key>` (e.g. `gqur-300-ur`; approves the script file as it
   is now, so a later edit voids it), `crew reject <key> <note>` (a script is redrafted with the
   note; a private Short stays private), `crew publish <key>` (after watching the private Short).
+  For a lecture, `crew publish lecture-c06-1-ur` is the yes for the video and the texts that go out with it (Feature 041, FR-14); it
+  starts nothing by itself. `crew reject` with a note takes it back.
 - Figure refresh (Feature 032 phase D, D-2026-0097/0098): `crew refresh on|off|status` (off by
   default). While on, each plan queues one `refresh_figures` job: an uncertified unit, not awaiting
   G3 sign-off, whose placed schematics lack the improved structure (`refreshCandidate` in

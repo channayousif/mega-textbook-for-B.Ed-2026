@@ -5,6 +5,7 @@
 // 1280x720) and assemble-teaser.mjs (Shorts, 1080x1920) so every future upload gets one.
 //
 //   node scripts/notebook-studio/thumbnail.mjs backfill <course> <unit>   # rebuild for a unit ledger
+//   node scripts/notebook-studio/thumbnail.mjs lecture <key>              # Feature 041: the versions in youtube.json
 //   node scripts/notebook-studio/thumbnail.mjs preview <thumb.jpg>        # phone-grid size check image
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync, writeFileSync } from 'node:fs';
@@ -180,6 +181,37 @@ export async function preview(thumb) {
   return out;
 }
 
+// ---------- lectures (Feature 041) ----------
+
+/** Two short Urdu lines on a teal panel `panel` pixels wide at the top left or right; keep it off every face. Pure. */
+export function lectureThumbSvg({ lines, side = 'right', panel = 950 }) {
+  const { w, h } = SIZES.landscape; const right = side === 'right';
+  const longest = Math.max(...lines.map((l) => [...l].length));
+  const size = longest <= 9 ? 128 : longest <= 14 ? 104 : 88;
+  const step = Math.round(size * 1.62); const pw = panel; const ph = Math.round(size * 0.6 + lines.length * step);
+  const x = right ? w - pw : 0; const mid = Math.round(pw * 0.45); const cx = right ? w - mid : mid;
+  const text = lines.map((l, i) => `<text x="${cx}" y="${Math.round(size * 1.44 + i * step)}" font-size="${size}" fill="${i === lines.length - 1 ? BRAND.amber : BRAND.paper}">${esc(l)}</text>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><defs><linearGradient id="g" x1="${right ? 0 : 1}" x2="${right ? 1 : 0}"><stop offset="0" stop-color="${BRAND.teal}" stop-opacity="0"/><stop offset=".22" stop-color="${BRAND.teal}" stop-opacity=".93"/><stop offset="1" stop-color="${BRAND.teal}"/></linearGradient></defs><rect x="${x}" width="${pw}" height="${ph}" fill="url(#g)"/><g font-family="${URDU}" font-weight="700" text-anchor="middle">${text}</g></svg>`;
+}
+
+/** Make every version in a lecture's youtube.json that names a picture, and record its sha256 there. */
+export async function lectureThumbs(key) {
+  const { fileSha } = await import('../media/kaggle-encode.mjs');
+  const { LECTURES } = await import('../media/lecture/script.mjs');
+  const { outFile } = await import('../media/lecture/youtube-package.mjs');
+  const file = join(LECTURES, key, 'youtube.json'); const yt = JSON.parse(readFileSync(file, 'utf8')); const { w, h } = SIZES.landscape;
+  for (const t of yt.thumbnails ?? []) {
+    if (!t.picture) continue; // the version already on the video
+    const out = outFile(key, t.file);
+    const bg = await sharp(outFile(key, `../pictures/${t.picture}`)).resize(w, h, { fit: 'cover' }).modulate({ saturation: 1.15 }).toBuffer();
+    await sharp(bg).composite([{ input: Buffer.from(lectureThumbSvg(t)) }]).jpeg({ quality: 90 }).toFile(out);
+    if (statSync(out).size >= THUMB_MAX_BYTES) throw new Error(`thumbnail ${out} is over 2 MB`);
+    t.sha256 = await fileSha(out); await preview(out);
+  }
+  writeFileSync(file, `${JSON.stringify(yt, null, 2)}\n`);
+  return yt.thumbnails;
+}
+
 // ---------- unit-ledger helpers ----------
 
 /** Hook, badge, kind and frame sources for a unit media-ledger item. */
@@ -205,6 +237,7 @@ export function unitThumbSpec(ledger, item, { mediaRoot = join(process.env.HOME 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [cmd, x, y] = process.argv.slice(2);
   const run = async () => {
+    if (cmd === 'lecture') return lectureThumbs(x);
     if (cmd === 'preview') return { preview: await preview(resolve(x)) };
     if (cmd === 'backfill') {
       const { loadLedger } = await import('./media-ledger.mjs');
@@ -218,7 +251,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       }
       return out;
     }
-    throw new Error('commands: backfill <course> <unit> | preview <thumb.jpg>');
+    throw new Error('commands: backfill <course> <unit> | lecture <key> | preview <thumb.jpg>');
   };
   run().then((r) => console.log(JSON.stringify(r, null, 1))).catch((e) => { console.error(`thumbnail: ${e.message}`); process.exit(1); });
 }

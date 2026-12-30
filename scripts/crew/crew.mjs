@@ -45,7 +45,7 @@ import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
@@ -56,6 +56,7 @@ import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, even
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { DECISIONS_URL } from './links.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
+import { loadPackage } from '../media/lecture/youtube-package.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
 import { update as updateLedger } from '../media/ledger.mjs';
 import { activeQuota as activeMediaQuota, recordQuota as recordMediaQuota } from '../media/producers/index.mjs';
@@ -560,6 +561,7 @@ function mediaCommand(v, arg, control, via) {
   }
   const [rawKey, ...rest] = arg.split(/\s+/);
   if (!rawKey) return refuse(`usage: crew ${v} <teaser key, e.g. gqur-300-ur>`);
+  if (/^lecture-/i.test(rawKey)) return lectureCommand(v, rawKey.toLowerCase(), rest.join(' ').trim(), via);
   const key = /-(ur|en)$/.test(rawKey.toLowerCase()) ? rawKey.toLowerCase() : `${rawKey.toLowerCase()}-ur`;
   const course = key.replace(/-(ur|en)$/, '').toUpperCase();
   const { item, sha } = teaserFacts(course);
@@ -570,6 +572,19 @@ function mediaCommand(v, arg, control, via) {
     msg = v === 'approve-script' ? approveScript(media.approvals, key, ctx)
       : v === 'publish' ? approvePublish(media.approvals, key, ctx)
         : rejectMedia(media.approvals, key, rest.join(' ').trim(), ctx);
+  } catch (e) { return refuse(e.message); }
+  save('media', media);
+  return msg;
+}
+
+/** publish | reject of a lecture video (Feature 041, FR-14): the yes for what goes out with it. */
+function lectureCommand(v, key, note, via) {
+  if (v === 'approve-script') return refuse('a lecture script is approved on /app/admin/lecture-studio');
+  const media = load('media');
+  media.approvals = media.approvals ?? {};
+  let msg;
+  try {
+    msg = v === 'publish' ? approveLecture(media.approvals, key, { pkg: loadPackage(key), via, at: now() }) : withdrawLecture(media.approvals, key, note, { via, at: now() });
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
@@ -1992,7 +2007,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     if (v === 'crosspost' || v === 'reject-crosspost') {
       // Cross-posting queue (owner, 2026-12-12, D-2026-0111): approve or reject one video for the other platforms.
       const [key, ...note] = arg.split(/\s+/);
-      if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
+      if (!/^(teaser|studio|pack|lecture):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
       const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), v === 'crosspost' ? 'approve' : 'reject', key, ...(v === 'crosspost' ? [] : note), '--via', via], { encoding: 'utf8' });
       return (r.stdout || r.stderr || `crossposts gave no output`).trim();
     }

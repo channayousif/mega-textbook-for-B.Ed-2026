@@ -18,4 +18,4 @@ export const ACCENTS = [
 export type Move = 'in' | 'out' | 'left' | 'right';
 export type Show = { type: string; picture?: string; move?: Move; place?: 'left'; until?: string; text?: string; en?: string; note?: string; items?: string[]; items_en?: string[]; cues?: number[] };
 export type Beat = { id: string; from: number; to: number; layout: 'full' | 'corner' | 'picture'; title: string; show: Show; pause_s?: number; cues?: number[] };
-export type LectureProps = { duration_s: number; beats: Beat[]; camera: string | null; placeholder: string; sample?: boolean; /** Where the presenter's face is across the frame, 0 to 1. */ stand?: number };
+export type LectureProps = { duration_s: number; /** From this second the drawings keep clear of YouTube's end screen. */ end_room_from?: number; beats: Beat[]; camera: string | null; placeholder: string; sample?: boolean; /** Where the presenter's face is across the frame, 0 to 1. */ stand?: number };
