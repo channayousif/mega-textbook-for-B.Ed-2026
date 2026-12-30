@@ -104,7 +104,7 @@
    "uploaded_at": "2026-12-29T23:05:52Z"
   },
   {
-   "state": "qa2-pass",
+   "state": "qa3-pass",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -145,6 +145,12 @@
      "by": "Claude QG2 transcript check",
      "date": "2026-12-30",
      "notes": "Covers the definition of environmental science, the four spheres (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات), the cup-of-tea example, the resource-rate question and the nature-is-far-away misconception, with Pakistan smog as the local case. It omits the five scope areas and the WHO 99 per cent figure. The transcript renders several Urdu terms oddly (کرہ as قررہ, ماحولیاتی as ماہولیاتی), which is the transcriber, not the brief. No wrong facts, no self-check or summative answers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-30",
+     "notes": "Private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the Urdu audio podcast playlist PLH7WvExVOw8U and the GNAS-301 Urdu course playlist PLOD1sehFpCI8; synthetic-media disclosure set."
     }
    },
    "history": [
@@ -171,6 +177,14 @@
     {
      "state": "qa2-pass",
      "at": "2026-12-29T23:16:50.718Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-30T01:34:44.976Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-30T01:34:50.595Z"
     }
    ],
    "topic": 1,
@@ -186,15 +200,78 @@
    "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.m4a",
    "sha256": "05b4112be9ff775678eb473dce3930a6d2a58bb5191fef0fe521189e33554078",
    "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4",
-   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4.thumb.jpg"
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "3ARtFMrwN1g",
+   "uploaded_at": "2026-12-30T01:34:44Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 104.977415,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 105,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 105
+      },
+      "loudness": {
+       "integrated_lufs": -17,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the anthropogenic nexus and its four-step chain with the lower Sindh canal-irrigation example, the global, regional and local scales with climate change, South Asia smog, the Indus waters and a local garbage heap, and the misconception that the scales compete. It gives the WHO 3.6 billion figure correctly and makes no wrong claims; it omits the one-million-species and ozone-depletion examples and never names GNAS-301 or Topic 1.2. No self-check or summative answers."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:47.963Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T01:38:47.175Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T01:39:10.773Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-30T01:39:43.723Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-30T01:42:59.033Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T01:43:16.721Z"
     }
    ],
    "topic": 2,
@@ -205,7 +282,12 @@
    "alt": "Two-minute audio brief on the human-activity nexus and the global, regional and local scales of environmental problems.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t2-en-audio-p1"
+   "key": "t2-en-audio-p1",
+   "artifact_id": "acfdd01c-e712-4085-96e3-fa8ce151e3bd",
+   "file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.m4a",
+   "sha256": "4f0aeaa06283394a4ea337a42d20cccd349fa576fb5ad44362fbb27f52e6aa60",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.mp4.thumb.jpg"
   },
   {
    "state": "planned",
