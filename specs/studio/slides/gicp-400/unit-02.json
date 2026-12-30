@@ -1,0 +1,248 @@
+{
+  "course": "GICP-400",
+  "unit": 2,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Muslim Political Thought and the Pakistan Movement",
+    "ur": "مسلم سیاسی فکر اور تحریکِ پاکستان"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 2",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 2"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 2.1: Muslim political thought in South Asia",
+        "ur": "موضوع 2.1: جنوبی ایشیا میں مسلم سیاسی فکر"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Three leaders, three contributions",
+        "ur": "تین رہنما، تین حصے"
+      },
+      "figure": "/img/figures/gicp-400/unit-02/fig-U2-1",
+      "caption": {
+        "en": "Sir Syed, Iqbal and Jinnah did different kinds of work in different periods.",
+        "ur": "سر سید، اقبال اور جناح نے مختلف ادوار میں مختلف قسم کے کام کیے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Sir Syed: education and preparation",
+        "ur": "سر سید: تعلیم اور تیاری"
+      },
+      "points": {
+        "en": [
+          "He worked to improve Muslim education and social life through the Aligarh Movement",
+          "Modern subjects and English went alongside religious and cultural learning",
+          "Education built the knowledge, skills and confidence for public life",
+          "He was cautious about one community gaining lasting dominance by numbers",
+          "His educational work was not a demand for the Pakistan of 1947"
+        ],
+        "ur": [
+          "تحریکِ علی گڑھ کے ذریعے مسلم تعلیم اور معاشرتی زندگی بہتر بنانے کی کوشش کی",
+          "جدید مضامین اور انگریزی کو مذہبی و ثقافتی تعلیم کے ساتھ ملایا",
+          "تعلیم نے عوامی زندگی کے لیے علم، مہارت اور اعتماد دیا",
+          "انہیں فکر تھی کہ تعداد سے کسی ایک برادری کو دائمی غلبہ مل سکتا ہے",
+          "ان کا تعلیمی کام 1947 کے پاکستان کا مطالبہ نہیں تھا"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Iqbal: selfhood and self-government",
+        "ur": "اقبال: خودی اور خود حکمرانی"
+      },
+      "points": {
+        "en": [
+          "Khudi, or selfhood, means developing a responsible and purposeful self",
+          "He linked Islamic ethical principles to social and political renewal",
+          "In 1930 he proposed a north-western Muslim unit in the Allahabad Address",
+          "The address did not draw the exact borders of Pakistan"
+        ],
+        "ur": [
+          "خودی یعنی ذمہ دار اور بامقصد نفس کی نشوونما",
+          "اسلامی اخلاقی اصولوں کو معاشرتی اور سیاسی تجدید سے جوڑا",
+          "1930 کے الٰہ آباد خطاب میں شمال مغربی مسلم یونٹ تجویز کیا",
+          "خطاب نے پاکستان کی عین سرحدیں طے نہیں کیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "How Iqbal's ideas connect",
+        "ur": "اقبال کے خیالات کا تعلق"
+      },
+      "figure": "/img/figures/gicp-400/unit-02/fig-U2-2",
+      "caption": {
+        "en": "Selfhood, community and Islamic ethics connect to self-government; 1930 was a proposal.",
+        "ur": "خودی، اجتماع اور اسلامی اخلاق خود حکمرانی سے جڑتے ہیں؛ 1930 میں تجویز تھی۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Jinnah: representation and citizenship",
+        "ur": "جناح: نمائندگی اور شہریت"
+      },
+      "points": {
+        "en": [
+          "He combined political leadership with arguments about representation",
+          "Safeguards within one system differ from a demand for a separate state",
+          "His August 1947 speech stressed lawful government and action on corruption",
+          "People of different religions have equal civic standing",
+          "A stated principle is not proof that later governments fully applied it"
+        ],
+        "ur": [
+          "سیاسی قیادت کو نمائندگی اور آئینی انتظام کے دلائل سے ملایا",
+          "ایک نظام کے اندر تحفظ مانگنا الگ ریاست مانگنے سے مختلف ہے",
+          "اگست 1947 کے خطاب میں قانون کی حکومت اور بدعنوانی کے خلاف کارروائی پر زور دیا",
+          "مختلف مذاہب کے لوگوں کی شہری حیثیت برابر ہے",
+          "بیان کردہ اصول ثبوت نہیں کہ بعد کی ہر حکومت نے اسے پوری طرح نافذ کیا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 2.2: The Pakistan Movement, 1906-1947",
+        "ur": "موضوع 2.2: تحریکِ پاکستان، 1906-1947"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Five milestones",
+        "ur": "پانچ سنگ میل"
+      },
+      "figure": "/img/figures/gicp-400/unit-02/fig-U2-3",
+      "caption": {
+        "en": "Organisation, proposal, demand, electoral support and state creation are different steps.",
+        "ur": "تنظیم، تجویز، مطالبہ، انتخابی حمایت اور ریاست کا قیام الگ الگ مراحل ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The Muslim League's changing aims",
+        "ur": "مسلم لیگ کے بدلتے مقاصد"
+      },
+      "points": {
+        "en": [
+          "Founded at Dhaka in 1906 to advance Muslim political interests",
+          "Its early concerns were representation and safeguards",
+          "In 1916 Congress and the League agreed the Lucknow Pact",
+          "In 1929 Jinnah's Fourteen Points set out safeguards and provincial powers",
+          "The League did not always demand a separate state"
+        ],
+        "ur": [
+          "مسلم سیاسی مفادات کے لیے 1906 میں ڈھاکہ میں قائم ہوئی",
+          "ابتدائی مسائل نمائندگی اور تحفظ تھے",
+          "1916 میں کانگریس اور لیگ نے لکھنؤ معاہدے پر اتفاق کیا",
+          "1929 میں جناح کے چودہ نکات میں تحفظات اور صوبائی اختیارات شامل تھے",
+          "لیگ نے ہمیشہ الگ ریاست کا مطالبہ نہیں کیا"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Resolution, elections and negotiations",
+        "ur": "قرارداد، انتخابات اور مذاکرات"
+      },
+      "points": {
+        "en": [
+          "The 1940 Lahore Resolution marked a major change in the League's demand",
+          "It left borders and constitutional form open; Pakistan was not named in it",
+          "The 1946 elections strengthened the League's claim to speak for Muslims",
+          "Voting rights were restricted, so not everyone voted",
+          "The 1946 Cabinet Mission Plan did not produce a lasting settlement"
+        ],
+        "ur": [
+          "1940 کی قراردادِ لاہور نے لیگ کے مطالبے میں بڑی تبدیلی ظاہر کی",
+          "سرحدیں اور آئینی شکل کھلی رہیں؛ متن میں پاکستان کا نام نہیں تھا",
+          "1946 کے انتخابات نے مسلمانوں کی نمائندگی کا لیگ کا دعویٰ مضبوط کیا",
+          "حقِ رائے محدود تھا، اس لیے ہر شخص نے ووٹ نہیں دیا",
+          "1946 کے کابینہ مشن پلان سے مستقل تصفیہ نہ ہو سکا"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Creating the state in 1947",
+        "ur": "1947 میں ریاست کا قیام"
+      },
+      "points": {
+        "en": [
+          "The Indian Independence Act of 18 July set 15 August as the appointed day",
+          "Pakistan commemorates independence on 14 August",
+          "Pakistan then included East Bengal as well as western territories",
+          "Partition brought violence, displacement and loss; teach it with care",
+          "The new state still had to frame its constitution"
+        ],
+        "ur": [
+          "18 جولائی کے آزادی ایکٹ نے 15 اگست کو قانونی مقررہ دن طے کیا",
+          "پاکستان 14 اگست کو یومِ آزادی مناتا ہے",
+          "تب پاکستان میں مشرقی بنگال اور مغربی علاقے دونوں شامل تھے",
+          "تقسیم سے تشدد، بے گھری اور نقصان ہوا؛ اسے احتیاط سے پڑھائیں",
+          "نئی ریاست کو ابھی اپنا آئین بنانا تھا"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "From resolution to independence",
+        "ur": "قرارداد سے آزادی تک"
+      },
+      "figure": "/img/figures/gicp-400/unit-02/fig-U2-4",
+      "caption": {
+        "en": "Each step needed further decisions; the sequence does not show partition was unavoidable from 1906.",
+        "ur": "ہر مرحلے کے بعد مزید فیصلے درکار تھے؛ یہ سلسلہ نہیں دکھاتا کہ تقسیم 1906 سے ناگزیر تھی۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What to carry into class",
+        "ur": "جماعت کے لیے اہم باتیں"
+      },
+      "points": {
+        "en": [
+          "Ask what the problem was, what was proposed and what evidence supports it",
+          "Education, a vision of self-government and political leadership are distinct",
+          "The League's demands moved from safeguards towards Pakistan",
+          "A proposal, a mandate and a legal change are not the same",
+          "Independence left constitution-making and public service still to be done"
+        ],
+        "ur": [
+          "پوچھیں: مسئلہ کیا تھا، کیا تجویز ہوا اور اس کی شہادت کیا ہے",
+          "تعلیمی تیاری، خود حکمرانی کا رؤیہ اور سیاسی قیادت الگ الگ حصے ہیں",
+          "لیگ کے مطالبات تحفظ سے پاکستان کی طرف بڑھے",
+          "تجویز، تائید اور قانونی تبدیلی ایک چیز نہیں",
+          "آزادی کے بعد دستور سازی اور عوامی خدمت کا کام باقی تھا"
+        ]
+      }
+    }
+  ]
+}
