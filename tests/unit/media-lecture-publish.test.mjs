@@ -1,6 +1,6 @@
 // Feature 041, FR-14 and FR-15: what goes out with a lecture, without the network.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { begin, get } from '../../scripts/media/actions.mjs';
@@ -11,24 +11,26 @@ import { runSteps, steps, studioSteps } from '../../scripts/media/lecture/after-
 import { Handoff, endScreenHolds, handoffText, pageProblem, realtimeFrom } from '../../scripts/media/lecture/studio.mjs';
 import { untilListed } from '../../scripts/media/playlists.mjs';
 import { approveLecture, withdrawLecture } from '../../scripts/crew/media.mjs';
-import { KEY_RE, lectureCandidates } from '../../scripts/social/crossposts.mjs';
+import { KEY_RE, lectureCandidates, nextPost, postLecture } from '../../scripts/social/crossposts.mjs';
 import { byChapter, chapters, lectureRow, render } from '../../scripts/media/lecture/analytics.mjs';
 import { burnIn, propose, timedLines } from '../../scripts/media/lecture/shorts.mjs';
 import { END_ROOM_S, lectureProps } from '../../scripts/media/lecture/props.mjs';
 import { linesWithPause } from '../../scripts/media/lecture/align.mjs';
 import { draftReply, unanswered } from '../../scripts/media/comments.mjs';
+import { changeGroups, choose, fbProblem, groupLines, groupsFrom, looksLikeTeachers, markDone, markPassed, mergeGroups, nextGroup, pickText, plan, readGroups } from '../../scripts/social/fb-groups.mjs';
+import { decide as paceDecide, limits } from '../../scripts/media/pacing.mjs';
 import { lectureThumbSvg } from '../../scripts/notebook-studio/thumbnail.mjs';
 import { lectureDescription } from '../../scripts/notebook-studio/describe.mjs';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../../specs/studio/lectures/c06-1/${f}`, import.meta.url), 'utf8'));
 const yt = read('youtube.json'); const script = read('script.json');
 const K = 'lecture-c06-1-ur';
-const pkg = (over = {}) => ({ key: 'c06-1', lang: 'ur', yt: { ...yt, ...over }, script, srt: null, digest: packageDigest({ ...yt, ...over }), problems: [] });
+const pkg = (over = {}) => ({ key: 'c06-1', lang: 'ur', yt: { ...yt, ...over }, script, srt: null, digest: packageDigest({ ...yt, ...over }, script), problems: [] });
 const srt = (cues) => cues.map(([a, b, t], i) => `${i + 1}\n00:00:${a} --> 00:00:${b}\n${t}\n`).join('\n');
 const tiny = { sections: [{ id: 'a', lines: [{ id: '1', say: 'پہلا جملہ۔ دوسرا جملہ۔' }] }] };
 
 let dir; const env = { ...process.env };
-beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'publish-')); process.env.MEGA_BOOK_ACTIONS_FILE = join(dir, 'actions.json'); process.env.MEGA_BOOK_MEDIA_PACING_FILE = join(dir, 'pacing.json'); process.env.CREW_STATE_DIR = dir; });
+beforeEach(() => { dir = mkdtempSync(join(tmpdir(), 'publish-')); process.env.MEGA_BOOK_ACTIONS_FILE = join(dir, 'actions.json'); process.env.MEGA_BOOK_MEDIA_PACING_FILE = join(dir, 'pacing.json'); process.env.CREW_STATE_DIR = dir; process.env.FB_GROUPS_FILE = join(dir, 'groups.json'); });
 afterEach(() => { rmSync(dir, { recursive: true, force: true }); process.env = { ...env }; vi.restoreAllMocks(); });
 
 describe('the texts that go out with a lecture', () => {
@@ -119,7 +121,7 @@ describe('an outward change happens once', () => {
 });
 
 describe('the publish hour', () => {
-  const doors = (over = {}) => ({ videoStatus: async () => ({ privacyStatus: 'public' }), publish: vi.fn(async () => 'published'), lecturePlaylist: async () => 'ok', captions: async () => 'ok', comment: vi.fn(async () => 'ok'), refresh: async () => 'ok', queue: async () => 'ok', ...over });
+  const doors = (over = {}) => ({ videoStatus: async () => ({ privacyStatus: 'public' }), publish: vi.fn(async () => 'published'), lecturePlaylist: async () => 'ok', captions: async () => 'ok', comment: vi.fn(async () => 'ok'), refresh: async () => 'ok', crosspost: async () => 'ok', ...over });
   it('runs in the planned order and does not publish a video that is already public', async () => {
     const d = doors(); const out = [];
     expect(await runSteps(steps(pkg({ refresh_descriptions: ['licence-c-ur'] }), d), (x) => out.push(x))).toEqual({ failed: 0 });
@@ -137,7 +139,7 @@ describe('the publish hour', () => {
     expect(await runSteps(steps(pkg(), broken), () => {})).toEqual({ failed: 1 }); expect(broken.comment).toHaveBeenCalled();
   });
   it('lists only the Studio steps the lecture needs', () => {
-    expect(studioSteps({ ...yt, cards: [], thumbnails: [] }, 'c06-1').map((s) => s.step)).toEqual(['pin', 'poll', 'end-screen', 'realtime']);
+    expect(studioSteps({ ...yt, cards: [], thumbnails: [] }, 'c06-1').map((s) => s.step)).toEqual(['pin', 'poll', 'end-screen', 'groups', 'realtime']);
     expect(studioSteps({ ...yt, cards: [{ at: '00:10', youtube_id: 'x' }], thumbnails: [{}, {}] }, 'c06-1').map((s) => s.step)).toContain('compare');
   });
 });
@@ -248,5 +250,102 @@ describe('what the first real publish day showed (2026-12-30)', () => {
     expect(await untilListed('PL1', { look, sleep })).toBe(3);
     await expect(untilListed('PL1', { look: async () => { throw new Error('GET -> 403 quota'); }, sleep })).rejects.toThrow('403');
     await expect(untilListed('PL1', { look: async () => { throw new Error('GET -> 404 x'); }, sleep, tries: 2 })).rejects.toThrow('404');
+  });
+});
+
+describe('cross-posts under the lecture\'s one yes', () => {
+  const at = '2026-12-30T00:00:00Z'; const L = 'lecture:c06-1-ur';
+  const queue = (items = {}) => { const f = join(dir, 'crossposts.json'); writeFileSync(f, JSON.stringify({ items })); return f; };
+  const load = (f) => JSON.parse(readFileSync(f, 'utf8')).items;
+  const poster = (f, state = 'posted') => vi.fn(async ({ key }) => { const items = load(f); const [n] = Object.entries(items[key].platforms).find(([, s]) => s.state === 'waiting') ?? []; if (n) { items[key].platforms[n] = { state, url: 'u' }; writeFileSync(f, JSON.stringify({ items })); } return 'said'; });
+  const go = (file, post, approved = () => {}) => postLecture(pkg(), { approved, file, post, exists: () => true });
+  it('approves and posts this lecture only', async () => {
+    const other = { key: 'teaser:x', state: 'proposed', platforms: { facebook: { state: 'waiting' } } }; const f = queue({ 'teaser:x': other }); const post = poster(f);
+    expect(await go(f, post)).toBe('facebook posted u, linkedin posted u');
+    expect(post.mock.calls.map(([o]) => o.key)).toEqual([L, L]);
+    expect(load(f)[L].via).toBe('crew publish'); expect(load(f)['teaser:x']).toEqual(other);
+  });
+  it('touches nothing without the yes', async () => {
+    const f = queue(); const post = vi.fn();
+    await expect(go(f, post, () => { throw new Error('refused: no yes'); })).rejects.toThrow('refused');
+    expect(load(f)).toEqual({}); expect(post).not.toHaveBeenCalled();
+  });
+  it('leaves a rejected or a finished one alone, and reports a failure', async () => {
+    const [c] = lectureCandidates(pkg(), () => true); const item = (state, p) => ({ ...c, state, platforms: { facebook: { state: p }, linkedin: { state: p } } });
+    const post = vi.fn(async () => 'x');
+    expect(await go(queue({ [L]: { ...item('rejected', 'waiting'), note: 'not now' } }), post)).toMatch(/rejected.*not now/);
+    expect(await go(queue({ [L]: item('done', 'posted') }), post)).toBe('facebook posted, linkedin posted');
+    expect(post).not.toHaveBeenCalled();
+    const f = queue(); await expect(go(f, poster(f, 'failed'))).rejects.toThrow(/facebook failed/);
+  });
+  it('says when a platform has to wait', async () => { expect(await go(queue(), async () => 'nothing due')).toMatch(/facebook waiting.*crew tick \(nothing due\)/); });
+  it('nextPost with a key never picks an older video', () => {
+    const v = (key, decided_at) => ({ key, state: 'approved', decided_at, platforms: { facebook: { state: 'waiting' } } });
+    const s = { items: { a: v('a', '1'), b: v('b', at) } };
+    expect(nextPost(s, Date.now()).key).toBe('a'); expect(nextPost(s, Date.now(), () => 0, 'b').key).toBe('b'); expect(nextPost(s, Date.now(), () => 0, 'c')).toBeNull();
+  });
+  it('a changed cross-post caption or group text needs a new yes', () => {
+    const d = packageDigest(yt, script);
+    expect(packageDigest(yt, { ...script, title_ur: 'x' })).not.toBe(d);
+    expect(packageDigest({ ...yt, group_texts: [...yt.group_texts].reverse() }, script)).not.toBe(d);
+  });
+});
+
+describe('Facebook groups', () => {
+  const bad = (group_texts) => packageProblems({ ...yt, group_texts }, { script }).join('\n');
+  const G = (n) => Array.from({ length: n }, (_, i) => ({ id: `g${i + 1}`, name: `Group ${i + 1}`, url: 'u', use: true, order: i + 1 }));
+  const set = (over) => changeGroups((s) => Object.assign(s, over));
+  it('needs five different one-line questions with the video link and no invented number', () => {
+    const [a, b, c, d, e] = yt.group_texts;
+    expect(bad(undefined)).toMatch(/5 wordings/); expect(bad([a, a, b, c, d])).toMatch(/the same/);
+    expect(bad([a, b, c, d, 'سوال؟'])).toMatch(/video link/); expect(bad([a, b, c, d, e.replace('؟', '۔')])).toMatch(/ask a question/);
+    expect(bad([a, b, c, d, `90 فیصد؟ ${e}`])).toMatch(/number 90/);
+  });
+  it('reads names and links, and keeps the owner\'s choice when it is read again', () => {
+    const seen = groupsFrom([{ href: 'https://www.facebook.com/groups/feed/', text: 'Feed' }, { href: 'https://www.facebook.com/groups/12/', text: '' }, { href: 'https://www.facebook.com/groups/12/?ref=x', text: 'B.Ed Teachers\nLast active 2 h ago' }, { href: 'https://www.facebook.com/groups/12/', text: 'View group' }, { href: 'https://www.facebook.com/groups/12/posts/9', text: 'post' }]);
+    expect(seen).toEqual([{ id: '12', name: 'B.Ed Teachers', url: 'https://www.facebook.com/groups/12/' }]);
+    const old = choose(mergeGroups([], seen), [1], true);
+    expect(mergeGroups(old, [{ id: '12', name: 'New name', url: 'u' }, { id: '13', name: 'Cars', url: 'u' }])).toMatchObject([{ name: 'New name', use: true, order: 1 }, { name: 'Cars', use: null }]);
+    expect([looksLikeTeachers('اساتذہ کرام'), looksLikeTeachers('PST JEST Sindh'), looksLikeTeachers('Used cars')]).toEqual([true, true, false]);
+    expect(() => choose(old, [2], true)).toThrow(/no group 2/);
+  });
+  it('follows the owner\'s order and gives a group a video once', () => {
+    const g = choose(G(3).map((x) => ({ ...x, use: null, order: null })), [3, 1], true);
+    expect(nextGroup(g, () => null).id).toBe('g3'); expect(nextGroup(g, (id) => (id === 'g3' ? 'done' : null)).id).toBe('g1');
+    expect(nextGroup(g, () => 'done')).toBeNull();
+  });
+  it('never repeats a wording on a day in Pakistan', () => {
+    const t0 = Date.parse('2026-12-30T10:00:00Z'); const T = ['a', 'b', 'c', 'd', 'e'];
+    expect(pickText(T, [{ text: 0, at: t0 }], t0)).toBe(1);
+    expect(pickText(T, T.map((_, text) => ({ text, at: t0 })), t0)).toBeNull();
+    expect(pickText(T, T.map((_, text) => ({ text, at: t0 })), Date.parse('2026-12-30T19:30:00Z'))).toBe(0);
+  });
+  it('holds the next group until the owner reports, then moves on', () => {
+    set({ groups: G(2) }); const T = yt.group_texts;
+    expect(plan(K, T)).toMatchObject({ group: { id: 'g1' }, text: 0 });
+    set({ pending: { key: K, id: 'g1', text: 0 } });
+    expect(plan(K, T).stop).toMatch(/still open/); expect(groupLines(K)[0]).toMatch(/0 of 2 shared, 1 waiting/);
+    const record = vi.fn(); expect(markDone(K, { record })).toBe('Group 1'); expect(record).toHaveBeenCalledTimes(1);
+    expect(() => markDone(K)).toThrow(/no prepared post/);
+    expect(plan(K, T)).toMatchObject({ group: { id: 'g2' }, text: 1 });
+    set({ pending: { key: K, id: 'g2', text: 1 } }); expect(() => markPassed(K, '')).toThrow(/say why/); markPassed(K, 'no links allowed');
+    expect(plan(K, T).stop).toMatch(/every chosen group/); expect(groupLines(K)[0]).toMatch(/1 of 2 shared, 1 passed over/);
+    expect(groupLines(K)[0]).not.toMatch(/Group 1/); expect(statSync(process.env.FB_GROUPS_FILE).mode & 0o777).toBe(0o600);
+  });
+  it('stops for a sign-in, a check or a warning, and stays stopped after a warning', () => {
+    expect(fbProblem({ password: true }).why).toMatch(/sign-in/); expect(fbProblem({ url: 'https://www.facebook.com/checkpoint/1' }).why).toMatch(/check/);
+    expect(fbProblem({ dialog: 'You can’t use this feature right now' })).toMatchObject({ warning: true }); expect(fbProblem({ url: 'https://www.facebook.com/groups/1/', dialog: 'Create post' })).toBeNull();
+    set({ groups: G(1), warning: { why: 'x', at: 'y' } }); expect(plan(K, yt.group_texts).stop).toMatch(/owner says when/);
+  });
+  it('allows five groups a day, an hour apart', () => {
+    const lim = { ...limits('/nonexistent'), hours: { start: 0, end: 0 } }; const now = Date.parse('2026-12-30T15:00:00Z'); const h = 3600e3;
+    const ask = (events) => paceDecide('social.facebook-group', { events: events.map((x) => ({ at: now - x * h, units: 1 })), nowMs: now, lim, random: () => 0 });
+    expect(ask([2, 4, 6, 8]).ok).toBe(true); expect(ask([2, 4, 6, 8, 10]).reason).toMatch(/daily cap of 5/); expect(ask([0.5]).ok).toBe(false);
+  });
+  it('has no code that sends a post', () => {
+    const src = readFileSync(new URL('../../scripts/social/fb-groups.mjs', import.meta.url), 'utf8');
+    expect([...src.matchAll(/\.press\(([^,)]*)/g)].map((m) => m[1])).toEqual(['box']);
+    expect(src).not.toMatch(/dispatchKeyEvent|dispatchMouseEvent|\.click\(|\.submit\(|['"`]Post['"`]/);
+    expect(readGroups().groups).toEqual([]);
   });
 });

@@ -309,7 +309,7 @@ export function approveLecture(approvals, key, { pkg, via, at }) {
   if (pkg.problems.length) throw new Error(`${key} is not ready: ${pkg.problems.join('; ')}`);
   if (!pkg.yt.youtube_id) throw new Error(`${key} is not uploaded yet`);
   (approvals.lectures ??= {})[key] = { at, via, youtube_id: pkg.yt.youtube_id, sha256: pkg.digest };
-  return `recorded your yes for ${key} (https://youtu.be/${pkg.yt.youtube_id}, texts ${pkg.digest.slice(0, 12)}): public, comment, poll, subtitles, end screen. It goes out with after-publish.mjs run ${pkg.key}`;
+  return `recorded your yes for ${key} (https://youtu.be/${pkg.yt.youtube_id}, texts ${pkg.digest.slice(0, 12)}): public, comment, poll, subtitles, end screen, Facebook Page and LinkedIn posts, and the Facebook group texts (you press Post in each group). It goes out with after-publish.mjs run ${pkg.key}`;
 }
 export function withdrawLecture(approvals, key, note, { via, at }) {
   if (!note) throw new Error('usage: crew reject <lecture key> <what must change>');

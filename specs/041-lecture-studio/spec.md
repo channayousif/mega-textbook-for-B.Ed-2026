@@ -55,6 +55,10 @@ notes and approves the preview, and sees the series plan.
 - **FR-17** Lecture analytics at 2, 7 and 28 days, and the realtime view, are written outside git only.
 - **FR-18** The comment check only reads. Replies are the owner's to post.
 - **FR-19** A Short cut from a lecture is 20 to 40 seconds of whole script lines, and the owner watches it before it is uploaded.
+- **FR-20** (owner, 2026-12-30, D-2026-0123) The lecture's one yes also covers its Facebook Page and LinkedIn posts, whose exact text is on the sheet. The
+  publish-hour run posts this lecture only, with the usual gaps. Its Shorts, and every other video, keep their own cross-post yes.
+- **FR-21** (owner, 2026-12-30, D-2026-0123) A public lecture is shared in the Facebook groups the owner chose. The script fills in one group at a time and
+  stops; the owner presses Post. At most five groups a day, an hour apart, each group once, no wording twice on a day. The group list stays outside git.
 
 ## Research behind the format
 Guo, Kim and Rubin (2014): median watching time peaks near 6 minutes; a visible, informal presenter
