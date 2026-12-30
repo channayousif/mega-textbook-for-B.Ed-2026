@@ -2,7 +2,7 @@
 id: crew-gicp-400-u03-slides
 title: crew slides GICP-400 unit 3
 stage: misc
-date: 2026-12-31
+date: 2026-12-30
 surface: agent
 model: claude
 feature: gicp-400
@@ -16,11 +16,11 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gicp-400/crew-gicp-400-u03-slides.misc.prompt.md
  - specs/studio/slides/gicp-400/unit-03.json
  - static/studio/slides/gicp-400/unit-03.en.pptx
  - static/studio/slides/gicp-400/unit-03.ur.pptx
 tests:
- - node scripts/build-studio-index.mjs
  - npm run check:content
 ---
 
@@ -59,26 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gicp-400-u03-illustrate, illustrate, agy) Urdu translation remains draft; independent G5 review, live browser rendering (360px viewport, table scrolling, A4 print), and SVG text-geometry validation remain pending on an environment permitted to run Chromium.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the GICP-400 Unit 3 slide outline (13 slides plus the title slide) and its English and Urdu PowerPoint decks. Figure PNGs were rendered into the git-ignored `.crew/slides-png/` instead of `/tmp/slides-png`, because the brief also forbids `/tmp`.
+Added the GICP-400 Unit 3 slide outline, its English and Urdu PowerPoint decks and the work record.
 
 ## Outcome
 
-- Impact: slides for GICP-400 Unit 3 by claude.
-- Tests: build-studio-index printed no skipped slides; npm run check:content passed all 14 gates.
-- Files: 3 deck files, listed above, plus this record.
+- Impact: slides for GICP-400 Unit 3 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: the build also rewrites committed flashcard JSON files that are stale on this branch; those changes were discarded as outside this job.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: GICP-400 Unit 3 slide outline and 14-slide English and Urdu decks.
-- Checked (local / CI / live, or "not checked"): local gates passed; PowerPoint page layout not checked visually (two source figure PNGs were viewed); CI not checked; live not checked.
-- Decisions the team must respect: G3/G5 stay open; this job certifies nothing.
-- Pending / next owner: crew lead. An earlier review_en note says the Abbas (2023) source covers only 1947-1956 while topic-02 cites it for the 1962 causes (not re-verified here). The "Why the 1962 system ended" slide restates those topic claims, so revisit it with any repair.
-- Pending text fault: English topic-02.mdx has broken wording ("disvoting rights", "holded", "an powerful"), left unedited because this job may not edit topic MDX.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GICP-400 Unit 3 slide outline, its English and Urdu PowerPoint decks and the work record.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - An earlier English review says Abbas (2023) covers only 1947-1956, yet topic-02 cites it for why the 1962 system ended (I did not re-verify this); the slide restating those causes needs revisiting with any repair.
+  - English `topic-02.mdx` has broken wording ("disvoting rights", "holded", "an powerful"), left unedited because this job may not edit topic files.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
