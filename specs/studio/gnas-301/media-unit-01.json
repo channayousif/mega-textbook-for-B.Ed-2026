@@ -421,12 +421,35 @@
    "key": "t1-ur-video"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Every node matches topic-01 and its Summary: the definition and the human-environment interaction, the interdisciplinary meeting point (chemistry, biology, physics, geography, social sciences), the five scope areas, the four spheres with the topic Pakistani examples (monsoon winds; Indus river system and Arabian Sea; Thar coal seams and wheat soil; Indus Delta mangroves), the crust/mantle/core layering with the crust as the resource layer, and the three national pressures. One label corrected in en_fix: the node Karachi AQI & smog issues named smog for Karachi, which topic-01 does not; the topic gives city air crossing unhealthy levels and uses smog only as a Lahore headline in the activity, so the node is now City air quality and AQI (Karachi). Two omissions only (the common misconception and the WHO 99 per cent figure), which a mind map need not carry. Urdu labels for every node follow the placed Urdu topic register (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات، پرت، مینٹل، مرکز) with English technical terms kept. No quiz answers or rubric content."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:48.316Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T03:37:08.573Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T03:37:18.180Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T03:38:42.661Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T03:38:44.958Z"
     }
    ],
    "topic": 1,
@@ -436,7 +459,11 @@
    "alt": "Mind map of environmental science: its definition, five scope areas and Earth's four spheres.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t1-en-mindmap"
+   "key": "t1-en-mindmap",
+   "artifact_id": "40d4ba68-3ace-42cd-8e76-53ffe4a26f52",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-mindmap.json",
+   "sha256": "37ed2342f7f9f1d1df03ca519cd586ec311b68806b48005c3fa16298742f0e86",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/mindmap.en.json"
   },
   {
    "state": "planned",
