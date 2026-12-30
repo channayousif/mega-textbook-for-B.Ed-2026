@@ -122,6 +122,14 @@ export async function findPlaylist(code, lang, { reg = readRegistry(), list = co
 
 export const inPlaylist = async (videoId, pl) => Boolean((await api(`/playlistItems?part=id&maxResults=1&playlistId=${pl}&videoId=${encodeURIComponent(videoId)}`)).items?.length);
 
+/** YouTube answers 404 for a few seconds after a playlist is made (seen 2026-12-30). Wait until it can be read. */
+export async function untilListed(pl, { look = () => api(`/playlistItems?part=id&maxResults=1&playlistId=${pl}`), tries = 12, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  for (let i = 1; ; i += 1) {
+    try { await look(); return i; } catch (e) { if (!/-> 404 /.test(e.message) || i >= tries) throw e; }
+    await sleep(5000);
+  }
+}
+
 /** The playlist for a course and language, created (paced) when it does not exist yet. */
 export async function ensurePlaylist(code, lang, { reg = readRegistry(), list = courses() } = {}) {
   if (reg[code]?.[lang]) return reg[code][lang];
@@ -134,6 +142,7 @@ export async function ensurePlaylist(code, lang, { reg = readRegistry(), list = 
     const { createPlaylist } = await import('./youtube.mjs');
     id = await createPlaylist({ title: meta.title, description: meta.description, lang });
     await record();
+    await untilListed(id);
   }
   reg[code] = { ...(reg[code] ?? {}), [lang]: id };
   saveRegistry(reg);
