@@ -1,0 +1,227 @@
+{
+ "label": "Ecosystems and Natural Resources",
+ "children": [
+  {
+   "label": "Ecosystems",
+   "children": [
+    {
+     "label": "Definition and Structure",
+     "children": [
+      {
+       "label": "Living Biotic Community (plants, animals, fungi, micro-organisms)",
+       "children": []
+      },
+      {
+       "label": "Non-living Abiotic Surroundings (water, soil, air, sunlight, temperature)",
+       "children": []
+      },
+      {
+       "label": "One-way Energy Flow (sunlight to producers to consumers)",
+       "children": []
+      },
+      {
+       "label": "Cycling of Materials (decomposers to soil)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Pakistani Ecosystem Types",
+     "children": [
+      {
+       "label": "Conifer Forests (North)",
+       "children": []
+      },
+      {
+       "label": "Thorn Forests (Indus Plains)",
+       "children": []
+      },
+      {
+       "label": "Deserts (Thar)",
+       "children": []
+      },
+      {
+       "label": "Rivers and Freshwater Lakes (Sindh, Keenjhar Lake)",
+       "children": []
+      },
+      {
+       "label": "Mangrove Creeks and Wetlands (Indus Delta)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Ecosystem Services",
+     "children": [
+      {
+       "label": "Soil Retention and Storm Protection (e.g., Mangrove roots)",
+       "children": []
+      },
+      {
+       "label": "Food and Catch Support (creek food web)",
+       "children": []
+      },
+      {
+       "label": "Habitat and Shelter (young fish and birds)",
+       "children": []
+      },
+      {
+       "label": "Carbon Storage",
+       "children": []
+      },
+      {
+       "label": "Clean Air, Water, and Climate Regulation",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Threats",
+     "children": [
+      {
+       "label": "Habitat Loss (wetland drainage, forest clearing)",
+       "children": []
+      },
+      {
+       "label": "Overuse (exceeding renewal rate)",
+       "children": []
+      },
+      {
+       "label": "Pollution (air and water waste)",
+       "children": []
+      },
+      {
+       "label": "Invasive Species (displacing native species)",
+       "children": []
+      },
+      {
+       "label": "Climate Change (shifting temperature and rainfall)",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Conservation Tools",
+     "children": [
+      {
+       "label": "Protected Areas (national parks, wildlife sanctuaries)",
+       "children": []
+      },
+      {
+       "label": "Sustainable Use Rules (fishing seasons, mesh-size limits)",
+       "children": []
+      },
+      {
+       "label": "Pollution Control",
+       "children": []
+      },
+      {
+       "label": "Restoration (e.g., UN Decade on Ecosystem Restoration)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Natural Resources",
+   "children": [
+    {
+     "label": "Types of Resources",
+     "children": [
+      {
+       "label": "Renewable Resources",
+       "children": [
+        {
+         "label": "Indus Water System",
+         "children": []
+        },
+        {
+         "label": "Sunlight and Wind (Thar)",
+         "children": []
+        },
+        {
+         "label": "Lake Fish and Wildlife",
+         "children": []
+        },
+        {
+         "label": "Soil, Forests, and Reeds",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "Non-Renewable Resources",
+       "children": [
+        {
+         "label": "Thar Coal",
+         "children": []
+        },
+        {
+         "label": "Sindh Natural Gas",
+         "children": []
+        },
+        {
+         "label": "Rock Salt (Salt Range)",
+         "children": []
+        },
+        {
+         "label": "Deep Aquifer Groundwater",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Management Principles",
+     "children": [
+      {
+       "label": "Renewables: Rate of Use",
+       "children": [
+        {
+         "label": "Stay below rate of renewal for sustainability",
+         "children": []
+        },
+        {
+         "label": "Exceeding renewal turns resource non-renewable in practice",
+         "children": []
+        }
+       ]
+      },
+      {
+       "label": "Non-Renewables: Depletion and Replacement",
+       "children": [
+        {
+         "label": "Manage order and speed of use",
+         "children": []
+        },
+        {
+         "label": "Plan for replacement when stocks end",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Case Example: Lower Sindh Groundwater",
+     "children": [
+      {
+       "label": "Issue: Tube wells pump faster than natural recharge",
+       "children": []
+      },
+      {
+       "label": "Consequence: Falling water tables and salty wells",
+       "children": []
+      },
+      {
+       "label": "Solutions: Metering, drip irrigation, recharge ponds, crop choice",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
