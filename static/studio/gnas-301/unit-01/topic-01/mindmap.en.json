@@ -1,0 +1,167 @@
+{
+ "label": "Environmental Science",
+ "children": [
+  {
+   "label": "Definition & Purpose",
+   "children": [
+    {
+     "label": "Study of natural environment",
+     "children": []
+    },
+    {
+     "label": "Human-environment interaction",
+     "children": []
+    },
+    {
+     "label": "Interdisciplinary Nature",
+     "children": [
+      {
+       "label": "Chemistry",
+       "children": []
+      },
+      {
+       "label": "Biology",
+       "children": []
+      },
+      {
+       "label": "Physics",
+       "children": []
+      },
+      {
+       "label": "Geography",
+       "children": []
+      },
+      {
+       "label": "Social Sciences",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Five Scope Areas",
+   "children": [
+    {
+     "label": "Air",
+     "children": []
+    },
+    {
+     "label": "Water",
+     "children": []
+    },
+    {
+     "label": "Land",
+     "children": []
+    },
+    {
+     "label": "Living Things",
+     "children": []
+    },
+    {
+     "label": "Human Systems",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Earth's Four Spheres",
+   "children": [
+    {
+     "label": "Atmosphere",
+     "children": [
+      {
+       "label": "Gases around Earth",
+       "children": []
+      },
+      {
+       "label": "Weather & climate",
+       "children": []
+      },
+      {
+       "label": "Pakistani Example: Monsoon winds",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Hydrosphere",
+     "children": [
+      {
+       "label": "All Earth's water",
+       "children": []
+      },
+      {
+       "label": "Pakistani Example: Indus River System & Arabian Sea",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Lithosphere",
+     "children": [
+      {
+       "label": "Solid outer Earth (rocks & soil)",
+       "children": []
+      },
+      {
+       "label": "Pakistani Example: Thar coal seams & wheat soil",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "Biosphere",
+     "children": [
+      {
+       "label": "Zone where life exists",
+       "children": []
+      },
+      {
+       "label": "Includes humans",
+       "children": []
+      },
+      {
+       "label": "Pakistani Example: Indus Delta mangroves",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Internal Earth Layers",
+   "children": [
+    {
+     "label": "Crust (resource source)",
+     "children": []
+    },
+    {
+     "label": "Mantle",
+     "children": []
+    },
+    {
+     "label": "Core",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Real-World Context (Pakistan)",
+   "children": [
+    {
+     "label": "City air quality and AQI (Karachi)",
+     "children": []
+    },
+    {
+     "label": "River system strains",
+     "children": []
+    },
+    {
+     "label": "Warming climate",
+     "children": []
+    }
+   ]
+  }
+ ]
+}
