@@ -49,7 +49,7 @@ export function changeGroups(fn, file = GROUPS_FILE()) {
 // ------------------------------------------------------------ pure parts
 
 const NOT_A_GROUP = /^(feed|discover|joins|create|notifications|search|membership_approval)$/;
-const NOT_A_NAME = /^(view group|visit|see more|more|last active|you last visited|\d+)/i;
+const NOT_A_NAME = /^(view group|see more|more|last active|you last visited|\d+\+?$|\d+ (new|notification|unread|minute|hour|day|week)|(about )?an? (minute|hour|day|week))/i;
 /** Groups from the links of the joined-groups page: [{ id, name, url }]. Pure. */
 export function groupsFrom(links) {
   const out = new Map();
@@ -61,6 +61,9 @@ export function groupsFrom(links) {
   }
   return [...out.values()];
 }
+
+/** How many groups Facebook says were joined, from the page's heading; null when it does not say. Pure. */
+export const joinedCount = (text) => Number(/All groups you.ve joined \(([\d,]+)\)/.exec(text)?.[1]?.replace(/,/g, '')) || null;
 
 /** Add what was read to the list. Numbers and choices stay; a new name is updated. Pure. */
 export function mergeGroups(old, seen) {
@@ -161,10 +164,11 @@ async function read() {
   try {
     page = await openPage(JOINED); await sleep(9000); await check(page, Handoff);
     let seen = new Map(); let still = 0;
-    // The page loads more groups as it is scrolled, and may drop the ones above.
-    for (let i = 0; i < 80 && still < 4; i += 1) {
+    const total = joinedCount(await page.text());
+    // The page loads more groups as it is scrolled, and may drop the ones above. The notifications can open over it.
+    for (let i = 0; i < 100 && still < 10 && !(total && seen.size >= total); i += 1) {
       const before = seen.size;
-      const links = await page.ev('return all.filter((e)=>e.tagName==="A"&&/\\/groups\\//.test(e.href)&&!e.closest("[role=navigation]")).map((e)=>({href:e.href,text:e.innerText||e.getAttribute("aria-label")||""}))');
+      const links = await page.ev('return all.filter((e)=>e.tagName==="A"&&/\\/groups\\//.test(e.href)&&e.closest("[role=main]")&&!e.closest("[role=navigation],[role=dialog]")).map((e)=>({href:e.href,text:e.innerText||e.getAttribute("aria-label")||""}))');
       for (const g of groupsFrom(links)) if (!seen.has(g.id)) seen.set(g.id, g);
       still = seen.size === before ? still + 1 : 0;
       await page.ev('window.scrollTo(0,document.documentElement.scrollHeight)'); await sleep(1800 + Math.random() * 900);
@@ -172,7 +176,7 @@ async function read() {
     seen = [...seen.values()];
     if (!seen.length) throw new Handoff('the joined-groups page shows no group this script can read');
     changeGroups((s) => { s.groups = mergeGroups(s.groups, seen); });
-    return `${seen.length} groups read; ${seen.filter((g) => looksLikeTeachers(g.name)).length} look like teacher groups. See: fb-groups.mjs list`;
+    return `${seen.length}${total ? ` of ${total}` : ''} groups read${total && seen.length < total ? ' (Facebook counts more than its page showed; read again to be sure)' : ''}; ${seen.filter((g) => looksLikeTeachers(g.name)).length} look like teacher groups. See: fb-groups.mjs list`;
   } finally { if (page) await page.close(); release(); }
 }
 

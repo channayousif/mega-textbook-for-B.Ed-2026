@@ -17,7 +17,7 @@ import { burnIn, propose, timedLines } from '../../scripts/media/lecture/shorts.
 import { END_ROOM_S, lectureProps } from '../../scripts/media/lecture/props.mjs';
 import { linesWithPause } from '../../scripts/media/lecture/align.mjs';
 import { draftReply, unanswered } from '../../scripts/media/comments.mjs';
-import { changeGroups, choose, fbProblem, groupLines, groupsFrom, looksLikeTeachers, markDone, markPassed, mergeGroups, nextGroup, pickText, plan, readGroups } from '../../scripts/social/fb-groups.mjs';
+import { changeGroups, choose, fbProblem, groupLines, groupsFrom, joinedCount, looksLikeTeachers, markDone, markPassed, mergeGroups, nextGroup, pickText, plan, readGroups } from '../../scripts/social/fb-groups.mjs';
 import { decide as paceDecide, limits } from '../../scripts/media/pacing.mjs';
 import { lectureThumbSvg } from '../../scripts/notebook-studio/thumbnail.mjs';
 import { lectureDescription } from '../../scripts/notebook-studio/describe.mjs';
@@ -303,11 +303,16 @@ describe('Facebook groups', () => {
   });
   it('reads names and links, and keeps the owner\'s choice when it is read again', () => {
     const seen = groupsFrom([{ href: 'https://www.facebook.com/groups/feed/', text: 'Feed' }, { href: 'https://www.facebook.com/groups/12/', text: '' }, { href: 'https://www.facebook.com/groups/12/?ref=x', text: 'B.Ed Teachers\nLast active 2 h ago' }, { href: 'https://www.facebook.com/groups/12/', text: 'View group' }, { href: 'https://www.facebook.com/groups/12/posts/9', text: 'post' }]);
+    expect(groupsFrom([{ href: 'https://www.facebook.com/groups/77/', text: '9th class teachers\n3 hours ago' }, { href: 'https://www.facebook.com/groups/78/', text: '12\nView group' }]).map((g) => g.name)).toEqual(['9th class teachers']);
     expect(seen).toEqual([{ id: '12', name: 'B.Ed Teachers', url: 'https://www.facebook.com/groups/12/' }]);
     const old = choose(mergeGroups([], seen), [1], true);
     expect(mergeGroups(old, [{ id: '12', name: 'New name', url: 'u' }, { id: '13', name: 'Cars', url: 'u' }])).toMatchObject([{ name: 'New name', use: true, order: 1 }, { name: 'Cars', use: null }]);
     expect([looksLikeTeachers('اساتذہ کرام'), looksLikeTeachers('PST JEST Sindh'), looksLikeTeachers('Used cars')]).toEqual([true, true, false]);
     expect(() => choose(old, [2], true)).toThrow(/no group 2/);
+  });
+  it('knows how many groups Facebook lists, and reads the main list only', () => {
+    expect([joinedCount("All groups you've joined (75)"), joinedCount('All groups you’ve joined (1,204)'), joinedCount('Groups')]).toEqual([75, 1204, null]);
+    expect(readFileSync(new URL('../../scripts/social/fb-groups.mjs', import.meta.url), 'utf8')).toContain('e.closest("[role=main]")');
   });
   it('follows the owner\'s order and gives a group a video once', () => {
     const g = choose(G(3).map((x) => ({ ...x, use: null, order: null })), [3, 1], true);
