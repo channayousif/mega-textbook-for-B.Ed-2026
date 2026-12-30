@@ -1,0 +1,238 @@
+{
+  "course": "GENT-401",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Developing a Business Plan",
+    "ur": "کاروباری منصوبہ بنانا"
+  },
+  "subtitle": {
+    "en": "GENT-401 Entrepreneurship, Unit 4",
+    "ur": "GENT-401 کاروباری صلاحیت، یونٹ 4"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 4.1: The plan's frame: components, summary, vision and mission",
+        "ur": "موضوع 4.1: منصوبے کا بنیادی ڈھانچہ: اجزاء، خلاصہ، تصور اور مقصد"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "The nine sections of a business plan",
+        "ur": "کاروباری منصوبے کے نو حصے"
+      },
+      "figure": "/img/figures/gent-401/unit-04/fig-U4-1",
+      "caption": {
+        "en": "The executive summary appears first in the plan but is written last.",
+        "ur": "انتظامی خلاصہ منصوبے میں سب سے پہلے رکھا جاتا ہے لیکن سب کے بعد لکھا جاتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What a business plan does",
+        "ur": "کاروباری منصوبہ کیا کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "It is a written document saying what a venture intends to do and how",
+          "Inside the team, it is a roadmap that coordinates work and sets targets",
+          "Outside, it is a proposal that lenders, investors and partners assess",
+          "It is a living document, updated as customers and competitors respond"
+        ],
+        "ur": [
+          "یہ تحریری دستاویز بتاتی ہے کہ ادارہ کیا حاصل کرنا چاہتا ہے اور کیسے",
+          "ٹیم کے اندر یہ روڈ میپ ہے جو کام کو مربوط کرتا اور اہداف طے کرتا ہے",
+          "ٹیم کے باہر یہ تجویز ہے جسے قرض دہندگان، سرمایہ کار اور شراکت دار جانچتے ہیں",
+          "یہ زندہ دستاویز ہے جو گاہکوں اور حریفوں کے ردِعمل کے ساتھ بدلتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "The executive summary",
+        "ur": "انتظامی خلاصہ"
+      },
+      "points": {
+        "en": [
+          "A one to two page synopsis of the whole plan",
+          "It is the gate that decides whether a lender or investor reads on",
+          "It covers the concept, value, target market, team, finances and the ask",
+          "Write it last: you cannot summarise work you have not yet done"
+        ],
+        "ur": [
+          "پورے منصوبے کا ایک سے دو صفحات کا نچوڑ",
+          "یہ وہ گیٹ ہے جو طے کرتا ہے کہ قرض دہندہ یا سرمایہ کار آگے پڑھے گا یا نہیں",
+          "اس میں تصور، قدر، ہدف مارکیٹ، ٹیم، مالی جھلکیاں اور مطالبہ شامل ہیں",
+          "اسے آخر میں لکھیں: جو کام ابھی ہوا ہی نہیں اس کا خلاصہ نہیں لکھا جا سکتا"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Vision and mission compared",
+        "ur": "تصور اور مقصد کا موازنہ"
+      },
+      "figure": "/img/figures/gent-401/unit-04/fig-U4-2",
+      "caption": {
+        "en": "A vision points to the future destination; a mission states the present purpose.",
+        "ur": "تصور مستقبل کی منزل بتاتا ہے؛ مقصد ادارے کا موجودہ کام بیان کرتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Writing vision and mission statements",
+        "ur": "تصور اور مقصد کے بیانات لکھنا"
+      },
+      "points": {
+        "en": [
+          "Vision: where the venture wants its work to lead in 5 to 10 years",
+          "Mission: what it does today, for whom, and how",
+          "Build a mission from customer, need, offering and distinctive approach",
+          "A clear mission guides daily choices and stops the venture drifting"
+        ],
+        "ur": [
+          "تصور: 5 سے 10 سال میں ادارہ اپنے کام کو کس منزل تک لے جانا چاہتا ہے",
+          "مقصد: ادارہ آج کیا کرتا ہے، کس کے لیے، اور کیسے",
+          "مقصد گاہک، ضرورت، پیشکش اور منفرد طریقہ کار سے بنائیں",
+          "واضح مقصد روزمرہ فیصلوں کی رہنمائی کرتا اور ادارے کو بھٹکنے سے روکتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 4.2: Marketing, operations and organisation",
+        "ur": "موضوع 4.2: مارکیٹنگ، آپریشنز اور تنظیمی ڈھانچہ"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The marketing plan and the 4Ps",
+        "ur": "مارکیٹنگ کا منصوبہ اور 4Ps"
+      },
+      "points": {
+        "en": [
+          "It says how the venture will reach, attract and keep its customers",
+          "Product: what is delivered, including support for the buyer",
+          "Price: set using costs and competitor prices",
+          "Place: how the product moves from the venture to the buyer",
+          "Promotion: in schools, demonstrations and free samples work well"
+        ],
+        "ur": [
+          "یہ بتاتا ہے کہ ادارہ گاہکوں تک کیسے پہنچے گا، انہیں کیسے راغب اور برقرار رکھے گا",
+          "مصنوع (Product): گاہک کو کیا ملتا ہے، بشمول بعد کی خدمات",
+          "قیمت (Price): لاگت اور حریفوں کی قیمتوں کو دیکھ کر طے ہوتی ہے",
+          "مقام (Place): مصنوعات ادارے سے خریدار تک کیسے پہنچتی ہیں",
+          "تشہیر (Promotion): اسکولوں میں عملی مظاہرے اور مفت نمونے خوب اثر کرتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "From customer order to delivery",
+        "ur": "گاہک کے آرڈر سے ترسیل تک"
+      },
+      "figure": "/img/figures/gent-401/unit-04/fig-U4-3",
+      "caption": {
+        "en": "Goods that fail the quality check go back to assembly; feedback improves the next round.",
+        "ur": "کوالٹی چیک میں ناکام سامان دوبارہ تیاری کو جاتا ہے؛ تاثرات اگلے دور کو بہتر بناتے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The operational plan",
+        "ur": "عملیاتی منصوبہ"
+      },
+      "points": {
+        "en": [
+          "It shows how inputs become goods or services delivered on time",
+          "It covers facilities, equipment, supplies and inventory",
+          "It sets out each step to make, pack and dispatch a unit",
+          "Clear quality checkpoints come before anything leaves the workshop"
+        ],
+        "ur": [
+          "یہ دکھاتا ہے کہ وسائل کیسے بروقت پہنچنے والی مصنوعات یا خدمات بنتے ہیں",
+          "اس میں سہولیات، آلات، سپلائی اور انوینٹری شامل ہیں",
+          "یہ یونٹ تیار کرنے، پیک کرنے اور روانہ کرنے کا ہر مرحلہ بتاتا ہے",
+          "ورکشاپ سے کچھ بھی نکلنے سے پہلے کوالٹی کے واضح چیک پوائنٹس ہوتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "How the structure grows",
+        "ur": "تنظیمی ڈھانچہ کیسے بڑھتا ہے"
+      },
+      "figure": "/img/figures/gent-401/unit-04/fig-U4-4",
+      "caption": {
+        "en": "From a solo founder, to a small team, to a company with departments.",
+        "ur": "اکیلے بانی سے چھوٹی ٹیم تک، پھر شعبوں والی کمپنی تک۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Why even small teams need structure",
+        "ur": "چھوٹی ٹیم کو بھی ڈھانچہ کیوں چاہیے"
+      },
+      "points": {
+        "en": [
+          "It says who does which task, who reports to whom and who decides",
+          "Unassigned tasks get missed and staff blame one another",
+          "A sole founder manages each function as a separate responsibility",
+          "As the venture grows, general duties become specialised roles"
+        ],
+        "ur": [
+          "یہ بتاتا ہے کہ کون سا کام کس کا ہے، کون کسے رپورٹ کرتا ہے اور فیصلہ کون کرتا ہے",
+          "غیر متعین کام چھوٹ جاتے ہیں اور عملہ ایک دوسرے پر الزام لگاتا ہے",
+          "اکیلا بانی بھی ہر شعبے کو الگ ذمہ داری کے طور پر سنبھالتا ہے",
+          "کاروبار بڑھنے پر عمومی فرائض مخصوص کرداروں میں بٹ جاتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "A plan joins promise, delivery and people",
+        "ur": "منصوبہ وعدے، کام اور لوگوں کو جوڑتا ہے"
+      },
+      "points": {
+        "en": [
+          "Plan every section, then write the executive summary",
+          "Set a clear vision and mission",
+          "Match marketing promises with operations that can deliver",
+          "Give every task a clear owner"
+        ],
+        "ur": [
+          "ہر حصے کی منصوبہ بندی کریں، پھر انتظامی خلاصہ لکھیں",
+          "واضح تصور اور مقصد طے کریں",
+          "مارکیٹنگ کے وعدوں کو پورا کر سکنے والے آپریشنز سے ہم آہنگ کریں",
+          "ہر کام کا ایک واضح ذمہ دار مقرر کریں"
+        ]
+      }
+    }
+  ]
+}
