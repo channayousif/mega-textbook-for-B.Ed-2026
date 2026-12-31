@@ -4,18 +4,19 @@ title: crew slides GISS-401 unit 4
 stage: misc
 date: 2026-12-31
 surface: agent
-model: claude
+model: claude_crew
 feature: giss-401
 branch: crew/giss-401-u04-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/giss-401/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
+ - history/prompts/giss-401/crew-giss-401-u04-slides.misc.prompt.md
  - specs/studio/slides/giss-401/unit-04.json
  - static/studio/slides/giss-401/unit-04.en.pptx
  - static/studio/slides/giss-401/unit-04.ur.pptx
@@ -58,26 +59,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (giss-401-u04-illustrate-r1, illustrate, agy) When quota resets, rerun scripts/heavy.sh node scripts/generate-illustration.mjs GISS-401 4 (scenes and --banner), inspect and place images, then run prepare-gate-evidence and repoint tasks.md.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the GISS-401 Unit 4 slide outline (13 slides, EN and UR, four figure slides) and its EN and UR .pptx decks, committed with `check:content` passing.
+Added the GISS-401 Unit 4 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks, and `npm run check:content` passes.
 
 ## Outcome
 
-- Impact: slides for GISS-401 Unit 4 by claude (attempt 1).
-- Tests: npm run check:content passed in the job worktree before commit.
-- Files: 4 file(s), listed above (including this PHR).
+- Impact: slides for GISS-401 Unit 4 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GISS-401 Unit 4 slide outline (13 slides, EN and UR, four figure slides) and its EN and UR .pptx decks, committed with `check:content` passing.
+- Shipped / changed: Added the GISS-401 Unit 4 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks, and `npm run check:content` passes.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - fig-U4-6 and fig-U4-7 are still prompt-only, so the deck uses only the four placed schematics (fig-U4-1 to fig-U4-4); add figure slides if they get placed.
-  - .pptx layout is unchecked; look at overflow on the five-point slides, especially the Urdu ones.
+  - fig-U4-6 and fig-U4-7 remain prompt-only, so the deck uses only the four placed schematics (fig-U4-1 to fig-U4-4); add figure slides if they get placed.
+  - .pptx layout was not rendered or inspected; check overflow on the five-point slides, especially Urdu.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
