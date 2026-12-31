@@ -1,0 +1,231 @@
+{
+  "course": "GICP-400",
+  "unit": 6,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Structure of Government and Constitutional Amendments",
+    "ur": "حکومت کی ساخت اور آئینی ترامیم"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 6",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 6"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 6.1: Legislature, executive and judiciary",
+        "ur": "موضوع 6.1: مقننہ، انتظامیہ اور عدلیہ"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Three organs of the federal government",
+        "ur": "وفاقی حکومت کے تین شعبے"
+      },
+      "figure": "/img/figures/gicp-400/unit-06/fig-U6-1",
+      "caption": {
+        "en": "The legislature makes federal law, the executive carries it out and the judiciary interprets it.",
+        "ur": "مقننہ وفاقی قانون بناتی ہے، انتظامیہ اس پر عمل کرتی ہے اور عدلیہ اس کی تشریح کرتی ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Legislature: the Majlis-e-Shoora",
+        "ur": "مقننہ (legislature): مجلسِ شوریٰ"
+      },
+      "points": {
+        "en": [
+          "Parliament consists of the President, the National Assembly and the Senate",
+          "The National Assembly gives weight to people",
+          "The Senate gives each Province an equal number of seats",
+          "It makes federal laws and controls federal money",
+          "It holds the government to account and can amend the Constitution"
+        ],
+        "ur": [
+          "پارلیمنٹ صدر، قومی اسمبلی اور سینیٹ پر مشتمل ہے",
+          "قومی اسمبلی لوگوں کی تعداد کو وزن دیتی ہے",
+          "سینیٹ میں ہر صوبے کی نشستیں برابر ہیں",
+          "یہ وفاقی قوانین بناتی ہے اور مالی امور پر اختیار رکھتی ہے",
+          "یہ حکومت کو جواب دہ رکھتی ہے اور آئین میں ترمیم کر سکتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Executive: who really decides",
+        "ur": "انتظامیہ (executive): اصل فیصلہ کون کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "The President is Head of State and acts mostly on advice",
+          "The Prime Minister is the chief executive of the Federation",
+          "Orders carry the President's name, but the government decides",
+          "The Cabinet answers to both Houses of Parliament",
+          "The National Assembly can remove the Prime Minister"
+        ],
+        "ur": [
+          "صدر سربراہِ مملکت ہے اور زیادہ تر مشورے پر عمل کرتا ہے",
+          "وزیرِ اعظم وفاق کا چیف ایگزیکٹو ہے",
+          "احکامات صدر کے نام سے ہوتے ہیں، مگر فیصلہ حکومت کا ہوتا ہے",
+          "کابینہ پارلیمنٹ کے دونوں ایوانوں کو جواب دہ ہے",
+          "قومی اسمبلی وزیرِ اعظم کو ہٹا سکتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Judiciary: the courts",
+        "ur": "عدلیہ (judiciary): عدالتیں"
+      },
+      "points": {
+        "en": [
+          "The courts interpret the law and apply it to cases",
+          "Since 2025 a Federal Constitutional Court tops constitutional questions",
+          "The Supreme Court is still the final court of appeal in many other cases",
+          "A Judicial Commission nominates judges",
+          "Fixed retirement ages and limits on removal protect judges"
+        ],
+        "ur": [
+          "عدالتیں قانون کی تشریح کرتی اور مقدمات پر اس کا اطلاق کرتی ہیں",
+          "2025 سے آئینی سوالوں پر وفاقی آئینی عدالت سب سے بالا ہے",
+          "سپریم کورٹ اب بھی بہت سے دوسرے مقدمات میں آخری اپیل کی عدالت ہے",
+          "جوڈیشل کمیشن جج نامزد کرتا ہے",
+          "مقررہ ریٹائرمنٹ عمر اور ہٹانے کی حدود ججوں کو تحفظ دیتی ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 6.2: Amending the Constitution",
+        "ur": "موضوع 6.2: آئین میں ترمیم"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "How an amendment passes",
+        "ur": "ترمیم کیسے منظور ہوتی ہے"
+      },
+      "figure": "/img/figures/gicp-400/unit-06/fig-U6-3",
+      "caption": {
+        "en": "Article 239 needs two-thirds of the total membership of each House, then the President's assent.",
+        "ur": "آرٹیکل 239 کے تحت ہر ایوان کی کل رکنیت کے دو تہائی، پھر صدر کی منظوری درکار ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Harder than an ordinary law",
+        "ur": "عام قانون سے مشکل"
+      },
+      "points": {
+        "en": [
+          "An amendment formally changes the words of the Constitution",
+          "Each House needs two-thirds of its total membership, not of those present",
+          "There is no joint sitting to rescue a failed vote",
+          "Changing a Province's limits also needs that Provincial Assembly",
+          "Whether courts can review amendments has been contested"
+        ],
+        "ur": [
+          "آئینی ترمیم (amendment) آئین کے الفاظ میں رسمی تبدیلی ہے",
+          "ہر ایوان کو کل رکنیت کے دو تہائی چاہییں، صرف حاضر ارکان کے نہیں",
+          "ووٹ کم ہوں تو مشترکہ اجلاس کا کوئی راستہ نہیں",
+          "صوبے کی حدود بدلنے کے لیے اس صوبائی اسمبلی کی منظوری بھی ضروری ہے",
+          "کیا عدالتیں ترامیم کا جائزہ لے سکتی ہیں، یہ سوال متنازع رہا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Three major amendments",
+        "ur": "تین اہم ترامیم"
+      },
+      "figure": "/img/figures/gicp-400/unit-06/fig-U6-4",
+      "caption": {
+        "en": "The 18th, 19th and 25th Amendments differ in their main change and effect on federalism.",
+        "ur": "اٹھارویں، انیسویں اور پچیسویں ترامیم کی اہم تبدیلی اور وفاقی نظام پر اثر مختلف ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "What each amendment did",
+        "ur": "ہر ترمیم نے کیا کیا"
+      },
+      "points": {
+        "en": [
+          "18th: changed law-making, money, shared bodies, rights and judges",
+          "So the 18th was much more than renaming a province",
+          "19th: mainly about how judges are appointed",
+          "25th: ended separate federal rule in the tribal areas"
+        ],
+        "ur": [
+          "اٹھارویں: قانون سازی، مالی امور، مشترکہ ادارے، حقوق اور ججوں کی تقرری بدلی",
+          "اس لیے اٹھارویں صوبے کے نام کی تبدیلی سے بہت زیادہ تھی",
+          "انیسویں: بنیادی طور پر ججوں کی تقرری سے متعلق تھی",
+          "پچیسویں: قبائلی علاقوں میں الگ وفاقی حکمرانی ختم کی"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Testing the effect on federalism",
+        "ur": "وفاقی نظام (federalism) پر اثر کو پرکھنا"
+      },
+      "points": {
+        "en": [
+          "Ask who makes the law and who holds the money",
+          "Ask who decides together and whose territory it is",
+          "Each amendment has a different effect, so judge it by evidence",
+          "Check more autonomy on paper against what happens in practice"
+        ],
+        "ur": [
+          "پوچھیں: قانون کون بناتا ہے اور رقم پر اختیار کس کا ہے",
+          "پوچھیں: مل کر فیصلہ کون کرتا ہے اور علاقہ کس کا ہے",
+          "ہر ترمیم کا اثر مختلف ہے، اس لیے اسے شواہد سے پرکھیں",
+          "کاغذ پر زیادہ خودمختاری کا عملی حالات سے موازنہ کریں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What to remember",
+        "ur": "یاد رکھنے کی باتیں"
+      },
+      "points": {
+        "en": [
+          "Three organs make, carry out and interpret the law",
+          "To know who holds a power, read the article, not just the name on a notice",
+          "Amending the Constitution takes more than an ordinary vote",
+          "Judge each amendment by what it actually did"
+        ],
+        "ur": [
+          "تین شعبے قانون بناتے، اس پر عمل کرتے اور اس کی تشریح کرتے ہیں",
+          "حقیقی اختیار جاننے کے لیے آرٹیکل پڑھیں، صرف اطلاع پر لکھا نام نہ دیکھیں",
+          "آئین میں ترمیم کے لیے عام ووٹ سے زیادہ درکار ہے",
+          "ہر ترمیم کو اس کے حقیقی کام سے پرکھیں"
+        ]
+      }
+    }
+  ]
+}
