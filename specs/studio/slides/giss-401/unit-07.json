@@ -1,0 +1,170 @@
+{
+  "course": "GISS-401",
+  "unit": 7,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summary and explanation (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "Islamic Ethics in Professional Life", "ur": "پیشہ ورانہ زندگی میں اسلامی اخلاقیات" },
+  "subtitle": { "en": "GISS-401 Islamic Studies, Unit 7", "ur": "GISS-401 اسلامیات، یونٹ 7" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 7.1: The Muslim teacher's professional ethics", "ur": "موضوع 7.1: مسلمان استاد کی پیشہ ورانہ اخلاقیات" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Teaching as an amanah", "ur": "تدریس بطور امانت" },
+      "points": {
+        "en": [
+          "Amanah means a trust placed in a person's care, looked after and handed back as due",
+          "The Qur'an commands that trusts be rendered to whom they are due (4:58)",
+          "Parents, the school and pupils each place a trust in the teacher",
+          "The Qur'an asks for workers who are strong and trustworthy (28:26): competent and honest",
+          "For a Muslim teacher, professional ethics is akhlaq at work"
+        ],
+        "ur": [
+          "امانت کا مطلب ہے بھروسے پر سونپی ہوئی چیز، جس کی حفاظت ہو اور جو حق کے مطابق واپس ہو",
+          "قرآن حکم دیتا ہے کہ امانتیں ان کے حق داروں کو لوٹائی جائیں (4:58)",
+          "والدین، اسکول اور شاگرد ہر ایک استاد کے پاس ایک امانت رکھتے ہیں",
+          "قرآن ایسے کارکن مانگتا ہے جو طاقتور بھی ہوں اور امانت دار بھی (28:26): قابل بھی اور دیانت دار بھی",
+          "مسلمان استاد کے لیے پیشہ ورانہ اخلاقیات کام کے دوران اخلاق ہے"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "The four circles of the teacher's amanah", "ur": "استاد کی امانت کے چار دائرے" },
+      "points": {
+        "en": [
+          "To learners a teacher owes prepared lessons, the full period and fair marking",
+          "To colleagues a teacher owes cooperation and a fair share of the workload",
+          "To parents a teacher owes honest reports and family matters kept private",
+          "To the institution a teacher owes punctuality and care of property and funds",
+          "Each circle is owed something specific, so the teacher can see where a trust is at risk"
+        ],
+        "ur": [
+          "شاگردوں کو تیار شدہ سبق، پورا پیریڈ اور منصفانہ نمبر دہی واجب ہے",
+          "ساتھی اساتذہ کو تعاون اور کام کا منصفانہ بوجھ واجب ہے",
+          "والدین کو دیانت دارانہ رپورٹ اور خاندانی معاملات کا راز واجب ہے",
+          "ادارے کو وقت کی پابندی اور املاک اور فنڈز کی حفاظت واجب ہے",
+          "ہر دائرے کا کچھ مخصوص حق ہے، اس لیے استاد دیکھ سکتا ہے کہ کہاں امانت داؤ پر ہے"
+        ]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "The four circles of a teacher's amanah", "ur": "استاد کی امانت کے چار دائرے" },
+      "figure": "/img/figures/giss-401/unit-07/fig-U7-1",
+      "caption": { "en": "The teacher's amanah at the centre, owed to learners, colleagues, parents and the institution, each with its own duties.", "ur": "مرکز میں استاد کی امانت، جو شاگردوں، ساتھی اساتذہ، والدین اور ادارے پر واجب ہے، ہر ایک کے اپنے فرائض کے ساتھ۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Professional ethics is not separate from faith", "ur": "پیشہ ورانہ اخلاقیات ایمان سے الگ نہیں" },
+      "points": {
+        "en": [
+          "A common view holds that professional ethics is separate from religious ethics",
+          "Islam is a din, a complete code of life, so its moral teaching reaches work",
+          "The three signs of a hypocrite (Bukhari 33) are failures that happen at work",
+          "The motive changes: an amanah is kept because a Muslim answers to Allah for it",
+          "Values also cover cases no rule has named, while lawful school rules are still kept (17:34)"
+        ],
+        "ur": [
+          "ایک عام خیال یہ ہے کہ پیشہ ورانہ اخلاقیات مذہبی اخلاقیات سے الگ ہے",
+          "اسلام دین ہے، مکمل ضابطۂ حیات، اس لیے اس کی اخلاقی تعلیم کام تک پہنچتی ہے",
+          "منافق کی تین نشانیاں (بخاری 33) ایسی ناکامیاں ہیں جو کام پر ہوتی ہیں",
+          "محرک بدلتا ہے: امانت اس لیے نبھائی جاتی ہے کہ مسلمان کو اس کا جواب اللہ کو دینا ہے",
+          "اقدار ان صورتوں کو بھی سمیٹتی ہیں جن کا قاعدے میں نام نہیں، اور جائز اسکولی قواعد بھی برقرار رہتے ہیں (17:34)"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "Reading Bilal's notebook", "ur": "بلال کی کاپی کا جائزہ" },
+      "points": {
+        "en": [
+          "The late teacher and the copying lesson wrong learners and the institution",
+          "The sweets and the envelope wrong learners, parents and the school's trust in its examiners",
+          "Name who is affected, then which value is at stake, then the action that keeps the trust",
+          "Arriving on time and declining the envelope are how the trust would be kept"
+        ],
+        "ur": [
+          "دیر سے آنے والا استاد اور نقل کا کام شاگردوں اور ادارے کا حق مارتے ہیں",
+          "مٹھائی اور لفافہ شاگردوں، والدین اور ممتحنوں پر اسکول کے بھروسے کا حق مارتے ہیں",
+          "پہلے نام لیں کہ کون متاثر ہے، پھر کون سی قدر داؤ پر ہے، پھر وہ عمل جو امانت نبھاتا ہے",
+          "وقت پر پہنچنا اور لفافہ مسترد کرنا یہی ہے کہ امانت نبھے"
+        ]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Five values for leading a school", "ur": "اسکول کی قیادت کے پانچ اقدار" },
+      "figure": "/img/figures/giss-401/unit-07/fig-U7-2",
+      "caption": { "en": "Justice, consultation, trustworthiness, mercy and accountability, each shown by one school decision.", "ur": "عدل، مشاورت، امانت داری، رحم اور جواب دہی، ہر ایک کو اسکول کا ایک فیصلہ دکھاتا ہے۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Five values for leading a school", "ur": "اسکول کی قیادت کے پانچ اقدار" },
+      "points": {
+        "en": [
+          "Justice (adl): one rule for everyone, with duties and praise shared on fair grounds",
+          "Consultation (shura): hear the people who will carry out the decision",
+          "Trustworthiness and competence: the head knows the work and uses funds honestly",
+          "Mercy and gentleness: gentleness is not weakness, it is what keeps a team together",
+          "Accountability: a leader answers for the people in their care and puts mistakes right"
+        ],
+        "ur": [
+          "عدل: سب کے لیے ایک قاعدہ، ڈیوٹیاں اور تعریف منصفانہ بنیاد پر بانٹی جاتی ہیں",
+          "مشاورت: ان لوگوں کی بات سنیں جو فیصلے پر عمل کریں گے",
+          "امانت داری اور قابلیت: ہیڈ ٹیچر کام جانتا ہے اور فنڈز دیانت سے استعمال کرتا ہے",
+          "رحم اور نرمی: نرمی کمزوری نہیں، یہی ٹیم کو جوڑے رکھتی ہے",
+          "جواب دہی: قائد اپنی نگہداشت کے لوگوں کا جواب دیتا ہے اور غلطیاں درست کرتا ہے"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "Leadership is a trust held for service", "ur": "قیادت خدمت کے لیے رکھی گئی امانت ہے" },
+      "points": {
+        "en": [
+          "Every teacher is a guardian of what is in their care and will be asked about it (Bukhari 893)",
+          "The Arabic word rai is a shepherd: authority exists for the flock, to feed and guard it",
+          "A serving head still decides; the difference is how the decision is reached and whose good it serves",
+          "A roster made alone leaves out consultation, justice and mercy",
+          "Views, a clear rule, mercy in hard cases and review make the same roster an act of trust"
+        ],
+        "ur": [
+          "ہر استاد اپنی نگہداشت کی چیز کا نگہبان ہے اور اس کے بارے میں پوچھا جائے گا (بخاری 893)",
+          "عربی لفظ راعی چرواہا ہے: اختیار ریوڑ کی خاطر ہے، اسے چرانے اور اس کی حفاظت کے لیے",
+          "خدمت کرنے والا ہیڈ ٹیچر بھی فیصلہ کرتا ہے؛ فرق یہ ہے کہ فیصلہ کیسے ہوتا ہے اور کس کی بھلائی میں",
+          "اکیلے بنایا گیا روسٹر مشاورت، عدل اور رحم کو چھوڑ دیتا ہے",
+          "آراء، واضح قاعدہ، مشکل صورتوں میں رحم اور نظرِ ثانی اسی روسٹر کو امانت بنا دیتے ہیں"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "Pupils learn from what a teacher does", "ur": "شاگرد استاد کے عمل سے سیکھتے ہیں" },
+      "points": {
+        "en": [
+          "The Prophet (peace be upon him) is the excellent pattern (33:21), of great moral character (68:4)",
+          "The Qur'an asks why believers say what they do not do (61:2-3)",
+          "When word and action disagree, pupils often take the lesson from the action",
+          "Pupils watch how a teacher speaks to the peon, keeps time and treats a wrong answer",
+          "A teacher models truthfulness by admitting what they do not know and then finding out"
+        ],
+        "ur": [
+          "نبی کریم صلی اللہ علیہ وسلم بہترین نمونہ ہیں (33:21)، عظیم اخلاق والے ہیں (68:4)",
+          "قرآن پوچھتا ہے کہ ایمان والے وہ بات کیوں کہتے ہیں جو کرتے نہیں (61:2-3)",
+          "جب قول اور عمل مختلف ہوں تو شاگرد اکثر عمل سے سبق لیتے ہیں",
+          "شاگرد دیکھتے ہیں کہ استاد چپراسی سے کیسے بات کرتا ہے، وقت نکلاتا ہے اور غلط جواب پر کیسا ردِ عمل دکھاتا ہے",
+          "استاد سچائی کی مثال پیش کرتا ہے کہ نہ جاننے کو مانے اور پھر معلوم کرے"
+        ]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "A five-step ethical decision", "ur": "اخلاقی فیصلے کے پانچ مرحلے" },
+      "points": {
+        "en": [
+          "Identify the issue: what is happening, and whose trust is at stake",
+          "Consult principles: which values from the Qur'an and Sunnah apply, and what the school's lawful rules say",
+          "Consult people: the head, a trusted senior colleague, sometimes the parent",
+          "Act so that the trust is kept, kindly and openly",
+          "Reflect on whether the trust was kept, and go round the steps again if the problem remains"
+        ],
+        "ur": [
+          "پہچانیں: کیا ہو رہا ہے اور کس کی امانت داؤ پر ہے",
+          "اصولوں سے رجوع کریں: قرآن اور سنت کی کون سی اقدار لاگو ہوتی ہیں اور اسکول کے جائز قواعد کیا کہتے ہیں",
+          "لوگوں سے مشورہ کریں: ہیڈ ٹیچر، کوئی بااعتماد سینئر ساتھی، کبھی والد یا والدہ",
+          "ایسا عمل کریں جس سے امانت نبھے، نرمی سے اور کھلے طور پر",
+          "غور کریں کہ امانت نبھی یا نہیں، اور مسئلہ باقی ہو تو مرحلوں سے دوبارہ گزریں"
+        ]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "An ethical decision in five steps", "ur": "اخلاقی فیصلہ پانچ مرحلوں میں" },
+      "figure": "/img/figures/giss-401/unit-07/fig-U7-3",
+      "caption": { "en": "Identify, consult principles, consult people, act and reflect, with a loop back when the trust was not kept.", "ur": "پہچانیں، اصولوں سے رجوع کریں، لوگوں سے مشورہ کریں، عمل کریں اور غور کریں؛ امانت نہ نبھے تو واپسی بھی۔" } },
+    { "kind": "summary", "title": { "en": "A trust kept in ordinary work", "ur": "روزمرہ کام میں نبھی ہوئی امانت" },
+      "points": {
+        "en": [
+          "A teaching post is an amanah, a trust from Allah, parents, pupils and the school",
+          "Professional ethics is akhlaq at work, reaching learners, colleagues, parents and the institution",
+          "Every teacher leads what is in their care, guided by justice, consultation, trust, mercy and accountability",
+          "Pupils learn more from a teacher's conduct than from words, especially when the two disagree",
+          "When a duty is unclear, identify it, consult principles and people, act and reflect"
+        ],
+        "ur": [
+          "تدریسی منصب ایک امانت ہے: اللہ، والدین، شاگردوں اور اسکول کی طرف سے سونپی ہوئی ذمہ داری",
+          "پیشہ ورانہ اخلاقیات کام کے دوران اخلاق ہے، جو شاگردوں، ساتھیوں، والدین اور ادارے تک پہنچتی ہے",
+          "ہر استاد اپنی نگہداشت کی چیز کا قائد ہے، اور اسے عدل، مشاورت، امانت، رحم اور جواب دہی رہنمائی کرتے ہیں",
+          "شاگرد استاد کے الفاظ سے زیادہ اس کے طرزِ عمل سے سیکھتے ہیں، خاص طور پر جب یہ دونوں مختلف ہوں",
+          "جب فرض واضح نہ ہو تو اسے پہچانیں، اصول اور لوگوں سے مشورہ کریں، عمل کریں اور غور کریں"
+        ]
+      } }
+  ]
+}
