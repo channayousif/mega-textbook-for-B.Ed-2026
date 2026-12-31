@@ -55,7 +55,7 @@ Read `specs/041-lecture-studio/spec.md` once; its FR-1 to FR-19 are the rules. S
 7. Facebook groups, after the Studio steps: `node scripts/social/fb-groups.mjs next <key>` opens the next chosen group on the davinci desktop with the text
    filled in, and stops. **The owner presses Post**; never send it, by script or by hand. Show them the picture, wait for their word, then `done <key>`,
    or `pass <key> <why>`. Five groups a day, an hour apart, each group once a video. Exit 5 is a handoff; after a Facebook warning nothing goes on until the
-   owner says so (`resume`). New groups: `read`, `list`, then `use` and `skip` with the owner's choice. Group names stay out of git.
+   owner says so (`resume`). It fills in nothing unless Facebook is switched to the profile set with `as <name>`; the owner switches it. New groups: `read`, `list`, then `use` and `skip` with the owner's choice. Group names stay out of git.
 8. If the owner made the video public by hand, set `published_at` in `youtube.json` and run step 5 all the same.
 9. After 1 to 2 hours `studio.mjs realtime <key>`; at 2, 7 and 28 days `analytics.mjs <key>` (YouTube's numbers run two to three days
    behind). Now and then `node scripts/media/comments.mjs`, which only reads; the owner posts the replies.

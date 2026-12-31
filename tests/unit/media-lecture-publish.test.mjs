@@ -17,7 +17,7 @@ import { burnIn, propose, timedLines } from '../../scripts/media/lecture/shorts.
 import { END_ROOM_S, lectureProps } from '../../scripts/media/lecture/props.mjs';
 import { linesWithPause } from '../../scripts/media/lecture/align.mjs';
 import { draftReply, unanswered } from '../../scripts/media/comments.mjs';
-import { changeGroups, choose, fbProblem, groupLines, groupsFrom, joinedCount, looksLikeTeachers, markDone, markPassed, mergeGroups, nextGroup, pickText, plan, readGroups } from '../../scripts/social/fb-groups.mjs';
+import { changeGroups, choose, fbProblem, groupLines, groupsFrom, joinedCount, looksLikeTeachers, markDone, markPassed, mergeGroups, nextGroup, pickText, plan, postsAs, readGroups } from '../../scripts/social/fb-groups.mjs';
 import { decide as paceDecide, limits } from '../../scripts/media/pacing.mjs';
 import { lectureThumbSvg } from '../../scripts/notebook-studio/thumbnail.mjs';
 import { lectureDescription } from '../../scripts/notebook-studio/describe.mjs';
@@ -326,7 +326,7 @@ describe('Facebook groups', () => {
     expect(pickText(T, T.map((_, text) => ({ text, at: t0 })), Date.parse('2026-12-30T19:30:00Z'))).toBe(0);
   });
   it('holds the next group until the owner reports, then moves on', () => {
-    set({ groups: G(2) }); const T = yt.group_texts;
+    set({ as: 'A Teacher', groups: G(2) }); const T = yt.group_texts;
     expect(plan(K, T)).toMatchObject({ group: { id: 'g1' }, text: 0 });
     set({ pending: { key: K, id: 'g1', text: 0 } });
     expect(plan(K, T).stop).toMatch(/still open/); expect(groupLines(K)[0]).toMatch(/0 of 2 shared, 1 waiting/);
@@ -346,6 +346,14 @@ describe('Facebook groups', () => {
     const lim = { ...limits('/nonexistent'), hours: { start: 0, end: 0 } }; const now = Date.parse('2026-12-30T15:00:00Z'); const h = 3600e3;
     const ask = (events) => paceDecide('social.facebook-group', { events: events.map((x) => ({ at: now - x * h, units: 1 })), nowMs: now, lim, random: () => 0 });
     expect(ask([2, 4, 6, 8]).ok).toBe(true); expect(ask([2, 4, 6, 8, 10]).reason).toMatch(/daily cap of 5/); expect(ask([0.5]).ok).toBe(false);
+  });
+  it('fills in nothing under another profile', () => {
+    const box = (who) => `Create post\n${who}\nPublic group\nWrite something...`;
+    expect(postsAs(box('A Teacher'), 'A Teacher')).toBe(true); expect(postsAs(box('The Page'), 'A Teacher')).toBe(false);
+    expect(postsAs(box('A Teacher Page'), 'A Teacher')).toBe(false); expect(postsAs(box(''), '')).toBe(false);
+    set({ groups: G(1) }); expect(plan(K, yt.group_texts).stop).toMatch(/profile that posts is not set/);
+    const src = readFileSync(new URL('../../scripts/social/fb-groups.mjs', import.meta.url), 'utf8');
+    expect(src.indexOf('!postsAs(')).toBeGreaterThan(0); expect(src.indexOf('!postsAs(')).toBeLessThan(src.indexOf('page.type(words)'));
   });
   it('has no code that sends a post', () => {
     const src = readFileSync(new URL('../../scripts/social/fb-groups.mjs', import.meta.url), 'utf8');
