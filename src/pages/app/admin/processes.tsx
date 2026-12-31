@@ -12,7 +12,7 @@ import { STARTS_LABEL, STATE_LABEL, arrange, when, type ProcessRow, type Process
 // Processes (Feature 042): every scheduled job, when it last ran and what it waits for. Reads only; the crew
 // pushes the rows with the Decisions list. Nothing is started or stopped from here.
 
-const BADGE: Record<ProcessState, string> = { failed: 'danger', late: 'warning', setup: 'warning', waiting: 'info', off: 'secondary', ok: 'success' };
+const BADGE: Record<ProcessState, string> = { failed: 'danger', late: 'warning', setup: 'warning', waiting: 'info', off: 'secondary', untracked: 'secondary', ok: 'success' };
 const T = {
   title: { en: 'Processes', ur: 'تمام کام' },
   lead: { en: 'Every scheduled job: when it last ran, when it runs next, and what it waits for. Times are Pakistan time.', ur: 'ہر طے شدہ کام: آخری بار کب چلا، اگلی بار کب چلے گا، اور کس چیز کا انتظار ہے۔ اوقات پاکستان کے ہیں۔' },
@@ -60,8 +60,8 @@ function Processes(): React.ReactElement {
       <div className="table-scroll" tabIndex={0} role="region" aria-label={g.title[l]}><table>
         <thead><tr><th>{T.process[l]}</th><th>{T.state[l]}</th><th>{T.last[l]}</th><th>{T.next[l]}</th><th>{T.schedule[l]}</th><th>{T.starts[l]}</th></tr></thead>
         <tbody>{g.rows.map((r) => <tr key={r.id}>
-          <th scope="row">{r.page ? <Link to={r.page} style={{ textDecoration: 'underline' }}>{name(r)}</Link> : name(r)}</th>
-          <td>{badge(r)}{r.state === 'ok' && r.detail && <div><small><bdi lang="en">{r.detail}</bdi></small></div>}</td>
+          <th scope="row" style={{ textAlign: 'start' }}>{r.page ? <Link to={r.page} style={{ textDecoration: 'underline' }}>{name(r)}</Link> : name(r)}</th>
+          <td>{badge(r)}{r.state === 'untracked' && r.detail && <div><small><bdi lang="en">{r.detail}</bdi></small></div>}</td>
           <td>{when(r.last_run, l)}</td><td>{when(r.next_run, l)}</td><td>{l === 'ur' ? r.schedule_ur : r.schedule_en}</td><td>{STARTS_LABEL[r.starts][l]}</td>
         </tr>)}</tbody>
       </table></div>

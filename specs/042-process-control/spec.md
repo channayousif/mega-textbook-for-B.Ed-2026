@@ -19,7 +19,7 @@ nightly job had skipped itself on every run since it was set up, and no one was 
 
 - **FR-01** `ops/processes.json` lists every scheduled process: who starts it, how often, where its last run is recorded and what makes it late.
   Private ones are listed the same way in a host file, never in git.
-- **FR-02** Each process has one state, the first that fits: off, needs setup, failed, late, waiting for the owner, working. A record that cannot
+- **FR-02** Each process has one state, the first that fits: off, needs setup, failed, late, waiting for the owner, not tracked, working. A record that cannot
   be read is a failure, never silence. A skipped run counts as a failure where the job records it.
 - **FR-03** `/app/admin/processes` shows what needs attention first, then every process by group with last run, next run and who starts it, in English and
   Urdu. It says so when the list is over 30 minutes old.

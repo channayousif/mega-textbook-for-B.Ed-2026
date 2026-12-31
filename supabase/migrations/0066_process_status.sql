@@ -12,7 +12,7 @@ create table public.process_status (
   starts text not null check (starts in ('auto','hand','you')),
   schedule_en text not null,
   schedule_ur text not null,
-  state text not null check (state in ('ok','waiting','late','failed','setup','off')),
+  state text not null check (state in ('ok','waiting','late','failed','setup','off','untracked')),
   detail text,
   waiting integer not null default 0 check (waiting >= 0),
   last_run timestamptz,

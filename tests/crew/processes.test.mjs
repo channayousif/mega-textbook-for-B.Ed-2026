@@ -33,13 +33,14 @@ test('every step of the crew tick is in the list, and the list names no step tha
 });
 
 test('states: the first reason that fits', () => {
-  assert.equal(state({ late_after_h: 2 }, { last: now - H }), 'ok');
+  assert.equal(state({ late_after_h: 2, read: [] }, { last: now - H }), 'ok');
+  assert.equal(state({ note: 'n' }, {}), 'untracked');
   assert.equal(state({ late_after_h: 2 }, { last: now - 3 * H }), 'late');
   assert.equal(state({ late_after_h: 2 }, {}), 'late');
   assert.equal(state({ late_after_h: 2 }, { last: now - 3 * H, bad: 'x' }), 'failed');
   assert.equal(state({}, { missing: 'no key', bad: 'x' }), 'setup');
   assert.equal(state({ switch: 'media' }, { bad: 'x' }, { control: { media: 'off' } }), 'off');
-  assert.equal(state({ switch: 'media' }, {}, { control: { media: 'on' } }), 'ok');
+  assert.equal(state({ switch: 'media', read: [] }, {}, { control: { media: 'on' } }), 'ok');
   assert.equal(state({ stop: 'social' }, {}, { control: { stops: { all: {} } } }), 'off');
   assert.equal(state({ waits: ['short'] }, {}, { queue: [{ kind: 'short', item_key: 'short:a' }] }), 'waiting');
   assert.ok(STATES.includes('setup'));
@@ -90,5 +91,5 @@ test('a crontab line nobody listed shows as a failure', () => {
   const cron = '# c\nPATH=/bin\n* * * * * /x/known.sh\n0 1 * * * A=1 /home/u/bin/new-job.sh >> /tmp/a.log 2>&1\n';
   assert.deepEqual(unlistedCron(cron, list), ['new-job.sh']);
   const rows = processRows({ now, list, crontab: cron });
-  assert.deepEqual(rows.map((r) => [r.id, r.state, r.position]), [['x', 'ok', 0], ['unlisted-new-job-sh', 'failed', 1]]);
+  assert.deepEqual(rows.map((r) => [r.id, r.state, r.position]), [['x', 'untracked', 0], ['unlisted-new-job-sh', 'failed', 1]]);
 });

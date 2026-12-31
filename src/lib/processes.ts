@@ -1,7 +1,7 @@
 /** The Processes page (Feature 042): rows the crew pushes from scripts/crew/processes.mjs. */
 import groups from '../../ops/processes.json';
 
-export type ProcessState = 'ok' | 'waiting' | 'late' | 'failed' | 'setup' | 'off';
+export type ProcessState = 'ok' | 'waiting' | 'late' | 'failed' | 'setup' | 'off' | 'untracked';
 export type ProcessRow = {
   id: string; name_en: string; name_ur: string; grp: string; starts: 'auto' | 'hand' | 'you'; schedule_en: string; schedule_ur: string;
   state: ProcessState; detail: string | null; waiting: number; last_run: string | null; next_run: string | null; page: string | null; position: number; snapshot_at: string;
@@ -10,12 +10,13 @@ type Two = { en: string; ur: string };
 
 export const STATE_LABEL: Record<ProcessState, Two> = {
   failed: { en: 'Failed', ur: 'ناکام' }, late: { en: 'Late', ur: 'تاخیر' }, setup: { en: 'Needs setup', ur: 'سیٹ اپ باقی' },
+  untracked: { en: 'Not tracked yet', ur: 'ریکارڈ نہیں' },
   waiting: { en: 'Waiting for you', ur: 'آپ کا انتظار' }, off: { en: 'Switched off', ur: 'بند' }, ok: { en: 'Working', ur: 'ٹھیک' },
 };
 export const STARTS_LABEL: Record<ProcessRow['starts'], Two> = {
   auto: { en: 'By itself', ur: 'خود بخود' }, hand: { en: 'By hand in a session', ur: 'سیشن میں ہاتھ سے' }, you: { en: 'By you', ur: 'آپ' },
 };
-const ORDER: ProcessState[] = ['failed', 'late', 'setup', 'waiting', 'off', 'ok'];
+const ORDER: ProcessState[] = ['failed', 'late', 'setup', 'waiting', 'untracked', 'off', 'ok'];
 export const needsAttention = (r: ProcessRow): boolean => ['failed', 'late', 'setup', 'waiting'].includes(r.state);
 
 /** What needs attention first, worst first; then everything, by group. */

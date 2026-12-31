@@ -8,7 +8,7 @@
  *
  *   node scripts/crew/processes.mjs [--json]   print the rows as the page shows them
  *
- * States, the first that fits: off, setup, failed, late, waiting, ok.
+ * States, the first that fits: off, setup, failed, late, waiting, untracked (nothing records its result), ok.
  * Never import this file from a content gate.
  */
 import { spawnSync } from 'node:child_process';
@@ -21,7 +21,7 @@ const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
 export const LIST_FILE = join(ROOT, 'ops', 'processes.json');
 export const PRIVATE_FILE = join(STATE_DIR, 'processes-private.json');
-export const STATES = ['failed', 'late', 'setup', 'waiting', 'off', 'ok'];
+export const STATES = ['failed', 'late', 'setup', 'waiting', 'untracked', 'off', 'ok'];
 export const READ_TYPES = ['now', 'json', 'flags', 'jobs', 'actions', 'log', 'newest', 'doctor', 'expiry', 'blocked'];
 
 const HOUR = 36e5; const DAY = 24 * HOUR; const PKT = 5 * HOUR;
@@ -129,7 +129,7 @@ export function evaluate(p, fact, { now, control = {}, queue = [] }) {
   const late = p.late_after_h && (fact.last === null || now - fact.last > p.late_after_h * HOUR);
   const [state, detail] = off ? ['off', off] : fact.missing ? ['setup', fact.missing] : fact.bad ? ['failed', fact.bad]
     : late ? ['late', fact.last === null ? 'No run is recorded.' : `Expected at least every ${p.late_after_h >= 48 ? `${Math.round(p.late_after_h / 24)} days` : `${p.late_after_h} hour(s)`}.`]
-      : fact.wait || n ? ['waiting', fact.wait ?? `${n} waiting for you.`] : ['ok', p.note ?? null];
+      : fact.wait || n ? ['waiting', fact.wait ?? `${n} waiting for you.`] : !p.read && !p.waits ? ['untracked', p.note ?? null] : ['ok', null];
   return {
     id: p.id, name_en: p.name.en, name_ur: p.name.ur, grp: p.group, starts: p.starts, schedule_en: p.schedule.en, schedule_ur: p.schedule.ur, state, detail,
     waiting: n, last_run: fact.last ? new Date(fact.last).toISOString() : null, next_run: ((t) => (t ? new Date(t).toISOString() : null))(off ? null : fact.next ?? nextRun(p, fact.last, now)), page: p.page ?? null,
