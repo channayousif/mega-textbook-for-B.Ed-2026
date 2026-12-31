@@ -7884,7 +7884,148 @@
      "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-31T20:05:27.892Z",
+     "artifact_id": "c544f1f0-1323-47e5-9321-335dda1fa080",
+     "media_id": "c544f1f0-1323-47e5-9321-335dda1fa080",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-1-t1.mp4",
+     "sha256": "2c2c91ec5261759f4996df22d442b1242d37ebcf450e8497526bd343e4c7e09f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین اسکول کیوں نہیں آتے چار عام وجوہات معلوم ہوں تو حل نکلتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn garbled Urdu subtitle text burned into the lower frame. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-31T20:12:56.820Z",
+     "artifact_id": "48cca5e3-3f09-45eb-8f9b-b51bee163329",
+     "media_id": "48cca5e3-3f09-45eb-8f9b-b51bee163329",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-2-t1.mp4",
+     "sha256": "6efebce8f90cfa25be8a46a1327377676baa8bd9e0b95e8ae79a3aea6ef15a6b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک، والدین خود کم پڑے ہیں دو، ان کے کام کے اوقات اسکول سے ٹکراتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Mother at village doorway, hair covered, no text or overlay. Speech matches (QG2 1.0; heard پڑے for پڑھے, likely transcription)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-31T20:21:21.395Z",
+     "artifact_id": "3f0bb5d7-c36b-426e-9d4f-adac47a2c974",
+     "media_id": "3f0bb5d7-c36b-426e-9d4f-adac47a2c974",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-3-t1.mp4",
+     "sha256": "d1cf292b05b7e95b427b4bc11c2d1c4f0711c6f642ea8a401cb0010838fbbf07",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "3. آنے جانے کا خرچ 4. اسکول انہیں صرف تب بلاتا ہے جب بچہ مشکل میں ہو",
+      "missing": [
+       "تین",
+       "چار"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder corner brackets in all three frames. Speech matches (digits transcribed for تین and چار). Retake, or crop as a new take."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-31T20:28:52.672Z",
+     "artifact_id": "b77f361b-bcac-4f0a-9176-8578a1224cd5",
+     "media_id": "b77f361b-bcac-4f0a-9176-8578a1224cd5",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t1.mp4",
+     "sha256": "c7167303956a51aca3e197f53ad48e4c41faf4e522ff1680b2c39c97881f97a4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Young teacher's hair is uncovered, dupatta on shoulders; visual_style requires it to cover the hair. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-31T20:37:45.806Z",
+     "artifact_id": "6ae9c6ef-d14c-4af7-aada-a3e29243a132",
+     "media_id": "6ae9c6ef-d14c-4af7-aada-a3e29243a132",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-5-t1.mp4",
+     "sha256": "354b3c0ca47fde9394d2d4eb4c050c93dab14fe16d1ca9a452083a1244118dc5",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "NPSTP Standard 8 کہتا ہے پہل استاد کریں والدین سمجھتے ہیں کہ یہ ماہرین کا کام ہے",
+      "missing": [
+       "کرے"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Child reads to grandfather, no readable text or overlay; child's lips move under the voice-over. Heard کریں for کرے (QG2 0.941); listen at spot-check."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
