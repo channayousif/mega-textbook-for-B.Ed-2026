@@ -7,7 +7,8 @@
  *  2. applies every queued `owner_decisions` row: refused when the item is gone or changed since
  *     the owner decided (digest), otherwise run through the owner's own command path,
  *     `crew.mjs cmd "<command>" --via web --json`, and marked applied or refused with its reply;
- *  3. pushes the fresh list to `owner_queue` (replace_owner_queue).
+ *  3. pushes the fresh list to `owner_queue` (replace_owner_queue);
+ *  4. pushes the state of every scheduled process for /app/admin/processes (Feature 042, processes.mjs).
  *
  * Needs SUPABASE_SERVICE_ROLE_KEY and SUPABASE_URL (or DOCUSAURUS_SUPABASE_URL); without them it
  * does nothing. Never import this file from a content gate (FR-018).
@@ -26,6 +27,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { buildOwnerQueue, commandFor, externalItems, CORE_PREFIXES, SOURCE_PREFIX_RE } from './owner-queue.mjs';
 import { studioKey } from './media.mjs';
+import { processRows } from './processes.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
@@ -230,6 +232,11 @@ async function main() {
   }
   const { error } = await db.rpc('replace_owner_queue', { p_items: queue, p_snapshot_at: new Date().toISOString() });
   if (error) throw new Error(`replace_owner_queue: ${error.message}`);
+  // The Processes page is a report: a fault in it never holds up a decision.
+  try {
+    const { error: e } = await db.rpc('replace_process_status', { p_rows: processRows({ queue }), p_snapshot_at: new Date().toISOString() });
+    if (e) throw new Error(e.message);
+  } catch (e) { process.stderr.write(`decisions-sync: processes not updated: ${e.message}\n`); }
   process.stdout.write(`decisions-sync: ${queue.length} item(s) waiting on the owner\n`);
 }
 
