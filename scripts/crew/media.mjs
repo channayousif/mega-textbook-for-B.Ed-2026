@@ -100,7 +100,7 @@ export function teaserNeeds({ courses, items, approvals = {}, shaOf }) {
     const sha = shaOf(id);
     switch (item.state) {
       case 'scripted': {
-        if (ap.reject && ap.reject.sha256 === sha && !newer(ap.script?.at, ap.reject.at)) { add('teaser_script', { note: ap.reject.note }); break; }
+        if (ap.reject && ap.reject.sha256 === sha && !newer(ap.script?.at, ap.reject.at)) { add('teaser_script', { note: ap.reject.note, progress: ap.reject.at }); break; }
         const c = clipsAllowed(item, ap, sha);
         if (c.ok) add('teaser_clips');
         else if (c.void) owner.voided.push(key);
@@ -479,7 +479,7 @@ export const packKey = (course, unit, topic) => `${String(course).toLowerCase()}
 export const packProgress = (p, decision = null) => p.stages.map((x) => `${x.stage}:${x.status}`).join(',') + (decision ? `|${decision.gate}:${decision.verdict}:${decision.at}` : '');
 
 export function packNeeds(packs, approvals = {}) {
-  const jobs = []; const owner = []; const gates = [];
+  const jobs = []; const owner = []; const gates = []; const steps = [];
   for (const p of packs) {
     const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
     if (!open) continue;
@@ -493,12 +493,13 @@ export function packNeeds(packs, approvals = {}) {
         continue;
       }
       owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);
+      if (!gate && open.status !== 'waiting-owner') steps.push({ course: p.course.toLowerCase(), unit: p.unit, topic: p.topic, title: p.title ?? '', stage: open.stage, note: open.note ?? '' });
       if (gate && sha) gates.push({ ...base, course: p.course.toLowerCase(), title: p.title ?? '', gate, sha, note: open.note ?? '', ...(gate === 'shorts' ? { candidates: p.candidates ?? [] } : {}) });
       continue;
     }
     jobs.push({ ...base, stage: PACK_PHASE[open.stage], step: open.stage });
   }
-  return { jobs, owner, gates };
+  return { jobs, owner, gates, steps };
 }
 
 /**

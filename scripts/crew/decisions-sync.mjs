@@ -28,6 +28,7 @@ import { createHash } from 'node:crypto';
 import { buildOwnerQueue, commandFor, externalItems, CORE_PREFIXES, SOURCE_PREFIX_RE } from './owner-queue.mjs';
 import { studioKey } from './media.mjs';
 import { processRows } from './processes.mjs';
+import { saveWaiting } from './waiting.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
@@ -64,6 +65,7 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
     board,
     studioAsked,
     decisions: readJson(join(stateDir, 'decisions.json'), { items: [] }),
+    teasers,
     teaserItem: (key) => teasers.find((i) => i.key === key),
     script: (id) => readJson(scriptFile(id), undefined),
     shaOf: (id) => (existsSync(scriptFile(id)) ? createHash('sha256').update(readFileSync(scriptFile(id))).digest('hex') : undefined),
@@ -230,6 +232,8 @@ async function main() {
     process.stdout.write(`[dry-run] ${queue.length} item(s); nothing written\n`);
     return;
   }
+  // The same list for `crew status` and the daily message (waiting.mjs), saved even when the database is down.
+  saveWaiting(queue);
   const { error } = await db.rpc('replace_owner_queue', { p_items: queue, p_snapshot_at: new Date().toISOString() });
   if (error) throw new Error(`replace_owner_queue: ${error.message}`);
   // The Processes page is a report: a fault in it never holds up a decision.

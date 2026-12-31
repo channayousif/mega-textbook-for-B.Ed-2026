@@ -16,13 +16,14 @@ import { closeSync, existsSync, fstatSync, openSync, readdirSync, readFileSync, 
 import { homedir } from 'node:os';
 import { basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { RULING_RE } from './owner-queue.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
 export const LIST_FILE = join(ROOT, 'ops', 'processes.json');
 export const PRIVATE_FILE = join(STATE_DIR, 'processes-private.json');
 export const STATES = ['failed', 'late', 'setup', 'waiting', 'untracked', 'off', 'ok'];
-export const READ_TYPES = ['now', 'json', 'flags', 'jobs', 'actions', 'log', 'newest', 'doctor', 'expiry', 'blocked'];
+export const READ_TYPES = ['now', 'json', 'missed', 'flags', 'jobs', 'actions', 'log', 'newest', 'doctor', 'expiry', 'blocked'];
 
 const HOUR = 36e5; const DAY = 24 * HOUR; const PKT = 5 * HOUR;
 const readJson = (f) => JSON.parse(readFileSync(f, 'utf8'));
@@ -86,8 +87,9 @@ function readOne(r, { now, board, actions }) {
   if (r.type === 'log') return fromLog(tail(file), r, statSync(file).mtimeMs);
   const o = readJson(file);
   if (r.type === 'json') return { last: ms(at(o, r.path)) };
+  if (r.type === 'missed') { const no = at(o, r.path) ?? []; return { bad: no.length ? `The last one did not reach: ${no.join(', ')}` : null }; }
   if (r.type === 'flags') { const no = Object.entries(at(o, r.path) ?? {}).filter(([, v]) => v?.ok === false).map(([k]) => k); return { bad: no.length ? `Not signed in: ${no.join(', ')}` : null }; }
-  if (r.type === 'blocked') { const b = (o.items ?? []).filter((i) => i.blocked && i.state !== 'public').map((i) => i.key); return { bad: b.length ? `Blocked: ${b.join(', ')}` : null }; }
+  if (r.type === 'blocked') { const b = (o.items ?? []).filter((i) => i.blocked && i.state !== 'public' && !RULING_RE.test(i.blocked)).map((i) => i.key); return { bad: b.length ? `Blocked: ${b.join(', ')}` : null }; }
   if (r.type === 'expiry') return fromExpiry(o, r, now);
   throw new Error(`unknown record type ${r.type}`);
 }

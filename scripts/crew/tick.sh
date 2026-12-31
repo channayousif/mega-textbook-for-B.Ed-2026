@@ -41,3 +41,6 @@ if [ -f "$STATE/signoff.env" ]; then
   # (this script still holds tick.lock, hence --in-tick) and push what waits on the owner.
   ( set -a; . "$STATE/signoff.env"; set +a; node scripts/crew/decisions-sync.mjs --in-tick ) || echo "decisions-sync failed"
 fi
+# The owner's daily message, once a day from 09:00 PKT on WhatsApp and Discord (Feature 042). After the sync, so
+# it counts what the Decisions page shows.
+timeout 400 node scripts/crew/daily.mjs --if-due || echo "daily message failed"

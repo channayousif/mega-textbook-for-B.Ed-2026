@@ -79,19 +79,21 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
     {d.headline && <p><strong>{d.headline}</strong></p>}
     <ul>{(d.highlights ?? []).map((h: any, i: number) => <li key={i}>{h.en}{h.link && <> (<ExtLink href={h.link}>page</ExtLink>)</>}<br /><span dir="rtl" lang="ur">{h.ur}</span></li>)}</ul>
   </>;
+  if (item.kind === 'crosspost' && d.drafts) return <ul>{d.drafts.map((x: any) => <li key={x.youtube_id}><ExtLink href={`https://youtu.be/${x.youtube_id}`}>{x.title}</ExtLink></li>)}</ul>;
   if (item.kind === 'crosspost') return <>
     <p>{d.kind === 'short' ? 'Short' : 'Lesson'} ({d.course}, {d.locale === 'ur' ? 'Urdu' : 'English'}) for: <strong>{(d.platforms ?? []).join(', ')}</strong>. TikTok saves a draft in the app for you to post.</p>
     <details><summary>Caption</summary><pre style={{ whiteSpace: 'pre-wrap' }} dir="auto">{d.caption}</pre></details>
   </>;
   if (item.kind === 'crew_question') return <>
     {d.files?.length > 0 && <p>Protected files: {d.files.map((f: string) => <code key={f}>{f} </code>)}</p>}
-    <fieldset><legend>Your answer</legend>
+    {d.options?.length > 0 && <fieldset><legend>Your answer</legend>
       {(d.options ?? []).map((o: string) => <label key={o} className="margin-right--md">
         <input type="radio" name={`answer-${item.item_key}`} id={`answer-${item.item_key}-${o}`} checked={form.answer === o} onChange={() => setForm({ ...form, answer: o })} /> {o}
       </label>)}
-    </fieldset>
+    </fieldset>}
   </>;
   if (item.kind === 'external') return (d.lines ?? []).length > 0 ? <ul>{d.lines.map((l: string, i: number) => <li key={i} dir="auto">{l}</li>)}</ul> : null;
+  if (item.kind === 'pack_gate' && item.actions.length === 0) return null;
   if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`} style={{ textDecoration: 'underline' }}>Content packs page</a>, next to the files it is about.</p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
   return null;
@@ -149,7 +151,7 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
         {item.actions.map((a) => <button key={a} className={`button button--sm margin-right--sm ${a === 'reject' || a === 'remake' ? 'button--secondary' : 'button--primary'}`}
           disabled={busy || !actionReady(a, form, item)}
           onClick={async () => { if (await onDecide(item, a, form)) setForm(emptyForm()); }}>
-          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : ACTION_LABEL[a]}
+          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : item.details.drafts ? 'Clear this list' : ACTION_LABEL[a]}
         </button>)}
         {item.kind !== 'external' && <button className="button button--sm button--link" onClick={() => void copy()}>Copy crew command</button>}
         {copied && <span className="margin-left--sm"><code>{copied}</code></span>}

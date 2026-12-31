@@ -18,6 +18,7 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { WT_DIR, load, save, now } from './state.mjs';
 import { longCooling } from './idle.mjs';
+import { fromExpiry, loadList, pathOf } from './processes.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -67,6 +68,10 @@ export function evaluate(p, nowMs = Date.now()) {
   }
   out.push(p.youtube?.ok ? row('youtube', 'pass', 'token refreshes') : row('youtube', 'fail', `token: ${p.youtube?.error || 'unknown'}`, 'run the youtube-uploader authenticate flow (studio-media skill)'));
   out.push(p.openclaw ? row('openclaw', 'pass', 'CLI present') : row('openclaw', 'fail', 'openclaw missing: owner messages go to OUTBOX.md', 'reinstall openclaw'));
+  for (const s of p.signins ?? []) {
+    const fix = 'sign in again with the owner: node scripts/notebook-studio/social-post.mjs auth-url <provider>';
+    out.push(s.bad ? row(s.name, 'fail', s.bad, fix) : s.wait ? row(s.name, 'warn', s.wait, fix) : row(s.name, 'pass', `ends on ${pktDay(s.next)}`));
+  }
   const open = p.actions ?? [];
   out.push(open.length ? row('actions', 'warn', `${open.length} outward action(s) with an unknown outcome: ${open.slice(0, 3).map((a) => a.id).join(', ')}`, 'the next run of that job checks the provider first; node scripts/media/youtube.mjs pending lists them') : row('actions', 'pass', 'no outward action left unresolved'));
   if (p.checkout !== undefined) {
@@ -104,6 +109,13 @@ function memMb() {
   return m ? Number(m[1]) / 1024 : 0;
 }
 
+/** End dates of the sign-ins that end by themselves, from the same entries the Processes page reads. */
+export function signinDates(processes, read, nowMs = Date.now()) {
+  return processes.flatMap((p) => (p.read ?? []).filter((r) => r.type === 'expiry').map((r) => {
+    try { return { name: p.name.en, ...fromExpiry(read(r.file), r, nowMs) }; } catch (e) { return { name: p.name.en, bad: `its end date cannot be read: ${String(e.message).slice(0, 120)}` }; }
+  }));
+}
+
 export async function probeAll() {
   const { gflowReachable } = await import('../media/producers/quota.mjs');
   const { geminiReachable } = await import('../media/producers/gemini-web.mjs');
@@ -123,6 +135,7 @@ export async function probeAll() {
     nlm: readHealth(),
     youtube,
     openclaw: ok('bash', ['-c', 'command -v openclaw']),
+    signins: signinDates(loadList().processes, (f) => JSON.parse(readFileSync(pathOf(f), 'utf8'))),
     health: load('health'),
     actions: (await import('../media/actions.mjs')).unresolved(),
     checkout: checkoutFacts(undefined, ROOT),

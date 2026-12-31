@@ -160,7 +160,7 @@ is healthy, the review waits while every other kind of job keeps flowing.
    it never aborts the tick, and the board is saved even when a phase throws. A hold below either
    floor is tracked as `control.launchStall` (`scripts/crew/stall.mjs`): the owner is alerted at
    once for disk and after an hour for memory, again every 6 hours, and told when launches
-   resume; the board, `crew status` and the digest show how long launches have been held.
+   resume; the board, `crew status` and the daily message show how long launches have been held.
    To keep disk free, every tick releases job worktrees; branches are always kept. A `ready` or
    `batched` job's folder goes unless a running job uses it. A `closed` job's folder goes only
    when it is clean (no uncommitted or untracked file; ignored files such as `.crew/` do not
@@ -269,6 +269,13 @@ buttons queue the same command. `scripts/crew/decisions-sync.mjs` (run by `tick.
 sign-off key) applies queued decisions through `crew.mjs cmd ... --via web --json`, refuses a
 decision made on an older version of the item, marks it applied or refused with the reply, and
 pushes the fresh list (`owner_queue`). Approvals made there show `via: "web"` in `media.json`.
+
+The same list is saved to `~/.crew/mega-book/owner-queue.json`, and `crew status` and the **daily message** read it, so no
+surface can say "nothing" while the page shows work. The daily message (`scripts/crew/daily.mjs`, run by `tick.sh`) goes to
+WhatsApp and Discord once a day from 09:00 PKT: what went out, what goes out today, what failed, what waits. A channel that
+fails is tried again at the next ticks, three times in all. A `blocked` note that starts with "Owner decision:" or
+"Waiting on owner:" puts the video on the list; any other `blocked` note counts as a failure on the Processes page.
+`crew drafts-done` clears the TikTok drafts from the list; it posts nothing.
 Between ticks, `scripts/crew/decisions-fast.sh` (cron every 3 minutes, skips while `tick.lock` is
 held) runs the same sync, so a decision is applied within minutes; the next tick plans the job that
 follows from it. Content pack gates (script, cut points, Shorts) are decided on
@@ -351,7 +358,8 @@ node scripts/crew/crew.mjs add EFMP-305 0 salvage --branch agent/TEX-39 --pr 119
 node scripts/crew/crew.mjs adopt 145 EFMP-301            # track an existing PR
 node scripts/crew/crew.mjs health codex cooling 2026-10-18T06:00:00Z
 node scripts/crew/crew.mjs ask "Approve X?" --options "yes|no"
-node scripts/crew/crew.mjs digest
+node scripts/crew/crew.mjs digest                      # send the daily message now
+node scripts/crew/daily.mjs                            # print it, send nothing
 node scripts/crew/crew.mjs cmd 'crew intel status'     # hot clusters this week
 npm run test:crew                                       # the crew's own tests (node --test tests/crew/*.test.mjs)
 CREW_STATE_DIR=/tmp/state-copy node scripts/crew/crew.mjs tick --dry-run   # safe trial on a copy
@@ -363,6 +371,7 @@ CREW_STATE_DIR=/tmp/state-copy node scripts/crew/crew.mjs tick --dry-run   # saf
 `owner.json` (the owner's WhatsApp number, Discord user ID and channel ID), `BOARD.md`, `logs/`,
 `intel/` (`clusters.json`, the append-only `ledger.jsonl` of raw signals), and the optional
 `signoff.env` (the service key for the G3 sign-off sync).
+`owner-queue.json` (what waits on the owner, written by `decisions-sync.mjs`) and `daily.json` (the last daily message).
 Job worktrees are under `~/crew-wt/<job>`. Any stand-in lead (cron, Codex, agy) reads the same files,
 so a lead running out of quota does not stop the crew.
 
