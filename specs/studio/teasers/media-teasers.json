@@ -7871,11 +7871,17 @@
    "id": "licence-e",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [],
@@ -7892,6 +7898,10 @@
      "state": "scripted",
      "at": "2026-12-29T14:19:29.954Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-31T18:17:24.909Z"
     }
    ],
    "script_sha256": "912a7308787fc4b0b7f821b3993901ac8520e387c3914662ee85ab2eb24ed97e"
