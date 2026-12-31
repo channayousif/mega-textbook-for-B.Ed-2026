@@ -14,7 +14,7 @@ links:
   spec: specs/042-process-control/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1438
 files:
   - specs/studio/teasers/licence-d.json
   - specs/studio/teasers/media-teasers.json
@@ -29,6 +29,8 @@ tests:
 ## Prompt
 
 "Yes crop,"
+
+"Approved" (to merging #1438)
 
 (The answer to two questions: may #1436 be merged once green and approved, and crop, one more take or a new prompt for LICENCE-D shot 1.)
 
