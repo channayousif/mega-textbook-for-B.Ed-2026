@@ -1,0 +1,303 @@
+{
+  "course": "GICP-400",
+  "unit": 5,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "The 1973 Constitution: Features, Fundamental Rights and Principles of Policy",
+    "ur": "1973 کا آئین: خصوصیات، بنیادی حقوق اور حکمتِ عملی کے اصول"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 5",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 5"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 5.1: Salient features of the 1973 Constitution",
+        "ur": "موضوع 5.1: 1973 کے آئین کی اہم خصوصیات"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "How law-making is divided",
+        "ur": "قانون سازی کی تقسیم"
+      },
+      "figure": "/img/figures/gicp-400/unit-05/fig-U5-1",
+      "caption": {
+        "en": "One Constitution gives Parliament and the Provincial Assemblies their own law-making areas.",
+        "ur": "ایک ہی آئین پارلیمنٹ اور صوبائی اسمبلیوں کو قانون سازی کے اپنے دائرے دیتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Federalism",
+        "ur": "وفاقیت"
+      },
+      "points": {
+        "en": [
+          "Federalism: the constitution divides power between central and regional governments",
+          "Parliament alone makes laws on the Federal Legislative List",
+          "Both levels can make criminal law, criminal procedure and evidence laws",
+          "Provinces make laws on all other matters, but they are not independent",
+          "A valid Act of Parliament prevails over a conflicting provincial Act"
+        ],
+        "ur": [
+          "وفاقیت (federalism): آئین اختیار کو مرکزی اور علاقائی حکومتوں میں تقسیم کرتا ہے",
+          "وفاقی قانون سازی کی فہرست پر صرف پارلیمنٹ قانون بناتی ہے",
+          "جرم کا قانون، مقدمے کا طریقہ اور شواہد: دونوں سطحیں قانون بنا سکتی ہیں",
+          "باقی تمام معاملات پر صوبے قانون بناتے ہیں، مگر وہ آزاد نہیں",
+          "تصادم ہو تو پارلیمنٹ کا بااختیار قانون صوبائی قانون پر حاوی رہتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "The parliamentary system",
+        "ur": "پارلیمانی نظام"
+      },
+      "points": {
+        "en": [
+          "The government's head comes from the assembly and needs its support",
+          "The National Assembly elects the Prime Minister and can remove them",
+          "The Cabinet is collectively responsible to both Houses",
+          "The President is Head of State and generally acts on advice"
+        ],
+        "ur": [
+          "حکومت کا سربراہ اسمبلی سے آتا ہے اور اسے اس کی حمایت درکار ہے",
+          "قومی اسمبلی وزیر اعظم کو منتخب کرتی ہے اور ہٹا بھی سکتی ہے",
+          "کابینہ دونوں ایوانوں کے سامنے اجتماعی طور پر جوابدہ ہے",
+          "صدر سربراہ مملکت ہے اور عموماً مشورے پر عمل کرتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Separation of powers",
+        "ur": "اختیارات کی علیحدگی"
+      },
+      "points": {
+        "en": [
+          "The legislature makes laws, the executive applies them, courts decide disputes",
+          "Each organ has a check: a power to stop or correct another",
+          "The legislature and executive overlap and check each other",
+          "The courts stand apart from both"
+        ],
+        "ur": [
+          "مقننہ قانون بناتی ہے، انتظامیہ عمل کرتی ہے، عدالتیں تنازعات طے کرتی ہیں",
+          "ہر ادارے پر نگرانی ہے: دوسرے کو روکنے یا درست کرنے کا اختیار",
+          "مقننہ اور انتظامیہ آپس میں ملے ہوئے ہیں اور ایک دوسرے پر نظر رکھتے ہیں",
+          "عدالتیں دونوں سے الگ کھڑی ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 5.2: Fundamental rights",
+        "ur": "موضوع 5.2: بنیادی حقوق"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "What a Fundamental Right is",
+        "ur": "بنیادی حق کیا ہے"
+      },
+      "points": {
+        "en": [
+          "Basic rights guaranteed in Articles 8 to 28, above ordinary law",
+          "A law that takes away these rights is void to that extent",
+          "They mainly protect people from the misuse of public power",
+          "They protect the weaker person and set the terms of citizenship",
+          "Citizens also have duties: loyalty to the State and obedience to law"
+        ],
+        "ur": [
+          "دفعات 8 تا 28 میں ضمانت شدہ بنیادی حقوق، جو عام قانون سے اوپر ہیں",
+          "ان حقوق کو چھیننے والا قانون اس حد تک کالعدم ہے",
+          "یہ بنیادی طور پر لوگوں کو عوامی اختیار کے غلط استعمال سے بچاتے ہیں",
+          "یہ کمزور شخص کا تحفظ کرتے اور شہریت کی شرائط طے کرتے ہیں",
+          "شہریوں کے فرائض بھی ہیں: ریاست سے وفاداری اور قانون کی فرمانبرداری"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Rights and their limits",
+        "ur": "حقوق اور ان کی حدود"
+      },
+      "points": {
+        "en": [
+          "Groups: life and fair treatment, freedoms, equality, education and culture",
+          "Most rights can be limited, often by words inside the article",
+          "A limit must come from law, and be reasonable where the article says so",
+          "In schools, know Articles 22(1), 22(3)(b), 25 and 25A"
+        ],
+        "ur": [
+          "گروہ: جان و منصفانہ سلوک، آزادیاں، مساوات، تعلیم و ثقافت",
+          "اکثر حقوق محدود ہو سکتے ہیں، حدود اکثر دفعے میں ہی لکھی ہوتی ہیں",
+          "حد قانون سے آئے، اور جہاں دفعہ کہے وہاں مناسب بھی ہو",
+          "اسکول کے لیے دفعات 22(1)، 22(3)(b)، 25 اور 25A جانیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "The route to enforcing a right",
+        "ur": "حق کے نفاذ کا راستہ"
+      },
+      "figure": "/img/figures/gicp-400/unit-05/fig-U5-4",
+      "caption": {
+        "en": "Use any other adequate remedy first; a High Court petition is the main route after that.",
+        "ur": "پہلے کوئی اور مناسب علاج استعمال کریں؛ اس کے بعد ہائی کورٹ کی درخواست اہم راستہ ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Protection and enforcement",
+        "ur": "حقوق کی حفاظت اور نفاذ"
+      },
+      "points": {
+        "en": [
+          "A High Court can enforce rights on an aggrieved person's application",
+          "The Federal Constitutional Court can act on questions of public importance",
+          "The 27th Amendment of 2025 omitted Article 184; today use Article 175E(3)",
+          "In an emergency, some rights and their enforcement can be restricted"
+        ],
+        "ur": [
+          "متاثرہ شخص کی درخواست پر ہائی کورٹ حقوق نافذ کرا سکتی ہے",
+          "عوامی اہمیت کے سوال پر وفاقی آئینی عدالت حکم دے سکتی ہے",
+          "2025 کی 27ویں ترمیم نے دفعہ 184 حذف کی؛ آج دفعہ 175E(3) دیکھیں",
+          "ہنگامی حالت میں کچھ حقوق اور ان کا نفاذ محدود ہو سکتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 5.3: Principles of policy",
+        "ur": "موضوع 5.3: حکمتِ عملی کے اصول"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Goals, not court cases",
+        "ur": "مقاصد، عدالتی دعوے نہیں"
+      },
+      "points": {
+        "en": [
+          "Articles 29 to 40 set goals that every organ of the State must act on",
+          "A Principle may be subject to the availability of resources",
+          "A law or action cannot be challenged in court for not following them",
+          "A yearly report, elected members and voters check them"
+        ],
+        "ur": [
+          "دفعات 29 تا 40 کے مقاصد پر عمل ریاست کے ہر ادارے کی ذمہ داری ہے",
+          "کسی اصول پر وسائل کی دستیابی کی شرط ہو سکتی ہے",
+          "ان پر عمل نہ ہونے کی بنیاد پر قانون یا کارروائی عدالت میں چیلنج نہیں ہو سکتی",
+          "سالانہ رپورٹ، منتخب اراکین اور ووٹرز ان کی جانچ کرتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Three areas to study",
+        "ur": "مطالعے کے تین شعبے"
+      },
+      "points": {
+        "en": [
+          "Article 31: enable Muslims to order their lives by Islam",
+          "Social justice: fair sharing, with care for those who start with the least",
+          "Article 25 gives legal equality; Article 38(a) seeks to narrow gaps",
+          "Article 37: remove illiteracy and provide secondary education"
+        ],
+        "ur": [
+          "دفعہ 31: مسلمانوں کو اسلام کے مطابق زندگی گزارنے کے قابل بنانا",
+          "سماجی انصاف: منصفانہ تقسیم، خاص توجہ سب سے کم وسائل والوں پر",
+          "دفعہ 25 قانونی مساوات دیتی ہے؛ دفعہ 38(a) فرق گھٹانے کو کہتی ہے",
+          "دفعہ 37: ناخواندگی کا خاتمہ اور ثانوی تعلیم کی فراہمی"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Rights and Principles compared",
+        "ur": "حقوق اور اصولوں کا موازنہ"
+      },
+      "figure": "/img/figures/gicp-400/unit-05/fig-U5-5",
+      "caption": {
+        "en": "Fundamental Rights can be enforced in court; Principles of Policy cannot.",
+        "ur": "بنیادی حقوق عدالت میں نافذ ہو سکتے ہیں؛ حکمتِ عملی کے اصول نہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Article 25A and Article 37(b)",
+        "ur": "دفعہ 25A اور دفعہ 37(b)"
+      },
+      "points": {
+        "en": [
+          "Article 25A, added in 2010, is a right for children aged five to sixteen",
+          "It can be claimed in a High Court; Article 37(b) alone cannot",
+          "The law decides how free and compulsory education is given",
+          "A right is stronger, but it still has to be claimed and carried out"
+        ],
+        "ur": [
+          "2010 میں شامل دفعہ 25A پانچ سے سولہ سال کے بچوں کا حق ہے",
+          "اس کا دعویٰ ہائی کورٹ میں ہو سکتا ہے؛ صرف دفعہ 37(b) پر نہیں",
+          "مفت اور لازمی تعلیم کا طریقہ قانون طے کرتا ہے",
+          "حق مضبوط ہے، مگر اس کا دعویٰ اور اس پر عمل پھر بھی ضروری ہے"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What to carry into class",
+        "ur": "جماعت کے لیے اہم باتیں"
+      },
+      "points": {
+        "en": [
+          "Federalism and the parliamentary system show who makes laws and who answers",
+          "The three organs check one another, with courts most clearly apart",
+          "Rights have limits, and those limits must follow the Constitution",
+          "A High Court is the main route when no other adequate remedy exists",
+          "Ask of any promise: is it a right or a Principle, and what can we do?"
+        ],
+        "ur": [
+          "وفاقیت اور پارلیمانی نظام بتاتے ہیں کہ قانون کون بناتا اور جوابدہ کون ہے",
+          "تینوں ادارے ایک دوسرے پر نظر رکھتے ہیں؛ عدالتیں سب سے واضح طور پر الگ ہیں",
+          "حقوق کی حدود ہیں، اور حدود آئین کے مطابق ہی ہو سکتی ہیں",
+          "جب کوئی اور مناسب علاج نہ ہو تو ہائی کورٹ اہم راستہ ہے",
+          "ہر وعدے پر پوچھیں: یہ حق ہے یا اصول، اور ہم کیا کر سکتے ہیں؟"
+        ]
+      }
+    }
+  ]
+}
