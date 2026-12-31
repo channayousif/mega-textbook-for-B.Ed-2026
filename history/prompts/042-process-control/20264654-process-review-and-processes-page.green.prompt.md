@@ -14,7 +14,7 @@ links:
   spec: specs/042-process-control/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1432
 files:
   - ops/processes.json
   - scripts/crew/processes.mjs
