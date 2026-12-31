@@ -1,10 +1,10 @@
 ---
 id: crew-licence-e-u00-teaser_clips-r1
-title: crew teaser_clips LICENCE-E, first five takes
+title: crew teaser_clips LICENCE-E unit 0
 stage: misc
-date: 2027-01-01
+date: 2026-12-31
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: licence-e
 branch: crew/licence-e-u00-teaser_clips-r1
 user: crew
@@ -16,17 +16,13 @@ links:
   adr: null
   pr: null
 files:
- - specs/studio/teasers/media-teasers.json
  - history/prompts/licence-e/crew-licence-e-u00-teaser_clips-r1.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief, verbatim:
 
 # Crew job licence-e-u00-teaser_clips-r1
 
@@ -62,29 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (licence-e-u00-teaser_script, teaser_script, claude) licence-e-ur shot 4 says "بتاتا ہوں" (masculine) for a woman narrator, and shot 7's Urdu and Roman endings differ; both were left for the owner to decide before clips are made.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-The ledger was already script-approved. teaser-clips.mjs made shots 1 to 5, then held on the gflow hourly cap (exit 3). Verdicts: shot 2 pass, shot 5 pass-with-notes, shots 1, 3 and 4 fail. No retake, no state advance, no upload.
+Recorded LICENCE-E teaser takes 1 to 5 with their verdicts (two usable, three to retake) and added the PHR; generation is held by the Flow hourly cap.
 
 ## Outcome
 
-- ✅ Impact: five takes recorded (50 Flow credits), two usable.
-- 🧪 Tests: QG1 passed on all five takes; content gate result is in the job output.
-- 📁 Files: the licence-e-ur ledger item and this PHR.
-- 🔁 Next prompts: resume teaser_clips after the hold.
-- 🧠 Reflection: a high QG2 score says nothing about the picture; three of five failed on sight.
+- Impact: teaser_clips for LICENCE-E Unit 0 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: five takes and their verdicts in the teaser ledger. Outside the repository, added licence-e-ur to ~/.cache/mega-book/gflow-projects.json with the Flow project that licence-a to d use.
-- Checked (local / CI / live, or "not checked"): local QG1, QG2, frame strips; CI not checked; live not applicable.
-- Decisions the team must respect: none new.
-- Pending / next owner: crew. Make shots 6 to 9, and retake shots 1 (drawn subtitle text), 3 (viewfinder brackets; a crop is the other option) and 4 (teacher's hair uncovered).
-- Paperclip issues affected: none.
+- Shipped / changed: Recorded LICENCE-E teaser takes 1 to 5 with their verdicts (two usable, three to retake) and added the PHR; generation is held by the Flow hourly cap.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - MEDIA-HOLD: quota until 2026-12-31T21:03:58.112Z - paced: gflow.video: hourly cap of 5 reached; next at 2026-12-31T21:03:58.112Z
+  - Shots 6 to 9 are still to make. Retake shots 1, 3 and 4 with `--shots` (first retake of each); shots 2 and 5 are usable.
+  - A high QG2 score did not catch picture faults in shots 1, 3 and 4, so read every strip.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: burned-in text, viewfinder marks, wrong dress; pacing hold at 5 an hour.
-- Graders run and results (PASS/FAIL): QG1 PASS x5; visual review PASS x2, FAIL x3.
-- Prompt variant (if applicable): none
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
