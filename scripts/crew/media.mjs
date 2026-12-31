@@ -102,7 +102,7 @@ export function teaserNeeds({ courses, items, approvals = {}, shaOf }) {
       case 'scripted': {
         if (ap.reject && ap.reject.sha256 === sha && !newer(ap.script?.at, ap.reject.at)) { add('teaser_script', { note: ap.reject.note, progress: ap.reject.at }); break; }
         const c = clipsAllowed(item, ap, sha);
-        if (c.ok) add('teaser_clips');
+        if (c.ok) add('teaser_clips', { progress: `takes:${item.clips?.length ?? 0} ${sha}` });
         else if (c.void) owner.voided.push(key);
         else owner.scripts.push(key);
         break;
@@ -110,7 +110,7 @@ export function teaserNeeds({ courses, items, approvals = {}, shaOf }) {
       case 'script-approved':
       case 'clips-generated': {
         const c = clipsAllowed(item, ap, sha);
-        if (c.ok) add('teaser_clips'); else owner.voided.push(key);
+        if (c.ok) add('teaser_clips', { progress: `takes:${item.clips?.length ?? 0} ${sha}` }); else owner.voided.push(key);
         break;
       }
       case 'clips-qa': case 'assembled': case 'qa-pass': case 'uploaded-private':

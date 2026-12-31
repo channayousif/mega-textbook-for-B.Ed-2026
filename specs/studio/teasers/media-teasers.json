@@ -7231,17 +7231,11 @@
    "id": "licence-d",
    "locale": "ur",
    "kind": "short",
-   "state": "script-approved",
+   "state": "scripted",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
-    },
-    "script": {
-     "verdict": "approve",
-     "by": "owner",
-     "date": "2026-12-21",
-     "note": "crew approve-script via web"
     }
    },
    "clips": [
@@ -7673,6 +7667,24 @@
       "by": "claude",
       "notes": "Line matches, no readable text, whip-pan blur is the intended move. Spot-check: the school pupils are bare-headed with dupatta on the shoulders (uniform), and sticky notes carry faint unreadable marks."
      }
+    },
+    {
+     "shot": 1,
+     "take": 4,
+     "at": "2026-12-31T14:05:46.564Z",
+     "artifact_id": "crop-of-t3",
+     "crop_of": 3,
+     "allowed_by": "owner",
+     "model": "veo_lite (t3 cropped 82% to remove a drawn viewfinder overlay)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-d/ur/shot-1-t4.mp4",
+     "sha256": "0559b8cbb4efc2ed63d77270ea10423c79f73265aee382e7f118a5424f2c20d3",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "82 percent crop of take 3, allowed by the owner on 2026-12-31. The drawn marks are gone in 16 of 16 sampled frames; face, hands and sheets stay in frame; faint unreadable print on the sheets. Sound copied from take 3, whose line matched."
+     }
     }
    ],
    "history": [
@@ -7687,10 +7699,25 @@
     {
      "state": "script-approved",
      "at": "2026-12-22T06:01:17.908Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-31T14:05:46.927Z",
+     "note": "owner script approval withdrawn: shots 2, 3 and 4 get new pictures without paper, sticky notes or a blackboard, because Veo drew lettering on them; the spoken lines are unchanged. The owner approves the new version before any credit is spent",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-21",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-31T14:05:47.040Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b",
-   "blocked": "Owner decision: shot 1 failed all three takes (take 3 has drawn viewfinder marks only; an 82 percent crop would clear them). Choose: allow a cropped take, allow one more take, or change the shot 1 prompt and re-approve. Shots 2, 3, 4 have one retake left and shot 8 two."
+   "script_sha256": "f2f48bbb1e8c19a05fb5dd294e7b20c9a7723a8365f3929248acbc96a2751e22"
   },
   {
    "key": "licence-e-ur",

@@ -483,3 +483,13 @@ describe('QG1 for clips and Shorts', () => {
     expect(evaluate({ kind: 'short', stage: 'encoded', probe: probe(1080, 1920, 75), loudness: loud }).findings.join()).toMatch(/outside 20-60/);
   });
 });
+
+describe('a crop past the take limit (LICENCE-D shot 1, 2026-12-31)', () => {
+  const ledger = () => ({ items: [{ key: 'k-ur', state: 'script-approved', clips: [1, 2, 3].map((take) => ({ shot: 1, take })) }] });
+  const crop = { artifact_id: 'crop-of-t3', model: 'crop', credits: 0, crop_of: 3 };
+  it('needs the owner, and never covers a new generation', () => {
+    expect(() => recordClip(ledger(), 'k-ur', 1, crop)).toThrow(/limit/);
+    expect(recordClip(ledger(), 'k-ur', 1, { ...crop, allowed_by: 'owner' }).take).toBe(4);
+    expect(() => recordClip(ledger(), 'k-ur', 1, { ...crop, allowed_by: 'owner', credits: 10 })).toThrow(/limit/);
+  });
+});

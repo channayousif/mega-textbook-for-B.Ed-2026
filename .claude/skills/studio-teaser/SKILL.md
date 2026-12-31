@@ -130,7 +130,8 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    or viewfinder marks, readable text, a map or flag, wrong dress or setting, or speech that misses
    the line. Record it with
    `T clipqa <key> <N> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"Claude QG2","notes":"…"}'`.
-   A drawn overlay can sometimes be cropped away (an 82% crop as a new take) instead of a retake.
+   A drawn overlay can sometimes be cropped away (an 82% crop as a new take) instead of a retake. Past the take limit
+   a crop needs the owner's word: record it with `crop_of`, `credits: 0` and `allowed_by: "owner"`.
    When a take failed for lettering or drawn marks, repeat the same prompt once at most: LICENCE-D shots 1, 2 and 4
    came back with lettering or drawn marks on every take. After that, stop and propose a changed shot to the owner.
    Retake within the limit (two per shot); at the limit, block the item and ask the owner.
