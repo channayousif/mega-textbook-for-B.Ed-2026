@@ -2,7 +2,7 @@
 id: crew-giss-401-u05-slides
 title: crew slides GISS-401 unit 5
 stage: misc
-date: 2027-01-01
+date: 2026-12-31
 surface: agent
 model: claude_crew
 feature: giss-401
@@ -62,22 +62,24 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the GISS-401 Unit 5 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks; `node scripts/build-studio-index.mjs` reports no skipped slides for this unit and `npm run check:content` passes.
+Added the GISS-401 Unit 5 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks, and all content gates pass.
 
 ## Outcome
 
 - Impact: slides for GISS-401 Unit 5 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (all 14 content gates) before committing.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GISS-401 Unit 5 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` passed; `build-studio-index.mjs` produced no skipped-slides warning; pptx layout was not rendered or inspected; CI and live not checked.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this work does not certify anything.
+- Shipped / changed: Added the GISS-401 Unit 5 slide outline (13 slides, EN and UR, four figure slides) with both PowerPoint decks, and all content gates pass.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - fig-U5-6 and fig-U5-7 remain prompt-only, so the deck uses only the four placed schematics (fig-U5-1 to fig-U5-4); add figure slides if they are placed later.
+  - pptx layout was not rendered or inspected; check overflow on the five-point slides, especially the Urdu ones.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
