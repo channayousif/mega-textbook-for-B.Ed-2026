@@ -1,0 +1,227 @@
+{
+  "course": "GICP-400",
+  "unit": 7,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Education for Ideology and the Constitution",
+    "ur": "نظریہ اور آئین کے لیے تعلیم"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 7",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 7"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 7.1: Education, citizenship and the teacher",
+        "ur": "موضوع 7.1: تعلیم، شہریت اور استاد"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "How a value reaches the classroom",
+        "ur": "آئینی قدر کلاس روم تک کیسے پہنچتی ہے"
+      },
+      "figure": "/img/figures/gicp-400/unit-07/fig-U7-1",
+      "caption": {
+        "en": "A constitutional value travels through a lesson, an activity, reflection and whole-school practice, and the practice feeds back into the value.",
+        "ur": "آئینی قدر درس، سرگرمی، تامل اور پورے اسکول کے طریقۂ کار سے گزرتی ہے، اور طریقۂ کار اس قدر کو واپس مضبوط کرتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Civic education",
+        "ur": "شہری تعلیم"
+      },
+      "points": {
+        "en": [
+          "Prepares pupils for the everyday work of citizenship",
+          "It is not only about elections",
+          "Knowledge, skills, values and dispositions need one another",
+          "Rote transmission produces passive citizenship"
+        ],
+        "ur": [
+          "طلبہ کو شہریت کے روزمرہ کام کے لیے تیار کرتی ہے",
+          "یہ صرف انتخابات کے بارے میں نہیں ہے",
+          "معلومات، مہارتیں، اقدار اور مزاج ایک دوسرے پر منحصر ہیں",
+          "رٹا لگانے کی منتقلی غیر فعال شہریت پیدا کرتی ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "From memorising to using",
+        "ur": "رٹا لگانے سے استعمال تک"
+      },
+      "points": {
+        "en": [
+          "The active lesson teaches the same facts as the passive one",
+          "It also builds civic skills and civic agency",
+          "Pupils use local government, not just name it"
+        ],
+        "ur": [
+          "فعال سبق وہی حقائق سکھاتا ہے جو غیر فعال سبق",
+          "یہ شہری مہارتوں اور شہری کارکردگی کو بھی بناتا ہے",
+          "طلبہ مقامی حکومت کو صرف نام بتانے کے بجائے استعمال کرتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "National integration",
+        "ur": "قومی یکجہتی"
+      },
+      "points": {
+        "en": [
+          "Brings diverse groups into one community of equal citizens",
+          "It does not mean making everyone identical",
+          "Assimilation gives up identity; integration keeps it",
+          "Pakistan's answer is unity in diversity: one citizenship, many cultures"
+        ],
+        "ur": [
+          "مختلف گروہوں کو برابر شہریوں کی ایک برادری میں پروتی ہے",
+          "اس کا مطلب سب کو ایک جیسا بنانا نہیں",
+          "ہم آہنگی میں شناخت چھوڑی جاتی ہے، یکجہتی میں برقرار رکھی جاتی ہے",
+          "پاکستان کا جواب تنوع میں وحدت ہے: ایک شہریت، کئی ثقافتیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Unity in diversity",
+        "ur": "تنوع میں وحدت"
+      },
+      "figure": "/img/figures/gicp-400/unit-07/fig-U7-3",
+      "caption": {
+        "en": "National integration rests on shared constitutional values, respect for many languages, the provinces in one federation, and the school's daily inclusion.",
+        "ur": "قومی یکجہتی مشترکہ آئینی اقدار، کئی زبانوں کے احترام، ایک وفاق کے صوبوں اور اسکول کی روزمرہ شمولیت پر قائم ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "The Constitution and integration",
+        "ur": "آئین اور قومی یکجہتی"
+      },
+      "points": {
+        "en": [
+          "Article 28 protects the right to preserve distinct languages and cultures",
+          "Article 33 discourages parochial and provincial prejudices",
+          "Article 251 balances the national language with provincial languages"
+        ],
+        "ur": [
+          "آرٹیکل 28 مخصوص زبانوں اور ثقافتوں کو برقرار رکھنے کے حق کی حفاظت کرتا ہے",
+          "آرٹیکل 33 علاقائی اور صوبائی تعصب کو ہٹاتا ہے",
+          "آرٹیکل 251 قومی زبان اور صوبائی زبانوں میں توازن رکھتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Schools that build integration",
+        "ur": "یکجہتی بنانے والے اسکول"
+      },
+      "points": {
+        "en": [
+          "Teach Urdu as a shared medium and respect mother tongues",
+          "Present every province's heritage with dignity",
+          "Let pupils from different backgrounds work together"
+        ],
+        "ur": [
+          "اردو کو مشترکہ ذریعہ کے طور پر سکھاتے اور مادری زبانوں کا احترام کرتے ہیں",
+          "ہر صوبے کی وراثت کو وقار کے ساتھ پیش کرتے ہیں",
+          "مختلف پس منظر کے طلبہ کو مل کر کام کرنے دیتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Teacher responsibilities",
+        "ur": "استاد کی ذمہ داریاں"
+      },
+      "figure": "/img/figures/gicp-400/unit-07/fig-U7-2",
+      "caption": {
+        "en": "Five teacher responsibilities for civic education, from teaching the Constitution and rights to staying fair and non-partisan.",
+        "ur": "شہری تعلیم کے لیے استاد کی پانچ ذمہ داریاں، آئین اور حقوق سکھانے سے لے کر منصفانہ اور غیر جانبدار رہنے تک۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "The teacher as a civic actor",
+        "ur": "استاد شہری کارکن کے طور پر"
+      },
+      "points": {
+        "en": [
+          "The teacher is not a neutral technician who only delivers a syllabus",
+          "Collaborative, reflective classrooms let pupils live democratic values",
+          "Teaching the Constitution is not partisan politics"
+        ],
+        "ur": [
+          "استاد صرف نصاب پہنچانے والا غیر جانبدار ٹیکنیکی شخص نہیں",
+          "اشتراکی اور تاملی کلاس روم میں طلبہ جمہوری اقدار کو عملاً جیتے ہیں",
+          "آئین سکھانا جماعتی سیاست نہیں ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Limits of the teacher's role",
+        "ur": "استاد کے کردار کی حدود"
+      },
+      "points": {
+        "en": [
+          "Be fair and non-partisan",
+          "Present the Constitution as it is",
+          "Welcome honest questions and answer with evidence",
+          "Teach citizens, not supporters"
+        ],
+        "ur": [
+          "منصفانہ اور غیر جانبدار رہیں",
+          "آئین کو اسی طرح پیش کریں جیسا ہے",
+          "سچے سوال کا خیرمقدم کریں اور شواہد سے جواب دیں",
+          "شہری سکھائیں، حامی نہ بنائیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Education, citizenship and the teacher",
+        "ur": "تعلیم، شہریت اور استاد"
+      },
+      "points": {
+        "en": [
+          "Civic education prepares pupils for everyday citizenship",
+          "Integration is unity in diversity, not uniformity",
+          "Teachers carry this responsibility in the daily classroom"
+        ],
+        "ur": [
+          "شہری تعلیم طلبہ کو روزمرہ شہریت کے لیے تیار کرتی ہے",
+          "یکجہتی تنوع میں وحدت ہے، یکسانیت نہیں",
+          "استاد یہ ذمہ داری روزمرہ کلاس روم میں اٹھاتے ہیں"
+        ]
+      }
+    }
+  ]
+}
