@@ -1,0 +1,302 @@
+{
+  "course": "GICP-400",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Constitutional Crises and the Making of the 1973 Constitution",
+    "ur": "آئینی بحران اور 1973 کے آئین کی تشکیل"
+  },
+  "subtitle": {
+    "en": "GICP-400 Ideology and Constitution of Pakistan, Unit 4",
+    "ur": "GICP-400 نظریہ اور آئینِ پاکستان، یونٹ 4"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 4.1: Martial laws and constitutional breakdowns",
+        "ur": "موضوع 4.1: مارشل لا کے ادوار اور آئینی تعطل"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Four interruptions and stages of return",
+        "ur": "چار تعطلات اور بحالی کے مراحل"
+      },
+      "figure": "/img/figures/gicp-400/unit-04/fig-U4-1",
+      "caption": {
+        "en": "Each interruption was followed by stages of return, not by one date of full restoration.",
+        "ur": "ہر تعطل کے بعد بحالی مرحلوں میں ہوئی، مکمل بحالی کی کوئی ایک تاریخ نہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Martial law and the interruptions",
+        "ur": "مارشل لا اور آئینی تعطلات"
+      },
+      "points": {
+        "en": [
+          "Martial law: military authority displaces ordinary civilian constitutional government",
+          "Soldiers helping civilian authorities in a flood are not martial law",
+          "The main interruptions began in 1958, 1969, 1977 and 1999",
+          "To judge a claim about rights, name the period, the restriction and the remedy"
+        ],
+        "ur": [
+          "مارشل لا (martial law): فوجی اقتدار عام سویلین آئینی حکومت کی جگہ لے لیتا ہے",
+          "سیلاب میں سویلین حکام کی مدد کرنے والے فوجی مارشل لا نہیں",
+          "بڑے تعطلات 1958، 1969، 1977 اور 1999 میں شروع ہوئے",
+          "حقوق سے متعلق دعویٰ پرکھنے کے لیے دور، پابندی اور قانونی چارہ بتائیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Abrogation and abeyance",
+        "ur": "تنسیخ اور التوا"
+      },
+      "points": {
+        "en": [
+          "Abrogation sets a constitution aside as the governing framework",
+          "Abeyance stops normal operation without permanently replacing the text",
+          "The 1956 and 1962 constitutions were abrogated",
+          "The 1973 framework was held in abeyance, then revived with changes",
+          "A lawful change of Prime Minister is not a constitutional breakdown"
+        ],
+        "ur": [
+          "تنسیخ (abrogation): آئین کو حکمرانی کے ڈھانچے کے طور پر ختم کر دینا",
+          "التوا (abeyance): آئین ختم کیے بغیر اس کا معمول کا نفاذ روک دینا",
+          "1956 اور 1962 کے آئین منسوخ کیے گئے",
+          "1973 کا ڈھانچہ التوا میں رہا، پھر ترامیم کے ساتھ بحال ہوا",
+          "وزیر اعظم کی قانونی تبدیلی آئینی تعطل نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Restoring democracy",
+        "ur": "جمہوریت کی بحالی"
+      },
+      "points": {
+        "en": [
+          "Restoration rebuilds government accountable to the people",
+          "Elections are essential, but one election date does not settle it",
+          "Ask who governs, whether parties can act and whether courts can check",
+          "Recovery comes in stages: after 1977, in 1985 and then 1988",
+          "Civilian rule does not by itself make every decision democratic"
+        ],
+        "ur": [
+          "بحالی کا مطلب عوام کو جوابدہ حکومت دوبارہ قائم کرنا ہے",
+          "انتخابات ضروری ہیں، مگر صرف انتخاب کی تاریخ سے فیصلہ نہیں ہوتا",
+          "پوچھیں: حکومت کون کرتا ہے، کیا جماعتیں آزاد ہیں اور عدالتیں روک لگا سکتی ہیں",
+          "بحالی مرحلوں میں ہوتی ہے: 1977 کے بعد 1985 اور پھر 1988",
+          "سویلین حکومت ہونے سے ہر فیصلہ خود بخود جمہوری نہیں ہو جاتا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 4.2: Making the 1973 Constitution",
+        "ur": "موضوع 4.2: 1973 کے آئین کی تشکیل"
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "From interim settlement to commencement",
+        "ur": "عبوری تصفیے سے نفاذ تک"
+      },
+      "figure": "/img/figures/gicp-400/unit-04/fig-U4-3",
+      "caption": {
+        "en": "Interim settlement, committee draft, passage, authentication and commencement are separate steps.",
+        "ur": "عبوری تصفیہ، کمیٹی کا مسودہ، منظوری، توثیق اور نفاذ الگ الگ مرحلے ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Crisis and interim settlement",
+        "ur": "بحران اور عبوری بندوبست"
+      },
+      "points": {
+        "en": [
+          "In 1971 war followed a failed transfer of power, and Bangladesh emerged",
+          "The new settlement had to decide who governs and how provinces take part",
+          "An interim constitution gave temporary rules; martial law ended in April 1972",
+          "A compromise means accepting common rules despite continuing differences"
+        ],
+        "ur": [
+          "اقتدار کی منتقلی نہ ہونے کے بعد 1971 کی جنگ ہوئی اور بنگلہ دیش بنا",
+          "نئے تصفیے کو طے کرنا تھا کہ حکومت کون کرے گا اور صوبے کیسے شریک ہوں گے",
+          "عبوری آئین نے عارضی قواعد دیے؛ اپریل 1972 میں مارشل لا ختم ہوا",
+          "آئینی سمجھوتہ: اختلافات کے باوجود مشترکہ قواعد قبول کرنا"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Drafting and the new framework",
+        "ur": "تدوین اور نیا ڈھانچہ"
+      },
+      "points": {
+        "en": [
+          "A committee formed in April 1972 presented its draft on 31 December 1972",
+          "Passed 10 April, authenticated 12 April, in force 14 August 1973",
+          "The framework is federal and parliamentary, with two Houses",
+          "The Prime Minister heads government; the Cabinet answers to the National Assembly",
+          "The Senate gives provinces a voice beside the population-based assembly"
+        ],
+        "ur": [
+          "اپریل 1972 میں بنی کمیٹی نے 31 دسمبر 1972 کو مسودہ پیش کیا",
+          "10 اپریل منظوری، 12 اپریل توثیق، 14 اگست 1973 سے نفاذ",
+          "وفاقی پارلیمانی نظام، جس میں دو ایوان ہیں",
+          "وزیر اعظم حکومت کا سربراہ ہے؛ کابینہ قومی اسمبلی کو جوابدہ ہے",
+          "سینیٹ آبادی پر مبنی اسمبلی کے ساتھ صوبوں کو آواز دیتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Islamic provisions within the wider design",
+        "ur": "وسیع تر آئینی خاکے میں اسلامی دفعات"
+      },
+      "figure": "/img/figures/gicp-400/unit-04/fig-U4-4",
+      "caption": {
+        "en": "Islamic commitments sit beside representative institutions and citizenship safeguards.",
+        "ur": "اسلامی وعدے نمائندہ اداروں اور شہریت کے تحفظات کے ساتھ موجود ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Reading the Islamic provisions",
+        "ur": "اسلامی دفعات کا مطالعہ"
+      },
+      "points": {
+        "en": [
+          "Article 2 makes Islam the state religion; Article 227 concerns laws and Islam",
+          "The Council of Islamic Ideology advises; it does not replace Parliament",
+          "Articles 20, 22 and 25 protect religious freedom and equality",
+          "The Federal Shariat Court came in 1980 and Article 2A in 1985",
+          "Read each provision with its place, its duty and its date of entry"
+        ],
+        "ur": [
+          "دفعہ 2: اسلام مملکتی مذہب؛ دفعہ 227: قوانین کی اسلام سے مطابقت",
+          "اسلامی نظریاتی کونسل مشورہ دیتی ہے، پارلیمنٹ کی جگہ نہیں لیتی",
+          "دفعات 20، 22 اور 25 مذہبی آزادی اور برابری کا تحفظ کرتی ہیں",
+          "وفاقی شرعی عدالت 1980 میں اور دفعہ 2A سنہ 1985 میں آئی",
+          "ہر دفعہ کا مقام، ذمہ داری اور شامل ہونے کی تاریخ دیکھیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 4.3: Pakistan's constitutions in historical perspective",
+        "ur": "موضوع 4.3: تاریخی تناظر میں پاکستان کے دساتیر"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Three constitutions, three histories",
+        "ur": "تین آئین، تین تاریخیں"
+      },
+      "points": {
+        "en": [
+          "1956: parliamentary, one chamber, abrogated in 1958",
+          "1962: presidential, one chamber, abrogated in 1969",
+          "1973: parliamentary, two Houses, revived after interruptions and amended",
+          "Survival of the 1973 text does not mean it operated without interruption",
+          "Design and politics may both help explain survival; test each with evidence"
+        ],
+        "ur": [
+          "1956: پارلیمانی، ایک ایوان، 1958 میں منسوخ",
+          "1962: صدارتی، ایک ایوان، 1969 میں منسوخ",
+          "1973: پارلیمانی، دو ایوان، تعطلات کے بعد بحال اور ترمیم شدہ",
+          "1973 کے آئین کی بقا کا مطلب بلا تعطل نفاذ نہیں",
+          "آئینی ساخت اور سیاسی حالات، دونوں وضاحتوں کو شواہد پر پرکھیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Text, institutions and practice",
+        "ur": "متن، ادارے اور عملی صورتحال"
+      },
+      "figure": "/img/figures/gicp-400/unit-04/fig-U4-6",
+      "caption": {
+        "en": "A written commitment, the responsible institutions and practice each need their own evidence.",
+        "ur": "تحریری وعدہ، ذمہ دار ادارے اور عملی صورتحال، ہر ایک کے لیے الگ ثبوت چاہیے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Testing implementation",
+        "ur": "عمل درآمد کی جانچ"
+      },
+      "points": {
+        "en": [
+          "Text: who has a power or a right, and with what limits",
+          "Institutions: which bodies are responsible and by what procedures",
+          "Practice: what actually happens in a particular period or case",
+          "Article 25A on free education was added in 2010, not in 1973",
+          "A promise on paper alone does not show that it is fulfilled"
+        ],
+        "ur": [
+          "متن (text): اختیار یا حق کس کا ہے اور اس کی حدیں کیا ہیں",
+          "ادارے (institutions): کون ذمہ دار ہے اور کس طریقہ کار سے",
+          "عملی صورتحال (practice): کسی خاص دور یا معاملے میں درحقیقت کیا ہوتا ہے",
+          "مفت تعلیم کی دفعہ 25A سنہ 2010 میں شامل ہوئی، 1973 میں نہیں",
+          "صرف تحریری وعدہ یہ ثابت نہیں کرتا کہ اسے پورا کیا گیا"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "What to carry into class",
+        "ur": "جماعت کے لیے اہم باتیں"
+      },
+      "points": {
+        "en": [
+          "Separate who governs, which text operates and who can check power",
+          "Distinguish abrogation from abeyance, using dates",
+          "Attach an action and a version to every constitutional date and article",
+          "Survival and uninterrupted operation are different achievements",
+          "State what the evidence supports and where it stops"
+        ],
+        "ur": [
+          "الگ الگ پوچھیں: حکومت کس کی، کون سا متن نافذ، اقتدار پر نظر کون رکھے",
+          "تاریخوں کے ساتھ تنسیخ اور التوا میں فرق کریں",
+          "ہر آئینی تاریخ کے ساتھ اقدام اور ہر دفعہ کے ساتھ ایڈیشن بتائیں",
+          "بقا اور بلا تعطل نفاذ دو الگ کامیابیاں ہیں",
+          "بتائیں کہ شواہد کیا ثابت کرتے ہیں اور کہاں تک"
+        ]
+      }
+    }
+  ]
+}
