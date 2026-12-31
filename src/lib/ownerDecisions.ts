@@ -209,6 +209,7 @@ export function commandPreview(action: Action, form: FormState, item: QueueItem)
     case 'social_post':
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
     case 'crosspost':
+      if (d.drafts) return 'crew drafts-done';
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'crew_question':
       return `${d.id} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;

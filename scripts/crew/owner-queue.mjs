@@ -40,7 +40,7 @@ function shotRows(s, locale) {
   return (s?.shots ?? []).map((sh, i) => ({ n: sh.n, beat: sh.beat, visual: sh.visual, line: narration[i] ?? '' }));
 }
 
-function teaserScriptItem(key, { teaserItem, script, shaOf }) {
+function teaserScriptItem(key, { teaserItem, script, shaOf, voided = false }) {
   const item = teaserItem(key);
   const id = key.replace(/-(ur|en)$/, '');
   const s = script(id);
@@ -48,7 +48,8 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
   return {
     item_key: `teaser-script:${key}`, kind: 'teaser_script',
     title: `Teaser script: ${s?.title?.en ?? course(key)}`,
-    summary: 'Approve the script before any Veo credits are spent, or reject it with what must change.',
+    summary: voided ? 'You approved an earlier version and the script has changed since, so that approval no longer counts. Read it again, then approve or reject it.'
+      : 'Approve the script before any Veo credits are spent, or reject it with what must change.',
     details: {
       key, locale, recipe: s?.recipe ? `${s.recipe.name}@${s.recipe.version}` : null,
       qg0: item?.gates?.qg0?.verdict ?? null,
@@ -57,7 +58,8 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
       sources: s?.sources ?? [],
     },
     links: [{ label: 'Script file', url: `https://github.com/channayousif/mega-textbook-for-B.Ed-2026/blob/main/specs/studio/teasers/${id}.json` }],
-    actions: ACTIONS.teaser_script,
+    // Past `scripted` the crew must rehash a changed script first; approve and reject would both be refused.
+    actions: voided && item?.state !== 'scripted' ? [] : ACTIONS.teaser_script,
     digest: shaOf(id) ?? 'missing',
     waiting_since: item?.history?.at(-1)?.at ?? null,
   };
@@ -177,6 +179,55 @@ function questionItem(d) {
   };
 }
 
+/** A video that stopped on a choice only the owner can make: the ledger says so at the start of its `blocked` text. */
+export const RULING_RE = /^\s*(owner decision|waiting on owner)\s*[:,-]?\s*/i;
+function rulingItem(key, name, item) {
+  return {
+    item_key: `ruling:${key}`, kind: 'crew_question',
+    title: `Your choice: ${name}`,
+    summary: `${oneLine(item.blocked).replace(RULING_RE, '')} Answer with: crew note ${key}: <your choice>`,
+    details: { id: key, question: oneLine(item.blocked), options: [] },
+    links: [], actions: [], digest: sha([key, item.blocked]),
+    waiting_since: item.history?.at(-1)?.at ?? null,
+  };
+}
+const rulingItems = (teasers, ledgers) => [
+  ...teasers.filter((i) => RULING_RE.test(i.blocked ?? '')).map((i) => rulingItem(i.key, `Short ${course(i.key)}`, i)),
+  ...ledgers.flatMap((L) => (L.items ?? []).filter((i) => RULING_RE.test(i.blocked ?? '')).map((i) => rulingItem(`${L.course.toLowerCase()}-${Number(L.unit)}-${i.key}`, `${L.course.toUpperCase()} Unit ${Number(L.unit)}, ${i.title ?? i.key}`, i))),
+];
+
+/** Steps of a content pack that only the owner can do, after its three gates (packNeeds `steps`). */
+const PACK_STEP = {
+  qa: ['Final check', 'Check the finished pack against the list on the Content packs page, then tell the crew'],
+  publish: ['Publish', 'Every file of the pack is ready. Say when it may go out, or what must change'],
+  learn: ['Results', 'Read how the pack did and tell the crew what to change next time'],
+};
+function packStepItem(s) {
+  const ref = `${s.course.toLowerCase()}-${s.unit}-${s.topic}`;
+  const [title, what] = PACK_STEP[s.stage];
+  return {
+    item_key: `pack-${s.stage}:${ref}`, kind: 'pack_gate',
+    title: `${title}: ${s.course.toUpperCase()} ${s.unit}.${s.topic}${s.title ? ` ${s.title}` : ''}`,
+    summary: `${what}: crew note ${ref} <your answer>`,
+    details: { course: s.course.toLowerCase(), unit: s.unit, topic: s.topic, gate: s.stage, note: s.note ?? '' },
+    links: [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
+    actions: [], digest: sha([ref, s.stage, s.note ?? '']), waiting_since: null,
+  };
+}
+
+/** TikTok's API only saves a draft in the app. Nothing tells us when the owner posts one, so the owner clears the list. */
+export const openDrafts = (crossposts) => crossposts.filter((x) => x.platforms?.tiktok?.state === 'draft' && !x.platforms.tiktok.cleared_at);
+function draftsItem(list) {
+  return {
+    item_key: 'tiktok-drafts', kind: 'crosspost',
+    title: `TikTok drafts: ${list.length}`,
+    summary: 'These Shorts wait as drafts in the TikTok app inbox. Post the ones you want there, then press the button to clear this list. The button posts nothing.',
+    details: { count: list.length, drafts: list.map((x) => ({ title: x.title, youtube_id: x.youtube_id })) },
+    links: [], actions: ['post'], digest: sha(list.map((x) => [x.key, x.platforms.tiktok.at ?? ''])),
+    waiting_since: list.map((x) => x.platforms.tiktok.at).filter(Boolean).sort()[0] ?? null,
+  };
+}
+
 const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make' };
 function packGateItem(g) {
   const ref = `${g.course.toUpperCase()} ${g.unit}.${g.topic}`;
@@ -211,25 +262,31 @@ function g3Item(units) {
  * @param {(key: string) => object|undefined} p.teaserItem   teaser ledger item by key
  * @param {(id: string) => object|undefined} p.script        teaser script by id
  * @param {(id: string) => string|undefined} p.shaOf         current script sha256
+ * @param {object[]} [p.teasers]      every teaser ledger item, to find the ones that need a ruling
  * @param {(course: string, unit: number) => object|undefined} p.studioLedger
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
  * @param {(unitKey: string) => Record<string, string>} [p.studioAsked]  remake notes not yet done, by item key
  * @param {object[]} [p.external]  items from decisions-sources.json, already through externalItems()
  */
-export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}), external = [] }) {
+export function buildOwnerQueue({ board, decisions, teasers = [], teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}), external = [] }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
     ...(owner.scripts ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf })),
+    ...(owner.voided ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf, voided: true })),
     ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem, script })),
     ...watch.map((k) => studioUnitItem(k, { studioLedger, studioAsked })),
     ...studioProgressItems(studioLedgers, watch, studioAsked),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
     ...(decisions?.items ?? []).filter((d) => d.status === 'open').map(questionItem),
+    ...rulingItems(teasers, studioLedgers),
+    ...(board?.packs?.steps ?? []).filter((s) => PACK_STEP[s.stage]).map(packStepItem),
     ...(board?.packs?.gates ?? []).filter((g) => g.sha).map(packGateItem),
     ...crossposts.filter((x) => x.state === 'proposed' && x.digest).map(crosspostItem),
   ];
+  const drafts = openDrafts(crossposts);
+  if (drafts.length) items.push(draftsItem(drafts));
   const g3 = board?.awaitingG3?.units ?? [];
   if (g3.length) items.push(g3Item(g3));
   items.push(...external);
@@ -239,7 +296,7 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
 const oneLine = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 
 /** Prefixes of the crew's own item keys: a source may not use one. */
-export const CORE_PREFIXES = ['teaser-script', 'short', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'pack-script', 'pack-cuts', 'pack-shorts', 'g3'];
+export const CORE_PREFIXES = ['teaser-script', 'short', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'ruling', 'pack-script', 'pack-cuts', 'pack-shorts', 'pack-qa', 'pack-publish', 'pack-learn', 'g3'];
 export const SOURCE_PREFIX_RE = /^[a-z][a-z0-9]{1,19}$/;
 
 /**
@@ -328,6 +385,7 @@ export function commandFor(decision, item) {
       if (!/^[\w-]+$/.test(d.id)) throw new Error(`bad post id ${d.id}`);
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
     case 'crosspost':
+      if (item.item_key === 'tiktok-drafts') return 'crew drafts-done';
       if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(d.key)) throw new Error(`bad cross-post key ${d.key}`);
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'pack_gate': {

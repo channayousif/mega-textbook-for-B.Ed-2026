@@ -56,6 +56,17 @@ export function send(text, { urgent = false, media = null, dryRun = false } = {}
   return delivered;
 }
 
+/** One channel, no fallback: the daily message goes to both and repeats only the one that failed. True when it arrived. */
+export function sendTo(channel, text) {
+  const o = owner();
+  const [target, size] = { discord: [`channel:${o.discordChannel}`, 1900], whatsapp: [o.whatsapp, 3500] }[channel];
+  for (const part of chunks(text, size)) {
+    const r = openclaw(['message', 'send', '--channel', channel, '--target', target, '-m', part]);
+    if (!r.ok) { console.error(`notify ${channel} failed: ${r.err.slice(-300)}`); return false; }
+  }
+  return true;
+}
+
 /**
  * Answer in the place the owner asked: a Discord DM, the WhatsApp chat, or the channel.
  * Falls back to the normal channel route when that target fails.

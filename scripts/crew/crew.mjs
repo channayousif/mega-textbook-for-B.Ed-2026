@@ -7,7 +7,7 @@
  *   node scripts/crew/crew.mjs status               write and print BOARD.md
  *   node scripts/crew/crew.mjs retire [--dry-run]   delete Paperclip branches replaced by merged salvage PRs
  *   node scripts/crew/crew.mjs cmd "<owner message>"  apply one owner command now and print the reply
- *   node scripts/crew/crew.mjs digest               send the daily digest to the owner
+ *   node scripts/crew/crew.mjs digest               send the daily message to the owner now (daily.mjs)
  *   node scripts/crew/crew.mjs add <course> <unit> <stage> [--branch b] [--pr n] [--task "..."]
  *   node scripts/crew/crew.mjs ask "<question>" [--options "a|b"] [--job id]
  *   node scripts/crew/crew.mjs health [worker ok|down|cooling]
@@ -42,7 +42,7 @@ import { noteIdle, exceptionLines, healthAfterSuccess } from './idle.mjs';
 import { outside as envelopeOutside, envelopeWhy, ownWork } from './envelope.mjs';
 import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
 import { checkoutFacts, checkoutLine } from './checkout.mjs';
-import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
+import { metrics as crewMetrics, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
@@ -55,6 +55,8 @@ import { parseMaxArgs, startMax, stopMax, expireMax, parallelLimit, waivedFamili
 import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { DECISIONS_URL } from './links.mjs';
+import { readWaiting, waitingLine } from './waiting.mjs';
+import { run as dailyMessage } from './daily.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
 import { loadPackage } from '../media/lecture/youtube-package.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
@@ -373,13 +375,13 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   board.media = { on: control.media === 'on', owner: { ...owner, watch: studio.owner.watch }, at: now() };
   board.studio = { on: control.studio === 'on', watch: studio.owner.watch, candidates: studioCandidates.length, ledgers: units.length, at: now() };
   const before = added.length;
-  if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
+  if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, { ...(j.plan ? { plan: true } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
   const packs = packLedgers();
   let pk = packNeeds(packs, load('media').approvals ?? {});
   if (control.packs === 'on' && rampPacks(pk.gates)) pk = packNeeds(packs, load('media').approvals ?? {});
-  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, at: now() };
+  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, steps: pk.steps, at: now() };
   if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, progress: j.progress, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
@@ -1925,7 +1927,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -2010,6 +2012,10 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       if (!/^(teaser|studio|pack|lecture):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
       const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), v === 'crosspost' ? 'approve' : 'reject', key, ...(v === 'crosspost' ? [] : note), '--via', via], { encoding: 'utf8' });
       return (r.stdout || r.stderr || `crossposts gave no output`).trim();
+    }
+    if (v === 'drafts-done') {
+      const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), 'drafts-done'], { encoding: 'utf8' });
+      return r.status === 0 ? r.stdout.trim() : refuse((r.stderr || 'crossposts gave no output').trim());
     }
     if (v === 'refresh') return refreshCommand(arg, control);
     if (v === 'flashcards') return flashcardsCommand(arg, control);
@@ -2101,7 +2107,7 @@ function statusText(board, health, decisions, control = load('control')) {
     `Media: ${board.media?.on ? 'on' : 'off'}; waiting on you: ${board.media ? ownerLine(board.media.owner) : 'not planned yet'}`,
     `Social updates: ${board.social?.on ? 'on' : 'off'}; waiting on you: ${board.social?.owner ? socialOwnerLine(board.social.owner) : 'nothing'}`,
     ...(red.length ? [`Needs a fix: ${red.join(', ')}`] : []),
-    `Needs you: ${open.join(' | ') || 'nothing'}${open.length ? ` (decide on the Decisions page: ${DECISIONS_URL})` : ''}`,
+    `Needs you: ${waitingLine(readWaiting())}`, ...open,
     ...(control.priority?.length ? [`Priority: ${control.priority.join(' > ')}`] : [])].join('\n');
 }
 
@@ -2156,29 +2162,6 @@ ${rows.map((j) => `| ${j.id} | ${j.stage} | ${j.status} | ${j.worker || ''} | ${
   writeFileSync(join(STATE_DIR, 'BOARD.md'), md);
   console.log(md);
   return md;
-}
-
-function digest() {
-  const board = load('board');
-  const health = load('health');
-  const since = Date.now() - 864e5;
-  const recent = board.jobs.filter((j) => (j.history || []).map(historyEntry).some((h) => Date.parse(h.slice(0, 24)) > since && /merged|done on/.test(h)));
-  const stall = load('control').launchStall;
-  const text = `📘 Crew daily digest ${now().slice(0, 10)}
-${summaryLine(board, health)}${stall ? `\n⚠️ ${stallLine(stall)}` : ''}
-Last 24 h: ${recent.length ? recent.map((j) => `${j.id}${j.prNumber ? ` #${j.prNumber}` : ''} (${j.status})`).join(', ') : 'nothing finished'}
-Needs you: ${load('decisions').items.filter((d) => d.status === 'open').map((d) => d.id).join(', ') || 'nothing'}
-Awaiting your G3 sign-off: ${g3Line(board)}
-Weekly maintenance: ${maintenanceLine(board)}
-Intelligence: ${intelLine(board)}`;
-  const ex = exceptionLines(health, board, (stage) => STAGES[stage]?.chain);
-  send([text, ex.cooling, ex.stuck, metricsLine(crewMetrics(board, load('decisions'))), rampDigest(since)].filter(Boolean).join('\n'), { dryRun: DRY });
-}
-
-/** The digest line for items the crew accepted under the gate ramp in the last 24 h, so the owner can look at any of them. */
-function rampDigest(since) {
-  const auto = (load('media').approvals?.gateLog ?? []).filter((e) => e.by === 'auto' && Date.parse(e.at) > since);
-  return auto.length ? `Accepted by the crew under ${RULING} (sampled gates): ${auto.map((e) => `${e.key} ${RAMP[e.gate].label}`).join(', ')}. Send any back with \`crew gate-miss <gate> <key> <note>\`.` : '';
 }
 
 // ---------------------------------------------------------------- self-maintenance and intelligence
@@ -2417,7 +2400,7 @@ else if (cmd === 'cmd') {
     save('handled', handled);
   }
 }
-else if (cmd === 'digest') digest();
+else if (cmd === 'digest') await dailyMessage({ dry: DRY });
 else if (cmd === 'notify') send(rest.join(' '), { urgent: flag('urgent'), dryRun: DRY });
 else if (cmd === 'ask') { const d = load('decisions'); ask(d, rest.join(' '), (opt('options') || 'yes|no').split('|'), { job: opt('job') }); if (!DRY) save('decisions', d); }
 else if (cmd === 'add') {

@@ -299,7 +299,11 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       if (!KEY_RE.test(key ?? '')) throw new Error('give a cross-post key (see list)');
       change((s) => decide(s, key, cmd, { note: rest.filter((x, i) => rest[i - 1] !== '--via' && x !== '--via').join(' '), via: opt('--via') ?? 'cli', now }));
       console.log(cmd === 'approve' ? `approved ${key}: posted one platform at a time, at least 5 h apart` : `rejected ${key}`);
+    } else if (cmd === 'drafts-done') {
+      let n = 0;
+      change((s) => { for (const i of Object.values(s.items)) { const t = i.platforms?.tiktok; if (t?.state === 'draft' && !t.cleared_at) { t.cleared_at = now; n += 1; } } return s; });
+      console.log(`cleared ${n} TikTok draft(s) from the list; nothing was posted`);
     } else if (cmd === 'run') console.log(await run({ dry: process.argv.includes('--dry-run') }));
-    else throw new Error('usage: crossposts.mjs sync | list [--all] | approve <key> | reject <key> <note> | run [--dry-run]');
+    else throw new Error('usage: crossposts.mjs sync | list [--all] | approve <key> | reject <key> <note> | drafts-done | run [--dry-run]');
   } catch (e) { console.error(`crossposts: ${e.message}`); process.exit(1); }
 }
