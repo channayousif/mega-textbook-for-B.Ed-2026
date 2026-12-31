@@ -258,6 +258,11 @@ one failure recurred 25 times before a person found it.
 
 The owner's one-page sheet, with every command and console page: [`ops/OWNER-PROMPTS.md`](../OWNER-PROMPTS.md).
 
+The **Processes page** (`/app/admin/processes`, Feature 042) shows every scheduled job with its last run, next run and state. The
+list is `ops/processes.json`; private jobs are in `~/.crew/mega-book/processes-private.json`. **A new step in `tick.sh` or a new
+crontab line needs an entry there**: the crew tests fail without the first, and the page shows the second as a failure.
+`node scripts/crew/processes.mjs` prints the same rows.
+
 Every decision below can also be made on the **Decisions page** (`/app/admin/decisions`, Feature 035):
 it lists what waits on the owner with the script lines, review notes and YouTube links, and its
 buttons queue the same command. `scripts/crew/decisions-sync.mjs` (run by `tick.sh` with the

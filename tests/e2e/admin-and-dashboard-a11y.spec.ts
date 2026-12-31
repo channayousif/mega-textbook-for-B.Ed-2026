@@ -54,6 +54,18 @@ test('admin can reach the landing page and inspect selected records', async ({ p
     const decisionsAudit = await new AxeBuilder({ page }).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
     expect(decisionsAudit.violations).toEqual([]);
 
+    // Feature 042: the Processes page, in English and on a phone in Urdu.
+    for (const [path, title, size] of [['/app/admin/processes', 'Processes', { width: 1280, height: 800 }], ['/ur/app/admin/processes', 'تمام کام', { width: 360, height: 780 }]] as const) {
+      await page.setViewportSize(size);
+      await page.goto(path);
+      await expect(page.getByRole('heading', { name: title, level: 1 })).toBeVisible();
+      await expect(page.locator('.app-page-body')).not.toContainText(/Loading\.|لوڈ ہو رہا ہے۔/);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
+      const processesAudit = await new AxeBuilder({ page }).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
+      expect(processesAudit.violations).toEqual([]);
+    }
+    await page.setViewportSize({ width: 1280, height: 720 });
+
     await page.goto('/ur/app/admin/');
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
     await expect(page.locator('h1')).toContainText('منتظم');
