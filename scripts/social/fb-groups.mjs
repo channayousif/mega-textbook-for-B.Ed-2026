@@ -6,6 +6,7 @@
  *   node scripts/social/fb-groups.mjs list [--all]         the list, with suggestions
  *   node scripts/social/fb-groups.mjs use  <n> [<n> ...]   the owner's choice, in this order
  *   node scripts/social/fb-groups.mjs skip <n> [<n> ...]   not these
+ *   node scripts/social/fb-groups.mjs as <name>            the Facebook profile that posts, as Facebook writes it
  *   node scripts/social/fb-groups.mjs next <key>           open the next group with the text filled in, and stop
  *   node scripts/social/fb-groups.mjs done <key>           the owner pressed Post
  *   node scripts/social/fb-groups.mjs pass <key> <why>     not in this group
@@ -17,7 +18,7 @@
  * that sends. It reads the names and links on the joined-groups page and the post box, nothing else.
  *
  * Each group gets a video once (action ledger), one at a time, five a day over all videos and an hour apart (pacing
- * `social.facebook-group`), and no wording twice on a day. The texts are `group_texts` in youtube.json, under the
+ * `social.facebook-group`), and no wording twice on a day. Nothing is filled in when another profile is active. The texts are `group_texts` in youtube.json, under the
  * owner's `crew publish lecture-...`. The group list is private: ~/.config/mega-book/facebook-groups.json, never in
  * git, and no group name goes into a commit, a pull request or a work record.
  */
@@ -31,7 +32,7 @@ import { withLock } from '../media/ledger.mjs';
 const KIND = 'fb-group';
 const CHANNEL = 'social.facebook-group';
 export const GROUPS_FILE = () => process.env.FB_GROUPS_FILE || join(homedir(), '.config', 'mega-book', 'facebook-groups.json');
-const EMPTY = { groups: [], pending: null, passed: {}, warning: null };
+const EMPTY = { as: null, groups: [], pending: null, passed: {}, warning: null };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const flat = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const pktDay = (ms) => new Date(ms + 5 * 3600e3).toISOString().slice(0, 10);
@@ -101,6 +102,9 @@ export function fbProblem({ url = '', password = false, dialog = '' }) {
   return null;
 }
 
+/** Whether the open post box belongs to this profile: its name stands alone on a line, above the text. Pure. */
+export const postsAs = (dialog, name) => Boolean(flat(name)) && String(dialog ?? '').split('\n').some((l) => flat(l) === flat(name));
+
 // ------------------------------------------------------------ state of one video
 
 const shared = (key, id) => { const r = get(actionId(KIND, `${key}:${id}`)); return r?.state === 'done' ? r : null; };
@@ -137,6 +141,7 @@ export function markPassed(key, why) {
 export function plan(key, texts, { s = readGroups(), nowMs = Date.now() } = {}) {
   if (s.warning) return { stop: `stopped since ${s.warning.at}: ${s.warning.why}. The owner says when to go on (resume)` };
   if (s.pending) return { stop: `a prepared post is still open (${s.pending.key}); record it with done or pass first` };
+  if (!s.as) return { stop: 'the profile that posts is not set (as <name>)' };
   if (!s.groups.some((g) => g.use === true)) return { stop: 'no group is chosen yet (read, list, use)' };
   const group = nextGroup(s.groups, stateOf(s, key));
   if (!group) return { stop: 'every chosen group has had this video' };
@@ -193,7 +198,7 @@ async function next(k) {
   await pace(CHANNEL);
   const release = chromeLock(CDP); let page; let open = false;
   try {
-    const { group, text, stop } = plan(k, p.yt.group_texts); // the wait for the browser may have been long
+    const s = readGroups(); const { group, text, stop } = plan(k, p.yt.group_texts, { s }); // the wait for the browser may have been long
     if (stop) return stop;
     const words = p.yt.group_texts[text];
     page = await openPage(group.url); await sleep(9000); await check(page, Handoff);
@@ -203,6 +208,7 @@ async function next(k) {
     await page.press(box, { nth: 1 }); await sleep(2500); await check(page, Handoff);
     const FIELD = 'all.filter((e)=>e.isContentEditable&&e.getAttribute("role")==="textbox"&&e.closest("[role=dialog]")&&vis(e))[0]';
     if (!await page.ev(`const f=${FIELD};if(!f)return false;f.focus();return true`)) throw new Handoff('the post box did not open');
+    if (!postsAs(await page.ev(`return ${FIELD}.closest("[role=dialog]").innerText`), s.as)) throw new Handoff(`Facebook is not switched to "${s.as}"; switch the profile and run next again. Nothing was filled in`);
     if (flat(await page.ev(`return ${FIELD}.innerText`))) throw new Handoff('the post box already holds a text; look at it first');
     await page.type(words); await sleep(6000); await check(page, Handoff);
     if (flat(await page.ev(`return (${FIELD}||{}).innerText||''`)) !== flat(words)) throw new Handoff('the post box does not hold the approved text; do not send it');
@@ -219,12 +225,13 @@ async function main([cmd, ...a]) {
   if (cmd === 'read') return read();
   if (cmd === 'list') return readGroups().groups.map((g, i) => ({ g, n: i + 1 })).filter(({ g }) => a.includes('--all') || g.use || (g.use === null && looksLikeTeachers(g.name))).map(({ g, n }) => `${String(n).padStart(3)} ${g.use === true ? `use ${g.order}` : g.use === false ? 'skip' : looksLikeTeachers(g.name) ? 'suggested' : '-'}  ${g.name}  ${g.url}`).join('\n') || 'the list is empty (read)';
   if (cmd === 'use' || cmd === 'skip') { if (!a.length) throw new Error(`usage: fb-groups.mjs ${cmd} <n> ...`); changeGroups((s) => { s.groups = choose(s.groups, a.map(Number), cmd === 'use'); }); return `${cmd}: ${a.length} group(s)`; }
+  if (cmd === 'as') { const name = flat(a.join(' ')); if (!name) throw new Error('usage: fb-groups.mjs as <name>'); changeGroups((s) => { s.as = name; }); return `posts go out as "${name}"`; }
   if (cmd === 'resume') { changeGroups((s) => { s.warning = null; }); return 'going on'; }
   if (cmd === 'next') return next(await lecture());
   if (cmd === 'done') { const { paceRecord } = await import('../media/pacing.mjs'); return `recorded: shared in "${markDone(await lecture(), { record: () => paceRecord(CHANNEL) })}"`; }
   if (cmd === 'pass') return `passed over "${markPassed(await lecture(), a.slice(1).join(' '))}"`;
   if (cmd === 'status') return groupLines(await lecture()).join('\n');
-  throw new Error('usage: fb-groups.mjs read | list [--all] | use <n>... | skip <n>... | next|done|status <key> | pass <key> <why> | resume');
+  throw new Error('usage: fb-groups.mjs read | list [--all] | use <n>... | skip <n>... | as <name> | next|done|status <key> | pass <key> <why> | resume');
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
