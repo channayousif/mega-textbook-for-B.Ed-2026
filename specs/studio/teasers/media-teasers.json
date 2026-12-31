@@ -7188,6 +7188,147 @@
       "by": "claude",
       "notes": "Wrong dress against the approved cast: the featured girl pupil has uncovered hair with braids and the dupatta on the shoulders for the whole shot. Speech matches the line; no text, map, flag or camera marks. Retake needed."
      }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-31T16:04:57.514Z",
+     "artifact_id": "fab25890-1bdd-477a-bd27-385912cfc86e",
+     "media_id": "fab25890-1bdd-477a-bd27-385912cfc86e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-7-t1.mp4",
+     "sha256": "74f63e71547f18aa7ed469fedd41a25878026a5f21e05df158f35a42e5dc6447",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اب گھنٹی بچتی ہے اور بچے بغیر کہے گروپس بنا لیتے ہیں وقت کس کا بچا؟ آپ کا",
+      "missing": [
+       "بجتی"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells bajti as bachti by sound). Girl pupils have dupattas over their hair, teacher teal with white dupatta; no text, map, flag or camera marks. Notes: bell held up at the start, pupils walk into two groups of about four from above."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-31T16:12:32.392Z",
+     "artifact_id": "caea1f31-2742-43a0-8d22-dfdf7517752b",
+     "media_id": "caea1f31-2742-43a0-8d22-dfdf7517752b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-8-t1.mp4",
+     "sha256": "f4f06dd01d79000152aa64523a867fd195dccf3daa6c5536c70fed42dd2dde67",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "طریقہ جب عادت بن جائے تو وہ روٹین ہے یعنی معمول روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface in the last frames: REC dot, 8K label and viewfinder corner brackets. Speech matches the line."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2026-12-31T16:19:47.210Z",
+     "artifact_id": "2444e97e-f83b-4342-bce5-ba85f1dd0314",
+     "media_id": "2444e97e-f83b-4342-bce5-ba85f1dd0314",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t2.mp4",
+     "sha256": "aea6d5d9f943bfea5adb95ab7d50d390fdfa84dc3e8553395353cad50fe326a0",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے؟ سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface (REC dot, viewfinder corner brackets) in every frame and the girl pupil has uncovered braids. Speech matches the line."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2026-12-31T16:32:32.712Z",
+     "artifact_id": "4d622009-630f-4324-be76-73d6c64b6d54",
+     "media_id": "4d622009-630f-4324-be76-73d6c64b6d54",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-8-t2.mp4",
+     "sha256": "c56c7acc597581a13a06c6e6fe7875f9e0b4825f1906eb12f61b986069f8bbcf",
+     "source": "recovered",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "طریقہ جب عادت بن جائے تو وہ روٹین ہے یعنی معمول روز ایک تیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells teacher as teechar). Teacher teal with white dupatta over hair, girl pupils covered; no text, map, flag or camera marks. Notes: only about five pupils seated rather than eight; bell on the bench at the start."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 3,
+     "at": "2026-12-31T16:35:18.247Z",
+     "artifact_id": "fb1d7ec3-b612-4eb4-a095-47656ef66574",
+     "media_id": "fb1d7ec3-b612-4eb4-a095-47656ef66574",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t3.mp4",
+     "sha256": "593d60c82caf778d3e8bd3a494a18049933fc113ec1883e08ad2367c61d24629",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress against the approved cast: the featured girl pupil has uncovered hair in braids, no dupatta, for the whole shot. No camera marks; speech matches (Step 4 spoken as four). Third take, retake limit reached."
+     }
     }
    ],
    "history": [
@@ -7229,7 +7370,8 @@
      "at": "2026-12-27T19:50:46.982Z"
     }
    ],
-   "script_sha256": "b6e072f5e375dfb4d4f68e2a71c19abedf99ff2122d2e1f1096be9ecca711a5b"
+   "script_sha256": "b6e072f5e375dfb4d4f68e2a71c19abedf99ff2122d2e1f1096be9ecca711a5b",
+   "blocked": "Shot 6: three takes all failed (take 1 and 3 uncovered girl braids, take 2 drawn REC overlay plus braids); retake limit reached. Owner to decide: change shot 6 (dress line, or a boy/teacher-only framing) or accept a take. Shots 1-5, 7, 8 have passing takes."
   },
   {
    "key": "licence-d-ur",
