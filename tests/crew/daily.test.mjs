@@ -64,6 +64,12 @@ test('a script the owner rejected is redrafted after two earlier rounds', () => 
   assert.equal(roundLoops(merged, undefined, now), true, 'without a rejection the guard still holds');
 });
 
+test('clips go on after two rounds only when a take or the script changed', () => {
+  const need = (clips, sha = 'x') => teaserNeeds({ courses: [{ code: 'LICENCE-D' }], items: { 'licence-d-ur': { key: 'licence-d-ur', state: 'script-approved', script_sha256: sha, clips, gates: { script: { verdict: 'approve', by: 'owner' } } } }, shaOf: () => sha }).jobs[0].progress;
+  const merged = [{ progress: need([]) }, { progress: need([1]), readyAt: new Date(now).toISOString() }];
+  assert.equal(roundLoops(merged, need([1]), now), true); assert.equal(roundLoops(merged, need([1, 2]), now), false); assert.equal(roundLoops(merged, need([1], 'y'), now), false);
+});
+
 test('the saved list keeps first dates, and a missing or old list is never "nothing"', () => {
   const file = join(dir, 'q.json');
   saveWaiting(queue(), { file, at: '2026-12-30T00:00:00Z' }); saveWaiting(queue(), { file, at: '2026-12-31T04:00:00Z' });

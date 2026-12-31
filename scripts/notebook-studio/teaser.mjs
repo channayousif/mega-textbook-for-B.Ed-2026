@@ -150,7 +150,9 @@ export function recordClip(ledger, key, shot, clip, now = new Date(), { currentS
   if (!['script-approved', 'clips-generated'].includes(item.state)) throw new Error(`${key}: clips are recorded only after script approval (state ${item.state})`);
   if (currentSha && item.script_sha256 !== currentSha) throw new Error(`${key}: the script changed after the owner approved it (sha ${item.script_sha256?.slice(0, 12)} approved, ${currentSha.slice(0, 12)} now); it needs a new approval`);
   const takes = item.clips.filter((c) => c.shot === shot).length;
-  if (takes > MAX_RETAKES) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${MAX_RETAKES + 1} (first take + ${MAX_RETAKES} retakes)`);
+  // A crop of an earlier take spends nothing; past the limit it still needs the owner's word (LICENCE-D shot 1, 2026-12-31).
+  const ownerCrop = clip.crop_of && clip.credits === 0 && clip.allowed_by === 'owner';
+  if (takes > MAX_RETAKES && !ownerCrop) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${MAX_RETAKES + 1} (first take + ${MAX_RETAKES} retakes)`);
   for (const f of ['artifact_id', 'model', 'credits']) if (clip[f] == null) throw new Error(`clip record needs ${f}`);
   const rec = { shot, take: takes + 1, at: now.toISOString(), ...clip };
   item.clips.push(rec);
