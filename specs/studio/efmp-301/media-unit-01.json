@@ -3,7 +3,7 @@
  "unit": 1,
  "items": [
   {
-   "state": "approved",
+   "state": "public",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -94,6 +94,10 @@
     {
      "state": "approved",
      "at": "2026-12-31T15:33:57.493Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-31T15:34:12.133Z"
     }
    ],
    "topic": 1,
@@ -111,7 +115,8 @@
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4",
    "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4.thumb.jpg",
    "youtube_id": "HVlPRAdqfU4",
-   "uploaded_at": "2026-12-26T14:12:00Z"
+   "uploaded_at": "2026-12-26T14:12:00Z",
+   "published_at": "2026-12-31T15:34:12Z"
   },
   {
    "state": "approved",
