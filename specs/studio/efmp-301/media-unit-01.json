@@ -3,7 +3,7 @@
  "unit": 1,
  "items": [
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -50,6 +50,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-26",
      "notes": "HVlPRAdqfU4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -84,6 +90,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-26T14:16:22.374Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.493Z"
     }
    ],
    "topic": 1,
@@ -104,7 +114,7 @@
    "uploaded_at": "2026-12-26T14:12:00Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -151,6 +161,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-29",
      "notes": "Sp9DifxfN7o is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -185,6 +201,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-28T19:10:51.784Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.650Z"
     }
    ],
    "topic": 1,
@@ -205,7 +225,7 @@
    "uploaded_at": "2026-12-28T19:10:47Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -252,6 +272,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-28",
      "notes": "5JDMhotD-cs is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist (PLBPGR4jAnhh4)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -286,6 +312,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-28T00:37:06.112Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.811Z"
     }
    ],
    "topic": 2,
@@ -306,7 +336,7 @@
    "uploaded_at": "2026-12-27T23:38:00Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -353,6 +383,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-28",
      "notes": "rC5JvlNKfFk is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist PLZVdgN09a2qs."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -387,6 +423,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-28T21:40:57.783Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.970Z"
     }
    ],
    "topic": 2,
@@ -407,7 +447,7 @@
    "uploaded_at": "2026-12-28T21:40:36Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -454,6 +494,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-28",
      "notes": "jUQJjR7NUu4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -488,6 +534,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-28T03:04:08.497Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.280Z"
     }
    ],
    "topic": 3,
@@ -508,7 +558,7 @@
    "uploaded_at": "2026-12-28T03:03:50Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -555,6 +605,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-29",
      "notes": "V3LRVPsJSoA is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLH7WvExVOw8U success; upload-done added it to the EFMP-301 Urdu playlist PLZVdgN09a2qs. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -589,6 +645,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-29T00:23:10.660Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.490Z"
     }
    ],
    "topic": 3,
@@ -609,7 +669,7 @@
    "uploaded_at": "2026-12-29T00:21:21Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -656,6 +716,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-29",
      "notes": "CFBluSErPV0 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -690,6 +756,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-29T02:20:09.554Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.641Z"
     }
    ],
    "topic": 4,
@@ -710,7 +780,7 @@
    "uploaded_at": "2026-12-29T02:18:28Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -757,6 +827,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-30",
      "notes": "UhlB7UqUyaQ is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLH7WvExVOw8U success; upload-done added it to the EFMP-301 Urdu playlist PLZVdgN09a2qs. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -791,6 +867,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-29T19:03:43.063Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.810Z"
     }
    ],
    "topic": 4,
@@ -811,7 +891,7 @@
    "uploaded_at": "2026-12-29T19:03:25Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -863,6 +943,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-12-28",
      "notes": "_N94Y-dpai8 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLBPGR4jAnhh4 (EFMP-301 English course playlist)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -897,6 +983,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-28T01:47:49.252Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:59.032Z"
     }
    ],
    "topic": 1,
@@ -916,7 +1006,7 @@
    "uploaded_at": "2026-12-28T01:47:00Z"
   },
   {
-   "state": "qa3-pass",
+   "state": "approved",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -968,6 +1058,12 @@
      "by": "Claude QG3 list_videos check",
      "date": "2026-12-29",
      "notes": "Private, on channel textbookdotcomdotpk, in EFMP-301 Urdu playlist, thumbnail and synthetic-media disclosure set. Embed check not run in crew job."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1002,6 +1098,10 @@
     {
      "state": "qa3-pass",
      "at": "2026-12-29T20:34:55.919Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:59.211Z"
     }
    ],
    "topic": 1,
