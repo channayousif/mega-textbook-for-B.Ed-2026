@@ -14,7 +14,7 @@ links:
   spec: specs/042-process-control/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1436
 files:
   - scripts/crew/owner-queue.mjs
   - scripts/crew/waiting.mjs
