@@ -119,7 +119,7 @@
    "published_at": "2026-12-31T15:34:12Z"
   },
   {
-   "state": "approved",
+   "state": "public",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -210,6 +210,10 @@
     {
      "state": "approved",
      "at": "2026-12-31T15:33:57.650Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-31T17:49:34.108Z"
     }
    ],
    "topic": 1,
@@ -227,7 +231,8 @@
    "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4",
    "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4.thumb.jpg",
    "youtube_id": "Sp9DifxfN7o",
-   "uploaded_at": "2026-12-28T19:10:47Z"
+   "uploaded_at": "2026-12-28T19:10:47Z",
+   "published_at": "2026-12-31T17:49:33Z"
   },
   {
    "state": "approved",
