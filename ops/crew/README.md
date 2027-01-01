@@ -278,6 +278,13 @@ fails is tried again at the next ticks, three times in all. A `blocked` note tha
 "Waiting on owner:" puts the video on the list; any other `blocked` note counts as a failure on the Processes page.
 `crew drafts-done` clears the TikTok drafts from the list; it posts nothing.
 
+**Nothing without a button** (owner, 2027-01-01): an item that asks for something has its answer on the page; one with nothing to press
+stands under "In progress" and is not counted. A finished content pack is watched there: `scripts/media/pack/preview.mjs next` (run by
+`tick.sh` in the background) puts small copies in the private `lecture-previews` bucket and deletes them after the decision, which runs
+`crew approve-pack <course> <unit> <topic> qa` or `reject-pack`. The yes is recorded in `qa.json`; it uploads and publishes nothing. A
+Study Studio item blocked with "Waiting on owner:" offers *try again* or *leave it out* (`crew answer-studio`), so write that text for
+the owner: what they must do, in plain words.
+
 **One weekly yes** (`scripts/crew/weekly.mjs`, D-2026-0124): from Saturday 09:00 to the end of Sunday PKT the page shows the plan for
 the coming week, frozen in `~/.crew/mega-book/weekly.json`. The owner unticks what should not go and approves once; the page records one
 decision per item, tied to the version shown. Videos get a planned day (one a day from Monday, 17:00; cross-posts 18:00) and their row

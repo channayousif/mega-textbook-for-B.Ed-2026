@@ -20,7 +20,7 @@ export function readWaiting(file = FILE()) { return existsSync(file) ? JSON.pars
 export function saveWaiting(queue, { file = FILE(), at = new Date().toISOString(), planned = {}, week = null } = {}) {
   let before = {};
   try { before = Object.fromEntries((readWaiting(file)?.items ?? []).map((i) => [i.item_key, i.since])); } catch { /* a broken file is replaced */ }
-  const items = queue.map((i) => ({ item_key: i.item_key, kind: i.kind, title: i.title, count: Number(i.details?.count) || 1, group: i.kind === 'external' ? i.details?.group ?? null : null, since: i.waiting_since ?? before[i.item_key] ?? at, ...(planned[i.item_key] ? { planned: planned[i.item_key] } : {}) }));
+  const items = queue.map((i) => ({ item_key: i.item_key, kind: i.kind, title: i.title, count: Number(i.details?.count) || 1, group: i.kind === 'external' ? i.details?.group ?? null : null, since: i.waiting_since ?? before[i.item_key] ?? at, ...(i.kind === 'pack_gate' && !i.actions?.length ? { info: true } : {}), ...(planned[i.item_key] ? { planned: planned[i.item_key] } : {}) }));
   writeFileSync(`${file}.tmp`, `${JSON.stringify({ at, ...(week ? { week } : {}), items }, null, 1)}\n`, { mode: 0o600 });
   renameSync(`${file}.tmp`, file);
 }
@@ -31,8 +31,8 @@ const NAMES = {
   social_post: ['social post', 'social posts'], crosspost: ['cross-post', 'cross-posts'], crew_question: ['question', 'questions'],
   pack_gate: ['content pack', 'content packs'], g3: ['G3 sign-off', 'G3 sign-offs'],
 };
-/** The items that ask for something, oldest first. One with a planned time has its yes already. Pure. */
-export const asking = (w) => (w?.items ?? []).filter((i) => i.kind !== 'studio_progress' && !i.planned).sort((a, b) => String(a.since).localeCompare(String(b.since)));
+/** The items that ask for something, oldest first. One with a planned time has its yes already; `info` has nothing to press. Pure. */
+export const asking = (w) => (w?.items ?? []).filter((i) => i.kind !== 'studio_progress' && !i.planned && !i.info).sort((a, b) => String(a.since).localeCompare(String(b.since)));
 
 /** "2 scripts, 1 question, 76 G3 sign-offs". TikTok drafts are named apart from cross-posts. Pure. */
 export function waitingCounts(w) {
