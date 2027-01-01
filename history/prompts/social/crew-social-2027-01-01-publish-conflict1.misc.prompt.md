@@ -16,7 +16,9 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/general/crew-social-2027-01-01-publish.misc.prompt.md
  - history/prompts/social/crew-social-2027-01-01-publish-conflict1.misc.prompt.md
+ - history/prompts/social/crew-social-2027-01-01-publish.misc.prompt.md
  - specs/social/updates.json
 tests:
  - npm run check:content
@@ -48,26 +50,26 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 4. Optional, just before it: up to 3 lines `CREW-HANDOFF: <note>` for facts the next job on this unit needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.
 
+
 ## Response snapshot
 
-Merged origin/main into crew/social-2027-01-01-publish, resolving the specs/social/updates.json conflict by keeping the branch's published 2027-01-01-feature record (state posted, approval and platform permalinks) on top of everything main carried, and left all 14 content gates green.
+Merged origin/main and resolved the specs/social/updates.json conflict by retaining main's entry fields plus this branch's posted 2027-01-01 feature record, with all 14 content gates passing.
 
 ## Outcome
 
 - Impact: fix for SOCIAL Unit 1011 by claude_crew (attempt 1).
 - Tests: npm run check:content passed in the job worktree before the PR was opened.
-- Files: 2 file(s), listed above.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Merged origin/main into crew/social-2027-01-01-publish, resolving the specs/social/updates.json conflict by keeping the branch's published 2027-01-01-feature record (state posted, approval and platform permalinks) on top of everything main carried, and left all 14 content gates green.
+- Shipped / changed: Merged origin/main and resolved the specs/social/updates.json conflict by retaining main's entry fields plus this branch's posted 2027-01-01 feature record, with all 14 content gates passing.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `2027-01-01-feature` is recorded as posted with Facebook, Instagram and LinkedIn permalinks; do not re-publish it.
-  - main's copy of the same entry was only the earlier draft state, so the merge keeps the branch's richer posted record.
+  - `2027-01-01-feature` is recorded as posted with all three permalinks; do not re-publish it. Main's copy of the same entry was only the draft state, so the merged record is the branch's richer one.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
