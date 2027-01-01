@@ -152,7 +152,9 @@ export function recordClip(ledger, key, shot, clip, now = new Date(), { currentS
   const takes = item.clips.filter((c) => c.shot === shot).length;
   // A crop of an earlier take spends nothing; past the limit it still needs the owner's word (LICENCE-D shot 1, 2026-12-31).
   const ownerCrop = clip.crop_of && clip.credits === 0 && clip.allowed_by === 'owner';
-  if (takes > MAX_RETAKES && !ownerCrop) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${MAX_RETAKES + 1} (first take + ${MAX_RETAKES} retakes)`);
+  // `extra_takes` on the item holds takes the owner allowed past the limit: { "<shot>": { n, by: "owner", ref } } (LICENCE-C shot 6, C-052).
+  const extra = item.extra_takes?.[shot]; const limit = MAX_RETAKES + 1 + (extra?.by === 'owner' ? extra.n : 0);
+  if (takes >= limit && !ownerCrop) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${limit} (first take + ${MAX_RETAKES} retakes${limit > MAX_RETAKES + 1 ? ` + ${extra.n} the owner allowed` : ''})`);
   for (const f of ['artifact_id', 'model', 'credits']) if (clip[f] == null) throw new Error(`clip record needs ${f}`);
   const rec = { shot, take: takes + 1, at: now.toISOString(), ...clip };
   item.clips.push(rec);

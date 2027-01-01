@@ -5766,3 +5766,18 @@ account that repeats the same content at a low rate too.
 
 **Limits:** the group list is private and stays outside git. The script reads the joined-groups page and the post box only. After a Facebook
 warning it stops until the owner says to go on.
+
+---
+
+## D-2026-0125 - Reports, group posts and the daily look start now
+
+**Date:** 2027-01-01. **Decided by:** the owner (board-direct), in answer to three questions and by approving the plan.
+
+**Decision:**
+1. The last two steps of Feature 042 (T005 and T006) start now. This lifts "the owner uses each step before the next one starts" for these two.
+2. Two Facebook group posts are prepared a day, at 15:30 and 20:00 PKT. **The owner presses Post**, as in D-2026-0123.
+3. The crew looks at one red or blocked item a day. It may open a fix pull request, which another model family reviews under the normal CI and
+   merge rules. If only the owner can settle the item, it asks one question.
+
+**Limits:** the posting hours of D-2026-0100 stay as they are, so the slots are 15:30 and 20:00 and not the 13:00 first offered. The daily look never
+approves, publishes, or unblocks an item that waits for an owner ruling.

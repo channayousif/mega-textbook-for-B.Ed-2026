@@ -17,6 +17,12 @@ export function wrap(text, budget, maxLines = 3) {
 }
 
 
+/** The first [size, budget, maxLines] step at which the whole text fits, so nothing is cut; the last step if none does. */
+export function fitSteps(text, steps) {
+  const step = steps.find(([, budget, max]) => wrap(text, budget, 99).length <= max) ?? steps.at(-1);
+  return { size: step[0], lines: wrap(text, step[1], step[2]) };
+}
+
 // librsvg/Pango lose the space on the far (left) side of an English run inside an Urdu line, so
 // "Educational Psychology بتاتی" rendered as "بتاتیEducational", and a run split by wrapping lost it
 // too. Fix: keep each English run on one line (NBSP between its words) and wrap it in an LTR

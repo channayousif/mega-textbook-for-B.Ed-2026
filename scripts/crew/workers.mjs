@@ -328,8 +328,9 @@ export const QUOTA_RE = /rate.?limit|quota|usage limit|session limit|weekly limi
  * 2026-W52 M1 (digest 2026-12-25 C1): Opencode's retired-model refusal
  * ("ProviderModelNotFoundError: Model not found: opencode/subq-savant-1.4-free") did not match, so
  * every opencode_subq launch burned an attempt instead of cooling the worker and refunding it.
+ * 2026-12-30: qwen's "[API Error: 403 Access to model denied..." used up the last attempt of gnas-301-u01-studio_media-r4.
  */
-export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelnotfounderror|model not found:/i;
+export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelnotfounderror|model not found:|access to model denied/i;
 
 /**
  * An exhausted IMAGE quota (agy's Gemini image model), reported by scripts/generate-illustration.mjs
