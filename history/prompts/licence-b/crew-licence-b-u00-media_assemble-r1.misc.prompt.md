@@ -1,26 +1,25 @@
 ---
 id: crew-licence-b-u00-media_assemble-r1
-title: crew media_assemble LICENCE-B unit 0 (retry after the text-fit fix)
+title: crew media_assemble LICENCE-B unit 0
 stage: misc
 date: 2027-01-01
 surface: agent
-model: claude
+model: claude_crew
 feature: licence-b
 branch: crew/licence-b-u00-media_assemble-r1
 user: crew
 command: crew media_assemble
-labels: ["crew", "claude", "media_assemble"]
+labels: ["crew", "claude_crew", "media_assemble"]
 links:
-  spec: specs/studio/teasers/licence-b.json
+  spec: specs/content/licence-b/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
- - specs/studio/teasers/media-teasers.json
  - history/prompts/licence-b/crew-licence-b-u00-media_assemble-r1.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
- - scripts/heavy.sh node scripts/notebook-studio/media-qa.mjs ~/studio-media/teasers/licence-b/ur/teaser.mp4 --kind short --stage encoded
 ---
 
 ## Prompt
@@ -59,33 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (licence-b-u00-teaser_clips, teaser_clips, claude) gflow 0.106.0 cannot create new Flow projects (UiSelectorDriftError), so a new teaser id will fail the same way until it is fixed.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Re-assembled the licence-b-ur teaser from the ledger's chosen takes (shot 1 take 3 cropped, shots 2 to 8 take 1) with the fixed text-fit code, passed QG1 encoded (45.6 s, 1080x1920, -15.7 LUFS, -3.1 dBTP), checked eleven frames plus the end card and thumbnail at phone size, and advanced the ledger from assembled to qa-pass. The upload-intent call held on the paced youtube.upload hourly cap, so nothing was uploaded and the item stays at qa-pass for the next run.
+Re-assembled licence-b-ur, recorded QG1 pass and advanced its ledger item to qa-pass; the private upload was held by the youtube.upload hourly pacing cap until 2027-01-01T18:45:08.597Z.
 
 ## Outcome
 
-- Impact: media_assemble for LICENCE-B Unit 0 by claude (retry r1). The licence-b-ur teaser is re-assembled with the fixed hook, end card and thumbnail layouts and sits at qa-pass, waiting for the upload pacing window.
-- Tests: media-qa short/encoded PASS; npm run check:content run in the job worktree; upload-intent returned hold (exit 4) at 2027-01-01T18:45:08.597Z.
+- Impact: media_assemble for LICENCE-B Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: the crew relaunches this job after the upload hold resets.
-- Reflection: the re-assembled output from the fixed teaser@6 assembler no longer clips the hook, end card or thumbnail badge.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: licence-b-ur advanced assembled -> qa-pass; teaser.mp4 re-assembled from shot 1 take 3 and shots 2-8 take 1; QG1, end card, thumbnail and phone-size preview checked.
-- Checked (local / CI / live, or "not checked"): local QG1 encoded pass and frame review done; upload not done (youtube.upload hourly cap hold until 2027-01-01T18:45:08.597Z); not checked on YouTube.
-- Decisions the team must respect: every upload stays privacy_status private; only the owner's crew publish may make it public (FR-013).
-- Pending / next owner: next media_assemble run retries upload-intent for licence-b-ur, then upload_video, update_video (playlist PLCJn7gAoYIJs and thumbnail), advance uploaded-private, QG3 and qa3-pass; owner spot-check pending.
-- Paperclip issues affected: none.
+- Shipped / changed: Re-assembled licence-b-ur, recorded QG1 pass and advanced its ledger item to qa-pass; the private upload was held by the youtube.upload hourly pacing cap until 2027-01-01T18:45:08.597Z.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - MEDIA-HOLD: quota until 2027-01-01T18:45:08.597Z - youtube.upload hourly cap of 1 reached.
-  - At spot-check, the owner should listen to "Step four" in shot 7 (whisper heard it as "Step por").
-  - No shot has layout pip (recipe teaser@6), so no pip screenshots were needed.
+  - next `media_assemble` run continues at qa-pass: `upload-intent licence-b-ur --title "بچہ کہے مجھے پروا نہیں؟ وہ سست نہیں، ڈرا ہوا ہے | ٹیچنگ لائسنس #Shorts"`, then `upload_video`, `update_video` (playlist PLCJn7gAoYIJs + thumbnail), advance uploaded-private, QG3 and qa3-pass.
+  - at spot-check the owner should listen to "Step four" in shot 7 (whisper heard "Step por").
+  - `~/studio-media/teasers/licence-b/ur/teaser.mp4` was re-assembled today from the chosen takes with the fixed hook, end card and thumbnail layouts; no pip shots (recipe teaser@6).
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none (the earlier clipped-text block was already fixed on main in 90c80bb44)
-- Graders run and results (PASS/FAIL): media-qa short encoded PASS; check:content PASS
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
