@@ -126,7 +126,7 @@ const OPTION_TEXT: Record<string, string> = {
 export const optionText = (o: string): string => OPTION_TEXT[o] ?? o.replace(/-/g, ' ');
 
 /** Gates decided on their own page, next to the files. */
-export const decidedElsewhere = (i: QueueItem): boolean => i.kind === 'g3' || (i.kind === 'pack_gate' && i.details.gate !== 'qa');
+export const decidedElsewhere = (i: QueueItem): boolean => i.kind === 'g3' || (i.kind === 'pack_gate' && !['qa', 'publish'].includes(i.details.gate));
 
 /**
  * The page's two halves: what the owner can act on, and what is only shown. An item with nothing to press is never
