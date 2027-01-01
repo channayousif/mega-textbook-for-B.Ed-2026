@@ -5986,11 +5986,17 @@
    "id": "guhq-400",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [
@@ -6294,6 +6300,10 @@
      "state": "scripted",
      "at": "2027-01-01T03:36:21.019Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T17:32:43.953Z"
     }
    ],
    "script_sha256": "e6009a3816d64b782b3f02d433ecb7d5b1ae9a994f35ddaab73b030c8af58634"
