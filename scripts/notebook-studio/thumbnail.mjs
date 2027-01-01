@@ -79,7 +79,7 @@ const LABELS = {
 export function fitHook(hook, { locale, aspect }) {
   const ur = locale === 'ur';
   const src = ur ? bidiUr(hook) : String(hook);
-  const steps = aspect === 'portrait' ? [[124, 11], [108, 13], [92, 16]] : [[92, 15], [80, 18], [68, 21]];
+  const steps = aspect === 'portrait' ? [[124, 11], [108, 13], [92, 16], [78, 19], [66, 23]] : [[92, 15], [80, 18], [68, 21]];
   for (const [size, budget] of steps) {
     const lines = wrap(src, ur ? budget : Math.round(budget * 1.15), 9);
     if (lines.length <= (aspect === 'portrait' ? 3 : 2)) return { lines, size };
@@ -118,9 +118,15 @@ export function thumbnailSvg({ hook, badge, kind = 'video', locale = 'ur', aspec
   const pad = portrait ? 60 : 36;
   const ribbonW = ur ? 230 : 250;
   const ribbon = `<g transform="translate(${ur ? pad : w - pad - ribbonW} ${pad})"><rect width="${ribbonW}" height="${portrait ? 96 : 70}" rx="14" fill="${BRAND.amber}"/><text x="${ribbonW / 2}" y="${portrait ? (ur ? 66 : 63) : (ur ? 48 : 47)}" font-size="${portrait ? (ur ? 44 : 40) : (ur ? 34 : 32)}" font-weight="800" fill="${BRAND.teal}" text-anchor="middle"${dir} font-family="${font}">${rtl(L.free)}</text></g>`;
-  const badgeText = `${badge} · ${L.kinds[kind]}`;
-  const badgeW = Math.min(w - ribbonW - pad * 3, (portrait ? 26 : 20) * [...badgeText].length + 60);
-  const badgeEl = `<g transform="translate(${ur ? w - pad - badgeW : pad} ${pad})"><rect width="${badgeW}" height="${portrait ? 96 : 70}" rx="14" fill="${BRAND.teal}" fill-opacity="0.92" stroke="${BRAND.amber}" stroke-width="3"/><text x="${badgeW / 2}" y="${portrait ? (ur ? 66 : 62) : (ur ? 48 : 46)}" font-size="${portrait ? (ur ? 38 : 36) : (ur ? 30 : 28)}" font-weight="700" fill="${BRAND.paper}" text-anchor="middle"${dir} font-family="${font}">${rtl(ur ? bidiUr(badgeText) : badgeText)}</text></g>`;
+  // A badge too long for its box loses the kind, then gets smaller type, so it never runs into the ribbon.
+  const badgeMax = w - ribbonW - pad * 3;
+  const badgeBase = portrait ? (ur ? 38 : 36) : (ur ? 30 : 28);
+  const badgeFit = (s) => Math.floor((badgeMax - 40) / ((ur ? 0.4 : 0.62) * [...s].length));
+  const full = `${badge} · ${L.kinds[kind]}`;
+  const badgeText = badgeFit(full) >= badgeBase ? full : badge;
+  const badgeSize = Math.min(badgeBase, badgeFit(badgeText));
+  const badgeW = Math.min(badgeMax, (portrait ? 26 : 20) * [...badgeText].length + 60);
+  const badgeEl = `<g transform="translate(${ur ? w - pad - badgeW : pad} ${pad})"><rect width="${badgeW}" height="${portrait ? 96 : 70}" rx="14" fill="${BRAND.teal}" fill-opacity="0.92" stroke="${BRAND.amber}" stroke-width="3"/><text x="${badgeW / 2}" y="${portrait ? (ur ? 66 : 62) : (ur ? 48 : 46)}" font-size="${badgeSize}" font-weight="700" fill="${BRAND.paper}" text-anchor="middle"${dir} font-family="${font}">${rtl(ur ? bidiUr(badgeText) : badgeText)}</text></g>`;
   const ctaLabel = kind === 'audio' ? L.listen : L.watch;
   const pillH = portrait ? 130 : 88;
   const pillW = portrait ? 520 : 330;

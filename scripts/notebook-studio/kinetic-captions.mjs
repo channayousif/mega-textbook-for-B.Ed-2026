@@ -3,6 +3,7 @@
 // ffmpeg through one concat input per segment (one input per word would queue every frame in memory,
 // see the note on buildFilter).
 import { BRAND } from '../media/brand.mjs';
+import { wrap } from './text-layout.mjs';
 
 export const W = 1080;
 export const BAND = { y: 1120, h: 400 }; // captions: inside the safe zone, clear of the bottom 400 px
@@ -175,14 +176,15 @@ export function stateSvg(words, group, active, pop, { size = 96 } = {}) {
 
 /** The big on-screen hook (3 to 6 words, frame 0 to HOOK_SECONDS): capitals, amber, heavy outline. */
 export function hookSvg(text) {
-  const words = String(text).trim().toUpperCase().split(/\s+/).filter(Boolean);
-  const lines = [];
-  let cur = '';
-  for (const w of words) {
-    if (cur && (cur + ' ' + w).length > 11) { lines.push(cur); cur = w; } else cur = cur ? `${cur} ${w}` : w;
-  }
-  if (cur) lines.push(cur);
-  const size = lines.some((l) => l.length > 9) ? 124 : 144;
+  // The layout with the biggest letters that fits the band: wide capitals take about 0.75 em, and three lines
+  // at 124 px just fit its height. A hook that fits at 11 letters a line keeps that layout.
+  const best = [11, 13, 15, 18, 22].map((budget) => {
+    const lines = wrap(String(text).trim().toUpperCase(), budget, 99);
+    const long = Math.max(...lines.map((l) => l.length));
+    const wide = long > 11 ? Math.floor(1000 / (0.75 * long)) : long > 9 ? 124 : 144;
+    return { lines, size: Math.min(wide, Math.floor(372 / lines.length)) };
+  }).reduce((a, b) => (b.size > a.size ? b : a));
+  const { lines, size } = best;
   const lh = Math.round(size * 1.2);
   const top = (HOOK_BAND.h - lines.length * lh) / 2;
   const t = (stroke) => lines.map((l, i) => {
