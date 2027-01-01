@@ -380,6 +380,25 @@
     "verdict": "pass-with-notes",
     "notes": "Meaning matches the unit: the Lahore smog frame, the air pollution chain, noise and the 85 dB zone, the five hazard classes, the risk grid and cycle, the hierarchy of controls and the closing loop; answers no self-check or summative question."
    }
+  },
+  {
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "part": 2,
+   "status": "placed",
+   "audience": "all",
+   "title": "ہوا، شور اور ماحولیاتی خطرات: یونٹ کا جائزہ",
+   "artifact_id": "85e18343-2f13-41e2-9f23-230c8e6d4072",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "host_url": "https://www.youtube.com/watch?v=y6wJKWVnYis",
+   "alt": "یونٹ کا جائزہ: ہوا کی آلودگی، شور کی آلودگی، خطرات اور خطرے کا انتظام ایک دوسرے سے کیسے جڑتے ہیں۔",
+   "review": {
+    "by": "owner spot-check + Claude transcript check (QG2)",
+    "date": "2027-01-01",
+    "verdict": "pass-with-notes",
+    "notes": "Transcript (whisper, cfai) checked against all four Urdu topic files: the air chain and PM2.5, the decibel ladder with the 70 vs 90 dB hundredfold step, the Dadu camp and the five hazard classes, risk as probability times severity, the four risk steps and the hierarchy of controls, returning to Miss Farzana in Lahore. No quiz or answer-key content. The six-pollutant diagram labels its five other nodes with numbers, so only PM2.5 is named on screen; the other five names are in the topic text. On-screen captions are short English technical labels over an Urdu narration. TTS renderings: Lahore as لہور, AQI as ایک یو آئی, traffic as پرافک in the transcript."
+   }
   }
  ]
 }

@@ -6235,6 +6235,143 @@
       "by": "claude",
       "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2027-01-01T19:37:32.320Z",
+     "artifact_id": "e1d748ac-a9f6-40b5-b6ad-790f1ce9a674",
+     "media_id": "e1d748ac-a9f6-40b5-b6ad-790f1ce9a674",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-8-t1.mp4",
+     "sha256": "085f7eb3ad1a7e82e95e2887101239c121ed6da3d12bd9a4865701d680e5ed8d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یاد رکھیں لا کے بعد موڈ دیکھیں جیسے کہ سکون ہو تو منع ذمہ ہو تو نفی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder overlay (REC dot and lettering, corner brackets, battery icons) on every sampled frame, and writing on the board behind the lecturer. Speech matches (damma heard as zamma-equivalent) and the voice is male (median about 167 Hz)."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 1,
+     "at": "2027-01-01T19:43:31.195Z",
+     "artifact_id": "d0054fdb-641d-4412-a927-824ae1068862",
+     "media_id": "d0054fdb-641d-4412-a927-824ae1068862",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-9-t1.mp4",
+     "sha256": "645995cccfb480118185c2f864675a4ea66792c43c64a90a152347db790cdd4e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تو لا کے بعد مرفو فیل نفی جیسے کہ لا یعلمو روز ایک تیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-9-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blank board, no text, flag or camera interface; lecturer matches; speech matches the line; voice is male (median about 190 Hz). Owner to check at spot-check: some students behind are bare-headed, dupatta not covering the hair."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2027-01-01T19:50:26.917Z",
+     "artifact_id": "7959eb23-efd5-4e4d-920e-d7854d85c366",
+     "media_id": "7959eb23-efd5-4e4d-920e-d7854d85c366",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-8-t2.mp4",
+     "sha256": "f98be0a74c5a2259c2785c55e929255e4b8372210380056adbe5e48caff4531a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یاد رکھیں لا کے بعد موڈ دیکھیں جیسے کہ سکون ہو تو منع ذمہ ہو تو نفی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Clean: no overlay, text, map or flag; correct lecturer and dress; speech matches (zamma heard as an equivalent spelling); male voice, median about 174 Hz."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2027-01-01T19:59:05.006Z",
+     "artifact_id": "4fb3acef-c930-4df0-987b-fdb02b35d464",
+     "media_id": "4fb3acef-c930-4df0-987b-fdb02b35d464",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-2-t2.mp4",
+     "sha256": "16b5e83a0448be38dc2e2bb4931fe402e085a7bf29ff9b7f9f76963dbf99e0ef",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پہلا سٹپ فیل کے شروع کا حرف شخص بتاتا ہے جیسے کہ یعلم وہ جانتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Clean: no overlay or readable text; correct lecturer and dress; speech matches; male voice, median about 167 Hz."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2027-01-01T20:05:11.912Z",
+     "artifact_id": "97d4b1a9-ec98-4b4c-b8ef-892be727597d",
+     "media_id": "97d4b1a9-ec98-4b4c-b8ef-892be727597d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-3-t2.mp4",
+     "sha256": "7a3ba6411cddd1020dddf44ac5f975c13ebc726595ecad2a3a6444bfd6356625",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "دوسرا سٹیپ تین موڈز ہیں آخری حرکت دیکھیں جیسے کہ یعلوموں میں ذمہ ہے تو مرفوح",
+      "missing": [
+       "یعلم"
+      ],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Male voice (median about 188 Hz); speech matches, yalamu run together with mein. Owner to check at spot-check: out-of-focus, unreadable script-like marks on the wall board behind the lecturer."
+     }
     }
    ],
    "history": [
