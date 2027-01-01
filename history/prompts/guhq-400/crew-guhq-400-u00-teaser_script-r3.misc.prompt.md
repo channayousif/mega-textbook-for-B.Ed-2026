@@ -1,35 +1,29 @@
 ---
 id: crew-guhq-400-u00-teaser_script-r3
-title: GUHQ-400 teaser script r3, male lecturer as the only narrator
+title: crew teaser_script GUHQ-400 unit 0
 stage: misc
 date: 2027-01-01
 surface: agent
-model: claude-opus-5-6
+model: claude
 feature: guhq-400
 branch: crew/guhq-400-u00-teaser_script-r3
 user: crew
-command: crew job guhq-400-u00-teaser_script-r3
-labels: ["claude", "crew", "teaser"]
+command: crew teaser_script
+labels: ["crew", "claude", "teaser_script"]
 links:
-  spec: specs/studio/teasers/guhq-400.json
+  spec: specs/content/guhq-400/content-spec.md
   ticket: null
   adr: null
   pr: null
 files:
-  - specs/studio/teasers/guhq-400.json
-  - specs/studio/teasers/media-teasers.json
-  - history/prompts/guhq-400/crew-guhq-400-u00-teaser_script-r3.misc.prompt.md
+ - history/prompts/guhq-400/crew-guhq-400-u00-teaser_script-r3.misc.prompt.md
+ - specs/studio/teasers/guhq-400.json
+ - specs/studio/teasers/media-teasers.json
 tests:
-  - node scripts/notebook-studio/teaser.mjs check guhq-400
-  - npm run check:content
-  - vitest tests/unit/notebook-studio-teaser.test.mjs
+ - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief it names, verbatim:
 
 # Crew job guhq-400-u00-teaser_script-r3
 
@@ -65,45 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u00-teaser_clips-r1, teaser_clips, claude) at spot-check the owner should look at lecturer identity drift (shots 4, 5, 7) and bare-headed or mixed-looking students (shots 1, 6).
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-The male lecturer is now written as the narrator of every shot. Shots 2, 3 and 6 became circle shots in
-which he speaks to the camera beside a figure or table from unit 1, as shot 8 already did; teaser@5 allows
-at most four. Shots 1, 8 and 9 already had him speaking. Shots 4, 5 and 7 keep their action, and their
-visuals now ask for his voice. The Urdu and Roman Urdu lines, hook, title and end card are unchanged.
-
-The script cannot finish the job for shots 4, 5 and 7. The prompt builder adds the teaser@5 voice-over
-text, "An unseen woman narrator", after the visual, so those three prompts now ask for both voices. The
-recipe is outside this job's scope and a used recipe is never edited.
-
-The earlier passing takes of shots 2, 3, 5, 6 and 7 carry the woman's voice. They are marked `fail` with
-that reason, so the assembler cannot choose them. No generator was called and no approval was recorded.
+Revised the GUHQ-400 teaser script so the male lecturer narrates every shot (on screen in 1, 2, 3, 6, 8 and 9), failed the old woman-voiced takes and rehashed it at `scripted`; shots 4, 5 and 7 still need a recipe fix.
 
 ## Outcome
 
-- ✅ Impact: script revised and rehashed (sha256 e6009a3816d64b782b3f02d433ecb7d5b1ae9a994f35ddaab73b030c8af58634); item stays `scripted`.
-- 🧪 Tests: QG0 pass; 14 of 14 content gates pass; teaser unit tests pass.
-- 📁 Files: see front matter.
-- 🔁 Next prompts: a new recipe version, or a builder change, with a male voice-over.
-- 🧠 Reflection: the narrator's voice belongs in the script; a recipe that fixes it overrides the owner.
+- Impact: teaser_script for GUHQ-400 Unit 0 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: the GUHQ-400 script and its ledger item only.
-- Checked (local / CI / live, or "not checked"): local checks above. The three source pages return 200
-  and hold `fig-U1-4`, `fig-U1-2` and the audience table. Screenshots, CI and generated clips: not checked.
-- Decisions the team must respect: the owner wants a male narrator in this teaser (2026-12 and this job).
-- Pending / next owner: the owner approves with `crew approve-script guhq-400-ur`. Board or lead: give the
-  voice-over and circle prompts a male option ("Behind her" is in the circle prompt too) before shots 4, 5
-  and 7 are made. If that means a new recipe version, the script's `recipe` field changes, so it needs a
-  rehash and a new approval; making the change before the owner approves saves that second round.
-- Retakes needed after approval: shots 2 to 7, 60 credits, plus the first takes of shots 8 and 9, 20
-  credits. Shot 6 has one take left.
-- Paperclip issues affected: none.
+- Shipped / changed: Revised the GUHQ-400 teaser script so the male lecturer narrates every shot (on screen in 1, 2, 3, 6, 8 and 9), failed the old woman-voiced takes and rehashed it at `scripted`; shots 4, 5 and 7 still need a recipe fix.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Do not generate shots 4, 5 or 7 until the voice-over prompt has a male option: teaser@5 still adds "An unseen woman narrator" after the visual. The circle-shot prompt also says "Behind her".
+  - After approval and that fix, run `node scripts/media/teaser-clips.mjs guhq-400 --shots 2,3,4,5,6,7`, then run it without `--shots` for 8 and 9. A run without `--shots` skips 2 to 7 because they already have takes. Shot 6 has one take left.
+  - Check that the voice is a man's on every new take, because the transcript check cannot hear it. Open the new circle-shot screenshots (2, 3, 6) before assembly; they have not been taken yet.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: recipe text contradicts the script's narrator.
-- Graders run and results (PASS/FAIL): QG0 PASS; check:content PASS.
-- Prompt variant (if applicable): teaser@5.
-- Next experiment (smallest change to try): let `buildPrompt` read the narrator's voice from the script.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
