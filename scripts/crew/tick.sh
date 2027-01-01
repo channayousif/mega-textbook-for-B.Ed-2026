@@ -28,6 +28,11 @@ timeout 1500 node scripts/social/crossposts.mjs run || true
 timeout 600 node scripts/media/nlm-health.mjs --if-due || echo "nlm-health failed"
 # Preflight once a day from 14:45 PKT, before media hours (Feature 040, #1093): failures go to the owner.
 timeout 300 node scripts/crew/doctor.mjs --if-due || echo "crew doctor failed"
+# One Facebook group post is filled in from 15:30 and one from 20:00 PKT (D-2026-0125). The owner presses Post; the
+# script has no code that sends. `crew stop social` holds it.
+timeout 900 node scripts/social/fb-groups.mjs due || echo "group post failed"
+# Analytics reports (Feature 042, FR-09): at most one a tick, and only when one is due. Figures stay under ~/.cache.
+timeout 300 node scripts/ops/reports.mjs --if-due || echo "reports failed"
 # Course playlists (owner, 2026-12-12): add a few channel videos to their course playlist each hour.
 # Paced as youtube.update, so it does nothing outside media hours or over the caps.
 # Hourly only (the first tick of each hour), because listing the channel costs API quota.

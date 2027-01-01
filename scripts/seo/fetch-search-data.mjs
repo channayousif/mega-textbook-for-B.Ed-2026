@@ -11,7 +11,9 @@ import { addDays, gaRows, gscRows, report, windows } from './lib/searchData.mjs'
 if (existsSync('.env.local')) process.loadEnvFile('.env.local');
 const keyFile = process.env.SEO_SA_KEY ?? join(homedir(), '.config/textbook-seo/sa.json');
 const site = process.env.GSC_SITE ?? 'sc-domain:textbook.com.pk';
-const property = process.env.GA4_PROPERTY_ID;
+// The crew's checkout has no .env.local, so the property number may also stand beside the key.
+const configFile = join(homedir(), '.config/textbook-seo/config.json');
+const property = process.env.GA4_PROPERTY_ID ?? (existsSync(configFile) ? JSON.parse(readFileSync(configFile, 'utf8')).ga4_property_id : undefined);
 
 if (!existsSync(keyFile)) {
   console.error(`No service account key at ${keyFile}. See .claude/skills/textbook-seo/reference.md.`);
@@ -83,7 +85,7 @@ if (property) {
     }),
   );
 } else {
-  console.error('GA4_PROPERTY_ID is not set in .env.local: skipping Analytics.');
+  console.error('The Analytics property number is set neither in .env.local nor in config.json beside the key: skipping Analytics.');
 }
 
 const dir = join(homedir(), '.cache/textbook-seo', range.current.endDate);
