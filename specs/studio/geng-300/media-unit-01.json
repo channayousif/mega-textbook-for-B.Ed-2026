@@ -916,7 +916,7 @@
    "asset_path": "/studio/geng-300/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "qa2-pass",
+   "state": "uploaded-private",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -991,6 +991,10 @@
     {
      "state": "qa2-pass",
      "at": "2027-01-01T19:16:04.380Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2027-01-01T22:04:11.324Z"
     }
    ],
    "topic": 3,
@@ -1006,7 +1010,9 @@
    "file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/p2/t3-en-video-p2.mp4",
    "sha256": "82e2b700eeddd68ab57fdfa960e303c5b0292fe41bc8f41e963cc8c96ef299b5",
    "encoded_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/p2/t3-en-video-p2.yt.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/p2/t3-en-video-p2.yt.mp4.thumb.jpg"
+   "thumbnail_file": "/home/a2ahs/studio-media/geng-300/unit-01/topic-03/p2/t3-en-video-p2.yt.mp4.thumb.jpg",
+   "youtube_id": "-H7TqRUZmLA",
+   "uploaded_at": "2027-01-01T22:04:10Z"
   }
  ]
 }
