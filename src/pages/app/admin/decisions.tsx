@@ -116,6 +116,8 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
     <p className="margin-bottom--sm"><strong>Look for:</strong></p><ul>{(d.checks ?? []).map((c: string) => <li key={c}>{c}</li>)}</ul>
     {(d.titles?.length > 0 || d.summary) && <details><summary>Title and description</summary>{d.titles?.length > 0 && <ol>{d.titles.map((t: string) => <li key={t}>{t}</li>)}</ol>}{d.summary && <p>{d.summary}</p>}</details>}
   </>;
+  if (item.kind === 'pack_gate' && d.gate === 'publish') return <ol>{(d.items ?? []).map((v: any) => <li key={v.id} className="margin-bottom--sm"><ExtLink href={v.url}>{v.title}</ExtLink>
+    <details><summary>Description</summary><p style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{v.description}</p></details></li>)}</ol>;
   if (item.kind === 'pack_gate') return <p><a className="button button--sm button--primary" href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`}>Open and decide</a></p>;
   if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.<br /><a className="button button--sm button--primary margin-top--sm" href="/app/admin/g3-signoff">Open the G3 sign-off desk</a></p>;
   return null;
@@ -173,7 +175,7 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
         {item.actions.map((a) => <button key={a} className={`button button--sm margin-right--sm ${a === 'reject' || a === 'remake' ? 'button--secondary' : 'button--primary'}`}
           disabled={busy || !actionReady(a, form, item)}
           onClick={async () => { if (await onDecide(item, a, form)) setForm(emptyForm()); }}>
-          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : item.details.drafts ? 'Clear this list' : a === 'answer' ? 'Send my answer' : a === 'reject' && item.kind === 'pack_gate' ? 'Send back' : ACTION_LABEL[a]}
+          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : item.details.drafts ? 'Clear this list' : a === 'answer' ? 'Send my answer' : a === 'approve' && item.details.gate === 'publish' ? 'Approve and publish' : a === 'reject' && item.kind === 'pack_gate' ? 'Send back' : ACTION_LABEL[a]}
         </button>)}
         {item.kind !== 'external' && <button className="button button--sm button--link" onClick={() => void copy()}>Copy as a WhatsApp command</button>}
         {copied && <span className="margin-left--sm"><code>{copied}</code></span>}

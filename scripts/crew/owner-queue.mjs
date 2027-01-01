@@ -229,7 +229,7 @@ const rulingItems = (teasers, ledgers, studioAsked) => [
 /** Where a content pack stands when there is nothing to press (packNeeds `steps`): shown for information. */
 const PACK_STEP = {
   qa: ['Final check', 'The crew is preparing the videos for you to watch here. You will get buttons when they are ready'],
-  publish: ['Ready to publish', 'You approved this pack. It waits for the step that uploads and publishes packs, which is not built yet'],
+  publish: ['Going out', 'You approved this pack. One of its videos goes public each day, the lesson first'],
   learn: ['Results', 'The pack is out. Its results are collected before the next one is made'],
 };
 function packStepItem(s) {
@@ -258,7 +258,7 @@ function draftsItem(list) {
   };
 }
 
-const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make', qa: 'Final check' };
+const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make', qa: 'Final check', publish: 'Publish' };
 /** What to look for in the finished pack: the owner's part of the list in contentPacks.ts. */
 export const QA_CHECKS = ['The lesson opens with the problem in the first 30 seconds', 'No NotebookLM logo at the start or the end', 'The voice is clear and nothing it says is wrong', 'Each Short makes sense without the lesson', 'The pictures suit a Pakistani classroom'];
 function packGateItem(g) {
@@ -269,9 +269,10 @@ function packGateItem(g) {
     summary: { script: 'Read the script on the Content packs page, then approve it or reject it with what must change.',
       cuts: 'Check the stills of what is kept and what is trimmed, then approve the cut points or reject them.',
       shorts: 'Pick the Short candidates worth making, or reject them all with a note.',
-      qa: 'Watch the finished lesson and its Shorts here, then approve the pack or send it back with what must change. Your yes publishes nothing.' }[g.gate],
-    details: { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, note: g.note ?? '', ...(g.gate === 'shorts' ? { candidates: g.candidates ?? [] } : {}), ...(g.gate === 'qa' ? { videos: g.videos ?? [], checks: QA_CHECKS, ...g.about } : {}) },
-    links: g.gate === 'qa' ? [] : [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
+      qa: 'Watch the finished lesson and its Shorts here, then approve the pack or send it back with what must change. Your yes publishes nothing: the crew uploads the videos as private and asks you again.',
+      publish: `The lesson and ${(g.items ?? []).length - 1} Short(s) are on YouTube as private. Your yes makes the lesson public first, then one Short a day, with these titles and descriptions.` }[g.gate],
+    details: { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, note: g.note ?? '', ...(g.gate === 'shorts' ? { candidates: g.candidates ?? [] } : {}), ...(g.gate === 'publish' ? { items: (g.items ?? []).map((i) => ({ ...i, url: videoUrl(i.youtube_id) })) } : {}), ...(g.gate === 'qa' ? { videos: g.videos ?? [], checks: QA_CHECKS, ...g.about } : {}) },
+    links: ['qa', 'publish'].includes(g.gate) ? [] : [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
     actions: ACTIONS.pack_gate, digest: g.sha, waiting_since: null,
   };
 }
@@ -424,7 +425,7 @@ export function commandFor(decision, item) {
       if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(d.key)) throw new Error(`bad cross-post key ${d.key}`);
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'pack_gate': {
-      if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts', 'qa'].includes(d.gate)) throw new Error('bad pack reference');
+      if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts', 'qa', 'publish'].includes(d.gate)) throw new Error('bad pack reference');
       const ref = `${d.course} ${d.unit} ${d.topic} ${d.gate}`;
       if (action === 'reject') return `crew reject-pack ${ref} ${note}`;
       if (d.gate !== 'shorts') return `crew approve-pack ${ref}`;

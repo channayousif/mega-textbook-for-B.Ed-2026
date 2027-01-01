@@ -71,6 +71,9 @@ export function waitingPacks(root = join(ROOT, 'specs/studio/packs')) {
   return out;
 }
 
+/** The digest of the pack's files as they are now. */
+export const digestNow = (c, u, t) => digestOf(packFiles(c, u, t), metaFile(c, u, t));
+
 async function next() {
   const store = json(FILE()) ?? {}; const waiting = waitingPacks();
   const save = () => { writeFileSync(`${FILE()}.tmp`, `${JSON.stringify(store, null, 1)}\n`, { mode: 0o600 }); renameSync(`${FILE()}.tmp`, FILE()); };
@@ -112,7 +115,7 @@ async function main([cmd, course, unit, topic, ...rest]) {
   if (cmd === 'next') return next();
   const opt = (n) => { const i = rest.indexOf(`--${n}`); return i >= 0 ? rest[i + 1] : undefined; };
   if (cmd !== 'pass' || !/^[a-z]{2,6}-\d{3}$/.test(course ?? '') || !(Number(unit) >= 0) || !(Number(topic) > 0)) throw new Error('usage: preview.mjs next | pass <course> <unit> <topic> --sha <digest> --by "<who>"');
-  const rec = passRecord({ digest: digestOf(packFiles(course, Number(unit), Number(topic)), metaFile(course, Number(unit), Number(topic))), sha: opt('sha'), by: opt('by'), at: new Date().toISOString() });
+  const rec = passRecord({ digest: digestNow(course, Number(unit), Number(topic)), sha: opt('sha'), by: opt('by'), at: new Date().toISOString() });
   writeFileSync(join(specDir(course, Number(unit), Number(topic)), 'qa.json'), `${JSON.stringify(rec, null, 2)}\n`);
   console.log('wrote qa.json');
 }

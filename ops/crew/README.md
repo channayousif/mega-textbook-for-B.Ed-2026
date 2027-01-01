@@ -281,7 +281,9 @@ fails is tried again at the next ticks, three times in all. A `blocked` note tha
 **Nothing without a button** (owner, 2027-01-01): an item that asks for something has its answer on the page; one with nothing to press
 stands under "In progress" and is not counted. A finished content pack is watched there: `scripts/media/pack/preview.mjs next` (run by
 `tick.sh` in the background) puts small copies in the private `lecture-previews` bucket and deletes them after the decision, which runs
-`crew approve-pack <course> <unit> <topic> qa` or `reject-pack`. The yes is recorded in `qa.json`; it uploads and publishes nothing. A
+`crew approve-pack <course> <unit> <topic> qa` or `reject-pack`. The yes is recorded in `qa.json`; it publishes nothing. The crew then
+uploads the pack private (`pack/publish.mjs`, in the upload limits) and asks a second time, with titles and descriptions; after
+`crew approve-pack ... publish` the lesson goes public, then one Short a day. A
 Study Studio item blocked with "Waiting on owner:" offers *try again* or *leave it out* (`crew answer-studio`), so write that text for
 the owner: what they must do, in plain words.
 
