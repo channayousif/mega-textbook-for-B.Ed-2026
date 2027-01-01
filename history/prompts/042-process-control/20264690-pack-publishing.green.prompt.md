@@ -1,5 +1,5 @@
 ---
-id: 20264681
+id: 20264690
 title: The publishing step for content packs
 stage: green
 date: 2027-01-01
@@ -14,7 +14,7 @@ links:
   spec: specs/038-content-pack-v2/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1458
 files:
   - scripts/media/pack/publish.mjs
   - scripts/media/pack/pack.mjs
