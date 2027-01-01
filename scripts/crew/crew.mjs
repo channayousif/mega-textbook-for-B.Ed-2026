@@ -35,6 +35,7 @@ import { illustrationFacts, g3UnitChanges, gateJsonEntries, gateReportFiles, rep
 import { walkUnits, walkCourses } from '../lib/content-roots.mjs';
 import { REGISTRIES, registryProblems, mergeGlossary } from './registries.mjs';
 import { weekId, local, harvestSlot, slotsBetween, harvestDue, distillDue, maintenanceDue, contentFiles, maintenanceVerdict, parseVerdict } from './maintenance.mjs';
+import { applyTriage, ledgerRefusal, parseTriage, queueTriage, refuseResult } from './triage.mjs';
 import { OWN_PR, queueReview, recordReview, fanOutJobs } from './maintjobs.mjs';
 import { boardSignals, logSignals, cronSignals, phrSignals, reviewSignals, foldSignals, newlyHot, distillDigest, effect, parseRegistry, historyEntry } from './intel.mjs';
 import { noteStall, clearStall, stallAlertDue, heldFor, stallLine } from './stall.mjs';
@@ -80,7 +81,7 @@ const JOB_TIMEOUT = process.env.CREW_JOB_TIMEOUT || '3h';
 const PUSH_SETTLE_MS = 3 * 60e3;
 // Self-maintenance stages sit just after fixes: a handful a week, so the corpus queue cannot starve them.
 /** Self-maintenance (scripts/crew/maintenance.mjs) and intelligence (scripts/crew/intel.mjs) stages. */
-const isSelf = (stage) => /^(maint|intel)_/.test(stage);
+const isSelf = (stage) => /^((maint|intel)_|triage$)/.test(stage);
 /** Stages that judge a PR and commit nothing; they end with a CREW-VERDICT line. */
 const REVIEW_STAGES = new Set(['maint_review', 'pr_review']);
 const INTEL_DIR = join(STATE_DIR, 'intel');
@@ -758,6 +759,7 @@ export const STAGE_TASK = {
   maint_docs: (j) => j.task,
   maint_adr: (j) => j.task,
   maint_skill: (j) => j.task,
+  triage: (j) => j.task,
   teaser_script: mediaTask,
   teaser_clips: mediaTask,
   media_assemble: mediaTask,
@@ -779,6 +781,9 @@ function doneWhen(j, self) {
   if (REVIEW_STAGES.has(j.stage)) return `1. You changed nothing and committed nothing.
 2. Your final output ends with one line: \`CREW-VERDICT: pass\` or \`CREW-VERDICT: revise - <what must change, specifically>\`.
 3. Just before it, one line \`CREW-SUMMARY: <your verdict in one sentence>\`.`;
+  if (j.stage === 'triage') return `1. For a fix: a test covers it, \`npm run test:crew\` passes, and the work is committed on this branch. Do not push and do not open a PR.
+   For a retry or a question: you changed nothing and committed nothing.
+2. Your final output ends with two lines: \`CREW-SUMMARY: <the cause, and what you did, in one sentence>\` and then your one \`CREW-TRIAGE:\` line.`;
   const handoff = `4. Optional, just before it: up to 3 lines \`CREW-HANDOFF: <note>\` for facts the next job needs
    (known leftovers, risky spots it should check). Not a summary; omit them when there is nothing.`;
   if (self) return `1. The acceptance checks in your task pass; \`npm run check:content\` reports nothing new against origin/main;
@@ -1129,6 +1134,7 @@ function cool(health, worker, reason) {
 /** Where a job's PHR goes and what it links: its course, or the self-maintenance records. */
 function phrHome(j) {
   if (j.stage === 'intel_distill') return { feature: 'crew-intelligence', spec: 'specs/intelligence/registry.md' };
+  if (j.stage === 'triage') return { feature: '042-process-control', spec: 'specs/042-process-control/spec.md' };
   if (isSelf(j.stage)) return { feature: 'crew-maintenance', spec: `specs/maintenance/${j.week}/spec.md` };
   return { feature: j.course.toLowerCase(), spec: `specs/content/${j.course.toLowerCase()}/content-spec.md` };
 }
@@ -1275,6 +1281,12 @@ function finishReview(j, logText) {
 function finishSuccess(board, j, logText, events = []) {
   if (REVIEW_STAGES.has(j.stage)) return finishReview(j, logText);
   const wt = j.worktree;
+  if (j.stage === 'triage') {
+    const t = parseTriage(logText); const why = refuseResult(t, board.jobs.find((x) => x.id === j.target));
+    if (why) return { ok: false, why };
+    j.triage = t;
+    if (t.result !== 'fix') return { ok: true, summary: `daily look at ${j.target}: ${t.result}` };
+  }
   if (sh('git', ['status', '--porcelain'], wt).out.replace(/^.. (\.crew|node_modules).*$/gm, '').trim()) {
     excludeCrewFiles(wt);
     sh('git', ['add', '-A', '--sparse'], wt);
@@ -1297,8 +1309,17 @@ function finishSuccess(board, j, logText, events = []) {
   // Least privilege in code (Feature 040, #1098): exact-scope stages fail on a file outside their
   // scope; corpus stages only log it, to learn the real envelope first.
   const branchDiff = sh('git', ['diff', '--name-only', 'origin/main...HEAD'], wt, { allowFail: true }).out.split('\n');
-  const env = envelopeOutside(j, ownWork(produced, branchDiff));
+  // A fix on the daily look's PR keeps the look's limits.
+  const looked = j.stage === 'fix' && board.jobs.find((p) => p.id === j.parent && p.stage === 'triage');
+  const env = envelopeOutside(looked || j, ownWork(produced, branchDiff));
   if (env.mode === 'enforce' && env.files.length) return { ok: false, why: envelopeWhy(j, env.files) };
+  const look = looked || (j.stage === 'triage' ? j : null);
+  if (look) {
+    const ledger = 'specs/studio/teasers/media-teasers.json';
+    const base = sh('git', ['merge-base', 'origin/main', 'HEAD'], wt).out.trim();
+    const why = ledgerRefusal(sh('git', ['show', `${base}:${ledger}`], wt).out, sh('git', ['show', `HEAD:${ledger}`], wt).out, look.target);
+    if (why) return { ok: false, why };
+  }
   if (env.mode === 'observe' && env.files.length) log(board, j, `envelope: ${env.files.length} file(s) outside ${j.course}: ${env.files.slice(0, 6).join(', ')}`);
   if (selfJob(board, j)) {
     const changed = sh('git', ['diff', '--name-only', 'origin/main...HEAD'], wt, { allowFail: true }).out.split('\n').filter(Boolean);
@@ -1336,7 +1357,7 @@ function finishSuccess(board, j, logText, events = []) {
     .split('\n').filter((f) => PROTECTED.some((re) => re.test(f)));
   // Maintenance tasks always get their own reviewed PR (managePrs merges it on CI green + review pass).
   if (!touched.length && !OWN_PR.has(j.stage)) { j.readyAt = now(); return { ok: true, summary }; }
-  const title = OWN_PR.has(j.stage)
+  const title = j.stage === 'triage' ? `crew(triage): ${j.target}` : OWN_PR.has(j.stage)
     ? `crew(maint ${j.week}): ${j.taskRow?.id || j.stage} ${j.taskRow?.title || ''}`.trim()
     : `crew(${j.course.toLowerCase()}): ${j.stage} unit ${j.unit} by ${j.worker}`;
   const body = `${summary}\n\nCrew job \`${j.id}\`, worker **${j.worker}** (${j.family}), attempt ${j.attempts}. \`npm run check:content\` passed before push; CI builds the site.\n${j.supersedes ? `\nSupersedes ${String(j.supersedes).split(',').map((n) => `#${n}`).join(', ')}.\n` : ''}\n🤖 Generated with [Claude Code](https://claude.com/claude-code)`;
@@ -1437,6 +1458,7 @@ function reapOne(board, health, events, j) {
     // reap must not reopen the parent as if the fix had landed.
     if (result.closed) return;
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
+    if (j.stage === 'triage' && j.triage.result !== 'fix') { j.status = 'merged'; log(board, j, result.summary); cleanup(j); return; }
     if (j.stage === 'pr_review') { recordPrReview(board, j, result.verdict, result.summary, events); return; }
     if (j.parent) {
       // A fix job only updated its parent's branch; the parent PR goes back to waiting on CI.
@@ -2290,6 +2312,18 @@ function queueDistill(board, events, day, why) {
   return id;
 }
 
+/** The daily look at red and blocked work (triage.mjs): carry out yesterday's retry or question, then queue one look. */
+function triagePhase(board, decisions, control, events) {
+  for (const j of board.jobs.filter((x) => x.stage === 'triage' && x.status === 'merged')) {
+    const said = applyTriage(board, j, { ask: (q, options, extra) => ask(decisions, q, options, extra) });
+    if (said) events.push(said);
+  }
+  if (control.paused) return;
+  const teasers = JSON.parse(readFileSync(join(ROOT, 'specs/studio/teasers/media-teasers.json'), 'utf8')).items;
+  const job = queueTriage(board, { teasers, decisions: decisions.items, readLog: (x) => (x.log && existsSync(x.log) ? readFileSync(x.log, 'utf8').slice(-5000) : '') });
+  if (job) { events.push(`🔎 daily look: ${job.target}`); if (DRY) console.log(`[dry-run] would queue ${job.id} for ${job.target}`); }
+}
+
 function intelPhase(board, events) {
   board.intel ||= {};
   const date = new Date();
@@ -2351,6 +2385,7 @@ function tick() {
     phase('batch', () => batchPhase(board, events));
     phase('space', () => dropWaitingWorktrees(board));
     phase('intel', () => intelPhase(board, events));
+    phase('triage', () => triagePhase(board, decisions, control, events));
     phase('maintenance', () => maintenancePhase(board, events));
     phase('social', () => socialPhase(board, events));
     // A cooling worker becomes eligible again when its time passes; the next real job is the probe.
