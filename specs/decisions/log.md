@@ -5766,3 +5766,20 @@ account that repeats the same content at a low rate too.
 
 **Limits:** the group list is private and stays outside git. The script reads the joined-groups page and the post box only. After a Facebook
 warning it stops until the owner says to go on.
+
+---
+
+## D-2026-0124 - One weekly yes for the coming week
+
+**Date:** 2027-01-01. **Decided by:** the owner (board-direct), who chose "one weekly approval" on 2026-12-31, approved the plan of
+Feature 042 and said "Yes" to starting this step.
+
+**Decision:**
+1. Every Saturday at 09:00 PKT the Decisions page shows the plan for the coming Monday to Sunday: Short scripts, private Shorts, Study
+   Studio units, a lecture's publish texts, cross-posts, feature posts, and dated posts kept by another crew.
+2. The owner strikes out items and approves the rest once. Each item gets its own recorded yes, tied to the version shown.
+3. A changed or new item is not covered. Without a yes, none of it goes out. A reminder comes on Sunday with the daily message.
+4. This is the owner's yes that D-2026-0111 and the publish gates ask for. Each video still has its own recorded yes.
+
+**Limits:** G3 sign-off, merging, spending, rulings, crew questions, content pack gates and Facebook group posts stay separate. Pacing,
+media hours, daily caps and `crew stop` apply unchanged. Single decisions work at any time.

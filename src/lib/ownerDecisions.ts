@@ -45,7 +45,7 @@ export type DecisionRow = {
 
 export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'teaser_script', title: 'Teaser scripts', lead: 'No Veo credits are spent until you approve a script.' },
-  { kind: 'short', title: 'Private Shorts', lead: 'Watch each private Short on YouTube, then publish it or hold it with a note.' },
+  { kind: 'short', title: 'Private Shorts and lectures', lead: 'Watch each video on YouTube, then publish it or hold it with a note.' },
   { kind: 'studio_unit', title: 'Study Studio units', lead: 'Watch the private audio and video of a unit, comment on any item to have it remade, or approve the unit.' },
   { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch and comment on; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
@@ -216,6 +216,46 @@ export function commandPreview(action: Action, form: FormState, item: QueueItem)
     default:
       return '';
   }
+}
+
+/** What the crew's weekly plan (scripts/crew/weekly.mjs) put on an item the owner may approve in one go. */
+export type WeekMark = { of: string; action: Action; when: string; not_before: string | null };
+export const weekMark = (item: QueueItem): WeekMark | null => item.details?.week ?? null;
+
+/** The cards of the open weekly plan: by planned time, and those without one last. None once that week has a yes. */
+export function weekCards(groups: CardGroup[], rows: DecisionRow[] = []): Card[] {
+  const answered = approvedWeek(rows)?.of;
+  const at = (c: Card) => weekMark(c.item)?.not_before ?? '9';
+  return groups.flatMap((g) => g.cards).filter((c) => {
+    const w = weekMark(c.item);
+    return w && w.of !== answered && c.canDecide && c.decision?.status !== 'applied' && c.item.actions.includes(w.action);
+  }).sort((a, b) => at(a).localeCompare(at(b)));
+}
+
+/** The payload of one decision of the weekly yes: what the owner saw, its planned time, and what was struck out. */
+export function weekPayload(item: QueueItem, struck: string[]): Record<string, unknown> {
+  const w = weekMark(item);
+  return { week: w?.of, seen: item.digest, ...(w?.not_before ? { not_before: w.not_before } : {}), ...(struck.length ? { struck } : {}) };
+}
+
+/** The newest week the owner approved, with its decisions in planned order, or null. */
+export function approvedWeek(rows: DecisionRow[]): { of: string; rows: DecisionRow[] } | null {
+  const mine = rows.filter((r) => r.payload?.week && r.status !== 'withdrawn');
+  const of = mine.map((r) => String(r.payload.week)).sort().pop();
+  if (!of) return null;
+  const at = (r: DecisionRow) => String(r.payload.not_before ?? r.decided_at);
+  return { of, rows: mine.filter((r) => r.payload.week === of).sort((a, b) => at(a).localeCompare(at(b))) };
+}
+
+/** "Monday 4 January" and "Monday 4 January, 17:00", always in Pakistan time. */
+const PK = { timeZone: 'Asia/Karachi', weekday: 'long', day: 'numeric', month: 'long' } as const;
+export const planDay = (iso: string): string => new Date(iso).toLocaleDateString('en-GB', PK);
+export const planTime = (iso: string): string => `${planDay(iso)}, ${new Date(iso).toLocaleTimeString('en-GB', { timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit' })}`;
+
+/** What happens next with a decision. */
+export function statusText(d: DecisionRow): string {
+  return d.status === 'queued' && d.payload?.not_before
+    ? `Planned for ${planTime(d.payload.not_before)}. You can withdraw it until then.` : STATUS_TEXT[d.status];
 }
 
 export const STATUS_TEXT: Record<DecisionRow['status'], string> = {

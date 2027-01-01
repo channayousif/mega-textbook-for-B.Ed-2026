@@ -3,7 +3,7 @@
  * payloads and the copy-command preview (mirror of scripts/crew/owner-queue.mjs commandFor).
  */
 import { describe, it, expect } from 'vitest';
-import { filterLog, logPage, kindLabel, groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions } from '../../src/lib/ownerDecisions.ts';
+import { filterLog, logPage, kindLabel, groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions, weekCards, weekPayload, approvedWeek, statusText, STATUS_TEXT } from '../../src/lib/ownerDecisions.ts';
 
 const item = (over) => ({
   item_key: 'short:efmp-406-ur', kind: 'short', title: 'Private Short: EFMP-406 (ur)', summary: null,
@@ -123,7 +123,7 @@ describe('external groups and the decision log', () => {
   const ext = (key, group) => item({ item_key: key, kind: 'external', actions: ['approve', 'reject'], details: { group, lines: [] } });
   it('puts each source group in its own section after the core ones', () => {
     const groups = groupCards([ext('career:p1', 'Career'), item({}), ext('career:p2', 'Career'), ext('lab:x', 'Lab')], []);
-    expect(groups.map((g) => g.title)).toEqual(['Private Shorts', 'Career', 'Lab']);
+    expect(groups.map((g) => g.title)).toEqual(['Private Shorts and lectures', 'Career', 'Lab']);
     expect(groups[1].cards).toHaveLength(2);
     expect(new Set(groups.map((g) => g.id)).size).toBe(3);
   });
@@ -143,7 +143,33 @@ describe('external groups and the decision log', () => {
     expect(logPage([], 1)).toMatchObject({ pages: 1, page: 1, rows: [] });
   });
   it('labels a decision type', () => {
-    expect(kindLabel('short')).toBe('Private Shorts');
+    expect(kindLabel('short')).toBe('Private Shorts and lectures');
     expect(kindLabel('external')).toBe('Other crews');
+  });
+});
+
+describe('the weekly yes', () => {
+  const week = (over) => ({ of: '2027-01-04', action: 'publish', when: 'Monday', not_before: '2027-01-04T12:00:00.000Z', ...over });
+  const a = item({ details: { key: 'efmp-406-ur', week: week() } });
+  const script = item({ item_key: 'teaser-script:x-ur', kind: 'teaser_script', actions: ['approve', 'reject'], details: { key: 'x-ur', week: week({ action: 'approve', not_before: null }) } });
+  it('lists only marked items that can still be decided, planned ones first', () => {
+    expect(weekCards(groupCards([script, a, studio], [])).map((c) => c.item.item_key)).toEqual(['short:efmp-406-ur', 'teaser-script:x-ur']);
+    expect(weekCards(groupCards([a], [dec({})]))).toEqual([]);
+    expect(weekCards(groupCards([a], [dec({ status: 'applied' })]))).toEqual([]);
+    expect(weekCards(groupCards([a], [dec({ status: 'withdrawn' })]))).toHaveLength(1);
+    expect(weekCards(groupCards([a, script], []), [dec({ payload: { week: '2027-01-04' } })])).toEqual([]);
+    expect(weekCards(groupCards([item({ actions: ['reject'], details: a.details })], []))).toEqual([]);
+  });
+  it('sends the version the owner saw, the planned time and what was struck out', () => {
+    expect(weekPayload(a, ['short:z-ur'])).toEqual({ week: '2027-01-04', seen: 'DQx', not_before: '2027-01-04T12:00:00.000Z', struck: ['short:z-ur'] });
+    expect(weekPayload(script, [])).toEqual({ week: '2027-01-04', seen: 'DQx' });
+  });
+  it('shows the newest approved week in planned order and says when an item is due', () => {
+    const r = (id, at, over) => dec({ id, payload: { week: '2027-01-04', not_before: at }, ...over });
+    const w = approvedWeek([r('b', '2027-01-05T12:00:00Z'), r('a', '2027-01-04T12:00:00Z'), r('c', '2027-01-06T12:00:00Z', { status: 'withdrawn' }), dec({ id: 'old', payload: { week: '2026-12-28' } }), dec({ id: 'single' })]);
+    expect(w.of).toBe('2027-01-04'); expect(w.rows.map((x) => x.id)).toEqual(['a', 'b']);
+    expect(approvedWeek([dec({})])).toBeNull();
+    expect(statusText(w.rows[0])).toMatch(/^Planned for Monday,? 4 January, 17:00\./);
+    expect(statusText(dec({}))).toBe(STATUS_TEXT.queued);
   });
 });

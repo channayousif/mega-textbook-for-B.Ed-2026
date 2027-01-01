@@ -53,8 +53,8 @@ export function wentOut(actions, rows, now) {
 }
 
 /** What will go out today without another word from the owner, and the group post that needs the owner's press. Pure. */
-export function goesOut({ rows, crossposts, board, groupPending, now }) {
-  const out = [];
+export function goesOut({ rows, crossposts, board, groupPending, now, waiting = null }) {
+  const out = (waiting?.items ?? []).filter((i) => i.planned && pktDay(Date.parse(i.planned)) === pktDay(now)).map((i) => `${i.title}, from your weekly plan`);
   const posts = crossposts.filter((x) => x.state === 'approved').length;
   if (posts) out.push(`${many(posts, ['approved video', 'approved videos'])} to the other platforms, at least 5 hours apart`);
   const publishing = (board.jobs ?? []).filter((j) => ['media_publish', 'studio_publish'].includes(j.stage) && ['queued', 'running'].includes(j.status)).length;
@@ -68,10 +68,19 @@ export function goesOut({ rows, crossposts, board, groupPending, now }) {
 const short = (s, n = 140) => { const t = String(s ?? '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n - 1)}…` : t; };
 const LABEL = { failed: 'Failed', late: 'Late', setup: 'Needs setup' };
 
+/** The plan that waits for the weekly yes: the news on Saturday, a reminder on Sunday. Pure. */
+export function weekLine(week, now) {
+  const of = new Date(Date.parse(week.of)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+  const what = `${many(week.count, ['item', 'items'])} for the week of ${of}`;
+  const sunday = new Date(now + PKT).getUTCDay() === 0;
+  return `*${sunday ? 'Reminder, your weekly yes' : 'Your weekly yes'}:* ${what}. Strike out what should not go and approve the rest once${sunday ? '. Without your yes, none of it goes out' : ''}: ${DECISIONS_URL}#weekly-plan`;
+}
+
 /** The whole message. Pure. */
 export function dailyText({ now, rows, waiting, actions, crossposts = [], board = {}, groupPending = false, gateLog = [], stall = null }) {
   const date = new Date(now + PKT).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-  const out = wentOut(actions, rows, now); const today = goesOut({ rows, crossposts, board, groupPending, now });
+  const out = wentOut(actions, rows, now); const today = goesOut({ rows, crossposts, board, groupPending, now, waiting });
+  const week = waiting?.week?.count ? waiting.week : null;
   const bad = ['failed', 'late', 'setup'].flatMap((s) => rows.filter((r) => r.state === s));
   // Dates that wait on the owner without being an item to decide, such as a sign-in that is about to end.
   const dates = rows.filter((r) => r.state === 'waiting' && !r.waiting && !/^One is prepared/.test(r.detail ?? '')).map((r) => `${r.name_en}: ${r.detail}`);
@@ -79,6 +88,7 @@ export function dailyText({ now, rows, waiting, actions, crossposts = [], board 
   const auto = gateLog.filter((e) => e.by === 'auto' && Date.parse(e.at) > now - DAY);
   const list = (lines) => lines.map((l) => `• ${l}`);
   return [`📘 ${date}`, '',
+    ...(week ? [weekLine(week, now), ''] : []),
     `*Went out in the last 24 hours:* ${out.join(', ') || 'nothing'}`,
     ...(today.length ? ['', '*Today:*', ...list(today)] : ['', '*Today:* nothing is approved to go out']),
     '', bad.length || stall ? `*Needs attention (${bad.length + (stall ? 1 : 0)}):*` : '*Needs attention:* nothing',

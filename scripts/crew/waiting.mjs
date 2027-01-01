@@ -15,12 +15,13 @@ const day = (iso) => new Date(Date.parse(iso) + 5 * 36e5).toLocaleDateString('en
 /** Null when no list was ever saved, which is not the same as an empty one. */
 export function readWaiting(file = FILE()) { return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null; }
 
-/** Save the list. An item without its own date gets the time it was first seen here. */
-export function saveWaiting(queue, { file = FILE(), at = new Date().toISOString() } = {}) {
+/** Save the list. An item without its own date gets the time it was first seen here. `planned` holds the time of each
+ * item the weekly yes already covers, and `week` the plan that is open for a yes ({ of, count }). */
+export function saveWaiting(queue, { file = FILE(), at = new Date().toISOString(), planned = {}, week = null } = {}) {
   let before = {};
   try { before = Object.fromEntries((readWaiting(file)?.items ?? []).map((i) => [i.item_key, i.since])); } catch { /* a broken file is replaced */ }
-  const items = queue.map((i) => ({ item_key: i.item_key, kind: i.kind, title: i.title, count: Number(i.details?.count) || 1, group: i.kind === 'external' ? i.details?.group ?? null : null, since: i.waiting_since ?? before[i.item_key] ?? at }));
-  writeFileSync(`${file}.tmp`, `${JSON.stringify({ at, items }, null, 1)}\n`, { mode: 0o600 });
+  const items = queue.map((i) => ({ item_key: i.item_key, kind: i.kind, title: i.title, count: Number(i.details?.count) || 1, group: i.kind === 'external' ? i.details?.group ?? null : null, since: i.waiting_since ?? before[i.item_key] ?? at, ...(planned[i.item_key] ? { planned: planned[i.item_key] } : {}) }));
+  writeFileSync(`${file}.tmp`, `${JSON.stringify({ at, ...(week ? { week } : {}), items }, null, 1)}\n`, { mode: 0o600 });
   renameSync(`${file}.tmp`, file);
 }
 
@@ -30,8 +31,8 @@ const NAMES = {
   social_post: ['social post', 'social posts'], crosspost: ['cross-post', 'cross-posts'], crew_question: ['question', 'questions'],
   pack_gate: ['content pack', 'content packs'], g3: ['G3 sign-off', 'G3 sign-offs'],
 };
-/** The items that ask for something, oldest first. Pure. */
-export const asking = (w) => (w?.items ?? []).filter((i) => i.kind !== 'studio_progress').sort((a, b) => String(a.since).localeCompare(String(b.since)));
+/** The items that ask for something, oldest first. One with a planned time has its yes already. Pure. */
+export const asking = (w) => (w?.items ?? []).filter((i) => i.kind !== 'studio_progress' && !i.planned).sort((a, b) => String(a.since).localeCompare(String(b.since)));
 
 /** "2 scripts, 1 question, 76 G3 sign-offs". TikTok drafts are named apart from cross-posts. Pure. */
 export function waitingCounts(w) {
