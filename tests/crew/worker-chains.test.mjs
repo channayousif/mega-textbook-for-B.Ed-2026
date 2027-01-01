@@ -199,6 +199,8 @@ test('2026-W52 M1: a retired-model refusal is a provider failure, and a finished
     const summary = `- **Retired model**: the log says "${phrase}".\n\nCREW-SUMMARY: the model was replaced.\n`;
     assert.deepEqual(limitHit(summary, 0, 0), { quota: false, provider: false }, phrase);
   }
+  // qwen, 2026-12-30: a model the account may not use is the provider's refusal, not bad work.
+  assert.deepEqual(limitHit('[API Error: 403 Access to model denied. Please make sure you are eligible for using the model.]', 1, 0), { quota: false, provider: true });
   // QUOTA_RE keeps precedence when a tail carries both: a real quota is never mislabelled provider.
   assert.deepEqual(limitHit('RESOURCE_EXHAUSTED (code 429): quota reached\nModel not found: x', 1, 0), { quota: true, provider: false });
 });

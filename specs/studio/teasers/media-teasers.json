@@ -6668,8 +6668,7 @@
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
    "encoded_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg",
-   "blocked": "QG1 visual check fails, not uploaded: end card clips the page path at both ends (endCardSvg in scripts/notebook-studio/assemble-teaser.mjs, outside the media job scope). The card also ellipsizes the headline and comment_question. Fix the assembler, re-assemble, then unblock."
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-b-ur",
@@ -7022,8 +7021,7 @@
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",
    "encoded_file": "~/studio-media/teasers/licence-b/ur/teaser.mp4",
-   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg",
-   "blocked": "Visual QG1 fails, not uploaded (assembler code, outside the media job scope): (1) hook text clipped top and bottom: hookSvg in kinetic-captions.mjs makes 4 lines, taller than HOOK_BAND.h 420; (2) end card clips the page path at both ends and ellipsizes the headline and comment_question (endCardSvg/questionSvg in assemble-teaser.mjs); (3) thumbnail badge text overflows its box into the ribbon (thumbnail.mjs, long licence title). Numeric QA passed (45.6 s, -15.7 LUFS). Fix the code, re-assemble (no new clips needed), then unblock."
+   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-c-ur",
@@ -7039,8 +7037,8 @@
     "script": {
      "verdict": "approve",
      "by": "owner",
-     "date": "2026-12-28",
-     "note": "approved in the board-direct session after the cast was added"
+     "date": "2027-01-01",
+     "note": "C-052 (two boys in shot 6, one more take), answered on the Decisions page; the spoken lines are unchanged"
     }
    },
    "clips": [
@@ -7393,10 +7391,36 @@
     {
      "state": "script-approved",
      "at": "2026-12-27T19:50:46.982Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:26.632Z",
+     "note": "owner script approval withdrawn: picture wording changed on the owner's answer C-052 (two boys in shot 6, one more take)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-28",
+      "note": "approved in the board-direct session after the cast was added"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:26.770Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:05:27.214Z"
     }
    ],
-   "script_sha256": "b6e072f5e375dfb4d4f68e2a71c19abedf99ff2122d2e1f1096be9ecca711a5b",
-   "blocked": "Shot 6: three takes all failed (take 1 and 3 uncovered girl braids, take 2 drawn REC overlay plus braids); retake limit reached. Owner to decide: change shot 6 (dress line, or a boy/teacher-only framing) or accept a take. Shots 1-5, 7, 8 have passing takes."
+   "script_sha256": "b53c92d786c177d9d66cb575181e16891f43388adb8a552e37e559bbfd3bb213",
+   "extra_takes": {
+    "6": {
+     "n": 1,
+     "by": "owner",
+     "ref": "C-052, 2027-01-01"
+    }
+   }
   },
   {
    "key": "licence-d-ur",
@@ -8002,8 +8026,8 @@
     "script": {
      "verdict": "approve",
      "by": "owner",
-     "date": "2026-12-31",
-     "note": "crew approve-script via web"
+     "date": "2027-01-01",
+     "note": "C-054 (new pictures for shots 6 and 8, one last take each), answered on the Decisions page; the spoken lines are unchanged"
     }
    },
    "clips": [
@@ -8467,6 +8491,24 @@
       "by": "claude",
       "notes": "Crop of take 2. The lettered poster is gone in 16 sampled frames; a small blurred unreadable poster stays on the corridor wall, and one hand touches the frame edge during the gesture. QG1 pass; sound copied from take 2 (QG2 1.0; heard پڑ for پڑھ, listen at spot-check)."
      }
+    },
+    {
+     "shot": 4,
+     "take": 4,
+     "at": "2027-01-01T12:05:28.448Z",
+     "artifact_id": "licence-e-ur-s4-crop-of-t3",
+     "crop_of": 3,
+     "allowed_by": "owner",
+     "model": "veo_lite (t3 cropped 82% to remove a drawn camera interface)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t4.mp4",
+     "sha256": "edc30822e9e3b8292aaf950b45b3b3bee1869888ab46cdf00a40656346d9ca17",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "82 percent crop of take 3, allowed by the owner (C-053, 2027-01-01). No drawn mark in 16 of 16 sampled frames; hair covered, both women in frame. Sound copied from take 3 (QG2 1.0)."
+     }
     }
    ],
    "history": [
@@ -8486,10 +8528,29 @@
     {
      "state": "script-approved",
      "at": "2026-12-31T18:17:24.909Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:27.547Z",
+     "note": "owner script approval withdrawn: picture wording changed on the owner's answer C-054 (new pictures for shots 6 and 8, one last take each)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-31",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:27.723Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:05:28.308Z"
     }
    ],
-   "script_sha256": "912a7308787fc4b0b7f821b3993901ac8520e387c3914662ee85ab2eb24ed97e",
-   "blocked": "Owner decision needed: shot 4 is at the take limit (allow a free 82% crop of take 3?); shots 6 and 8 failed twice on the same faults (approve changed shot wording, which needs a new script approval, before the last retake)."
+   "script_sha256": "b08c7df7257cadcf1982ffb46383ed8c5ead4c95bf5d9f56726ade193dcefe3e"
   }
  ]
 }

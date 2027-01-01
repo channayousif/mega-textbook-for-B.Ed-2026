@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  parseMarked, wordTimes, phrases, firstSentenceEnd, splitSegments, captionStates, stateSvg, hookSvg, concatList, BAND,
+  parseMarked, wordTimes, phrases, firstSentenceEnd, splitSegments, captionStates, stateSvg, hookSvg, concatList, BAND, HOOK_BAND,
 } from '../../scripts/notebook-studio/kinetic-captions.mjs';
 import { buildFilter, endCardSvg, PACE, PIP } from '../../scripts/notebook-studio/assemble-teaser.mjs';
 
@@ -85,6 +85,31 @@ describe('SVG output', () => {
   });
   it('escapes markup and capitalises the hook', () => {
     expect(hookSvg('Ek <tap> poora sabaq')).toContain('&lt;TAP&gt;');
+  });
+  it('keeps every hook inside its band, and leaves one that already fits alone', () => {
+    const read = (svg) => ({ size: Number(/font-size="(\d+)"/.exec(svg)[1]), ys: [...new Set([...svg.matchAll(/ y="([\d.-]+)"/g)].map((m) => Number(m[1])))], text: [...svg.matchAll(/>([^<>]+)<\/text>/g)].map((m) => m[1]) });
+    for (const hook of ['Mujhe parwah nahi! Sach mein?', 'Sawal poocha, jawab khud diya?', 'Walidain school kyun nahi aate?', 'Ghanti baji, shor mach gaya!']) {
+      const { size, ys, text } = read(hookSvg(hook));
+      expect(ys[0] - 0.73 * size - 11).toBeGreaterThanOrEqual(0);
+      expect(ys.at(-1) + 11).toBeLessThanOrEqual(HOOK_BAND.h);
+      expect(Math.max(...text.map((t) => t.length)) * 0.75 * size).toBeLessThanOrEqual(1030);
+      expect(text.slice(0, text.length / 2).join(' ')).toBe(hook.toUpperCase());
+      expect(size).toBeGreaterThanOrEqual(90);
+    }
+    expect(read(hookSvg('Ratta ya samajh?')).size).toBe(144);
+  });
+  it('never cuts the end card headline or question, and keeps the page path in its panel', () => {
+    const question = 'Aisa bachcha aap ki class mein hai? Pehle kya badlein ge: position list ya feedback?';
+    const svg = endCardSvg({ title: 'ٹیچنگ لائسنس: بچوں کی نشوونما اور نفسیات', cta: 'پورا صفحہ مفت پڑھیں', url: 'https://textbook.com.pk/ur/licence/pedagogy/e-school-community-teacher/', locale: 'ur', question, subscribe: true });
+    expect(svg).not.toContain('…');
+    const texts = [...svg.matchAll(/y="([\d.]+)" font-size="(\d+)"[^>]*>([^<]+)<\/text>/g)].map((m) => ({ y: Number(m[1]), size: Number(m[2]), t: m[3] }));
+    const asked = texts.filter((x) => question.includes(x.t));
+    expect(asked.map((x) => x.t).join(' ')).toBe(question);
+    expect(Math.max(...asked.map((x) => x.y))).toBeLessThan(1235);
+    const path = texts.filter((x) => x.t.includes('/'));
+    expect(path.map((x) => x.t).join('')).toBe('/ur/licence/pedagogy/e-school-community-teacher/');
+    for (const p of path) expect(p.t.length * 0.61 * p.size).toBeLessThanOrEqual(860);
+    expect(endCardSvg({ title: 'تعلیم', cta: 'مفت', url: 'https://textbook.com.pk/x/', locale: 'ur' })).toContain('y="1570" font-size="40"');
   });
   it('writes a concat list that repeats the last file', () => {
     const t = concatList([{ file: '/a.png', dur: 0.5 }, { file: '/b.png', dur: 1 }]);
