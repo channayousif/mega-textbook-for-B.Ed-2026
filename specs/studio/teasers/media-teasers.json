@@ -6033,9 +6033,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-2-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank notebooks, no text or interface, modest dress, lecturer mouth closed; transcript matches the line."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6062,9 +6062,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-3-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank cards, no text or interface, modest dress. Whisper heard yalamu mein as ya uloomon mein, likely the words run together: listen at spot-check. Lecturer face differs slightly from shots 1 and 2."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6145,9 +6145,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank card and board, no text or interface, modest dress, speech matches. Lecturer is clean-shaven and older than in shot 1: owner to check identity drift."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6199,9 +6199,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank cards and board, no text or interface, modest dress, speech matches. Lecturer is grey-haired, unlike shot 1: owner to check identity drift."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6215,9 +6215,9 @@
      "sha256": "78e44cf1899365d83f489ec322660d546f8151a62cfc14d95c709ff22b5309dc",
      "source": "crop",
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "82 percent crop of take 1: overlay gone, blank board, no text, QG1 pass, audio copied from take 1 whose transcript matches. Several students are bare-headed."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     }
    ],
@@ -6274,9 +6274,19 @@
      "state": "scripted",
      "at": "2026-12-24T18:47:14.373Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T03:34:53.380Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T03:36:21.019Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "389932f2b384d8c03577be80d2377aef8eb437fcf80e6815ab849e0caf20e1a4"
+   "script_sha256": "e6009a3816d64b782b3f02d433ecb7d5b1ae9a994f35ddaab73b030c8af58634"
   },
   {
    "key": "licence-ur",
