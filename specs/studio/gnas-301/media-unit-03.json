@@ -1487,7 +1487,7 @@
    "asset_path": "/studio/gnas-301/unit-03/topic-01/studyguide.ur.md"
   },
   {
-   "state": "qa3-pass",
+   "state": "placed",
    "gates": {
     "qa1": {
      "verdict": "pass",
@@ -1539,6 +1539,12 @@
      "by": "list_videos + update_video results",
      "date": "2026-01-01",
      "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the GNAS-301 Urdu video playlist PLOD1sehFpCI8; embed check deferred to the placement build. The same title still exists on the older t1-ur-video (fP-E-FjaIOc), which the owner may withdraw at publish."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-studio via web"
     }
    },
    "history": [
@@ -1573,6 +1579,18 @@
     {
      "state": "qa3-pass",
      "at": "2027-01-01T17:45:42.110Z"
+    },
+    {
+     "state": "approved",
+     "at": "2027-01-01T20:06:00.885Z"
+    },
+    {
+     "state": "public",
+     "at": "2027-01-01T20:06:19.831Z"
+    },
+    {
+     "state": "placed",
+     "at": "2027-01-01T20:06:42.068Z"
     }
    ],
    "topic": 1,
@@ -1590,7 +1608,8 @@
    "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/p2/t1-ur-video-p2.yt.mp4",
    "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/p2/t1-ur-video-p2.yt.mp4.thumb.jpg",
    "youtube_id": "y6wJKWVnYis",
-   "uploaded_at": "2027-01-01T17:45:21Z"
+   "uploaded_at": "2027-01-01T17:45:21Z",
+   "published_at": "2027-01-01T20:06:19Z"
   }
  ]
 }
