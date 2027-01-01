@@ -45,8 +45,9 @@ import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, answerStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
+import { previewOf } from '../media/pack/preview.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
@@ -398,6 +399,7 @@ function rampPacks(gates) {
   const A = media.approvals; let accepted = 0;
   for (const g of gates) {
     const gate = `pack.${g.gate}`;
+    if (!RAMP[gate]) continue; // the final check is always the owner's
     const st = rampState(A, gate, basisOf(gate, ROOT));
     if (!st.relaxed) continue;
     if (drawFor(A, gate, packKey(g.course, g.unit, g.topic), g.sha, { audit: st.audit }) === 'audit') { g.audit = true; continue; }
@@ -434,21 +436,24 @@ function packLedgers() {
       const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
       if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
       const unit = Number(m[1]); const topic = Number(n[1]);
-      out.push({ ...packFacts(join(base, c, u, t)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
     }
   } catch { /* a malformed pack folder never breaks planning */ }
   return out;
 }
 
 /** A pack folder's title, the sha256 of each owner-gate file, and its Short candidates (for the console buttons). */
-function packFacts(dir) {
+function packFacts(dir, preview = null) {
   const read = (f) => { try { return readFileSync(join(dir, f)); } catch { return null; } };
   const gateSha = {};
   for (const [gate, f] of Object.entries(PACK_GATE_FILE)) { const b = read(f); if (b) gateSha[gate] = createHash('sha256').update(b).digest('hex'); }
   let title = ''; let candidates = [];
   try { title = JSON.parse(read('topic.json')).title ?? ''; } catch { /* untitled */ }
   try { candidates = (JSON.parse(read('highlights.json')).candidates ?? []).map((c) => ({ id: c.id, hook: c.hook ?? '', start: c.start, end: c.end, approved: Boolean(c.approved) })); } catch { /* none yet */ }
-  return { title, gateSha, candidates };
+  if (preview) gateSha.qa = preview.digest;
+  let about = {};
+  try { const m = JSON.parse(read('metadata.json')); about = { titles: (m.titles ?? []).slice(0, 3), summary: String(m.summary ?? '').slice(0, 600) }; } catch { /* no metadata yet */ }
+  return { title, gateSha, candidates, videos: preview?.videos ?? [], about };
 }
 
 /** Every Study Studio ledger on main: specs/studio/<course>/media-unit-NN.json. */
@@ -602,13 +607,13 @@ function lectureCommand(v, key, note, via) {
 function packCommand(v, arg, via) {
   const [course, u, t, gate, ...rest] = arg.split(/\s+/).filter(Boolean);
   const unit = Number(u); const topic = Number(t);
-  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
+  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts|qa ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
   const c = course.toLowerCase();
   const dir = join(ROOT, 'specs/studio/packs', c, `unit-${String(unit).padStart(2, '0')}`, `topic-${String(topic).padStart(2, '0')}`);
   if (!existsSync(join(dir, 'topic.json'))) return refuse(`no content pack ${c} ${unit}.${topic}`);
   const open = packDerive(packView(c, unit, topic)).find((x) => !['done', 'skipped'].includes(x.status));
-  const waiting = open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
-  const facts = packFacts(dir);
+  const waiting = open?.stage === 'qa' ? 'qa' : open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+  const facts = packFacts(dir, previewOf(c, unit, topic));
   const media = load('media');
   media.approvals = media.approvals ?? {};
   let msg;
@@ -647,7 +652,8 @@ function studioCommand(v, arg, control, via) {
     if (v === 'approve-studio') {
       const except = rest[0]?.toLowerCase() === 'except' ? rest.slice(1) : [];
       msg = approveStudio(media.approvals, C, unit, { ...ctx, except });
-    } else msg = rejectStudio(media.approvals, C, unit, rest[0], rest.slice(1).join(' ').trim(), ctx);
+    } else if (v === 'answer-studio') msg = answerStudio(media.approvals, C, unit, rest[0], rest[1]?.toLowerCase(), rest.slice(2).join(' ').trim(), ctx);
+    else msg = rejectStudio(media.approvals, C, unit, rest[0], rest.slice(1).join(' ').trim(), ctx);
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
@@ -1930,7 +1936,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -2000,7 +2006,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       return intelStatus(board);
     }
     if (['media', 'approve-script', 'publish', 'reject'].includes(v)) return mediaCommand(v, arg, control, via);
-    if (['studio', 'approve-studio', 'reject-studio'].includes(v)) return studioCommand(v, arg, control, via);
+    if (['studio', 'approve-studio', 'reject-studio', 'answer-studio'].includes(v)) return studioCommand(v, arg, control, via);
     if (['approve-pack', 'reject-pack'].includes(v)) return packCommand(v, arg, via);
     if (v === 'packs') {
       const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();

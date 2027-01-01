@@ -50,8 +50,8 @@ export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch and comment on; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
   { kind: 'crosspost', title: 'Cross-posts', lead: 'Public YouTube videos for Instagram, Facebook, TikTok and LinkedIn. Approved ones go out one platform at a time, at least 5 hours apart.' },
-  { kind: 'crew_question', title: 'Crew questions', lead: 'The crew stopped and asked you.' },
-  { kind: 'pack_gate', title: 'Content packs', lead: 'Scripts, cut points and Shorts, decided on the Content packs page next to their files.' },
+  { kind: 'crew_question', title: 'Questions for you', lead: 'The crew stopped and needs your choice.' },
+  { kind: 'pack_gate', title: 'Content packs', lead: 'Watch a finished pack here and approve it. Scripts, cut points and Shorts are decided on the Content packs page, next to their files.' },
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
 ];
 
@@ -116,6 +116,26 @@ export function groupCards(items: QueueItem[], rows: DecisionRow[]): CardGroup[]
     }),
   }));
   return [...core, ...external].filter((g) => g.cards.length > 0);
+}
+
+/** The plain meaning of an answer whose word alone does not say it. */
+const OPTION_TEXT: Record<string, string> = {
+  'try-again': 'Try again: I have done my part, the crew may go on',
+  'leave-out': 'Leave it out: the unit goes on without this item',
+};
+export const optionText = (o: string): string => OPTION_TEXT[o] ?? o.replace(/-/g, ' ');
+
+/** Gates decided on their own page, next to the files. */
+export const decidedElsewhere = (i: QueueItem): boolean => i.kind === 'g3' || (i.kind === 'pack_gate' && i.details.gate !== 'qa');
+
+/**
+ * The page's two halves: what the owner can act on, and what is only shown. An item with nothing to press is never
+ * mixed with the ones that ask for something (owner, 2027-01-01: "Nothing is there to submit").
+ */
+export function splitGroups(groups: CardGroup[]): { act: CardGroup[]; info: CardGroup[] } {
+  const acts = (c: Card) => c.item.kind !== 'studio_progress' && (c.canDecide || c.item.kind === 'g3' || c.decision?.status === 'queued');
+  const part = (keep: (c: Card) => boolean) => groups.map((g) => ({ ...g, cards: g.cards.filter(keep) })).filter((g) => g.cards.length > 0);
+  return { act: part(acts), info: part((c) => !acts(c)) };
 }
 
 /** Decision log (every decision, newest first): the filters the page offers. */
@@ -211,7 +231,10 @@ export function commandPreview(action: Action, form: FormState, item: QueueItem)
     case 'crosspost':
       if (d.drafts) return 'crew drafts-done';
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
+    case 'pack_gate':
+      return action === 'approve' ? `crew approve-pack ${d.course} ${d.unit} ${d.topic} ${d.gate}` : `crew reject-pack ${d.course} ${d.unit} ${d.topic} ${d.gate} ${note}`;
     case 'crew_question':
+      if (item.item_key.startsWith('ruling:')) return `crew answer-studio ${d.course} ${d.unit} ${d.key} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;
       return `${d.id} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;
     default:
       return '';
@@ -259,7 +282,7 @@ export function statusText(d: DecisionRow): string {
 }
 
 export const STATUS_TEXT: Record<DecisionRow['status'], string> = {
-  queued: 'Queued: the crew applies it at its next tick (about 15 minutes).',
+  queued: 'Sent. The crew acts on it within minutes.',
   applied: 'Applied by the crew.',
   refused: 'Refused by the crew.',
   withdrawn: 'Withdrawn.',
