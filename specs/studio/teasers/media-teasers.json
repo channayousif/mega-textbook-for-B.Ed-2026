@@ -8274,6 +8274,77 @@
       "by": "claude",
       "notes": "Teacher hair uncovered (dupatta on shoulders), as in take 1: propose a changed shot to the owner before take 3. Map and cross faults gone. Speech matches (QG2 0.938; heard چھے for چھ)."
      }
+    },
+    {
+     "shot": 9,
+     "take": 2,
+     "at": "2027-01-01T02:34:33.793Z",
+     "artifact_id": "2398a77f-4b41-456e-b3d4-a01c0959bf2e",
+     "media_id": "2398a77f-4b41-456e-b3d4-a01c0959bf2e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t2.mp4",
+     "sha256": "fc054e7b524a255019c6ac375c3adb5f81753042be64e5e675e6bdf048a70def",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جواب روز دس منٹ بچہ گھر میں کسی کو پڑ کر سنائے روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-9-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wall poster with lettering (pseudo-Urdu heading) at the left edge. Dress, drawn marks and speech fine (QG2 1.0). Fixed by a free crop as take 3."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 3,
+     "at": "2027-01-01T02:41:13.086Z",
+     "artifact_id": "ca78d937-2639-4d85-b0ed-4e11d3418ba9",
+     "media_id": "ca78d937-2639-4d85-b0ed-4e11d3418ba9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t3.mp4",
+     "sha256": "e05b6cc0f0021829a049296267189006b524463804a27699439cfcf0d2386e9e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface (REC, battery, corner brackets, DK) in all three frames. Dress and speech fine (QG2 1.0). Take limit reached. An unrecorded preview of an 82% crop removes every mark in 16 sampled frames; recording it needs the owner word (crop_of 3, credits 0, allowed_by owner)."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 3,
+     "at": "2027-01-01T02:47:57.690Z",
+     "artifact_id": "licence-e-ur-s9-crop-of-t2",
+     "crop_of": 2,
+     "model": "veo_lite (t2 cropped 88% from the right to remove a lettered wall poster)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t3.mp4",
+     "sha256": "d921fd37ba194e634a4e867b58d7e4eb2a46df44edaf08a2aecb27aed0e20aa5",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Crop of take 2. The lettered poster is gone in 16 sampled frames; a small blurred unreadable poster stays on the corridor wall, and one hand touches the frame edge during the gesture. QG1 pass; sound copied from take 2 (QG2 1.0; heard پڑ for پڑھ, listen at spot-check)."
+     }
     }
    ],
    "history": [
@@ -8295,7 +8366,8 @@
      "at": "2026-12-31T18:17:24.909Z"
     }
    ],
-   "script_sha256": "912a7308787fc4b0b7f821b3993901ac8520e387c3914662ee85ab2eb24ed97e"
+   "script_sha256": "912a7308787fc4b0b7f821b3993901ac8520e387c3914662ee85ab2eb24ed97e",
+   "blocked": "Owner decision needed: shot 4 is at the take limit (allow a free 82% crop of take 3?); shots 6 and 8 failed twice on the same faults (approve changed shot wording, which needs a new script approval, before the last retake)."
   }
  ]
 }
