@@ -66,7 +66,7 @@ export function takeCount(l: Lecture): { done: number; retake: number; total: nu
 }
 
 const LABEL: Record<string, string> = {
-  fullscreen: 'You fill the screen', question: 'Question card', answer: 'Answer card', keyword: 'Key word', steps: 'Steps, one at a time',
+  fullscreen: 'You fill the screen', picture: 'Picture fills the screen, you are not seen', question: 'Question card', answer: 'Answer card', keyword: 'Key word', steps: 'Steps, one at a time',
   board: 'Three-column board', icons: 'Icons, one at a time', strike: 'Crossed out', endcard: 'Closing card', crosslist: 'List with crosses',
 };
 export const showLabel = (t: string): string => LABEL[t] ?? t.charAt(0).toUpperCase() + t.slice(1);

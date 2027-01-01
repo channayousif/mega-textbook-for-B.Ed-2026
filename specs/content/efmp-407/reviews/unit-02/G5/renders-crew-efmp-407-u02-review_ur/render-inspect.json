@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "course_code": "EFMP-407",
+  "unit_no": 2,
+  "locale": "ur",
+  "base": "https://textbook.com.pk",
+  "route": "/ur/semester-3/efmp-407/unit-02",
+  "pages": [
+    "index",
+    "topic-01",
+    "topic-02",
+    "topic-03",
+    "unit-assessment",
+    "unit-teacher-notes"
+  ],
+  "figures": [
+    "fig-U2-1",
+    "fig-U2-2",
+    "fig-U2-3",
+    "fig-U2-4",
+    "fig-U2-5",
+    "fig-U2-6"
+  ],
+  "viewports": [
+    "1280x900",
+    "360x780",
+    "A4 794x1123 print"
+  ],
+  "defects": [
+    "fig-U2-1.ur: text \"⁧مصنف کی اسکولی پانی کی مثال، بنیا\" overlaps the wordmark",
+    "fig-U2-1.ur: text \"ہر شعبے کو سیکھنے کے الگ شواہد چاہ\" overlaps the wordmark",
+    "fig-U2-1.ur.dark: text \"⁧مصنف کی اسکولی پانی کی مثال، بنیا\" overlaps the wordmark",
+    "fig-U2-1.ur.dark: text \"ہر شعبے کو سیکھنے کے الگ شواہد چاہ\" overlaps the wordmark",
+    "fig-U2-2.ur: text \"⁧صلاحیتوں کے نام: یونیسکو (2017)، \" overlaps the wordmark",
+    "fig-U2-2.ur.dark: text \"⁧صلاحیتوں کے نام: یونیسکو (2017)، \" overlaps the wordmark"
+  ],
+  "exit_code": 1,
+  "generated_at": "2026-12-27T17:10:43.704Z"
+}

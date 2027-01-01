@@ -1,0 +1,20 @@
+$ scripts/heavy.sh node render-probe.mjs renders
+started 2026-12-27T17:16:37Z
+
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+started 2026-12-27T17:20:26.742Z chromium 149.0.7827.0
+-- index https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Naskh Arabic\"","overflow":0,"abbr":[]}
+-- topic-01 https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/topic-01/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Naskh Arabic\"","overflow":0,"abbr":[{"text":"Monitoring","sentence":"Monitoring سے مراد کسی جاری پروگرام یا پالیسی کے بارے میں باقاعدگی سے معلومات جمع کرنا ہے۔ اس کا سوال ہے: \"کیا کام اسی طرح ہو رہا ہے جیسے ہم"},{"text":"Evaluation","sentence":"Evaluation زیادہ گہری جانچ ہے۔ اس میں پوچھا جاتا ہے: \"کیا پروگرام اپنے اہداف حاصل کر رہا ہے؟ کیا اس کا فائدہ ہمارے خرچ کیے ہوئے وسائل کے مقا"},{"text":"Tool","sentence":"نگرانی اور جائزہ میں Tool ہر اس ذریعے کو کہتے ہیں جس سے معلومات جمع یا مرتب کی جاتی ہیں۔ درست آلے کا انتخاب اس بات پر منحصر ہے کہ آپ کیا ناپ"}]}
+-- topic-02 https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/topic-02/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Naskh Arabic\"","overflow":0,"abbr":[{"text":"Financial constraint","sentence":"Financial constraint کا مطلب یہ ہے کہ پالیسی نافذ کرنے کے لیے رقم یا تو ناکافی ہو، وقت پر جاری نہ ہو، یا مقررہ مقصد پر خرچ نہ ہو۔ پاکستان می"},{"text":"Political instability","sentence":"پاکستان کے تعلیمی نظام میں Political instability صرف تصادم یا بحران کا نام نہیں۔ اس سے مراد حکومت، وزرا کی تقرریوں اور پالیسی کی سمت میں بار"},{"text":"Bureaucracy","sentence":"Bureaucracy ان قواعد، طریقوں اور ڈھانچوں کو کہتے ہیں جن سے سرکاری کام انجام پاتا ہے۔ تعلیم میں بیوکریسی طاقت بن سکتی ہے جب وہ انصاف، جواب دہ"}]}
+-- unit-assessment https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/unit-assessment/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Naskh Arabic\"","overflow":0,"abbr":[]}
+-- unit-teacher-notes https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/unit-teacher-notes/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Naskh Arabic\"","overflow":0,"abbr":[]}
+   narrow {"overflow":0}
+   print overflow 0
+finished 2026-12-27T17:20:47.808Z
+
+exit_code=0

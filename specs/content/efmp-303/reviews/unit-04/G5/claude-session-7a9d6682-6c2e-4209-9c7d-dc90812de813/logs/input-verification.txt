@@ -1,0 +1,10 @@
+checked 2026-12-27T16:39:12Z
+deployed SHA a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+HEAD a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+$ git diff --quiet <deployed> <HEAD> -- docs/semester-2/efmp-303/unit-04 i18n/ur/docusaurus-plugin-content-docs/current/semester-2/efmp-303/unit-04 static/img/figures/efmp-303/unit-04/
+exit_code=0 (0 = the live pages are the reviewed bytes)
+prepared manifest entries 112
+non-MDX inputs whose raw SHA-256 differs from the manifest: ['catalog/courses.json', 'specs/content/efmp-303/content-spec.md']
+G3 desk report CMY pass 2026-12-27T14:35:59.938Z
+G3-bound inputs whose digest differs now: []
+Those two are hashed by unit scope, not as whole files; review-evidence.mjs validate recomputes the full manifest and accepts it.

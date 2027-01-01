@@ -76,12 +76,14 @@ describe('teaser analytics: privacy and requests', () => {
       const u = new URL(url);
       const body = u.searchParams.get('dimensions') === 'elapsedVideoTimeRatio'
         ? { columnHeaders: [{ name: 'elapsedVideoTimeRatio' }, { name: 'audienceWatchRatio' }, { name: 'relativeRetentionPerformance' }], rows: [[0.1, 0.8, 0.5], [0.25, 0.6, 0.4]] }
+        : u.searchParams.get('dimensions') === 'insightTrafficSourceType' ? { columnHeaders: [{ name: 'insightTrafficSourceType' }, { name: 'views' }], rows: [['YT_SEARCH', 10], ['SHORTS', 40]] }
         : { columnHeaders: [{ name: 'views' }, { name: 'engagedViews' }, { name: 'averageViewPercentage' }, { name: 'subscribersGained' }], rows: [[50, 30, 72.5, 2]] };
       return { ok: true, json: async () => body, text: async () => '' };
     };
     const row = await videoRow('tok', { key: 'x-ur', youtube_id: 'abc', published_at: '2026-12-10T09:00:00Z' }, { recipe: { name: 'teaser', version: 5 } }, { windowDays: 7, today: TODAY, fetchImpl });
     expect(row).toMatchObject({ key: 'x-ur', recipe: 'teaser@5', views: 50, engagedViews: 30, subscribersGained: 2, r10: 0.8, r25: 0.6 });
-    expect(calls).toHaveLength(2);
+    expect(Object.entries(row.traffic)).toEqual([['SHORTS', 40], ['YT_SEARCH', 10]]);
+    expect(calls).toHaveLength(3);
     for (const c of calls) {
       const u = new URL(c);
       expect(u.searchParams.get('filters')).toBe('video==abc');

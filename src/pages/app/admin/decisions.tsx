@@ -6,7 +6,7 @@ import AppDashboardShell from '@site/src/components/AppDashboardShell';
 import { PageHeader } from '@site/src/components/ui';
 import { getSupabase } from '@site/src/lib/supabase';
 import {
-  ACTION_LABEL, STALE_MINUTES, STATUS_TEXT, LOG_PAGE, actionReady, commandPreview, filterLog, groupCards, itemComments, kindLabel, logPage, minutesSince, noteFor, payloadFor,
+  ACTION_LABEL, STALE_MINUTES, LOG_PAGE, actionReady, approvedWeek, commandPreview, filterLog, groupCards, itemComments, kindLabel, logPage, minutesSince, noteFor, optionText, payloadFor, decidedElsewhere, planDay, splitGroups, planTime, statusText, weekCards, weekMark, weekPayload,
   type Action, type Card, type DecisionRow, type QueueItem, type Remake, type SceneComment,
 } from '@site/src/lib/ownerDecisions';
 import { whereIs, type Decision as LectureDecision, type Lecture } from '@site/src/lib/lectureStudio';
@@ -45,6 +45,22 @@ function SceneNotes({ payload }: { payload?: { scenes?: SceneComment[]; remakes?
   return <ul>{lines.map(([label, comment]) => <li key={label} dir="auto">{label}: {comment}</li>)}</ul>;
 }
 
+/** The finished videos of a pack, played from private links that end after two hours. */
+function PackVideos({ videos }: { videos: { label: string; path: string }[] }): React.ReactElement {
+  const [urls, setUrls] = useState<Record<string, string> | null>(null);
+  const [error, setError] = useState('');
+  async function open(): Promise<void> {
+    setError('');
+    const db = await getSupabase(); if (!db) return;
+    const { data, error: e } = await db.storage.from('lecture-previews').createSignedUrls(videos.map((v) => v.path), 7200);
+    if (e || !data) { setError(e?.message ?? 'The videos could not be opened.'); return; }
+    setUrls(Object.fromEntries(data.filter((d) => d.signedUrl).map((d) => [d.path ?? '', d.signedUrl])));
+  }
+  if (!urls) return <p><button className="button button--sm button--primary" onClick={() => void open()}>Show the lesson and {videos.length - 1} Short{videos.length === 2 ? '' : 's'}</button>{error && <span role="alert"> {error}</span>}</p>;
+  return <>{videos.map((v) => <div key={v.path} className="margin-bottom--md"><strong>{v.label}</strong>
+    {urls[v.path] ? <video src={urls[v.path]} controls playsInline preload="none" aria-label={v.label} style={{ display: 'block', width: '100%', maxWidth: v.label === 'Lesson' ? 720 : 300, minHeight: 160, background: '#000' }} /> : <p>This video is not ready.</p>}</div>)}</>;
+}
+
 /** What the owner needs to see to decide, per kind. */
 function Details({ item, form, setForm, canComment }: { item: QueueItem; form: Form; setForm: (f: Form) => void; canComment: boolean }): React.ReactElement | null {
   const d = item.details;
@@ -54,7 +70,7 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
     {d.sources?.length > 0 && <p>Sources: {d.sources.map((s: string) => <code key={s}>{s}</code>).reduce((a: React.ReactNode[], c: React.ReactNode, i: number) => (i ? [...a, ', ', c] : [c]), [])}</p>}
   </>;
   if (item.kind === 'short') return <>
-    {d.notes?.length > 0 ? <><p><strong>Review notes</strong></p><ul>{d.notes.map((n: string, i: number) => <li key={i}>{n}</li>)}</ul></> : <p>No review notes.</p>}
+    {d.texts ? <dl>{d.texts.map((t: any) => <React.Fragment key={t.label}><dt>{t.label}</dt><dd dir="auto" style={{ whiteSpace: 'pre-wrap' }}>{t.text}</dd></React.Fragment>)}</dl> : d.notes?.length > 0 ? <><p><strong>Review notes</strong></p><ul>{d.notes.map((n: string, i: number) => <li key={i}>{n}</li>)}</ul></> : <p>No review notes.</p>}
     {d.qa1 && <p>QG1: {d.qa1}</p>}
     <SceneList item={item} form={form} setForm={setForm} canComment={canComment} />
   </>;
@@ -79,21 +95,29 @@ function Details({ item, form, setForm, canComment }: { item: QueueItem; form: F
     {d.headline && <p><strong>{d.headline}</strong></p>}
     <ul>{(d.highlights ?? []).map((h: any, i: number) => <li key={i}>{h.en}{h.link && <> (<ExtLink href={h.link}>page</ExtLink>)</>}<br /><span dir="rtl" lang="ur">{h.ur}</span></li>)}</ul>
   </>;
+  if (item.kind === 'crosspost' && d.drafts) return <ul>{d.drafts.map((x: any) => <li key={x.youtube_id}><ExtLink href={`https://youtu.be/${x.youtube_id}`}>{x.title}</ExtLink></li>)}</ul>;
   if (item.kind === 'crosspost') return <>
     <p>{d.kind === 'short' ? 'Short' : 'Lesson'} ({d.course}, {d.locale === 'ur' ? 'Urdu' : 'English'}) for: <strong>{(d.platforms ?? []).join(', ')}</strong>. TikTok saves a draft in the app for you to post.</p>
     <details><summary>Caption</summary><pre style={{ whiteSpace: 'pre-wrap' }} dir="auto">{d.caption}</pre></details>
   </>;
   if (item.kind === 'crew_question') return <>
     {d.files?.length > 0 && <p>Protected files: {d.files.map((f: string) => <code key={f}>{f} </code>)}</p>}
-    <fieldset><legend>Your answer</legend>
-      {(d.options ?? []).map((o: string) => <label key={o} className="margin-right--md">
-        <input type="radio" name={`answer-${item.item_key}`} id={`answer-${item.item_key}-${o}`} checked={form.answer === o} onChange={() => setForm({ ...form, answer: o })} /> {o}
+    {d.what && <p>This is about: {d.what}.</p>}
+    {canComment && d.options?.length > 0 && <fieldset><legend>Your answer</legend>
+      {(d.options ?? []).map((o: string) => <label key={o} style={{ display: 'block' }}>
+        <input type="radio" name={`answer-${item.item_key}`} id={`answer-${item.item_key}-${o}`} checked={form.answer === o} onChange={() => setForm({ ...form, answer: o })} /> {optionText(o)}
       </label>)}
-    </fieldset>
+    </fieldset>}
   </>;
   if (item.kind === 'external') return (d.lines ?? []).length > 0 ? <ul>{d.lines.map((l: string, i: number) => <li key={i} dir="auto">{l}</li>)}</ul> : null;
-  if (item.kind === 'pack_gate') return <p>Decide this on the <a href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`} style={{ textDecoration: 'underline' }}>Content packs page</a>, next to the files it is about.</p>;
-  if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.</p>;
+  if (item.kind === 'pack_gate' && item.actions.length === 0) return null;
+  if (item.kind === 'pack_gate' && d.gate === 'qa') return <>
+    {d.videos?.length > 0 && <PackVideos videos={d.videos} />}
+    <p className="margin-bottom--sm"><strong>Look for:</strong></p><ul>{(d.checks ?? []).map((c: string) => <li key={c}>{c}</li>)}</ul>
+    {(d.titles?.length > 0 || d.summary) && <details><summary>Title and description</summary>{d.titles?.length > 0 && <ol>{d.titles.map((t: string) => <li key={t}>{t}</li>)}</ol>}{d.summary && <p>{d.summary}</p>}</details>}
+  </>;
+  if (item.kind === 'pack_gate') return <p><a className="button button--sm button--primary" href={`/app/admin/content-packs#pack-${String(d.course)}-${String(d.unit)}-${String(d.topic)}`}>Open and decide</a></p>;
+  if (item.kind === 'g3') return <p>{d.count} unit(s), for example {(d.units ?? []).slice(0, 6).map((u: any) => `${u.course} U${u.unit}`).join(', ')}.<br /><a className="button button--sm button--primary margin-top--sm" href="/app/admin/g3-signoff">Open the G3 sign-off desk</a></p>;
   return null;
 }
 
@@ -130,16 +154,16 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
   return <article className="work-panel" id={item.item_key.replace(/[^a-z0-9-]/gi, '-')}>
     <h3>{item.title}</h3>
     {item.summary && <p>{item.summary}</p>}
-    {item.links.length > 0 && <p>{item.links.map((l) => <span key={l.url} className="margin-right--md"><ExtLink href={l.url}>{l.label}</ExtLink></span>)}</p>}
+    {!decidedElsewhere(item) && item.links.length > 0 && <p>{item.links.map((l) => <span key={l.url} className="margin-right--md"><ExtLink href={l.url}>{l.label}</ExtLink></span>)}</p>}
     <Details item={item} form={form} setForm={setForm} canComment={canDecide} />
     {decision && <div className={`alert alert--${decision.status === 'refused' ? 'danger' : decision.status === 'applied' ? 'success' : 'info'}`} role="status">
-      <strong>{ACTION_LABEL[decision.action]}</strong>{decision.note ? `: ${decision.note}` : ''}. {STATUS_TEXT[decision.status]}
+      <strong>{ACTION_LABEL[decision.action]}</strong>{decision.note ? `: ${decision.note}` : ''}. {statusText(decision)}
       <SceneNotes payload={decision.payload} />
       {decision.result && <><br /><span>Crew: {decision.result}</span></>}
       {decision.status === 'queued' && <><br /><button className="button button--sm button--secondary margin-top--sm" disabled={busy} onClick={() => void onWithdraw(decision.id)}>Withdraw</button></>}
     </div>}
-    {canDecide && item.kind !== 'pack_gate' && <div className="work-form">
-      {needsNote && <label htmlFor={`note-${item.item_key}`}>{hasShots ? 'General note (to reject, write here or under a scene)' : 'Note (needed to reject: what must change)'}
+    {canDecide && !decidedElsewhere(item) && <div className="work-form">
+      {needsNote && <label htmlFor={`note-${item.item_key}`}>{hasShots ? 'General note (to reject, write here or under a scene)' : item.kind === 'pack_gate' ? 'Note (needed to send it back: what must change)' : 'Note (needed to reject: what must change)'}
         <textarea className="input" id={`note-${item.item_key}`} rows={2} maxLength={1000} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>}
       {item.kind === 'crew_question' && <label htmlFor={`note-${item.item_key}`}>Note (optional)
         <input className="input" id={`note-${item.item_key}`} maxLength={1000} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>}
@@ -149,13 +173,46 @@ function DecisionCard({ card, busy, onDecide, onWithdraw }: {
         {item.actions.map((a) => <button key={a} className={`button button--sm margin-right--sm ${a === 'reject' || a === 'remake' ? 'button--secondary' : 'button--primary'}`}
           disabled={busy || !actionReady(a, form, item)}
           onClick={async () => { if (await onDecide(item, a, form)) setForm(emptyForm()); }}>
-          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : ACTION_LABEL[a]}
+          {a === 'approve' && item.kind === 'studio_unit' && form.except.length ? `Approve, keep ${form.except.length} private` : item.details.drafts ? 'Clear this list' : a === 'answer' ? 'Send my answer' : a === 'reject' && item.kind === 'pack_gate' ? 'Send back' : ACTION_LABEL[a]}
         </button>)}
-        {item.kind !== 'external' && <button className="button button--sm button--link" onClick={() => void copy()}>Copy crew command</button>}
+        {item.kind !== 'external' && <button className="button button--sm button--link" onClick={() => void copy()}>Copy as a WhatsApp command</button>}
         {copied && <span className="margin-left--sm"><code>{copied}</code></span>}
       </div>
     </div>}
   </article>;
+}
+
+/**
+ * One yes for the coming week (Feature 042, FR-08): every item starts ticked, the owner takes out what should not
+ * go and approves the rest once. Each item still gets its own recorded decision, tied to the version shown here.
+ */
+function WeeklyPlan({ cards, busy, onApprove }: { cards: Card[]; busy: boolean; onApprove: (chosen: QueueItem[], struck: string[]) => Promise<void> }): React.ReactElement | null {
+  const [struck, setStruck] = useState<string[]>([]);
+  if (!cards.length) return null;
+  const items = cards.map((c) => c.item);
+  const chosen = items.filter((i) => !struck.includes(i.item_key));
+  const out = items.filter((i) => struck.includes(i.item_key)).map((i) => i.item_key);
+  return <section className="work-panel" aria-labelledby="weekly-plan"><h2 id="weekly-plan">Plan for the week of {planDay(weekMark(items[0])!.of)}</h2>
+    <p>Look at each item and untick what should not go. Then approve the rest once. What you untick stays below and goes nowhere without your yes. To send something back with a note, use its own card below.</p>
+    <ul style={{ listStyle: 'none', padding: 0 }}>{items.map((i) => <li key={i.item_key} className="margin-bottom--md" style={{ borderTop: '1px solid var(--ifm-color-emphasis-300)', paddingTop: '0.5rem' }}>
+      <label><input type="checkbox" checked={!struck.includes(i.item_key)} disabled={busy}
+        onChange={(e) => setStruck(e.target.checked ? struck.filter((k) => k !== i.item_key) : [...struck, i.item_key])} /> <strong>{i.title}</strong></label>
+      <div>{weekMark(i)!.when}</div>
+      {i.links.length > 0 && <div>{i.links.map((l) => <span key={l.url} className="margin-right--md"><ExtLink href={l.url}>{l.label}</ExtLink></span>)}</div>}
+      <details><summary>Show what you approve</summary>{i.summary && <p>{i.summary}</p>}<Details item={i} form={emptyForm()} setForm={() => undefined} canComment={false} /></details>
+    </li>)}</ul>
+    <button className="button button--primary" disabled={busy || !chosen.length} onClick={() => void onApprove(chosen, out)}>
+      Approve {chosen.length} item{chosen.length === 1 ? '' : 's'}{out.length ? `, leave out ${out.length}` : ''}</button>
+  </section>;
+}
+
+/** What the last weekly yes covers, and how far each item is. */
+function ApprovedWeek({ rows }: { rows: DecisionRow[] }): React.ReactElement | null {
+  const week = approvedWeek(rows);
+  if (!week || Date.parse(week.of) < Date.now() - 8 * 864e5) return null;
+  return <section className="work-panel" aria-labelledby="approved-week"><h2 id="approved-week">Your approved plan for the week of {planDay(week.of)}</h2>
+    <ul>{week.rows.map((r) => <li key={r.id}>{r.title ?? r.item_key}: {r.status === 'queued' && r.payload.not_before ? `planned for ${planTime(r.payload.not_before)}` : r.status === 'refused' ? `not done. ${r.result ?? ''}` : r.status}</li>)}</ul>
+  </section>;
 }
 
 /** Every decision ever recorded, newest first, with filters. Loaded when opened, not on every refresh. */
@@ -238,9 +295,24 @@ function Decisions(): React.ReactElement {
     });
     setBusy(false);
     if (e) { setError(e.message); return false; }
-    setNotice(`${ACTION_LABEL[action]}: ${item.title}. The crew applies it at its next tick.`);
+    setNotice(`${ACTION_LABEL[action]}: ${item.title}. The crew acts on it within minutes.`);
     await load();
     return true;
+  }
+  /** One recorded decision per item; the first failure stops and says how far it got. */
+  async function approveWeek(chosen: QueueItem[], struck: string[]): Promise<void> {
+    const db = await getSupabase(); if (!db) return;
+    setBusy(true); setError(''); setNotice('');
+    let done = 0; let failure = '';
+    for (const item of chosen) {
+      const { error: e } = await db.rpc('record_owner_decision', { p_item_key: item.item_key, p_action: weekMark(item)!.action, p_note: null, p_payload: weekPayload(item, struck) });
+      if (e) { failure = `${item.title}: ${e.message}`; break; }
+      done += 1;
+    }
+    await load();
+    setBusy(false);
+    if (failure) setError(`${done} of ${chosen.length} item(s) approved, then this stopped it: ${failure}. Decide the rest on their own cards below.`);
+    else setNotice(`Your weekly yes is recorded for ${done} item(s)${struck.length ? `; ${struck.length} left out` : ''}.`);
   }
   async function withdraw(id: string): Promise<void> {
     const db = await getSupabase(); if (!db) return;
@@ -252,26 +324,31 @@ function Decisions(): React.ReactElement {
   const groups = groupCards(items, rows);
   const snapshot = items.reduce<string | null>((m, i) => (!m || i.snapshot_at > m ? i.snapshot_at : m), null);
   const age = minutesSince(snapshot);
-  const waiting = groups.reduce((n, g) => n + g.cards.filter((c) => c.canDecide).length, 0);
+  const { act, info } = splitGroups(groups);
+  const waiting = act.reduce((n, g) => n + g.cards.filter((c) => c.decision?.status !== 'queued').length, 0);
+  const section = (g: (typeof groups)[number]) => <section key={g.id} aria-labelledby={`group-${g.id}`}>
+    <h2 id={`group-${g.id}`}>{g.title} ({g.cards.length})</h2>
+    <p>{g.lead}</p>
+    {g.cards.map((c) => <DecisionCard key={c.item.item_key} card={c} busy={busy} onDecide={decide} onWithdraw={withdraw} />)}
+  </section>;
   const recent = rows.filter((r) => r.status !== 'queued').slice(0, 15);
   return <div className="app-page-body"><p><Link to="/app/admin/">Admin dashboard</Link></p>
-    <PageHeader title="Decisions" icon="queue" lead="Everything the crew is waiting on you for, with what you need to decide. A decision is applied by the crew at its next tick, with the same checks as a WhatsApp command." />
+    <PageHeader title="Decisions" icon="queue" lead="What waits for you, with everything you need to decide. The crew acts on your answer within minutes." />
     {error && <div className="alert alert--danger" role="alert">{error}</div>}
     {notice && <div className="alert alert--success" role="status">{notice}</div>}
     {loaded && <p>
-      <strong>{waiting}</strong> item(s) wait for a decision.{' '}
+      <strong>{waiting === 0 ? 'Nothing waits for you.' : waiting === 1 ? '1 thing waits for you.' : `${waiting} things wait for you.`}</strong>{' '}
       {age === null ? 'The crew has not sent a list yet.' : `List updated ${age} min ago.`}
     </p>}
     <LecturesWaiting />
     {loaded && age !== null && age > STALE_MINUTES && <div className="alert alert--warning" role="alert">
       The list is {age} minutes old. The crew tick may not be running, so a decision may wait longer than usual.
     </div>}
-    {loaded && groups.length === 0 && <div className="work-panel"><p>Nothing waits on you. New items appear here within one crew tick.</p></div>}
-    {groups.map((g) => <section key={g.id} aria-labelledby={`group-${g.id}`}>
-      <h2 id={`group-${g.id}`}>{g.title} ({g.cards.length})</h2>
-      <p>{g.lead}</p>
-      {g.cards.map((c) => <DecisionCard key={c.item.item_key} card={c} busy={busy} onDecide={decide} onWithdraw={withdraw} />)}
-    </section>)}
+    <WeeklyPlan cards={weekCards(groups, rows)} busy={busy} onApprove={approveWeek} />
+    <ApprovedWeek rows={rows} />
+    {act.length > 1 && <nav aria-label="What waits for you"><ul>{act.map((g) => <li key={g.id}><a href={`#group-${g.id}`} style={{ textDecoration: 'underline' }}>{g.title}</a> ({g.cards.length})</li>)}</ul></nav>}
+    {act.map(section)}
+    {info.length > 0 && <details className="margin-vert--lg"><summary>In progress, nothing to do yet ({info.reduce((n, g) => n + g.cards.length, 0)})</summary>{info.map(section)}</details>}
     {recent.length > 0 && <section aria-labelledby="recent-decisions"><h2 id="recent-decisions">Recent decisions</h2>
       <div className="table-scroll" tabIndex={0} role="region" aria-label="Details table"><table>
         <thead><tr><th>When</th><th>Item</th><th>Decision</th><th>Result</th></tr></thead>

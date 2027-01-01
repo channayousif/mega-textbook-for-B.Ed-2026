@@ -13,7 +13,9 @@
 //   forward is reused from the persistent media tunnel when it is already bound, and only a one-off tunnel
 //   this script opened is closed afterwards; a tunnel it did not open is never killed.
 // - A profile whose refresh fails tells the owner once a day (crew notify; never from --no-refresh), and
-//   the crew keeps that profile's notebook lane idle (laneHealthy below) until it passes again.
+//   the crew keeps that profile's notebook lane idle (laneHealthy below) until it passes again. A media
+//   worker that reports an expired nlm login marks its own profile failed the same way (2026-W52 M5), so
+//   the lane holds until the next check passes instead of spending every attempt (2026-12-24 C2).
 // State: ~/.cache/mega-book/nlm-health.json. `--if-due` runs when two hours have passed since the last
 // run, from 14:00 PKT (an hour before media hours open at 15:00) until media hours close at 09:00.
 // Do not import this file from any content gate (FR-018).
@@ -33,6 +35,19 @@ const PKT = 5 * 3600e3;
 export const pktDay = (ms) => new Date(ms + PKT).toISOString().slice(0, 10);
 const pktHour = (ms) => new Date(ms + PKT).getUTCHours();
 
+/** Text that means nlm cannot sign in (2026-W52 M5; digest 2026-12-24 C2). */
+export const AUTH_ERROR_RE = /authentication|expired|expiry|re-authenticate|nlm login|not logged in/i;
+
+/**
+ * Whether a worker's run (its log tail and exit code) reports an expired nlm login. Pure. A run
+ * that exited 0 and printed its own CREW-SUMMARY finished its work, so auth words in it are its
+ * content, not a login failure (the same rule as limitHit, 2026-12-10).
+ */
+export function authFailure(text, code) {
+  const finished = code === 0 && /^CREW-SUMMARY:/m.test(text ?? '');
+  return !finished && AUTH_ERROR_RE.test(text ?? '');
+}
+
 export const readHealth = (file = HEALTH_FILE) => { try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return { profiles: {} }; } };
 
 /** Whether a run is due: two hours since the last one, from 14:00 PKT until media hours close at 09:00. */
@@ -48,11 +63,35 @@ export function laneHealthy(lane, state = readHealth()) {
   return !p || state.profiles?.[p.name]?.ok !== false;
 }
 
+/**
+ * Record a worker's own report that a notebook lane's nlm profile cannot sign in (2026-W52 M5;
+ * digest 2026-12-24 C2: geng-300-u01-studio_media-r3 burned three attempts and
+ * efmp-301-u01-studio_media-r1 four while the lane stayed open). The profile is marked failed so
+ * laneHealthy keeps every other job off that lane until the next scheduled check passes; the rest
+ * of the state, including the lastRun clock, is left as it was. Unknown lanes write nothing.
+ */
+export function recordAuthFailure(lane, { file = HEALTH_FILE, nowMs = Date.now() } = {}) {
+  const p = PROFILES.find((x) => x.lane === lane);
+  if (!p) return false;
+  const state = readHealth(file);
+  state.profiles ??= {};
+  const prev = state.profiles[p.name] ?? {};
+  state.profiles[p.name] = {
+    ok: false,
+    detail: 'login expired',
+    at: new Date(nowMs).toISOString(),
+    ...(prev.notifiedDay ? { notifiedDay: prev.notifiedDay } : {}),
+  };
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, `${JSON.stringify(state, null, 1)}\n`);
+  return true;
+}
+
 /** Read-only probe; ok when nlm lists notebooks without an auth error. */
 export function probe(profile, run = spawnSync) {
   const r = run('nlm', ['notebook', 'list', '--profile', profile], { encoding: 'utf8', timeout: 120000 });
   const out = `${r.stdout ?? ''}${r.stderr ?? ''}`;
-  const authError = /authentication|expired|re-authenticate|nlm login|not logged in/i.test(out);
+  const authError = AUTH_ERROR_RE.test(out);
   return { ok: r.status === 0 && !authError, detail: authError ? 'login expired' : r.status === 0 ? 'ok' : out.trim().split('\n').slice(-1)[0]?.slice(0, 200) || `exit ${r.status}` };
 }
 

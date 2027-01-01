@@ -1,0 +1,15 @@
+$ scripts/heavy.sh node scripts/measure-figure-text.mjs <12 .ur svgs>
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/efmp-407/unit-06/fig-U6-1.ur.dark.svg (780x637.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-1.ur.svg (780x637.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-2.ur.dark.svg (780x681, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-2.ur.svg (780x681, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-3.ur.dark.svg (780x637.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-3.ur.svg (780x637.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-4.ur.dark.svg (780x457.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-4.ur.svg (780x457.5, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-5.ur.dark.svg (780x822, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-5.ur.svg (780x822, widest text ends at 756, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-6.ur.dark.svg (780x727.5, widest text ends at 761.4, wordmark at 12)
+✓ static/img/figures/efmp-407/unit-06/fig-U6-6.ur.svg (780x727.5, widest text ends at 761.4, wordmark at 12)
+# exit=0

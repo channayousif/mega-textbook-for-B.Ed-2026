@@ -87,6 +87,9 @@ A used recipe is never edited; a change is a new version. A teaser script names 
   logo shoutout pill (`branding`) in place of the follow ask. Pace, budget and presenter rules carry
   over from teaser@3 unchanged.
 
+- `teaser@6` (candidate, 2026-12-27): teaser@5 with one place, one object, a count and an end frame in every full-frame
+  shot, and no prop that invites writing (studio-teaser skill). Not the default.
+
 ## Producers
 
 One contract (`scripts/media/producers/index.mjs`): a producer returns
@@ -156,6 +159,9 @@ waits; clips never fall back to `manual.flow` for a pacing hold).
     channel's uploads for that title before uploading again.
   - Publish: `youtube.mjs publish <youtube_id> --studio <COURSE>#<unit>:<item>` or `--teaser
     <key>`, never `update_video privacy_status`. It refuses without the owner's recorded approval.
+  - Lectures: `publish --lecture <key>`, `captions`, `comment` and `playlist` need the owner's `crew publish lecture-<key>-<lang>`; they run
+    from `lecture/after-publish.mjs` (see `studio-lecture`, "Publish day"). The same yes covers the lecture's Facebook Page and LinkedIn posts. In
+    Facebook groups the owner presses Post; `scripts/social/fb-groups.mjs` only fills in the text.
   - `youtube.mjs pending` lists actions whose outcome is still unknown.
   The playlist and thumbnail `update_video` right after an upload belong to that upload.
 - **Publishing is one video at a time** (D-2026-0108): `youtube.mjs publish` paces each switch on

@@ -1,0 +1,367 @@
+{
+  "course": "EFPG-401",
+  "unit": 2,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Teaching of English",
+    "ur": "تدریسِ انگریزی"
+  },
+  "subtitle": {
+    "en": "EFPG-401 Teaching of English, Unit 2",
+    "ur": "EFPG-401 انگریزی کی تدریس، یونٹ 2"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 2.1: Teaching prose",
+        "ur": "موضوع 2.1: نثر کی تدریس"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Read for meaning, not translation",
+        "ur": "مفہوم کے لیے پڑھیں، ترجمہ نہیں"
+      },
+      "points": {
+        "en": [
+          "A prose lesson teaches a story, an essay or an informational passage",
+          "The aim is to read and understand the text in English, not to translate it",
+          "Translation alone does not teach pupils to read",
+          "Use the mother tongue as a support, not as a substitute"
+        ],
+        "ur": [
+          "نثری درس میں کہانی، مضمون یا معلوماتی عبارت پڑھائی جاتی ہے",
+          "مقصد انگریزی عبارت کو پڑھنا اور سمجھنا ہے، ترجمہ کرنا نہیں",
+          "صرف ترجمہ بچوں کو پڑھنا نہیں سکھاتا",
+          "مادری زبان کو مدد کے طور پر استعمال کریں، متبادل کے طور پر نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Six stages of a prose lesson",
+        "ur": "نثری درس کے چھ مراحل"
+      },
+      "figure": "/img/figures/efpg-401/unit-02/fig-U2-1",
+      "caption": {
+        "en": "From warm-up and new words to reading, questions and follow-up.",
+        "ur": "گرم جوشی اور نئے الفاظ سے خوانی، سوالات اور بعد کے کام تک۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Inside the prose lesson",
+        "ur": "نثری درس کے اندر"
+      },
+      "points": {
+        "en": [
+          "Warm up by linking the lesson to pupils' lives",
+          "Teach a few new words before pupils read",
+          "Read aloud as a model, then let pupils read silently",
+          "Ask literal, inferential and personal response questions",
+          "Follow up with a short speaking or writing task"
+        ],
+        "ur": [
+          "آغاز میں سبق کو بچوں کی زندگی سے جوڑیں",
+          "پڑھنے سے پہلے چند نئے الفاظ سکھائیں",
+          "پہلے خود نمونے کے طور پر پڑھیں، پھر بچے خاموشی سے پڑھیں",
+          "صریح، استنباطی (inferential) اور ذاتی جواب کے سوال پوچھیں",
+          "آخر میں بولنے یا لکھنے کا ایک مختصر کام دیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 2.2: Teaching poems",
+        "ur": "موضوع 2.2: نظم کی تدریس"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "A poem needs a different lesson",
+        "ur": "نظم کا درس مختلف ہوتا ہے"
+      },
+      "points": {
+        "en": [
+          "A poem uses rhythm, rhyme and imagery to express feeling and meaning",
+          "Memorising may be one result, but it is not the main aim",
+          "Pupils should enjoy, understand and respond to the poem",
+          "Let pupils experience a poem before they analyse it"
+        ],
+        "ur": [
+          "نظم تال، قافیے اور خیالی تصویروں (imagery) سے جذبات اور مفہوم بیان کرتی ہے",
+          "رٹا لگانا ایک نتیجہ ہو سکتا ہے، مگر اصل مقصد نہیں",
+          "بچے نظم سے لطف اٹھائیں، اسے سمجھیں اور اپنا جواب دیں",
+          "تجزیے سے پہلے بچے نظم کو محسوس کریں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Prose and poetry compared",
+        "ur": "نثر اور نظم کا موازنہ"
+      },
+      "figure": "/img/figures/efpg-401/unit-02/fig-U2-3",
+      "caption": {
+        "en": "Aim, reading aloud, memorisation and enjoyment differ.",
+        "ur": "مقصد، بلند خوانی، یاد کرنا اور لطف اٹھانا مختلف ہیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Three stages of a poetry lesson",
+        "ur": "نظم کے درس کے تین مراحل"
+      },
+      "points": {
+        "en": [
+          "Listen and enjoy: pupils hear the poem with their books closed",
+          "Understand: explain hard words in context and ask about meaning",
+          "Perform: pupils read aloud together, then one by one",
+          "Pupils tap the rhythm, find rhymes and talk about an image they liked"
+        ],
+        "ur": [
+          "سننا اور لطف اٹھانا: بچے کتابیں بند کر کے نظم سنتے ہیں",
+          "سمجھنا: مشکل الفاظ سیاق میں سمجھائیں اور مفہوم پر سوال پوچھیں",
+          "ادا کرنا: بچے پہلے باجماعت، پھر ایک ایک کر کے پڑھتے ہیں",
+          "بچے تال لگاتے، قافیے ڈھونڈتے اور پسندیدہ تصویر پر بات کرتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 2.3: Teaching composition",
+        "ur": "موضوع 2.3: تحریر کی تدریس"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Writing their own ideas",
+        "ur": "اپنے خیالات لکھنا"
+      },
+      "points": {
+        "en": [
+          "Composition is writing that expresses the learner's own ideas",
+          "It ranges from closely controlled practice to free writing",
+          "Do not ask pupils to write freely before they are ready",
+          "Copying a model shows shape but does not teach pupils to create ideas"
+        ],
+        "ur": [
+          "تحریر میں سیکھنے والا اپنے خیالات انگریزی میں لکھتا ہے",
+          "یہ سخت رہنمائی والی مشق سے آزاد تحریر تک پھیلی ہوئی ہے",
+          "تیاری سے پہلے بچوں سے آزادانہ لکھنے کو نہ کہیں",
+          "نمونہ نقل کرنے سے شکل نظر آتی ہے، خیالات بنانا نہیں آتا"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "From guided to free writing",
+        "ur": "رہنمائی سے آزاد تحریر تک"
+      },
+      "figure": "/img/figures/efpg-401/unit-02/fig-U2-5",
+      "caption": {
+        "en": "Support decreases at each step.",
+        "ur": "ہر مرحلے پر سہارا کم ہوتا جاتا ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Reducing support step by step",
+        "ur": "سہارا قدم بہ قدم کم کریں"
+      },
+      "points": {
+        "en": [
+          "Copying: pupils copy a model text as a starting point",
+          "Completing: pupils finish a partly written text",
+          "Guided writing: a frame, prompts or questions guide the ideas",
+          "Free writing: pupils write on a new topic without a frame"
+        ],
+        "ur": [
+          "نقل کرنا: ابتدا میں بچے نمونہ عبارت نقل کرتے ہیں",
+          "مکمل کرنا: بچے ادھوری عبارت مکمل کرتے ہیں",
+          "رہنمائی والی تحریر: خاکہ، اشارے یا سوالات خیالات کی رہنمائی کرتے ہیں",
+          "آزاد تحریر: بچے نئے موضوع پر کسی خاکے کے بغیر لکھتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 4,
+      "title": {
+        "en": "Topic 2.4: Teaching vocabulary",
+        "ur": "موضوع 2.4: ذخیرۂ الفاظ کی تدریس"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "More than a word list",
+        "ur": "صرف الفاظ کی فہرست کافی نہیں"
+      },
+      "points": {
+        "en": [
+          "Pupils need to learn, keep and use new words",
+          "A long list with translations is soon forgotten",
+          "Deep learning means meeting a word in context and using it",
+          "Pupils need to be taught how to learn words"
+        ],
+        "ur": [
+          "بچوں کو نئے الفاظ سیکھنے، یاد رکھنے اور استعمال کرنے ہوتے ہیں",
+          "ترجمے والی لمبی فہرست جلد بھول جاتی ہے",
+          "گہرا سیکھنا لفظ کو سیاق میں دیکھنے اور استعمال کرنے سے آتا ہے",
+          "بچوں کو الفاظ سیکھنے کا طریقہ سکھانا ضروری ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 4,
+      "title": {
+        "en": "Six ways to present a word",
+        "ur": "لفظ پیش کرنے کے چھ طریقے"
+      },
+      "figure": "/img/figures/efpg-401/unit-02/fig-U2-7",
+      "caption": {
+        "en": "Picture, object, mime, example sentence, synonym and translation.",
+        "ur": "تصویر، اصل چیز، اشارہ، مثالی جملہ، مترادف اور ترجمہ۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 4,
+      "title": {
+        "en": "Choosing strategies",
+        "ur": "طریقوں کا انتخاب"
+      },
+      "points": {
+        "en": [
+          "Choose by the word, the grade and the resources you have",
+          "Use two or three methods together",
+          "Keep translation as a final support, not the only method",
+          "In an Iranian study, learners rated using words in context as effective",
+          "They rated superficial attention and too much mother tongue ineffective"
+        ],
+        "ur": [
+          "لفظ، جماعت اور دستیاب وسائل دیکھ کر طریقہ چنیں",
+          "دو یا تین طریقے ایک ساتھ استعمال کریں",
+          "ترجمہ آخری مدد ہو، واحد طریقہ نہیں",
+          "ایک ایرانی مطالعے میں طلبہ نے سیاق میں الفاظ کے استعمال کو مؤثر کہا",
+          "انہوں نے سطحی توجہ اور مادری زبان کی زیادتی کو غیر مؤثر کہا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 5,
+      "title": {
+        "en": "Topic 2.5: Teaching pronunciation",
+        "ur": "موضوع 2.5: تلفظ کی تدریس"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "Aim to be understood",
+        "ur": "ہدف بات کا سمجھ میں آنا ہے"
+      },
+      "points": {
+        "en": [
+          "The target is intelligibility: listeners understand without strain",
+          "A British or American accent is not the goal",
+          "Pupils may keep their own accent if their speech is clear",
+          "Work on individual sounds, word stress and sentence intonation"
+        ],
+        "ur": [
+          "اصل ہدف قابلِ فہم (intelligibility) ہونا ہے: سننے والا آسانی سے سمجھ لے",
+          "برطانوی یا امریکی لہجہ ہدف نہیں",
+          "بات صاف ہو تو بچے اپنا لہجہ برقرار رکھ سکتے ہیں",
+          "انفرادی آوازوں، لفظی زور اور جملے کے لب و لہجے پر کام کریں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 5,
+      "title": {
+        "en": "Stress and intonation",
+        "ur": "لفظی زور اور لب و لہجہ"
+      },
+      "figure": "/img/figures/efpg-401/unit-02/fig-U2-10",
+      "caption": {
+        "en": "Strong syllables, with the voice rising or falling across a sentence.",
+        "ur": "زور والے ہجے، اور جملے میں آواز کا چڑھنا یا گرنا۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 5,
+      "title": {
+        "en": "Practising sounds, stress and tune",
+        "ur": "آواز، زور اور لہجے کی مشق"
+      },
+      "points": {
+        "en": [
+          "A minimal pair is two words that differ in one sound, like vest and west",
+          "Pupils first hear the difference, then say the words",
+          "Clap the strong syllable and tap the weak ones",
+          "Model a question and a statement so pupils hear the voice rise and fall"
+        ],
+        "ur": [
+          "قریبی جوڑے (minimal pair) کے دو الفاظ میں ایک آواز کا فرق ہوتا ہے، جیسے vest اور west",
+          "بچے پہلے فرق سنتے ہیں، پھر الفاظ بولتے ہیں",
+          "زور والے ہجے پر تالی بجائیں اور کمزور پر ہلکی تھپکی دیں",
+          "سوال اور بیان بول کر دکھائیں تاکہ بچے آواز کا اتار چڑھاؤ سنیں"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Five classroom tasks",
+        "ur": "جماعت کے پانچ کام"
+      },
+      "points": {
+        "en": [
+          "Prose: move in clear stages towards understanding in English",
+          "Poems: enjoy first, then understand and respond",
+          "Composition: reduce support until pupils write on their own",
+          "Vocabulary: present words well and get pupils using them",
+          "Pronunciation: aim for clear speech, not a foreign accent"
+        ],
+        "ur": [
+          "نثر: واضح مراحل سے انگریزی میں سمجھ کی طرف بڑھیں",
+          "نظم: پہلے لطف، پھر سمجھ اور جواب",
+          "تحریر: سہارا کم کرتے جائیں یہاں تک کہ بچے خود لکھیں",
+          "الفاظ: اچھی طرح پیش کریں اور بچوں سے استعمال کروائیں",
+          "تلفظ: ہدف صاف گفتگو ہے، غیر ملکی لہجہ نہیں"
+        ]
+      }
+    }
+  ]
+}

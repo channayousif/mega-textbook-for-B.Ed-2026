@@ -7,7 +7,7 @@
  *   node scripts/crew/crew.mjs status               write and print BOARD.md
  *   node scripts/crew/crew.mjs retire [--dry-run]   delete Paperclip branches replaced by merged salvage PRs
  *   node scripts/crew/crew.mjs cmd "<owner message>"  apply one owner command now and print the reply
- *   node scripts/crew/crew.mjs digest               send the daily digest to the owner
+ *   node scripts/crew/crew.mjs digest               send the daily message to the owner now (daily.mjs)
  *   node scripts/crew/crew.mjs add <course> <unit> <stage> [--branch b] [--pr n] [--task "..."]
  *   node scripts/crew/crew.mjs ask "<question>" [--options "a|b"] [--job id]
  *   node scripts/crew/crew.mjs health [worker ok|down|cooling]
@@ -42,25 +42,31 @@ import { noteIdle, exceptionLines, healthAfterSuccess } from './idle.mjs';
 import { outside as envelopeOutside, envelopeWhy, ownWork } from './envelope.mjs';
 import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
 import { checkoutFacts, checkoutLine } from './checkout.mjs';
-import { metrics as crewMetrics, digestLine as metricsLine, tableText as metricsTable } from './metrics.mjs';
+import { metrics as crewMetrics, tableText as metricsTable } from './metrics.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
-import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveStudio, rejectStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
+import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, answerStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
+import { previewOf } from '../media/pack/preview.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
-import { laneHealthy } from '../media/nlm-health.mjs';
+import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
+import { parseMaxArgs, startMax, stopMax, expireMax, parallelLimit, waivedFamilies, poolExtras, describe as describeMax } from './maxmode.mjs';
 import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { DECISIONS_URL } from './links.mjs';
+import { readWaiting, waitingLine } from './waiting.mjs';
+import { run as dailyMessage } from './daily.mjs';
 import { SOCIAL_STAGE, ROUNDUP_HOUR_PKT, pkt, socialDue, socialTask, socialScope, socialOwnerLine } from './social.mjs';
+import { loadPackage } from '../media/lecture/youtube-package.mjs';
 import { LEDGER as SOCIAL_LEDGER, loadLedger as loadSocialLedger, pending as socialPending, approve as approveSocial, reject as rejectSocial } from '../social/updates.mjs';
 import { update as updateLedger } from '../media/ledger.mjs';
 import { activeQuota as activeMediaQuota, recordQuota as recordMediaQuota } from '../media/producers/index.mjs';
 import { briefRules, fence } from './brief.mjs';
 import { closePrDecisions, closeLandedDecisions } from './decisions.mjs';
 import { readReviewerToken, reviewerEnv, mergeArgs, approveArgs, commentArgs, crewApprovalBody, prsToReview, prReviewJob, prReviewAction, prReviewBody } from './reviewer.mjs';
+import { prStateAction, closeFixOnClosedPr } from './pr-state.mjs';
 
 const ROOT = resolve(new URL('../..', import.meta.url).pathname);
 const MAX_PARALLEL = Number(process.env.CREW_MAX_PARALLEL || 3);
@@ -370,13 +376,13 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   board.media = { on: control.media === 'on', owner: { ...owner, watch: studio.owner.watch }, at: now() };
   board.studio = { on: control.studio === 'on', watch: studio.owner.watch, candidates: studioCandidates.length, ledgers: units.length, at: now() };
   const before = added.length;
-  if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}) });
+  if (control.media === 'on') for (const j of jobs) queue(j.course, 0, j.stage, { key: j.key, ...(j.note ? { note: j.note } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   if (control.studio === 'on') for (const j of studio.jobs) queue(j.course, j.unit, j.stage, { ...(j.plan ? { plan: true } : {}), ...(j.progress ? { progress: j.progress } : {}) });
   // Content packs (Feature 038) while `crew packs on`: one job per pack phase, up to the next owner gate.
   const packs = packLedgers();
   let pk = packNeeds(packs, load('media').approvals ?? {});
   if (control.packs === 'on' && rampPacks(pk.gates)) pk = packNeeds(packs, load('media').approvals ?? {});
-  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, at: now() };
+  board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, steps: pk.steps, at: now() };
   if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, progress: j.progress, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
@@ -393,6 +399,7 @@ function rampPacks(gates) {
   const A = media.approvals; let accepted = 0;
   for (const g of gates) {
     const gate = `pack.${g.gate}`;
+    if (!RAMP[gate]) continue; // the final check is always the owner's
     const st = rampState(A, gate, basisOf(gate, ROOT));
     if (!st.relaxed) continue;
     if (drawFor(A, gate, packKey(g.course, g.unit, g.topic), g.sha, { audit: st.audit }) === 'audit') { g.audit = true; continue; }
@@ -429,21 +436,24 @@ function packLedgers() {
       const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
       if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
       const unit = Number(m[1]); const topic = Number(n[1]);
-      out.push({ ...packFacts(join(base, c, u, t)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
     }
   } catch { /* a malformed pack folder never breaks planning */ }
   return out;
 }
 
 /** A pack folder's title, the sha256 of each owner-gate file, and its Short candidates (for the console buttons). */
-function packFacts(dir) {
+function packFacts(dir, preview = null) {
   const read = (f) => { try { return readFileSync(join(dir, f)); } catch { return null; } };
   const gateSha = {};
   for (const [gate, f] of Object.entries(PACK_GATE_FILE)) { const b = read(f); if (b) gateSha[gate] = createHash('sha256').update(b).digest('hex'); }
   let title = ''; let candidates = [];
   try { title = JSON.parse(read('topic.json')).title ?? ''; } catch { /* untitled */ }
   try { candidates = (JSON.parse(read('highlights.json')).candidates ?? []).map((c) => ({ id: c.id, hook: c.hook ?? '', start: c.start, end: c.end, approved: Boolean(c.approved) })); } catch { /* none yet */ }
-  return { title, gateSha, candidates };
+  if (preview) gateSha.qa = preview.digest;
+  let about = {};
+  try { const m = JSON.parse(read('metadata.json')); about = { titles: (m.titles ?? []).slice(0, 3), summary: String(m.summary ?? '').slice(0, 600) }; } catch { /* no metadata yet */ }
+  return { title, gateSha, candidates, videos: preview?.videos ?? [], about };
 }
 
 /** Every Study Studio ledger on main: specs/studio/<course>/media-unit-NN.json. */
@@ -515,13 +525,15 @@ function mediaHoldReason(j) {
  * A media job that stopped on a MEDIA-HOLD line: a teaser_clips job (teaser-clips.mjs prints it; quota
  * is recorded against gflow.video) or a NotebookLM pack or Study Studio job (the paceNlm brief asks for
  * it on a pacing hold). With nothing made the job goes back to the queue without using an attempt. A
- * `held` stop (an unexplained Flow charge) blocks the job and tells the owner. Returns true when it
- * handled the job.
+ * `held` stop (an unexplained Flow charge) blocks the job and tells the owner. `forced` lets reapOne
+ * run the same requeue for an expired nlm login (2026-W52 M5). Returns true when it handled the job.
  */
 const HOLD_REQUEUE_STAGES = new Set(['teaser_clips', 'studio_media', 'audio_overview', ...PACK_STAGES]);
+/** NotebookLM-producing stages whose worker can report an expired nlm login (2026-W52 M5). */
+const NLM_AUTH_STAGES = new Set(['teaser_clips', 'studio_media', ...PACK_STAGES]);
 
-function mediaHoldRequeue(board, events, j, tail) {
-  const hold = mediaHold(tail);
+function mediaHoldRequeue(board, events, j, tail, forced = null) {
+  const hold = forced ?? mediaHold(tail);
   if (!hold) return false;
   // Clip quota is the producer's own; NotebookLM holds come from pacing.mjs, which already counts them.
   if (hold.kind === 'quota' && j.stage === 'teaser_clips') recordMediaQuota('gflow.video', hold.resetAt, hold.reason);
@@ -542,7 +554,7 @@ function mediaHoldRequeue(board, events, j, tail) {
   j.status = 'queued';
   j.attempts = Math.max(0, (j.attempts || 1) - 1);
   delete j.feedback;
-  log(board, j, `${j.stage === 'teaser_clips' ? 'clip producer' : 'producer'} ${hold.kind}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
+  log(board, j, `${j.stage === 'teaser_clips' ? 'clip producer' : 'producer'} ${hold.kind}${hold.kind !== 'quota' && hold.reason ? ` (${hold.reason})` : ''}${hold.resetAt ? ` until ${hold.resetAt}` : ''}; nothing made; requeued`);
   return true;
 }
 
@@ -556,6 +568,7 @@ function mediaCommand(v, arg, control, via) {
   }
   const [rawKey, ...rest] = arg.split(/\s+/);
   if (!rawKey) return refuse(`usage: crew ${v} <teaser key, e.g. gqur-300-ur>`);
+  if (/^lecture-/i.test(rawKey)) return lectureCommand(v, rawKey.toLowerCase(), rest.join(' ').trim(), via);
   const key = /-(ur|en)$/.test(rawKey.toLowerCase()) ? rawKey.toLowerCase() : `${rawKey.toLowerCase()}-ur`;
   const course = key.replace(/-(ur|en)$/, '').toUpperCase();
   const { item, sha } = teaserFacts(course);
@@ -571,6 +584,22 @@ function mediaCommand(v, arg, control, via) {
   return msg;
 }
 
+/** The digest a rejection is about; a lecture whose files cannot be read can still be rejected. */
+const lectureDigest = (key) => { try { return loadPackage(key).digest; } catch { return undefined; } };
+
+/** publish | reject of a lecture video (Feature 041, FR-14): the yes for what goes out with it. */
+function lectureCommand(v, key, note, via) {
+  if (v === 'approve-script') return refuse('a lecture script is approved on /app/admin/lecture-studio');
+  const media = load('media');
+  media.approvals = media.approvals ?? {};
+  let msg;
+  try {
+    msg = v === 'publish' ? approveLecture(media.approvals, key, { pkg: loadPackage(key), via, at: now() }) : withdrawLecture(media.approvals, key, note, { via, at: now(), sha256: lectureDigest(key) });
+  } catch (e) { return refuse(e.message); }
+  save('media', media);
+  return msg;
+}
+
 /**
  * Owner gates of a content pack: approve-pack <course> <unit> <topic> script|cuts|shorts [short ids...],
  * reject-pack <course> <unit> <topic> <gate> <what must change>. Checked against main's files now.
@@ -578,13 +607,13 @@ function mediaCommand(v, arg, control, via) {
 function packCommand(v, arg, via) {
   const [course, u, t, gate, ...rest] = arg.split(/\s+/).filter(Boolean);
   const unit = Number(u); const topic = Number(t);
-  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
+  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts|qa ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
   const c = course.toLowerCase();
   const dir = join(ROOT, 'specs/studio/packs', c, `unit-${String(unit).padStart(2, '0')}`, `topic-${String(topic).padStart(2, '0')}`);
   if (!existsSync(join(dir, 'topic.json'))) return refuse(`no content pack ${c} ${unit}.${topic}`);
   const open = packDerive(packView(c, unit, topic)).find((x) => !['done', 'skipped'].includes(x.status));
-  const waiting = open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
-  const facts = packFacts(dir);
+  const waiting = open?.stage === 'qa' ? 'qa' : open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+  const facts = packFacts(dir, previewOf(c, unit, topic));
   const media = load('media');
   media.approvals = media.approvals ?? {};
   let msg;
@@ -623,7 +652,8 @@ function studioCommand(v, arg, control, via) {
     if (v === 'approve-studio') {
       const except = rest[0]?.toLowerCase() === 'except' ? rest.slice(1) : [];
       msg = approveStudio(media.approvals, C, unit, { ...ctx, except });
-    } else msg = rejectStudio(media.approvals, C, unit, rest[0], rest.slice(1).join(' ').trim(), ctx);
+    } else if (v === 'answer-studio') msg = answerStudio(media.approvals, C, unit, rest[0], rest[1]?.toLowerCase(), rest.slice(2).join(' ').trim(), ctx);
+    else msg = rejectStudio(media.approvals, C, unit, rest[0], rest.slice(1).join(' ').trim(), ctx);
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;
@@ -871,6 +901,36 @@ function crewPush(wt, args) {
   try { return sh('git', ['push', ...args], wt); } finally { guardPush(wt); }
 }
 
+/** The state of a job's PR, or null when gh cannot tell (then the job keeps its old behaviour). */
+function prViewState(n) {
+  const v = sh('gh', ['pr', 'view', String(n), '--json', 'state'], ROOT, { allowFail: true });
+  if (!v.ok) return null;
+  try { return JSON.parse(v.out).state || null; } catch { return null; }
+}
+
+/**
+ * Retire a fix job whose PR is already merged or closed (2026-W52 M4; digests 2026-12-24 C1 and
+ * 2026-12-25 C4): the child is closed, the parent is marked merged or closed, and the worktree
+ * they share is removed so the branch is free. The caller must then neither launch nor retry the
+ * job. A conflict job (id `-conflict`) is excluded by the callers: it still needs the merge fix.
+ */
+function retireFixForPr(board, j, state, events = []) {
+  const res = closeFixOnClosedPr(board, j, state);
+  if (!res) return false;
+  log(board, j, `PR #${j.pr} is ${state.toLowerCase()}; fix job closed, not launched or retried`);
+  if (res.parent) log(board, res.parent, `PR #${res.parent.prNumber || j.pr} is ${state.toLowerCase()}; no further fix`);
+  // A fix usually shares its parent's folder. Remove each distinct folder once, unless another
+  // live job still uses it (a conflict job may work there before this fix).
+  const folders = new Set([j, res.parent].filter(Boolean).map((x) => x.worktree).filter(Boolean));
+  for (const wt of folders) {
+    if (!existsSync(wt)) continue;
+    if (board.jobs.some((x) => x !== j && x !== res.parent && x.worktree === wt && ACTIVE.includes(x.status))) continue;
+    sh('git', ['worktree', 'remove', '--force', wt], ROOT, { allowFail: true });
+  }
+  if (res.parent) events.push(`⏹ ${j.id}: PR #${j.pr} is ${state.toLowerCase()}; fix job and its parent closed`);
+  return true;
+}
+
 function launch(board, j, worker) {
   j.worker = worker;
   j.family = familyOf(worker);
@@ -902,7 +962,7 @@ function launch(board, j, worker) {
   console.log(`launched ${j.id} on ${worker}`);
 }
 
-function excludedFamilies(board, j) {
+function excludedFamilies(board, j, control = {}) {
   const of = STAGES[j.stage].reviewOf;
   if (!of) return [];
   if (of === 'parent') {
@@ -914,7 +974,10 @@ function excludedFamilies(board, j) {
   const producers = producedBy(first);
   // Legacy units were produced by the Claude-based Paperclip authors, so Claude may not review them.
   // A re-review after a repair also excludes the repairer: it must not check its own fixes.
-  return [...new Set([...(producers.length ? producers : ['anthropic']), ...more.flatMap(producedBy)])];
+  // An owner waiver (`waiveFamilies` on the job, set only on the owner's written word) lifts the exclusion for
+  // the named families; the review stays advisory and the human G3 sign-off (ADR-0019) is unchanged.
+  const waived = new Set([...(j.waiveFamilies || []), ...waivedFamilies(control)]);
+  return [...new Set([...(producers.length ? producers : ['anthropic']), ...more.flatMap(producedBy)])].filter((f) => !waived.has(f));
 }
 
 /** Queued jobs in launch order: owner priority, then stage, then age. */
@@ -951,6 +1014,11 @@ function resourceHold(control, events, queued) {
 function launchQueued(board, health, control, events) {
   const running = board.jobs.filter((j) => j.status === 'running');
   const busyUnits = new Set(board.jobs.filter((j) => ['running', 'gate_red', 'pr_open', 'ready', 'batched'].includes(j.status) && j.stage !== 'fix').map(unitKey));
+  const endedMax = expireMax(control);
+  if (endedMax) events.push('max mode ended: normal limits are back');
+  const maxOn = !!control.maxMode;
+  if (maxOn) process.env.CREW_MAX_MODE = '1'; else delete process.env.CREW_MAX_MODE;
+  const slots = () => parallelLimit(MAX_PARALLEL, control, { memMb: memAvailableMb(), diskMb: diskFreeMb(), minMemMb: MIN_FREE_MB, minDiskMb: MIN_FREE_DISK_MB });
   const queue = queueOrder(board, control);
   if (resourceHold(control, events, queue.length)) return 0;
   let launched = 0;
@@ -984,7 +1052,7 @@ function launchQueued(board, health, control, events) {
   if (open) queue.sort((a, b) => rank(a) - rank(b));
   for (const j of queue) {
     const onLane = isLaneStage(j.stage);
-    if (!onLane && textRunning() >= MAX_PARALLEL) continue;
+    if (!onLane && textRunning() >= slots()) continue;
     if (OUTSIDE_SERVICE_STAGES.includes(j.stage) && !open) continue;
     if (j.stage === SOCIAL_STAGE && load('control').social !== 'on') continue; // switched off after queueing: wait
     let pick = null;
@@ -1009,7 +1077,19 @@ function launchQueued(board, health, control, events) {
     if (busyUnits.has(unitKey(j)) && j.stage !== 'fix' && !j.parent) { if (onLane) waits[j.id] = 'its unit is busy with another job'; continue; }
     // Children of one parent (a review and a fix) share its worktree: one at a time.
     if (j.parent && running.some((r) => r.parent === j.parent)) continue;
-    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j), avoid: j.avoid || [], lastStart });
+    // A CI fix can outlive its PR: once the PR merges or is closed the branch is deleted and every
+    // push is rejected, so the job would burn all its attempts (2026-W52 M4; digests 2026-12-24 C1
+    // and 2026-12-25 C4). Retire it and its parent now. Conflict, review and PR-less fix jobs keep
+    // their old behaviour.
+    if (j.stage === 'fix' && j.pr && !j.id.includes('-conflict')) {
+      const state = prViewState(j.pr);
+      if (state && prStateAction(state) !== 'continue') {
+        if (DRY) { console.log(`[dry-run] ${j.id}: PR #${j.pr} is ${state.toLowerCase()}; would close the fix and its parent`); continue; }
+        retireFixForPr(board, j, state, events);
+        continue;
+      }
+    }
+    const worker = pickWorker(j.stage, { health, running, excludeFamilies: excludedFamilies(board, j, control), avoid: j.avoid || [], lastStart, extra: onLane || OUTSIDE_SERVICE_STAGES.includes(j.stage) ? [] : poolExtras(Object.keys(WORKERS), control) });
     if (!worker) { if (onLane) waits[j.id] = `no worker free (${STAGES[j.stage].chain.join(', ')} busy or cooling)`; continue; } // waits; other stages keep flowing
     const where = pick ? ` on lane ${pick.lane}${pick.producer ? ` (producer ${pick.producer})` : ''}` : '';
     if (DRY) { console.log(`[dry-run] would launch ${j.id} on ${worker}${where}`); running.push({ worker, stage: j.stage, lane: pick?.lane }); if (WORKERS[worker].minGapMin) lastStart[WORKERS[worker].account || worker] = Date.now(); if (pick) busyLanes.add(pick.lane); continue; }
@@ -1197,7 +1277,7 @@ function finishReview(j, logText) {
   return { ok: true, summary: summary.replace(/\u2014/g, ' - '), verdict: v };
 }
 
-function finishSuccess(board, j, logText) {
+function finishSuccess(board, j, logText, events = []) {
   if (REVIEW_STAGES.has(j.stage)) return finishReview(j, logText);
   const wt = j.worktree;
   if (sh('git', ['status', '--porcelain'], wt).out.replace(/^.. (\.crew|node_modules).*$/gm, '').trim()) {
@@ -1240,7 +1320,17 @@ function finishSuccess(board, j, logText) {
   writePhr(j, summary.replace(/\u2014/g, ' - '));
   sh('git', ['add', 'history/prompts'], wt);
   sh('git', ['commit', '-q', '-m', `docs(phr): crew ${j.id}`], wt, { allowFail: true });
-  crewPush(wt, ['-q', '-u', 'origin', `HEAD:${j.branch}`, '--force-with-lease']);
+  try {
+    crewPush(wt, ['-q', '-u', 'origin', `HEAD:${j.branch}`, '--force-with-lease']);
+  } catch (e) {
+    // The PR may have merged or closed while the fix ran: its branch is deleted, so the push is
+    // rejected (`stale info`). Retire the fix and its parent instead of burning the attempts
+    // (2026-W52 M4; digests 2026-12-24 C1 and 2026-12-25 C4).
+    const state = j.parent && j.pr && !j.id.includes('-conflict') ? prViewState(j.pr) : null;
+    if (!state || prStateAction(state) === 'continue') throw e;
+    retireFixForPr(board, j, state, events);
+    return { ok: true, closed: true, summary: `push rejected; PR #${j.pr} is ${state.toLowerCase()}` };
+  }
   j.summary = summary;
   const prJob = j.parent ? board.jobs.find((p) => p.id === j.parent) : j;
   if (prJob) prJob.pushedAt = now();
@@ -1323,9 +1413,16 @@ function reapOne(board, health, events, j) {
   const ahead = Number(sh('git', ['rev-list', '--count', 'origin/main..HEAD'], j.worktree, { allowFail: true }).out || 0);
   if (j.stage === 'illustrate' && imageQuotaRequeue(board, events, j, tail)) return;
   if (HOLD_REQUEUE_STAGES.has(j.stage) && mediaHoldRequeue(board, events, j, tail)) return;
+  // A worker that reports an expired nlm login (2026-W52 M5; digest 2026-12-24 C2, where
+  // geng-300-u01-studio_media-r3 burned three attempts and efmp-301-u01-studio_media-r1 four
+  // while the lane stayed open) marks its NotebookLM profile failed, so laneHealthy keeps every
+  // other job off that lane, and is requeued through the MEDIA-HOLD path with its attempt refunded.
+  const end = tail.slice(-1500);
+  const nlmLane = laneOf(j);
+  if (NLM_AUTH_STAGES.has(j.stage) && authFailure(end, code) && recordAuthFailure(nlmLane) &&
+      mediaHoldRequeue(board, events, j, tail, { kind: 'auth', reason: 'NotebookLM login expired' })) return;
   // A provider config or auth failure (PROVIDER_RE, 2026-W47 M3; digests 2026-11-14 C1 and
   // 2026-11-19 C1) is handled like a quota: the worker is at fault, not the job's work.
-  const end = tail.slice(-1500);
   const { quota, provider } = limitHit(end, code, ahead);
   if (quota || provider || (code === 124 && !tail.trim())) {
     const mins = cool(health, j.worker, tail || `exit ${code}`);
@@ -1338,9 +1435,12 @@ function reapOne(board, health, events, j) {
   }
   const waitedOut = timedOutAfterHandoff({ code, stage: j.stage, tail, ahead });
   if (waitedOut) log(board, j, 'timed out after its CREW-HANDOFF with work committed; landing the round');
-  const result = code === 0 || waitedOut ? finishSuccess(board, j, logText) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
+  const result = code === 0 || waitedOut ? finishSuccess(board, j, logText, events) : { ok: false, why: `worker exited ${code}${code === 124 ? ' (timeout)' : ''}:\n${tail.slice(-1500)}` };
   if (result.ok) {
     health[j.worker] = healthAfterSuccess(health[j.worker]);
+    // A fix whose PR was already merged or closed retired itself in finishSuccess: no retry, and
+    // reap must not reopen the parent as if the fix had landed.
+    if (result.closed) return;
     if (j.stage === 'maint_review') { recordReview(board, j, result.verdict, result.summary, events); return; }
     if (j.stage === 'pr_review') { recordPrReview(board, j, result.verdict, result.summary, events); return; }
     if (j.parent) {
@@ -1393,18 +1493,29 @@ function cleanup(j) {
  * 2026-10-27.
  *
  * Closed, queued and blocked jobs give their folder back too (2026-W51 M4), but only a spare one:
- * inside WT_DIR, shared with no other open job and with no uncommitted or untracked file. A queued
- * or blocked job must also have no commit ahead of origin/main, because prepareWorktree may reset
- * its branch when it rebuilds the folder. A git command that fails keeps the folder.
+ * inside WT_DIR, shared with no other unfinished job and with no uncommitted or untracked file. A
+ * queued or blocked job must also have no commit ahead of origin/main, because prepareWorktree may
+ * reset its branch when it rebuilds the folder. A git command that fails keeps the folder.
+ *
+ * A gate_red job and a merged job give their folder back on the same terms (2026-W52 M3). W51 M4
+ * ended the closed and queued class but left the red and merged one: a merged review child keeps
+ * its folder because recordReview never calls cleanup, and a job left red when its PR merged keeps
+ * one too. Those idle folders still held the launch floor three days after the M4 fix. The same
+ * guards apply: the folder must be clean and have no commit ahead of origin/main, and a folder
+ * shared with an unfinished job (a queued fix, a running or red job) is kept. The branch is never
+ * deleted.
  */
 function dropWaitingWorktrees(board) {
   const busy = new Set(board.jobs.filter((x) => x.status === 'running').map((x) => x.worktree));
   for (const j of board.jobs) {
-    if (!['ready', 'batched', 'closed', 'queued', 'blocked'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
+    if (!['ready', 'batched', 'closed', 'queued', 'blocked', 'gate_red', 'merged'].includes(j.status) || !j.worktree || busy.has(j.worktree) || !existsSync(j.worktree)) continue;
     const waiting = ['ready', 'batched'].includes(j.status);
     if (!waiting) {
       if (!resolve(j.worktree).startsWith(`${resolve(WT_DIR)}${sep}`)) continue;
-      if (board.jobs.some((x) => x !== j && x.worktree === j.worktree && !TERMINAL.includes(x.status))) continue;
+      // A shared folder goes only when every job on it is finished: a merged or gate_red job
+      // sharing with a queued fix keeps the folder the fix will run in.
+      const onFolder = board.jobs.filter((x) => x.worktree === j.worktree);
+      if (onFolder.length > 1 && !onFolder.every((x) => TERMINAL.includes(x.status))) continue;
       const status = sh('git', ['status', '--porcelain', '--untracked-files=all'], j.worktree, { allowFail: true });
       if (!status.ok || status.out) continue;
       if (j.status !== 'closed') {
@@ -1825,7 +1936,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | C-### <option> [note]';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -1852,6 +1963,14 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     }
     if (v === 'metrics') return metricsTable(crewMetrics(board, decisions, { days: Number(arg) || 7 }));
     if (v === 'doctor') { const r = spawnSync(process.execPath, [join(ROOT, 'scripts/crew/doctor.mjs')], { encoding: 'utf8', timeout: 180000 }); return (r.stdout || r.stderr || 'crew doctor gave no output').trim(); }
+    if (v === 'max') {
+      const a = parseMaxArgs(arg);
+      if (a.error) return refuse(a.error);
+      if (a.action === 'status') return describeMax(control);
+      if (a.action === 'off') { stopMax(control); return 'max mode off: normal limits and the normal reviewer rule apply from the next tick.'; }
+      startMax(control, { ms: a.ms, waive: a.waive, via });
+      return `${describeMax(control)}. Resource floors still apply, so it never overrides low memory or disk. G3/G5 sign-off stays with you.`;
+    }
     if (v === 'pause') { control.paused = true; return 'paused: running jobs finish, no new jobs start. "crew resume" restarts.'; }
     if (v === 'resume') { control.paused = false; return 'resumed: queued jobs start at the next tick (within 15 min).'; }
     if (v.startsWith('priorit')) {
@@ -1887,7 +2006,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       return intelStatus(board);
     }
     if (['media', 'approve-script', 'publish', 'reject'].includes(v)) return mediaCommand(v, arg, control, via);
-    if (['studio', 'approve-studio', 'reject-studio'].includes(v)) return studioCommand(v, arg, control, via);
+    if (['studio', 'approve-studio', 'reject-studio', 'answer-studio'].includes(v)) return studioCommand(v, arg, control, via);
     if (['approve-pack', 'reject-pack'].includes(v)) return packCommand(v, arg, via);
     if (v === 'packs') {
       const sub = (arg.split(/\s+/)[0] || 'status').toLowerCase();
@@ -1899,9 +2018,13 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
     if (v === 'crosspost' || v === 'reject-crosspost') {
       // Cross-posting queue (owner, 2026-12-12, D-2026-0111): approve or reject one video for the other platforms.
       const [key, ...note] = arg.split(/\s+/);
-      if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
+      if (!/^(teaser|studio|pack|lecture):[a-z0-9#:-]+$/i.test(key || '')) return `usage: crew ${v} <cross-post key>${v === 'reject-crosspost' ? ' <note>' : ''}`;
       const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), v === 'crosspost' ? 'approve' : 'reject', key, ...(v === 'crosspost' ? [] : note), '--via', via], { encoding: 'utf8' });
       return (r.stdout || r.stderr || `crossposts gave no output`).trim();
+    }
+    if (v === 'drafts-done') {
+      const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), 'drafts-done'], { encoding: 'utf8' });
+      return r.status === 0 ? r.stdout.trim() : refuse((r.stderr || 'crossposts gave no output').trim());
     }
     if (v === 'refresh') return refreshCommand(arg, control);
     if (v === 'flashcards') return flashcardsCommand(arg, control);
@@ -1993,7 +2116,7 @@ function statusText(board, health, decisions, control = load('control')) {
     `Media: ${board.media?.on ? 'on' : 'off'}; waiting on you: ${board.media ? ownerLine(board.media.owner) : 'not planned yet'}`,
     `Social updates: ${board.social?.on ? 'on' : 'off'}; waiting on you: ${board.social?.owner ? socialOwnerLine(board.social.owner) : 'nothing'}`,
     ...(red.length ? [`Needs a fix: ${red.join(', ')}`] : []),
-    `Needs you: ${open.join(' | ') || 'nothing'}${open.length ? ` (decide on the Decisions page: ${DECISIONS_URL})` : ''}`,
+    `Needs you: ${waitingLine(readWaiting())}`, ...open,
     ...(control.priority?.length ? [`Priority: ${control.priority.join(' > ')}`] : [])].join('\n');
 }
 
@@ -2048,29 +2171,6 @@ ${rows.map((j) => `| ${j.id} | ${j.stage} | ${j.status} | ${j.worker || ''} | ${
   writeFileSync(join(STATE_DIR, 'BOARD.md'), md);
   console.log(md);
   return md;
-}
-
-function digest() {
-  const board = load('board');
-  const health = load('health');
-  const since = Date.now() - 864e5;
-  const recent = board.jobs.filter((j) => (j.history || []).map(historyEntry).some((h) => Date.parse(h.slice(0, 24)) > since && /merged|done on/.test(h)));
-  const stall = load('control').launchStall;
-  const text = `📘 Crew daily digest ${now().slice(0, 10)}
-${summaryLine(board, health)}${stall ? `\n⚠️ ${stallLine(stall)}` : ''}
-Last 24 h: ${recent.length ? recent.map((j) => `${j.id}${j.prNumber ? ` #${j.prNumber}` : ''} (${j.status})`).join(', ') : 'nothing finished'}
-Needs you: ${load('decisions').items.filter((d) => d.status === 'open').map((d) => d.id).join(', ') || 'nothing'}
-Awaiting your G3 sign-off: ${g3Line(board)}
-Weekly maintenance: ${maintenanceLine(board)}
-Intelligence: ${intelLine(board)}`;
-  const ex = exceptionLines(health, board, (stage) => STAGES[stage]?.chain);
-  send([text, ex.cooling, ex.stuck, metricsLine(crewMetrics(board, load('decisions'))), rampDigest(since)].filter(Boolean).join('\n'), { dryRun: DRY });
-}
-
-/** The digest line for items the crew accepted under the gate ramp in the last 24 h, so the owner can look at any of them. */
-function rampDigest(since) {
-  const auto = (load('media').approvals?.gateLog ?? []).filter((e) => e.by === 'auto' && Date.parse(e.at) > since);
-  return auto.length ? `Accepted by the crew under ${RULING} (sampled gates): ${auto.map((e) => `${e.key} ${RAMP[e.gate].label}`).join(', ')}. Send any back with \`crew gate-miss <gate> <key> <note>\`.` : '';
 }
 
 // ---------------------------------------------------------------- self-maintenance and intelligence
@@ -2309,7 +2409,7 @@ else if (cmd === 'cmd') {
     save('handled', handled);
   }
 }
-else if (cmd === 'digest') digest();
+else if (cmd === 'digest') await dailyMessage({ dry: DRY });
 else if (cmd === 'notify') send(rest.join(' '), { urgent: flag('urgent'), dryRun: DRY });
 else if (cmd === 'ask') { const d = load('decisions'); ask(d, rest.join(' '), (opt('options') || 'yes|no').split('|'), { job: opt('job') }); if (!DRY) save('decisions', d); }
 else if (cmd === 'add') {

@@ -1,0 +1,32 @@
+$ scripts/heavy.sh node scripts/measure-figure-text.mjs <12 EN light+dark SVGs fig-U2-1..6>
+started: 2026-12-28T07:24:29Z
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/guhq-400/unit-02/fig-U2-1.dark.svg (780x204, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-1.svg (780x204, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-2.dark.svg (780x300, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-2.svg (780x300, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-3.dark.svg (780x264, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-3.svg (780x264, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-4.dark.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-4.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-5.dark.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-5.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-6.dark.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-6.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+exit_code: 0
+
+$ scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts <same SVGs>
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/guhq-400/unit-02/fig-U2-1.dark.svg (780x204, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-1.svg (780x204, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-2.dark.svg (780x300, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-2.svg (780x300, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-3.dark.svg (780x264, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-3.svg (780x264, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-4.dark.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-4.svg (780x440, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-5.dark.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-5.svg (780x510, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-6.dark.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+✓ static/img/figures/guhq-400/unit-02/fig-U2-6.svg (780x360, widest text ends at 768.4, wordmark at 675.7)
+exit_code: 0

@@ -1,0 +1,20 @@
+$ node render-probe.mjs renders
+started 2026-12-27T16:28:32.876Z chromium 149.0.7827.0
+-- index https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Nas","abbr":[]}
+   print {"overflow":0,"imgs":[["fig-U4-5.webp",16,778,1376]],"tables":[]}
+-- topic-01 https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/topic-01/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Nas","abbr":[{"text":"Monitoring","title":"EN: The regular collection of information about an education program or policy while it is running, to check whether it is happening as planned.\nUR: تعلیمی پروگ","sentence":"Monitoring سے مراد کسی جاری پروگرام یا پالیسی کے بارے میں باقاعدگی سے معلومات جمع کرنا ہے۔"},{"text":"Evaluation","title":"EN: A periodic, deeper judgement of whether an education program is achieving its goals and whether it is worth the resources spent on it.\nUR: تعلیمی پروگرام کا","sentence":"Evaluation زیادہ گہری جانچ ہے۔ اس میں پوچھا جاتا ہے: \"کیا پروگرام اپنے اہداف حاصل کر رہا ہ"},{"text":"Tool","title":"EN: In monitoring and evaluation, any instrument used to collect or organise data about a program, such as an attendance register, a test result, a school visit","sentence":"نگرانی اور جائزہ میں Tool ہر اس ذریعے کو کہتے ہیں جس سے معلومات جمع یا مرتب کی جاتی ہیں۔ د"}]}
+   print {"overflow":0,"imgs":[["fig-U4-6.webp",40,749,1376],["fig-U4-1.ur.svg",40,749,260],["fig-U4-2.ur.svg",40,749,249]],"tables":[[723,723]]}
+-- topic-02 https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/topic-02/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Nas","abbr":[{"text":"Financial constraint","title":"EN: A barrier to policy implementation caused by funds that are insufficient, released late, or not spent as intended before reaching schools.\nUR: پالیسی کے نفا","sentence":"Financial constraint کا مطلب یہ ہے کہ پالیسی نافذ کرنے کے لیے رقم یا تو ناکافی ہو، وقت پر "},{"text":"Political instability","title":"EN: Frequent changes in government, ministerial appointments or policy direction that disrupt long-term education programs before they can produce results.\nUR: ","sentence":"پاکستان کے تعلیمی نظام میں Political instability صرف تصادم یا بحران کا نام نہیں۔ اس سے مرا"},{"text":"Bureaucracy","title":"EN: The rules, procedures and administrative structures through which government work is carried out, which can become a challenge when they slow down action or","sentence":"Bureaucracy ان قواعد، طریقوں اور ڈھانچوں کو کہتے ہیں جن سے سرکاری کام انجام پاتا ہے۔ تعلیم"}]}
+   print {"overflow":0,"imgs":[["fig-U4-7.webp",16,778,1376],["fig-U4-3.ur.svg",16,778,249],["fig-U4-4.ur.svg",16,778,249]],"tables":[[723,723]]}
+-- unit-assessment https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/unit-assessment/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Nas","abbr":[]}
+   badge geometry []
+   print {"overflow":0,"imgs":[],"tables":[]}
+-- unit-teacher-notes https://textbook.com.pk/ur/semester-2/efmp-303/unit-04/unit-teacher-notes/ HTTP 200
+   {"lang":"ur","dir":"rtl","font":"\"Noto Nastaliq Urdu\", \"Nastaliq Stand-in\", \"Nastaliq Stand-in Device\", \"Noto Nas","abbr":[]}
+   print {"overflow":0,"imgs":[],"tables":[]}
+finished 2026-12-27T16:29:17.400Z
+exit_code=0

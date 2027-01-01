@@ -14,7 +14,7 @@ description: >-
 
 Read the **media-studio** skill first: it holds the shared rules (owner gates, recipes, producers,
 checks, crew stages, cross-posting, the gflow route and its failure modes). This skill keeps the
-teaser-specific steps.
+teaser-specific steps. Choose the topic, title and hook with **youtube-performance** before writing a script.
 
 Owner ruling D-2026-0082 (2026-11-10, `specs/decisions/log.md`; amended by D-2026-0085 for
 illustrations only, by D-2026-0094, which lets the crew draft and upload private, and by D-2026-0104):
@@ -43,6 +43,15 @@ illustrations only, by D-2026-0094, which lets the crew draft and upload private
   2026-12-18, D-2026-0115); the crew brief covers the screenshot step. The licence track has a Short
   per syllabus heading (`licence-a` to `licence-e`, `"heading"` in the script).
   A local sample: `assemble-teaser.mjs <id> ur <out.mp4> <shots...> --script <file.json>`.
+- **teaser@6 (candidate, not the default).** teaser@5 plus "one object, one place", from the shape of the two most
+  watched Shorts. The script adds `scene: { place, object }` and gives each full-frame shot a `count` (exactly who and
+  what is in the frame) and an `end` (the last picture). `scene.cast` gives the look of each person by the word the shots use
+  (`teacher`, `pupil`, `boy`); the builder adds it to every shot that names them, and QG0 refuses a teacher without it.
+  `visual_style` is never sent to the model. Do not write the place into `visual`: the builder puts it in
+  front of every full-frame shot. The object must be in shot 1 and in at least half of them. QG0 refuses sheets, sticky
+  notes, posters, cards and filming words in those shots; show a real page in a `pip` shot instead. Tell one story:
+  problem, try, result, then the name of the idea. Use it when the owner asks, or for the comparison batch; the
+  default changes only by the owner's ruling (D-2026-0115 set teaser@5).
 - **First batch.** One teaser per course (17) plus the licence track.
 
 Owner ruling D-2026-0083 (2026-11-17): **Urdu teasers only for now.** Plan, generate and upload
@@ -121,7 +130,10 @@ States: `planned → scripted → script-approved → clips-generated → clips-
    or viewfinder marks, readable text, a map or flag, wrong dress or setting, or speech that misses
    the line. Record it with
    `T clipqa <key> <N> <take> --json '{"verdict":"pass|pass-with-notes|fail","by":"Claude QG2","notes":"…"}'`.
-   A drawn overlay can sometimes be cropped away (an 82% crop as a new take) instead of a retake.
+   A drawn overlay can sometimes be cropped away (an 82% crop as a new take) instead of a retake. Past the take limit
+   a crop needs the owner's word: record it with `crop_of`, `credits: 0` and `allowed_by: "owner"`.
+   When a take failed for lettering or drawn marks, repeat the same prompt once at most: LICENCE-D shots 1, 2 and 4
+   came back with lettering or drawn marks on every take. After that, stop and propose a changed shot to the owner.
    Retake within the limit (two per shot); at the limit, block the item and ask the owner.
 5. **Advance.** When every shot has a take: `T advance <key> clips-generated`; when every shot has
    a passing take: `T advance <key> clips-qa --json '{"gates":{"clips":{"verdict":"…","by":"Claude QG2","date":"…","notes":"…"}}}'`.

@@ -1,0 +1,132 @@
+{
+ "base": "https://textbook.com.pk",
+ "started": "2026-12-27T14:54:59.560Z",
+ "topic-04": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/topic-04/",
+  "h1": "Topic 3.4 - Validity, soundness, strength and cogency",
+  "asterisks": [],
+  "nearMiss": [],
+  "contentSpec": [
+   "The grid shows why the misconceptions in the content-spec are mistakes:",
+   "The content-spec's worked example for this unit is two staffroom arguments about the same pupil, one deductive and one inductive, judged by the wrong test each "
+  ],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "topic-01": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/topic-01/",
+  "h1": "Topic 3.1 - Two kinds of argument, and why the difference matters",
+  "asterisks": [],
+  "nearMiss": [],
+  "contentSpec": [],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "unit-assessment": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/unit-assessment/",
+  "h1": "Unit 3 assessment",
+  "asterisks": [],
+  "nearMiss": [],
+  "contentSpec": [],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": []
+  }
+ },
+ "topic-02": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/topic-02/",
+  "h1": "Topic 3.2 - Common patterns of deductive reasoning",
+  "asterisks": [
+   "The near-miss fallacy: \"all A are B; C is B; so C is A.\"* \"All teachers who have used their casual leave are refused. Mr Hussain was refused. So he has used his casual leave.\" That does not follow. He might be refused fo",
+   "The near-miss fallacy: \"if P then Q; Q is true; so P.\"* \"If a teacher has an emergency, he is granted leave. Mr Hussain was granted leave. So he had an emergency.\" That does not follow. Leave might have been granted for ",
+   "The near-miss fallacy: \"if P then Q; P is false; so Q is false.\"* \"If a teacher has an emergency, he is granted leave. Mr Hussain has no emergency. So he was not granted leave.\" That does not follow. Leave might be grant"
+  ],
+  "nearMiss": [
+   "<em>The near-miss fallacy: \"all A are B; C is B; so C is A.\"</em>* \"All teachers who have used their\ncasual leave are refused. Mr Hussain was refused. So he has used his casual leave.\" That does not\nfollow. He might be refused for a different reason. The patte",
+   "<em>The near-miss fallacy: \"if P then Q; Q is true; so P.\"</em>* \"If a teacher has an emergency, he is\ngranted leave. Mr Hussain was granted leave. So he had an emergency.\" That does not follow. Leave\nmight have been granted for a different reason. Affirming t",
+   "<em>The near-miss fallacy: \"if P then Q; P is false; so Q is false.\"</em>* \"If a teacher has an emergency,\nhe is granted leave. Mr Hussain has no emergency. So he was not granted leave.\" That does not\nfollow. Leave might be granted for reasons other than an em",
+   "<em>The near-miss fallacy: a broken chain.</em> \"If the grant arrives, the laboratory is repaired. If the\nlaboratory is repaired, grade 9 can do practicals. The grant did not arrive. So grade 9 cannot do\npracticals.\" The last step is denying the antecedent of "
+  ],
+  "contentSpec": [],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "index": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/",
+  "h1": "Basic Logic Concepts and Analyzing the Argument",
+  "asterisks": [],
+  "nearMiss": [],
+  "contentSpec": [],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": []
+  }
+ },
+ "topic-03": {
+  "url": "https://textbook.com.pk/semester-2/efmp-304/unit-03/topic-03/",
+  "h1": "Topic 3.3 - Common patterns of inductive reasoning",
+  "asterisks": [],
+  "nearMiss": [],
+  "contentSpec": [],
+  "print": {
+   "scrollW": 794,
+   "clientW": 794,
+   "details": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ }
+}

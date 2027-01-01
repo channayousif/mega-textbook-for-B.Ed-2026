@@ -1,0 +1,760 @@
+{
+ "course": "gnas-301",
+ "unit": 1,
+ "items": [
+  {
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 97.08263,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 97.083,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 97
+      },
+      "loudness": {
+       "integrated_lufs": -16.9,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the definition of environmental science, the four spheres with the cup-of-tea example, the nature-is-far-away misconception and the 99 per cent WHO figure. It does not cover the five scope areas or the crust, mantle and core, and it never names GNAS-301 or Topic 1.1. The phrase unhealthy air is a little stronger than the topic wording air that exceeds guideline levels. No wrong facts, no self-check or summative answers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-30",
+     "notes": "Private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the EN audio podcast playlist PLLdTwYdZvUFc and the GNAS-301 English course playlist PLPtmuJg-dZSs; synthetic-media disclosure set."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.865Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-29T22:52:42.301Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-29T22:55:24.486Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-29T22:56:00.198Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-29T23:04:48.922Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-29T23:05:08.080Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T23:05:54.924Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T23:07:05.694Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "What Environmental Science Studies, and the Planet It Studies",
+   "alt": "Two-minute audio brief on what environmental science studies, its five scope areas and Earth's four spheres.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-audio-p1",
+   "artifact_id": "7c918e97-b0dc-43de-a20e-c99b3cc62d9d",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.m4a",
+   "sha256": "d4cec425c9297f6897a6540372d6e0c0c3577c8bd52a89fd46bab29d74ad9eaa",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "h94mupsyDp4",
+   "uploaded_at": "2026-12-29T23:05:52Z"
+  },
+  {
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 85.495873,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 85.5,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 85.5
+      },
+      "loudness": {
+       "integrated_lufs": -17,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the definition of environmental science, the four spheres (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات), the cup-of-tea example, the resource-rate question and the nature-is-far-away misconception, with Pakistan smog as the local case. It omits the five scope areas and the WHO 99 per cent figure. The transcript renders several Urdu terms oddly (کرہ as قررہ, ماحولیاتی as ماہولیاتی), which is the transcriber, not the brief. No wrong facts, no self-check or summative answers."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-30",
+     "notes": "Private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, added to the Urdu audio podcast playlist PLH7WvExVOw8U and the GNAS-301 Urdu course playlist PLOD1sehFpCI8; synthetic-media disclosure set."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.915Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-29T23:07:47.461Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-29T23:11:59.868Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-29T23:12:33.902Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-29T23:16:23.120Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-29T23:16:50.718Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-30T01:34:44.976Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-30T01:34:50.595Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحولیاتی سائنس کیا پڑھتی ہے، اور جو سیارہ وہ پڑھتی ہے",
+   "alt": "ماحولیاتی سائنس کے پانچ شعبوں اور زمین کے چار کروں پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-audio-p1",
+   "artifact_id": "c36c258f-2859-49e2-8f3e-05b472ac9257",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.m4a",
+   "sha256": "05b4112be9ff775678eb473dce3930a6d2a58bb5191fef0fe521189e33554078",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-audio-p1.mp4.thumb.jpg",
+   "youtube_id": "3ARtFMrwN1g",
+   "uploaded_at": "2026-12-30T01:34:44Z"
+  },
+  {
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 104.977415,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 105,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 105
+      },
+      "loudness": {
+       "integrated_lufs": -17,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the anthropogenic nexus and its four-step chain with the lower Sindh canal-irrigation example, the global, regional and local scales with climate change, South Asia smog, the Indus waters and a local garbage heap, and the misconception that the scales compete. It gives the WHO 3.6 billion figure correctly and makes no wrong claims; it omits the one-million-species and ozone-depletion examples and never names GNAS-301 or Topic 1.2. No self-check or summative answers."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:47.963Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T01:38:47.175Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T01:39:10.773Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-30T01:39:43.723Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-30T01:42:59.033Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T01:43:16.721Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "People, Activities and Environmental Problems",
+   "alt": "Two-minute audio brief on the human-activity nexus and the global, regional and local scales of environmental problems.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-en-audio-p1",
+   "artifact_id": "acfdd01c-e712-4085-96e3-fa8ce151e3bd",
+   "file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.m4a",
+   "sha256": "4f0aeaa06283394a4ea337a42d20cccd349fa576fb5ad44362fbb27f52e6aa60",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-audio-p1.mp4.thumb.jpg"
+  },
+  {
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 105.093515,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-30",
+     "metrics": {
+      "duration_s": 105.166667,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 105.166667
+      },
+      "loudness": {
+       "integrated_lufs": -16.9,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-30",
+     "notes": "Covers the classroom situation (a lower Sindh school beside a wheat field white with salt), the four-step human-environment chain with canal irrigation, rising groundwater, waterlogging and salinity, crop loss and the tube-well response, the three scales (global climate change with 3.6 billion people at risk, regional winter smog, local burning garbage) and how they connect to Karachi heatwaves, ending with a teacher action. It omits the five key human activities and the biodiversity and ozone global issues, and it never names GNAS-301 or Topic 1.2. No wrong facts and no self-check or summative answers. The transcriber renders several Urdu terms oddly (محولیاتی، سلینٹی، سماغ), which is the transcriber, not the brief."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.006Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:58:12.111Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:58:12.178Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-30T06:58:46.360Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-30T07:06:25.882Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T07:06:48.881Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "انسان، سرگرمیاں اور ماحولیاتی مسائل",
+   "alt": "انسانی سرگرمیوں کے تعلق اور ماحولیاتی مسائل کے عالمی، علاقائی اور مقامی پیمانوں پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-ur-audio-p1",
+   "artifact_id": "fa2956d7-50a5-41c0-9d54-763edd830af7",
+   "file": "~/studio-media/gnas-301/unit-01/topic-02/t2-ur-audio-p1.m4a",
+   "sha256": "890d89d4701b09372ee5626771291774f98af777907a996686ec9df6f77f6ffe",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-02/t2-ur-audio-p1.mp4.thumb.jpg"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.050Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "Ecosystems and Natural Resources",
+   "alt": "Two-minute audio brief on ecosystems, ecosystem services, their threats and renewable and non-renewable resources.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.100Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحولیاتی نظام اور قدرتی وسائل",
+   "alt": "ماحولیاتی نظاموں، ان کی خدمات، خطرات اور قابلِ تجدید و ناقابلِ تجدید وسائل پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.148Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "audio",
+   "part": 1,
+   "title": "Protecting the Environment: The Individual's Part",
+   "alt": "Two-minute audio brief on the five-step individual action path and why one person's actions count.",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-en-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.190Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "ur",
+   "kind": "audio",
+   "part": 1,
+   "title": "ماحول کی حفاظت: فرد کا حصہ",
+   "alt": "فرد کے پانچ مرحلوں والے عمل کے راستے اور انفرادی اعمال کی اہمیت پر دو منٹ کی آڈیو خلاصہ۔",
+   "prompt_ref": "specs/studio/prompts/audio.md v2",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-ur-audio-p1"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.232Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "video",
+   "title": "Environmental Science and Ecosystems: Unit Overview",
+   "alt": "Unit overview video covering the four topics of GNAS-301 Unit 1 and how they connect.",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-video"
+  },
+  {
+   "state": "planned",
+   "gates": {},
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.275Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "video",
+   "title": "ماحولیاتی سائنس اور ماحولیاتی نظام: یونٹ کا جائزہ",
+   "alt": "جی این اے ایس 301 کے یونٹ 1 کے چاروں موضوعات اور ان کے تعلقات پر یونٹ کا جائزہ ویڈیو۔",
+   "prompt_ref": "specs/studio/prompts/video-unit.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-video"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Every node matches topic-01 and its Summary: the definition and the human-environment interaction, the interdisciplinary meeting point (chemistry, biology, physics, geography, social sciences), the five scope areas, the four spheres with the topic Pakistani examples (monsoon winds; Indus river system and Arabian Sea; Thar coal seams and wheat soil; Indus Delta mangroves), the crust/mantle/core layering with the crust as the resource layer, and the three national pressures. One label corrected in en_fix: the node Karachi AQI & smog issues named smog for Karachi, which topic-01 does not; the topic gives city air crossing unhealthy levels and uses smog only as a Lahore headline in the activity, so the node is now City air quality and AQI (Karachi). Two omissions only (the common misconception and the WHO 99 per cent figure), which a mind map need not carry. Urdu labels for every node follow the placed Urdu topic register (کرہ ہوا، کرہ آب، کرہ خاک، کرہ حیات، پرت، مینٹل، مرکز) with English technical terms kept. No quiz answers or rubric content."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.316Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T03:37:08.573Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T03:37:18.180Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T03:38:42.661Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T03:38:44.958Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.1 mind map",
+   "alt": "Mind map of environmental science: its definition, five scope areas and Earth's four spheres.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-mindmap",
+   "artifact_id": "40d4ba68-3ace-42cd-8e76-53ffe4a26f52",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-mindmap.json",
+   "sha256": "37ed2342f7f9f1d1df03ca519cd586ec311b68806b48005c3fa16298742f0e86",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Every node matches topic-02: the four-step anthropogenic nexus with its definition, the five key activities, the lower Sindh canal-irrigation worked chain, and the three scales with the topic examples (3.6 billion people susceptible; one million species at risk; ozone recovering under a global agreement; South Asian winter smog, Indus basin stress, Himalayan glacier melt; burning heaps, contaminated hand pumps, traffic noise and dust) plus the two-way connection between scales. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (انسانی ساختہ، آبگشتگی اور شورہ زدگی، کرہ، سموگ) with English technical terms kept."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.358Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:50:49.107Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:50:49.162Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T06:54:05.430Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T06:54:16.221Z"
+    }
+   ],
+   "topic": 2,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.2 mind map",
+   "alt": "Mind map of the human-environment nexus and the global, regional and local issue scales.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t2-en-mindmap",
+   "artifact_id": "8a4ecf4e-f622-41ec-b2ba-d76526558fc2",
+   "file": "~/studio-media/gnas-301/unit-01/topic-02/t2-en-mindmap.json",
+   "sha256": "26e7f9186d5446e8ac4348c59ebef2aa07b024092cbc56581d4cb7c96e7c9b93",
+   "asset_path": "/studio/gnas-301/unit-01/topic-02/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Every node matches topic-03: biotic and abiotic parts, one-way energy flow and material cycling, the Pakistani ecosystem types with Keenjhar Lake and the Indus Delta mangroves, the ecosystem services, the five threats, the four conservation tools, the renewable and non-renewable resources with their Pakistani examples, the rate-of-use and depletion-and-replacement management principles, and the lower Sindh groundwater case with metering, drip irrigation, recharge ponds and crop choice. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (ماحولیاتی نظام، قابلِ تجدید، ناقابلِ تجدید، دلدلی زمین، ٹپک آبپاشی) with English technical terms kept."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.402Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:51:18.119Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:51:18.173Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T06:54:05.500Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T06:54:16.221Z"
+    }
+   ],
+   "topic": 3,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.3 mind map",
+   "alt": "Mind map of ecosystems, ecosystem services, threats, conservation and natural resources.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t3-en-mindmap",
+   "artifact_id": "ef0ce1eb-5043-45d6-af57-f3caff04cb38",
+   "file": "~/studio-media/gnas-301/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "af6ab37d242c0a006f045c2e69e37cca36c3ffeb75c3ce8689cb1f2b98891225",
+   "asset_path": "/studio/gnas-301/unit-01/topic-03/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Every node matches topic-04: the cumulative-impact principle, the sustainability test, the individual-action-versus-policy distinction, the five-step path with its examples, the one-week audit and the two-bin practicum trial. One label corrected in en_fix: Apply water-energy-food nexus and rate concept named a water-energy-food nexus the topic does not use; topic-04 says the tools are the nexus and the rate question, so the node now reads Apply the nexus and rate question. No self-check or summative answer. Urdu labels for every node follow the placed Urdu topic register (پائیداری، غور کریں، جانیں، کم کریں، دوبارہ استعمال اور ری سائیکل، دوسروں کو راستہ دکھائیں) with English technical terms kept."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.445Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:51:20.781Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:51:20.841Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T06:54:05.553Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T06:54:16.221Z"
+    }
+   ],
+   "topic": 4,
+   "locale": "en",
+   "kind": "mindmap",
+   "title": "Topic 1.4 mind map",
+   "alt": "Mind map of the five-step individual action path from noticing to influencing others.",
+   "prompt_ref": "specs/studio/prompts/mindmap.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t4-en-mindmap",
+   "artifact_id": "a4009ac8-82cc-4ce7-ab27-a1790c95e782",
+   "file": "~/studio-media/gnas-301/unit-01/topic-04/t4-en-mindmap.json",
+   "sha256": "f526985267b12d865a86b530ccbe6efa509cf0a37a2ac36c4c40201b8695c749",
+   "asset_path": "/studio/gnas-301/unit-01/topic-04/mindmap.en.json"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "The guide covers all four topics: the five scope areas and four spheres with the Earth layers, the anthropogenic nexus and the lower Sindh irrigation chain, the three issue scales with the WHO figures, ecosystem structure and services with the mangroves and 35 per cent wetland loss, the renewable and non-renewable resources with the lower Sindh groundwater case, and the five-step action path with the two-bin practicum trial. The built-in quiz, answer key and essay prompts are removed by the post-processor, so no answers are published. One note for the owner: the glossary defines sustainability with the standard future-generations wording, while topic-04 defines it as the test of whether an action can continue without exhausting what it depends on; both are correct and the guide states the topic version in the body."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.489Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:52:44.012Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:54:11.581Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T06:54:11.635Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T06:54:16.221Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "en",
+   "kind": "studyguide",
+   "title": "GNAS-301 Unit 1 Study Guide",
+   "alt": "Student study guide for the whole unit: key concepts, cases, frameworks and glossary.",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-en-studyguide",
+   "artifact_id": "be8a9858-8125-4692-91d0-9e6b92b38ba9",
+   "file": "~/studio-media/gnas-301/unit-01/t1-en-studyguide.md",
+   "sha256": "daba951e9e95dd4a5ea5e67f956c2ceee57b907d867fe636ea3c88ebbc1ad394",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/studyguide.en.md"
+  },
+  {
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-30",
+     "notes": "Covers all four topics in simple everyday Urdu with the technical terms kept in English: the five scope areas and four spheres with the Earth layers, the anthropogenic nexus and the lower Sindh irrigation chain, the three issue scales with the WHO figures, ecosystem structure, services, threats and conservation, the renewable and non-renewable resources with the lower Sindh groundwater case, and the five-step action path with the two-bin practicum trial. No quiz, answer key or rubric section. Three notes for the owner: the topic 1.4 sub-headings are numbered 4.4.x instead of 1.4.x; the phrase سودا سلف is garbled (the topic means shopping, سودا بازاری); and the glossary defines sustainability with the standard future-generations wording while topic-04 defines it as the rate test, which the body states correctly."
+    }
+   },
+   "history": [
+    {
+     "state": "planned",
+     "at": "2026-12-29T22:51:48.560Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-30T06:55:23.432Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-30T06:55:27.633Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-30T06:55:27.687Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-30T06:55:27.738Z"
+    }
+   ],
+   "topic": 1,
+   "locale": "ur",
+   "kind": "studyguide",
+   "title": "GNAS-301 یونٹ 1 اسٹڈی گائیڈ",
+   "alt": "پورے یونٹ کا اسٹڈی گائیڈ: اہم تصورات، مثالیں، فریم ورک اور الفاظ۔",
+   "prompt_ref": "specs/studio/prompts/study-guide.md v1",
+   "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
+   "key": "t1-ur-studyguide",
+   "artifact_id": "517339ca-8493-4fbc-8ee4-64b25a06eae0",
+   "file": "~/studio-media/gnas-301/unit-01/t1-ur-studyguide.md",
+   "sha256": "ece9bd66871706f61c3247cd2b82e3ec732fd0ee6559df423bdd9731c4f69c6e",
+   "asset_path": "/studio/gnas-301/unit-01/topic-01/studyguide.ur.md"
+  }
+ ]
+}

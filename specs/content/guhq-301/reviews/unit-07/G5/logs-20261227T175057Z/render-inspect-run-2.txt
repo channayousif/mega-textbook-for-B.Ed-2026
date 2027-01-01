@@ -1,0 +1,67 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  GUHQ-301 Unit 7 (ur)
+### route: /ur/semester-3/guhq-301/unit-07  pages: 3  placed figures: 4
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-27T18:01:56.566Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-07/fig-U7-4.webp natural=1600x900 shown=true loading=lazy alt="سندھ کے ایک ہائی اسکول میں ایک زیرِ تربیت معلمہ پانچ خالی کارڈز کی ایک صف کے پاس کھڑی ہے ج"
+   heading order: no skipped levels
+
+-- topic-01: headings=16 imgs=7 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=6 vagueLinks=0 hOverflow=false
+   img /img/figures/guhq-301/unit-07/fig-U7-5.webp natural=1200x675 shown=true loading=lazy alt="میرپورخاص کے ایک ہائی اسکول میں اسلامیات کے پیریڈ کے بعد ایک زیرِ تربیت استاد تین آٹھویں ج"
+   img /img/figures/guhq-301/unit-07/fig-U7-1.ur.svg natural=225x150 shown=true loading=lazy alt="فلو چارٹ جو ایک قرآنی حصے کے جامع مطالعے کے پانچ مراحل ظاہر کرتا ہے: تجوید کے ساتھ بآوازِ "
+   img /img/figures/guhq-301/unit-07/fig-U7-1.ur.dark.svg natural=0x0 shown=false loading=lazy alt="فلو چارٹ جو ایک قرآنی حصے کے جامع مطالعے کے پانچ مراحل ظاہر کرتا ہے: تجوید کے ساتھ بآوازِ "
+   img /img/figures/guhq-301/unit-07/fig-U7-2.ur.svg natural=300x150 shown=true loading=lazy alt="جدول جو مطالعہ کے لیے منتخب قرآنی حصوں کا خود جائزہ پیش کرتا ہے: بنیادی ذخیرۂ الفاظ، نحوی"
+   img /img/figures/guhq-301/unit-07/fig-U7-2.ur.dark.svg natural=0x0 shown=false loading=lazy alt="جدول جو مطالعہ کے لیے منتخب قرآنی حصوں کا خود جائزہ پیش کرتا ہے: بنیادی ذخیرۂ الفاظ، نحوی"
+   img /img/figures/guhq-301/unit-07/fig-U7-3.ur.svg natural=249x150 shown=true loading=lazy alt="تصوراتی خاکہ جو ایک معلم کی زندگی کے تین دائروں میں قرآنی تعلیمات کے عملی اطلاق کو ظاہر کر"
+   img /img/figures/guhq-301/unit-07/fig-U7-3.ur.dark.svg natural=0x0 shown=false loading=lazy alt="تصوراتی خاکہ جو ایک معلم کی زندگی کے تین دائروں میں قرآنی تعلیمات کے عملی اطلاق کو ظاہر کر"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.48550/arXiv.2509.00094 | https://doi.org/10.6007/ijarbss/v12-i6/13322 | https://doi.org/10.31185/lark.5636 | http://www.lrec-conf.org/proceedings/lrec2010/pdf/ | https://quran.com | https://corpus.quran.com
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=0 figures=4 spill=0
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=275 scroll=275 scroller=none
+   figure[2] .figure client=275 scroll=275 scroller=none
+   figure[3] .figure client=275 scroll=275 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=0
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-07/fig-U7-4.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=7 answerHeadings=[]
+   printfig /img/figures/guhq-301/unit-07/fig-U7-5.webp w=709 right=749 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-1.ur.svg w=709 right=749 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-1.ur.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-2.ur.svg w=709 right=749 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-2.ur.dark.svg w=0 right=0 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-3.ur.svg w=709 right=749 fits
+   printfig /img/figures/guhq-301/unit-07/fig-U7-3.ur.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["مختصر جواب کے سوالات (RRQs)​","تفصیلی جواب کے سوالات (ERQs)​","جوابات اور جانچ کی رہنمائی​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U7-1.ur [flowchart] viewBox=780x520 texts=12 wordmark@x=12 -> clean
+   fig-U7-1.ur.dark [flowchart] viewBox=780x520 texts=12 wordmark@x=12 -> clean
+   fig-U7-2.ur [table] viewBox=780x390 texts=37 wordmark@x=12 -> clean
+   fig-U7-2.ur.dark [table] viewBox=780x390 texts=37 wordmark@x=12 -> clean
+   fig-U7-3.ur [concept-map] viewBox=780x470 texts=16 wordmark@x=12 -> clean
+   fig-U7-3.ur.dark [concept-map] viewBox=780x470 texts=16 wordmark@x=12 -> clean
+
+### finished: 2026-12-27T18:02:36.552Z
+### defects: 0
+
+Artifacts: /home/a2ahs/crew-wt/guhq-301-u07-review_ur/specs/content/guhq-301/reviews/unit-07/G5/renders-20261227T180124Z

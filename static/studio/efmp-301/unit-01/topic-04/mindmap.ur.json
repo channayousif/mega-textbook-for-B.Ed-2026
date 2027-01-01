@@ -1,0 +1,139 @@
+{
+ "label": "تدریس، تشخیص اور خود احتسابی کی تشکیل",
+ "children": [
+  {
+   "label": "تدریس اور سیکھنے کا دائرہ",
+   "children": [
+    {
+     "label": "منصوبہ بندی",
+     "children": []
+    },
+    {
+     "label": "تدریس",
+     "children": []
+    },
+    {
+     "label": "تشخیص",
+     "children": []
+    },
+    {
+     "label": "خود احتسابی (سب سے زیادہ چھوڑی جاتی ہے)",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "منصوبہ بندی",
+   "children": [
+    {
+     "label": "پہلے سے موجود knowledge سے شروع کرو",
+     "children": []
+    },
+    {
+     "label": "working memory کی حدود کا لحاظ کرو",
+     "children": []
+    },
+    {
+     "label": "حل شدہ مثال سے کام پہلے دکھاؤ",
+     "children": []
+    },
+    {
+     "label": "'وہ ایک چیز' طے کرو",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "جماعت کا انتظام",
+   "children": [
+    {
+     "label": "نفسیاتی کام",
+     "children": [
+      {
+       "label": "بدتمیزی کا مقصد پہچانو",
+       "children": []
+      },
+      {
+       "label": "کام اتنی آسانی سے دو کہ شروع ہو سکے",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "نفسیاتی ماحول",
+     "children": [
+      {
+       "label": "غلط ہونے کو محفوظ جگہ بناؤ",
+       "children": []
+      },
+      {
+       "label": "ظاہری بے صبری سے بچو",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "تشخیص اور feedback",
+   "children": [
+    {
+     "label": "formative assessment",
+     "children": [
+      {
+       "label": "عمل کر سکنے کے وقت میں پتہ لگاؤ",
+       "children": []
+      },
+      {
+       "label": "سبق کے درمیان پوچھنا بمقابلہ آخری امتحان",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "موثر feedback",
+     "children": [
+      {
+       "label": "اگلا قدم بتاتا ہے",
+       "children": []
+      },
+      {
+       "label": "number لگنے سے شاگرد feedback پڑھنا چھوڑ دیتے ہیں",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "تشخیص شاگردوں کو بتاتی ہے کہ کس چیز کی اہمیت ہے",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "خود احتسابی استاد",
+   "children": [
+    {
+     "label": "جماعت کو research کی جگہ بنانا",
+     "children": []
+    },
+    {
+     "label": "Continuous Professional Development (CPD)",
+     "children": []
+    },
+    {
+     "label": "موثر خود احتسابی",
+     "children": [
+      {
+       "label": "ایسا اندازہ ہو جسے پرکھا جا سکے",
+       "children": []
+      },
+      {
+       "label": "صرف mood لکھنا نہیں",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

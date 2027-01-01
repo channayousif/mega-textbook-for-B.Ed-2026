@@ -1,0 +1,285 @@
+{
+ "course": "EFPC-411",
+ "unit": 3,
+ "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+ "title": {
+  "en": "The Observation Portfolio and Reflective Practice",
+  "ur": "مشاہداتی پورٹ فولیو اور تاملی مشق"
+ },
+ "subtitle": {
+  "en": "EFPC-411 School Observation, Unit 3",
+  "ur": "EFPC-411 اسکول کا مشاہدہ، یونٹ 3"
+ },
+ "slides": [
+  {
+   "kind": "section",
+   "topic": 1,
+   "title": {
+    "en": "Topic 3.1: Starting the portfolio: the school profile",
+    "ur": "موضوع 3.1: پورٹ فولیو کا آغاز: اسکول پروفائل"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 1,
+   "title": {
+    "en": "A portfolio is selected evidence",
+    "ur": "پورٹ فولیو منتخب شواہد کا مجموعہ ہے"
+   },
+   "points": {
+    "en": [
+     "The portfolio is a curated record of practical competence and reflective growth during placement.",
+     "It is not a folder of everything collected: each document is chosen, ordered and linked to reflection.",
+     "A cover page and table of contents open eight sections in a fixed order."
+    ],
+    "ur": [
+     "پورٹ فولیو (portfolio) منتخب دستاویز ہے جو عملی قابلیت اور تاملی ترقی دکھاتی ہے۔",
+     "یہ ہر چیز کا فولڈر نہیں: ہر دستاویز چنی جاتی ہے، ترتیب میں رکھی جاتی ہے اور تامل سے جڑتی ہے۔",
+     "سرورق اور فہرستِ عنوانات سے آغاز ہوتا ہے، اور آٹھ حصے مقررہ ترتیب میں آتے ہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "figure",
+   "topic": 1,
+   "title": {
+    "en": "Eight parts in binding order",
+    "ur": "آٹھ حصے، جلد بندی کی ترتیب میں"
+   },
+   "figure": "/img/figures/efpc-411/unit-03/fig-U3-1",
+   "caption": {
+    "en": "The portfolio runs from the cover page to the verified attendance and supervisor sign-off.",
+    "ur": "پورٹ فولیو سرورق سے شروع ہو کر تصدیق شدہ حاضری اور سپروائزر کے دستخط تک جاتا ہے۔"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 1,
+   "title": {
+    "en": "School profile and first reflection",
+    "ur": "اسکول پروفائل اور پہلا تامل"
+   },
+   "points": {
+    "en": [
+     "The school profile gives the physical, administrative and social context for classroom observations.",
+     "Cover identity, facilities, learning resources, and culture, routines and discipline.",
+     "Record observable facts, not broad opinions such as “the building is very poor”.",
+     "The first reflection joins what you saw, why it matters and what you learned."
+    ],
+    "ur": [
+     "اسکول پروفائل (school profile) کلاس روم مشاہدات کے لیے مادی، انتظامی اور سماجی سیاق دیتا ہے۔",
+     "شناخت، مادی سہولیات، تعلیمی وسائل، اور ثقافت، معمولات و نظم و ضبط شامل کریں۔",
+     "قابلِ مشاہدہ حقائق لکھیں، \"عمارت بہت خراب ہے\" جیسی ذاتی رائے نہیں۔",
+     "پہلا تامل بتاتا ہے کہ کیا دیکھا، وہ کیوں اہم ہے اور آپ نے کیا سیکھا۔"
+    ]
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 2,
+   "title": {
+    "en": "Topic 3.2: Recording teaching and learning",
+    "ur": "موضوع 3.2: تدریس اور تعلّم کا اندراج"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 2,
+   "title": {
+    "en": "The lesson observation proforma",
+    "ur": "سبقی مشاہداتی پروفارما"
+   },
+   "points": {
+    "en": [
+     "Observe and record three to four complete lessons across different subjects and grades.",
+     "Note the context and objectives, lesson stages and teaching aids.",
+     "Note who takes part, what questions are asked and how long the teacher waits.",
+     "Write what teacher and pupils actually did, not labels such as “bad questioning”."
+    ],
+    "ur": [
+     "مختلف مضامین اور جماعتوں کے تین سے چار مکمل اسباق دیکھیں اور درج کریں۔",
+     "سیاق اور مقاصد، تدریسی مراحل اور تدریسی امداد نوٹ کریں۔",
+     "دیکھیں کون شریک ہے، کیسے سوالات پوچھے گئے اور استاد کتنا انتظار کرتا ہے۔",
+     "استاد اور طلبہ نے جو کیا وہ لکھیں، \"خراب تکنیک\" جیسے فیصلے نہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 2,
+   "title": {
+    "en": "Reflection is more than description",
+    "ur": "تامل محض بیانیہ نہیں"
+   },
+   "points": {
+    "en": [
+     "A summary only says what happened in the lesson.",
+     "Reflection asks why it happened and what it meant for pupils' understanding.",
+     "It also asks which other strategy could have helped pupils learn better.",
+     "Attach lesson forms, checklists and, where permitted, anonymised pupil work or board sketches."
+    ],
+    "ur": [
+     "خلاصہ صرف یہ بتاتا ہے کہ سبق میں کیا ہوا۔",
+     "تامل (reflection) پوچھتا ہے کہ یہ کیوں ہوا اور طلبہ کی سمجھ کے لیے اس کا کیا مطلب تھا۔",
+     "یہ بھی پوچھتا ہے کہ کون سی دوسری حکمت عملی سیکھنے میں زیادہ مدد دیتی۔",
+     "سبقی فارم، چیک لسٹ، اور اجازت ہو تو بے نام طلبہ کا کام یا بورڈ کے خاکے ساتھ لگائیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "figure",
+   "topic": 2,
+   "title": {
+    "en": "The four-stage reflective cycle",
+    "ur": "چار مرحلوں کا تاملی چکر"
+   },
+   "figure": "/img/figures/efpc-411/unit-03/fig-U3-4",
+   "caption": {
+    "en": "Describe the episode, analyse why, interpret what it means for learning, then plan what next.",
+    "ur": "واقعہ بیان کریں، وجہ کا تجزیہ کریں، سیکھنے کے لیے مطلب سمجھیں، پھر اگلا قدم طے کریں۔"
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 3,
+   "title": {
+    "en": "Topic 3.3: Recording management and assessment",
+    "ur": "موضوع 3.3: انتظام اور تشخیص کا اندراج"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 3,
+   "title": {
+    "en": "Time, behaviour and assessment",
+    "ur": "وقت، رویہ اور تشخیص"
+   },
+   "points": {
+    "en": [
+     "Track how lesson starts, material handouts and transitions protect or waste learning time.",
+     "Proactive teachers set routines and act early; reactive teachers wait, then scold or threaten.",
+     "Corporal punishment and humiliating verbal abuse are strictly prohibited.",
+     "Note informal and formal checks of learning.",
+     "Good feedback says what was done well and gives a next step, not only a tick or grade."
+    ],
+    "ur": [
+     "دیکھیں کہ سبق کا آغاز، سامان کی تقسیم اور منتقلی تعلیمی وقت بچاتی ہے یا ضائع کرتی ہے۔",
+     "پہل کار (proactive) استاد معمولات بناتا ہے؛ ردِعمل والا استاد انتظار کے بعد ڈانٹتا ہے۔",
+     "جسمانی سزا اور تذلیل آمیز زبان سختی سے ممنوع ہیں۔",
+     "سیکھنے کی غیر رسمی اور باضابطہ جانچ، دونوں درج کریں۔",
+     "اچھا تاثر (feedback) بتاتا ہے کیا صحیح تھا اور اگلا قدم کیا ہو، صرف نشان یا گریڈ نہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 3,
+   "title": {
+    "en": "Three management styles",
+    "ur": "انتظام کے تین انداز"
+   },
+   "points": {
+    "en": [
+     "Authoritative: clear rules with reasons, high standards and a firm, respectful tone.",
+     "Authoritarian: strict control, shouting and threats; pupils obey out of fear.",
+     "Permissive: few clear rules and weak routines, so lesson momentum is lost.",
+     "Silence through fear is not engagement: pupils need to feel safe to ask and make mistakes.",
+     "Compare styles and decide which routines you will use in your own classroom."
+    ],
+    "ur": [
+     "بااختیار (authoritative): واضح قواعد اور ان کی وجہ، اعلیٰ معیار، مضبوط مگر باوقار لہجہ۔",
+     "آمرانہ (authoritarian): سخت کنٹرول، ڈانٹ اور دھمکیاں؛ طلبہ خوف سے مانتے ہیں۔",
+     "غیر پابند (permissive): کم اصول اور کمزور معمولات، اس لیے تدریسی تسلسل ٹوٹتا ہے۔",
+     "خوف کی خاموشی مشغولیت نہیں: طلبہ کو سوال اور غلطی کرنے میں تحفظ محسوس ہونا چاہیے۔",
+     "انداز کا موازنہ کریں اور طے کریں کہ اپنی کلاس میں کون سے معمولات اپنائیں گے۔"
+    ]
+   }
+  },
+  {
+   "kind": "section",
+   "topic": 4,
+   "title": {
+    "en": "Topic 3.4: Completing the portfolio and reflecting",
+    "ur": "موضوع 3.4: پورٹ فولیو کی تکمیل اور تامل"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 4,
+   "title": {
+    "en": "Assemble it in order and protect identities",
+    "ur": "ترتیب سے جوڑیں اور شناخت محفوظ رکھیں"
+   },
+   "points": {
+    "en": [
+     "Put every section in the eight-part order, with an accurate, paginated table of contents.",
+     "Anonymise pupils' and teachers' names using initials or pseudonyms.",
+     "Do not include photographs showing identifiable faces of school children.",
+     "Also record teacher collaboration, respectful interaction and inclusive practice."
+    ],
+    "ur": [
+     "ہر حصہ آٹھ حصوں کی ترتیب میں رکھیں اور صفحہ نمبروں والی درست فہرست بنائیں۔",
+     "طلبہ اور اساتذہ کے نام چھپائیں: ابتدائی حروف یا فرضی نام استعمال کریں۔",
+     "بچوں کے پہچانے جا سکنے والے چہروں کی تصاویر شامل نہ کریں۔",
+     "اساتذہ کا تعاون، باوقار تعامل اور شمولیتی طریقے (inclusion) بھی درج کریں۔"
+    ]
+   }
+  },
+  {
+   "kind": "figure",
+   "topic": 4,
+   "title": {
+    "en": "From weekly reflections to the report",
+    "ur": "ہفتہ وار تامل سے رپورٹ تک"
+   },
+   "figure": "/img/figures/efpc-411/unit-03/fig-U3-7",
+   "caption": {
+    "en": "Gather the reflections, find patterns, judge strengths and gaps, then plan.",
+    "ur": "تاملات جمع کریں، نمونے تلاش کریں، خوبیوں اور کمیوں کو جانچیں، پھر منصوبہ بنائیں۔"
+   }
+  },
+  {
+   "kind": "points",
+   "topic": 4,
+   "title": {
+    "en": "Final report and action plan",
+    "ur": "حتمی رپورٹ اور عملی منصوبہ"
+   },
+   "points": {
+    "en": [
+     "The final report draws patterns from the whole fifteen-day placement.",
+     "It covers overall learning, strengths, areas to improve and an action plan.",
+     "Support each claimed strength with specific observation evidence.",
+     "A SMART target names an action, evidence of progress and a date, not just good intentions."
+    ],
+    "ur": [
+     "حتمی رپورٹ پورے پندرہ دن کی تقرری سے بنیادی نمونے سامنے لاتی ہے۔",
+     "اس میں مجموعی تعلّم، خوبیاں، بہتری کے شعبے اور عملی منصوبہ (action plan) شامل ہیں۔",
+     "ہر خوبی کے دعوے کے ساتھ مخصوص مشاہداتی ثبوت دیں۔",
+     "SMART ہدف میں اقدام، پیش رفت کا ثبوت اور تاریخ ہوتی ہے، صرف نیک ارادے نہیں۔"
+    ]
+   }
+  },
+  {
+   "kind": "summary",
+   "title": {
+    "en": "A portfolio built on evidence",
+    "ur": "شواہد پر قائم پورٹ فولیو"
+   },
+   "points": {
+    "en": [
+     "Organise selected evidence in eight ordered parts.",
+     "Record facts, then reflect: describe, analyse, interpret and plan.",
+     "Study management and feedback with pupils' dignity in view.",
+     "Finish with an honest report and a measurable action plan."
+    ],
+    "ur": [
+     "منتخب شواہد کو آٹھ ترتیب وار حصوں میں رکھیں۔",
+     "حقائق درج کریں، پھر تامل کریں: بیان، تجزیہ، تعبیر اور منصوبہ۔",
+     "انتظام اور تاثرات کو طلبہ کے وقار کو سامنے رکھ کر دیکھیں۔",
+     "دیانت دار رپورٹ اور قابلِ پیمائش عملی منصوبے پر کام مکمل کریں۔"
+    ]
+   }
+  }
+ ]
+}

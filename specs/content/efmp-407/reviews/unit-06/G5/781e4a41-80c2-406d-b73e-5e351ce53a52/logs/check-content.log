@@ -1,0 +1,22 @@
+$ npm run build:content-status && npm run check:content
+# run at 2026-12-27T22:51:17Z on HEAD 3f654d73f6a089e20dcb42c41ce4848834fb91fe
+✓ Wrote content status for 26 course(s) to static/content-status.json
+Running 14 content gates
+
+  validate:content        PASS  1.4s
+  check:pipeline-gate     PASS  52.6s
+  check:depth-gate        PASS  0.7s
+  check:figures           PASS  1.4s
+  check:svg-style         PASS  0.6s
+  check:no-em-dash        PASS  1.3s
+  check:no-answer-keys    PASS  1.0s
+  check:concept-graph     PASS  0.4s
+  check:bloom-bands       PASS  0.3s
+  check:source-floor      PASS  0.3s
+  check:licence           PASS  0.4s
+  licence:map:check       PASS  0.3s
+  check:content-status    PASS  1.0s
+  check:docs-sync         PASS  0.2s
+
+All content gates passed.
+# exit=0

@@ -11,9 +11,12 @@
  * Add --sample to work on a script the owner has not approved, for tests only: the picture then says so,
  * and sync.mjs refuses to put it on the page.
  *
- * Media lives in ~/studio-media/lectures/<key>/{raw,work,out} and never enters git; the cut list,
+ * Media lives in ~/studio-media/lectures/<key>/{raw,work,out,pictures} and never enters git; the cut list,
  * specs/studio/lectures/<key>/edit.json, does. To correct a cut by hand, change its "parts" and set
- * "locked": true on that row; align then leaves it alone. The recording is only cut, framed and
+ * "locked": true on that row; align then leaves it alone. Add "draft": true for a faulty line that a test
+ * video may use until it is recorded again. If the presenter was not in the middle of
+ * the frame, set "stand" (0 is the left edge, 1 the right), so the circle is centred on the face.
+ * "speed": 1.15 plays voice and picture faster together with the pitch kept; only at the owner's word. The recording is only cut, framed and
  * corrected for light, colour and sound (FR-5). Nothing here uploads or publishes a video. Run cut and
  * render through scripts/heavy.sh.
  */
@@ -26,7 +29,7 @@ import { fileURLToPath } from 'node:url';
 import { captionFile, toSrt } from '../pack/captions.mjs';
 import { fileSha, runOnKaggle } from '../kaggle-encode.mjs';
 import { FPS, cutList, linesWithPause, silences } from './align.mjs';
-import { lectureProps, subtitles } from './props.mjs';
+import { forSpeed, lectureProps, subtitles } from './props.mjs';
 import { load } from './script.mjs';
 import { level, measure, pictureFilters, readLoudness } from './sound.mjs';
 
@@ -39,6 +42,8 @@ const STEP = 0.05;
 const LOCAL_SECONDS = 60;
 
 const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t);
+/** A webcam file's sound can start later than its picture; this fills the gap, so both share one clock. */
+export const ON_CLOCK = 'aresample=async=1:first_pts=0';
 const readJson = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const writeJson = (f, v) => writeFileSync(f, `${JSON.stringify(v, null, 2)}\n`);
 function ffmpeg(args) {
@@ -50,11 +55,11 @@ const seconds = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-sho
 
 const frameCount = (f) => Number(execFileSync(bin('ffprobe'), ['-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], { encoding: 'utf8' }).trim());
 
-export const place = (key) => { const d = join(MEDIA, key); return { raw: join(d, 'raw'), work: join(d, 'work'), out: join(d, 'out') }; };
+export const place = (key) => { const d = join(MEDIA, key); return { raw: join(d, 'raw'), work: join(d, 'work'), out: join(d, 'out'), pictures: join(d, 'pictures') }; };
 
 /** Loudness of a file in dB, one value every STEP seconds, from its first audio track. */
 export function levels(file) {
-  const r = spawnSync(bin('ffmpeg'), ['-v', 'error', '-nostdin', '-i', file, '-map', '0:a:0', '-af', 'highpass=f=80', '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], { maxBuffer: 1 << 30 });
+  const r = spawnSync(bin('ffmpeg'), ['-v', 'error', '-nostdin', '-i', file, '-map', '0:a:0', '-af', `${ON_CLOCK},highpass=f=80`, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], { maxBuffer: 1 << 30 });
   if (r.status !== 0) throw new Error(`could not read the sound of ${basename(file)}`);
   const pcm = new Int16Array(r.stdout.buffer, r.stdout.byteOffset, r.stdout.length >> 1); const size = 16000 * STEP;
   const out = []; let peak = 0; let clipped = 0;
@@ -140,7 +145,7 @@ async function wordsOf(f, where) {
     const at = chunkPoints(f.duration, quiet);
     return at.slice(1).map((end, i) => {
       const path = join(dir, `part-${i}.mp3`);
-      ffmpeg(['-v', 'error', '-ss', String(at[i]), '-i', file, '-t', String(end - at[i]), '-map', '0:a:0', '-af', 'highpass=f=80', '-ac', '1', '-ar', '16000', '-b:a', '48k', path]);
+      ffmpeg(['-v', 'error', '-ss', String(at[i]), '-i', file, '-t', String(end - at[i]), '-map', '0:a:0', '-af', `${ON_CLOCK},highpass=f=80`, '-ac', '1', '-ar', '16000', '-b:a', '48k', path]);
       return { path, seconds: end - at[i] };
     });
   };
@@ -161,10 +166,11 @@ async function align(l, where) {
   const { rows, retake, look } = cutList(linesWithPause(l.script), heard, old?.script_sha256 === l.sha256 ? old.lines : []);
   writeJson(cutFile(l), {
     key: l.script.key, script_sha256: l.sha256, ...(l.approved ? {} : { sample: true }),
-    noise: old?.noise ?? 'light', picture: old?.picture ?? { exposure: 0, temperature: 6500 }, lines: rows, retake_lines: retake, look_at: look,
+    ...(old?.stand ? { stand: old.stand } : {}), ...(old?.speed ? { speed: old.speed } : {}), noise: old?.noise ?? 'light', picture: old?.picture ?? { exposure: 0, temperature: 6500 }, lines: rows, retake_lines: retake, look_at: look,
   });
   const twice = rows.filter((r) => r.takes > 1).map((r) => r.id);
-  console.log(`${rows.length} of ${rows.length + retake.length} lines found`);
+  const drafts = rows.filter((r) => r.draft).length;
+  console.log(`${rows.length - drafts} of ${rows.length - drafts + retake.length} lines found`);
   if (twice.length) console.log(`repeated lines, last good take used: ${twice.join(', ')}`);
   if (look.length) console.log(`check these by ear: ${look.join(', ')}`);
   for (const r of rows.filter((x) => x.freeze_s > 0.05)) console.log(`line ${r.id}: the silence was ${r.freeze_s.toFixed(1)} s short; the last picture is held`);
@@ -178,7 +184,9 @@ function readCut(l) {
   if (e.sample && l.approved) throw new Error('the cut list is from a test run; run align again');
   return e;
 }
-const digestOf = (e) => createHash('sha256').update(JSON.stringify([e.lines, e.noise, e.picture])).digest('hex');
+/** `stand` (where the face is across the frame, 0 to 1) changes the render only, not the cut. */
+const renderDigest = (e) => `${digestOf(e)}${e.stand ? `-${e.stand}` : ''}`;
+const digestOf = (e) => createHash('sha256').update(JSON.stringify([e.lines, e.noise, e.picture, ...(e.speed ? [e.speed] : [])])).digest('hex');
 
 /** Each piece is cut on its own and then joined, so a long lecture never needs much memory. */
 function cut(l, where, partial) {
@@ -190,8 +198,9 @@ function cut(l, where, partial) {
   const size = used.every((n) => files[n].height >= 1080) ? { width: 1920, height: 1080 } : { width: 1280, height: 720 };
   const full = new Set(lectureProps(l.script, e.lines).beats.filter((b) => b.layout === 'full').map((b) => b.id));
   const dir = join(where.work, 'pieces'); rmSync(dir, { recursive: true, force: true }); mkdirSync(dir, { recursive: true });
-  const names = []; let total = 0;
-  for (const r of e.lines) r.parts.forEach(([a, b], i) => {
+  const names = []; let total = 0; const speed = e.speed ?? 1;
+  if (!(speed >= 1 && speed <= 1.25)) throw new Error('speed is 1 to 1.25; faster no longer sounds like the presenter');
+  for (const r of forSpeed(e.lines, speed)) r.parts.forEach(([a, b], i) => {
     const last = i === r.parts.length - 1;
     const real = Math.round((b - a) * FPS) + (last ? Math.round((r.hold_s ?? 0) * FPS) : 0); const n = real + (last ? Math.round((r.freeze_s ?? 0) * FPS) : 0);
     const t = n / FPS; const name = String(names.length).padStart(3, '0'); total += n;
@@ -206,9 +215,10 @@ function cut(l, where, partial) {
   });
   for (const x of ['mp4', 'wav']) writeFileSync(join(dir, `${x}.txt`), names.map((n) => `file '${n}.${x}'\n`).join(''));
   const [camera, joined, voice] = ['camera.mp4', 'joined.wav', 'voice.wav'].map((n) => join(where.work, n));
-  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'mp4.txt'), '-map', '0:v', '-c', 'copy', '-movflags', '+faststart', camera]);
-  if (frameCount(camera) !== total) throw new Error(`the camera file has ${frameCount(camera)} pictures, not ${total}; the voice would drift`);
-  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'wav.txt'), '-map', '0:a', '-c', 'copy', joined]);
+  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'mp4.txt'), '-map', '0:v', ...(speed === 1 ? ['-c', 'copy'] : ['-vf', `setpts=PTS/${speed},fps=${FPS},tpad=stop=-1:stop_mode=clone`, '-frames:v', String(Math.round(total / speed)), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', '-bf', '0', '-video_track_timescale', '30000']), '-movflags', '+faststart', camera]);
+  const want = Math.round(total / speed);
+  if (frameCount(camera) !== want) throw new Error(`the camera file has ${frameCount(camera)} pictures, not ${want}; the voice would drift`);
+  ffmpeg(['-v', 'error', '-f', 'concat', '-i', join(dir, 'wav.txt'), '-map', '0:a', ...(speed === 1 ? ['-c', 'copy'] : ['-af', `atempo=${speed},apad,atrim=end=${(want / FPS).toFixed(5)}`, '-c:a', 'pcm_s16le']), joined]);
   const m = readLoudness(ffmpeg(['-i', joined, '-af', measure(e.noise), '-f', 'null', '-']));
   ffmpeg(['-v', 'error', '-i', joined, '-af', level(e.noise, m), '-c:a', 'pcm_s16le', voice]);
   rmSync(dir, { recursive: true, force: true }); rmSync(joined, { force: true });
@@ -216,13 +226,20 @@ function cut(l, where, partial) {
   console.log(`camera ${seconds(camera).toFixed(2)} s, voice ${seconds(voice).toFixed(2)} s, loudness ${m.input_i} to -16 LUFS`);
 }
 
+/** The picture on disk must be the one the owner approved with the script. */
+export function checkPicture(file, sha256) {
+  if (!existsSync(file)) throw new Error(`no picture ${file}`);
+  if (createHash('sha256').update(readFileSync(file)).digest('hex') !== sha256) throw new Error(`${basename(file)} is not the approved picture; record its new hash in the script and ask again`);
+}
+
 /** The folder Remotion serves: the site's own fonts and logo, and the camera file. */
-function stage(dir, camera) {
+function stage(dir, camera, pictures = {}, from = '') {
   rmSync(dir, { recursive: true, force: true });
-  for (const d of ['fonts', 'kit']) mkdirSync(join(dir, d), { recursive: true });
+  for (const d of ['fonts', 'kit', 'pictures']) mkdirSync(join(dir, d), { recursive: true });
   for (const f of ['NotoNastaliqUrdu-Regular.woff2', 'Nunito-latin-variable.woff2']) copyFileSync(join(ROOT, 'static', 'fonts', f), join(dir, 'fonts', f));
   copyFileSync(join(ROOT, 'static', 'img', 'kit', 'horizontal-reverse.svg'), join(dir, 'kit', 'horizontal-reverse.svg'));
   if (camera) copyFileSync(camera, join(dir, 'camera.mp4'));
+  for (const [name, p] of Object.entries(pictures)) { checkPicture(join(from, name), p.sha256); copyFileSync(join(from, name), join(dir, 'pictures', name)); }
 }
 
 /** Everything the Kaggle kernel needs in one file. Not named .tar: Kaggle unpacks archives itself. */
@@ -242,11 +259,11 @@ function bundle(where, props) {
 async function render(l, where, { from, to }) {
   const e = readCut(l); const done = join(where.work, 'cut.json');
   if (!existsSync(done) || readJson(done).digest !== digestOf(e)) throw new Error('the cut list changed; run cut again');
-  const props = lectureProps(l.script, e.lines, { camera: 'camera.mp4', sample: !!e.sample });
+  const props = lectureProps(l.script, e.lines, { camera: 'camera.mp4', sample: !!e.sample, stand: e.stand, speed: e.speed });
   const part = from !== undefined || to !== undefined; const a = Math.max(0, from ?? 0); const b = Math.min(props.duration_s, to ?? props.duration_s);
   if (!(b > a)) throw new Error('--to must be after --from');
   mkdirSync(where.out, { recursive: true });
-  const pub = join(where.work, 'public'); stage(pub, join(where.work, 'camera.mp4'));
+  const pub = join(where.work, 'public'); stage(pub, join(where.work, 'camera.mp4'), l.script.pictures, where.pictures);
   const silent = join(where.work, 'silent.mp4');
   if (b - a <= LOCAL_SECONDS) {
     const pf = join(where.work, 'props.json'); writeJson(pf, props);
@@ -265,8 +282,8 @@ async function render(l, where, { from, to }) {
   rmSync(silent, { force: true });
   if (!part) {
     ffmpeg(['-v', 'error', '-i', master, '-vf', 'scale=-2:480', '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', '900k', '-bufsize', '1800k', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', join(where.out, 'preview.mp4')]);
-    writeFileSync(join(where.out, 'captions.ur.srt'), toSrt(subtitles(l.script, e.lines)));
-    writeJson(join(where.out, 'render.json'), { key: l.script.key, sample: !!e.sample, digest: digestOf(e), master_sha256: await fileSha(master), preview_sha256: await fileSha(join(where.out, 'preview.mp4')) });
+    writeFileSync(join(where.out, 'captions.ur.srt'), toSrt(subtitles(l.script, e.lines, e.speed)));
+    writeJson(join(where.out, 'render.json'), { key: l.script.key, sample: !!e.sample, digest: renderDigest(e), master_sha256: await fileSha(master), preview_sha256: await fileSha(join(where.out, 'preview.mp4')) });
   }
   console.log(`${master} (${seconds(master).toFixed(1)} s)`);
 }
@@ -279,7 +296,7 @@ function status(l, where) {
   if (!e || e.sample || e.script_sha256 !== l.sha256) return `edit.mjs align ${k}`;
   if (e.retake_lines.length) return `sync.mjs checks ${k}, then wait for lines ${e.retake_lines.join(', ')}`;
   if (c?.digest !== digestOf(e)) return `heavy.sh edit.mjs cut ${k}`;
-  if (r?.digest !== digestOf(e)) return `heavy.sh edit.mjs render ${k}`;
+  if (r?.digest !== renderDigest(e)) return `heavy.sh edit.mjs render ${k}`;
   return `sync.mjs preview ${k} ${join(where.out, 'preview.mp4')} --round <n>`;
 }
 

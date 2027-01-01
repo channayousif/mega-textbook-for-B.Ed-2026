@@ -42,7 +42,7 @@ revise to the note. Never record an approval no brief names.
 
 1. **Intake.** `node scripts/media/pack/intake.mjs <course> <unit> <topic>`. Prefer topics that passed
    G3: the disclosure line says the content was written and reviewed by faculty.
-2. **Angle.** Write `angle.md` with `specs/studio/prompts/pack/angle.md`.
+2. **Angle.** Choose the moment, object and titles with the `youtube-performance` skill. Write `angle.md` with `specs/studio/prompts/pack/angle.md`.
 3. **Script.** Write `script.md` with `specs/studio/prompts/pack/script.md` (front matter: titles,
    summary, tags, thumbnail text, pinned comment, platform captions). Blocks tagged
    `[SHORT-CANDIDATE] hook: ...`; skits use the cast (`specs/studio/characters/`) at most 15 words a
@@ -84,7 +84,8 @@ revise to the note. Never record an approval no brief names.
    - Subtitles: English SRT from `captions.mjs`; Urdu and 2-4 more with
      `specs/studio/prompts/pack/translate.md`, marked `draft` until a fluent reader checks them.
    - Set `"uses_elevenlabs": true` in metadata when ElevenLabs audio is used (adds the credit line).
-10. **QA (owner).** The checklist on the console; `qa.json` `{ "verdict": "pass", ... }`.
+10. **QA (owner).** The owner watches the lesson and the Shorts on the Decisions page (`preview.mjs next` puts private copies there)
+    and approves or sends back. Only `preview.mjs pass` writes `qa.json`, for exactly the files the owner watched.
 11. **Publish.**
     - `metadata.mjs youtube metadata.json --kind longform|short` gives the youtube-uploader payloads.
       Upload **private**, set the thumbnail. `youtube.mjs upload-done` puts the lesson and each Short

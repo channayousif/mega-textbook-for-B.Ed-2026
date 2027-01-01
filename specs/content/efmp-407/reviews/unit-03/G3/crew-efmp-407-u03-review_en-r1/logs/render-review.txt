@@ -1,0 +1,105 @@
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+### render-inspect  EFMP-407 Unit 3
+### route: /semester-3/efmp-407/unit-03  pages: 5  placed figures: 6
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-27T15:23:31.414Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-03/fig-U3-7.webp natural=1376x768 shown=true loading=lazy alt="Student teachers and their mentor in a Sindh classroom examine sustainability projects con"
+   heading order: no skipped levels
+
+-- topic-01: headings=17 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=3 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-03/fig-U3-1.svg natural=225x150 shown=true loading=lazy alt="Table grouping the 17 Sustainable Development Goals across the five Ps framework: People, "
+   img /img/figures/efmp-407/unit-03/fig-U3-1.dark.svg natural=0x0 shown=false loading=lazy alt="Table grouping the 17 Sustainable Development Goals across the five Ps framework: People, "
+   img /img/figures/efmp-407/unit-03/fig-U3-2.svg natural=234x150 shown=true loading=lazy alt="Concept map of SDG Target 4.7 showing the central target linked to its six thematic strand"
+   img /img/figures/efmp-407/unit-03/fig-U3-2.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map of SDG Target 4.7 showing the central target linked to its six thematic strand"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.1007/s11625-018-0627-5 | https://doi.org/10.1080/14767724.2021.1889361 | https://unesdoc.unesco.org/ark:/48223/pf0000247444
+
+-- topic-02: headings=16 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-03/fig-U3-3.svg natural=234x150 shown=true loading=lazy alt="Diagram illustrating the multi-level governance cascade of Pakistan's National SDG Framewo"
+   img /img/figures/efmp-407/unit-03/fig-U3-3.dark.svg natural=0x0 shown=false loading=lazy alt="Diagram illustrating the multi-level governance cascade of Pakistan's National SDG Framewo"
+   img /img/figures/efmp-407/unit-03/fig-U3-4.svg natural=234x150 shown=true loading=lazy alt="Table displaying selected priority Sustainable Development Goals in Pakistan and actionabl"
+   img /img/figures/efmp-407/unit-03/fig-U3-4.dark.svg natural=0x0 shown=false loading=lazy alt="Table displaying selected priority Sustainable Development Goals in Pakistan and actionabl"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://unesdoc.unesco.org/ark:/48223/pf0000247444
+
+-- topic-03: headings=17 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=4 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-407/unit-03/fig-U3-5.svg natural=234x150 shown=true loading=lazy alt="Concept map showing the cognitive, socio-emotional, and behavioural domains of global citi"
+   img /img/figures/efmp-407/unit-03/fig-U3-5.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map showing the cognitive, socio-emotional, and behavioural domains of global citi"
+   img /img/figures/efmp-407/unit-03/fig-U3-6.svg natural=234x150 shown=true loading=lazy alt="Table outlining global citizenship education classroom activities, objectives, and pedagog"
+   img /img/figures/efmp-407/unit-03/fig-U3-6.dark.svg natural=0x0 shown=false loading=lazy alt="Table outlining global citizenship education classroom activities, objectives, and pedagog"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.1007/978-3-030-44617-8 | https://doi.org/10.1080/14767724.2021.1889361 | https://unesdoc.unesco.org/ark:/48223/pf0000232993 | https://unesdoc.unesco.org/ark:/48223/pf0000247444
+
+-- unit-assessment: headings=7 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=1 figures=2 spill=8
+   table[0] client=328 scroll=534 fits=false lastHeader="Exemplary (3 marks)" scroller=TABLE. (client=328 scroll=534 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=2 spill=8
+   table[0] client=328 scroll=595 fits=false lastHeader="Exemplary (3 marks)" scroller=TABLE. (client=328 scroll=595 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- topic-03: docHorizontalOverflow=0px tables=1 figures=2 spill=8
+   table[0] client=328 scroll=580 fits=false lastHeader="Exemplary (3 marks)" scroller=TABLE. (client=328 scroll=580 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   figure[0] .figure client=275 scroll=275 scroller=none
+   figure[1] .figure client=328 scroll=328 scroller=none
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/efmp-407/unit-03/fig-U3-7.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=4 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/efmp-407/unit-03/fig-U3-1.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-2.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=4 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/efmp-407/unit-03/fig-U3-3.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-4.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=4 answerHeadings=["Mini-rubric​"]
+   printfig /img/figures/efmp-407/unit-03/fig-U3-5.svg w=709 right=754 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-5.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-6.svg w=762 right=778 fits
+   printfig /img/figures/efmp-407/unit-03/fig-U3-6.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U3-1.light [table] viewBox=780x520 texts=26 wordmark@x=663.7 -> clean
+   fig-U3-1.dark [table] viewBox=780x520 texts=26 wordmark@x=663.7 -> clean
+   fig-U3-2.light [concept-map] viewBox=780x500 texts=15 wordmark@x=663.7 -> clean
+   fig-U3-2.dark [concept-map] viewBox=780x500 texts=15 wordmark@x=663.7 -> clean
+   fig-U3-3.light [diagram] viewBox=780x500 texts=8 wordmark@x=663.7 -> clean
+   fig-U3-3.dark [diagram] viewBox=780x500 texts=8 wordmark@x=663.7 -> clean
+   fig-U3-4.light [table] viewBox=780x500 texts=20 wordmark@x=663.7 -> clean
+   fig-U3-4.dark [table] viewBox=780x500 texts=20 wordmark@x=663.7 -> clean
+   fig-U3-5.light [concept-map] viewBox=780x500 texts=13 wordmark@x=663.7 -> clean
+   fig-U3-5.dark [concept-map] viewBox=780x500 texts=13 wordmark@x=663.7 -> clean
+   fig-U3-6.light [table] viewBox=780x500 texts=18 wordmark@x=663.7 -> clean
+   fig-U3-6.dark [table] viewBox=780x500 texts=18 wordmark@x=663.7 -> clean
+
+### finished: 2026-12-27T15:24:13.719Z
+### defects: 0
+
+Artifacts: /home/a2ahs/crew-wt/efmp-407-u03-review_en-r1/specs/content/efmp-407/reviews/unit-03/G3/crew-efmp-407-u03-review_en-r1/render
+exit_code=0

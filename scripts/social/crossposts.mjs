@@ -14,6 +14,9 @@
 //     Facebook Reels, TikTok and LinkedIn. A platform the teaser ledger already records is done.
 //   - Study Studio videos that are public or placed (specs/studio/<course>/media-unit-NN.json) are
 //     landscape lessons, so they go to Facebook (Page video) and LinkedIn.
+//     A lecture's own `crew publish` is its yes here too (Feature 041, FR-20); `postLecture` posts it.
+//   - licence lectures that are public (published_at in specs/studio/lectures/<key>/youtube.json) go to Facebook
+//     and LinkedIn; their Shorts (shorts.json) go to all four platforms.
 //   - content pack lessons and Shorts listed in a pack's links.json go out the same way.
 // TikTok's API only saves an inbox draft: the owner taps Post in the app.
 //
@@ -27,6 +30,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFile
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { lectureCaption, outFile, publishedLectures } from '../media/lecture/youtube-package.mjs';
+import { withLock } from '../media/ledger.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE = 'https://textbook.com.pk';
@@ -34,7 +39,7 @@ export const STATE_FILE = () => process.env.CROSSPOSTS_FILE || join(homedir(), '
 export const GAP_MS = 5 * 3600e3; // owner, 2026-12-12: at least five hours between posts on a platform
 export const SHORT_PLATFORMS = ['instagram', 'facebook', 'tiktok', 'linkedin'];
 export const LESSON_PLATFORMS = ['facebook', 'linkedin'];
-export const KEY_RE = /^(teaser|studio|pack):[a-z0-9#:-]+$/i;
+export const KEY_RE = /^(teaser|studio|pack|lecture):[a-z0-9#:-]+$/i;
 const MAX_TRIES = 3;
 const home = (p) => String(p ?? '').replace(/^~(?=\/)/, homedir());
 const readJson = (f, fallback) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return fallback; } };
@@ -58,11 +63,43 @@ export function videoCaption({ title, code, courseTitle, unit, youtubeId, url, l
   ].join('\n\n');
 }
 
+/** A public lecture and its public Shorts as cross-post candidates. Pure apart from `exists`. */
+export function lectureCandidates({ key, lang, yt, script, shorts = [] }, exists = existsSync) {
+  const base = { done: [], course: 'LICENCE', locale: lang };
+  const own = { ...base, key: `lecture:${key}-${lang}`, kind: 'lesson', vertical: false, platforms: LESSON_PLATFORMS, file: outFile(key, 'master.mp4'), youtube_id: yt.youtube_id, title: script.title_ur, caption: lectureCaption({ yt, script }) };
+  const cut = shorts.filter((s) => s.youtube_id && s.published_at).map((s) => ({ ...base, key: `lecture:${key}-${s.id}-${lang}`, kind: 'short', vertical: true, platforms: SHORT_PLATFORMS,
+    file: outFile(key, `${s.id}.mp4`), youtube_id: s.youtube_id, title: s.title, caption: lectureCaption({ yt, script }, `${s.title}\nYouTube: https://youtu.be/${yt.youtube_id}`) }));
+  return [own, ...cut].filter((c) => exists(c.file));
+}
+
+/**
+ * The cross-posts of a lecture that has just turned public (Feature 041, FR-20). The owner's `crew publish lecture-...`
+ * showed exactly this caption, so it is the yes for these posts too; `approved()` throws when that yes is missing or
+ * the texts changed. Only this lecture is posted. A platform that must wait goes out later from the crew tick.
+ */
+export async function postLecture(p, { approved, file = STATE_FILE(), post = run, exists = existsSync } = {}) {
+  approved();
+  const c = lectureCandidates(p, exists)[0];
+  if (!c) return `no video file for ${p.key} on this host; not posted`;
+  const at = new Date().toISOString();
+  const it = change((s) => {
+    const next = syncState(s, [c], at); const cur = next.items[c.key];
+    return cur.state === 'proposed' && cur.caption === c.caption ? decide(next, c.key, 'approve', { via: 'crew publish', now: at }) : next;
+  }, file).items[c.key];
+  if (it.state === 'rejected') return `the owner rejected the cross-posts${it.note ? ` (${it.note})` : ''}; nothing posted`;
+  const said = [];
+  if (it.state === 'approved') for (let i = 0; i < c.platforms.length; i += 1) said.push(await post({ key: c.key }));
+  const now = readState(file).items[c.key];
+  const line = Object.entries(now.platforms).map(([name, s]) => `${name} ${s.state}${s.url ? ` ${s.url}` : ''}`).join(', ');
+  if (Object.values(now.platforms).some((s) => s.state === 'failed')) throw new Error(`${line}. ${said.join(' | ')}`);
+  return `${line}${Object.values(now.platforms).some((s) => s.state === 'waiting') ? `. The rest goes out from the crew tick (${said.at(-1)})` : ''}`;
+}
+
 /**
  * Every video that may be cross-posted, from the repository ledgers. Pure apart from `exists`.
  * @returns {{key, kind, vertical, platforms, done, file, youtube_id, title, caption, course, locale}[]}
  */
-export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], courses = [], teaserMeta = () => null, exists = existsSync }) {
+export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], lectures = [], courses = [], teaserMeta = () => null, exists = existsSync }) {
   const course = (code) => courses.find((c) => c.code === code) ?? {};
   const out = [];
   for (const t of teasers) {
@@ -102,6 +139,7 @@ export function candidatesFrom({ teasers = [], studioLedgers = [], packs = [], c
         caption: videoCaption({ title, code, courseTitle: c.title_en ?? '', unit: p.unit, youtubeId: yid, url, locale: 'en' }) });
     }
   }
+  for (const l of lectures) out.push(...lectureCandidates(l, exists));
   return out.filter((x) => KEY_RE.test(x.key) && x.platforms.some((pl) => !x.done.includes(pl)));
 }
 
@@ -131,15 +169,15 @@ export function decide(state, key, verdict, { note = '', via = 'cli', now }) {
 /**
  * The next post to make: the oldest approved video with a platform still waiting whose last post
  * (any cross-post, or `lastPost(platform)` from pacing, which includes the daily cards) is at least
- * GAP_MS ago. Pure.
+ * GAP_MS ago. With `key`, only that video. Pure.
  */
-export function nextPost(state, nowMs, lastPost = () => 0) {
+export function nextPost(state, nowMs, lastPost = () => 0, key = null) {
   const posted = {};
   for (const it of Object.values(state.items ?? {})) for (const [p, s] of Object.entries(it.platforms ?? {})) {
     if (s.at && ['posted', 'draft'].includes(s.state)) posted[p] = Math.max(posted[p] ?? 0, Date.parse(s.at) || 0);
   }
   const ready = (p) => nowMs - Math.max(posted[p] ?? 0, lastPost(p) ?? 0) >= GAP_MS;
-  const approved = Object.values(state.items ?? {}).filter((i) => i.state === 'approved').sort((a, b) => String(a.decided_at).localeCompare(String(b.decided_at)));
+  const approved = Object.values(state.items ?? {}).filter((i) => i.state === 'approved' && (!key || i.key === key)).sort((a, b) => String(a.decided_at).localeCompare(String(b.decided_at)));
   for (const it of approved) {
     for (const p of it.platforms ? Object.keys(it.platforms) : []) {
       const s = it.platforms[p];
@@ -157,6 +195,17 @@ function saveState(s, file = STATE_FILE()) {
   writeFileSync(`${file}.tmp`, JSON.stringify(s, null, 1) + '\n');
   renameSync(`${file}.tmp`, file);
 }
+/** Read, change and save in one step: the crew tick and a publish-day run may work on the queue at the same time. */
+function change(fn, file = STATE_FILE()) {
+  mkdirSync(dirname(file), { recursive: true });
+  return withLock(file, () => { const s = fn(readState(file)); saveState(s, file); return s; });
+}
+/** Record what happened on one platform, on the queue as it stands now. */
+const settle = (key, platform, s) => change((st) => {
+  const it = st.items[key]; it.platforms[platform] = s;
+  if (Object.values(it.platforms).every((x) => ['posted', 'draft', 'skipped'].includes(x.state))) it.state = 'done';
+  return st;
+});
 
 export function courses() {
   const c = readJson(join(ROOT, 'catalog', 'courses.json'), { semesters: [] });
@@ -185,7 +234,8 @@ export async function repoCandidates() {
   }
   const { socialMeta, loadScript } = await import('../notebook-studio/teaser.mjs');
   const teaserMeta = (t) => { try { return socialMeta(loadScript(t.id), t.locale, 'instagram'); } catch { return null; } };
-  return candidatesFrom({ teasers, studioLedgers, packs, courses: courses(), teaserMeta });
+  const lectures = publishedLectures().map((l) => ({ ...l, shorts: readJson(join(sd, 'lectures', l.key, 'shorts.json'), {}).shorts ?? [] }));
+  return candidatesFrom({ teasers, studioLedgers, packs, lectures, courses: courses(), teaserMeta });
 }
 
 async function lastPacedPost(platform) {
@@ -194,12 +244,12 @@ async function lastPacedPost(platform) {
   return ev.length ? Math.max(...ev.map((e) => Number(e.at) || Date.parse(e.at) || 0)) : 0;
 }
 
-/** Post at most one platform of one approved video. */
-export async function run({ dry = false, now = Date.now() } = {}) {
+/** Post at most one platform of one approved video; with `key`, of that video only. */
+export async function run({ dry = false, now = Date.now(), key = null } = {}) {
   const state = readState();
   const last = {};
   for (const p of SHORT_PLATFORMS) last[p] = await lastPacedPost(p);
-  const next = nextPost(state, now, (p) => last[p]);
+  const next = nextPost(state, now, (p) => last[p], key);
   if (!next) return 'crossposts: nothing due (no approved video, or every platform posted within 5 h)';
   const it = state.items[next.key];
   if (dry) return `[dry-run] would post ${next.key} to ${next.platform}`;
@@ -208,16 +258,15 @@ export async function run({ dry = false, now = Date.now() } = {}) {
   const id = actions.actionId('crosspost', `${next.key}:${next.platform}`);
   const prev = actions.get(id);
   if (prev?.state === 'intent') return `crossposts: ${next.key} on ${next.platform} has an unsettled earlier attempt (${prev.at}); check ${next.platform}, then settle ${id}`;
-  if (prev?.state === 'done') { it.platforms[next.platform] = { state: 'posted', ...prev.outcome, at: prev.doneAt }; saveState(state); return `crossposts: ${next.key} was already on ${next.platform}`; }
+  if (prev?.state === 'done') { settle(next.key, next.platform, { state: 'posted', ...prev.outcome, at: prev.doneAt }); return `crossposts: ${next.key} was already on ${next.platform}`; }
   // Social pacing first (media hours, caps): a hold writes no intent.
   try { await paceSocial(next.platform); } catch (e) { return `crossposts: ${next.platform} held: ${e.message}`; }
   const a = actions.begin('crosspost', `${next.key}:${next.platform}`, { key: next.key, platform: next.platform });
+  if (a.state !== 'new') return `crossposts: ${next.key} on ${next.platform} is being posted by another run`;
   try {
     const r = await postVideo(next.platform, it.file, { caption: it.caption, title: it.title, vertical: it.vertical });
     actions.finish(a.id, { post_id: r.post_id ?? null, url: r.url ?? null });
-    it.platforms[next.platform] = { state: r.state, post_id: r.post_id ?? null, url: r.url ?? null, at: new Date().toISOString() };
-    if (Object.values(it.platforms).every((s) => ['posted', 'draft', 'skipped'].includes(s.state))) it.state = 'done';
-    saveState(state);
+    settle(next.key, next.platform, { state: r.state, post_id: r.post_id ?? null, url: r.url ?? null, at: new Date().toISOString() });
     return `crossposts: ${next.key} -> ${next.platform} ${r.state}${r.url ? ` ${r.url}` : ''}${r.state === 'draft' ? ' (TikTok inbox draft: post it from the app)' : ''}`;
   } catch (e) {
     // An error the platform returned before anything was posted is safe to retry; anything else
@@ -225,8 +274,7 @@ export async function run({ dry = false, now = Date.now() } = {}) {
     const refused = / -> [45]\d\d /.test(e.message) || /takes vertical|unknown platform|not signed in/.test(e.message);
     if (refused) actions.abandon(a.id, e.message);
     const s = it.platforms[next.platform];
-    it.platforms[next.platform] = { ...s, state: 'failed', tries: (s.tries ?? 0) + 1, error: e.message.slice(0, 300), at_failed: new Date().toISOString() };
-    saveState(state);
+    settle(next.key, next.platform, { ...s, state: 'failed', tries: (s.tries ?? 0) + 1, error: e.message.slice(0, 300), at_failed: new Date().toISOString() });
     return `crossposts: ${next.key} -> ${next.platform} failed: ${e.message.slice(0, 200)}${refused ? '' : ' (outcome unknown: check the platform)'}`;
   }
 }
@@ -242,16 +290,20 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const now = new Date().toISOString();
   try {
     if (cmd === 'sync') {
-      const before = readState(); const after = syncState(before, await repoCandidates(), now); saveState(after);
+      const cands = await repoCandidates(); const before = readState(); const after = change((s) => syncState(s, cands, now));
       const n = Object.keys(after.items).length - Object.keys(before.items ?? {}).length;
       console.log(`crossposts: ${n} new, ${proposed(after).length} waiting for the owner`);
     } else if (cmd === 'list') {
       for (const i of Object.values(readState().items)) if (process.argv.includes('--all') || i.state !== 'done') console.log(`${i.state.padEnd(9)} ${i.key} ${Object.entries(i.platforms).map(([p, s]) => `${p}:${s.state}`).join(' ')}`);
     } else if (cmd === 'approve' || cmd === 'reject') {
       if (!KEY_RE.test(key ?? '')) throw new Error('give a cross-post key (see list)');
-      saveState(decide(readState(), key, cmd, { note: rest.filter((x, i) => rest[i - 1] !== '--via' && x !== '--via').join(' '), via: opt('--via') ?? 'cli', now }));
+      change((s) => decide(s, key, cmd, { note: rest.filter((x, i) => rest[i - 1] !== '--via' && x !== '--via').join(' '), via: opt('--via') ?? 'cli', now }));
       console.log(cmd === 'approve' ? `approved ${key}: posted one platform at a time, at least 5 h apart` : `rejected ${key}`);
+    } else if (cmd === 'drafts-done') {
+      let n = 0;
+      change((s) => { for (const i of Object.values(s.items)) { const t = i.platforms?.tiktok; if (t?.state === 'draft' && !t.cleared_at) { t.cleared_at = now; n += 1; } } return s; });
+      console.log(`cleared ${n} TikTok draft(s) from the list; nothing was posted`);
     } else if (cmd === 'run') console.log(await run({ dry: process.argv.includes('--dry-run') }));
-    else throw new Error('usage: crossposts.mjs sync | list [--all] | approve <key> | reject <key> <note> | run [--dry-run]');
+    else throw new Error('usage: crossposts.mjs sync | list [--all] | approve <key> | reject <key> <note> | drafts-done | run [--dry-run]');
   } catch (e) { console.error(`crossposts: ${e.message}`); process.exit(1); }
 }

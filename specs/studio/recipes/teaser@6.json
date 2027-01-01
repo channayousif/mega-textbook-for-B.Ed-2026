@@ -1,0 +1,177 @@
+{
+ "name": "teaser",
+ "version": 6,
+ "description": "Recipe v6 (candidate, 2026-12-27; teaser@5 stays the default until the owner compares them): one object, one place. Same length, hook, captions, circle shots and subscribe ask as teaser@5. New: the script names one real place and one everyday object (scene), the builder repeats the place word for word in every shot, the object is in shot 1 and at least half the shots, every shot states an exact count and an end frame, and QG0 refuses props that invite writing (sheets, sticky notes, posters, cards), which belong in a circle shot with a real screenshot. Why: the two most watched Shorts follow this shape, and EFMP-409 needed no retake.",
+ "shots": [
+  8,
+  10
+ ],
+ "model": "veo_lite",
+ "mode": "t2v",
+ "aspect": "9:16",
+ "word_budget": {
+  "en": 18,
+  "ur": 18
+ },
+ "speed": 1.4,
+ "min_seconds": 40,
+ "max_seconds": 60,
+ "enforce_max_seconds": true,
+ "presenter_shots": [
+  1
+ ],
+ "final_shot_presenter": true,
+ "camera_move_shots": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "beats": [
+  {
+   "shot": 1,
+   "beat": "hook"
+  },
+  {
+   "shot": 2,
+   "beat": "value"
+  },
+  {
+   "shot": 3,
+   "beat": "value"
+  },
+  {
+   "shot": 4,
+   "beat": "value"
+  },
+  {
+   "shot": 5,
+   "beat": "value"
+  },
+  {
+   "shot": 6,
+   "beat": "value"
+  },
+  {
+   "shot": 7,
+   "beat": "value"
+  },
+  {
+   "shot": 8,
+   "beat": "value"
+  },
+  {
+   "shot": 9,
+   "beat": "value"
+  },
+  {
+   "shot": 10,
+   "beat": "value"
+  }
+ ],
+ "brand_in_narration": false,
+ "brand_words": [
+  "\\btextbook\\b",
+  "dot\\s?com",
+  "\\.pk\\b",
+  "\\bsubscribe\\b",
+  "\\bfollow\\b",
+  "link in bio",
+  "free course",
+  "\\bchannel\\b",
+  "\\bsign ?up\\b",
+  "\\benroll\\b",
+  "ٹیکسٹ ?بک",
+  "ڈاٹ ?کام",
+  "ڈاٹ ?پی ?کے",
+  "سبسکرائب",
+  "چینل",
+  "مفت",
+  "فالو",
+  "ویب ?سائٹ",
+  "لنک نیچے"
+ ],
+ "branding": {
+  "end_card_seconds": 3,
+  "pill": {
+   "style": "logo",
+   "text": {
+    "ur": "textbook ڈاٹ کام",
+    "en": "textbook.com.pk"
+   },
+   "windows": [
+    0.15,
+    0.5,
+    0.8
+   ],
+   "show_seconds": 2.2
+  }
+ },
+ "presenter": {
+  "description": "a confident young Pakistani teacher in modest dress",
+  "entity_id": null,
+  "voice": null
+ },
+ "prompt": {
+  "head": "Vertical portrait video, 8 seconds, full frame edge to edge, no letterbox or black bars. ",
+  "presenter": " The presenter looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and unhurried but lively: \"{line}\"",
+  "voice_over": " An unseen woman narrator teaches one idea over the action as a voice-over only, in clear classroom Urdu with a lively, quick delivery; nobody on screen speaks: \"{line}\"",
+  "tail": " Upbeat pace, crisp warm daylight, natural skin and true colours, a clean finished picture from edge to edge. Modest dress. No camera interface, viewfinder marks, frame guides or recording indicators. No on-screen text, captions, letters, logos or watermarks; every wall, board, page and screen is plain.",
+  "pip": " The presenter fills the frame from head and shoulders up, centred, looks straight into the camera and teaches one idea out loud in clear classroom Urdu, warm and lively: \"{line}\" Behind her only a plain, softly blurred classroom wall."
+ },
+ "hook": {
+  "max_words": 8,
+  "text_words": [
+   3,
+   6
+  ]
+ },
+ "pip": {
+  "max_shots": 4
+ },
+ "captions": {
+  "style": "kinetic",
+  "script": "roman"
+ },
+ "ask": {
+  "words": [
+   "\\bsubscribe\\b",
+   "سبسکرائب"
+  ],
+  "allowed_brand_words": [
+   "\\bsubscribe\\b",
+   "سبسکرائب"
+  ],
+  "require_in_last_shot": true,
+  "max_words": 14
+ },
+ "comment_question": true,
+ "scene": {
+  "required": true,
+  "object_min_share": 0.5,
+  "cast_must_say": {
+   "teacher": "dupatta covering her hair"
+  }
+ },
+ "shot_spec": {
+  "required": true
+ },
+ "refuse_in_visual": [
+  {
+   "words": "\\b(sticky notes?|(grid|answer|question|blank|plain|unmarked) (sheets?|papers?)|worksheets?|test papers?|essays?|scripts)\\b",
+   "why": "paper that fills the frame comes back with invented writing; show the real page in a circle shot (layout pip)"
+  },
+  {
+   "words": "\\b(posters?|notice[- ]?boards?|placards?|sign ?boards?|banners?|charts?|newspapers?|flash ?cards?|(red|yellow|green|blank|plain) cards?)\\b",
+   "why": "a surface made for lettering comes back lettered; use an object that carries no words"
+  },
+  {
+   "words": "\\b(cinematic|viewfinder|camcorder|recording|footage|9:16)\\b",
+   "why": "filming words describe equipment, not the scene, and give an average look; say what is in the frame"
+  }
+ ]
+}

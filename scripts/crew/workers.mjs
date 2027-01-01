@@ -84,6 +84,26 @@ export function qwenRouting(stage, env = process.env) {
   return env[`CREW_QWEN_MODEL_${key}`] || env.CREW_QWEN_MODEL || QWEN_ROUTING[stage] || QWEN_ROUTING.default;
 }
 
+/**
+ * The `claude_crew` worker's LongCat model per stage (owner, 2026-12-25): LongCat-2.5 where judgement
+ * dominates, LongCat-2.6-Flash-Preview (0.5x usage against the 5M daily token quota) for the
+ * brief-following chores. The judgement set is QWEN_ROUTING's max tier, so both workers agree on what
+ * counts as judgement work and a stage added there follows here. A stage not listed uses `default`.
+ * Override one stage without a code change: CREW_CLAUDE_CREW_MODEL_<STAGE>=LongCat-2.5 (stage name
+ * upper-cased). CREW_CLAUDE_CREW_MODEL overrides every stage; a per-stage value overrides it.
+ */
+export const CLAUDE_CREW_FULL = 'LongCat-2.5';
+export const CLAUDE_CREW_LIGHT = 'LongCat-2.6-Flash-Preview';
+export const CLAUDE_CREW_ROUTING = Object.fromEntries(
+  Object.entries(QWEN_ROUTING).map(([stage, model]) => [stage, stage !== 'default' && model === 'qwen4-max' ? CLAUDE_CREW_FULL : CLAUDE_CREW_LIGHT]),
+);
+
+export function claudeCrewRouting(stage, env = process.env) {
+  const key = String(stage || '').toUpperCase();
+  // Max mode (maxmode.mjs) uses the per-stage table, so the global one-model override does not apply.
+  return env[`CREW_CLAUDE_CREW_MODEL_${key}`] || (env.CREW_MAX_MODE === '1' ? '' : env.CREW_CLAUDE_CREW_MODEL) || CLAUDE_CREW_ROUTING[stage] || CLAUDE_CREW_ROUTING.default;
+}
+
 /** `family` is the model family; review stages never use the author's family. */
 /**
  * Least privilege for tools (Feature 040, FR-010, #1099): the YouTube, Flow and NotebookLM MCP
@@ -150,7 +170,7 @@ export const WORKERS = {
   claude_crew: {
     family: 'longcat',
     maxConcurrent: 2,
-    cmd: (prompt, stage) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions', ...denyArgs(stage)]],
+    cmd: (prompt, stage) => ['claude-crew', ['-p', prompt, '--dangerously-skip-permissions', '--model', claudeCrewRouting(stage), ...denyArgs(stage)]],
   },
   // Qwen Code on the owner's Alibaba ModelStudio token plan (ADR-0030 amendment 2026-11-30). `--yolo`
   // is required, not a shortcut: a headless text run under auto or ask-permissions drops the shell,
@@ -170,10 +190,12 @@ export const WORKERS = {
   // free-limit error reach the log (without it the CLI retries silently and the job looks hung).
   // QUOTA POOLS: the free models share ONE unpublished usage limit (a third-party test on 2026-10-23: every
   // free model answered "Free usage limit reached" at once, and switching models did not help), so
-  // rotating through free models adds no capacity. The one exception is SubQ Savant, which the docs give
-  // "its own daily request limit". So there are exactly two workers, each its own health and cooldown:
-  // `opencode` on the shared pool (DeepSeek V4.1 Flash, zero retention, no training) and `opencode_subq`
-  // on the separate one. Only models whose terms do not train on prompts are allowed (OPENCODE_ALLOWED);
+  // rotating through free models adds no capacity. The one exception was SubQ Savant, which the docs gave
+  // "its own daily request limit"; Opencode retired it (2026-W52 M1, digest 2026-12-25 C1), so the subq
+  // lane now runs hy4-flash-free on the shared pool. The two workers remain because each still keeps its
+  // own health and cooldown, so a refusal on one lane does not cool the other.
+  // `opencode` (DeepSeek V4.1 Flash, zero retention, no training) and `opencode_subq` (HY4 Flash).
+  // Only models whose terms do not train on prompts are allowed (OPENCODE_ALLOWED);
   // never the stealth or Nemotron trial models. Free models come and go: when one is retired, set
   // CREW_OPENCODE_MODEL or CREW_OPENCODE_SUBQ_MODEL (`opencode models | grep opencode/`).
   opencode: {
@@ -188,9 +210,9 @@ export const WORKERS = {
   },
 };
 export const OPENCODE_MODEL = process.env.CREW_OPENCODE_MODEL || 'opencode/deepseek-v4.1-flash-free';
-export const OPENCODE_SUBQ_MODEL = process.env.CREW_OPENCODE_SUBQ_MODEL || 'opencode/subq-savant-1.4-free';
+export const OPENCODE_SUBQ_MODEL = process.env.CREW_OPENCODE_SUBQ_MODEL || 'opencode/hy4-flash-free';
 /** Free models whose terms (docs.opencode.ai, 2026-12-22) do not train on prompts. */
-export const OPENCODE_ALLOWED = ['opencode/deepseek-v4.1-flash-free', 'opencode/hy4-flash-free', 'opencode/subq-savant-1.4-free'];
+export const OPENCODE_ALLOWED = ['opencode/deepseek-v4.1-flash-free', 'opencode/hy4-flash-free'];
 const opencodeCmd = (model) => (prompt) => ['opencode', ['run', '--auto', '--print-logs', '--log-level', 'ERROR', '-m', model, prompt]];
 WORKERS.opencode.cmd = opencodeCmd(OPENCODE_MODEL);
 WORKERS.opencode_subq.cmd = opencodeCmd(OPENCODE_SUBQ_MODEL);
@@ -303,8 +325,12 @@ export const QUOTA_RE = /rate.?limit|quota|usage limit|session limit|weekly limi
  * account" and agy "UNAUTHENTICATED (code 401)" spent all attempts of 3 jobs). 2026-12-04: agy's
  * "Eligibility check failed ... not eligible for Antigravity" and its headless sign-in prompt
  * ("authentication timed out") spent all three attempts of 14 jobs in one night.
+ * 2026-W52 M1 (digest 2026-12-25 C1): Opencode's retired-model refusal
+ * ("ProviderModelNotFoundError: Model not found: opencode/subq-savant-1.4-free") did not match, so
+ * every opencode_subq launch burned an attempt instead of cooling the worker and refunding it.
+ * 2026-12-30: qwen's "[API Error: 403 Access to model denied..." used up the last attempt of gnas-301-u01-studio_media-r4.
  */
-export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out/i;
+export const PROVIDER_RE = /model is not supported|failed to authenticate|UNAUTHENTICATED \(code 401\)|eligibility check failed|not eligible for antigravity|authentication (failed or )?timed out|providermodelnotfounderror|model not found:|access to model denied/i;
 
 /**
  * An exhausted IMAGE quota (agy's Gemini image model), reported by scripts/generate-illustration.mjs
@@ -422,11 +448,11 @@ export function resetMinutes(text, now = Date.now()) {
  * and not of an excluded family. Returns null when none is eligible, so the job
  * waits while jobs of other stages keep flowing.
  */
-export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {} }) {
+export function pickWorker(stage, { health, running, excludeFamilies = [], avoid = [], lastStart = {}, extra = [] }) {
   const chain = STAGES[stage]?.chain;
   if (!chain) throw new Error(`unknown stage ${stage}`);
   const now = Date.now();
-  for (const name of chain) {
+  for (const name of [...chain, ...extra.filter((n) => !chain.includes(n))]) {
     const w = WORKERS[name];
     const h = health[name] || {};
     if (h.state === 'down') continue;

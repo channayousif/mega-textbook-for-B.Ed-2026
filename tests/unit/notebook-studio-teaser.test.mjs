@@ -483,3 +483,21 @@ describe('QG1 for clips and Shorts', () => {
     expect(evaluate({ kind: 'short', stage: 'encoded', probe: probe(1080, 1920, 75), loudness: loud }).findings.join()).toMatch(/outside 20-60/);
   });
 });
+
+describe('a crop past the take limit (LICENCE-D shot 1, 2026-12-31)', () => {
+  const ledger = () => ({ items: [{ key: 'k-ur', state: 'script-approved', clips: [1, 2, 3].map((take) => ({ shot: 1, take })) }] });
+  const crop = { artifact_id: 'crop-of-t3', model: 'crop', credits: 0, crop_of: 3 };
+  it('needs the owner, and never covers a new generation', () => {
+    expect(() => recordClip(ledger(), 'k-ur', 1, crop)).toThrow(/limit/);
+    expect(recordClip(ledger(), 'k-ur', 1, { ...crop, allowed_by: 'owner' }).take).toBe(4);
+    expect(() => recordClip(ledger(), 'k-ur', 1, { ...crop, allowed_by: 'owner', credits: 10 })).toThrow(/limit/);
+  });
+  it('takes as many more as the owner allowed for that shot, and no others', () => {
+    const veo = { artifact_id: 'x', model: 'veo_lite', credits: 10 };
+    const L = ledger(); L.items[0].extra_takes = { 1: { n: 1, by: 'owner', ref: 'C-052' } };
+    expect(recordClip(L, 'k-ur', 1, veo).take).toBe(4);
+    expect(() => recordClip(L, 'k-ur', 1, veo)).toThrow(/limit is 4/);
+    const other = ledger(); other.items[0].extra_takes = { 1: { n: 1, by: 'claude' }, 2: { n: 1, by: 'owner' } };
+    expect(() => recordClip(other, 'k-ur', 1, veo)).toThrow(/limit is 3/);
+  });
+});

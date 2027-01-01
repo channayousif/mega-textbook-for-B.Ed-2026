@@ -1,0 +1,58 @@
+{
+  "course": "EFMP-409",
+  "unit": 2,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": { "en": "The Foundations of Education", "ur": "تعلیم کی بنیادی بنیادیں" },
+  "subtitle": { "en": "EFMP-409 Foundations of Education, Unit 2", "ur": "EFMP-409 تعلیم کی بنیادیں، یونٹ 2" },
+  "slides": [
+    { "kind": "section", "topic": 1, "title": { "en": "Topic 2.1: Five foundations of education", "ur": "موضوع 2.1: تعلیم کی پانچ بنیادیں" } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Five foundations, five questions", "ur": "پانچ بنیادیں، پانچ سوالات" },
+      "figure": "/img/figures/efmp-409/unit-02/fig-U2-1",
+      "caption": { "en": "Each foundation asks a different question about the same school.", "ur": "ہر بنیاد ایک ہی اسکول کے بارے میں ایک الگ سوال پوچھتی ہے۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Philosophical and ideological foundations", "ur": "فلسفیانہ اور نظریاتی بنیادیں" },
+      "points": {
+        "en": ["Philosophical: what is real, true and good? It asks a school to give reasons", "Ideological: who are we, and what must we become?", "Philosophy is reasoned inquiry that stays open to question", "An ideology is a shared belief, often passed on as a commitment to accept", "A teacher needs both: to examine reasons and to see what a nation asks of schools"],
+        "ur": ["فلسفیانہ: حقیقت، سچ اور اچھا کیا ہے؟ یہ اسکول سے دلیل مانگتی ہے", "نظریاتی: ہم کون ہیں، اور ہمیں کیا بننا چاہیے؟", "فلسفہ مدلل تحقیق ہے جو سوال اٹھانے کے لیے کھلی رہتی ہے", "نظریہ مشترکہ عقیدہ ہے، جو عموماً تسلیم کی جانے والی وابستگی کے طور پر منتقل ہوتا ہے", "استاد کو دونوں درکار ہیں: دلائل پرکھنے کو اور قوم کا اسکولوں سے تقاضا سمجھنے کو"]
+      } },
+    { "kind": "points", "topic": 1, "title": { "en": "The sociological foundation", "ur": "سماجی بنیاد" },
+      "points": {
+        "en": ["It asks how society and schooling shape each other", "Functionalist: schools pass on shared norms and culture and place people in roles", "Conflict: schools tend to reproduce the inequalities of the wider society", "Interactionist: labels, expectations and daily talk shape who a pupil becomes", "Feminist theory asks how schooling treats girls and women unequally"],
+        "ur": ["یہ پوچھتی ہے کہ معاشرہ اور اسکول ایک دوسرے کو کیسے تشکیل دیتے ہیں", "کارکردگی پسند: اسکول مشترکہ اصول اور ثقافت منتقل کرتے اور کردار تفویض کرتے ہیں", "کشمکش پسند: اسکول اکثر وسیع تر معاشرے کی ناہمواریوں کو دوبارہ پیدا کرتے ہیں", "تعامل پسند: لیبل، توقعات اور روزمرہ گفتگو طے کرتی ہے کہ طالب علم کیا بنتا ہے", "حقوقِ نسواں کا نظریہ: اسکولنگ لڑکیوں اور خواتین سے غیر مساوی سلوک کیسے کرتی ہے"]
+      } },
+    { "kind": "figure", "topic": 1, "title": { "en": "Three sociological views of schooling", "ur": "اسکولنگ کے تین سماجی زاویے" },
+      "figure": "/img/figures/efmp-409/unit-02/fig-U2-2",
+      "caption": { "en": "Functionalist, conflict and interactionist views, each with a Pakistani school example.", "ur": "کارکردگی پسند، کشمکش پسند اور تعامل پسند زاویے، ہر ایک کے ساتھ پاکستانی اسکول کی مثال۔" } },
+    { "kind": "points", "topic": 1, "title": { "en": "Psychological and historical foundations", "ur": "نفسیاتی اور تاریخی بنیادیں" },
+      "points": {
+        "en": ["Behaviourist and constructivist: learning is shaped by consequences, or built by the learner", "Social cognitivist: we learn by watching models; belief in oneself matters", "Humanist: attend to the whole person, including needs and self-concept", "Historical: how did education develop, and why does the past still shape it?", "Today's arrangements, such as English-medium teaching, have a history"],
+        "ur": ["طرزِ عمل پسند اور تعمیری: سیکھنا نتائج سے تشکیل پاتا ہے، یا سیکھنے والا خود بناتا ہے", "سماجی ادراکی: ہم ماڈلز کو دیکھ کر سیکھتے ہیں؛ خود اعتمادی اہم ہے", "انسان دوست: مکمل انسان پر توجہ، جس میں ضروریات اور تصورِ ذات شامل ہیں", "تاریخی: تعلیم کا ارتقا کیسے ہوا، اور ماضی اب بھی حال کو کیوں تشکیل دیتا ہے؟", "موجودہ انتظامات، جیسے انگریزی ذریعۂ تعلیم، کی ایک تاریخ ہے"]
+      } },
+    { "kind": "section", "topic": 2, "title": { "en": "Topic 2.2: Ideology, religion and Islam", "ur": "موضوع 2.2: نظریہ، مذہب اور اسلامی بنیادیں" } },
+    { "kind": "points", "topic": 2, "title": { "en": "Ideology and religion", "ur": "نظریہ اور مذہب" },
+      "points": {
+        "en": ["An ideology is a system of ideas a group holds about the life it wants", "A religion is a tradition of belief and practice oriented toward the sacred", "Source: a group's shared ideas, or revelation, scripture and living tradition", "Scope: a vision of the good life and power, or a whole relationship with God and the world", "In schools: ideology frames citizenship; religion shapes worship and conduct"],
+        "ur": ["نظریہ تصورات کا وہ نظام ہے جو کوئی گروہ اپنی پسندیدہ زندگی کے بارے میں رکھتا ہے", "مذہب عقائد اور اعمال کی روایت ہے جس کا رخ مقدسات کی طرف ہوتا ہے", "ماخذ: گروہ کے مشترکہ افکار، یا وحی، الہامی کتب اور زندہ روایت", "دائرہ کار: پسندیدہ زندگی اور اقتدار کا تصور، یا خدا اور کائنات سے ہمہ جہت تعلق", "اسکول میں: نظریہ شہریت طے کرتا ہے؛ مذہب عبادت اور کردار کو تشکیل دیتا ہے"]
+      } },
+    { "kind": "figure", "topic": 2, "title": { "en": "Ideology and religion compared", "ur": "نظریہ اور مذہب کا تقابل" },
+      "figure": "/img/figures/efmp-409/unit-02/fig-U2-3",
+      "caption": { "en": "They differ in source, scope and role in education, though in Pakistan they overlap.", "ur": "یہ ماخذ، دائرہ کار اور تعلیم میں کردار کے لحاظ سے مختلف ہیں، اگرچہ پاکستان میں ان میں اشتراک ہے۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "The ideological foundation in Pakistan", "ur": "پاکستان میں نظریاتی بنیاد" },
+      "points": {
+        "en": ["It states what kind of people a nation wants and turns that into aims and curriculum", "The Ideology of Pakistan draws on the Two-Nation Theory", "It also draws on the Lahore Resolution (1940) and Objectives Resolution (1949)", "National education policy and Article 25A carry it into schools", "Jinnah's address of 11 August 1947 speaks of equal citizens of one state"],
+        "ur": ["یہ بتاتی ہے کہ قوم کیسے افراد چاہتی ہے، اور اسے مقاصد اور نصاب میں بدلتی ہے", "نظریۂ پاکستان دو قومی نظریے سے اخذ ہوتا ہے", "اس کے ماخذ میں قراردادِ لاہور (1940) اور قراردادِ مقاصد (1949) بھی شامل ہیں", "قومی تعلیمی پالیسی اور آرٹیکل 25A اسے اسکولوں تک پہنچاتے ہیں", "11 اگست 1947 کا خطابِ قائد ایک ریاست کے برابر شہریوں کی بات کرتا ہے"]
+      } },
+    { "kind": "figure", "topic": 2, "title": { "en": "From ideology and Islam to national aims", "ur": "نظریے اور اسلام سے قومی مقاصد تک" },
+      "figure": "/img/figures/efmp-409/unit-02/fig-U2-4",
+      "caption": { "en": "The Ideology of Pakistan and Islamic teachings both appear in national aims and in the school.", "ur": "نظریۂ پاکستان اور اسلامی تعلیمات دونوں قومی مقاصد اور اسکول میں ظاہر ہوتے ہیں۔" } },
+    { "kind": "points", "topic": 2, "title": { "en": "The Islamic foundation", "ur": "اسلامی بنیاد" },
+      "points": {
+        "en": ["It asks what education means in the light of Islam, wider than religious instruction", "Knowledge (ilm) is a trust, and seeking it is a duty", "Tarbiyah nurtures, ta'lim passes on knowledge, ta'dib shows in right conduct", "Knowledge of the world and knowledge of the sacred are not rivals", "An assembly can carry both foundations; a teacher should tell them apart"],
+        "ur": ["یہ پوچھتی ہے کہ اسلام کی روشنی میں تعلیم کیا ہے؛ یہ محض مذہبی تعلیم سے وسیع ہے", "علم ایک امانت ہے، اور اس کا حصول ایک فریضہ ہے", "تربیت نشوونما، تعلیم علم کی منتقلی، اور تادیب حسنِ عمل میں ظاہر ہونے والا علم ہے", "دنیا کا علم اور مقدسات کا علم ایک دوسرے کے حریف نہیں", "اسمبلی دونوں بنیادوں کی حامل ہو سکتی ہے؛ استاد ان میں تمیز کرے"]
+      } },
+    { "kind": "summary", "title": { "en": "Reading a school through its foundations", "ur": "بنیادوں کے ذریعے اسکول کو سمجھنا" },
+      "points": {
+        "en": ["Each of the five foundations asks a different question", "Philosophy asks for reasons; ideology asks what people a nation wants to raise", "Society, learners and history each explain part of school life", "Ideology and religion differ in source, scope and role, though they overlap", "A school rule, timetable or poster can be read through any foundation"],
+        "ur": ["پانچوں بنیادوں میں سے ہر ایک ایک الگ سوال پوچھتی ہے", "فلسفہ دلیل مانگتا ہے؛ نظریہ پوچھتا ہے کہ قوم کیسے افراد تیار کرنا چاہتی ہے", "معاشرہ، سیکھنے والے اور تاریخ اسکولی زندگی کے الگ الگ حصے واضح کرتے ہیں", "نظریہ اور مذہب ماخذ، دائرہ کار اور کردار میں مختلف ہیں، اگرچہ ان میں اشتراک ہے", "اسکول کا اصول، ٹائم ٹیبل یا چارٹ کسی بھی بنیاد سے پڑھا جا سکتا ہے"]
+      } }
+  ]
+}

@@ -1,0 +1,7 @@
+npm run check:no-answer-keys   (2026-12-27T14:36:57Z, HEAD ceadc00c974557a5cf8e74ef7655601a2c0c7c37)
+
+> bed-mega-textbook@0.1.0 check:no-answer-keys
+> node scripts/check-no-answer-keys.mjs
+
+✓ No answer keys / private marking material found (scanned: docs, licence, i18n, specs/content, static/studio).
+exit 0

@@ -1,0 +1,77 @@
+render-review visual inspection, 2026-12-27T17:10Z to 17:20Z, host textbook.com.pk
+Reviewer: agent:claude-crew. Run: crew-efmp-407-u02-review_ur.
+
+INPUT IDENTITY
+- Deployed SHA (~/deploy/deployed-sha): a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+- HEAD: a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+- git diff deployed..HEAD over docs/semester-3/efmp-407/unit-02,
+  i18n/ur/.../semester-3/efmp-407/unit-02 and
+  static/img/figures/efmp-407/unit-02/: empty, exit 0.
+- Therefore the live site is the review input; figures served are the reviewed bytes.
+
+AUTOMATED RUN
+- Command: scripts/heavy.sh node scripts/render-inspect.mjs EFMP-407 2 --locale ur
+  --base https://textbook.com.pk --no-pdf
+  --out specs/content/efmp-407/reviews/unit-02/G5/renders-crew-efmp-407-u02-review_ur
+- Log: logs-crew-efmp-407-u02-review_ur/render-review.log (exit 1)
+- Pages: 6 (index, topic-01, topic-02, topic-03, unit-assessment, unit-teacher-notes)
+- Viewports: desktop 1280x900, narrow 360x780, A4 print emulation 794px (--no-pdf keeps
+  the print-media measurements but emits no PDF, per the crew brief).
+
+WHAT THE PAGES SHOWED
+- Desktop: all six Urdu pages render in Nastaliq; headings wrap correctly; no document
+  horizontal overflow; every image has a non-empty Urdu alt; no bare-URL or vague links.
+- Narrow 360x780: docHorizontalOverflow=0 on all six pages; the two prose tables
+  (topic-01 and topic-02) fit in the 328px content column, scroller=NONE, so all three
+  columns remain reachable without horizontal scrolling; figures fit with no spill.
+- Print 794px: clippedElems=0 on all six pages; every placed figure image fits inside the
+  A4 width (printfig right values 749 and 778, both under the limit). The only answer
+  headings reported are on unit-assessment, which is the bounded public answers section.
+- Table order: rightmost column is the Urdu first column (Competency / صلاحیت, Feature /
+  پہلو), then the middle column, then the leftmost; this matches RTL reading order.
+- Bidi: embedded ESD, EE, UNESCO, Maurer and Bogner (2019), 2017, 10-11 and the URLs
+  render left-to-right inside right-to-left sentences; commas, brackets and quotes are
+  placed correctly. Numerals in the water calculations (80, 15, 10, 5, 100, 40, 30, 108)
+  read in the correct order.
+
+FIGURE INSPECTION (six .ur.svg, light and dark twins)
+- fig-U2-1: ESD centre; cognitive box right, socio-emotional left, behavioural below; the
+  arrows are mirrored for RTL; labels are inside their panels.
+- fig-U2-2: eight competency rows read right to left (competency, then question, then
+  evidence); the footer caption sits at the bottom right.
+- fig-U2-3: Feature, EE, ESD columns run right to left; four rows match the prose table.
+- fig-U2-4: the outer "وسیع ESD منصوبہ بندی" ring, the inner EE circle and the social and
+  economic boxes are all labelled and placed as in the English figure.
+- fig-U2-5: experience is rightmost; question, reflect and act run leftwards; the return
+  arrow runs along the bottom back to experience.
+- fig-U2-6: delivery on the right, tank in the centre, use and leak on the left, the
+  low-level report at the bottom right and the adult response below the tank; the delay
+  label and the dashed model boundary are present.
+- measure-figure-text.mjs exits 0 on all twelve .ur.svg files in both font modes
+  (logs-crew-efmp-407-u02-review_ur/measure-figure-text.log and
+  measure-figure-text-ci-fonts.log), so no text overflows its viewBox, crosses another
+  text or spills out of a panel.
+
+THE SIX WORDMARK FLAGS
+- render-inspect section D reports six "overlaps the wordmark" defects:
+  fig-U2-1.ur and its dark twin (two footer lines), and fig-U2-2.ur and its dark twin
+  (the source line).
+- These are false positives of a one-sided test, the same tool limitation already
+  recorded in EFPC-411 Unit 2 G5 finding F14. The test flags any text whose right edge is
+  past the wordmark's x (12) when its vertical band meets the wordmark's; in the Urdu
+  mirroring the footer captions are right-aligned at x=750 and the wordmark is left-aligned
+  at x=12 on the same baseline, so the bands meet while the glyphs do not.
+- Visual check of the cropped renders (crop-topic01-fig1-full.png,
+  crop-topic01-fig2.png and the full-page crops): the caption text and "textbook.com.pk"
+  are horizontally separated, with no overprint. measure-figure-text.mjs, which tests
+  rectangle overlap symmetrically, exits 0. Content verdict: no figure defect.
+
+LIMITATION
+- No PDF print image was produced because the brief requires --no-pdf. Print evidence is
+  the print-media measurement log (clipped elements, figure widths, answer headings), not
+  a rendered A4 sheet. No other limitation affected the visual verdict.
+
+VERDICT
+- Visual inspection pass: Nastaliq legibility, shaping, bidi, numerals, RTL table order,
+  wrapping, clipping and figure reading sequence are correct. The automated run exited 1
+  only on the six false-positive wordmark flags above.

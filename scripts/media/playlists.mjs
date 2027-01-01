@@ -20,6 +20,8 @@ import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { LICENCE_LECTURES, parseKey } from './lecture/youtube-package.mjs';
+
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const API = 'https://www.googleapis.com/youtube/v3';
 const CHANNEL = 'UC7cQfkGkdNABCiyjmV5ZaFQ';
@@ -35,12 +37,20 @@ export function videoFacts(title = '') {
 
 /** Course and language of a governed upload key (`efmp-301-4:t3-ur-video`, `efmp-406-ur`). Pure. */
 export function keyFacts(key = '') {
+  const lecture = parseKey(String(key));
+  if (lecture) return { code: LICENCE_LECTURES, lang: lecture.lang };
   const code = String(key).match(/^([a-z]{4}-\d{3})/i)?.[1]?.toUpperCase() ?? null;
   return { code, lang: /(^|[-:_])ur([-:_.]|$)/i.test(String(key)) ? 'ur' : 'en' };
 }
 
 /** The playlist's title and description for a course and language. Pure. */
 export function playlistMeta(code, lang, courses) {
+  if (code === LICENCE_LECTURES) {
+    return {
+      title: `Teaching Licence lectures (${LANG_NAME[lang]})`,
+      description: `${lang === 'ur' ? 'ٹیچنگ لائسنس کی تیاری کے مختصر لیکچر، آسان اردو میں۔ ' : ''}Short lectures for the teaching licence in ${LANG_NAME[lang]}, from the free textbook at https://textbook.com.pk/licence/.`,
+    };
+  }
   const c = courses.find((x) => x.code === code);
   if (!c) return null;
   return {
@@ -103,19 +113,36 @@ async function pages(path) {
   return items;
 }
 
+/** The playlist a course and language already has, from the registry or by its title on the channel; or null. */
+export async function findPlaylist(code, lang, { reg = readRegistry(), list = courses() } = {}) {
+  if (reg[code]?.[lang]) return reg[code][lang];
+  const meta = playlistMeta(code, lang, list);
+  return (await pages('/playlists?part=snippet&mine=true&maxResults=50')).find((p) => p.snippet.title === meta?.title)?.id ?? null;
+}
+
+export const inPlaylist = async (videoId, pl) => Boolean((await api(`/playlistItems?part=id&maxResults=1&playlistId=${pl}&videoId=${encodeURIComponent(videoId)}`)).items?.length);
+
+/** YouTube answers 404 for a few seconds after a playlist is made (seen 2026-12-30). Wait until it can be read. */
+export async function untilListed(pl, { look = () => api(`/playlistItems?part=id&maxResults=1&playlistId=${pl}`), tries = 12, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  for (let i = 1; ; i += 1) {
+    try { await look(); return i; } catch (e) { if (!/-> 404 /.test(e.message) || i >= tries) throw e; }
+    await sleep(5000);
+  }
+}
+
 /** The playlist for a course and language, created (paced) when it does not exist yet. */
 export async function ensurePlaylist(code, lang, { reg = readRegistry(), list = courses() } = {}) {
   if (reg[code]?.[lang]) return reg[code][lang];
   const meta = playlistMeta(code, lang, list);
   if (!meta) throw new Error(`${code} is not in catalog/courses.json`);
   // An earlier run may have created it and died before saving: look on the channel first.
-  const found = (await pages(`/playlists?part=snippet&mine=true&maxResults=50`)).find((p) => p.snippet.title === meta.title);
-  let id = found?.id;
+  let id = await findPlaylist(code, lang, { reg, list });
   if (!id) {
     await paced();
     const { createPlaylist } = await import('./youtube.mjs');
     id = await createPlaylist({ title: meta.title, description: meta.description, lang });
     await record();
+    await untilListed(id);
   }
   reg[code] = { ...(reg[code] ?? {}), [lang]: id };
   saveRegistry(reg);
@@ -124,9 +151,13 @@ export async function ensurePlaylist(code, lang, { reg = readRegistry(), list = 
 
 /** Add one video to its course playlist (paced); a video already there is left alone. */
 export async function addVideo(videoId, code, lang, opts = {}) {
+  if (code === LICENCE_LECTURES) {
+    // A lecture may be unlisted on purpose; it joins its public playlist only once it is public itself.
+    const { videoStatus } = await import('./youtube.mjs');
+    if ((await videoStatus(videoId))?.privacyStatus !== 'public') throw new Error(`${videoId} is not public; a lecture joins its playlist only then`);
+  }
   const pl = await ensurePlaylist(code, lang, opts);
-  const there = await api(`/playlistItems?part=id&maxResults=1&playlistId=${pl}&videoId=${encodeURIComponent(videoId)}`);
-  if (there.items?.length) return `${videoId} is already in ${code} ${LANG_NAME[lang]} (${pl})`;
+  if (await inPlaylist(videoId, pl)) return `${videoId} is already in ${code} ${LANG_NAME[lang]} (${pl})`;
   await paced();
   await api('/playlistItems?part=snippet', { method: 'POST', body: JSON.stringify({ snippet: { playlistId: pl, resourceId: { kind: 'youtube#video', videoId } } }) });
   await record();
@@ -137,6 +168,7 @@ export async function addVideo(videoId, code, lang, opts = {}) {
 export async function afterUpload(key, videoId) {
   const { code, lang } = keyFacts(key);
   if (!code) return `no course in ${key}; playlist left to backfill`;
+  if (code === LICENCE_LECTURES) return 'the licence-lecture playlist waits until the video is public (lecture/after-publish.mjs)';
   try { return await addVideo(videoId, code, lang); } catch (e) { return `playlist add deferred to backfill: ${e.message}`; }
 }
 

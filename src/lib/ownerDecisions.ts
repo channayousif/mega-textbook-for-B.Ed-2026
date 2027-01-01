@@ -45,13 +45,13 @@ export type DecisionRow = {
 
 export const GROUPS: { kind: ItemKind; title: string; lead: string }[] = [
   { kind: 'teaser_script', title: 'Teaser scripts', lead: 'No Veo credits are spent until you approve a script.' },
-  { kind: 'short', title: 'Private Shorts', lead: 'Watch each private Short on YouTube, then publish it or hold it with a note.' },
+  { kind: 'short', title: 'Private Shorts and lectures', lead: 'Watch each video on YouTube, then publish it or hold it with a note.' },
   { kind: 'studio_unit', title: 'Study Studio units', lead: 'Watch the private audio and video of a unit, comment on any item to have it remade, or approve the unit.' },
   { kind: 'studio_progress', title: 'Study Studio in progress', lead: 'Items you can already watch and comment on; the unit is approved once everything is ready.' },
   { kind: 'social_post', title: 'Social posts', lead: 'Feature posts wait for you before Facebook, Instagram and LinkedIn.' },
   { kind: 'crosspost', title: 'Cross-posts', lead: 'Public YouTube videos for Instagram, Facebook, TikTok and LinkedIn. Approved ones go out one platform at a time, at least 5 hours apart.' },
-  { kind: 'crew_question', title: 'Crew questions', lead: 'The crew stopped and asked you.' },
-  { kind: 'pack_gate', title: 'Content packs', lead: 'Scripts, cut points and Shorts, decided on the Content packs page next to their files.' },
+  { kind: 'crew_question', title: 'Questions for you', lead: 'The crew stopped and needs your choice.' },
+  { kind: 'pack_gate', title: 'Content packs', lead: 'Watch a finished pack here and approve it. Scripts, cut points and Shorts are decided on the Content packs page, next to their files.' },
   { kind: 'g3', title: 'G3 sign-offs', lead: 'Decided on the G3 sign-off desk.' },
 ];
 
@@ -116,6 +116,26 @@ export function groupCards(items: QueueItem[], rows: DecisionRow[]): CardGroup[]
     }),
   }));
   return [...core, ...external].filter((g) => g.cards.length > 0);
+}
+
+/** The plain meaning of an answer whose word alone does not say it. */
+const OPTION_TEXT: Record<string, string> = {
+  'try-again': 'Try again: I have done my part, the crew may go on',
+  'leave-out': 'Leave it out: the unit goes on without this item',
+};
+export const optionText = (o: string): string => OPTION_TEXT[o] ?? o.replace(/-/g, ' ');
+
+/** Gates decided on their own page, next to the files. */
+export const decidedElsewhere = (i: QueueItem): boolean => i.kind === 'g3' || (i.kind === 'pack_gate' && i.details.gate !== 'qa');
+
+/**
+ * The page's two halves: what the owner can act on, and what is only shown. An item with nothing to press is never
+ * mixed with the ones that ask for something (owner, 2027-01-01: "Nothing is there to submit").
+ */
+export function splitGroups(groups: CardGroup[]): { act: CardGroup[]; info: CardGroup[] } {
+  const acts = (c: Card) => c.item.kind !== 'studio_progress' && (c.canDecide || c.item.kind === 'g3' || c.decision?.status === 'queued');
+  const part = (keep: (c: Card) => boolean) => groups.map((g) => ({ ...g, cards: g.cards.filter(keep) })).filter((g) => g.cards.length > 0);
+  return { act: part(acts), info: part((c) => !acts(c)) };
 }
 
 /** Decision log (every decision, newest first): the filters the page offers. */
@@ -209,16 +229,60 @@ export function commandPreview(action: Action, form: FormState, item: QueueItem)
     case 'social_post':
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
     case 'crosspost':
+      if (d.drafts) return 'crew drafts-done';
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
+    case 'pack_gate':
+      return action === 'approve' ? `crew approve-pack ${d.course} ${d.unit} ${d.topic} ${d.gate}` : `crew reject-pack ${d.course} ${d.unit} ${d.topic} ${d.gate} ${note}`;
     case 'crew_question':
+      if (item.item_key.startsWith('ruling:')) return `crew answer-studio ${d.course} ${d.unit} ${d.key} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;
       return `${d.id} ${form.answer ?? '<option>'}${oneLine(form.note) ? ` ${oneLine(form.note)}` : ''}`;
     default:
       return '';
   }
 }
 
+/** What the crew's weekly plan (scripts/crew/weekly.mjs) put on an item the owner may approve in one go. */
+export type WeekMark = { of: string; action: Action; when: string; not_before: string | null };
+export const weekMark = (item: QueueItem): WeekMark | null => item.details?.week ?? null;
+
+/** The cards of the open weekly plan: by planned time, and those without one last. None once that week has a yes. */
+export function weekCards(groups: CardGroup[], rows: DecisionRow[] = []): Card[] {
+  const answered = approvedWeek(rows)?.of;
+  const at = (c: Card) => weekMark(c.item)?.not_before ?? '9';
+  return groups.flatMap((g) => g.cards).filter((c) => {
+    const w = weekMark(c.item);
+    return w && w.of !== answered && c.canDecide && c.decision?.status !== 'applied' && c.item.actions.includes(w.action);
+  }).sort((a, b) => at(a).localeCompare(at(b)));
+}
+
+/** The payload of one decision of the weekly yes: what the owner saw, its planned time, and what was struck out. */
+export function weekPayload(item: QueueItem, struck: string[]): Record<string, unknown> {
+  const w = weekMark(item);
+  return { week: w?.of, seen: item.digest, ...(w?.not_before ? { not_before: w.not_before } : {}), ...(struck.length ? { struck } : {}) };
+}
+
+/** The newest week the owner approved, with its decisions in planned order, or null. */
+export function approvedWeek(rows: DecisionRow[]): { of: string; rows: DecisionRow[] } | null {
+  const mine = rows.filter((r) => r.payload?.week && r.status !== 'withdrawn');
+  const of = mine.map((r) => String(r.payload.week)).sort().pop();
+  if (!of) return null;
+  const at = (r: DecisionRow) => String(r.payload.not_before ?? r.decided_at);
+  return { of, rows: mine.filter((r) => r.payload.week === of).sort((a, b) => at(a).localeCompare(at(b))) };
+}
+
+/** "Monday 4 January" and "Monday 4 January, 17:00", always in Pakistan time. */
+const PK = { timeZone: 'Asia/Karachi', weekday: 'long', day: 'numeric', month: 'long' } as const;
+export const planDay = (iso: string): string => new Date(iso).toLocaleDateString('en-GB', PK);
+export const planTime = (iso: string): string => `${planDay(iso)}, ${new Date(iso).toLocaleTimeString('en-GB', { timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit' })}`;
+
+/** What happens next with a decision. */
+export function statusText(d: DecisionRow): string {
+  return d.status === 'queued' && d.payload?.not_before
+    ? `Planned for ${planTime(d.payload.not_before)}. You can withdraw it until then.` : STATUS_TEXT[d.status];
+}
+
 export const STATUS_TEXT: Record<DecisionRow['status'], string> = {
-  queued: 'Queued: the crew applies it at its next tick (about 15 minutes).',
+  queued: 'Sent. The crew acts on it within minutes.',
   applied: 'Applied by the crew.',
   refused: 'Refused by the crew.',
   withdrawn: 'Withdrawn.',

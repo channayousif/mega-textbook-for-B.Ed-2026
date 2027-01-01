@@ -1,9 +1,4 @@
 {
  "note": "Units with no flashcard deck: the crew flashcards stage authors specs/studio/flashcards/<course>/unit-NN.json for them. Regenerate: node scripts/build-studio-index.mjs --coverage",
- "units": [
-  "guhq-400/1",
-  "guhq-400/2",
-  "guhq-400/3",
-  "guhq-400/4"
- ]
+ "units": []
 }

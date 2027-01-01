@@ -32,7 +32,7 @@ import { allLedgers, uploadsOn, DAILY_UPLOAD_LIMIT } from './media-ledger.mjs';
 import { SITE, LONG_DASH, clean, CHANNEL_URL, SUBSCRIBE_URL, TEASER_PLAYLIST } from '../media/brand.mjs';
 import { save as saveJson, withLock } from '../media/ledger.mjs';
 import { recipeFor, recipeFindings } from '../media/recipes.mjs';
-import { courseFacts, videoLinks, moreAbout, fitDescription, parseOverview } from './describe.mjs';
+import { courseFacts, lectureLinks, videoLinks, moreAbout, fitDescription, parseOverview } from './describe.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 /** Spoken words that fit an 8-second Veo shot at a natural pace (Urdu runs a little longer). Mirrors
@@ -150,7 +150,11 @@ export function recordClip(ledger, key, shot, clip, now = new Date(), { currentS
   if (!['script-approved', 'clips-generated'].includes(item.state)) throw new Error(`${key}: clips are recorded only after script approval (state ${item.state})`);
   if (currentSha && item.script_sha256 !== currentSha) throw new Error(`${key}: the script changed after the owner approved it (sha ${item.script_sha256?.slice(0, 12)} approved, ${currentSha.slice(0, 12)} now); it needs a new approval`);
   const takes = item.clips.filter((c) => c.shot === shot).length;
-  if (takes > MAX_RETAKES) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${MAX_RETAKES + 1} (first take + ${MAX_RETAKES} retakes)`);
+  // A crop of an earlier take spends nothing; past the limit it still needs the owner's word (LICENCE-D shot 1, 2026-12-31).
+  const ownerCrop = clip.crop_of && clip.credits === 0 && clip.allowed_by === 'owner';
+  // `extra_takes` on the item holds takes the owner allowed past the limit: { "<shot>": { n, by: "owner", ref } } (LICENCE-C shot 6, C-052).
+  const extra = item.extra_takes?.[shot]; const limit = MAX_RETAKES + 1 + (extra?.by === 'owner' ? extra.n : 0);
+  if (takes >= limit && !ownerCrop) throw new Error(`${key} shot ${shot}: already ${takes} takes; the limit is ${limit} (first take + ${MAX_RETAKES} retakes${limit > MAX_RETAKES + 1 ? ` + ${extra.n} the owner allowed` : ''})`);
   for (const f of ['artifact_id', 'model', 'credits']) if (clip[f] == null) throw new Error(`clip record needs ${f}`);
   const rec = { shot, take: takes + 1, at: now.toISOString(), ...clip };
   item.clips.push(rec);
@@ -253,6 +257,8 @@ export function shortMeta(script, locale, root = ROOT) {
   if (title.length > 100) title = `${title.slice(0, 92).replace(/\s+\S*$/, '')} #Shorts`;
   const facts = script.kind === 'course' ? courseFacts(script.course_code.toLowerCase(), locale, { overrides: L, root }) : null;
   const videos = facts ? videoLinks(facts.course, locale, { root, skipTeaserOf: script.id }) : [];
+  // A licence Short links the public lectures of the same track.
+  const lectures = facts ? [] : lectureLinks(locale, { root });
   const head = [
     P.keywordLine,
     P.summary,
@@ -260,6 +266,7 @@ export function shortMeta(script, locale, root = ROOT) {
     `${ur ? 'چینل سبسکرائب کریں، ہر کورس کی مختصر ویڈیو یہاں آئے گی' : 'Subscribe for a short on every course'}: ${SUBSCRIBE_URL}`,
   ];
   const tail = [
+    ...(lectures.length ? [`${ur ? '▶️ مکمل لیکچر' : '▶️ Full lectures'}:\n${lectures.map((v) => `${v.title} | ${v.url}`).join('\n')}`] : []),
     ...(facts ? [] : [ur ? 'textbook.com.pk بی ایڈ اور ٹیچنگ لائسنس کی مفت آن لائن درسی کتاب ہے، انگریزی اور اردو میں، سرکاری اسکیم آف اسٹڈیز کے مطابق۔'
       : 'textbook.com.pk is a free online textbook for B.Ed and the teaching licence, in English and Urdu, following the official scheme of studies.']), // the why-study block says it when present
     // The keywords already go in the tags; the visible search line only when there is no course block.

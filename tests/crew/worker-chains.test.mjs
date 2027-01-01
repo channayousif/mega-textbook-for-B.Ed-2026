@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { WORKERS, STAGES, pickWorker } from '../../scripts/crew/workers.mjs';
+import { readFileSync } from 'node:fs';
+import { WORKERS, STAGES, pickWorker, OPENCODE_MODEL, OPENCODE_SUBQ_MODEL, OPENCODE_ALLOWED, limitHit } from '../../scripts/crew/workers.mjs';
 
 test('agy_claude stands in for claude when claude is cooling', () => {
   const health = { claude: { state: 'cooling', until: new Date(Date.now() + 36e5).toISOString() } };
@@ -149,4 +150,57 @@ test('opencode takes only light stages, always last, on free models that do not 
   assert.deepEqual(WORKERS.opencode.cmd('do it'), ['opencode', ['run', '--auto', '--print-logs', '--log-level', 'ERROR', '-m', OPENCODE_MODEL, 'do it']]);
   assert.equal(WORKERS.opencode_subq.cmd('x')[1].at(-2), OPENCODE_SUBQ_MODEL);
   assert.notEqual(WORKERS.opencode.family, WORKERS.opencode_subq.family);
+});
+
+// 2026-W52 M1 (digest 2026-12-25 C1): Opencode retired subq-savant-1.4-free, so every opencode_subq
+// launch answered "ProviderModelNotFoundError: Model not found: ...". The subq lane now runs
+// hy4-flash-free (already vetted for the shared pool) and the dead id leaves OPENCODE_ALLOWED.
+test('2026-W52 M1: the opencode_subq lane runs a live free model and the retired id is gone', async () => {
+  const source = readFileSync(new URL('../../scripts/crew/workers.mjs', import.meta.url), 'utf8');
+  // Read the defaults from the source, not the imported constants: a developer's shell override
+  // would otherwise hide a regression in the literal.
+  const literal = (name) => new RegExp(`${name} = process\\.env\\.${name.replace(/^OPENCODE_/, 'CREW_OPENCODE_')} \\|\\| '([^']+)'`).exec(source)?.[1];
+  assert.equal(literal('OPENCODE_SUBQ_MODEL'), 'opencode/hy4-flash-free');
+  assert.equal(literal('OPENCODE_MODEL'), 'opencode/deepseek-v4.1-flash-free');
+  assert.ok(OPENCODE_ALLOWED.includes('opencode/hy4-flash-free'), 'the subq default is in OPENCODE_ALLOWED');
+  assert.ok(!OPENCODE_ALLOWED.includes('opencode/subq-savant-1.4-free'), 'retired id gone from OPENCODE_ALLOWED');
+  // The retired id may appear in a comment that cites the digest; it must be gone from the code.
+  const codeLines = source.split('\n').filter((l) => !/^\s*(\/\/|\/\*|\*)/.test(l)).join('\n');
+  assert.ok(!codeLines.includes('subq-savant'), 'the retired id is gone from the executable lines');
+  // A per-lane env override still wins, and the CLI shape is unchanged.
+  process.env.CREW_OPENCODE_SUBQ_MODEL = 'opencode/override-test-free';
+  try {
+    const overridden = await import('../../scripts/crew/workers.mjs?subq-override=1');
+    assert.equal(overridden.OPENCODE_SUBQ_MODEL, 'opencode/override-test-free');
+    assert.deepEqual(overridden.WORKERS.opencode_subq.cmd('x'), ['opencode', ['run', '--auto', '--print-logs', '--log-level', 'ERROR', '-m', 'opencode/override-test-free', 'x']]);
+  } finally {
+    delete process.env.CREW_OPENCODE_SUBQ_MODEL;
+  }
+  assert.notEqual(OPENCODE_MODEL, OPENCODE_SUBQ_MODEL);
+});
+
+// 2026-W52 M1: the retired-model refusal must cool opencode_subq and refund the attempt, like any
+// other provider refusal, but a finished run that merely quotes the phrase is still not a limit.
+test('2026-W52 M1: a retired-model refusal is a provider failure, and a finished run quoting it is not', () => {
+  for (const tail of [
+    'ProviderModelNotFoundError: Model not found: opencode/subq-savant-1.4-free\nworker exited 1:',
+    'Error: Model not found: opencode/subq-savant-1.4-free',
+  ]) {
+    assert.deepEqual(limitHit(tail, 1, 0), { quota: false, provider: true }, tail);
+  }
+  // The class name on its own, without the "Model not found:" clause: the reviewer caught a
+  // misspelled PROVIDER_RE alternative ("providermodelfounderror") that the combined fixture above
+  // masked, because the second alternative matched that same tail anyway.
+  assert.deepEqual(limitHit('ProviderModelNotFoundError: opencode/subq-savant-1.4-free\nworker exited 1:', 1, 0), { quota: false, provider: true });
+  // The 2026-12-10 rule: a run that exited 0 and printed its own CREW-SUMMARY finished its work,
+  // so the same words in it are content, not a limit. reapOne then lands the round instead of
+  // refunding and requeuing.
+  for (const phrase of ['ProviderModelNotFoundError', 'Model not found: opencode/subq-savant-1.4-free']) {
+    const summary = `- **Retired model**: the log says "${phrase}".\n\nCREW-SUMMARY: the model was replaced.\n`;
+    assert.deepEqual(limitHit(summary, 0, 0), { quota: false, provider: false }, phrase);
+  }
+  // qwen, 2026-12-30: a model the account may not use is the provider's refusal, not bad work.
+  assert.deepEqual(limitHit('[API Error: 403 Access to model denied. Please make sure you are eligible for using the model.]', 1, 0), { quota: false, provider: true });
+  // QUOTA_RE keeps precedence when a tail carries both: a real quota is never mislabelled provider.
+  assert.deepEqual(limitHit('RESOURCE_EXHAUSTED (code 429): quota reached\nModel not found: x', 1, 0), { quota: true, provider: false });
 });

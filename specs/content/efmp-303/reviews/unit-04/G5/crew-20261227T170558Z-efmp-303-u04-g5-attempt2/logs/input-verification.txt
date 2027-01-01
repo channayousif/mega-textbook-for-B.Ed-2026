@@ -1,0 +1,9 @@
+checked 2026-12-27T17:23:52Z
+deployed SHA a87c4d9c65aade4c88c0fba7783f82e2fb6cda05
+HEAD 897364bcc07c7c56676d32a0a53077a3cba88b0d
+$ git diff --quiet <deployed> <HEAD> -- docs/semester-2/efmp-303/unit-04 i18n/ur/docusaurus-plugin-content-docs/current/semester-2/efmp-303/unit-04 static/img/figures/efmp-303/unit-04
+exit_code=0 (0 = the live pages are the reviewed bytes)
+
+prepared manifest entries 112
+G3 desk report: specs/content/efmp-303/reviews/unit-04/G3/20261227T142212Z-g3-desk-205f9ef2.json (owner desk sign-off, no author_run_id)
+render-review ran only because the unit diff against the deployed SHA was empty.

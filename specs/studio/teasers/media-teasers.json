@@ -5595,11 +5595,17 @@
    "id": "gcce-400",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [],
@@ -5636,9 +5642,18 @@
      "state": "scripted",
      "at": "2026-12-15T21:29:05.617Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-31T14:18:34.386Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:17:44.954Z"
     }
    ],
-   "script_sha256": "30a4fdd823f3d96b52f4ea736dcad34d407e0861123ccc5e7a4dd5fb33d895c5"
+   "script_sha256": "ec7bd01a20d96caa3a00526e1a8ffdc9311bf545ae415d188ccded8fae996dc5"
   },
   {
    "key": "gent-401-ur",
@@ -6028,9 +6043,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-2-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank notebooks, no text or interface, modest dress, lecturer mouth closed; transcript matches the line."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6057,9 +6072,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-3-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank cards, no text or interface, modest dress. Whisper heard yalamu mein as ya uloomon mein, likely the words run together: listen at spot-check. Lecturer face differs slightly from shots 1 and 2."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6140,9 +6155,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank card and board, no text or interface, modest dress, speech matches. Lecturer is clean-shaven and older than in shot 1: owner to check identity drift."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6194,9 +6209,9 @@
       "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t1.strip.jpg"
      },
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "Blank cards and board, no text or interface, modest dress, speech matches. Lecturer is grey-haired, unlike shot 1: owner to check identity drift."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     },
     {
@@ -6210,9 +6225,9 @@
      "sha256": "78e44cf1899365d83f489ec322660d546f8151a62cfc14d95c709ff22b5309dc",
      "source": "crop",
      "qa": {
-      "verdict": "pass-with-notes",
+      "verdict": "fail",
       "by": "claude",
-      "notes": "82 percent crop of take 1: overlay gone, blank board, no text, QG1 pass, audio copied from take 1 whose transcript matches. Several students are bare-headed."
+      "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
     }
    ],
@@ -6269,9 +6284,19 @@
      "state": "scripted",
      "at": "2026-12-24T18:47:14.373Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T03:34:53.380Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T03:36:21.019Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "389932f2b384d8c03577be80d2377aef8eb437fcf80e6815ab849e0caf20e1a4"
+   "script_sha256": "e6009a3816d64b782b3f02d433ecb7d5b1ae9a994f35ddaab73b030c8af58634"
   },
   {
    "key": "licence-ur",
@@ -6299,23 +6324,297 @@
      "state": "scripted",
      "at": "2026-12-15T21:29:06.329Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-29T12:08:49.662Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T04:48:19.413Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "aa6bdb2f8b7b66edc217504f73e9b96d76042694b79b3a3294ae97dd2dbf5451"
+   "script_sha256": "a1f2d41d660d165459cd9249ea27471d21b0caa8b2280a7daa5b7d0d242cbef7"
   },
   {
    "key": "licence-a-ur",
    "id": "licence-a",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "assembled",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-28",
+     "note": "approved in the board-direct session after the cast was added"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-27T14:06:20.881Z",
+     "artifact_id": "99d1c127-9741-456a-a2f0-c9de5128d8dd",
+     "media_id": "99d1c127-9741-456a-a2f0-c9de5128d8dd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-1-t1.mp4",
+     "sha256": "8170d59ab2933ae000442eabf0a22e76d6ebf95a56c0c6661bbac5e801d5dbf3",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سوال پوچھا اور جواب خود دے دیا تیز ہوا میں کپڑے جلدی کیوں سوکتے ہیں کلاس خاموش رہی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Courtyard, neem tree, rope and white cloth; teacher in teal with white dupatta, modest dress, pupils seated. No text, camera marks, maps or flags in the strip. Transcript matches the line (QG2 1.0); QG1 pass."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-27T14:13:57.610Z",
+     "artifact_id": "3b485226-0daa-4a85-823c-209c03b3c098",
+     "media_id": "3b485226-0daa-4a85-823c-209c03b3c098",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-2-t1.mp4",
+     "sha256": "bf435e78df1e7b51cc8eff39c95ab8ce8c334f44e5d23808feff9e70dfe4a5bf",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مسئلہ انتظار صرف ایک سیکنڈ کا تھا رو کی ریسرچ ٹیچرز امومرن اتنا ہی رکھتے ہیں",
+      "missing": [
+       "عموما"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress: the teacher is bareheaded in all eight frames (script requires a dupatta over her hair). Also three pupils instead of four and a multicolour outfit instead of teal. No text, camera marks, maps or flags; speech matches bar a slur on umooman (QG2 0.94). Retake."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-27T14:21:26.161Z",
+     "artifact_id": "b0ce116d-0ca3-425f-997e-b1f7c08ce553",
+     "media_id": "b0ce116d-0ca3-425f-997e-b1f7c08ce553",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-3-t1.mp4",
+     "sha256": "d52526d174e9a49dc14c5d00581256e3a73fae7e43c1ca9b0bc79c795fe35564",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ون وہی سوال پھر پوچھیں اور دل میں گنیں ایک دو تین اب کیا ہوا؟",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Head covered, modest dress, three fingers raised, no text, camera marks, maps or flags; speech matches (QG2 0.94, digit 1 heard as the word). Notes: the teacher lip-syncs on camera although the line was meant as voice-over, and wears light blue instead of teal."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2026-12-27T19:52:40.175Z",
+     "artifact_id": "2fff5d08-227f-48d2-9089-fe470ee77eed",
+     "media_id": "2fff5d08-227f-48d2-9089-fe470ee77eed",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-2-t2.mp4",
+     "sha256": "9ba196e2a074e1f074f945e19b82b72ebaf2ace3317ac69c0192bbaa5a103cb1",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "مسئلہ انتظار صرف ایک سیکنڈ کا تھا رو کی ریسرچ ٹیچرز امومرن اتنا ہی رکھتے ہیں",
+      "missing": [
+       "عموما"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "Claude QG2",
+      "notes": "Read at 12 frames. Teacher in teal, hair covered by a white dupatta; four pupils; the girl half raises her hand and lowers it, as written. Speech matches (QG2 0.94). Notes: the two girls wear no dupatta, as the girl in shot 1; the cloth hides the teacher face for about the first 4 s, so start the cut late."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-27T20:00:11.467Z",
+     "artifact_id": "c58debd0-da6f-434e-bd2f-3de2c06c15ed",
+     "media_id": "c58debd0-da6f-434e-bd2f-3de2c06c15ed",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-4-t1.mp4",
+     "sha256": "f342ad52d46dabd2354911d3d61f8c1be451272ce3d639f6fbb77f29e8b68efd",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "زیادہ بچے بولے اور جواب لمبے ہو گئے رو کو بھی تین سیکنڈز پر یہی ملا",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "Claude QG2",
+      "notes": "Read at 8 frames. Four pupils at the start, the girl in a white dupatta, hands go up one after another, cloth swings; no text or camera marks. Speech matches (QG2 1.0). The push-in leaves three pupils in frame at the end."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-28T00:00:28.103Z",
+     "artifact_id": "59990299-4474-48a8-9bcd-712a21c5b705",
+     "media_id": "59990299-4474-48a8-9bcd-712a21c5b705",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-5-t1.mp4",
+     "sha256": "ea32a18b3b934f89f08123a921e56894f236ce3bb53619e2b899ef0e43ed2730",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو سوال مشکل ہو تو دس سیکنڈز دیں جیسے کہ پہلے سوچیں ہاتھ ابھی نہیں",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at strip: four pupils seated with folded hands, one boy looking up, cloth swaying on rope; girl and teacher hair covered, modest dress. No text, camera marks, maps or flags. Speech matches (QG2 0.94)."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-28T00:16:08.358Z",
+     "artifact_id": "6d5bb008-d86b-4d68-9f3c-46d3d350a65e",
+     "media_id": "6d5bb008-d86b-4d68-9f3c-46d3d350a65e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-6-t1.mp4",
+     "sha256": "7f37db0d015a5fab7c0b10788e6e7674492f689c175ccebf5af56315d607dc3d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری، بچہ جواب دے تو فورا نہ بولیں، پھر رکیں، وہ خود بات بڑھا سکتا ہے۔",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Read at 8 frames: teacher in teal with white dupatta over her hair throughout, boys in grey, girl pupils with dupatta; no text, camera marks, maps or flags; speech matches (QG2 0.94). Notes: two boys appear instead of one, and the teacher lips move on a voice-over shot."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-28T00:23:53.624Z",
+     "artifact_id": "943f9e3e-b774-4f14-a78c-baaef10d6935",
+     "media_id": "943f9e3e-b774-4f14-a78c-baaef10d6935",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-7-t1.mp4",
+     "sha256": "c26fe4c51e12ed6ce8a78a075de92bddd213ad090af5bd6e952865ea440b45f1",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی کہاں ہوتی ہے نام پہلے لینے میں نام سنتے ہی باقی کلاس سوچنا چھوڑ دیتی ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at 8 frames: teacher in teal with dupatta over hair, whip-pan to three pupils looking away; all hair covered or modest; no text, camera marks, maps or flags; transcript matches the line (QG2 pass)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-28T00:30:10.610Z",
+     "artifact_id": "c62b094a-c1dc-4e9f-b638-f09a023cca42",
+     "media_id": "c62b094a-c1dc-4e9f-b638-f09a023cca42",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-a/ur/shot-8-t1.mp4",
+     "sha256": "1d9bfa5dd5135d475a279f71325d94998effeac2f76bf380e126e5cd620abedc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس انتظار کا نام ہے ویٹ ٹائم سوال تین سیکنڈ پھر نام روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-a/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Read at 8 frames: presenter in teal with white dupatta over her hair (head covered in every frame), dry cloth and raised-hand pupils behind, speaks to camera; no text, camera marks, maps or flags; transcript matches the line (QG2 1.0)."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6324,23 +6623,351 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.167Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:46:11.322Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T13:08:24.762Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:44.102Z",
+     "note": "owner script approval withdrawn: scene.cast added: the video model was not told the teacher's dress in shots 2 to 7 (LICENCE-A shot 2 came back bareheaded)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-27",
+      "note": "approved in the board-direct session after reading the review page"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:44.598Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.742Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-28T00:37:15.262Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-28T00:37:15.420Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-28T02:02:05.669Z"
     }
    ],
-   "script_sha256": "366fa95fd8e5b7621ac585133468351266d591613cbd935515f52e2372dc0bd3"
+   "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
+   "encoded_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.mp4",
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-b-ur",
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "assembled",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-28",
+     "note": "approved in the board-direct session after the cast was added"
+    },
+    "clips": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2026-12-29",
+     "notes": "Passing take per shot: 1 t3 (crop of t1), 2 to 8 t1. Contact sheets and transcripts reviewed."
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-28T21:50:58.022Z",
+     "artifact_id": "ba32de0c-3d86-4ec9-92d6-327faded2d20",
+     "media_id": "ba32de0c-3d86-4ec9-92d6-327faded2d20",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t1.mp4",
+     "sha256": "d40e9b02d6251f8c7df45db681719dfd6453be9518052bad0ac257313fd7ec4c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچہ کہتا ہے مجھے پرواں نہیں ٹیسٹ آیا مگر اس کا بیگ بند ہی رہا کیوں؟",
+      "missing": [
+       "پروا"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn gibberish subtitle at the bottom of the frame in the last two seconds (from about 6 s). Dress, setting, object and speech are right (QG2 0.938)."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-28T21:59:28.970Z",
+     "artifact_id": "ab62ccab-bbad-464a-acca-3d5132d534fb",
+     "media_id": "ab62ccab-bbad-464a-acca-3d5132d534fb",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-2-t1.mp4",
+     "sha256": "2a75f0db074de5616a4afc6ed412fcd207238cde2867ce96384b2ed3b5cbcb9d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کیا وہ سست ہے؟ ضروری نہیں شاید ڈر ہے کہ فیل ہوا تو سب اسے کمزور سمجھیں گے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Two classmates visible, not three. Uniforms, room and bag right, no lettering; full line spoken (QG2 1)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-28T22:08:00.741Z",
+     "artifact_id": "d7fed3dd-d950-44a1-8e7c-6079ac650506",
+     "media_id": "d7fed3dd-d950-44a1-8e7c-6079ac650506",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-3-t1.mp4",
+     "sha256": "8861191661d8af5dfe53d50a48cfefe5dd95705bb58515eb8fc3b8f579ffe24e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس لیے وہ کوشش ہی نہیں کرتا جیسے کہ میں نے تو پڑھا ہی نہیں تھا",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Three boys, one bag, no lettering, full line spoken (QG2 1). The bag ends in front of the bench rather than half hidden under it; the boy wears strap shoes."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2026-12-28T22:35:12.186Z",
+     "artifact_id": "d54bda1b-f62f-4bce-897c-2b50a58eeb5c",
+     "media_id": "d54bda1b-f62f-4bce-897c-2b50a58eeb5c",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t2.mp4",
+     "sha256": "825c3a8041a2c52789dd0a8136c7c3600dd45fca54aafc3be40b792196fc5f4b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "بچہ کہتا ہے مجھے پرواں نہیں ٹیسٹ آیا مگر اس کا بیگ بند ہی رہا کیوں؟",
+      "missing": [
+       "پروا"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Veo drew a camera interface (REC dot, corner brackets, battery icon) over the whole clip."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-28T22:44:40.306Z",
+     "artifact_id": "168c00f2-ef53-4045-80db-5fbac007b34f",
+     "media_id": "168c00f2-ef53-4045-80db-5fbac007b34f",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-4-t1.mp4",
+     "sha256": "d95aeba8cc4fbe4f2fc686dc51b87f374cd5ccec29c5c0ceab619517d227dc4c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یہ ڈر کیسے کم ہو؟ سٹیپ ون سب کے سامنے پوزیشن نہ سنائیں مقابلہ یہ ڈر بڑھاتا ہے",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Teacher and pupils in the right dress, plain whiteboard, no lettering; full line spoken (QG2 0.944, the only miss is the digit heard as a word)."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-28T22:54:04.385Z",
+     "artifact_id": "29ab06dd-8e86-489e-b8e0-5549fcc4c6b2",
+     "media_id": "29ab06dd-8e86-489e-b8e0-5549fcc4c6b2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-5-t1.mp4",
+     "sha256": "3a4789f806ae541fe1b4cbf553b9f1371a77fc33c6f28f8c75a12d47798c15ce",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو، ایسا کام دیں جو نہ بہت آسان ہو نہ ناممکن، بس تھوڑی کوشش مانگے",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Five blocks, one bag, teacher and boy in the right dress, no lettering; full line spoken (QG2 0.938, digit heard as a word)."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 3,
+     "at": "2026-12-28T22:56:33.737Z",
+     "artifact_id": "crop-of-licence-b-ur-s1-t1",
+     "model": "veo_lite (t1 cropped to 88% height to remove a drawn subtitle)",
+     "credits": 0,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-1-t3.mp4",
+     "sha256": "5c1b7f5f2c053a3b26aeb9498e2e0d8c49f55920823aa3fef637aa8323787501",
+     "source": "crop",
+     "producer": "ffmpeg",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Crop of take 1 removes the drawn subtitle; contact sheet clean, dress and setting right, audio copied from take 1 (QG2 0.938, the miss is a spelling variant of one word), QG1 pass."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-28T23:03:24.848Z",
+     "artifact_id": "0d511084-1856-44d1-ab02-d27ce1b37de4",
+     "media_id": "0d511084-1856-44d1-ab02-d27ce1b37de4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-6-t1.mp4",
+     "sha256": "23b5e7e3b050646e7c4bb5b243f45b461d122be8065f0244f968afe2507deedc",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری فیڈبیک اکیلے میں دیں اور کوشش کی بات کریں جیسے کہ تم نے طریقہ بدلا",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Tower has more than five blocks and the teacher leans rather than kneels; small lip movements while smiling under the voice-over. No lettering; full line spoken (QG2 0.941)."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-28T23:10:26.837Z",
+     "artifact_id": "9af148c9-e53d-4ed1-8ef3-4af3110e9a81",
+     "media_id": "9af148c9-e53d-4ed1-8ef3-4af3110e9a81",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-7-t1.mp4",
+     "sha256": "96b56da727e42b8d521c540960736a6ef50a34d5c6863db8d1db238dcf129215",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ پور غلطی پر پوچھیں اس سے کیا پتا چلا ڈر گیا تو بیگ بھی کھلا",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Six blocks rather than five, and the bag stays off the bench while the boy opens it. No lettering. Whisper heard Step four as Step por, so the owner should listen to that word (QG2 0.938)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-28T23:35:52.701Z",
+     "artifact_id": "812e16e5-729e-407d-810b-e3d1dd295f11",
+     "media_id": "812e16e5-729e-407d-810b-e3d1dd295f11",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-b/ur/shot-8-t1.mp4",
+     "sha256": "42c43d58a778a9c1b18f2fbe70970fef8c9ed884a1b0ee12ea2553236427e74d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایسا بچہ failure avoider ہے یعنی ناکامی سے بچنے والا سست نہیں روز ایک teacher tip subscribe کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-b/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Teacher and boy in the right dress, no lettering, full line with the subscribe ask spoken (QG2 1). One brief ghosted frame around 5 s as the picture moves in."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6349,23 +6976,384 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.509Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:47:28.333Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T13:08:25.004Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:45.406Z",
+     "note": "owner script approval withdrawn: scene.cast added: the video model was not told the teacher's dress in shots 2 to 7 (LICENCE-A shot 2 came back bareheaded)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-27",
+      "note": "approved in the board-direct session after reading the review page"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:45.750Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.872Z"
+    },
+    {
+     "state": "clips-generated",
+     "at": "2026-12-28T23:41:22.264Z"
+    },
+    {
+     "state": "clips-qa",
+     "at": "2026-12-28T23:41:22.378Z"
+    },
+    {
+     "state": "assembled",
+     "at": "2026-12-29T01:47:13.188Z"
     }
    ],
-   "script_sha256": "5f3bb1fdf7ea5dec2d858174dd02b7837aff32b9355b2c1d6ee33f0431089125"
+   "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",
+   "encoded_file": "~/studio-media/teasers/licence-b/ur/teaser.mp4",
+   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-c-ur",
    "id": "licence-c",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "C-052 (two boys in shot 6, one more take), answered on the Decisions page; the spoken lines are unchanged"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-29T03:56:16.753Z",
+     "artifact_id": "b0427dbc-574a-4af5-a418-bc94b305907e",
+     "media_id": "b0427dbc-574a-4af5-a418-bc94b305907e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-1-t1.mp4",
+     "sha256": "2e509fc34e6616e3c194c9b233af0fada799cab34fa6fab31b0000a48d02f978",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "گھنٹی بجی اور کلاس میں شور مچ گیا روٹین بتائی تو تھی پھر غلطی کہاں ہوئی؟",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; teacher dress and pupil dupattas correct; no text, map, flag or camera marks. Notes: more than the eight pupils asked for; they jump with arms up rather than scatter; the bell reads as a knob-topped desk bell in the close half."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-29T10:05:31.580Z",
+     "artifact_id": "042c7202-2b2f-4b01-a038-b15f2e091801",
+     "media_id": "042c7202-2b2f-4b01-a038-b15f2e091801",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-2-t1.mp4",
+     "sha256": "1e48c3d30977619777f73eb5eea092b8985840c76759e2b68c1b9f8f7e0df66c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روتین کا صرف احلان ہوا تھا مشک نہیں مشک کے بغیر روتین بس ایک خواہش ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells elaan and mashq by sound). Teacher and girl pupils dressed as cast; no text, map, flag or camera marks. Notes: around seconds 4 to 5 the teacher holds a second brass bell in the other hand (count asked for one); pupils sit at desks more than they bump into benches."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-29T10:12:04.487Z",
+     "artifact_id": "7b63884a-d1ee-4231-adce-2b6f501ddf2a",
+     "media_id": "7b63884a-d1ee-4231-adce-2b6f501ddf2a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-3-t1.mp4",
+     "sha256": "4c930e6d4aa49602f33444782145fd9605cf075591d530103e4cb9dc8af1fb8e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ون ایک چھوٹا کام چن کر سکھائیں جیسے کہ غنٹی بجے تو سب اپنے گروپ میں جائیں",
+      "missing": [
+       "1"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 1 is spoken as one; ghanti is transcribed with ghain, owner to listen. Dress correct; no text, map, flag or camera marks. Notes: the teacher lips move as if speaking although the line is a voice-over and the script asked for mouth closed."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-29T10:18:07.513Z",
+     "artifact_id": "5e3dad26-eeba-4030-ad99-489c0ce7daa1",
+     "media_id": "5e3dad26-eeba-4030-ad99-489c0ce7daa1",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-4-t1.mp4",
+     "sha256": "3990969872edd3552823e4d52b3333fa447520ce0f4cff0199bcd23a05d17aff",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.933,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ ٹو خود کر کے دکھائیں غنٹی، کھڑے ہونا اور خاموشی سے اپنی جگہ جانا",
+      "missing": [
+       "2"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 2 is spoken as two; ghanti is transcribed with ghain, owner to listen. Teacher dress correct; no text, map, flag or camera marks. Notes: some background girls have braids and uncovered hair; more than eight pupils; the teacher lips move and they end with a finger on the lips."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-29T10:24:53.904Z",
+     "artifact_id": "7ef8cbff-e25d-49dd-97aa-f37416b35715",
+     "media_id": "7ef8cbff-e25d-49dd-97aa-f37416b35715",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-5-t1.mp4",
+     "sha256": "43ff2d65b9c7287c7c4ee6e7e483ea248e365929580472bec278d83bfdf2f798",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "سٹیپ تھری بچوں سے مشک کرائیں اور ساتھ فیڈبیک دیں جیسے کہ سب خاموشی سے چلے شاباش",
+      "missing": [
+       "3"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line; Step 3 is spoken as three. Teacher dress correct; no text, map, flag or camera marks. Notes: one of the girls in the line has a braid and uncovered hair; four pupils rather than eight; the teacher ends with palms pressed together."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-29T10:32:28.088Z",
+     "artifact_id": "2b3a86a6-afd4-45ec-a3bd-50eecd4a0da5",
+     "media_id": "2b3a86a6-afd4-45ec-a3bd-50eecd4a0da5",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t1.mp4",
+     "sha256": "fa76b3011c2093015a797b6b770f65fbb516dc3adc91626498c277a9caa49cc4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress against the approved cast: the featured girl pupil has uncovered hair with braids and the dupatta on the shoulders for the whole shot. Speech matches the line; no text, map, flag or camera marks. Retake needed."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-31T16:04:57.514Z",
+     "artifact_id": "fab25890-1bdd-477a-bd27-385912cfc86e",
+     "media_id": "fab25890-1bdd-477a-bd27-385912cfc86e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-7-t1.mp4",
+     "sha256": "74f63e71547f18aa7ed469fedd41a25878026a5f21e05df158f35a42e5dc6447",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اب گھنٹی بچتی ہے اور بچے بغیر کہے گروپس بنا لیتے ہیں وقت کس کا بچا؟ آپ کا",
+      "missing": [
+       "بجتی"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells bajti as bachti by sound). Girl pupils have dupattas over their hair, teacher teal with white dupatta; no text, map, flag or camera marks. Notes: bell held up at the start, pupils walk into two groups of about four from above."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-31T16:12:32.392Z",
+     "artifact_id": "caea1f31-2742-43a0-8d22-dfdf7517752b",
+     "media_id": "caea1f31-2742-43a0-8d22-dfdf7517752b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-8-t1.mp4",
+     "sha256": "f4f06dd01d79000152aa64523a867fd195dccf3daa6c5536c70fed42dd2dde67",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "طریقہ جب عادت بن جائے تو وہ روٹین ہے یعنی معمول روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface in the last frames: REC dot, 8K label and viewfinder corner brackets. Speech matches the line."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2026-12-31T16:19:47.210Z",
+     "artifact_id": "2444e97e-f83b-4342-bce5-ba85f1dd0314",
+     "media_id": "2444e97e-f83b-4342-bce5-ba85f1dd0314",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t2.mp4",
+     "sha256": "aea6d5d9f943bfea5adb95ab7d50d390fdfa84dc3e8553395353cad50fe326a0",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے؟ سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface (REC dot, viewfinder corner brackets) in every frame and the girl pupil has uncovered braids. Speech matches the line."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2026-12-31T16:32:32.712Z",
+     "artifact_id": "4d622009-630f-4324-be76-73d6c64b6d54",
+     "media_id": "4d622009-630f-4324-be76-73d6c64b6d54",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-8-t2.mp4",
+     "sha256": "c56c7acc597581a13a06c6e6fe7875f9e0b4825f1906eb12f61b986069f8bbcf",
+     "source": "recovered",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "طریقہ جب عادت بن جائے تو وہ روٹین ہے یعنی معمول روز ایک تیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Speech matches the line (whisper spells teacher as teechar). Teacher teal with white dupatta over hair, girl pupils covered; no text, map, flag or camera marks. Notes: only about five pupils seated rather than eight; bell on the bench at the start."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 3,
+     "at": "2026-12-31T16:35:18.247Z",
+     "artifact_id": "fb1d7ec3-b612-4eb4-a095-47656ef66574",
+     "media_id": "fb1d7ec3-b612-4eb4-a095-47656ef66574",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-c/ur/shot-6-t3.mp4",
+     "sha256": "593d60c82caf778d3e8bd3a494a18049933fc113ec1883e08ad2367c61d24629",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اگلے دن پھر بھول گئے سٹیپ فور دوبارہ سکھائیں خاص طور پر سال کے پہلے دو ہفتوں میں",
+      "missing": [
+       "4"
+      ],
+      "strip": "~/studio-media/teasers/licence-c/ur/qg2/shot-6-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wrong dress against the approved cast: the featured girl pupil has uncovered hair in braids, no dupatta, for the whole shot. No camera marks; speech matches (Step 4 spoken as four). Third take, retake limit reached."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6374,9 +7362,65 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:31.873Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T11:46:11.923Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T13:08:25.267Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:46.626Z",
+     "note": "owner script approval withdrawn: scene.cast added: the video model was not told the teacher's dress in shots 2 to 7 (LICENCE-A shot 2 came back bareheaded)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-27",
+      "note": "approved in the board-direct session after reading the review page"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-27T16:03:46.859Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-27T19:50:46.982Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:26.632Z",
+     "note": "owner script approval withdrawn: picture wording changed on the owner's answer C-052 (two boys in shot 6, one more take)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-28",
+      "note": "approved in the board-direct session after the cast was added"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:26.770Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:05:27.214Z"
     }
    ],
-   "script_sha256": "90d6b997856a12dc9bbb1e002c809db8287fa52c3a20814a5ebac15ee0a186c0"
+   "script_sha256": "b53c92d786c177d9d66cb575181e16891f43388adb8a552e37e559bbfd3bb213",
+   "extra_takes": {
+    "6": {
+     "n": 1,
+     "by": "owner",
+     "ref": "C-052, 2027-01-01"
+    }
+   }
   },
   {
    "key": "licence-d-ur",
@@ -6392,7 +7436,7 @@
     "script": {
      "verdict": "approve",
      "by": "owner",
-     "date": "2026-12-21",
+     "date": "2027-01-01",
      "note": "crew approve-script via web"
     }
    },
@@ -6825,6 +7869,111 @@
       "by": "claude",
       "notes": "Line matches, no readable text, whip-pan blur is the intended move. Spot-check: the school pupils are bare-headed with dupatta on the shoulders (uniform), and sticky notes carry faint unreadable marks."
      }
+    },
+    {
+     "shot": 1,
+     "take": 4,
+     "at": "2026-12-31T14:05:46.564Z",
+     "artifact_id": "crop-of-t3",
+     "crop_of": 3,
+     "allowed_by": "owner",
+     "model": "veo_lite (t3 cropped 82% to remove a drawn viewfinder overlay)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-d/ur/shot-1-t4.mp4",
+     "sha256": "0559b8cbb4efc2ed63d77270ea10423c79f73265aee382e7f118a5424f2c20d3",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "82 percent crop of take 3, allowed by the owner on 2026-12-31. The drawn marks are gone in 16 of 16 sampled frames; face, hands and sheets stay in frame; faint unreadable print on the sheets. Sound copied from take 3, whose line matched."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 3,
+     "at": "2027-01-01T10:06:53.493Z",
+     "artifact_id": "9a98b5d3-2b68-4a11-bd9a-9ead79099c2b",
+     "media_id": "9a98b5d3-2b68-4a11-bd9a-9ead79099c2b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-2-t3.mp4",
+     "sha256": "9154286bb0e019240c0b671f8a823eb0ff735e414875b32ada55ffc10a2078a7",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کے چار حصے Criteria, Performance Levels, Descriptors اور Scoring Rule",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-2-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 2 (revised prompt, no paper or blackboard). Line matches exactly (QG2 1.0). Head fully covered, teal shalwar kameez; counts on raised fingers 1 to 4 and ends on four; corridor background with a blurred unreadable poster; no lettering, no drawn marks."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 3,
+     "at": "2027-01-01T10:15:13.831Z",
+     "artifact_id": "a6b998bd-f2e2-4724-a177-ca61568de4d2",
+     "media_id": "a6b998bd-f2e2-4724-a177-ca61568de4d2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-3-t3.mp4",
+     "sha256": "7964a7d83031623095a438e275c708da68868d11fbe735ce2bc83b4557238a3b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کرائیٹیریا قطارے ہیں کام کی وہ خوبیاں جو مقصد سے آتی ہیں لیولز عموماً تین سے پانچ",
+      "missing": [
+       "قطاریں",
+       "levels"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-3-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 3 (revised prompt, no blackboard). Line heard whole: قطارے/لیولز are whisper variants of قطاریں and levels, so nothing is missed. Head covered, teal shalwar kameez; sets coloured wooden blocks out in three colour groups on a bare wooden table before a tall sunlit window; no lettering, no drawn marks."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 3,
+     "at": "2027-01-01T10:22:16.696Z",
+     "artifact_id": "ec269f71-d0a3-4399-8eb6-8629c33648b4",
+     "media_id": "ec269f71-d0a3-4399-8eb6-8629c33648b4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-4-t3.mp4",
+     "sha256": "ee50bc92bac22795c7a3be68ab41e037cdbb2f0029acf08b61ef06de224de332",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کی دو قسمیں ہیں ایک تیز ہے دوسری بتاتی ہے کیا بہتر کریں کونسی",
+      "missing": [
+       "کون",
+       "سی"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-4-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 4 (revised prompt, no sticky notes or desk). Line heard whole: کونسی is one whisper word for کون سی. Head covered, teal shalwar kameez, same presenter as shots 2 and 3; slow dolly down a bare school corridor, raises an open palm then both in a weighing gesture; wall posters blurred and unreadable; no drawn marks."
+     }
     }
    ],
    "history": [
@@ -6839,24 +7988,529 @@
     {
      "state": "script-approved",
      "at": "2026-12-22T06:01:17.908Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-31T14:05:46.927Z",
+     "note": "owner script approval withdrawn: shots 2, 3 and 4 get new pictures without paper, sticky notes or a blackboard, because Veo drew lettering on them; the spoken lines are unchanged. The owner approves the new version before any credit is spent",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-21",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-31T14:05:47.040Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T10:04:57.734Z"
     }
    ],
-   "script_sha256": "cce42f083a3a954b8093704a9cee966adb49a6b003b7b59dc584e227560c881b",
-   "blocked": "Owner decision: shot 1 failed all three takes (take 3 has drawn viewfinder marks only; an 82 percent crop would clear them). Choose: allow a cropped take, allow one more take, or change the shot 1 prompt and re-approve. Shots 2, 3, 4 have one retake left and shot 8 two."
+   "script_sha256": "f2f48bbb1e8c19a05fb5dd294e7b20c9a7723a8365f3929248acbc96a2751e22"
   },
   {
    "key": "licence-e-ur",
    "id": "licence-e",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "C-054 (new pictures for shots 6 and 8, one last take each), answered on the Decisions page; the spoken lines are unchanged"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2026-12-31T20:05:27.892Z",
+     "artifact_id": "c544f1f0-1323-47e5-9321-335dda1fa080",
+     "media_id": "c544f1f0-1323-47e5-9321-335dda1fa080",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-1-t1.mp4",
+     "sha256": "2c2c91ec5261759f4996df22d442b1242d37ebcf450e8497526bd343e4c7e09f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین اسکول کیوں نہیں آتے چار عام وجوہات معلوم ہوں تو حل نکلتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn garbled Urdu subtitle text burned into the lower frame. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2026-12-31T20:12:56.820Z",
+     "artifact_id": "48cca5e3-3f09-45eb-8f9b-b51bee163329",
+     "media_id": "48cca5e3-3f09-45eb-8f9b-b51bee163329",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-2-t1.mp4",
+     "sha256": "6efebce8f90cfa25be8a46a1327377676baa8bd9e0b95e8ae79a3aea6ef15a6b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک، والدین خود کم پڑے ہیں دو، ان کے کام کے اوقات اسکول سے ٹکراتے ہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Mother at village doorway, hair covered, no text or overlay. Speech matches (QG2 1.0; heard پڑے for پڑھے, likely transcription)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2026-12-31T20:21:21.395Z",
+     "artifact_id": "3f0bb5d7-c36b-426e-9d4f-adac47a2c974",
+     "media_id": "3f0bb5d7-c36b-426e-9d4f-adac47a2c974",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-3-t1.mp4",
+     "sha256": "d1cf292b05b7e95b427b4bc11c2d1c4f0711c6f642ea8a401cb0010838fbbf07",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "3. آنے جانے کا خرچ 4. اسکول انہیں صرف تب بلاتا ہے جب بچہ مشکل میں ہو",
+      "missing": [
+       "تین",
+       "چار"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder corner brackets in all three frames. Speech matches (digits transcribed for تین and چار). Retake, or crop as a new take."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 1,
+     "at": "2026-12-31T20:28:52.672Z",
+     "artifact_id": "b77f361b-bcac-4f0a-9176-8578a1224cd5",
+     "media_id": "b77f361b-bcac-4f0a-9176-8578a1224cd5",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t1.mp4",
+     "sha256": "c7167303956a51aca3e197f53ad48e4c41faf4e522ff1680b2c39c97881f97a4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Young teacher's hair is uncovered, dupatta on shoulders; visual_style requires it to cover the hair. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 1,
+     "at": "2026-12-31T20:37:45.806Z",
+     "artifact_id": "6ae9c6ef-d14c-4af7-aada-a3e29243a132",
+     "media_id": "6ae9c6ef-d14c-4af7-aada-a3e29243a132",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-5-t1.mp4",
+     "sha256": "354b3c0ca47fde9394d2d4eb4c050c93dab14fe16d1ca9a452083a1244118dc5",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.941,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "NPSTP Standard 8 کہتا ہے پہل استاد کریں والدین سمجھتے ہیں کہ یہ ماہرین کا کام ہے",
+      "missing": [
+       "کرے"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-5-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Child reads to grandfather, no readable text or overlay; child's lips move under the voice-over. Heard کریں for کرے (QG2 0.941); listen at spot-check."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-31T22:34:32.188Z",
+     "artifact_id": "68b506b3-c2fc-420e-a291-6881aee09d73",
+     "media_id": "68b506b3-c2fc-420e-a291-6881aee09d73",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-6-t1.mp4",
+     "sha256": "b0612249ec1b069bf9f93932d141723b971a0c44d159d6756a627603133f5a4a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسکول کو ہب بنائیں دوپہر میں ماں کی خواندگی کلاس صحت کی آگاہی اور چھوٹی لائبریری",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher hair uncovered (dupatta round the neck); lettered book covers and wall posters. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-31T22:52:41.995Z",
+     "artifact_id": "7779169e-8c9c-415c-a3cc-6783686d215d",
+     "media_id": "7779169e-8c9c-415c-a3cc-6783686d215d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-8-t1.mp4",
+     "sha256": "beceec109dfc9ef7b2be9d20e1f55d080f17eff12cff842af04515947b280976",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین کی شرکت کی چھ قسمیں ہیں Parenting, Communicating, Volunteering, Learning at Home, Decision Making, Collaborating",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "World map poster on the school wall, women with hair uncovered, a cross emblem on a bag. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 1,
+     "at": "2026-12-31T23:01:42.698Z",
+     "artifact_id": "c8836c39-210f-4fe2-bef5-5793cd35c137",
+     "media_id": "c8836c39-210f-4fe2-bef5-5793cd35c137",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t1.mp4",
+     "sha256": "ff4ce0f8c70652d300e7b8d8d3ad4618a0599b83798e7584a1e85f10cc5c3968",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جواب روز دس منٹ بچہ گھر میں کسی کو پڑ کر سنائے روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-9-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn subscribe button with readable English text in the last frame. Dress and speech fine (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-31T23:07:41.704Z",
+     "artifact_id": "1dec5365-7af2-44fc-86e3-da642c7e115b",
+     "media_id": "1dec5365-7af2-44fc-86e3-da642c7e115b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-7-t1.mp4",
+     "sha256": "8a64b40d3b66692f7d0c6067a8ad3bd27e7b9b1400f69c3c893bf9e8743f7c6f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اثر دونوں طرف ہے اسکول کمیونٹی پر کمیونٹی اسکول پر امریکی تحقیق سات کام سے بچے بہتر",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Presenter head and shoulders, hair covered, no text or overlay. Heard سات for ساتھ (QG2 1.0); listen at spot-check."
+     }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2027-01-01T00:49:08.467Z",
+     "artifact_id": "f3b547aa-1f56-400b-b7a1-eb475824931a",
+     "media_id": "f3b547aa-1f56-400b-b7a1-eb475824931a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-1-t2.mp4",
+     "sha256": "8bd19c38bd3d0d43a960c44fdddbda513411907f5e7f9c89e5cac639f8eb11f9",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین اسکول کیوں نہیں آتے چار عام وجوہات معلوم ہو تو حل نکلتا ہے",
+      "missing": [
+       "ہوں"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Presenter hair covered, parents at the gate, no text or overlay. Heard ہو for ہوں (QG2 0.929); listen at spot-check."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2027-01-01T00:57:17.370Z",
+     "artifact_id": "8dd31ea2-20a8-4531-9d08-eb6d2950649b",
+     "media_id": "8dd31ea2-20a8-4531-9d08-eb6d2950649b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-3-t2.mp4",
+     "sha256": "b8c779b74ba7546b70f948317ebd67866b8bd46b5efc13e787f2d34c714dcc92",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "3. آنے جانے کا خرچ 4. اسکول انہیں صرف تب بلاتا ہے جب بچہ مشکل میں ہو",
+      "missing": [
+       "تین",
+       "چار"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Father on a field path with a tool, school building beyond, no text or overlay. Speech matches (digits transcribed for تین and چار, QG2 0.882)."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2027-01-01T01:04:53.679Z",
+     "artifact_id": "1d425ee9-8b12-4fdb-9cfd-89e4de164846",
+     "media_id": "1d425ee9-8b12-4fdb-9cfd-89e4de164846",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t2.mp4",
+     "sha256": "471b00cf8f5fa40f5124a2bbc2a9295f243f4f52745d6504c203310804fee4db",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder corner brackets in all three frames and a lettered book cover in the teacher's arms. Speech matches (QG2 1.0)."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2027-01-01T01:13:54.327Z",
+     "artifact_id": "6b708405-0bb0-4710-83d4-ee8fab326ca4",
+     "media_id": "6b708405-0bb0-4710-83d4-ee8fab326ca4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-6-t2.mp4",
+     "sha256": "393f3601dfef8a651b9beab1e2b61a1e8d250039a5046a7dcb58202dd40ca191",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسکول کو ہب بنائیں دوپہر میں ماں کی خواندگی کلاس صحت کی آگاہی اور چھوٹی لائبری",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-6-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher and some mothers have uncovered hair; lettered books on the shelf and open pages; boards on the wall. Same faults as take 1: propose a changed shot to the owner before take 3. Speech matches (QG2 1.0)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2027-01-01T01:22:40.308Z",
+     "artifact_id": "53293f6c-a888-4f75-aac8-c06bc68ae7b3",
+     "media_id": "53293f6c-a888-4f75-aac8-c06bc68ae7b3",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-8-t2.mp4",
+     "sha256": "7fcc0ddd457b71262d16a7cc0095af84c6b713e8b08a47804fcf7156010137c6",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین کی شرکت کی چھے قسمیں ہیں Parenting, Communicating, Volunteering, Learning at Home, Decision Making, Collaborating",
+      "missing": [
+       "چھ"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher hair uncovered (dupatta on shoulders), as in take 1: propose a changed shot to the owner before take 3. Map and cross faults gone. Speech matches (QG2 0.938; heard چھے for چھ)."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 2,
+     "at": "2027-01-01T02:34:33.793Z",
+     "artifact_id": "2398a77f-4b41-456e-b3d4-a01c0959bf2e",
+     "media_id": "2398a77f-4b41-456e-b3d4-a01c0959bf2e",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t2.mp4",
+     "sha256": "fc054e7b524a255019c6ac375c3adb5f81753042be64e5e675e6bdf048a70def",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جواب روز دس منٹ بچہ گھر میں کسی کو پڑ کر سنائے روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-9-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Wall poster with lettering (pseudo-Urdu heading) at the left edge. Dress, drawn marks and speech fine (QG2 1.0). Fixed by a free crop as take 3."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 3,
+     "at": "2027-01-01T02:41:13.086Z",
+     "artifact_id": "ca78d937-2639-4d85-b0ed-4e11d3418ba9",
+     "media_id": "ca78d937-2639-4d85-b0ed-4e11d3418ba9",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t3.mp4",
+     "sha256": "e05b6cc0f0021829a049296267189006b524463804a27699439cfcf0d2386e9e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera interface (REC, battery, corner brackets, DK) in all three frames. Dress and speech fine (QG2 1.0). Take limit reached. An unrecorded preview of an 82% crop removes every mark in 16 sampled frames; recording it needs the owner word (crop_of 3, credits 0, allowed_by owner)."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 3,
+     "at": "2027-01-01T02:47:57.690Z",
+     "artifact_id": "licence-e-ur-s9-crop-of-t2",
+     "crop_of": 2,
+     "model": "veo_lite (t2 cropped 88% from the right to remove a lettered wall poster)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t3.mp4",
+     "sha256": "d921fd37ba194e634a4e867b58d7e4eb2a46df44edaf08a2aecb27aed0e20aa5",
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Crop of take 2. The lettered poster is gone in 16 sampled frames; a small blurred unreadable poster stays on the corridor wall, and one hand touches the frame edge during the gesture. QG1 pass; sound copied from take 2 (QG2 1.0; heard پڑ for پڑھ, listen at spot-check)."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 4,
+     "at": "2027-01-01T12:05:28.448Z",
+     "artifact_id": "licence-e-ur-s4-crop-of-t3",
+     "crop_of": 3,
+     "allowed_by": "owner",
+     "model": "veo_lite (t3 cropped 82% to remove a drawn camera interface)",
+     "credits": 0,
+     "source": "crop",
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t4.mp4",
+     "sha256": "edc30822e9e3b8292aaf950b45b3b3bee1869888ab46cdf00a40656346d9ca17",
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "82 percent crop of take 3, allowed by the owner (C-053, 2027-01-01). No drawn mark in 16 of 16 sampled frames; hair covered, both women in frame. Sound copied from take 3 (QG2 1.0)."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
@@ -6865,9 +8519,38 @@
     {
      "state": "scripted",
      "at": "2026-12-18T05:15:32.681Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2026-12-29T14:19:29.954Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2026-12-31T18:17:24.909Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:27.547Z",
+     "note": "owner script approval withdrawn: picture wording changed on the owner's answer C-054 (new pictures for shots 6 and 8, one last take each)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2026-12-31",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T12:05:27.723Z",
+     "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:05:28.308Z"
     }
    ],
-   "script_sha256": "df3cd8a3ce2bbb87ec4475efb186a8fbd3f6969804c9b6bbb5d2ccf7ea8174b7"
+   "script_sha256": "b08c7df7257cadcf1982ffb46383ed8c5ead4c95bf5d9f56726ade193dcefe3e"
   }
  ]
 }

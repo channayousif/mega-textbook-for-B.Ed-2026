@@ -1,0 +1,238 @@
+{
+  "course": "GUHQ-400",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Application, Tafsir and Review",
+    "ur": "عمل، تفسیر اور جائزہ"
+  },
+  "subtitle": {
+    "en": "GUHQ-400 Fehm-e-Quran - II, Unit 4",
+    "ur": "GUHQ-400 فہمِ قرآن - II، یونٹ 4"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 4.1: Theme-based tafsir of longer passages",
+        "ur": "موضوع 4.1: طویل متن کی موضوعاتی تفسیر"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What tafsir is and what it draws on",
+        "ur": "تفسیر کیا ہے اور کن مآخذ پر کھڑی ہے"
+      },
+      "points": {
+        "en": [
+          "Tafsir is the disciplined effort to explain the meanings of the Qur'an.",
+          "It draws first on the Qur'an itself, because one verse often clarifies another.",
+          "Then come the Sunnah, the companions' reports, the Arabic language and reasoned scholarship.",
+          "Tafsir bi'l-ma'thur is built on transmitted reports; tafsir bi'l-ra'y on reasoned study."
+        ],
+        "ur": [
+          "تفسیر قرآن کے معانی سمجھانے کی نظم شدہ کوشش ہے۔",
+          "پہلا مآخذ خود قرآن ہے، کیونکہ ایک آیت اکثر دوسری آیت کو واضح کرتی ہے۔",
+          "پھر سنت، صحابہ کرام کی روایات، عربی زبان اور منطقی علم آتے ہیں۔",
+          "تفسیر بِالماثور منتقل روایات پر، اور تفسیر بِالرأی منطقی مطالعے پر مبنی ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Following one theme through a passage",
+        "ur": "متن میں ایک موضوع کو دیکھنا"
+      },
+      "points": {
+        "en": [
+          "Theme-based tafsir follows one thread across a passage instead of stopping at each word.",
+          "The course names four themes: Tawhid, Nubuwwah, Akhirah and Adab.",
+          "You find a theme by asking what the passage keeps returning to.",
+          "Surah Al-Asr carries Akhirah and Adab: belief, good work, truth and patience lead out of loss."
+        ],
+        "ur": [
+          "موضوعاتی تفسیر ہر لفظ پر رکے بغیر ایک موضوع کو پورے متن میں دیکھتی ہے۔",
+          "کورس کے چار موضوعات ہیں: توحید، نبوت، آخرت اور ادب۔",
+          "موضوع تلاش کرنے کے لیے پوچھیں کہ متن بار بار کس بات کی طرف لوٹتا ہے۔",
+          "سورہ العصر میں آخرت اور ادب ہیں: ایمان، نیک کام، حق اور صبر انسان کو نقصان سے نکالتے ہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Five steps of careful interpretation",
+        "ur": "احتیاطی تفسیر کے پانچ مراحل"
+      },
+      "figure": "/img/figures/guhq-400/unit-04/fig-U4-1",
+      "caption": {
+        "en": "Read the text, check a translation, consult a tafsir, consider the context, then draw the lesson.",
+        "ur": "متن پڑھیں، ترجمہ چیک کریں، تفسیر سے رجوع کریں، سیاق پر غور کریں، پھر درس نکالیں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Occasion, wording and honest limits",
+        "ur": "مناسبت، لفظ اور ایماندارانہ حدود"
+      },
+      "points": {
+        "en": [
+          "Asbab al-nuzul are the reported circumstances in which a verse or surah was revealed.",
+          "The occasion explains why a verse came; the generality of its wording governs what it means.",
+          "A translation is one choice among possible meanings, so it is only a starting point.",
+          "A teacher says clearly what the text says, what a tafsir says and what the teacher thinks."
+        ],
+        "ur": [
+          "اسباب النزول وہ منتقل حالات ہیں جن میں کوئی آیت یا سورہ نازل ہوئی۔",
+          "مناسبت بتاتی ہے کہ آیت کیوں نازل ہوئی؛ لفظ کی عموم اس کے معنی کا حکم دیتی ہے۔",
+          "ترجمہ ممکنہ معانی میں سے ایک انتخاب ہے، اس لیے وہ صرف نقطہ آغاز ہے۔",
+          "معلم واضح رکھے کہ متن کیا کہتا ہے، تفسیر کیا کہتی ہے اور خود معلم کیا سوچتا ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "One passage, worked through",
+        "ur": "ایک متن، حل شدہ مطالعہ"
+      },
+      "figure": "/img/figures/guhq-400/unit-04/fig-U4-2",
+      "caption": {
+        "en": "Surah Al-Asr (103:1-3): the translation, the tafsir point used and the lesson drawn.",
+        "ur": "سورہ العصر (103:1-3): ترجمہ، استعمال شدہ تفسیری نکتہ اور نکالا گیا درس۔"
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 4.2: From understanding to conduct",
+        "ur": "موضوع 4.2: فہم سے عمل تک"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Knowing a meaning and acting on it",
+        "ur": "معنی جاننا اور اس پر عمل کرنا"
+      },
+      "points": {
+        "en": [
+          "Application is moving from knowing the meaning of a passage to acting on it.",
+          "The Qur'an joins knowledge to deed: belief is paired with righteous deeds (103:3).",
+          "Surah Al-Ma'un names the one who denies the recompense by his conduct (107:2-3).",
+          "The test of understanding is what you would do, not what you can repeat."
+        ],
+        "ur": [
+          "عمل کا مطلب ہے متن کا معنی جاننے سے اس پر عمل کرنے تک پہنچنا۔",
+          "قرآن علم کو عمل سے جوڑتا ہے: ایمان کے ساتھ نیک کام جوڑے گئے ہیں (103:3)۔",
+          "سورہ الماعون میں بدلے کو جھٹلانے والا اپنے سلوک سے پہچانا جاتا ہے (107:2-3)۔",
+          "سمجھ کی کسوٹی یہ ہے کہ آپ کیا کریں گے، نہ کہ آپ کیا دہرا سکتے ہیں۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Teachings at home, school and society",
+        "ur": "گھر، مدرسے اور معاشرے میں تعلیمات"
+      },
+      "figure": "/img/figures/guhq-400/unit-04/fig-U4-3",
+      "caption": {
+        "en": "A teaching walks into the home, the school and the street.",
+        "ur": "کوئی تعلیم گھر، مدرسہ اور سڑک تک چل آتی ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Three spheres of conduct",
+        "ur": "عمل کے تین میدان"
+      },
+      "points": {
+        "en": [
+          "Home: keep promises, speak the truth, be patient and guard the prayer on time.",
+          "School: check a report before acting on it, so a rumour does not ruin a pupil (49:6).",
+          "School: make peace justly between pupils (49:9-10) and do not ridicule a classmate (49:11).",
+          "Society: worth is measured by taqwa, not by birth or wealth (49:13).",
+          "Society: treat the orphan, the poor and the stranger with dignity."
+        ],
+        "ur": [
+          "گھر: وعدہ نبھائیں، سچ بولیں، صبر کریں اور نماز وقت پر قائم رکھیں۔",
+          "مدرسہ: خبر پر عمل سے پہلے چھان بین کریں، تاکہ افواہ کسی شاگرد کو تباہ نہ کرے (49:6)۔",
+          "مدرسہ: شاگردوں میں انصاف سے صلح کرائیں (49:9-10) اور مذاق نہ اڑائیں (49:11)۔",
+          "معاشرہ: انسان کی قدر تقویٰ سے ہے، خاندان یا دولت سے نہیں (49:13)۔",
+          "معاشرہ: یتیم، مسکین اور اجنبی کے ساتھ عزت سے سلوک کریں۔"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The teacher's life",
+        "ur": "معلم کی زندگی"
+      },
+      "points": {
+        "en": [
+          "A teacher is the lesson the pupils read most often.",
+          "Punctual, fair, patient and sincere conduct lets pupils see the meaning before hearing it.",
+          "Tawhid makes the work an act of worship; Nubuwwah shows the Prophet as the model.",
+          "Akhirah makes the teacher answerable; Adab shapes every word in the classroom."
+        ],
+        "ur": [
+          "معلم وہ درس ہے جو شاگرد سب سے زیادہ پڑھتے ہیں۔",
+          "وقت کی پابندی، انصاف، صبر اور ایمانداری سے شاگرد معنی سننے سے پہلے دیکھ لیتے ہیں۔",
+          "توحید کام کو عبادت بناتی ہے؛ نبوت پیغمبر کو پیروی کا نمونہ دکھاتی ہے۔",
+          "آخرت معلم کو جوابدہ بناتی ہے؛ ادب کلاس کے ہر لفظ کو شکل دیتا ہے۔"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Practical lessons for a teacher",
+        "ur": "معلم کے لیے عملی دروس"
+      },
+      "figure": "/img/figures/guhq-400/unit-04/fig-U4-4",
+      "caption": {
+        "en": "Lessons from the passages studied, each with its surah and ayah.",
+        "ur": "مطالعہ کردہ متنوں سے دروس، ہر ایک کے ساتھ اس کی سورہ اور آیت۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "From careful reading to conduct",
+        "ur": "احتیاطی مطالعے سے عمل تک"
+      },
+      "points": {
+        "en": [
+          "Tafsir draws first on the Qur'an, then the Sunnah, companions, language and reasoned scholarship.",
+          "Read, translate, consult tafsir, consider context and asbab al-nuzul, then draw the lesson.",
+          "Understanding is complete only when it becomes conduct at home, in school and in society.",
+          "A teacher models these meanings in daily conduct."
+        ],
+        "ur": [
+          "تفسیر پہلے قرآن پر، پھر سنت، صحابہ، زبان اور منطقی علم پر کھڑی ہے۔",
+          "متن، ترجمہ، تفسیر، سیاق اور اسباب النزول کے بعد درس نکالیں۔",
+          "سمجھ تب مکمل ہوتی ہے جب وہ گھر، مدرسے اور معاشرے میں عمل بن جائے۔",
+          "معلم ان معانی کو روزمرہ عمل میں نمونہ بناتا ہے۔"
+        ]
+      }
+    }
+  ]
+}

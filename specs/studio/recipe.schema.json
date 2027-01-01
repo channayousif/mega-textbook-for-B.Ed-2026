@@ -84,6 +84,22 @@
    "description": "teaser@5 (D-2026-0113): a spoken subscribe line allowed in the last shot only. allowed_brand_words are the brand_words sources exempt there.",
    "properties": { "words": { "type": "array", "items": { "type": "string" } }, "allowed_brand_words": { "type": "array", "items": { "type": "string" } }, "require_in_last_shot": { "type": "boolean" }, "max_words": { "type": "integer", "minimum": 3 } }
   },
+  "scene": {
+   "type": "object", "additionalProperties": false, "required": ["required"],
+   "description": "teaser@6: the script names one place and one object (scene). The builder repeats the place in every full-frame shot; the object is in shot 1 and in at least object_min_share of the full-frame shots.",
+   "properties": { "required": { "type": "boolean" }, "object_min_share": { "type": "number", "minimum": 0, "maximum": 1 },
+    "cast_must_say": { "type": "object", "description": "People whose look the script must give in scene.cast, each with a word that look must contain.", "additionalProperties": { "type": "string" } } }
+  },
+  "shot_spec": {
+   "type": "object", "additionalProperties": false, "required": ["required"],
+   "description": "teaser@6: every full-frame shot states count (exactly who and what is in the frame) and end (the last picture).",
+   "properties": { "required": { "type": "boolean" } }
+  },
+  "refuse_in_visual": {
+   "type": "array",
+   "description": "teaser@6: words QG0 refuses in a full-frame shot's visual, count and end, and in the place, each with the reason it prints.",
+   "items": { "type": "object", "additionalProperties": false, "required": ["words", "why"], "properties": { "words": { "type": "string" }, "why": { "type": "string" } } }
+  },
   "comment_question": { "type": "boolean", "description": "teaser@5: every locale supplies comment_question (an A-or-B question shown on the end card)." },
   "prompt": {
    "type": "object", "additionalProperties": false,

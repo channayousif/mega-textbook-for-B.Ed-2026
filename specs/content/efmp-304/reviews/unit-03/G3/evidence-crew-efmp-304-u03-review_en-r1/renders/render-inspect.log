@@ -1,0 +1,127 @@
+### render-inspect  EFMP-304 Unit 3
+### route: /semester-2/efmp-304/unit-03  pages: 6  placed figures: 8
+### host: https://textbook.com.pk   browser: chromium 149.0.7827.0
+### started: 2026-12-27T14:51:38.789Z
+
+===== A. DESKTOP 1280x900 =====
+
+-- index: headings=5 imgs=1 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-304/unit-03/fig-U3-9.webp natural=1376x768 shown=true loading=lazy alt="Two teachers in a Sindh government high school staffroom stand before a whiteboard showing"
+   heading order: no skipped levels
+
+-- topic-01: headings=14 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-304/unit-03/fig-U3-1.svg natural=262x150 shown=true loading=lazy alt="Table comparing deductive and inductive arguments across four rows: what the premises clai"
+   img /img/figures/efmp-304/unit-03/fig-U3-1.dark.svg natural=0x0 shown=false loading=lazy alt="Table comparing deductive and inductive arguments across four rows: what the premises clai"
+   img /img/figures/efmp-304/unit-03/fig-U3-2.svg natural=225x150 shown=true loading=lazy alt="Flowchart for deciding whether an argument is deductive or inductive, starting from 'do th"
+   img /img/figures/efmp-304/unit-03/fig-U3-2.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart for deciding whether an argument is deductive or inductive, starting from 'do th"
+   heading order: no skipped levels
+
+-- topic-02: headings=18 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-304/unit-03/fig-U3-3.svg natural=254x150 shown=true loading=lazy alt="Table of four deductive patterns: categorical syllogism, modus ponens, modus tollens and c"
+   img /img/figures/efmp-304/unit-03/fig-U3-3.dark.svg natural=0x0 shown=false loading=lazy alt="Table of four deductive patterns: categorical syllogism, modus ponens, modus tollens and c"
+   img /img/figures/efmp-304/unit-03/fig-U3-4.svg natural=249x150 shown=true loading=lazy alt="One valid deductive pattern drawn as premises, inference bar and conclusion, beside its in"
+   img /img/figures/efmp-304/unit-03/fig-U3-4.dark.svg natural=0x0 shown=false loading=lazy alt="One valid deductive pattern drawn as premises, inference bar and conclusion, beside its in"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.66887/jltl.v3i2.109
+
+-- topic-03: headings=18 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-304/unit-03/fig-U3-6.svg natural=254x150 shown=true loading=lazy alt="Concept map with inductive reasoning at the centre branching to generalisation, analogy, c"
+   img /img/figures/efmp-304/unit-03/fig-U3-6.dark.svg natural=0x0 shown=false loading=lazy alt="Concept map with inductive reasoning at the centre branching to generalisation, analogy, c"
+   img /img/figures/efmp-304/unit-03/fig-U3-5.svg natural=254x150 shown=true loading=lazy alt="Table of four inductive patterns: generalisation, analogy, causal inference and prediction"
+   img /img/figures/efmp-304/unit-03/fig-U3-5.dark.svg natural=0x0 shown=false loading=lazy alt="Table of four inductive patterns: generalisation, analogy, causal inference and prediction"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.66887/jltl.v3i2.109
+
+-- topic-04: headings=15 imgs=4 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=1 vagueLinks=0 hOverflow=false
+   img /img/figures/efmp-304/unit-03/fig-U3-7.svg natural=262x150 shown=true loading=lazy alt="Grid of the four terms: valid/invalid against true/false premises, with sound and unsound "
+   img /img/figures/efmp-304/unit-03/fig-U3-7.dark.svg natural=0x0 shown=false loading=lazy alt="Grid of the four terms: valid/invalid against true/false premises, with sound and unsound "
+   img /img/figures/efmp-304/unit-03/fig-U3-8.svg natural=225x150 shown=true loading=lazy alt="Flowchart for judging an argument: classify it first, then apply the matching test, with t"
+   img /img/figures/efmp-304/unit-03/fig-U3-8.dark.svg natural=0x0 shown=false loading=lazy alt="Flowchart for judging an argument: classify it first, then apply the matching test, with t"
+   heading order: no skipped levels
+   advisory bare-URL link text: https://doi.org/10.22329/il.v42i1.7133
+
+-- unit-assessment: headings=8 imgs=0 visibleBroken=0 notServed=0 missingAlt=0 bareUrlLinks=0 vagueLinks=0 hOverflow=false
+   heading order: no skipped levels
+
+===== B. NARROW 360x780 =====
+
+-- index: docHorizontalOverflow=0px tables=0 figures=1 spill=0
+   figure[0] .figure client=328 scroll=328 scroller=none
+
+-- topic-01: docHorizontalOverflow=0px tables=3 figures=2 spill=2
+   table[0] client=328 scroll=328 fits=true lastHeader="" scroller=NONE
+   table[1] client=328 scroll=328 fits=true lastHeader="" scroller=NONE
+   table[2] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=820 scroller=FIGURE.figure
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-02: docHorizontalOverflow=0px tables=1 figures=2 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=880 scroller=FIGURE.figure
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- topic-03: docHorizontalOverflow=0px tables=1 figures=2 spill=2
+   table[0] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=880 scroller=FIGURE.figure
+   figure[1] .figure client=328 scroll=880 scroller=FIGURE.figure
+
+-- topic-04: docHorizontalOverflow=0px tables=2 figures=2 spill=8
+   table[0] client=328 scroll=348 fits=false lastHeader="Premises false" scroller=TABLE. (client=328 scroll=348 tabindex=0 aria-label=Scrollable table, scroll sideways to see all columns)
+   table[1] client=289 scroll=289 fits=true lastHeader="Levels" scroller=NONE
+   figure[0] .figure client=275 scroll=820 scroller=FIGURE.figure
+   figure[1] .figure client=328 scroll=780 scroller=FIGURE.figure
+
+-- unit-assessment: docHorizontalOverflow=0px tables=0 figures=0 spill=4
+
+===== C. A4 PRINT EMULATION (794px) =====
+
+-- index @print: clippedElems=0 figureImgs=1 answerHeadings=[]
+   printfig /img/figures/efmp-304/unit-03/fig-U3-9.webp w=762 right=778 fits
+
+-- topic-01 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-304/unit-03/fig-U3-1.svg w=709 right=754 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-1.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-2.svg w=762 right=778 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-2.dark.svg w=0 right=0 fits
+
+-- topic-02 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-304/unit-03/fig-U3-3.svg w=709 right=754 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-3.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-4.svg w=762 right=778 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-4.dark.svg w=0 right=0 fits
+
+-- topic-03 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-304/unit-03/fig-U3-6.svg w=709 right=754 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-6.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-5.svg w=762 right=778 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-5.dark.svg w=0 right=0 fits
+
+-- topic-04 @print: clippedElems=0 figureImgs=4 answerHeadings=[]
+   printfig /img/figures/efmp-304/unit-03/fig-U3-7.svg w=709 right=754 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-7.dark.svg w=0 right=0 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-8.svg w=762 right=778 fits
+   printfig /img/figures/efmp-304/unit-03/fig-U3-8.dark.svg w=0 right=0 fits
+
+-- unit-assessment @print: clippedElems=0 figureImgs=0 answerHeadings=["Answers and marking guidance​"]
+
+===== D. SVG TEXT GEOMETRY =====
+   fig-U3-1.light [table] viewBox=820x470 texts=19 wordmark@x=715.8 -> clean
+   fig-U3-1.dark [table] viewBox=820x470 texts=19 wordmark@x=715.8 -> clean
+   fig-U3-2.light [flowchart] viewBox=780x520 texts=10 wordmark@x=675.7 -> clean
+   fig-U3-2.dark [flowchart] viewBox=780x520 texts=10 wordmark@x=675.7 -> clean
+   fig-U3-3.light [table] viewBox=880x520 texts=19 wordmark@x=775.6 -> clean
+   fig-U3-3.dark [table] viewBox=880x520 texts=19 wordmark@x=775.6 -> clean
+   fig-U3-4.light [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U3-4.dark [diagram] viewBox=780x470 texts=13 wordmark@x=675.7 -> clean
+   fig-U3-5.light [table] viewBox=880x520 texts=23 wordmark@x=775.6 -> clean
+   fig-U3-5.dark [table] viewBox=880x520 texts=23 wordmark@x=775.6 -> clean
+   fig-U3-6.light [concept-map] viewBox=880x520 texts=10 wordmark@x=775.6 -> clean
+   fig-U3-6.dark [concept-map] viewBox=880x520 texts=10 wordmark@x=775.6 -> clean
+   fig-U3-7.light [table] viewBox=820x470 texts=22 wordmark@x=715.8 -> clean
+   fig-U3-7.dark [table] viewBox=820x470 texts=22 wordmark@x=715.8 -> clean
+   fig-U3-8.light [flowchart] viewBox=780x520 texts=11 wordmark@x=675.7 -> clean
+   fig-U3-8.dark [flowchart] viewBox=780x520 texts=11 wordmark@x=675.7 -> clean
+
+### finished: 2026-12-27T14:52:22.187Z
+### defects: 0
+### exit_code: 0

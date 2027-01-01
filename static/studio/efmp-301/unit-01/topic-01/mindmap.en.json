@@ -1,0 +1,125 @@
+{
+ "label": "Educational Psychology",
+ "children": [
+  {
+   "label": "Definition & Boundaries",
+   "children": [
+    {
+     "label": "Study of mind and behaviour in educational settings",
+     "children": []
+    },
+    {
+     "label": "Not simply psychology applied to schools",
+     "children": []
+    },
+    {
+     "label": "Not just teaching experience written down",
+     "children": []
+    },
+    {
+     "label": "Common sense cannot settle it: the proverbs contradict each other",
+     "children": []
+    }
+   ]
+  },
+  {
+   "label": "Three-Part Scope",
+   "children": [
+    {
+     "label": "The Learner",
+     "children": [
+      {
+       "label": "Readiness & prior knowledge",
+       "children": []
+      },
+      {
+       "label": "Motivation",
+       "children": []
+      },
+      {
+       "label": "Home background",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "The Learning Process",
+     "children": [
+      {
+       "label": "Attention & memory",
+       "children": []
+      },
+      {
+       "label": "Understanding",
+       "children": []
+      },
+      {
+       "label": "Problem of transfer",
+       "children": []
+      }
+     ]
+    },
+    {
+     "label": "The Learning Situation",
+     "children": [
+      {
+       "label": "Lesson sequencing",
+       "children": []
+      },
+      {
+       "label": "Classroom environment",
+       "children": []
+      },
+      {
+       "label": "Teacher & assessment",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Scientific Nature",
+   "children": [
+    {
+     "label": "Falsifiable claims tested with evidence",
+     "children": []
+    },
+    {
+     "label": "Methods of Gathering Evidence",
+     "children": [
+      {
+       "label": "Observation (systematic watching)",
+       "children": []
+      },
+      {
+       "label": "Experiment (changing variables)",
+       "children": []
+      },
+      {
+       "label": "Case study (in-depth analysis)",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Practical Application (Ayesha Case)",
+   "children": [
+    {
+     "label": "Staff-room theories (Weak, Lazy, Cannot do maths)",
+     "children": []
+    },
+    {
+     "label": "Teacher's observation (Everyday math vs. Blackboard symbols)",
+     "children": []
+    },
+    {
+     "label": "Connecting real-world concepts to notation",
+     "children": []
+    }
+   ]
+  }
+ ]
+}

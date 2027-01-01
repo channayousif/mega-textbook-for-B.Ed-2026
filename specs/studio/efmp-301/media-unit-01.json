@@ -3,12 +3,101 @@
  "unit": 1,
  "items": [
   {
-   "state": "planned",
-   "gates": {},
+   "state": "public",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-26",
+     "metrics": {
+      "duration_s": 87.539229,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-26",
+     "metrics": {
+      "duration_s": 87.539,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 87.5
+      },
+      "loudness": {
+       "integrated_lufs": -17.2,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-26",
+     "notes": "Faithful to the text: the two boundaries, the three-part scope, sixty pupils in a hot room, observation/experiment/case study, the common-sense contradiction, and judgement that can be checked. No wrong facts and no quiz answers. Missing from the approved prompt: the Ayesha opening situation and the three memory hooks (LPS, OEC, WLC) were not spoken, and the brief never names the course or topic."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-26",
+     "notes": "HVlPRAdqfU4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.048Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-26T14:06:53.933Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-26T14:09:22.375Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-26T14:09:58.172Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-26T14:15:01.955Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-26T14:15:26.768Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-26T14:16:01.011Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-26T14:16:22.374Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.493Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-31T15:34:12.133Z"
     }
    ],
    "topic": 1,
@@ -19,15 +108,112 @@
    "alt": "Audio brief, about two minutes, on the learner, process and situation, three ways of gathering evidence, and why the field is a scientific study.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-audio-p1"
+   "key": "t1-en-audio-p1",
+   "artifact_id": "fb4a0660-3ab3-4a25-9f63-3b6c98ceef0c",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.m4a",
+   "sha256": "00872c4ad51b5149f22c9d72bdf400b48af0a7bde0c52267d4ab06d926b26b1c",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "HVlPRAdqfU4",
+   "uploaded_at": "2026-12-26T14:12:00Z",
+   "published_at": "2026-12-31T15:34:12Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "public",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 106.138413,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 106.166667,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 106.166667
+      },
+      "loudness": {
+       "integrated_lufs": -16.9,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful to topic 1.1: Ayesha copying every step yet unable to solve one question, the staff-room labels Weak, Lazy, Cannot do maths (W-L-C), the Learner, Process, Situation scope (L-P-S), the Observe, Experiment, Case study methods (O-E-C), and educational psychology as evidence-tested rather than common sense. Ends with one teacher action: check what pupils already know before a new lesson. No wrong facts and no quiz answers. It names educational psychology and B.Ed students but not the course code EFMP-301 or the topic title, and it leaves out the two boundaries (not simply applied psychology, not just written experience) and the proverbs that contradict each other."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "Sp9DifxfN7o is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.172Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T12:50:53.476Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T12:55:41.935Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T12:56:18.094Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T13:04:41.291Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T13:05:11.488Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T19:10:47.652Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T19:10:51.784Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.650Z"
+    },
+    {
+     "state": "public",
+     "at": "2026-12-31T17:49:34.108Z"
     }
    ],
    "topic": 1,
@@ -37,16 +223,109 @@
    "title": "تعلیمی نفسیات کیا ہے",
    "alt": "دو منٹ کا مختصر بریف: learner، process اور situation، شہادت جمع کرنے کے تین طریقے، اور یہ شعبہ سائنسی مطالعہ کیوں ہے۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-ur-audio-p1"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t1-ur-audio-p1",
+   "artifact_id": "b2d78140-d970-426b-b489-71a6bc89ad0b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.m4a",
+   "sha256": "8e4cf25fa13874ea01bc62f7cec56f34bb48cd8d4ff3fd2b0c8e1b4bf634880b",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "Sp9DifxfN7o",
+   "uploaded_at": "2026-12-28T19:10:47Z",
+   "published_at": "2026-12-31T17:49:33Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 111.571882,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 111.572,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 111.5
+      },
+      "loudness": {
+       "integrated_lufs": -16.8,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful to topic 1.2: the Sukkur in-service session, the three teachers (Ignore, Adopt, Adapt), psychology contributes Theories, Methods, Language and education returns Conditions, Problems, Corrections, the relationship as a loop, and the honest case for the subject. Names the course and the topic. No wrong facts, no quiz answers. One flaw: the voice repeated the sentence about a magic rule twice in a row."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "5JDMhotD-cs is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLLdTwYdZvUFc (audio podcast EN) and the EFMP-301 English course playlist (PLBPGR4jAnhh4)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.303Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-27T23:51:08.467Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-27T23:54:53.952Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T00:19:20.672Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T00:36:08.209Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T00:36:12.170Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T00:36:59.231Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T00:37:06.112Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.811Z"
     }
    ],
    "topic": 2,
@@ -57,15 +336,107 @@
    "alt": "Audio brief, about two minutes, on what psychology gives education, what classrooms give back, and why the field is applied.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t2-en-audio-p1"
+   "key": "t2-en-audio-p1",
+   "artifact_id": "471b43af-3a2c-4544-a557-7f6333003c66",
+   "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.m4a",
+   "sha256": "7a4511d1d56235383693bda0d9d0ac8f8b5345ac9cccce273187d420666d3b68",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "5JDMhotD-cs",
+   "uploaded_at": "2026-12-27T23:38:00Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 81.13,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 81.166667,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 81.166667
+      },
+      "loudness": {
+       "integrated_lufs": -16.2,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Regenerated from the topic-02 Urdu source only. Opens on the Sukkur in-service session with the forty teachers, names Mr Iqbal, Mrs Naz and Mr Junaid and their three responses, and teaches T-M-L, C-P-C and I-A-A exactly. No wrong facts, no quiz answers; the brief names educational psychology but not the course code or topic number."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "rC5JvlNKfFk is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, title and description intact, custom thumbnail applied, in playlist PLH7WvExVOw8U (audio podcast UR) and the EFMP-301 Urdu course playlist PLZVdgN09a2qs."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.439Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T13:09:01.853Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T13:13:53.275Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T13:14:27.060Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T13:21:46.342Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T16:02:19.949Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T21:40:57.686Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T21:40:57.783Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:57.970Z"
     }
    ],
    "topic": 2,
@@ -75,16 +446,108 @@
    "title": "نفسیات اور تعلیم کا ملاپ",
    "alt": "دو منٹ کا مختصر بریف: نفسیات تعلیم کو کیا دیتی ہے، جماعت بدلے میں کیا دیتی ہے، اور یہ شعبہ اطلاقی کیوں ہے۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t2-ur-audio-p1"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t2-ur-audio-p1",
+   "artifact_id": "e9aadc1b-1c5c-4be5-b64a-5d488467926b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.m4a",
+   "sha256": "98230c44b7cb5f61c47c0a19ef2b27bc6f7272ae3df6f30062de9d6150e6fd94",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-02/t2-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "rC5JvlNKfFk",
+   "uploaded_at": "2026-12-28T21:40:36Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 95.968073,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 96,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 96
+      },
+      "loudness": {
+       "integrated_lufs": -17.1,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful to topic 1.3: Mr Bilal and the three pupils, the three dimensions of difference (Readiness, Motivation, Language), the three pupils (Sana missing the earlier chapter, Kiran bored, Hina silent on a language cost), boredom and failure looking identical from the front, and the Not Ability misconception. Names the course and the topic. No wrong facts, no quiz answers. Ends with the two-question move. A short filler at the very end only."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "jUQJjR7NUu4 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.557Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T00:09:38.322Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T00:14:06.761Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T00:22:55.526Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T00:51:26.019Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T00:51:26.147Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T03:03:51.269Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T03:04:08.497Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.280Z"
     }
    ],
    "topic": 3,
@@ -95,15 +558,107 @@
    "alt": "Audio brief, about two minutes, on readiness and prior knowledge, motivation and interest, and language and home background.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-en-audio-p1"
+   "key": "t3-en-audio-p1",
+   "artifact_id": "80253748-f759-4b39-83a0-3c434c0c931a",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.m4a",
+   "sha256": "c25f84cea61029dea0c5b633e7e27e388191722cb2f2a3a68f32ee9846513f23",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "jUQJjR7NUu4",
+   "uploaded_at": "2026-12-28T03:03:50Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 105.766893,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 105.833333,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 105.833333
+      },
+      "loudness": {
+       "integrated_lufs": -16.6,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Covers topic 1.3 faithfully: Mr Bilal six years on the same Class 7 science lesson, Sana, Kiran and Hina and their three unrelated reasons, the R-M-L dimensions, the M-B-S labels and the Not Ability misconception, and the two-minute start-of-lesson check as the one change. No wrong facts and no quiz answers. The brief does not name the course code or topic number; the outro music is rendered as repeated noise by the ASR, and a re-check of the last twelve seconds transcribes cleanly."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "V3LRVPsJSoA is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLH7WvExVOw8U success; upload-done added it to the EFMP-301 Urdu playlist PLZVdgN09a2qs. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.693Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T16:57:29.840Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T16:57:29.894Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T16:57:29.949Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T17:06:27.063Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T17:06:27.117Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T00:21:21.354Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T00:23:10.660Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.490Z"
     }
    ],
    "topic": 3,
@@ -113,16 +668,108 @@
    "title": "آپ کے سامنے بیٹھے سیکھنے والے",
    "alt": "دو منٹ کا مختصر بریف: تیاری اور سابقہ علم، motivation اور دلچسپی، اور زبان اور گھر کا ماحول۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-ur-audio-p1"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t3-ur-audio-p1",
+   "artifact_id": "f555f330-3c57-4501-af88-deff471f3e35",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.m4a",
+   "sha256": "cc4ccb1424575837b79686d7b0501f70b9f4475ac31d33e3bb97553812d7b086",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-03/t3-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "V3LRVPsJSoA",
+   "uploaded_at": "2026-12-29T00:21:21Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 98.057868,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 98.058,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 98
+      },
+      "loudness": {
+       "integrated_lufs": -17.1,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful to topic 1.4: Miss Farah and the fifty-two pupils whose copying was perfect while the homework showed nothing learned, the P-T-A-R cycle and the skipped Reflect step needing a checkable prediction, the K-L-M-O planning moves (start from what they know with the puddle, respect attention limits, model aloud, decide the one thing in forty minutes), and F-O-N-S (assessment to find out while you can still act, feedback that names the next step). Ends with one teacher action: three ungraded questions ten minutes before the bell. No wrong facts and no quiz answers. It does not name the course code EFMP-301 or the topic title, and it leaves out the management-as-psychology section, the reflection-as-diary misconception and the CPD obligation; the ASR renders one word as Bexte (next day)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-29",
+     "notes": "CFBluSErPV0 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLLdTwYdZvUFc success; upload-done added it to the EFMP-301 English playlist PLBPGR4jAnhh4. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.851Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T19:11:07.489Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T19:14:55.235Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T19:15:55.479Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T19:22:30.171Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T19:23:05.472Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T02:18:28.443Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T02:20:09.554Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.641Z"
     }
    ],
    "topic": 4,
@@ -133,15 +780,107 @@
    "alt": "Audio brief, about two minutes, on lesson planning, classroom management, assessment and feedback, and reflection that can be tested.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-en-audio-p1"
+   "key": "t4-en-audio-p1",
+   "artifact_id": "23a31037-feb0-47c0-96bb-50cb087cf6f1",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.m4a",
+   "sha256": "31995c700ca169feb6fb8cbe5ebbc14f985f8f4451cc0aa7cab6251f93c7483f",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "CFBluSErPV0",
+   "uploaded_at": "2026-12-29T02:18:28Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 120.720544,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 120.721,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 120.666667
+      },
+      "loudness": {
+       "integrated_lufs": -16.6,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful to the Urdu topic 1.4: Miss Farah and the quiet class whose perfect copying hid that the arrows were reversed and nothing was understood, the P-T-A-R cycle (پلان، ٹیچ، اسیس، ریفلیکٹ) with Reflect the step everyone skips, the K-L-M-O planning moves (start from what pupils know, respect the limits of memory and attention, model before asking, focus on the one thing in forty minutes), and F.O.N.S (find out in the middle of the lesson, feedback that names the next step rather than marks). Ends with one teacher action: three questions in the middle of the lesson instead of at the end. No wrong facts and no quiz answers. Technical terms stay in English per register v2. It does not name the course code EFMP-301 or the topic number, says Miss Farah where the topic says محترمہ فرح, and leaves out the management-as-psychology section, the reflection-as-diary misconception and the CPD obligation."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-30",
+     "notes": "UhlB7UqUyaQ is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, listed private with title and description intact; update_video reported thumbnail, synthetic-media disclosure and playlist PLH7WvExVOw8U success; upload-done added it to the EFMP-301 Urdu playlist PLZVdgN09a2qs. YouTube processing status is not returned by list_videos and was not checked."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:14.988Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T19:26:13.308Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T19:30:34.272Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T19:31:45.344Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T19:40:07.517Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T19:40:40.532Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T19:03:42.969Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T19:03:43.063Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:58.810Z"
     }
    ],
    "topic": 4,
@@ -152,15 +891,112 @@
    "alt": "دو منٹ کا مختصر بریف: سبق کی منصوبہ بندی، جماعت کا انتظام، assessment اور feedback، اور ایسی reflection جسے پرکھا جا سکے۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-ur-audio-p1"
+   "key": "t4-ur-audio-p1",
+   "artifact_id": "8ffcd888-7ecb-4f1d-8e34-ad7864ca867b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.m4a",
+   "sha256": "ed65337aa3980c1d65595156a78312fdfef7de146717d15f35e20bb5408c4bf4",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-04/t4-ur-audio-p1.yt.mp4.thumb.jpg",
+   "youtube_id": "UhlB7UqUyaQ",
+   "uploaded_at": "2026-12-29T19:03:25Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 586.652154,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 586.583333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.680476,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-28",
+     "metrics": {
+      "duration_s": 586.7,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 586.583333
+      },
+      "loudness": {
+       "integrated_lufs": -16.2,
+       "true_peak_dbfs": -1.4
+      },
+      "silences": 1,
+      "longest_silence_s": 3.687458,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-28",
+     "notes": "Faithful whole-unit overview of EFMP-301 Unit 1: it opens on the Miss Shazia and Ayesha situation and returns to it at the end, then takes the four topics in order (what the field studies and its three-part scope and three methods; the Sukkur testing finding and the three teachers; Mr Bilal and the three pupils; Miss Farah water-cycle lesson and the plan-teach-assess-reflect cycle). Names the course and the unit. No wrong facts and no quiz answers; the added sentence about Miss Shazia trying the roti approach next is the topic own recommendation. A few words are garbled by the transcription engine (Rukhsana, Sukkur, Sindhi)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-12-28",
+     "notes": "_N94Y-dpai8 is on channel UC7cQfkGkdNABCiyjmV5ZaFQ, private, processed, title and description intact, custom thumbnail applied, in playlist PLBPGR4jAnhh4 (EFMP-301 English course playlist)."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.035Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T00:52:03.661Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:03:16.446Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T01:10:14.135Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T01:26:00.902Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:27:17.637Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-28T01:47:39.928Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-28T01:47:49.252Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:59.032Z"
     }
    ],
    "topic": 1,
@@ -170,15 +1006,112 @@
    "alt": "Video overview of the whole unit: what educational psychology is, how psychology and education meet, how learners differ, and how these ideas shape teaching.",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-video"
+   "key": "t1-en-video",
+   "artifact_id": "46d6a76b-92d0-42cc-a783-938cfd46a3e9",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.mp4",
+   "sha256": "9f18a519e3d6dd15c0eee0ef1219b75c76bc7a54e7f31a045f67b0c5254f551e",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg",
+   "youtube_id": "_N94Y-dpai8",
+   "uploaded_at": "2026-12-28T01:47:00Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "approved",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 457.525986,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 457.458333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.617166,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-12-29",
+     "metrics": {
+      "duration_s": 457.6,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 457.458333
+      },
+      "loudness": {
+       "integrated_lufs": -16.3,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 1,
+      "longest_silence_s": 3.621312,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Faithful whole-unit overview of EFMP-301 Unit 1 in Urdu: it opens on Ms Shazia and Ayesha, returns to it at the end, then takes the four topics in order (the field and its three-part scope and three methods with the sixty-pupil hot room; the Sukkur training session and the three teachers; Mr Bilal and the three pupils Sana, Kiran and Hina; Miss Farah water-cycle lesson and the plan-teach-assess-reflect cycle). No wrong facts and no quiz answers. It names the first unit of educational psychology but not the course code EFMP-301 or the topic numbers; the ASR garbles a few names (Ayesha, Sana, Hina)."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "Claude QG3 list_videos check",
+     "date": "2026-12-29",
+     "notes": "Private, on channel textbookdotcomdotpk, in EFMP-301 Urdu playlist, thumbnail and synthetic-media disclosure set. Embed check not run in crew job."
+    },
+    "owner": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2026-12-31",
+     "note": "crew approve-studio via web"
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.077Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T21:52:17.775Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T21:52:17.834Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2026-12-28T21:53:12.886Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2026-12-28T21:55:14.227Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T21:56:35.545Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2026-12-29T20:34:51.825Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2026-12-29T20:34:55.919Z"
+    },
+    {
+     "state": "approved",
+     "at": "2026-12-31T15:33:59.211Z"
     }
    ],
    "topic": 1,
@@ -188,15 +1121,45 @@
    "alt": "پورے یونٹ کا اردو ویڈیو جائزہ: تعلیمی نفسیات کیا ہے، نفسیات اور تعلیم کا ملاپ، سیکھنے والوں کے فرق، اور تدریس پر ان کا اثر۔",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-ur-video"
+   "key": "t1-ur-video",
+   "artifact_id": "adbcf2dc-cd77-4b1f-82db-f87a88ea1b3e",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.mp4",
+   "sha256": "923a8c3bcec2746981640eb4394888bae5aad949ea69b7bbce54bc26441e9d9e",
+   "encoded_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg",
+   "youtube_id": "VpfRmapyPno",
+   "uploaded_at": "2026-12-29T20:40:00.000Z"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-26",
+     "notes": "Every node checked against topic 1.1. Two labels corrected: the common-sense node now says the proverbs contradict each other, and the staff-room node uses the text words Weak, Lazy, Cannot do maths. All other nodes (two boundaries, three-part scope, three methods, Ayesha case) are in the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.144Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-26T14:17:13.976Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-26T14:17:14.055Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-26T14:17:41.627Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-26T14:17:41.678Z"
     }
    ],
    "topic": 1,
@@ -206,15 +1169,42 @@
    "alt": "Mind map of the scope of educational psychology and how it gathers evidence.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-mindmap"
+   "key": "t1-en-mindmap",
+   "artifact_id": "a356ae38-d0f3-45d8-bc67-49735f34173b",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-mindmap.json",
+   "sha256": "c0d05a60db3236a8dfb984ca6147088bc4cc9b8450ee0d0992966e4aab7ea7f6",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.2. The tree covers the teacher need (rapid decisions, tested ideas, precise vocabulary, questioning assumptions, professional standards), what psychology contributes (tested theories, methods, language), what education returns (conditions, problems, corrections), the applied-versus-pure character with its ethical weight and the two-way loop, and the Sukkur case with its three teachers. Three labels corrected: the three teachers now use the text words (ignored it, adopted it wholesale, adapted it by changing one thing). No node contradicts the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.215Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T01:53:08.692Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:53:44.329Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:53:44.426Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T01:53:49.500Z"
     }
    ],
    "topic": 2,
@@ -224,15 +1214,42 @@
    "alt": "Mind map of what psychology and education give each other and why the field is applied.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t2-en-mindmap"
+   "key": "t2-en-mindmap",
+   "artifact_id": "20435187-8f13-4dde-9b25-fc20a3d4476d",
+   "file": "~/studio-media/efmp-301/unit-01/topic-02/t2-en-mindmap.json",
+   "sha256": "91164ba75d8288bb4675f01b40530bbc50cd7d7395b4c287cd9ab572eafbb40e",
+   "asset_path": "/studio/efmp-301/unit-01/topic-02/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.3: readiness and prior knowledge as the best predictor with the readiness dynamic and the Sana case, the motivation dimension with self-protection against laziness and boredom against failure and the Kiran case, language and home background with the Hina case, and the ability misconception with its self-fulfilling labels and the correct perspective. No node contradicts the text and no correction was needed."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.261Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T02:11:29.754Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T02:12:08.894Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T02:12:08.983Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T02:12:09.044Z"
     }
    ],
    "topic": 3,
@@ -242,15 +1259,42 @@
    "alt": "Mind map of readiness, motivation, language and home background as differences between learners.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t3-en-mindmap"
+   "key": "t3-en-mindmap",
+   "artifact_id": "c4335ac3-bd50-4fa3-b30e-d3698c478877",
+   "file": "~/studio-media/efmp-301/unit-01/topic-03/t3-en-mindmap.json",
+   "sha256": "c05840c18b7fecbbf8bad2d8ab8daf090451ca65e756629191be0430363df104",
+   "asset_path": "/studio/efmp-301/unit-01/topic-03/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every node checked against topic 1.4: the plan-teach-assess-reflect cycle with reflect as the skipped step, the four planning moves (start from what they know, working memory and attention limits, model the move with a worked example, decide the one thing), management as a psychological task (what the behaviour is getting the pupil, pitch the task so it can be started) and as a psychological environment (safe to be wrong, no visible impatience), formative assessment that finds out while a teacher can still act, feedback that names the next step, what assessment teaches pupils to value, and the reflective teacher (classroom as the place claims are tested, CPD, reflection with a testable prediction rather than a recorded mood). Two labels corrected: Marks obscure guidance now reads A mark makes pupils stop reading the feedback, and Drives pupil values now reads Assessment teaches pupils what to value, both in the text words. No node contradicts the text."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.350Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T10:14:46.351Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T10:14:46.402Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T10:14:50.012Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T10:15:08.458Z"
     }
    ],
    "topic": 4,
@@ -259,16 +1303,43 @@
    "title": "Topic 1.4 - Shaping teaching, assessment and reflection",
    "alt": "Mind map of planning, classroom management, assessment, feedback and reflection.",
    "prompt_ref": "specs/studio/prompts/mindmap.md v1",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t4-en-mindmap"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t4-en-mindmap",
+   "artifact_id": "3821e6a0-e886-4b7b-a6a2-eeec97baf3fa",
+   "file": "~/studio-media/efmp-301/unit-01/topic-04/t4-en-mindmap.json",
+   "sha256": "98d6d99158ed73e93ba55bf3f0f018b47d4a48a0770a5574e6706627aee201af",
+   "asset_path": "/studio/efmp-301/unit-01/topic-04/mindmap.en.json"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude content check against the topic text (QG2)",
+     "date": "2026-12-28",
+     "notes": "Every section checked against the four unit-1 topic files: the definition and two boundaries, the common-sense proverbs, the general-versus-educational comparison table (four questions), the three-part scope, the three methods with one limit each, the Ayesha case as a transfer failure, what psychology contributes (tested theories, methods, language) and what education returns (conditions, problems, corrections), the ethical constraint, the Sukkur three teachers, the learner-difference table and the three pupils, planning, management, formative assessment and feedback, the observation table, reflection and CPD, and Miss Farah water-cycle lesson. No quiz answers. One note: the guide names NPST Standard 2 (Human Growth and Development) and Standard 9 (Continuous Professional Development); the topic text names both standards but gives no numbers, so those numbers are an addition the source does not make."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.531Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T01:10:39.990Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T01:15:42.507Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T01:15:42.601Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T01:53:49.500Z"
     }
    ],
    "topic": 1,
@@ -278,15 +1349,42 @@
    "alt": "Study guide for the whole unit: the field and its scope, psychology and education, differences between learners, and teaching, assessment and reflection.",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
    "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-en-studyguide"
+   "key": "t1-en-studyguide",
+   "artifact_id": "85b3cf8f-2ddb-416d-bd11-18cf9e281125",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-en-studyguide.md",
+   "sha256": "77a714a0647482bd7323da2d1c43fd70bfcf3123ac13ef10c1d5b1d9374ef061",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.en.md"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "placed",
+   "gates": {
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-12-29",
+     "notes": "Every section checked against the four Urdu topic files: the definition and two boundaries, the common-sense proverbs, the three-part scope, the three methods with one limit each, the Ayesha case as a transfer failure, what psychology contributes (tested theories, methods, language) and what education returns (conditions, problems, corrections), the ethical constraint, the Sukkur three teachers, the learner-difference table and the three pupils, planning, management, formative assessment and feedback, the observation table, reflection and CPD, and Miss Farah water-cycle lesson. No quiz answers. One note: it says Hina stammers in English; the topic says she goes silent when speaking aloud, a language cost rather than a speech difficulty. Urdu follows register v2 with technical terms kept in English."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-22T19:50:15.648Z"
+    },
+    {
+     "state": "generated",
+     "at": "2026-12-28T21:42:48.890Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2026-12-28T21:42:49.004Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2026-12-28T21:42:49.181Z"
+    },
+    {
+     "state": "placed",
+     "at": "2026-12-28T21:42:52.752Z"
     }
    ],
    "topic": 1,
@@ -295,8 +1393,12 @@
    "title": "تعلیمی نفسیات کا تعارف: یونٹ 1 اسٹڈی گائیڈ",
    "alt": "پورے یونٹ کی اردو اسٹڈی گائیڈ: شعبہ اور اس کا دائرہ کار، نفسیات اور تعلیم، سیکھنے والوں کے فرق، اور تدریس، جائزہ اور reflection۔",
    "prompt_ref": "specs/studio/prompts/study-guide.md v1",
-   "notebook_id": "8ee5c722-4ed6-4361-bbdc-3fb77664f58a",
-   "key": "t1-ur-studyguide"
+   "notebook_id": "901b89dd-935e-4b13-88a5-48ddc3ee2ced",
+   "key": "t1-ur-studyguide",
+   "artifact_id": "aa91c08f-20bf-48d4-a638-fb7a6909d539",
+   "file": "~/studio-media/efmp-301/unit-01/topic-01/t1-ur-studyguide.md",
+   "sha256": "830b43f549b51320fa0cb1dc8e232ca01aef450e5adf4da60e5b12ec365a3f68",
+   "asset_path": "/studio/efmp-301/unit-01/topic-01/studyguide.ur.md"
   }
  ]
 }

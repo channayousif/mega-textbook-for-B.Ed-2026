@@ -5719,3 +5719,82 @@ three GQUR-300 terms of D-2026-0119 in `terminology.csv`. The GQUR-300 pages tak
 unit is rewritten.
 
 **Limits:** certifies no content and signs no gate. G2 evidence is refreshed once in the same pull request.
+
+---
+
+## D-2026-0121 - Compare teaser@6 with teaser@5 on three Shorts each
+
+**Date:** 2026-12-27. **Decided by:** the owner (board-direct), who answered "Yes" to drafting three teaser@6
+scripts to compare with three teaser@5 Shorts, and to adding picture scenes to the C06-1 lecture script.
+
+**Decision:**
+- LICENCE-A, LICENCE-B and LICENCE-C are rewritten on teaser@6 (one object, one place, one connected story). This
+  replaces their teaser@5 scripts, which the owner had not approved, so it amends the pilot list of D-2026-0115.
+- They are compared with the teaser@5 scripts GCCE-400, LICENCE and LICENCE-E: failed takes as soon as the clips are
+  reviewed; views, average viewed and retention seven days after publication. The groups are small and the topics
+  differ, so the result is a direction, not a finding.
+- C06-1 gains six full-screen pictures (spec 041, FR-13).
+
+**Limits:** teaser@5 stays the default. No script is approved, no credit spent and no video published by this entry.
+
+---
+
+## D-2026-0122 - Media hours lifted for two days
+
+**Date:** 2026-12-30. **Decided by:** the owner (board-direct): "remove posting hours restriction for two days".
+
+**Decision:** media hours (15:00-09:00 PKT) do not apply from 2026-12-30 09:06 PKT to 2027-01-01 09:06 PKT. It is set in
+the host's override file (`~/.config/mega-book/media-limits.json`), not in code, and a scheduled job puts the hours back.
+
+**Limits:** the window is one setting for every media channel, so generation is open in those hours too. The gaps, the
+hourly and daily caps, the five hours between cross-posts on a platform and every approval stay as they are.
+
+---
+
+## D-2026-0123 - A lecture's one yes covers its cross-posts, and the owner sends each Facebook group post
+
+**Date:** 2026-12-30. **Decided by:** the owner (board-direct), in answer to four questions and by approving the plan.
+
+**Decision:**
+1. For licence lectures, `crew publish lecture-<key>-<lang>` is also the yes for the Facebook Page and LinkedIn posts, whose exact
+   text the owner reads first. This amends row 2 of D-2026-0111 for lectures only. Lecture Shorts and all other videos keep their own yes.
+2. A public lecture is then shared in teacher groups the owner has joined and chosen. The script fills in the text; **the owner presses Post**.
+3. At most five groups a day over all videos, at least an hour apart, each group once a video, no wording twice on a day.
+
+**Basis:** Facebook ended its Groups API in April 2024 (TechCrunch, 5 February 2024; Meta's developer forum), and Meta's spam rules can limit an
+account that repeats the same content at a low rate too.
+
+**Limits:** the group list is private and stays outside git. The script reads the joined-groups page and the post box only. After a Facebook
+warning it stops until the owner says to go on.
+
+---
+
+## D-2026-0124 - One weekly yes for the coming week
+
+**Date:** 2027-01-01. **Decided by:** the owner (board-direct), who chose "one weekly approval" on 2026-12-31, approved the plan of
+Feature 042 and said "Yes" to starting this step.
+
+**Decision:**
+1. Every Saturday at 09:00 PKT the Decisions page shows the plan for the coming Monday to Sunday: Short scripts, private Shorts, Study
+   Studio units, a lecture's publish texts, cross-posts, feature posts, and dated posts kept by another crew.
+2. The owner strikes out items and approves the rest once. Each item gets its own recorded yes, tied to the version shown.
+3. A changed or new item is not covered. Without a yes, none of it goes out. A reminder comes on Sunday with the daily message.
+4. This is the owner's yes that D-2026-0111 and the publish gates ask for. Each video still has its own recorded yes.
+
+**Limits:** G3 sign-off, merging, spending, rulings, crew questions, content pack gates and Facebook group posts stay separate. Pacing,
+media hours, daily caps and `crew stop` apply unchanged. Single decisions work at any time.
+
+---
+
+## D-2026-0125 - Reports, group posts and the daily look start now
+
+**Date:** 2027-01-01. **Decided by:** the owner (board-direct), in answer to three questions and by approving the plan.
+
+**Decision:**
+1. The last two steps of Feature 042 (T005 and T006) start now. This lifts "the owner uses each step before the next one starts" for these two.
+2. Two Facebook group posts are prepared a day, at 15:30 and 20:00 PKT. **The owner presses Post**, as in D-2026-0123.
+3. The crew looks at one red or blocked item a day. It may open a fix pull request, which another model family reviews under the normal CI and
+   merge rules. If only the owner can settle the item, it asks one question.
+
+**Limits:** the posting hours of D-2026-0100 stay as they are, so the slots are 15:30 and 20:00 and not the 13:00 first offered. The daily look never
+approves, publishes, or unblocks an item that waits for an owner ruling.

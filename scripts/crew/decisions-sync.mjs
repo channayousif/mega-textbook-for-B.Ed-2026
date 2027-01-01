@@ -7,7 +7,8 @@
  *  2. applies every queued `owner_decisions` row: refused when the item is gone or changed since
  *     the owner decided (digest), otherwise run through the owner's own command path,
  *     `crew.mjs cmd "<command>" --via web --json`, and marked applied or refused with its reply;
- *  3. pushes the fresh list to `owner_queue` (replace_owner_queue).
+ *  3. pushes the fresh list to `owner_queue` (replace_owner_queue);
+ *  4. pushes the state of every scheduled process for /app/admin/processes (Feature 042, processes.mjs).
  *
  * Needs SUPABASE_SERVICE_ROLE_KEY and SUPABASE_URL (or DOCUSAURUS_SUPABASE_URL); without them it
  * does nothing. Never import this file from a content gate (FR-018).
@@ -26,6 +27,10 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { buildOwnerQueue, commandFor, externalItems, CORE_PREFIXES, SOURCE_PREFIX_RE } from './owner-queue.mjs';
 import { studioKey } from './media.mjs';
+import { processRows } from './processes.mjs';
+import { saveWaiting } from './waiting.mjs';
+import { applyWeek, heldUntil, planWeek } from './weekly.mjs';
+import { loadPackage, lectureGate } from '../media/lecture/youtube-package.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const STATE_DIR = process.env.CREW_STATE_DIR || join(homedir(), '.crew', 'mega-book');
@@ -56,12 +61,13 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
   const studioAsked = (unitKey) => {
     const jobs = (board.jobs ?? []).filter((j) => j.rejects && !['merged', 'closed'].includes(j.status) && studioKey(j.course, j.unit) === unitKey);
     const all = Object.assign({}, ...jobs.map((j) => j.rejects), media.approvals?.studioRejects?.[unitKey]);
-    return Object.fromEntries(Object.entries(all).map(([k, r]) => [k, r.note]));
+    return Object.fromEntries(Object.entries(all).map(([k, r]) => [k, r.answer ? `your answer: ${r.answer}${r.note ? ` (${r.note})` : ''}` : r.note]));
   };
   return {
     board,
     studioAsked,
     decisions: readJson(join(stateDir, 'decisions.json'), { items: [] }),
+    teasers,
     teaserItem: (key) => teasers.find((i) => i.key === key),
     script: (id) => readJson(scriptFile(id), undefined),
     shaOf: (id) => (existsSync(scriptFile(id)) ? createHash('sha256').update(readFileSync(scriptFile(id))).digest('hex') : undefined),
@@ -69,7 +75,25 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
     studioLedgers,
     socialPost: (id) => posts.find((p) => p.id === id),
     crossposts,
+    lectures: waitingLectures(root, media.approvals),
   };
+}
+
+/**
+ * Uploaded lectures that are not public and have no yes for their present texts (Feature 041, FR-14). One that is
+ * not ready, or that the owner sent back and nobody changed since, is left out.
+ */
+export function waitingLectures(root, approvals, load = loadPackage) {
+  const dir = join(root, 'specs/studio/lectures');
+  return (existsSync(dir) ? readdirSync(dir) : []).flatMap((k) => {
+    const yt = readJson(join(dir, k, 'youtube.json'), null);
+    if (!yt?.youtube_id || yt.published_at || !yt.upload_key) return [];
+    try {
+      const pkg = load(yt.upload_key);
+      if (pkg.problems.length || approvals?.lectureRejects?.[yt.upload_key]?.sha256 === pkg.digest) return [];
+      return lectureGate(approvals, yt.upload_key, { digest: pkg.digest, youtube_id: yt.youtube_id }).ok ? [] : [{ ...pkg, key: yt.upload_key }];
+    } catch { return []; } // no script or files here: the lecture session names the fault, not this list
+  });
 }
 
 /** An external source's child process sees no keys, tokens or secrets from the sync's environment. */
@@ -125,11 +149,17 @@ export function applyExternal(source, decision, run = runSource) {
 }
 
 /**
- * What to do with one queued decision against the current queue: refuse it, or run a command.
- * @returns {{ refuse: string } | { command: string }}
+ * What to do with one queued decision against the current queue: refuse it, run a command, or keep it until the
+ * time the weekly plan gave it. An item that changes before then is refused at once, so the owner sees it again.
+ * @returns {{ refuse: string } | { command: string } | { hold: string }}
  */
-export function planDecision(decision, queue) {
+export function planDecision(decision, queue, now = Date.now()) {
   const item = queue.find((i) => i.item_key === decision.item_key);
+  const held = heldUntil(decision, now);
+  if (held.refuse) return { refuse: held.refuse };
+  const seen = decision.payload?.seen;
+  if (seen && seen !== decision.digest) return { refuse: 'it changed while the plan was open; look at it again and decide on the current version' };
+  if (held.hold && (!item || item.digest === decision.digest)) return { hold: decision.payload.not_before };
   if (!item) return { refuse: 'no longer waiting on you: it was decided elsewhere or has moved on' };
   if (item.digest !== decision.digest) return { refuse: 'it changed after you decided; look at it again and decide on the current version' };
   try { return { command: commandFor(decision, item) }; } catch (e) { return { refuse: e.message }; }
@@ -174,6 +204,15 @@ export function runPlan(command, decision, sources, inTick, { crew = runCommand,
   return { status: replies.every((r) => r.ok) ? 'applied' : 'refused', result: replies.map((r) => r.reply).join('; '), changed: replies.some((r) => r.ok) };
 }
 
+/** What waits on the owner now, from this checkout, the crew state and the other sources. */
+export function currentQueue(sources = readSources()) {
+  const ext = readExternal(sources);
+  for (const p of ext.problems) process.stderr.write(`decisions-sync: source ${p}\n`);
+  return buildOwnerQueue({ ...repoReaders(), external: ext.items });
+}
+
+const WEEK_FILE = () => join(STATE_DIR, 'weekly.json');
+
 async function main() {
   const DRY = process.argv.includes('--dry-run');
   const IN_TICK = process.argv.includes('--in-tick');
@@ -182,11 +221,7 @@ async function main() {
   if (!DRY && (!url || !key)) { process.stdout.write('decisions-sync: no service key on this host, skipped\n'); return; }
 
   const sources = readSources();
-  const build = () => {
-    const ext = readExternal(sources);
-    for (const p of ext.problems) process.stderr.write(`decisions-sync: source ${p}\n`);
-    return buildOwnerQueue({ ...repoReaders(), external: ext.items });
-  };
+  const build = () => currentQueue(sources);
   let queue = build();
   let db = null;
   let queued = [];
@@ -199,8 +234,10 @@ async function main() {
   }
 
   let changed = false;
+  const planned = {};
   for (const d of queued) {
     const plan = planDecision(d, queue);
+    if (plan.hold) { planned[d.item_key] = plan.hold; if (DRY) process.stdout.write(`[dry-run] ${d.item_key} ${d.action}: planned for ${plan.hold}\n`); continue; }
     let status = 'refused';
     let result = plan.refuse;
     if (plan.command) {
@@ -223,13 +260,35 @@ async function main() {
     const { data: done } = await db.from('owner_decisions').select('item_key,digest').eq('status', 'applied').gte('synced_at', since);
     queue = dropDecided(queue, done ?? []);
   }
+  // The weekly plan (weekly.mjs). A fault in it never holds up the list itself.
+  let week = null;
+  try {
+    let answer = false;
+    const of = planWeek(Date.now());
+    if (of && db) {
+      const { data, error } = await db.from('owner_decisions').select('id').eq('payload->>week', of).neq('status', 'withdrawn').limit(1);
+      if (error) throw new Error(error.message);
+      answer = data.length > 0;
+    }
+    const state = readJson(WEEK_FILE(), null);
+    const r = applyWeek({ queue, state, now: Date.now(), decided: Object.keys(planned), answered: () => answer });
+    queue = r.queue; week = r.open;
+    if (!DRY && r.state !== state) writeFileSync(WEEK_FILE(), `${JSON.stringify(r.state, null, 1)}\n`);
+  } catch (e) { process.stderr.write(`decisions-sync: weekly plan not made: ${e.message}\n`); }
   if (DRY) {
     for (const i of queue) process.stdout.write(`- ${i.item_key} [${i.actions.join('/') || 'info'}] ${i.title}\n`);
     process.stdout.write(`[dry-run] ${queue.length} item(s); nothing written\n`);
     return;
   }
+  // The same list for `crew status` and the daily message (waiting.mjs), saved even when the database is down.
+  saveWaiting(queue, { planned, week });
   const { error } = await db.rpc('replace_owner_queue', { p_items: queue, p_snapshot_at: new Date().toISOString() });
   if (error) throw new Error(`replace_owner_queue: ${error.message}`);
+  // The Processes page is a report: a fault in it never holds up a decision.
+  try {
+    const { error: e } = await db.rpc('replace_process_status', { p_rows: processRows({ queue: queue.filter((i) => !planned[i.item_key]) }), p_snapshot_at: new Date().toISOString() });
+    if (e) throw new Error(e.message);
+  } catch (e) { process.stderr.write(`decisions-sync: processes not updated: ${e.message}\n`); }
   process.stdout.write(`decisions-sync: ${queue.length} item(s) waiting on the owner\n`);
 }
 

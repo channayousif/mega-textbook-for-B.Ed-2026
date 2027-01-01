@@ -9,6 +9,7 @@
 // Do not import this file from any content gate (FR-018).
 import { createHash } from 'node:crypto';
 import { teaserNotes } from '../media/status.mjs';
+import { STUDIO_ANSWERS } from './media.mjs';
 
 export const SITE = 'https://textbook.com.pk';
 const sha = (v) => createHash('sha256').update(typeof v === 'string' ? v : JSON.stringify(v)).digest('hex');
@@ -40,7 +41,7 @@ function shotRows(s, locale) {
   return (s?.shots ?? []).map((sh, i) => ({ n: sh.n, beat: sh.beat, visual: sh.visual, line: narration[i] ?? '' }));
 }
 
-function teaserScriptItem(key, { teaserItem, script, shaOf }) {
+function teaserScriptItem(key, { teaserItem, script, shaOf, voided = false }) {
   const item = teaserItem(key);
   const id = key.replace(/-(ur|en)$/, '');
   const s = script(id);
@@ -48,7 +49,8 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
   return {
     item_key: `teaser-script:${key}`, kind: 'teaser_script',
     title: `Teaser script: ${s?.title?.en ?? course(key)}`,
-    summary: 'Approve the script before any Veo credits are spent, or reject it with what must change.',
+    summary: voided ? 'You approved an earlier version and the script has changed since, so that approval no longer counts. Read it again, then approve or reject it.'
+      : 'Approve the script before any Veo credits are spent, or reject it with what must change.',
     details: {
       key, locale, recipe: s?.recipe ? `${s.recipe.name}@${s.recipe.version}` : null,
       qg0: item?.gates?.qg0?.verdict ?? null,
@@ -57,7 +59,8 @@ function teaserScriptItem(key, { teaserItem, script, shaOf }) {
       sources: s?.sources ?? [],
     },
     links: [{ label: 'Script file', url: `https://github.com/channayousif/mega-textbook-for-B.Ed-2026/blob/main/specs/studio/teasers/${id}.json` }],
-    actions: ACTIONS.teaser_script,
+    // Past `scripted` the crew must rehash a changed script first; approve and reject would both be refused.
+    actions: voided && item?.state !== 'scripted' ? [] : ACTIONS.teaser_script,
     digest: shaOf(id) ?? 'missing',
     waiting_since: item?.history?.at(-1)?.at ?? null,
   };
@@ -82,6 +85,22 @@ function shortItem(key, { teaserItem, script }) {
     actions: ACTIONS.short,
     digest: id ?? 'missing',
     waiting_since: item?.uploaded_at ?? null,
+  };
+}
+
+/** An uploaded lecture and everything that goes out with it, as `crew publish lecture-...` covers it (FR-14 of Feature 041). */
+function lectureItem({ key, yt, script, digest, lang }) {
+  const texts = [
+    ['First comment', yt.pinned_comment], ['Poll', [yt.community_poll?.question, ...(yt.community_poll?.options ?? [])].filter(Boolean).join('\n')],
+    ['Facebook Page and LinkedIn', yt.share_text], ...(yt.group_texts ?? []).map((t, i) => [`Facebook group text ${i + 1} (you press Post)`, t]),
+  ].filter(([, t]) => t).map(([label, text]) => ({ label, text }));
+  return {
+    item_key: `lecture:${key}`, kind: 'short',
+    title: `Lecture video: ${script?.title_en ?? key}`,
+    summary: 'Watch the lecture and read every text that goes out with it. Your yes covers exactly this version.',
+    details: { key, youtube_id: yt.youtube_id, locale: lang ?? 'ur', texts },
+    links: [{ label: 'Watch on YouTube (not public)', url: videoUrl(yt.youtube_id) }],
+    actions: ACTIONS.short, digest, waiting_since: null,
   };
 }
 
@@ -177,7 +196,71 @@ function questionItem(d) {
   };
 }
 
-const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make' };
+/** A video that stopped on a choice only the owner can make: the ledger says so at the start of its `blocked` text. */
+export const RULING_RE = /^\s*(owner decision|waiting on owner)\s*[:,-]?\s*/i;
+/** A blocked Study Studio item: the owner answers with a button, and a crew job acts on it (answerStudio). */
+function studioRulingItem(L, i) {
+  const course = L.course.toUpperCase(); const unit = Number(L.unit);
+  return {
+    item_key: `ruling:${course.toLowerCase()}-${unit}-${i.key}`, kind: 'crew_question',
+    title: `${course} Unit ${unit}: ${i.title ?? i.key}`,
+    summary: oneLine(i.blocked).replace(RULING_RE, '').replace(/^./, (c) => c.toUpperCase()),
+    details: { course, unit, key: i.key, options: STUDIO_ANSWERS, what: `${i.kind ?? 'item'}${i.part ? `, part ${i.part}` : ''}, ${i.locale === 'ur' ? 'Urdu' : 'English'}` },
+    links: [], actions: ACTIONS.crew_question, digest: sha([course, unit, i.key, i.blocked]),
+    waiting_since: i.history?.at(-1)?.at ?? null,
+  };
+}
+function rulingItem(key, name, item) {
+  return {
+    item_key: `ruling:${key}`, kind: 'crew_question',
+    title: `Your choice: ${name}`,
+    summary: `${oneLine(item.blocked).replace(RULING_RE, '')} Answer with: crew note ${key}: <your choice>`,
+    details: { id: key, question: oneLine(item.blocked), options: [] },
+    links: [], actions: [], digest: sha([key, item.blocked]),
+    waiting_since: item.history?.at(-1)?.at ?? null,
+  };
+}
+const rulingItems = (teasers, ledgers, studioAsked) => [
+  ...teasers.filter((i) => RULING_RE.test(i.blocked ?? '')).map((i) => rulingItem(i.key, `Short ${course(i.key)}`, i)),
+  // An answered one leaves the list at once, although the ledger only changes when the crew's job has merged.
+  ...ledgers.flatMap((L) => { const asked = studioAsked(`${L.course.toUpperCase()}#${Number(L.unit)}`); return (L.items ?? []).filter((i) => RULING_RE.test(i.blocked ?? '') && !asked[i.key]).map((i) => studioRulingItem(L, i)); }),
+];
+
+/** Where a content pack stands when there is nothing to press (packNeeds `steps`): shown for information. */
+const PACK_STEP = {
+  qa: ['Final check', 'The crew is preparing the videos for you to watch here. You will get buttons when they are ready'],
+  publish: ['Ready to publish', 'You approved this pack. It waits for the step that uploads and publishes packs, which is not built yet'],
+  learn: ['Results', 'The pack is out. Its results are collected before the next one is made'],
+};
+function packStepItem(s) {
+  const ref = `${s.course.toLowerCase()}-${s.unit}-${s.topic}`;
+  const [title, what] = PACK_STEP[s.stage];
+  return {
+    item_key: `pack-${s.stage}:${ref}`, kind: 'pack_gate',
+    title: `${title}: ${s.course.toUpperCase()} ${s.unit}.${s.topic}${s.title ? ` ${s.title}` : ''}`,
+    summary: `${what}.`,
+    details: { course: s.course.toLowerCase(), unit: s.unit, topic: s.topic, gate: s.stage, note: s.note ?? '' },
+    links: [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
+    actions: [], digest: sha([ref, s.stage, s.note ?? '']), waiting_since: null,
+  };
+}
+
+/** TikTok's API only saves a draft in the app. Nothing tells us when the owner posts one, so the owner clears the list. */
+export const openDrafts = (crossposts) => crossposts.filter((x) => x.platforms?.tiktok?.state === 'draft' && !x.platforms.tiktok.cleared_at);
+function draftsItem(list) {
+  return {
+    item_key: 'tiktok-drafts', kind: 'crosspost',
+    title: `TikTok drafts: ${list.length}`,
+    summary: 'These Shorts wait as drafts in the TikTok app inbox. Post the ones you want there, then press the button to clear this list. The button posts nothing.',
+    details: { count: list.length, drafts: list.map((x) => ({ title: x.title, youtube_id: x.youtube_id })) },
+    links: [], actions: ['post'], digest: sha(list.map((x) => [x.key, x.platforms.tiktok.at ?? ''])),
+    waiting_since: list.map((x) => x.platforms.tiktok.at).filter(Boolean).sort()[0] ?? null,
+  };
+}
+
+const GATE_TITLE = { script: 'Script', cuts: 'Cut points', shorts: 'Shorts to make', qa: 'Final check' };
+/** What to look for in the finished pack: the owner's part of the list in contentPacks.ts. */
+export const QA_CHECKS = ['The lesson opens with the problem in the first 30 seconds', 'No NotebookLM logo at the start or the end', 'The voice is clear and nothing it says is wrong', 'Each Short makes sense without the lesson', 'The pictures suit a Pakistani classroom'];
 function packGateItem(g) {
   const ref = `${g.course.toUpperCase()} ${g.unit}.${g.topic}`;
   return {
@@ -185,9 +268,10 @@ function packGateItem(g) {
     title: `${GATE_TITLE[g.gate]}: ${ref}${g.title ? ` ${g.title}` : ''}`,
     summary: { script: 'Read the script on the Content packs page, then approve it or reject it with what must change.',
       cuts: 'Check the stills of what is kept and what is trimmed, then approve the cut points or reject them.',
-      shorts: 'Pick the Short candidates worth making, or reject them all with a note.' }[g.gate],
-    details: { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, note: g.note ?? '', ...(g.gate === 'shorts' ? { candidates: g.candidates ?? [] } : {}) },
-    links: [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
+      shorts: 'Pick the Short candidates worth making, or reject them all with a note.',
+      qa: 'Watch the finished lesson and its Shorts here, then approve the pack or send it back with what must change. Your yes publishes nothing.' }[g.gate],
+    details: { course: g.course, unit: g.unit, topic: g.topic, gate: g.gate, note: g.note ?? '', ...(g.gate === 'shorts' ? { candidates: g.candidates ?? [] } : {}), ...(g.gate === 'qa' ? { videos: g.videos ?? [], checks: QA_CHECKS, ...g.about } : {}) },
+    links: g.gate === 'qa' ? [] : [{ label: 'Open the Content packs page', url: `${SITE}/app/admin/content-packs` }],
     actions: ACTIONS.pack_gate, digest: g.sha, waiting_since: null,
   };
 }
@@ -211,25 +295,33 @@ function g3Item(units) {
  * @param {(key: string) => object|undefined} p.teaserItem   teaser ledger item by key
  * @param {(id: string) => object|undefined} p.script        teaser script by id
  * @param {(id: string) => string|undefined} p.shaOf         current script sha256
+ * @param {object[]} [p.teasers]      every teaser ledger item, to find the ones that need a ruling
  * @param {(course: string, unit: number) => object|undefined} p.studioLedger
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
  * @param {(unitKey: string) => Record<string, string>} [p.studioAsked]  remake notes not yet done, by item key
+ * @param {object[]} [p.lectures]  uploaded lectures without a yes: { key, yt, script, digest, lang }
  * @param {object[]} [p.external]  items from decisions-sources.json, already through externalItems()
  */
-export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}), external = [] }) {
+export function buildOwnerQueue({ board, decisions, teasers = [], teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], lectures = [], studioAsked = () => ({}), external = [] }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
     ...(owner.scripts ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf })),
+    ...(owner.voided ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf, voided: true })),
     ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem, script })),
+    ...lectures.map(lectureItem),
     ...watch.map((k) => studioUnitItem(k, { studioLedger, studioAsked })),
     ...studioProgressItems(studioLedgers, watch, studioAsked),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
     ...(decisions?.items ?? []).filter((d) => d.status === 'open').map(questionItem),
+    ...rulingItems(teasers, studioLedgers, studioAsked),
+    ...(board?.packs?.steps ?? []).filter((s) => PACK_STEP[s.stage]).map(packStepItem),
     ...(board?.packs?.gates ?? []).filter((g) => g.sha).map(packGateItem),
     ...crossposts.filter((x) => x.state === 'proposed' && x.digest).map(crosspostItem),
   ];
+  const drafts = openDrafts(crossposts);
+  if (drafts.length) items.push(draftsItem(drafts));
   const g3 = board?.awaitingG3?.units ?? [];
   if (g3.length) items.push(g3Item(g3));
   items.push(...external);
@@ -239,7 +331,7 @@ export function buildOwnerQueue({ board, decisions, teaserItem, script, shaOf, s
 const oneLine = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 
 /** Prefixes of the crew's own item keys: a source may not use one. */
-export const CORE_PREFIXES = ['teaser-script', 'short', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'pack-script', 'pack-cuts', 'pack-shorts', 'g3'];
+export const CORE_PREFIXES = ['teaser-script', 'short', 'lecture', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'ruling', 'pack-script', 'pack-cuts', 'pack-shorts', 'pack-qa', 'pack-publish', 'pack-learn', 'g3'];
 export const SOURCE_PREFIX_RE = /^[a-z][a-z0-9]{1,19}$/;
 
 /**
@@ -328,10 +420,11 @@ export function commandFor(decision, item) {
       if (!/^[\w-]+$/.test(d.id)) throw new Error(`bad post id ${d.id}`);
       return action === 'post' ? `crew post ${d.id}` : `crew reject-post ${d.id} ${note}`;
     case 'crosspost':
+      if (item.item_key === 'tiktok-drafts') return 'crew drafts-done';
       if (!/^(teaser|studio|pack):[a-z0-9#:-]+$/i.test(d.key)) throw new Error(`bad cross-post key ${d.key}`);
       return action === 'post' ? `crew crosspost ${d.key}` : `crew reject-crosspost ${d.key} ${note}`;
     case 'pack_gate': {
-      if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts'].includes(d.gate)) throw new Error('bad pack reference');
+      if (!/^[a-z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !Number.isInteger(d.topic) || !['script', 'cuts', 'shorts', 'qa'].includes(d.gate)) throw new Error('bad pack reference');
       const ref = `${d.course} ${d.unit} ${d.topic} ${d.gate}`;
       if (action === 'reject') return `crew reject-pack ${ref} ${note}`;
       if (d.gate !== 'shorts') return `crew approve-pack ${ref}`;
@@ -345,6 +438,10 @@ export function commandFor(decision, item) {
     case 'crew_question': {
       const answer = String(payload.answer ?? '').toLowerCase();
       if (!d.options.includes(answer)) throw new Error(`answer one of: ${d.options.join(', ')}`);
+      if (item.item_key.startsWith('ruling:')) {
+        if (!/^[A-Z]{2,6}-\d{3}$/.test(d.course) || !Number.isInteger(d.unit) || !KEY_RE.test(d.key)) throw new Error('bad Study Studio reference');
+        return `crew answer-studio ${d.course} ${d.unit} ${d.key} ${answer}${note ? ` ${note}` : ''}`;
+      }
       return `${d.id} ${answer}${note ? ` ${note}` : ''}`;
     }
     case 'external':

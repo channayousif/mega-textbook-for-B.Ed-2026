@@ -1,0 +1,26 @@
+Rendered-page inspection record, GUHQ-400 Unit 2, English
+Host: https://textbook.com.pk (production, CI-built from main). No site was built or served.
+Rendered input identity: deployed SHA da3c43f13a21615ef5da234173a0f4ce2a9167ee
+Reviewed HEAD: f951b2444b0cf461ba5f5c416daaf985d768ceca
+Check: git diff --quiet da3c43f13a21615ef5da234173a0f4ce2a9167ee f951b2444b0cf461ba5f5c416daaf985d768ceca -- docs/semester-4/guhq-400/unit-02/ static/img/figures/guhq-400/unit-02/ exited 0, so the unit's files are identical.
+
+1. $ scripts/heavy.sh node scripts/render-inspect.mjs GUHQ-400 2 --base https://textbook.com.pk --no-pdf --out specs/content/guhq-400/reviews/unit-02/G3/crew-guhq-400-u02-review_en/renders
+   exit_code: 0, defects: 0. Full log: renders/render-inspect.log
+   Viewports: desktop 1280x900, narrow 360x780, A4 print emulation 794px.
+2. A one-off playwright-core script (Chromium, same host, exit 0) saved the ten figure-*.png element
+   captures at 1280px and the four print794-*.png pages with print media emulated. No PDF was made.
+
+Viewed by the reviewer:
+- figure-fig-U2-1 to figure-fig-U2-10, all ten
+- desktop-topic-01 (two enlarged parts)
+- narrow360-topic-02, narrow360-topic-03, narrow360-unit-assessment (enlarged parts); narrow360-topic-03 also in full
+- print794-topic-02, print794-unit-assessment
+The other captures were checked through the tool's measurements only.
+
+Observed:
+- Heading order, table scrolling (tabindex and label present), page width and print fit are sound.
+- fig-U2-4 swaps he and she; fig-U2-1 and fig-U2-3 print false 2:13 references; fig-U2-5 repeats a row.
+- Text crosses box borders or connectors in fig-U2-2, fig-U2-4 and fig-U2-6.
+- The verse reference is drawn on the wrong side of Arabic quotations.
+- The live assessment page withholds the answers section.
+exit_code: 0

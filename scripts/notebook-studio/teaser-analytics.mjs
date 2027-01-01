@@ -107,11 +107,17 @@ export function assertOutsideRepo(path, root = ROOT) {
   if (!rel.startsWith('..') && !isAbsolute(rel)) throw new Error(`refusing to write analytics inside the repository: ${path}`);
 }
 
-async function report(token, params, fetchImpl = fetch) {
+export async function report(token, params, fetchImpl = fetch) {
   const url = `${API}?${new URLSearchParams({ ids: 'channel==MINE', ...params })}`;
   const r = await fetchImpl(url, { headers: { Authorization: `Bearer ${token}` } });
   if (!r.ok) throw new Error(`analytics ${params.metrics?.split(',')[0] ?? ''} -> ${r.status} ${(await r.text()).slice(0, 160)}`);
   return r.json();
+}
+
+/** Views by where they came from, most first: { YT_SEARCH: 12, SHORTS: 30 }. */
+export async function trafficSources(token, common, fetchImpl = fetch) {
+  const rows = rowsOf(await report(token, { ...common, metrics: 'views', dimensions: 'insightTrafficSourceType' }, fetchImpl));
+  return Object.fromEntries(rows.sort((a, b) => b.views - a.views).map((r) => [r.insightTrafficSourceType, r.views]));
 }
 
 /** One video: its numbers over the window, and its retention curve. */
@@ -119,9 +125,10 @@ export async function videoRow(token, item, script, { windowDays, today = new Da
   const w = windowFor(item.published_at, windowDays, today);
   if (!w.usable) return null;
   const common = { startDate: w.start, endDate: w.end, filters: `video==${item.youtube_id}` };
-  const [totals, curve] = await Promise.all([
+  const [totals, curve, traffic] = await Promise.all([
     report(token, { ...common, metrics: 'views,engagedViews,averageViewPercentage,subscribersGained' }, fetchImpl),
     report(token, { ...common, metrics: 'audienceWatchRatio,relativeRetentionPerformance', dimensions: 'elapsedVideoTimeRatio' }, fetchImpl),
+    trafficSources(token, common, fetchImpl),
   ]);
   const t = rowsOf(totals)[0] ?? {};
   const points = rowsOf(curve);
@@ -136,6 +143,7 @@ export async function videoRow(token, item, script, { windowDays, today = new Da
     subscribersGained: t.subscribersGained ?? 0,
     r10: retentionAt(points, 0.1),
     r25: retentionAt(points, 0.25),
+    traffic,
   };
 }
 
@@ -159,6 +167,10 @@ async function main() {
   }
   const table = cohortTable(rows, { minViews });
   console.log(renderTable(table));
+  const from = {};
+  for (const r of rows) for (const [k, n] of Object.entries(r.traffic ?? {})) from[k] = (from[k] ?? 0) + n;
+  const all = Object.values(from).reduce((a, b) => a + b, 0);
+  if (all) console.log(`\nwhere views came from: ${Object.entries(from).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${pct(n / all)}`).join(', ')}`);
   const pending = rows.filter((r) => !r.window.complete).length;
   console.log(`\n${rows.length} Shorts, first ${windowDays} days each${pending ? `; ${pending} still inside the window or the data lag, so their numbers are partial` : ''}. Small groups: a direction, not a result.\nShares above 100% are normal: Shorts loop, so viewers replay and the watch ratio can pass 1.`);
   if (dry) return;

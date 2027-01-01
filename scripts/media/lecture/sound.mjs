@@ -1,6 +1,6 @@
 /**
  * Lecture sound and picture correction as ffmpeg filters (Feature 041, T007). FR-5: corrected for light,
- * colour and sound only; nothing here changes the voice's pitch or speed, or the presenter's face or body.
+ * colour and sound only; nothing here changes the voice's pitch, or the presenter's face or body.
  */
 /** afftdn gives the sound back 1200 samples (25 ms at 48 kHz) late, measured; this takes it off again. */
 const ON_TIME = 'atrim=start_sample=1200,asetpts=N/SR/TB,apad=pad_len=1200';
@@ -23,12 +23,14 @@ export function readLoudness(stderr) {
 
 const HDR = new Set(['smpte2084', 'arib-std-b67']);
 /** Phone picture to constant 30 fps, 16:9, normal colour. ffmpeg turns a rotated phone file itself. */
-export function pictureFilters({ transfer, height }, { width: W, height: H }, { exposure = 0, temperature = 6500 } = {}, full = false) {
+export function pictureFilters({ transfer, height }, { width: W, height: H }, { exposure = 0, gamma = 1, temperature = 6500 } = {}, full = false) {
   return [
     'fps=30',
     ...(HDR.has(transfer) ? ['zscale=t=linear:npl=100', 'format=gbrpf32le', 'zscale=p=bt709', 'tonemap=hable:desat=0', 'zscale=t=bt709:m=bt709:r=tv'] : []),
     `scale=${W}:${H}:force_original_aspect_ratio=increase:flags=lanczos`, `crop=${W}:${H}`,
     ...(exposure ? [`exposure=exposure=${Number(exposure)}`] : []),
+    // Lifts a face that is dark against a bright wall; exposure would burn the wall out.
+    ...(gamma !== 1 ? [`eq=gamma=${Number(gamma)}:gamma_weight=0.6`] : []),
     ...(temperature !== 6500 ? [`colortemperature=temperature=${Number(temperature)}`] : []),
     // 720p is enlarged 1.5 times when the presenter fills the screen.
     ...(full && height < 1080 ? ['unsharp=5:5:0.4:5:5:0'] : []),

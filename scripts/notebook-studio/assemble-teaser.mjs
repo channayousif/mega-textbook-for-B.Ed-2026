@@ -17,7 +17,7 @@ import { mkdtempSync, writeFileSync, rmSync, readFileSync, existsSync } from 'no
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { wrap, bidiUr } from './text-layout.mjs';
+import { wrap, bidiUr, fitSteps } from './text-layout.mjs';
 import { buildThumbnail } from './thumbnail.mjs';
 import { loadScript, teaserRoute } from './teaser.mjs';
 import { recipeFor, brandingOf, shotRange } from '../media/recipes.mjs';
@@ -78,8 +78,9 @@ export async function pipBackground(png, out, { note = null } = {}) {
 /** Brand end card: course title, call to action, and the address (split so it never overflows). */
 export function endCardSvg({ title, cta, url, locale, bio = false, question = null, subscribe = false }) {
   const ur = locale === 'ur';
-  const titleLines = wrap(ur ? bidiUr(title) : title, ur ? 18 : 20, question || subscribe ? 2 : 3);
-  const tSize = ur ? 76 : 84;
+  // A long headline gets wider lines, then smaller type; it is never cut.
+  const steps = ur ? [[76, 18], [76, 30], [64, 36], [54, 42]] : [[84, 20], [70, 24], [58, 29], [48, 35]];
+  const { lines: titleLines, size: tSize } = fitSteps(ur ? bidiUr(title) : title, steps.map((s) => [...s, question || subscribe ? 2 : 3]));
   const tLh = ur ? Math.round(tSize * 2.4) : Math.round(tSize * 1.25);
   const host = 'textbook.com.pk';
   const path = url.replace(/^https:\/\/textbook\.com\.pk/, '') || '/';
@@ -95,14 +96,27 @@ ${question ? questionSvg(question) : ''}${subscribe ? subscribeButtonSvg(ur ? '�
 <rect x="110" y="1380" width="${W - 220}" height="250" rx="36" fill="${BRAND.paper}"/>
 <text x="${W / 2}" y="1480" font-size="72" font-weight="800" fill="${BRAND.teal}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${host}</text>
 ${bio ? `<text x="${W / 2}" y="1578" font-size="${ur ? 46 : 44}" font-weight="700" fill="${BRAND.teal}" text-anchor="middle"${dirAttr(locale)} font-family="${fontFor(locale)}">${lineText(ur ? 'لنک بائیو میں' : 'Link in bio', locale)}</text>`
-    : `<text x="${W / 2}" y="1570" font-size="${path.length > 34 ? 34 : 40}" fill="${BRAND.teal}" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace">${esc(path)}</text>`}
+    : pathSvg(path)}
 </svg>`;
+}
+
+/** The page path inside the 860 px panel: one line while it fits, else two lines split at the slash nearest the middle. */
+function pathSvg(path) {
+  const line = (t, y, size) => `<text x="${W / 2}" y="${y}" font-size="${size}" fill="${BRAND.teal}" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace">${esc(t)}</text>`;
+  if (path.length <= 41) return line(path, 1570, path.length > 34 ? 34 : 40);
+  const cuts = [...path.matchAll(/\//g)].map((m) => m.index + 1).filter((i) => i > 1 && i < path.length);
+  const cut = cuts.sort((x, y) => Math.abs(x - path.length / 2) - Math.abs(y - path.length / 2))[0] ?? Math.ceil(path.length / 2);
+  const parts = [path.slice(0, cut), path.slice(cut)];
+  const size = Math.min(36, Math.floor(800 / (0.61 * Math.max(...parts.map((p) => p.length)))));
+  return line(parts[0], 1548, size) + line(parts[1], 1596, size);
 }
 
 /** teaser@5 end card: the A-or-B question the Short raised (Roman Urdu or English, drawn left to right). */
 function questionSvg(question) {
-  const lines = wrap(question, 30, 2);
-  return lines.map((l, i) => `<text x="${W / 2}" y="${1150 + i * 62}" font-size="52" font-weight="800" fill="${BRAND.paper}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(l)}</text>`).join('');
+  const { lines, size } = fitSteps(question, [[52, 30, 2], [44, 35, 3], [38, 41, 3]]);
+  const lh = Math.round(size * 1.2);
+  const y = lines.length < 3 ? 1150 : 1212 - 2 * lh; // the last line stays above the subscribe button
+  return lines.map((l, i) => `<text x="${W / 2}" y="${y + i * lh}" font-size="${size}" font-weight="800" fill="${BRAND.paper}" text-anchor="middle" font-family="'Nunito', 'DejaVu Sans', sans-serif">${esc(l)}</text>`).join('');
 }
 /** teaser@5 end card: a red subscribe button with a bell. */
 function subscribeButtonSvg(label, ur) {
@@ -496,7 +510,7 @@ export async function assemble({ id, locale, out, shots, platform = 'youtube', s
   const hook = L.youtube_title.split(' | ')[0];
   const thumb = out.replace(/\.mp4$/, '') + '.thumb.jpg';
   await buildThumbnail({
-    out: thumb, hook, badge: `${script.course_code ?? 'Licence'} · ${script.title[locale].replace(/\s*\([^)]*\)\s*/g, ' ').trim()}`,
+    out: thumb, hook, badge: `${script.course_code ? `${script.course_code} · ` : ''}${script.title[locale].replace(/\s*\([^)]*\)\s*/g, ' ').trim()}`,
     kind: 'short', locale, aspect: 'portrait', frameFrom: [shots.slice(0, -1).map((f) => ({ file: f, samples: 5 }))],
   });
   return { encoded_file: out, thumbnail_file: thumb, recipe: { name: recipe.name, version: recipe.version }, speed, length_warning: warning, platform, end_card: end, captions: caps, expected_duration_s: duration, url, crops, segments, cta_windows: built.windows };

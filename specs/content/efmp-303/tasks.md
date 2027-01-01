@@ -153,3 +153,6 @@ unit-spec at intake (board-run G0/G1 intake pending).
 | Unit 4 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 5 | G3 en-review | ▣ | | Advisory pass (agent:agy, Cycle 2, 2026-12-17): specs/content/efmp-303/reviews/unit-05/G3/agy-g3-9281a7a6.json (all 7 criteria pass; production render-inspect at deployed SHA 23b16426 and measure-figure-text clean; prior F1-F10 verified resolved; unsigned advisory report, G3 remains open pending qualification/signing per ADR-0019) |
+| Unit 3 | G3 en-review | ✅ | CMY | review:specs/content/efmp-303/reviews/unit-03/G3/20261227T142212Z-g3-desk-21a0792f.json |
+| Unit 4 | G3 en-review | ✅ | CMY | review:specs/content/efmp-303/reviews/unit-04/G3/20261227T142212Z-g3-desk-205f9ef2.json |
+| Unit 5 | G3 en-review | ✅ | CMY | review:specs/content/efmp-303/reviews/unit-05/G3/20261227T142212Z-g3-desk-f638b639.json |

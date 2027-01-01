@@ -198,3 +198,4 @@ the PHR and Paperclip handoff. No G3/G5 certification or publication is claimed.
 | Unit 3 | G3 en-review | ⏳ | CMY | review:specs/content/efmp-305/reviews/unit-03/G3/20261122T175629Z-g3-desk-ced68686.json |
 | Unit 1 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
 | Unit 3 | G3 en-review | ▢ | | figures redrawn (Feature 032); the review above predates it; needs a fresh G3 run |
+| Unit 3 | G3 en-review | ✅ | CMY | review:specs/content/efmp-305/reviews/unit-03/G3/20261227T142212Z-g3-desk-273d487c.json |
