@@ -1,15 +1,15 @@
 ---
 id: crew-licence-d-u00-teaser_clips-r2
-title: crew teaser_clips LICENCE-D unit 0 (second round)
+title: crew teaser_clips LICENCE-D unit 0
 stage: misc
 date: 2027-01-01
 surface: agent
-model: claude
+model: claude_crew
 feature: licence-d
 branch: crew/licence-d-u00-teaser_clips-r2
 user: crew
 command: crew teaser_clips
-labels: ["crew", "claude", "teaser_clips"]
+labels: ["crew", "claude_crew", "teaser_clips"]
 links:
   spec: specs/content/licence-d/content-spec.md
   ticket: null
@@ -24,11 +24,6 @@ tests:
 
 ## Prompt
 
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief, verbatim:
-
-````markdown
 # Crew job licence-d-u00-teaser_clips-r2
 
 You are the claude_crew worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/licence-d-u00-teaser_clips-r2`.
@@ -62,38 +57,34 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (licence-d-u00-teaser_clips, teaser_clips, claude) MEDIA-HOLD: quota until 2026-12-22T10:00:00.000Z - paced: gflow.video: outside media hours (15:00-9:00 PKT); next at 2026-12-22T10:00:00.000Z
 - (licence-d-u00-teaser_clips, teaser_clips, claude) resume with `node scripts/media/teaser-clips.mjs licence-d --shots 1,2,3,4,5,8`; shot 1 has one retake left, the others two; at the limit, block and ask the owner.
 <<<END DATA earlier notes>>>
-````
+
 
 ## Response snapshot
 
-Recorded the owner's script approval (sha f2f48bbb...), made new takes of shots 2, 3 and 4 on their
-revised prompts and reviewed them: all three pass on the first try. Shot 8 hit the daily gflow.video
-credit cap (200 of 200) and the run stopped on a pacing hold until 2027-01-01T19:00:00.000Z.
+Recorded the owner's licence-d-ur script approval, generated and passed new takes for revised shots 2, 3 and 4, and committed the ledger plus PHR while shot 8 waits on the gflow quota reset at 19:00 UTC.
 
 ## Outcome
 
-- ✅ Impact: teaser_clips for LICENCE-D Unit 0 by claude (attempt 2).
-- 🧪 Tests: `npm run check:content` passed (14 gates, no findings) after `npm run build:content-status`.
-- 📁 Files: 2 files, listed above.
-- 🔁 Next prompts: resume `node scripts/media/teaser-clips.mjs licence-d --shots 8` after the hold.
-- 🧠 Reflection: the three revised shots cleared lettering and dress on the first take each.
+- Impact: teaser_clips for LICENCE-D Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: owner approval recorded in the ledger; shots 2, 3 and 4 have new passing takes
-  (shot 2 take 3, shot 3 take 3, shot 4 take 3); shot 8 still has only its failed take 1.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` passed; each take was
-  read as a frame strip and an 8-frame tile (dress, lettering, drawn marks, presentation). CI not run
-  (no push, by instruction); no live video yet.
-- Decisions the team must respect: shots 2, 3 and 4 now match the revised (2026-12-31) script; their
-  old takes stay on record as failed. Shot 1 passes by the owner-allowed 82% crop (take 4).
-- Pending / next owner: shot 8 needs one retake once gflow.video resets at 2027-01-01T19:00:00.000Z;
-  then advance to `clips-generated` and `clips-qa`.
+- Shipped / changed: Recorded the owner's licence-d-ur script approval, generated and passed new takes for revised shots 2, 3 and 4, and committed the ledger plus PHR while shot 8 waits on the gflow quota reset at 19:00 UTC.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - MEDIA-HOLD: quota until 2027-01-01T19:00:00.000Z - paced: gflow.video: 200 of 200 units spent today; 10 more would pass the cap; next at 2027-01-01T19:00:00.000Z
+  - resume with `node scripts/media/teaser-clips.mjs licence-d --shots 8`; shots 2, 3 and 4 are done (takes 3 all pass), shot 1 passes by the owner-allowed 82% crop, so shot 8 is the last one before `clips-generated` then `clips-qa`.
+  - do not fall back to gflow2.video for this hold; a paced hold is our own limit and the producer returns without trying the next route.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none (Shot 8 stopped on the daily credit cap, not on a bad take).
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
-- Prompt variant (if applicable): crew brief v2
+- Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
