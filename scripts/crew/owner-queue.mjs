@@ -87,6 +87,22 @@ function shortItem(key, { teaserItem, script }) {
   };
 }
 
+/** An uploaded lecture and everything that goes out with it, as `crew publish lecture-...` covers it (FR-14 of Feature 041). */
+function lectureItem({ key, yt, script, digest, lang }) {
+  const texts = [
+    ['First comment', yt.pinned_comment], ['Poll', [yt.community_poll?.question, ...(yt.community_poll?.options ?? [])].filter(Boolean).join('\n')],
+    ['Facebook Page and LinkedIn', yt.share_text], ...(yt.group_texts ?? []).map((t, i) => [`Facebook group text ${i + 1} (you press Post)`, t]),
+  ].filter(([, t]) => t).map(([label, text]) => ({ label, text }));
+  return {
+    item_key: `lecture:${key}`, kind: 'short',
+    title: `Lecture video: ${script?.title_en ?? key}`,
+    summary: 'Watch the lecture and read every text that goes out with it. Your yes covers exactly this version.',
+    details: { key, youtube_id: yt.youtube_id, locale: lang ?? 'ur', texts },
+    links: [{ label: 'Watch on YouTube (not public)', url: videoUrl(yt.youtube_id) }],
+    actions: ACTIONS.short, digest, waiting_since: null,
+  };
+}
+
 const studioRow = (i, asked = {}) => ({
   asked: asked[i.key] ?? null, key: i.key, title: i.title ?? i.key, topic: i.topic ?? null, locale: i.locale ?? null, kind: i.kind ?? null,
   state: i.state, youtube_id: i.youtube_id ?? null, url: i.youtube_id ? videoUrl(i.youtube_id) : null,
@@ -267,15 +283,17 @@ function g3Item(units) {
  * @param {object[]} [p.studioLedgers]  every Study Studio ledger ({course, unit, items})
  * @param {(id: string) => object|undefined} [p.socialPost]  social ledger post by id
  * @param {(unitKey: string) => Record<string, string>} [p.studioAsked]  remake notes not yet done, by item key
+ * @param {object[]} [p.lectures]  uploaded lectures without a yes: { key, yt, script, digest, lang }
  * @param {object[]} [p.external]  items from decisions-sources.json, already through externalItems()
  */
-export function buildOwnerQueue({ board, decisions, teasers = [], teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], studioAsked = () => ({}), external = [] }) {
+export function buildOwnerQueue({ board, decisions, teasers = [], teaserItem, script, shaOf, studioLedger, studioLedgers = [], socialPost = () => undefined, crossposts = [], lectures = [], studioAsked = () => ({}), external = [] }) {
   const owner = board?.media?.owner ?? {};
   const watch = board?.studio?.watch ?? owner.watch ?? [];
   const items = [
     ...(owner.scripts ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf })),
     ...(owner.voided ?? []).map((k) => teaserScriptItem(k, { teaserItem, script, shaOf, voided: true })),
     ...(owner.spotCheck ?? []).map((k) => shortItem(k, { teaserItem, script })),
+    ...lectures.map(lectureItem),
     ...watch.map((k) => studioUnitItem(k, { studioLedger, studioAsked })),
     ...studioProgressItems(studioLedgers, watch, studioAsked),
     ...(board?.social?.owner?.awaitingOwner ?? []).map((p) => socialItem(p, socialPost(p.id))),
@@ -296,7 +314,7 @@ export function buildOwnerQueue({ board, decisions, teasers = [], teaserItem, sc
 const oneLine = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 
 /** Prefixes of the crew's own item keys: a source may not use one. */
-export const CORE_PREFIXES = ['teaser-script', 'short', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'ruling', 'pack-script', 'pack-cuts', 'pack-shorts', 'pack-qa', 'pack-publish', 'pack-learn', 'g3'];
+export const CORE_PREFIXES = ['teaser-script', 'short', 'lecture', 'studio', 'studio-progress', 'social', 'crosspost', 'crew-q', 'ruling', 'pack-script', 'pack-cuts', 'pack-shorts', 'pack-qa', 'pack-publish', 'pack-learn', 'g3'];
 export const SOURCE_PREFIX_RE = /^[a-z][a-z0-9]{1,19}$/;
 
 /**

@@ -35,6 +35,12 @@ method: "Automating Repeatable Processes with AI, with Humans in the Loop" (Pana
 | Credits, paid plans, OCI resources | never | the owner decides | none | none | Money and the Always Free limits; owner rules | never |
 | G0/G1 intake | already delegated | evaluator agent approves what the guide settles | unchanged | unchanged | Constitution Art. VII.8 | already delegated |
 
+## One yes for several items (D-2026-0124)
+
+The weekly yes (Feature 042) is a way to approve, not a relaxed gate. The owner sees each item, strikes out what should not go and
+presses once; every item gets its own recorded decision tied to the version shown, and every check of a single decision still runs. It
+counts as an owner approval in the clean runs above. It never covers a row marked "never", a content pack gate, or a group post.
+
 ## Deputies
 
 The case study's risk "one person as the bottleneck" applies: only the owner (CMY) is a registered

@@ -7419,11 +7419,17 @@
    "id": "licence-d",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [
@@ -7873,6 +7879,93 @@
       "by": "claude",
       "notes": "82 percent crop of take 3, allowed by the owner on 2026-12-31. The drawn marks are gone in 16 of 16 sampled frames; face, hands and sheets stay in frame; faint unreadable print on the sheets. Sound copied from take 3, whose line matched."
      }
+    },
+    {
+     "shot": 2,
+     "take": 3,
+     "at": "2027-01-01T10:06:53.493Z",
+     "artifact_id": "9a98b5d3-2b68-4a11-bd9a-9ead79099c2b",
+     "media_id": "9a98b5d3-2b68-4a11-bd9a-9ead79099c2b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-2-t3.mp4",
+     "sha256": "9154286bb0e019240c0b671f8a823eb0ff735e414875b32ada55ffc10a2078a7",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کے چار حصے Criteria, Performance Levels, Descriptors اور Scoring Rule",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-2-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 2 (revised prompt, no paper or blackboard). Line matches exactly (QG2 1.0). Head fully covered, teal shalwar kameez; counts on raised fingers 1 to 4 and ends on four; corridor background with a blurred unreadable poster; no lettering, no drawn marks."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 3,
+     "at": "2027-01-01T10:15:13.831Z",
+     "artifact_id": "a6b998bd-f2e2-4724-a177-ca61568de4d2",
+     "media_id": "a6b998bd-f2e2-4724-a177-ca61568de4d2",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-3-t3.mp4",
+     "sha256": "7964a7d83031623095a438e275c708da68868d11fbe735ce2bc83b4557238a3b",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "کرائیٹیریا قطارے ہیں کام کی وہ خوبیاں جو مقصد سے آتی ہیں لیولز عموماً تین سے پانچ",
+      "missing": [
+       "قطاریں",
+       "levels"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-3-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 3 (revised prompt, no blackboard). Line heard whole: قطارے/لیولز are whisper variants of قطاریں and levels, so nothing is missed. Head covered, teal shalwar kameez; sets coloured wooden blocks out in three colour groups on a bare wooden table before a tall sunlit window; no lettering, no drawn marks."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 3,
+     "at": "2027-01-01T10:22:16.696Z",
+     "artifact_id": "ec269f71-d0a3-4399-8eb6-8629c33648b4",
+     "media_id": "ec269f71-d0a3-4399-8eb6-8629c33648b4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-d/ur/shot-4-t3.mp4",
+     "sha256": "ee50bc92bac22795c7a3be68ab41e037cdbb2f0029acf08b61ef06de224de332",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.875,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "روبرک کی دو قسمیں ہیں ایک تیز ہے دوسری بتاتی ہے کیا بہتر کریں کونسی",
+      "missing": [
+       "کون",
+       "سی"
+      ],
+      "strip": "~/studio-media/teasers/licence-d/ur/qg2/shot-4-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "New picture for shot 4 (revised prompt, no sticky notes or desk). Line heard whole: کونسی is one whisper word for کون سی. Head covered, teal shalwar kameez, same presenter as shots 2 and 3; slow dolly down a bare school corridor, raises an open palm then both in a weighing gesture; wall posters blurred and unreadable; no drawn marks."
+     }
     }
    ],
    "history": [
@@ -7903,6 +7996,10 @@
      "state": "scripted",
      "at": "2026-12-31T14:05:47.040Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T10:04:57.734Z"
     }
    ],
    "script_sha256": "f2f48bbb1e8c19a05fb5dd294e7b20c9a7723a8365f3929248acbc96a2751e22"
