@@ -6319,9 +6319,14 @@
      "state": "scripted",
      "at": "2026-12-29T12:08:49.662Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-01T04:48:19.413Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "04c433cf12a0e934d469a293efb54dfbbca9986f760d9ba63974c5c00a3cc65e"
+   "script_sha256": "a1f2d41d660d165459cd9249ea27471d21b0caa8b2280a7daa5b7d0d242cbef7"
   },
   {
    "key": "licence-a-ur",
