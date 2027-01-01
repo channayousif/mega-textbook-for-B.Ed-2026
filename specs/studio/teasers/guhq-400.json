@@ -21,10 +21,10 @@
     "docs/semester-4/guhq-400/unit-02/topic-03.mdx",
     "docs/semester-4/guhq-400/unit-03/topic-04.mdx"
   ],
-  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government degree-college classroom for women: the same young male lecturer (dark green kurta, cream waistcoat, short neat beard), the same group of B.Ed student teachers in modest dress with dupattas covering the hair, the same whitewashed walls, one plain green blackboard with no writing, wooden desks. Modest dress throughout. No maps, flags, emblems or national symbols, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; notebooks, papers, cards and screens are plain, unmarked and unreadable. In shots 1 and 9 the on-screen presenter speaks to the camera; in shot 8 the presenter speaks head and shoulders in the frame; in the other shots an unseen male teacher speaks as a voice-over and nobody on screen speaks.",
+  "visual_style": "Vertical 9:16, crisp warm daylight, energetic realistic cinematic look with named camera moves. One continuous story in one Pakistani government degree-college classroom for women: the same young male lecturer (dark green kurta, cream waistcoat, short neat beard), the same group of B.Ed student teachers in modest dress with dupattas covering the hair, the same whitewashed walls, one plain green blackboard with no writing, wooden desks. Modest dress throughout. No maps, flags, emblems or national symbols, no calligraphy, scripture or sacred figures. No on-screen text, letters, captions, logos or watermarks anywhere in the frame; notebooks, papers, cards and screens are plain, unmarked and unreadable. The male lecturer is the only narrator. In shots 1 and 9 he speaks to the camera from the classroom; in shots 2, 3, 6 and 8 he speaks to the camera head and shoulders in the frame; in shots 4, 5 and 7 his own voice, a man's voice, is heard over the action and nobody on screen speaks.",
   "narrator": {
-    "name": "presenter and voice-over",
-    "description": "On screen in shots 1, 8 and 9: a confident young Pakistani man, a college lecturer, in a dark green kurta and cream waistcoat with a short neat beard, speaking Urdu to the camera with a lively, quick, enthusiastic delivery. Shots 2-7: an unseen Pakistani man narrator, lively and quick, voice-over only."
+    "name": "male lecturer",
+    "description": "One male character narrates every shot: a confident young Pakistani man, a college lecturer, in a dark green kurta and cream waistcoat with a short neat beard, speaking Urdu with a lively, quick, enthusiastic delivery. On screen, speaking to the camera, in shots 1, 2, 3, 6, 8 and 9. In shots 4, 5 and 7 the same man's voice is heard over the action. No woman's voice in any shot."
   },
   "shots": [
     {
@@ -36,32 +36,47 @@
     {
       "n": 2,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow push-in on a close group of B.Ed student teachers in modest dress with dupattas, heads together over one plain unmarked notebook, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, points to the first and last parts of a line on a blank page"
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/semester-4/guhq-400/unit-01/topic-02/",
+        "selector": "#fig-U1-4 img"
+      },
+      "visual": "Slow push-in on the same young Pakistani male lecturer, a man in a dark green kurta and cream waistcoat with a short neat beard, head and shoulders centred, raising one finger as he speaks, a plain softly blurred whitewashed classroom wall behind him."
     },
     {
       "n": 3,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, rising crane shot over wooden desks where three student teachers in modest dress each lift a plain unmarked card in turn, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, nods along the row"
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/semester-4/guhq-400/unit-01/topic-01/",
+        "selector": "#fig-U1-2 img"
+      },
+      "visual": "Slow push-in on the same young Pakistani male lecturer, a man in a dark green kurta and cream waistcoat with a short neat beard, head and shoulders centred, counting three on his fingers as he speaks, a plain softly blurred whitewashed classroom wall behind him."
     },
     {
       "n": 4,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, tracking shot along the front desk where a male lecturer in a dark green kurta and cream waistcoat, mouth closed, holds up a plain red card like a stop sign toward a student who calmly lowers her pen"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, tracking shot along the front desk where a male lecturer in a dark green kurta and cream waistcoat, mouth closed, holds up a plain red card like a stop sign toward a student who calmly lowers her pen. The voice heard over the action is the male lecturer's own, a man's voice."
     },
     {
       "n": 5,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, dolly shot past a student teacher who reads calmly while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, nods and holds open a plain green card like a statement of fact, and the class relaxes"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, dolly shot past a student teacher who reads calmly while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, nods and holds open a plain green card like a statement of fact, and the class relaxes. The voice heard over the action is the male lecturer's own, a man's voice."
     },
     {
       "n": 6,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, slow crane shot over five student teachers standing at their desks one after another, one, then two, then groups, while a male lecturer in a dark green kurta and cream waistcoat, mouth closed, gestures along the row"
+      "layout": "pip",
+      "show": {
+        "url": "https://textbook.com.pk/ur/semester-4/guhq-400/unit-01/topic-03/",
+        "selector": ".theme-doc-markdown table"
+      },
+      "visual": "Slow push-in on the same young Pakistani male lecturer, a man in a dark green kurta and cream waistcoat with a short neat beard, head and shoulders centred, turning an open hand from one side to the other as he speaks, a plain softly blurred whitewashed classroom wall behind him."
     },
     {
       "n": 7,
       "beat": "value",
-      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, whip-pan from a student teacher raising a plain red card too eagerly to a male lecturer in a dark green kurta and cream waistcoat, mouth closed, who gently shakes his head and lifts a plain green card instead"
+      "visual": "In a sunlit Pakistani government degree-college classroom for women with whitewashed walls and one plain green blackboard with nothing written on it, whip-pan from a student teacher raising a plain red card too eagerly to a male lecturer in a dark green kurta and cream waistcoat, mouth closed, who gently shakes his head and lifts a plain green card instead. The voice heard over the action is the male lecturer's own, a man's voice."
     },
     {
       "n": 8,
