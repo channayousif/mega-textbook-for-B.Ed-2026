@@ -6658,8 +6658,7 @@
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
    "encoded_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.mp4",
-   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg",
-   "blocked": "QG1 visual check fails, not uploaded: end card clips the page path at both ends (endCardSvg in scripts/notebook-studio/assemble-teaser.mjs, outside the media job scope). The card also ellipsizes the headline and comment_question. Fix the assembler, re-assemble, then unblock."
+   "thumbnail_file": "/home/a2ahs/studio-media/teasers/licence-a/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-b-ur",
@@ -7012,8 +7011,7 @@
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",
    "encoded_file": "~/studio-media/teasers/licence-b/ur/teaser.mp4",
-   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg",
-   "blocked": "Visual QG1 fails, not uploaded (assembler code, outside the media job scope): (1) hook text clipped top and bottom: hookSvg in kinetic-captions.mjs makes 4 lines, taller than HOOK_BAND.h 420; (2) end card clips the page path at both ends and ellipsizes the headline and comment_question (endCardSvg/questionSvg in assemble-teaser.mjs); (3) thumbnail badge text overflows its box into the ribbon (thumbnail.mjs, long licence title). Numeric QA passed (45.6 s, -15.7 LUFS). Fix the code, re-assemble (no new clips needed), then unblock."
+   "thumbnail_file": "~/studio-media/teasers/licence-b/ur/teaser.thumb.jpg"
   },
   {
    "key": "licence-c-ur",

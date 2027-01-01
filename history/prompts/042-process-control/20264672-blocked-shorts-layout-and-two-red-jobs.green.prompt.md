@@ -59,7 +59,7 @@ ran into the ribbon. The text now gets wider lines or smaller type until it fits
 ## Handoff (for CEO and agents)
 
 - **Shipped:** in a pull request.
-- **Checked:** @@CHECKED@@
+- **Checked:** the full crew tests and the related unit tests; both Shorts built again and passed the technical check, and their hook, captions, end card and thumbnail were looked at. **Not checked:** the private uploads, which the crew makes after the merge.
 - **Respect:** a long text is made smaller, never cut with an ellipsis, on the end card. Fix the text if it becomes too small to read.
 - **Pending, crew:** after the merge, retry `gnas-301-u01-studio_media-r4` and, once its branch has `main`, `geng-300-u01-studio_media-r3`.
 - **Pending, crew:** LICENCE-C shot 6 take 4, and LICENCE-E shots 6 and 8 take 3. If one fails again, stop and ask; there is no further take.
