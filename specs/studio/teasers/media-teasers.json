@@ -8132,6 +8132,148 @@
       "by": "claude",
       "notes": "Presenter head and shoulders, hair covered, no text or overlay. Heard سات for ساتھ (QG2 1.0); listen at spot-check."
      }
+    },
+    {
+     "shot": 1,
+     "take": 2,
+     "at": "2027-01-01T00:49:08.467Z",
+     "artifact_id": "f3b547aa-1f56-400b-b7a1-eb475824931a",
+     "media_id": "f3b547aa-1f56-400b-b7a1-eb475824931a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-1-t2.mp4",
+     "sha256": "8bd19c38bd3d0d43a960c44fdddbda513411907f5e7f9c89e5cac639f8eb11f9",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.929,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین اسکول کیوں نہیں آتے چار عام وجوہات معلوم ہو تو حل نکلتا ہے",
+      "missing": [
+       "ہوں"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-1-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Presenter hair covered, parents at the gate, no text or overlay. Heard ہو for ہوں (QG2 0.929); listen at spot-check."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2027-01-01T00:57:17.370Z",
+     "artifact_id": "8dd31ea2-20a8-4531-9d08-eb6d2950649b",
+     "media_id": "8dd31ea2-20a8-4531-9d08-eb6d2950649b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-3-t2.mp4",
+     "sha256": "b8c779b74ba7546b70f948317ebd67866b8bd46b5efc13e787f2d34c714dcc92",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.882,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "3. آنے جانے کا خرچ 4. اسکول انہیں صرف تب بلاتا ہے جب بچہ مشکل میں ہو",
+      "missing": [
+       "تین",
+       "چار"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Father on a field path with a tool, school building beyond, no text or overlay. Speech matches (digits transcribed for تین and چار, QG2 0.882)."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2027-01-01T01:04:53.679Z",
+     "artifact_id": "1d425ee9-8b12-4fdb-9cfd-89e4de164846",
+     "media_id": "1d425ee9-8b12-4fdb-9cfd-89e4de164846",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-4-t2.mp4",
+     "sha256": "471b00cf8f5fa40f5124a2bbc2a9295f243f4f52745d6504c203310804fee4db",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک چھوٹا سا کام والدین کو گھر میں استاد بنا دیتا ہے کون سا آخر میں بتاتا ہوں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder corner brackets in all three frames and a lettered book cover in the teacher's arms. Speech matches (QG2 1.0)."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 2,
+     "at": "2027-01-01T01:13:54.327Z",
+     "artifact_id": "6b708405-0bb0-4710-83d4-ee8fab326ca4",
+     "media_id": "6b708405-0bb0-4710-83d4-ee8fab326ca4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-6-t2.mp4",
+     "sha256": "393f3601dfef8a651b9beab1e2b61a1e8d250039a5046a7dcb58202dd40ca191",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسکول کو ہب بنائیں دوپہر میں ماں کی خواندگی کلاس صحت کی آگاہی اور چھوٹی لائبری",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-6-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher and some mothers have uncovered hair; lettered books on the shelf and open pages; boards on the wall. Same faults as take 1: propose a changed shot to the owner before take 3. Speech matches (QG2 1.0)."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2027-01-01T01:22:40.308Z",
+     "artifact_id": "53293f6c-a888-4f75-aac8-c06bc68ae7b3",
+     "media_id": "53293f6c-a888-4f75-aac8-c06bc68ae7b3",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-8-t2.mp4",
+     "sha256": "7fcc0ddd457b71262d16a7cc0095af84c6b713e8b08a47804fcf7156010137c6",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین کی شرکت کی چھے قسمیں ہیں Parenting, Communicating, Volunteering, Learning at Home, Decision Making, Collaborating",
+      "missing": [
+       "چھ"
+      ],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher hair uncovered (dupatta on shoulders), as in take 1: propose a changed shot to the owner before take 3. Map and cross faults gone. Speech matches (QG2 0.938; heard چھے for چھ)."
+     }
     }
    ],
    "history": [
