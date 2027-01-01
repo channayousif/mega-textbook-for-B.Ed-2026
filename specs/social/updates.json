@@ -2360,7 +2360,7 @@
    "id": "2027-01-01-feature",
    "kind": "feature",
    "date": "2027-01-01",
-   "state": "drafted",
+   "state": "posted",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -2388,7 +2388,32 @@
    "collected_at": "2027-01-01T10:03:29.370Z",
    "since": "2026-12-28T10:08:00.567Z",
    "card": "~/studio-media/social/2027-01-01-feature.jpg",
-   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-01-feature.jpg"
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-01-feature.jpg",
+   "approved": {
+    "by": "owner",
+    "at": "2027-01-01T10:28:02.045Z",
+    "via": "web"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122122479891545614",
+     "url": "https://www.facebook.com/1404300426106517_122122479891545614",
+     "at": "2027-01-01T10:34:07.899Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18029095919957986",
+     "url": "https://www.instagram.com/p/DhpmRcYjKBS/",
+     "at": "2027-01-01T10:34:07.899Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7544712557572472832",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7544712557572472832/",
+     "at": "2027-01-01T10:34:07.899Z"
+    }
+   }
   }
  ]
 }
