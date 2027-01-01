@@ -6372,6 +6372,33 @@
       "by": "claude",
       "notes": "Male voice (median about 188 Hz); speech matches, yalamu run together with mein. Owner to check at spot-check: out-of-focus, unreadable script-like marks on the wall board behind the lecturer."
      }
+    },
+    {
+     "shot": 6,
+     "take": 3,
+     "at": "2027-01-01T22:25:05.375Z",
+     "artifact_id": "d6ef2362-d652-45bd-a875-a107d38d7fcd",
+     "media_id": "d6ef2362-d652-45bd-a875-a107d38d7fcd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-6-t3.mp4",
+     "sha256": "e014d857b54952760e5783e0e9f920fd533341be326e111827402114f080c997",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پانچمہ سٹیپ مخاطب بدلے تو منع بدلتی ہے جیسے کہ لا تفعول لا تفعولو",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-6-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "3-frame strip clean: presenter in waistcoat, no camera UI, no readable text, no map or flag. Transcript matches the line (QG2 1.0). Voice is a man, consistent with the on-screen presenter."
+     }
     }
    ],
    "history": [
