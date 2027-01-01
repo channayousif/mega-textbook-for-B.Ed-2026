@@ -8024,6 +8024,114 @@
       "by": "claude",
       "notes": "Child reads to grandfather, no readable text or overlay; child's lips move under the voice-over. Heard کریں for کرے (QG2 0.941); listen at spot-check."
      }
+    },
+    {
+     "shot": 6,
+     "take": 1,
+     "at": "2026-12-31T22:34:32.188Z",
+     "artifact_id": "68b506b3-c2fc-420e-a291-6881aee09d73",
+     "media_id": "68b506b3-c2fc-420e-a291-6881aee09d73",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-6-t1.mp4",
+     "sha256": "b0612249ec1b069bf9f93932d141723b971a0c44d159d6756a627603133f5a4a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اسکول کو ہب بنائیں دوپہر میں ماں کی خواندگی کلاس صحت کی آگاہی اور چھوٹی لائبریری",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-6-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Teacher hair uncovered (dupatta round the neck); lettered book covers and wall posters. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2026-12-31T22:52:41.995Z",
+     "artifact_id": "7779169e-8c9c-415c-a3cc-6783686d215d",
+     "media_id": "7779169e-8c9c-415c-a3cc-6783686d215d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-8-t1.mp4",
+     "sha256": "beceec109dfc9ef7b2be9d20e1f55d080f17eff12cff842af04515947b280976",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "والدین کی شرکت کی چھ قسمیں ہیں Parenting, Communicating, Volunteering, Learning at Home, Decision Making, Collaborating",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "World map poster on the school wall, women with hair uncovered, a cross emblem on a bag. Speech matches (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 1,
+     "at": "2026-12-31T23:01:42.698Z",
+     "artifact_id": "c8836c39-210f-4fe2-bef5-5793cd35c137",
+     "media_id": "c8836c39-210f-4fe2-bef5-5793cd35c137",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-9-t1.mp4",
+     "sha256": "ff4ce0f8c70652d300e7b8d8d3ad4618a0599b83798e7584a1e85f10cc5c3968",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "جواب روز دس منٹ بچہ گھر میں کسی کو پڑ کر سنائے روز ایک ٹیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-9-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn subscribe button with readable English text in the last frame. Dress and speech fine (QG2 1.0). Retake."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 1,
+     "at": "2026-12-31T23:07:41.704Z",
+     "artifact_id": "1dec5365-7af2-44fc-86e3-da642c7e115b",
+     "media_id": "1dec5365-7af2-44fc-86e3-da642c7e115b",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/licence-e/ur/shot-7-t1.mp4",
+     "sha256": "8a64b40d3b66692f7d0c6067a8ad3bd27e7b9b1400f69c3c893bf9e8743f7c6f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اثر دونوں طرف ہے اسکول کمیونٹی پر کمیونٹی اسکول پر امریکی تحقیق سات کام سے بچے بہتر",
+      "missing": [],
+      "strip": "~/studio-media/teasers/licence-e/ur/qg2/shot-7-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Presenter head and shoulders, hair covered, no text or overlay. Heard سات for ساتھ (QG2 1.0); listen at spot-check."
+     }
     }
    ],
    "history": [
