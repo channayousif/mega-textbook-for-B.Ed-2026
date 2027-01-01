@@ -4,7 +4,7 @@
 |---|---|---|
 | 1 | The list, states and page | `ops/processes.json`, `scripts/crew/processes.mjs`, migration 0066, `src/lib/processes.ts`, `src/pages/app/admin/processes.tsx`; pushed by `scripts/crew/decisions-sync.mjs` |
 | 2 | One waiting list, the 09:00 message, sign-in dates | `scripts/crew/owner-queue.mjs`, `crew.mjs` (`digest`), `doctor.mjs` |
-| 3 | One weekly approval | `owner-queue.mjs`, `commandFor`, the Decisions page, `gate-policy.md` (Feature 040), a decision in the log |
+| 3 | One weekly approval | `weekly.mjs`, `owner-queue.mjs`, `decisions-sync.mjs`, the Decisions page, `gate-policy.md` (Feature 040), a decision in the log |
 | 4 | Reports and group posts on schedule | due checks in `tick.sh` |
 | 5 | Failed work picked up | the Shorts assembler; one daily crew job |
 

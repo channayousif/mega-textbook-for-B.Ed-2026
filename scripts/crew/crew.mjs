@@ -579,6 +579,9 @@ function mediaCommand(v, arg, control, via) {
   return msg;
 }
 
+/** The digest a rejection is about; a lecture whose files cannot be read can still be rejected. */
+const lectureDigest = (key) => { try { return loadPackage(key).digest; } catch { return undefined; } };
+
 /** publish | reject of a lecture video (Feature 041, FR-14): the yes for what goes out with it. */
 function lectureCommand(v, key, note, via) {
   if (v === 'approve-script') return refuse('a lecture script is approved on /app/admin/lecture-studio');
@@ -586,7 +589,7 @@ function lectureCommand(v, key, note, via) {
   media.approvals = media.approvals ?? {};
   let msg;
   try {
-    msg = v === 'publish' ? approveLecture(media.approvals, key, { pkg: loadPackage(key), via, at: now() }) : withdrawLecture(media.approvals, key, note, { via, at: now() });
+    msg = v === 'publish' ? approveLecture(media.approvals, key, { pkg: loadPackage(key), via, at: now() }) : withdrawLecture(media.approvals, key, note, { via, at: now(), sha256: lectureDigest(key) });
   } catch (e) { return refuse(e.message); }
   save('media', media);
   return msg;

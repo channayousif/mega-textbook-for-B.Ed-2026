@@ -277,6 +277,13 @@ WhatsApp and Discord once a day from 09:00 PKT: what went out, what goes out tod
 fails is tried again at the next ticks, three times in all. A `blocked` note that starts with "Owner decision:" or
 "Waiting on owner:" puts the video on the list; any other `blocked` note counts as a failure on the Processes page.
 `crew drafts-done` clears the TikTok drafts from the list; it posts nothing.
+
+**One weekly yes** (`scripts/crew/weekly.mjs`, D-2026-0124): from Saturday 09:00 to the end of Sunday PKT the page shows the plan for
+the coming week, frozen in `~/.crew/mega-book/weekly.json`. The owner unticks what should not go and approves once; the page records one
+decision per item, tied to the version shown. Videos get a planned day (one a day from Monday, 17:00; cross-posts 18:00) and their row
+stays `queued` until then, so the owner can withdraw it and a changed item is refused. No yes: none of it goes out. G3, merges, rulings,
+questions, content pack gates and Facebook group posts are never in it. `node scripts/crew/weekly.mjs` prints the plan and its commands.
+
 Between ticks, `scripts/crew/decisions-fast.sh` (cron every 3 minutes, skips while `tick.lock` is
 held) runs the same sync, so a decision is applied within minutes; the next tick plans the job that
 follows from it. Content pack gates (script, cut points, Shorts) are decided on
