@@ -1487,8 +1487,60 @@
    "asset_path": "/studio/gnas-301/unit-03/topic-01/studyguide.ur.md"
   },
   {
-   "state": "generated",
-   "gates": {},
+   "state": "qa3-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2026-01-01",
+     "metrics": {
+      "duration_s": 341.078005,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 341.066667
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2026-01-01",
+     "metrics": {
+      "duration_s": 341.1,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 341.066667
+      },
+      "loudness": {
+       "integrated_lufs": -16,
+       "true_peak_dbfs": -2.1
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2026-01-01",
+     "notes": "Transcript (whisper, cfai) checked against all four Urdu topic files: the air chain and PM2.5, the decibel ladder with the 70 vs 90 dB hundredfold step, the Dadu camp and the five hazard classes, risk as probability times severity, the four risk steps and the hierarchy of controls, returning to Miss Farzana in Lahore. No quiz or answer-key content. The six-pollutant diagram labels its five other nodes with numbers, so only PM2.5 is named on screen; the other five names are in the topic text. On-screen captions are short English technical labels over an Urdu narration. TTS renderings: Lahore as لہور, AQI as ایک یو آئی, traffic as پرافک in the transcript.",
+     "urdu_flag": "The narration is colloquial Urdu with English technical terms kept in English, which matches the owner register; a fluent reader may want to hear the pronunciations before wider rollout."
+    },
+    "qa3": {
+     "verdict": "pass",
+     "by": "list_videos + update_video results",
+     "date": "2026-01-01",
+     "notes": "private on channel UC7cQfkGkdNABCiyjmV5ZaFQ, title and description intact, custom thumbnail success, in the GNAS-301 Urdu video playlist PLOD1sehFpCI8; embed check deferred to the placement build. The same title still exists on the older t1-ur-video (fP-E-FjaIOc), which the owner may withdraw at publish."
+    }
+   },
    "history": [
     {
      "state": "planned",
@@ -1497,6 +1549,30 @@
     {
      "state": "generated",
      "at": "2026-12-21T19:50:11.118Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2027-01-01T17:36:48.285Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2027-01-01T17:38:27.870Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2027-01-01T17:41:38.999Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2027-01-01T17:43:05.845Z"
+    },
+    {
+     "state": "uploaded-private",
+     "at": "2027-01-01T17:45:21.974Z"
+    },
+    {
+     "state": "qa3-pass",
+     "at": "2027-01-01T17:45:42.110Z"
     }
    ],
    "topic": 1,
@@ -1509,7 +1585,12 @@
    "notebook_id": "a32ca676-5cc0-4c60-a9b9-73410aa8ec0d",
    "key": "t1-ur-video-p2",
    "artifact_id": "85e18343-2f13-41e2-9f23-230c8e6d4072",
-   "blocked": "Waiting on owner: Gemini (first account) shows a message about creating videos that only you may accept. To get this second video, open Gemini with that account, accept the message, then choose Try again. The voice is ready. The unit already has its first video, so it can also be left out."
+   "file": "~/studio-media/gnas-301/unit-03/topic-01/p2/render3/task-video-1.mp4",
+   "sha256": "1c9750bb1fe94b6457f5c5d831bdd2a0d1aee0044c36a38b79e689ccfdad72d3",
+   "encoded_file": "~/studio-media/gnas-301/unit-03/topic-01/p2/t1-ur-video-p2.yt.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-03/topic-01/p2/t1-ur-video-p2.yt.mp4.thumb.jpg",
+   "youtube_id": "y6wJKWVnYis",
+   "uploaded_at": "2027-01-01T17:45:21Z"
   }
  ]
 }

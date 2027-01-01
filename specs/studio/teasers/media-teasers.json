@@ -6685,7 +6685,7 @@
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "assembled",
+   "state": "qa-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6702,6 +6702,12 @@
      "by": "claude",
      "date": "2026-12-29",
      "notes": "Passing take per shot: 1 t3 (crop of t1), 2 to 8 t1. Contact sheets and transcripts reviewed."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2027-01-01",
+     "notes": "QG1 encoded pass (media-qa): 45.6 s, inside the teaser@6 40-60 s band; 1080x1920 h264 30 fps; -15.7 LUFS integrated, -3.1 dBTP; 0 silences, 0 black runs. Eleven frames checked across the cut: Roman Urdu kinetic captions fully visible in the lower third, hook flash readable; end card shows textbook.com.pk and /ur/licence/pedagogy/b-child-dev-and-ed-psych/ with the headline wrapped over two lines, the question and the subscribe button. Thumbnail hook, badge and ribbon read at phone size (thumbnail.mjs preview)."
     }
    },
    "clips": [
@@ -7027,6 +7033,10 @@
     {
      "state": "assembled",
      "at": "2026-12-29T01:47:13.188Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2027-01-01T18:43:04.289Z"
     }
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",
