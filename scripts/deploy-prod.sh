@@ -2,8 +2,8 @@
 #
 # Pull-based production deployer for textbook.com.pk (this machine).
 #
-# Runs from cron every 5 minutes: if origin/main has a new commit AND its
-# ci.yml workflow run succeeded (build + e2e jobs both green), build it in
+# Runs from cron every 5 minutes: takes the newest commit on main, newer than the
+# live one, whose ci.yml run succeeded (build + e2e jobs both green), builds it in
 # the dedicated deploy clone and rsync into the HestiaCP docroot that nginx/
 # Apache actually serve. Deliberately pull-based (no inbound SSH, no repo
 # secrets, no self-hosted runner service) — the deploy host polls GitHub,
@@ -36,6 +36,30 @@ LOCK="/home/a2ahs/deploy/deploy.lock"
 
 log() { printf '%s %s\n' "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" "$*" >>"$LOG"; }
 
+# pick_target <live sha>: prints the newest commit on main that is newer than the live one
+# and whose latest ci.yml run succeeded, or nothing. Before 2027-01-01 only the tip of main
+# was considered, so each merge restarted the wait and a green version could stay unshipped
+# for hours. Same function in ~/bin/deploy-via-davinci.sh: change both.
+# Never goes back: only commits after the live one count. When the live one is not on main
+# (first run, rewritten history), only the tip is considered, as before.
+pick_target() {
+  local live=$1 candidates green sha
+  if git -C "$REPO" merge-base --is-ancestor "$live" origin/main 2>/dev/null; then
+    candidates=$(git -C "$REPO" rev-list --first-parent "$live..origin/main")
+  else
+    candidates=$(git -C "$REPO" rev-parse origin/main)
+  fi
+  [ -n "$candidates" ] || return 0
+  # Queried by workflow file, not check-run name, because the Pages fallback workflow also
+  # has a job named `build` that would collide. A failed query means: hold.
+  green=$(gh api "repos/$OWNER_REPO/actions/workflows/ci.yml/runs?branch=main&per_page=100" \
+    --jq '.workflow_runs | group_by(.head_sha) | map(max_by(.run_number)) | .[]
+      | select(.status == "completed" and .conclusion == "success") | .head_sha' 2>/dev/null) || return 0
+  for sha in $candidates; do
+    if grep -qxF "$sha" <<<"$green"; then echo "$sha"; return 0; fi
+  done
+}
+
 main() {
   # Single-flight: a build takes minutes; overlapping cron ticks must no-op.
   exec 9>"$LOCK"
@@ -52,61 +76,15 @@ main() {
   [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
 
   git -C "$REPO" fetch --quiet origin main
-  local target current
-  target=$(git -C "$REPO" rev-parse origin/main)
+  local target current tip
+  tip=$(git -C "$REPO" rev-parse origin/main)
   current=$(cat "$STATE" 2>/dev/null || echo none)
-  [ "$target" = "$current" ] && exit 0
+  [ "$tip" = "$current" ] && exit 0
 
-  # CI gate — the ci.yml run for this exact SHA must have fully succeeded
-  # (its jobs include both `build` and `e2e`, so run-level success covers
-  # both). Queried by workflow file, not check-run name, because the Pages
-  # fallback workflow also has a job named `build` that would collide.
-  local ci_status ci_conclusion
-  read -r ci_status ci_conclusion < <(gh api \
-    "repos/$OWNER_REPO/actions/workflows/ci.yml/runs?head_sha=$target&per_page=1" \
-    --jq '.workflow_runs[0] | "\(.status) \(.conclusion)"' 2>/dev/null || echo "none none")
-
-  if [ "$ci_status" != "completed" ] || [ "$ci_conclusion" != "success" ]; then
-    # TEMPORARY FALLBACK, self-expiring. The repository exhausted its 2,000
-    # GitHub Actions minutes on 2026-09-20; they reset on 2026-10-01. Until then
-    # ci.yml cannot run at all, so the gate above can never be satisfied and
-    # production would sit frozen on whatever was last deployed - silently,
-    # because "holding" is the script's normal quiet state.
-    #
-    # scripts/local-ci.mjs runs the SAME steps on this host, parsed out of
-    # ci.yml rather than copied, and writes an attestation naming the commit.
-    # This accepts one for this exact SHA. It is weaker than a CI run and says
-    # so in the log every time it fires: the attestation is a local file written
-    # by whoever can already deploy, so it proves the steps ran, not that an
-    # independent machine ran them.
-    #
-    # Three things keep it from becoming permanent: the hard date below, the
-    # `expires` field inside each attestation, and the workflow digest, which
-    # voids an attestation the moment ci.yml itself changes.
-    local fallback_until="2026-10-02"
-    local attestation="$HOME/deploy/local-ci/$target.json"
-
-    if [ "$(date -u +%Y-%m-%d)" \< "$fallback_until" ] && [ -f "$attestation" ]; then
-      local att_sha att_expires att_digest wf_digest
-      att_sha=$(jq -r '.sha // ""' "$attestation" 2>/dev/null)
-      att_expires=$(jq -r '.expires // ""' "$attestation" 2>/dev/null)
-      att_digest=$(jq -r '.workflow_digest // ""' "$attestation" 2>/dev/null)
-      wf_digest=$(git -C "$REPO" show "$target:.github/workflows/ci.yml" 2>/dev/null | sha256sum | cut -d' ' -f1)
-
-      if [ "$att_sha" = "$target" ] \
-        && [ "$(date -u +%Y-%m-%d)" \< "$att_expires" ] \
-        && [ "$att_digest" = "$wf_digest" ]; then
-        log "WARNING: deploying $target on a LOCAL CI attestation, not a ci.yml run"
-        log "  reason: GitHub Actions minutes exhausted; fallback expires $fallback_until"
-        log "  attestation: $attestation"
-      else
-        log "holding $target: local attestation present but rejected (sha=$att_sha expires=$att_expires digest-match=$([ "$att_digest" = "$wf_digest" ] && echo yes || echo no))"
-        exit 0
-      fi
-    else
-      log "holding $target: ci.yml status=$ci_status conclusion=$ci_conclusion"
-      exit 0
-    fi
+  target=$(pick_target "$current")
+  if [ -z "$target" ]; then
+    log "holding $tip: no version newer than ${current:0:9} has passed ci.yml yet"
+    exit 0
   fi
 
   log "deploying $target (was $current)"

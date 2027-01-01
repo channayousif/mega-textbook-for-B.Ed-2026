@@ -140,8 +140,9 @@ is healthy, the review waits while every other kind of job keeps flowing.
    fails the gate only in combination, is left out and gets a merge fix on its own branch, five
    at most; the rest go on. Why: one PR per
    job pushed to main every few minutes, each push queued a full CI run (rls and e2e share one
-   database and run one at a time), and `scripts/deploy-prod.sh` deploys only main's head once its
-   own run passes, so main moved on before any run finished and production stopped deploying.
+   database and run one at a time), and main moved on before any run finished. The deploy takes the
+   newest version of main that passed its own run (`pick_target`, 2027-01-01); until then it took
+   only main's head, so production stopped deploying on busy days.
    `CREW_BATCH_EVERY_MIN` changes the interval. A batch PR closed by hand holds its jobs
    (`blocked`); a batch still red after two CI fixes stops batching until the lead acts.
 6. **PRs**: green CI leads to auto-merge (main auto-deploys). Every PR comes from the owner
