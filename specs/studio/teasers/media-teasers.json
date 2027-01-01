@@ -5595,11 +5595,17 @@
    "id": "gcce-400",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [],
@@ -5641,6 +5647,10 @@
      "state": "scripted",
      "at": "2026-12-31T14:18:34.386Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:17:44.954Z"
     }
    ],
    "script_sha256": "ec7bd01a20d96caa3a00526e1a8ffdc9311bf545ae415d188ccded8fae996dc5"

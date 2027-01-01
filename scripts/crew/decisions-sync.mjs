@@ -61,7 +61,7 @@ export function repoReaders(root = ROOT, stateDir = STATE_DIR) {
   const studioAsked = (unitKey) => {
     const jobs = (board.jobs ?? []).filter((j) => j.rejects && !['merged', 'closed'].includes(j.status) && studioKey(j.course, j.unit) === unitKey);
     const all = Object.assign({}, ...jobs.map((j) => j.rejects), media.approvals?.studioRejects?.[unitKey]);
-    return Object.fromEntries(Object.entries(all).map(([k, r]) => [k, r.note]));
+    return Object.fromEntries(Object.entries(all).map(([k, r]) => [k, r.answer ? `your answer: ${r.answer}${r.note ? ` (${r.note})` : ''}` : r.note]));
   };
   return {
     board,

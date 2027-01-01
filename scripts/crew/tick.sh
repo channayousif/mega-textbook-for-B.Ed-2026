@@ -46,6 +46,9 @@ if [ -f "$STATE/signoff.env" ]; then
   # (this script still holds tick.lock, hence --in-tick) and push what waits on the owner.
   ( set -a; . "$STATE/signoff.env"; set +a; node scripts/crew/decisions-sync.mjs --in-tick ) || echo "decisions-sync failed"
 fi
+# Small private copies of a finished content pack for the owner's final check on the Decisions page (Feature 042).
+# In the background with its own lock, because making a copy takes minutes and the tick must not wait for it.
+( exec 9>&-; flock -n "$STATE/pack-preview.lock" timeout 2400 node scripts/media/pack/preview.mjs next >> "$STATE/pack-preview.log" 2>&1 ) &
 # The owner's daily message, once a day from 09:00 PKT on WhatsApp and Discord (Feature 042). After the sync, so
 # it counts what the Decisions page shows.
 timeout 400 node scripts/crew/daily.mjs --if-due || echo "daily message failed"

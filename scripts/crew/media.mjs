@@ -342,6 +342,17 @@ export function rejectStudio(approvals, course, unit, key, note, { items, via, a
   return `${key} of ${course} Unit ${unit} will be blocked and remade with your note; it stays private`;
 }
 
+/** The owner's choice on an item that is blocked for a ruling: try again, or leave it out (`crew answer-studio`). */
+export const STUDIO_ANSWERS = ['try-again', 'leave-out'];
+export function answerStudio(approvals, course, unit, key, answer, note, { items, via, at }) {
+  if (!STUDIO_ANSWERS.includes(answer)) throw new Error(`answer one of: ${STUDIO_ANSWERS.join(', ')}`);
+  const item = (items ?? []).find((i) => i.key === key);
+  if (!item) throw new Error(`no item ${key} in ${course} Unit ${unit}`);
+  if (!item.blocked) throw new Error(`${key} does not wait for a choice any more`);
+  ((approvals.studioRejects ??= {})[studioKey(course, unit)] ??= {})[key] = { answer, note: note ?? '', at, via };
+  return answer === 'leave-out' ? `${key} of ${course} Unit ${unit} will be left out` : `the crew tries ${key} of ${course} Unit ${unit} again at the next media hours`;
+}
+
 /** One line for the owner: what waits on them. */
 export function ownerLine(owner) {
   const parts = [];
@@ -447,9 +458,14 @@ function studioTask(j) {
   const plan = j.plan
     ? `This unit has no Study Studio ledger yet: plan it first (studio-media skill, step 1) with the owner-approved LEAN recipe (\`specs/029-notebook-studio/rollout.md\`, 2026-11-27). For every topic of the unit, plan one audio brief (part 1) in English with \`${L} plan ${c} ${u} --json '...'\` (prompt \`specs/studio/prompts/audio.md\`, a title and alt text from the topic itself), and the same in Urdu when the topic's Urdu mirror exists. Plan ONE video per language for the whole unit, recorded on topic 1 (prompt \`specs/studio/prompts/video-unit.md\`, titled as the unit overview, with the whole unit as its source pack); Urdu only when every topic of the unit has its Urdu mirror. Plan no per-topic videos and no "go deeper" parts unless the owner names this unit for the full recipe. For every topic also plan one English mind map (kind \`mindmap\`, prompt \`specs/studio/prompts/mindmap.md\`), and plan ONE study guide per language for the whole unit on topic 1 (kind \`studyguide\`, prompt \`specs/studio/prompts/study-guide.md\`; Urdu only when every topic has its Urdu mirror). Build the source pack and the notebook as the skill says. `
     : '';
-  const rejects = Object.entries(j.rejects ?? {}).map(([k, r]) => `${k}: "${r.note}"`);
+  // An answer to a choice on a blocked item (answerStudio) comes the same way as a remake note.
+  const all = Object.entries(j.rejects ?? {});
+  const answers = all.filter(([, r]) => r.answer).map(([k, r]) => (r.answer === 'leave-out'
+    ? `The owner chose to LEAVE OUT ${k}: run \`${L} block ${c} ${u} ${k} "Left out by the owner (${String(r.at).slice(0, 10)})"\` and never make it. `
+    : `The owner answered the block on ${k}: TRY AGAIN, their part is done. Unblock it and carry it on from its present state.${r.note ? ` Their note: "${r.note}".` : ''} If the same obstacle is still there, block it again with a text that starts with "Waiting on owner:" and says plainly what is still needed. `)).join('');
+  const rejects = all.filter(([, r]) => !r.answer).map(([k, r]) => `${k}: "${r.note}"`);
   const redo = rejects.length ? `The owner asked for these items to be remade: ${rejects.join('; ')}. Block each with \`${L} block ${c} ${u} <key> "<the owner's words>"\`, regenerate it with a prompt that answers the note, then unblock it and carry it through the steps again. ` : '';
-  return `Run the Study Studio of ${c} Unit ${u} (studio-media skill): audio, video, mind maps and study guides. ${acct.note}${plan}${redo}Read \`${L} status ${c} ${u}\` and carry every audio and video item that is not blocked from its current state up to \`qa3-pass\`: generate, download, QG1, encode, QG2 (your own transcript check against the topic text; get the transcript with \`node scripts/media/transcribe.mjs <file> --lang ur|en --out <file>.txt\`), upload PRIVATE, QG3. Mind maps and study guides take the short path \`planned\` -> \`generated\` -> \`downloaded\` -> \`qa2-pass\` -> \`placed\` and are never uploaded: create them with NotebookLM (\`nlm mindmap create <notebook> --title "<topic title>"\`; \`nlm report create <notebook> --format 'Study Guide'\` in English, \`--format 'Create Your Own' --prompt "<study-guide prompt + Urdu register suffix>"\` in Urdu), download them under ~/studio-media/${c.toLowerCase()}/unit-${pad}/, and for QG2 check every node or section against the topic text. For a mind map write \`specs/studio/${c.toLowerCase()}/unit-${pad}-topic-NN-mindmap-labels.json\` (\`en_fix\` for corrected labels, \`ur\` with an Urdu label for every node, \`ur_title\`). At \`qa2-pass\` run \`node scripts/notebook-studio/place-media.mjs ${c.toLowerCase()} ${u}\`, which cleans each study guide of answer and rubric sections, writes the files under \`static/studio/\`, adds the manifest rows and advances them to \`placed\`; then run \`node scripts/check-studio-manifest.mjs\`. Never edit the ledger by hand; every change goes through \`${L} advance\`. ${paceNlm(acct.channel)} ${PACE_UPLOAD} A hold is normal: commit what you advanced and stop with the CREW-HANDOFF line; the crew resumes in the next media hours. When every audio and video item is at \`qa3-pass\` (and every mind map and study guide \`placed\`), run \`${L} sheet ${c} ${u}\` and print one CREW-HANDOFF line with the private links the owner should watch and "reply \`crew approve-studio ${c} ${u}\`". If \`nlm\` reports expired cookies, stop and print one CREW-HANDOFF line asking the owner to run \`nlm login${acct.profile === 'second' ? ' --profile second' : ''}\`; commit nothing else. Commit \`specs/studio/${c.toLowerCase()}/media-unit-${pad}.json\`, any placed mind map and study guide files, their labels files and manifest rows, with your PHR. ${NEVER_PUBLIC}`;
+  return `Run the Study Studio of ${c} Unit ${u} (studio-media skill): audio, video, mind maps and study guides. ${acct.note}${plan}${answers}${redo}Read \`${L} status ${c} ${u}\` and carry every audio and video item that is not blocked from its current state up to \`qa3-pass\`: generate, download, QG1, encode, QG2 (your own transcript check against the topic text; get the transcript with \`node scripts/media/transcribe.mjs <file> --lang ur|en --out <file>.txt\`), upload PRIVATE, QG3. Mind maps and study guides take the short path \`planned\` -> \`generated\` -> \`downloaded\` -> \`qa2-pass\` -> \`placed\` and are never uploaded: create them with NotebookLM (\`nlm mindmap create <notebook> --title "<topic title>"\`; \`nlm report create <notebook> --format 'Study Guide'\` in English, \`--format 'Create Your Own' --prompt "<study-guide prompt + Urdu register suffix>"\` in Urdu), download them under ~/studio-media/${c.toLowerCase()}/unit-${pad}/, and for QG2 check every node or section against the topic text. For a mind map write \`specs/studio/${c.toLowerCase()}/unit-${pad}-topic-NN-mindmap-labels.json\` (\`en_fix\` for corrected labels, \`ur\` with an Urdu label for every node, \`ur_title\`). At \`qa2-pass\` run \`node scripts/notebook-studio/place-media.mjs ${c.toLowerCase()} ${u}\`, which cleans each study guide of answer and rubric sections, writes the files under \`static/studio/\`, adds the manifest rows and advances them to \`placed\`; then run \`node scripts/check-studio-manifest.mjs\`. Never edit the ledger by hand; every change goes through \`${L} advance\`. ${paceNlm(acct.channel)} ${PACE_UPLOAD} A hold is normal: commit what you advanced and stop with the CREW-HANDOFF line; the crew resumes in the next media hours. When every audio and video item is at \`qa3-pass\` (and every mind map and study guide \`placed\`), run \`${L} sheet ${c} ${u}\` and print one CREW-HANDOFF line with the private links the owner should watch and "reply \`crew approve-studio ${c} ${u}\`". If \`nlm\` reports expired cookies, stop and print one CREW-HANDOFF line asking the owner to run \`nlm login${acct.profile === 'second' ? ' --profile second' : ''}\`; commit nothing else. Commit \`specs/studio/${c.toLowerCase()}/media-unit-${pad}.json\`, any placed mind map and study guide files, their labels files and manifest rows, with your PHR. ${NEVER_PUBLIC}`;
 }
 
 function studioPublishTask(j) {
@@ -484,17 +500,18 @@ export function packNeeds(packs, approvals = {}) {
     const open = p.stages.find((x) => !['done', 'skipped'].includes(x.status));
     if (!open) continue;
     const base = { course: p.course.toUpperCase(), unit: p.unit, topic: p.topic, progress: packProgress(p) };
+    // The final check is a gate too: on the videos the page shows (preview.mjs), not on one file in git.
     if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
-      const gate = open.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+      const gate = open.stage === 'qa' ? 'qa' : open.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
       const sha = gate ? p.gateSha?.[gate] : null;
       const d = gate ? approvals.packs?.[packKey(p.course, p.unit, p.topic)] : null;
       if (d && d.gate === gate && sha && d.sha === sha) {
-        jobs.push({ ...base, progress: packProgress(p, d), stage: d.verdict === 'reject' && gate === 'script' ? 'pack_prep' : 'pack_make', step: open.stage, ownerGate: d });
+        jobs.push({ ...base, progress: packProgress(p, d), stage: d.verdict === 'reject' && gate === 'script' ? 'pack_prep' : gate === 'qa' && d.verdict === 'approve' ? 'pack_finish' : 'pack_make', step: open.stage, ownerGate: d });
         continue;
       }
       owner.push(`${p.course} ${p.unit}.${p.topic}: ${open.stage}${open.note ? ` (${open.note})` : ''}`);
-      if (!gate && open.status !== 'waiting-owner') steps.push({ course: p.course.toLowerCase(), unit: p.unit, topic: p.topic, title: p.title ?? '', stage: open.stage, note: open.note ?? '' });
-      if (gate && sha) gates.push({ ...base, course: p.course.toLowerCase(), title: p.title ?? '', gate, sha, note: open.note ?? '', ...(gate === 'shorts' ? { candidates: p.candidates ?? [] } : {}) });
+      if (!(gate && sha) && open.status !== 'waiting-owner') steps.push({ course: p.course.toLowerCase(), unit: p.unit, topic: p.topic, title: p.title ?? '', stage: open.stage, note: open.note ?? '' });
+      if (gate && sha) gates.push({ ...base, course: p.course.toLowerCase(), title: p.title ?? '', gate, sha, note: open.note ?? '', ...(gate === 'shorts' ? { candidates: p.candidates ?? [] } : {}), ...(gate === 'qa' ? { videos: p.videos ?? [], about: p.about ?? {} } : {}) });
       continue;
     }
     jobs.push({ ...base, stage: PACK_PHASE[open.stage], step: open.stage });
@@ -508,9 +525,10 @@ export function packNeeds(packs, approvals = {}) {
  */
 export function decidePack(approvals, { course, unit, topic, gate, verdict, sha, ids = [], candidates = [], note = '', waiting, via, at, basis = null }) {
   const key = packKey(course, unit, topic);
-  if (!Object.values(PACK_GATE_OF).includes(gate)) throw new Error(`gate must be one of: ${Object.values(PACK_GATE_OF).join(', ')}`);
+  const gatesOf = [...Object.values(PACK_GATE_OF), 'qa'];
+  if (!gatesOf.includes(gate)) throw new Error(`gate must be one of: ${gatesOf.join(', ')}`);
   if (waiting !== gate) throw new Error(`${key} is not waiting for your ${gate} decision${waiting ? ` (it waits for: ${waiting})` : ''}`);
-  if (!sha) throw new Error(`${key}: no ${PACK_GATE_FILE[gate]} to decide on`);
+  if (!sha) throw new Error(`${key}: no ${PACK_GATE_FILE[gate] ?? 'finished videos'} to decide on`);
   const rec = { gate, verdict, sha, at, via };
   if (verdict === 'reject') {
     if (String(note).trim().length < 3) throw new Error('say what must change');
@@ -526,8 +544,9 @@ export function decidePack(approvals, { course, unit, topic, gate, verdict, sha,
   const g = `pack.${gate}`;
   const auto = via === AUTO_VIA;
   const keptAll = gate !== 'shorts' || verdict !== 'approve' || candidates.every((c) => rec.ids.includes(c.id));
-  logDecision(approvals, { gate: g, key, sha, verdict, by: auto ? 'auto' : 'owner', unchanged: verdict === 'approve' && keptAll && !rejectedBefore(approvals.gateLog, g, key), basis, at });
-  const what = { script: 'script', cuts: 'cut points', shorts: `Shorts ${rec.ids?.join(', ') ?? ''}`.trim() }[gate];
+  // The final check has no ramp: the owner sees every pack before it can go anywhere.
+  if (RAMP[g]) logDecision(approvals, { gate: g, key, sha, verdict, by: auto ? 'auto' : 'owner', unchanged: verdict === 'approve' && keptAll && !rejectedBefore(approvals.gateLog, g, key), basis, at });
+  const what = { script: 'script', cuts: 'cut points', qa: 'finished pack', shorts: `Shorts ${rec.ids?.join(', ') ?? ''}`.trim() }[gate];
   if (auto) return `accepted the ${key} ${what} under ${RULING} (sha ${sha.slice(0, 12)}; 1 in ${RAMP[g].audit} of these go to the owner)`;
   return verdict === 'reject'
     ? `rejected the ${key} ${what}: the next pack job revises it with your note`
@@ -540,6 +559,9 @@ function ownerGateLines(j, ref) {
   const auto = d.via === AUTO_VIA;
   const by = auto ? `"crew auto-accept under ${RULING} (${String(d.at).slice(0, 10)})"` : `"curriculum owner (${d.via} ${String(d.at).slice(0, 10)})"`;
   const spec = `specs/studio/packs/${j.course.toLowerCase()}/unit-${String(j.unit).padStart(2, '0')}/topic-${String(j.topic).padStart(2, '0')}`;
+  if (d.gate === 'qa') return d.verdict === 'reject'
+    ? `The owner watched the finished pack and sent it BACK (${d.via}, ${d.at}) with this note: "${d.note}". Fix what the note names and nothing else: remake the lesson or the Short it is about from the existing renders where you can, keep the approved script and cut points, and check the metadata again. Then stop: the crew puts the new videos on the page for another check. Ignore any later step \`pack.mjs status\` names. `
+    : `The owner watched the finished pack and APPROVED it (${d.via}, ${d.at}). Record exactly that, which is the owner's and not yours: \`node scripts/media/pack/preview.mjs pass ${ref} --sha ${d.sha} --by ${by}\`. If it refuses, change nothing and print one CREW-HANDOFF line with its reason. Then stop: upload and publish nothing. `;
   const check = `First check that the sha256 of \`${spec}/${PACK_GATE_FILE[d.gate]}\` is ${d.sha}; if it is not, the file changed after the owner decided: change nothing for this gate, stop and print one CREW-HANDOFF line saying so.`;
   if (d.verdict === 'reject') return `The owner REJECTED the ${d.gate === 'cuts' ? 'cut points' : d.gate} of this pack (${d.via}, ${d.at}) with this note: "${d.note}". ${check} Then revise it to meet the note (the script with specs/studio/prompts/pack/script.md; cut points with \`debrand.mjs detect\` or \`confirm\` options only after the owner says which; Shorts by re-ranking with \`highlights.mjs\`), leave it waiting for the owner again, and stop. `;
   const record = d.gate === 'script' ? `\`node scripts/media/pack/pack.mjs approve-script ${ref} --by ${by}\``

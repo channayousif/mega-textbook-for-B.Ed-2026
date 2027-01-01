@@ -84,7 +84,8 @@ revise to the note. Never record an approval no brief names.
    - Subtitles: English SRT from `captions.mjs`; Urdu and 2-4 more with
      `specs/studio/prompts/pack/translate.md`, marked `draft` until a fluent reader checks them.
    - Set `"uses_elevenlabs": true` in metadata when ElevenLabs audio is used (adds the credit line).
-10. **QA (owner).** The checklist on the console; `qa.json` `{ "verdict": "pass", ... }`.
+10. **QA (owner).** The owner watches the lesson and the Shorts on the Decisions page (`preview.mjs next` puts private copies there)
+    and approves or sends back. Only `preview.mjs pass` writes `qa.json`, for exactly the files the owner watched.
 11. **Publish.**
     - `metadata.mjs youtube metadata.json --kind longform|short` gives the youtube-uploader payloads.
       Upload **private**, set the thumbnail. `youtube.mjs upload-done` puts the lesson and each Short
