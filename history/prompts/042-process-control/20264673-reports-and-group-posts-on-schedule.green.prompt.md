@@ -14,7 +14,7 @@ links:
   spec: specs/042-process-control/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: https://github.com/channayousif/mega-textbook-for-B.Ed-2026/pull/1461
 files:
   - scripts/ops/reports.mjs
   - scripts/social/fb-groups.mjs
@@ -52,7 +52,7 @@ the host. One Facebook group post is filled in from 15:30 and one from 20:00 PKT
 
 ## Handoff (for CEO and agents)
 
-- **Shipped:** in a pull request.
+- **Shipped:** in PR 1461.
 - **Checked:** the full crew test suite and the lecture publishing tests. **Not checked:** a real run from the heartbeat; that comes after the merge.
 - **Respect:** nothing in code presses Post in a Facebook group. No group name and no analytics figure goes into a message, a log, a pull request or git.
 - **Pending, owner:** Google's read-only key for the search report (steps in `.claude/skills/textbook-seo/reference.md`); copy it to the host yourself, never into a chat.
