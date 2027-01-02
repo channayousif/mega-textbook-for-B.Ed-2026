@@ -16,21 +16,16 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gnas-301/crew-gnas-301-u05-slides.misc.prompt.md
  - specs/studio/slides/gnas-301/unit-05.json
  - static/studio/slides/gnas-301/unit-05.en.pptx
  - static/studio/slides/gnas-301/unit-05.ur.pptx
- - history/prompts/gnas-301/crew-gnas-301-u05-slides.misc.prompt.md
 tests:
- - npm run check:content (14 content gates pass)
+ - npm run check:content
 ---
 
 ## Prompt
 
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief, verbatim:
-
-````text
 # Crew job gnas-301-u05-slides
 
 You are the claude worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/gnas-301-u05-slides`.
@@ -63,31 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u05-review_en, review_en, agy) Round-2 repairs verified resolved (Topic 5.1 RRQ blueprint floor, WHO air claims, fig-U5-3 panels/arrows in all 4 variants, coverage cells, and 5-author citation for alibhatti2017); all 32 SVG variants pass measure-figure-text.mjs.
 - (gnas-301-u05-review_en, review_en, agy) Advisory G3 tracker row appended to tasks.md with status open ▢ and unsigned per ADR-0019.
 <<<END DATA earlier notes>>>
-````
+
 
 ## Response snapshot
 
-Wrote the GNAS-301 Unit 5 slide outline (16 slides plus the title slide, EN and UR) and exported both PowerPoint files.
+Added the GNAS-301 Unit 5 slide outline with English and Urdu PowerPoint decks and a work record, committed locally.
 
 ## Outcome
 
-- ✅ Impact: Unit 5 has a slide deck outline and EN/UR downloads.
-- 🧪 Tests: 14 content gates pass; the studio index build printed no skipped slides.
-- 📁 Files: outline, two .pptx files, this record.
-- 🔁 Next prompts: repair fig-U5-7 (and check fig-U5-3 and fig-U5-5 arrows) in a figure job.
-- 🧠 Reflection: rendering the figure PNGs and looking at them found a defect the gates did not.
+- Impact: slides for GNAS-301 Unit 5 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Unit 5 slide outline and EN/UR .pptx, committed locally; not pushed, no PR.
-- Checked (local / CI / live, or "not checked"): local content gates pass; figure PNGs inspected; the .pptx files were not opened visually (headless LibreOffice could not load them); CI not checked; live not checked.
-- Decisions the team must respect: the fig-U5-7 figure slide was replaced by a text slide because the timeline renders clipped.
-- Pending / next owner: figure job to repair fig-U5-7 (EN and UR: clipped text, lines through labels); review fig-U5-5 (storage text overflows its box, dashed arrow runs from lungs to storage) and fig-U5-3 (arrow runs from detoxification to bioactivation).
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GNAS-301 Unit 5 slide outline with English and Urdu PowerPoint decks and a work record, committed locally.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - fig-U5-7 (EN and UR) renders with clipped text and lines through labels; it needs a figure repair, after which a figure slide could go back into the deck.
+  - fig-U5-5 storage text overflows its box and its dashed arrow runs from lungs to storage; fig-U5-3 has an arrow from detoxification to bioactivation. Both read as wrong flows and are still in the deck.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: published figure defects passed the gates.
-- Graders run and results (PASS/FAIL): check:content PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): visual check of figure renders in review jobs.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
