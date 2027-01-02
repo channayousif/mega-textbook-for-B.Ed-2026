@@ -14,7 +14,7 @@ links:
   spec: specs/042-process-control/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: https://github.com/channayousif/mega-textbook-for-B.Ed-2026/pull/1472
 files:
   - scripts/crew/media.mjs
   - tests/crew/daily.test.mjs
@@ -38,7 +38,7 @@ LICENCE-A and LICENCE-B had not moved all night. The planner's loop guard stops 
 
 ## Handoff (for CEO and agents)
 
-- **Shipped:** in a pull request.
+- **Shipped:** in PR 1472.
 - **Checked:** the full crew test suite. **Not checked:** the live planner; after the merge LICENCE-A and LICENCE-B should each get a `media_assemble` job.
 - **Respect:** a new media stage must record `progress`, or the loop guard ends it after two rounds.
 - **Pending:** the private uploads of LICENCE-A and LICENCE-B, then the owner's approval.
