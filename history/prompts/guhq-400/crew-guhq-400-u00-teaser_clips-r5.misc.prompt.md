@@ -1,6 +1,6 @@
 ---
 id: crew-guhq-400-u00-teaser_clips-r5
-title: crew teaser_clips GUHQ-400 hold on shots 4, 5 and 7
+title: crew teaser_clips GUHQ-400 shot 5 retake fails on a woman voice
 stage: misc
 date: 2027-01-02
 surface: agent
@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - specs/studio/teasers/media-teasers.json
  - history/prompts/guhq-400/crew-guhq-400-u00-teaser_clips-r5.misc.prompt.md
 tests:
  - npm run build:content-status && npm run check:content
@@ -63,32 +64,29 @@ The brief, verbatim:
 
 ## Response snapshot
 
-No clip was generated and no credit was spent. The ledger item guhq-400-ur is already
-script-approved and the script hash matches the approved one (e6009a38...8634). Shots 1, 2, 3,
-6, 8 and 9 have passing takes. Shots 4, 5 and 7 have only failed takes. The prompt that
-teaser-clips would send for them still says "An unseen woman narrator" (recipes/teaser@5.json,
-prompt.voice_over, same on origin/main), which contradicts the owner's rejection note (male
-narrator) and the script's own "a man's voice". A retake would be a paid take that cannot pass.
-The recipe is shared and outside this job's scope, so it was not edited or overridden.
-teaser-clips.mjs was not run: without --shots it has no missing shot to make. The state was not
-advanced.
+First pass of this run generated nothing and recorded a hold (commit 9322221a1). On the crew's
+feedback that a hold record alone is not the stage's work, shot 5 was retaken once as a test,
+because the current script visual (male voice) had not been tried against the recipe wording.
+Take 2 cost 10 credits: QG1 pass, transcript 1.0, picture good, but a woman's voice (median pitch
+about 267 Hz). Recorded as fail. Shots 4 and 7 were not retaken. State stays script-approved.
 
 ## Outcome
 
-- ✅ Impact: hold recorded; no credits spent.
-- 🧪 Tests: check:content passed (14 content gates).
-- 📁 Files: this record only.
+- ✅ Impact: confirmed that the recipe wording overrides the script's male voice; 10 credits spent.
+- 🧪 Tests: QG1 and QG2 on the take; voice pitch measured (not listened to); check:content.
+- 📁 Files: the teaser ledger (one take) and this record.
 - 🔁 Next prompts: after the recipe wording changes, retake shots 4, 5 and 7.
-- 🧠 Reflection: re-queueing this job before the recipe changes repeats the same hold.
+- 🧠 Reflection: transcript match does not check the narrator's voice.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: nothing in the teaser ledger or script.
-- Checked (local / CI / live, or "not checked"): local content gates only; CI not checked; live not checked.
+- Shipped / changed: shot 5 take 2 in the ledger, verdict fail. Nothing uploaded or published.
+- Checked (local / CI / live, or "not checked"): local QG1, QG2 and content gates; CI not checked; live not checked.
 - Decisions the team must respect: male narrator only (owner rejection note).
-- Pending / next owner: owner or lead changes the voice-over wording for this teaser (recipe
-  teaser@5 prompt.voice_over is shared, so a change there affects other teasers; male or neutral
-  wording, or a per-script override). Do not re-queue teaser_clips before that.
+- Pending / next owner: owner or lead changes prompt.voice_over in specs/studio/recipes/teaser@5.json
+  (shared by other teasers) or adds a per-script narrator override in buildPrompt. Then run
+  `node scripts/media/teaser-clips.mjs guhq-400 --shots 4,5,7`. Shot 5 has one retake left,
+  shots 4 and 7 two each. Do not re-queue this job before that.
 - Paperclip issues affected: none.
 
 ## Evaluation notes (flywheel)

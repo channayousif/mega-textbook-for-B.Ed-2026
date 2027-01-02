@@ -6399,6 +6399,33 @@
       "by": "claude",
       "notes": "3-frame strip clean: presenter in waistcoat, no camera UI, no readable text, no map or flag. Transcript matches the line (QG2 1.0). Voice is a man, consistent with the on-screen presenter."
      }
+    },
+    {
+     "shot": 5,
+     "take": 2,
+     "at": "2027-01-02T01:05:00.007Z",
+     "artifact_id": "f5e6ef9d-cd7d-4d39-bd12-1f30b5289538",
+     "media_id": "f5e6ef9d-cd7d-4d39-bd12-1f30b5289538",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-5-t2.mp4",
+     "sha256": "1c348c1bdbb526b77fc567d083215bebb6c84247aa25632da053c032fcd430e4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا سٹیپ مرفو ہو تو نفی جیسے کہ لا یعلم وہ نہیں جانتا یہ خبر ہے حکم نہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Woman narrator: median voice pitch about 267 Hz (quartiles 235 to 308), against about 148 to 235 for the male takes of shots 1, 2, 6, 8, 9. Picture (male lecturer, plain green card, blank board, no text) and transcript (1.0) pass. The visual asks for a man voice but recipe teaser@5 prompt.voice_over asks for a woman narrator and wins. One retake left; do not use it, or shots 4 and 7, until that wording changes. Pitch measured, not heard."
+     }
     }
    ],
    "history": [
