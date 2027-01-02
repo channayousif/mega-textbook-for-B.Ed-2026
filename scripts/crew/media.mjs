@@ -115,7 +115,8 @@ export function teaserNeeds({ courses, items, approvals = {}, shaOf }) {
         break;
       }
       case 'clips-qa': case 'assembled': case 'qa-pass': case 'uploaded-private':
-        add('media_assemble');
+        // The state is the progress: without it the loop guard ends a Short for good after two rounds (LICENCE-A, LICENCE-B).
+        add('media_assemble', { progress: `state:${item.state}` });
         break;
       case 'qa3-pass':
         if (ap.reject?.state) owner.held.push(key);
