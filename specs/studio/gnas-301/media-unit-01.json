@@ -561,12 +561,73 @@
    "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-03/t3-ur-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 92.647619,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 92.666667,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 92.666667
+      },
+      "loudness": {
+       "integrated_lufs": -16.8,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2027-01-02",
+     "notes": "Covers the Class 8 pupil question and the thrown-away list, the five-step path (notice, learn, reduce, reuse and recycle, influence) with reduce as the strongest step, the biscuit packets example, the government-or-individual misconception with both halves, sustainability as the test and the two-bin practicum system. It omits the one-week log and never names GNAS-301 or Topic 1.4. It drops the cooperating teacher agreement before starting the two bins. The transcriber writes Class A for Class 8 and ton for tin; listen at those two points. No self-check, assessment or summative answers."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:48.148Z"
+    },
+    {
+     "state": "generated",
+     "at": "2027-01-02T01:34:32.155Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2027-01-02T01:36:38.646Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2027-01-02T01:42:42.307Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2027-01-02T01:42:42.365Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2027-01-02T01:42:46.260Z"
     }
    ],
    "topic": 4,
@@ -577,15 +638,81 @@
    "alt": "Two-minute audio brief on the five-step individual action path and why one person's actions count.",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t4-en-audio-p1"
+   "key": "t4-en-audio-p1",
+   "artifact_id": "040f241c-5805-406b-a672-3bfd09551f5b",
+   "file": "~/studio-media/gnas-301/unit-01/topic-04/t4-en-audio-p1.m4a",
+   "sha256": "aa11fe9906464daa2f61a814fa887b4327b48381c4c4f5f6edf2706813c592eb",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-04/t4-en-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-04/t4-en-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 101.401542,
+      "video": null,
+      "loudness": null,
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 101.402,
+      "video": {
+       "codec": "h264",
+       "width": 1920,
+       "height": 1080,
+       "duration_s": 101.333333
+      },
+      "loudness": {
+       "integrated_lufs": -16.4,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 0,
+      "longest_silence_s": 0,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2027-01-02",
+     "notes": "Covers Miss Farzana class and the one-person question, the school-gate heap, the factory-pollution objection, the five-step path (notice, learn, reduce, reuse and recycle, influence) with reduce as the strongest step, separating paper and cardboard from food waste, the teacher reaching forty homes, action not a substitute for government policy, and the two-bin start. It omits the sustainability test, the other half of the misconception, the biscuit wrapper example and the one-week log beyond noting one week, and never names GNAS-301 or Topic 1.4. It drops the cooperating teacher agreement and calls the heap a mountain of rubbish. The colloquial word yaar is used once; listen for tone. The transcriber mangles several words (اخیلہ، منج، سمبل، آمال), which is the transcriber. No self-check, assessment or summative answers."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:48.190Z"
+    },
+    {
+     "state": "generated",
+     "at": "2027-01-02T01:52:49.978Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2027-01-02T01:55:32.441Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2027-01-02T02:05:02.747Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2027-01-02T02:05:02.816Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2027-01-02T02:05:08.217Z"
     }
    ],
    "topic": 4,
@@ -596,7 +723,12 @@
    "alt": "فرد کے پانچ مرحلوں والے عمل کے راستے اور انفرادی اعمال کی اہمیت پر دو منٹ کی آڈیو خلاصہ۔",
    "prompt_ref": "specs/studio/prompts/audio.md v2",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t4-ur-audio-p1"
+   "key": "t4-ur-audio-p1",
+   "artifact_id": "3a983e3a-ef8b-4415-b4d3-1b0baddca6bf",
+   "file": "~/studio-media/gnas-301/unit-01/topic-04/t4-ur-audio-p1.m4a",
+   "sha256": "1b6e9ed28de827ad04c8161f4cb4d4e90a8e617191f2bb44f26829aee12a9cdd",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-04/t4-ur-audio-p1.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-04/t4-ur-audio-p1.mp4.thumb.jpg"
   },
   {
    "state": "planned",
