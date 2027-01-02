@@ -59,25 +59,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u00-teaser_clips-r5, teaser_clips, claude) Retakes left: one for shot 5, two each for shots 4 and 7. QG2 checks the words, not the voice, so check each new take for a man's voice.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Shot 4 of the GUHQ-400 teaser could not be retaken on the approved prompt: takes 1 and 2 both drew a readable STOP sign on the red card, and the ledger allows only one take plus two retakes, so the last retake was kept for a corrected prompt. Shot 4's wording no longer says "like a stop sign" (the shot now asks for a plain blank red rectangular card with no writing, letters, numbers or symbols), the owner's approval of the old hash was withdrawn, and the script was rehashed (sha256 68a84202...). The item is back at `scripted` and waits for the owner's new approval before the last retake (take 3) is generated. No credits were spent: `teaser-clips.mjs` found no missing shot and then refused without approval.
+Revised GUHQ-400 teaser shot 4 to drop the "stop sign" wording that drew readable STOP lettering, withdrew the stale owner script approval and rehashed the script for a new approval, with the PHR committed; no new takes and no credits.
 
 ## Outcome
 
-- ✅ Impact: teaser_clips for GUHQ-400 Unit 0 by claude_crew (attempt 1).
-- 🧪 Tests: npm run check:content passed in the job worktree (14 content gates, no finding).
-- 📁 Files: 3 file(s): the PHR, `specs/studio/teasers/guhq-400.json`, `specs/studio/teasers/media-teasers.json`.
-- 🔁 Next prompts: the owner approves the revised script with `crew approve-script guhq-400-ur`; the next teaser_clips job then runs `node scripts/media/teaser-clips.mjs guhq-400 --shots 4` (take 3, the last retake), checks the strip for lettering, a man's voice and the line, and advances to `clips-generated` and `clips-qa` when shot 4 passes.
-- 🧠 Reflection: the "like a stop sign" cue, not the red card itself, is what produced the lettering (shot 7 raises a plain red card and passes), so the fix was one clause, not a new shot.
+- Impact: teaser_clips for GUHQ-400 Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: revised GUHQ-400 teaser shot 4's visual ("a plain red card like a stop sign" -> "a plain red rectangular card, completely blank with no writing, letters, numbers or symbols on it"), QG0 passes; withdrew the owner's script approval of sha256 e6009a38... with the reason recorded in the ledger history and rehashed to sha256 68a84202...; the ledger item is back at `scripted`.
-- Checked (local / CI / live): local `node scripts/notebook-studio/teaser.mjs check guhq-400` pass, `npm run build:content-status` + `npm run check:content` pass (14/14), `node scripts/media/teaser-clips.mjs guhq-400` printed `[]` (no missing shot) then refused with "guhq-400-ur is scripted: clips need the owner's script approval first" (exit 1). CI and live: not checked (this job pushes nothing and uploads nothing).
-- Decisions the team must respect: the owner's approval of sha256 e6009a38... no longer covers the script; nothing may be spent until `crew approve-script guhq-400-ur` records a new one. Shot 4 has used two of its three takes, so the remaining retake must be spent on a prompt that cannot draw lettering. Shots 1, 2, 3, 5, 6, 7, 8 and 9 keep their passing takes and are unaffected by the wording change (narration is untouched).
-- Pending / next owner: the owner, to re-read the revised script and approve or reject it (owner queue shows guhq-400-ur as an approval void because the script changed).
-- Notes for the next job on this unit: after approval, run `node scripts/media/teaser-clips.mjs guhq-400 --shots 4` for take 3 and read its 3-frame strip before recording a verdict; fail it again for readable text, a drawn interface, wrong dress or speech that misses the line. If it passes, advance to `clips-generated` then `clips-qa`. Shot 7 take 3 passes with notes (the lecturer appears to speak on camera though the script says mouth closed): owner to check at the spot-check.
+- Shipped / changed: Revised GUHQ-400 teaser shot 4 to drop the "stop sign" wording that drew readable STOP lettering, withdrew the stale owner script approval and rehashed the script for a new approval, with the PHR committed; no new takes and no credits.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - guhq-400-ur is `scripted` at sha256 68a84202… waiting on `crew approve-script guhq-400-ur`; the old approval (e6009a38…) is void.
+  - shot 4 has used 2 of 3 takes; after approval run `node scripts/media/teaser-clips.mjs guhq-400 --shots 4` for take 3 and read its strip before the verdict.
+  - shot 7 take 3 passes with notes (lecturer looks like he speaks on camera though the script says mouth-closed voice-over); owner to check at the spot-check.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
