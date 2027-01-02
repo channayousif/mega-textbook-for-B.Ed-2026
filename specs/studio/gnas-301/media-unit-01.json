@@ -731,12 +731,78 @@
    "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-04/t4-ur-audio-p1.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 703.657506,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 703.583333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.629342,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 703.7,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 703.583333
+      },
+      "loudness": {
+       "integrated_lufs": -16.5,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 1,
+      "longest_silence_s": 3.613312,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2027-01-02",
+     "notes": "Covers all four topics in unit order and returns to the Karachi AQI classroom frame: Miss Farzana checking the unhealthy AQI on sports day and the 99 per cent WHO air figure; the lower Sindh waterlogging and salinity field with the four-step anthropogenic nexus, the three scales and the Karachi heatwave link; Keenjhar Lake, ecosystem services, the five threats, the 35 per cent wetland loss, conservation as managing the relationship, the renewable and non-renewable split with the 2 billion water-stressed figure, and the lower Sindh groundwater rate case; the Class 8 thrown-away list, the five-step action path with reduce as the strongest step, and individual action versus policy. It names each topic number and the order. It simplifies the AQI scene to cancelling the long-distance races, where topic 1.1 moves the races to the morning, shortens them and sits out the girls with asthma, and it omits the five scope areas, the Earth layers, the cup-of-tea example, the 3.6 billion and one million species figures, the conservation tools, the two-bin practicum and the cooperating teacher agreement. No wrong facts and no self-check or summative answers. Transcriber artefacts to hear, not the brief: Keenjhar as kinger or Kinjar, Sindh as Sin or Sint, tube wells as two wells."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:48.232Z"
+    },
+    {
+     "state": "generated",
+     "at": "2027-01-02T10:11:30.455Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2027-01-02T10:25:42.964Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2027-01-02T10:26:41.511Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2027-01-02T10:29:17.185Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2027-01-02T10:30:42.785Z"
     }
    ],
    "topic": 1,
@@ -746,15 +812,86 @@
    "alt": "Unit overview video covering the four topics of GNAS-301 Unit 1 and how they connect.",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t1-en-video"
+   "key": "t1-en-video",
+   "artifact_id": "dae78186-e19e-4f4b-a752-3adc1b201684",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-video.mp4",
+   "sha256": "8f8dc22405ab25025d79d9d284f02394ffcf117d4ef701057299e21c154c8135",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-en-video.yt.mp4.thumb.jpg"
   },
   {
-   "state": "planned",
-   "gates": {},
+   "state": "qa2-pass",
+   "gates": {
+    "qa1": {
+     "verdict": "pass",
+     "by": "media-qa.mjs",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 442.270476,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 442.208333
+      },
+      "loudness": null,
+      "silences": 1,
+      "longest_silence_s": 3.675828,
+      "black_runs": 0
+     }
+    },
+    "qa1_encoded": {
+     "verdict": "pass",
+     "by": "media-qa.mjs --stage encoded",
+     "date": "2027-01-02",
+     "metrics": {
+      "duration_s": 442.3,
+      "video": {
+       "codec": "h264",
+       "width": 1280,
+       "height": 720,
+       "duration_s": 442.208333
+      },
+      "loudness": {
+       "integrated_lufs": -16.3,
+       "true_peak_dbfs": -1.5
+      },
+      "silences": 1,
+      "longest_silence_s": 3.581021,
+      "black_runs": 0
+     }
+    },
+    "qa2": {
+     "verdict": "pass-with-notes",
+     "by": "Claude QG2 transcript check",
+     "date": "2027-01-02",
+     "notes": "Everyday spoken Urdu in Urdu script, checked against all four Urdu topic files and the unit: it follows the unit in order and returns to Miss Farzana, covering the Karachi AQI classroom scene and the four overlapping spheres with their Pakistani examples and the five scope areas; the lower Sindh waterlogging and salinity field with the four-step anthropogenic nexus and the three scales; Keenjhar Lake, ecosystem services, the five threats, conservation as managing the relationship, the renewable and non-renewable split and the lower Sindh groundwater rate case; and the Class 8 student question, the five-step action path with reduce as the strongest step and individual action versus policy. It omits the WHO figures (99 per cent air, 3.6 billion climate-susceptible, one million species, 35 per cent wetlands, 2 billion water-stressed), the Earth layers, the cup-of-tea example, the tube wells in step four, the conservation tools, the one-week log and the two-bin practicum with the cooperating teacher agreement. Two points to hear: it simplifies the AQI scene to cancelling the long-distance races, where topic 1.1 moves them to the morning, shortens them and sits out the girls with asthma; and it says that when use outruns renewal a renewable resource one day finishes completely, where topic 1.3 says it behaves like a non-renewable one on its way out (the same overstatement was noted on the topic 1.3 Urdu audio). It also ties the five scope areas to the four spheres (unhi se paanch scope areas bante hain), where the topic presents the scope areas as five areas of questioning, not as made from the spheres. The closing sentence is cut off after mulne hain agli dafa with about 3.7 seconds of silence at the end; the repetition of chhota sa at the very end of the whole-file transcript is the transcriber, since the last-95-second transcription ends cleanly. Transcriber mangles several words (Kinjhar as kanjhar, Sindh as Sin, kurr-e hawa as kraiye hawa), which is the transcriber, not the brief. No quiz, self-check or summative answers."
+    }
+   },
    "history": [
     {
      "state": "planned",
      "at": "2026-12-29T22:51:48.275Z"
+    },
+    {
+     "state": "generated",
+     "at": "2027-01-02T10:30:53.608Z"
+    },
+    {
+     "state": "downloaded",
+     "at": "2027-01-02T10:44:39.007Z"
+    },
+    {
+     "state": "qa1-pass",
+     "at": "2027-01-02T10:45:43.217Z"
+    },
+    {
+     "state": "encoded",
+     "at": "2027-01-02T10:48:00.555Z"
+    },
+    {
+     "state": "qa2-pass",
+     "at": "2027-01-02T10:50:12.725Z"
     }
    ],
    "topic": 1,
@@ -764,7 +901,12 @@
    "alt": "جی این اے ایس 301 کے یونٹ 1 کے چاروں موضوعات اور ان کے تعلقات پر یونٹ کا جائزہ ویڈیو۔",
    "prompt_ref": "specs/studio/prompts/video-unit.md v1",
    "notebook_id": "cd1359d1-8e7c-4afd-89bf-40c8b2c2cf00",
-   "key": "t1-ur-video"
+   "key": "t1-ur-video",
+   "artifact_id": "c0433b45-b514-49f2-9f62-5dc4e8661649",
+   "file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-video.mp4",
+   "sha256": "76718679d6748c8d077b166be662d8dbf53427260b6099d9bde246c70b6d54a3",
+   "encoded_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-video.yt.mp4",
+   "thumbnail_file": "~/studio-media/gnas-301/unit-01/topic-01/t1-ur-video.yt.mp4.thumb.jpg"
   },
   {
    "state": "placed",
