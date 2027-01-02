@@ -58,28 +58,27 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u01-studio_media-r2, studio_media, claude_crew) next upload slot 2026-12-30T19:00:00Z (00:00 PKT); upload t2-en-audio-p1 first, then create t2-ur-audio-p1, t3/t4 audio, the two unit videos, mind maps t2-t4 and both study guides; nlm.studio resets to 6 creations at the same instant
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Created the GNAS-301 Unit 1 English and Urdu unit overview videos with NotebookLM, downloaded them, passed QG1 source and encoded checks, encoded both with their thumbnails, and checked both transcripts against the unit (QG2 pass-with-notes). Both videos reached `qa2-pass`. Uploads stayed closed: `youtube.upload` is at its daily cap of 4, held until 2027-01-02T19:00:00.000Z.
+Created and encoded the GNAS-301 Unit 1 English and Urdu unit overview videos to `qa2-pass` with QG1/QG2 checks and owner-sheet notes, committed with the ledger and r6 PHR, and stopped at the `youtube.upload` daily cap (held until 2027-01-02T19:00:00Z) with the remaining seven items ready to upload.
 
 ## Outcome
 
 - Impact: studio_media for GNAS-301 Unit 1 by claude_crew (attempt 1).
-- Tests: npm run check:content passed (14 content gates, no findings).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: the crew relaunches this job after the youtube.upload reset.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Created and processed the two remaining Unit 1 items, `t1-en-video` and `t1-ur-video`, to `qa2-pass`, committing the ledger and this PHR.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` PASS; QG1 source and encoded PASS for both videos; thumbnails inspected at full and phone size; live upload not checked (held by `youtube.upload`).
+- Shipped / changed: Created and encoded the GNAS-301 Unit 1 English and Urdu unit overview videos to `qa2-pass` with QG1/QG2 checks and owner-sheet notes, committed with the ledger and r6 PHR, and stopped at the `youtube.upload` daily cap (held until 2027-01-02T19:00:00Z) with the remaining seven items ready to upload.
 - Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - `youtube.upload` holds until 2027-01-02T19:00:00.000Z (daily cap of 4 reached); upload in ledger order `t2-ur-audio-p1`, `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video` (`~/studio-media/gnas-301/unit-01/topic-01/t1-en-video.yt.mp4`), `t1-ur-video` (`.../t1-ur-video.yt.mp4`), all `qa2-pass` with mp4 and thumbnail ready; trust `upload-intent`.
-  - Owner-sheet notes for the two new videos: EN simplifies the AQI scene to cancelling the long-distance races (topic moves them to the morning, shortens them and sits out the girls with asthma) and omits the five scope areas, Earth layers, WHO figures, conservation tools and the two-bin practicum; UR repeats that simplification, says a renewable resource can finish completely (topic 1.3 says it behaves like a non-renewable one on its way out), ties the five scope areas to the four spheres, and its closing sentence cuts off after "mulne hain agli dafa" with about 3.7 s silence (the repetition at the end of the whole-file transcript is whisper, not the brief). The t4 QG2 notes (Class A/ton, yaar, cooperating teacher agreement) are still owed to the owner sheet.
-  - All 16 items are created: every mind map and both study guides are `placed`, so no more `nlm.studio` calls are needed. When the seven uploads reach `qa3-pass`, run `media-ledger.mjs sheet GNAS-301 1` and ask the owner to reply `crew approve-studio GNAS-301 1`.
+  - Upload in ledger order `t2-ur-audio-p1`, `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video` (`~/studio-media/gnas-301/unit-01/topic-01/t1-en-video.yt.mp4`), `t1-ur-video` (`.../t1-ur-video.yt.mp4`), all `qa2-pass` with mp4 and thumbnail ready; trust `upload-intent`.
+  - The two new videos need owner-sheet notes: both simplify the AQI scene to cancelling the long-distance races; the Urdu video also says a renewable resource can finish completely (topic 1.3 says it behaves like a non-renewable one on its way out), ties the five scope areas to the four spheres, and its closing sentence cuts off after "mulne hain agli dafa" with about 3.7 s silence; no more `nlm.studio` calls are needed (all 16 items created).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
