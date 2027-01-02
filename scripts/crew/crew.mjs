@@ -49,6 +49,7 @@ import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, answerStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { previewOf } from '../media/pack/preview.mjs';
+import { loadPublish, publishPhase } from '../media/pack/publish.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
@@ -437,7 +438,7 @@ function packLedgers() {
       const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
       if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
       const unit = Number(m[1]); const topic = Number(n[1]);
-      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), publish: loadPublish(c, unit, topic), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
     }
   } catch { /* a malformed pack folder never breaks planning */ }
   return out;
@@ -608,15 +609,17 @@ function lectureCommand(v, key, note, via) {
 function packCommand(v, arg, via) {
   const [course, u, t, gate, ...rest] = arg.split(/\s+/).filter(Boolean);
   const unit = Number(u); const topic = Number(t);
-  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts|qa ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
+  if (!course || !Number.isInteger(unit) || !Number.isInteger(topic) || !gate) return refuse(`usage: crew ${v} <course> <unit> <topic> script|cuts|shorts|qa|publish ${v === 'approve-pack' ? '[short ids...]' : '<what must change>'}`);
   const c = course.toLowerCase();
   const dir = join(ROOT, 'specs/studio/packs', c, `unit-${String(unit).padStart(2, '0')}`, `topic-${String(topic).padStart(2, '0')}`);
   if (!existsSync(join(dir, 'topic.json'))) return refuse(`no content pack ${c} ${unit}.${topic}`);
   const open = packDerive(packView(c, unit, topic)).find((x) => !['done', 'skipped'].includes(x.status));
-  const waiting = open?.stage === 'qa' ? 'qa' : open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
-  const facts = packFacts(dir, previewOf(c, unit, topic));
   const media = load('media');
   media.approvals = media.approvals ?? {};
+  const pub = open?.stage === 'publish' ? loadPublish(c, unit, topic) : null;
+  const waiting = pub ? (publishPhase(pub, media.approvals.packs?.[packKey(c, unit, topic)], Date.now()) === 'gate' ? 'publish' : null) : open?.stage === 'qa' ? 'qa' : open?.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
+  const facts = packFacts(dir, previewOf(c, unit, topic));
+  if (pub?.sha) facts.gateSha.publish = pub.sha;
   let msg;
   try {
     msg = decidePack(media.approvals, { course: c, unit, topic, gate: gate.toLowerCase(), verdict: v === 'approve-pack' ? 'approve' : 'reject',
@@ -1937,7 +1940,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | crew group done|skip <why>|status|resume | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa|publish [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | crew group done|skip <why>|status|resume | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's

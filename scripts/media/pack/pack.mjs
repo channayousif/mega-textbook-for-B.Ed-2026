@@ -66,7 +66,10 @@ export function derive({ spec, media, has, read, list }) {
   const qa = read(join(spec, 'qa.json'));
   set('qa', qa?.verdict === 'pass' ? 'done' : qa ? 'in-progress' : 'todo', qa?.notes ?? '', 'run the QA checklist (spec 038 stage 10) and write qa.json');
   const links = read(join(spec, 'links.json'));
-  set('publish', links?.longform ? 'done' : 'todo', links?.longform ? 'long-form linked' : '', `upload private, owner spot-check, then node scripts/media/pack/embed.mjs ${ref} --links ${join(spec, 'links.json')}`);
+  // With an uploads record the stage ends when every video is public; packs from before it ended at the lesson's link.
+  const up = Object.values(read(join(spec, 'uploads.json'))?.items ?? {}); const out = up.filter((x) => x.published_at).length;
+  const live = Boolean(links?.longform) && out === up.length;
+  set('publish', live ? 'done' : up.length ? 'in-progress' : 'todo', live ? 'long-form linked' : up.length ? `${up.length} uploaded private, ${out} public` : '', `node scripts/media/pack/publish.mjs next ${ref}`);
   set('learn', has(join(spec, 'performance.csv')) ? 'done' : 'todo', '', 'paste 7- and 28-day analytics into performance.csv');
   return STAGES.map((k) => s[k]);
 }
