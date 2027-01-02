@@ -1,0 +1,216 @@
+{
+  "course": "GPKS-402",
+  "unit": 2,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Reform Movements and the Pakistan Movement",
+    "ur": "اصلاحی تحریکیں اور تحریکِ پاکستان"
+  },
+  "subtitle": {
+    "en": "GPKS-402 Pakistan Studies, Unit 2",
+    "ur": "GPKS-402 پاکستان کا مطالعہ، یونٹ 2"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 2.1: The reformers who prepared the ground",
+        "ur": "موضوع 2.1: وہ مصلحین جنہوں نے زمین ہموار کی"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Shah Waliullah: reform and revival",
+        "ur": "شاہ ولی اللہ: اصلاح اور احیا"
+      },
+      "points": {
+        "en": [
+          "He saw political collapse as a sign of deeper moral, educational and intellectual decay",
+          "He translated the Quran into Persian so that educated Muslims could understand it directly",
+          "Through tatbiq he sought to reconcile differences among schools of jurisprudence",
+          "At the Madrasah-i-Rahimiyah he trained scholars committed to justice and public welfare"
+        ],
+        "ur": [
+          "سیاسی زوال ایک گہرے اخلاقی، تعلیمی اور فکری انحطاط کی علامت تھا",
+          "قرآن کا فارسی ترجمہ، تاکہ پڑھے لکھے مسلمان اسے براہِ راست سمجھ سکیں",
+          "تطبیق کے ذریعے فقہی مکاتب کے اختلافات میں مطابقت",
+          "مدرسۂ رحیمیہ میں انصاف اور عوامی فلاح کے لیے پُرعزم علما کی تربیت"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Sir Syed and the Aligarh Movement",
+        "ur": "سر سید اور تحریکِ الی گڑھ"
+      },
+      "points": {
+        "en": [
+          "After 1857, Sir Syed saw that rejecting modern education would leave Muslims far behind",
+          "The aim: modern scientific knowledge without giving up religious values",
+          "The Scientific Society translated European works into Urdu",
+          "The journal Tahzib-ul-Akhlaq argued for reason and social reform",
+          "MAO School (1875), then College (1877), joined modern subjects with Islamic studies"
+        ],
+        "ur": [
+          "1857 کے بعد سر سید نے پہچانا کہ جدید تعلیم کو رد کرنا مسلمانوں کو بہت پیچھے چھوڑ دے گا",
+          "مقصد: مذہبی اقدار چھوڑے بغیر جدید سائنسی علم",
+          "سائنٹفک سوسائٹی نے یورپی کتابوں کا اردو میں ترجمہ کیا",
+          "رسالہ تہذیب الاخلاق نے عقلیت پسندی اور سماجی اصلاح کی وکالت کی",
+          "ایم اے او اسکول (1875) پھر کالج (1877): جدید علوم اور اسلامیات یکجا"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Milestones of Muslim reform",
+        "ur": "مسلم اصلاح کے سنگِ میل"
+      },
+      "figure": "/img/figures/gpks-402/unit-02/fig-U2-1",
+      "caption": {
+        "en": "From Shah Waliullah to Aligarh and the Muslim League of 1906.",
+        "ur": "شاہ ولی اللہ سے الی گڑھ اور 1906 کی مسلم لیگ تک۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "A new Muslim intelligentsia",
+        "ur": "نیا مسلم دانشور طبقہ"
+      },
+      "points": {
+        "en": [
+          "Aligarh produced lawyers, teachers, journalists, civil servants and authors",
+          "Hali's Musaddas urged education and self-reliance",
+          "The Educational Conference (1886) gave educators and leaders one platform",
+          "This class came to see that Muslim rights also needed political representation"
+        ],
+        "ur": [
+          "الی گڑھ نے وکلا، اساتذہ، صحافی، سرکاری ملازمین اور مصنفین پیدا کیے",
+          "حالی کی مسدس نے تعلیم اور خود انحصاری کی طرف ابھارا",
+          "ایجوکیشنل کانفرنس (1886): ماہرینِ تعلیم اور رہنماؤں کا متحد پلیٹ فارم",
+          "اس طبقے کو احساس ہوا کہ مسلم حقوق کے لیے سیاسی نمائندگی بھی درکار ہے"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 2.2: The Pakistan Movement and a new nation",
+        "ur": "موضوع 2.2: تحریکِ پاکستان اور ایک قوم کی پیدائش"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The All-India Muslim League",
+        "ur": "آل انڈیا مسلم لیگ"
+      },
+      "points": {
+        "en": [
+          "The 1905 Partition of Bengal and expected reforms pushed Muslims into organised politics",
+          "The Simla Deputation of 1906 asked for separate electorates and extra weightage",
+          "The League was founded at Dhaka in December 1906 to protect Muslim rights",
+          "The 1909 reforms brought in separate electorates"
+        ],
+        "ur": [
+          "1905 کی تقسیمِ بنگال اور متوقع اصلاحات نے منظم سیاست کی طرف منتقلی تیز کی",
+          "1906 کے شملہ وفد نے جداگانہ طریقہ انتخاب اور اضافی وزن مانگا",
+          "مسلم حقوق کے تحفظ کے لیے دسمبر 1906 میں ڈھاکہ میں لیگ قائم ہوئی",
+          "1909 کی اصلاحات میں جداگانہ طریقہ انتخاب شامل ہوا"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "From cooperation to a separate goal",
+        "ur": "تعاون سے الگ منزل تک"
+      },
+      "points": {
+        "en": [
+          "The 1916 Lucknow Pact: Congress accepted separate electorates and weightage",
+          "The 1928 Nehru Report rejected separate electorates; Jinnah answered with Fourteen Points",
+          "In 1930 Iqbal proposed a self-governing state of the north-western Muslim provinces",
+          "Congress ministries of 1937 to 1939 alarmed Muslim communities",
+          "The Lahore Resolution of March 1940 demanded independent Muslim-majority states"
+        ],
+        "ur": [
+          "میثاقِ لکھنؤ 1916: کانگریس نے جداگانہ انتخاب اور اضافی وزن تسلیم کیا",
+          "1928 کی نہرو رپورٹ نے جداگانہ انتخاب رد کیا؛ جناح نے چودہ نکات پیش کیے",
+          "1930 میں اقبال نے شمال مغربی مسلم صوبوں کی خود مختار ریاست تجویز کی",
+          "1937 سے 1939 کی کانگریسی وزارتوں نے مسلم برادریوں کو تشویش میں ڈالا",
+          "مارچ 1940 کی قراردادِ لاہور: مسلم اکثریتی آزاد ریاستوں کا مطالبہ"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "Key milestones, 1906 to 1947",
+        "ur": "اہم سنگِ میل، 1906 تا 1947"
+      },
+      "figure": "/img/figures/gpks-402/unit-02/fig-U2-4",
+      "caption": {
+        "en": "What happened at each milestone and why it mattered.",
+        "ur": "ہر سنگِ میل پر کیا ہوا اور وہ کیوں اہم تھا۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Elections, partition and independence",
+        "ur": "انتخابات، تقسیم اور آزادی"
+      },
+      "points": {
+        "en": [
+          "The 1945 to 1946 elections gave the League an overwhelming Muslim mandate",
+          "The League accepted the 1946 Cabinet Mission Plan, then withdrew over its safeguards",
+          "Both Congress and the League accepted the 3 June 1947 Partition Plan",
+          "Pakistan emerged as an independent sovereign state on 14 August 1947"
+        ],
+        "ur": [
+          "1945 تا 1946 کے انتخابات: لیگ کو مسلمانوں کا زبردست مینڈیٹ",
+          "لیگ نے 1946 کا کابینہ مشن منصوبہ قبول کیا، پھر تحفظات کے خدشے پر منظوری واپس لی",
+          "کانگریس اور لیگ دونوں نے 3 جون 1947 کا منصوبۂ تقسیم قبول کیا",
+          "14 اگست 1947 کو پاکستان آزاد خود مختار ریاست کے طور پر وجود میں آیا"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Unit summary",
+        "ur": "یونٹ کا خلاصہ"
+      },
+      "points": {
+        "en": [
+          "The movement rested on long religious, intellectual and educational reform",
+          "Aligarh nurtured a Muslim intelligentsia that moved into political action",
+          "The League first sought power-sharing within a united India",
+          "The 1940 Lahore Resolution set out the demand for Muslim statehood",
+          "The 1945 to 1946 mandate led to partition and independence in 1947"
+        ],
+        "ur": [
+          "تحریک کی بنیاد طویل مذہبی، فکری اور تعلیمی اصلاح پر تھی",
+          "الی گڑھ کا پروردہ مسلم دانشور طبقہ سیاسی تحریک کی طرف گیا",
+          "لیگ نے پہلے متحدہ ہندوستان کے اندر اقتدار میں شراکت چاہی",
+          "1940 کی قراردادِ لاہور نے مسلم ریاست کے مطالبے کو باضابطہ شکل دی",
+          "1945 تا 1946 کا مینڈیٹ 1947 کی تقسیم اور آزادی تک لے گیا"
+        ]
+      }
+    }
+  ]
+}
