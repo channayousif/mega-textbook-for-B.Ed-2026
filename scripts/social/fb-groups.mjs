@@ -8,6 +8,7 @@
  *   node scripts/social/fb-groups.mjs skip <n> [<n> ...]   not these
  *   node scripts/social/fb-groups.mjs as <name>            the Facebook profile that posts, as Facebook writes it
  *   node scripts/social/fb-groups.mjs next <key>           open the next group with the text filled in, and stop
+ *   node scripts/social/fb-groups.mjs due                  the same for the newest public lecture, twice a day (tick.sh)
  *   node scripts/social/fb-groups.mjs done <key>           the owner pressed Post
  *   node scripts/social/fb-groups.mjs pass <key> <why>     not in this group
  *   node scripts/social/fb-groups.mjs status <key>
@@ -22,12 +23,13 @@
  * owner's `crew publish lecture-...`. The group list is private: ~/.config/mega-book/facebook-groups.json, never in
  * git, and no group name goes into a commit, a pull request or a work record.
  */
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { actionId, begin, finish, get } from '../media/actions.mjs';
 import { withLock } from '../media/ledger.mjs';
+import { groupStopped, readStops } from '../crew/stops.mjs';
 
 const KIND = 'fb-group';
 const CHANNEL = 'social.facebook-group';
@@ -149,6 +151,60 @@ export function plan(key, texts, { s = readGroups(), nowMs = Date.now() } = {}) 
   return text === null ? { stop: 'all five wordings went out today; go on tomorrow' } : { group, text };
 }
 
+// ------------------------------------------------------------ twice a day (Feature 042, D-2026-0125)
+
+/** Pakistan times from which one post is prepared, outside the hours 09:00 to 15:00 of D-2026-0100. */
+export const SLOTS = ['15:30', '20:00'];
+
+/** The slot that is open now ("2027-01-01 15:30"), or null. A slot lasts until the next one or midnight. Pure. */
+export function slotAt(nowMs) {
+  const pkt = new Date(nowMs + 5 * 3600e3).toISOString(); const open = SLOTS.filter((t) => t <= pkt.slice(11, 16)).at(-1);
+  return open ? `${pkt.slice(0, 10)} ${open}` : null;
+}
+
+/** The published lecture to go on with: the newest one that `plan` has a group and a wording for. Pure but for `planFor`. */
+export const pickLecture = (lectures, planFor) => [...lectures].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at)).find((y) => y.group_texts?.length && !planFor(y).stop) ?? null;
+
+function publishedLectures(dir = resolve(fileURLToPath(new URL('../../specs/studio/lectures', import.meta.url)))) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).map((d) => join(dir, d, 'youtube.json')).filter((f) => existsSync(f)).map((f) => JSON.parse(readFileSync(f, 'utf8'))).filter((y) => y.published_at && y.youtube_id);
+}
+
+/**
+ * Prepare one post when a slot is open and unused. A pause of the pacing leaves the slot open for the next tick; any
+ * other result uses it up, so a broken page is tried twice a day and not every 15 minutes. The message to the owner
+ * carries no group name.
+ */
+export async function due({ nowMs = Date.now(), stops = readStops(), lectures = publishedLectures(), isPublic, prepare = next, tell } = {}) {
+  const slot = slotAt(nowMs); const s = readGroups();
+  if (!slot || s.slot === slot || groupStopped('social', stops)) return null;
+  const open = [];
+  for (const y of lectures) if (!plan(y.upload_key, y.group_texts ?? [], { s, nowMs }).stop && await isPublic(y.youtube_id)) open.push(y);
+  const lecture = pickLecture(open, (y) => plan(y.upload_key, y.group_texts, { s, nowMs }));
+  if (!lecture) return null;
+  let error = null; let result = '';
+  try { result = await prepare(lecture.upload_key); } catch (e) { if (e.resetAt) return `hold: ${e.message}`; error = flat(e.message); }
+  changeGroups((x) => { x.slot = slot; });
+  if (!error && !/^READY/.test(result)) return 'nothing was prepared';
+  tell(error ? `The Facebook group post for ${lecture.upload_key} was not prepared: ${error}. Nothing was posted; the next try is at the next slot.`
+    : `A Facebook group post for ${lecture.upload_key} is filled in on the davinci desktop. Read the group's rules, check the text and press Post. Then reply "crew group done", or "crew group skip <why>".`);
+  return error ? 'not prepared; the owner was told' : 'one post is ready; the owner was told';
+}
+
+/** `crew group done | skip <why> | status | resume`: the owner's answer from a phone. No group name in the reply. */
+export function groupCommand(arg, { record } = {}) {
+  const [, verb = 'status', why = ''] = /^(\S+)?\s*([\s\S]*)$/.exec(flat(arg)) ?? []; const s = readGroups();
+  const left = () => { const now = readGroups(); return now.pending ? `One post for ${now.pending.key} waits for you to press Post.` : 'No post is waiting for you.'; };
+  if (verb === 'status') return `${left()}${s.warning ? ` Stopped: ${s.warning.why}. "crew group resume" goes on.` : ''}`;
+  if (verb === 'resume') { changeGroups((x) => { x.warning = null; }); return 'Group posts go on at the next slot.'; }
+  if (verb !== 'done' && verb !== 'skip') return 'usage: crew group done | skip <why> | status | resume';
+  if (!s.pending) return left();
+  if (verb === 'skip' && why.length < 3) return 'Say why: crew group skip <why>';
+  const { key } = s.pending;
+  if (verb === 'done') markDone(key, { record }); else markPassed(key, why);
+  return `${verb === 'done' ? 'Recorded as posted' : 'Passed over'} for ${key}. ${groupLines(key)[0].replace(/\s+/g, ' ')}`;
+}
+
 // ------------------------------------------------------------ the davinci desktop
 
 const JOINED = 'https://www.facebook.com/groups/joins/?nav_source=tab&ordering=viewer_added';
@@ -228,14 +284,18 @@ async function main([cmd, ...a]) {
   if (cmd === 'as') { const name = flat(a.join(' ')); if (!name) throw new Error('usage: fb-groups.mjs as <name>'); changeGroups((s) => { s.as = name; }); return `posts go out as "${name}"`; }
   if (cmd === 'resume') { changeGroups((s) => { s.warning = null; }); return 'going on'; }
   if (cmd === 'next') return next(await lecture());
+  if (cmd === 'due') {
+    const [door, { send }] = [await import('../media/youtube.mjs'), await import('../crew/notify.mjs')];
+    return (await due({ isPublic: async (id) => (await door.videoStatus(id))?.privacyStatus === 'public', tell: (m) => send(m, { urgent: true }) })) ?? '';
+  }
   if (cmd === 'done') { const { paceRecord } = await import('../media/pacing.mjs'); return `recorded: shared in "${markDone(await lecture(), { record: () => paceRecord(CHANNEL) })}"`; }
   if (cmd === 'pass') return `passed over "${markPassed(await lecture(), a.slice(1).join(' '))}"`;
   if (cmd === 'status') return groupLines(await lecture()).join('\n');
-  throw new Error('usage: fb-groups.mjs read | list [--all] | use <n>... | skip <n>... | as <name> | next|done|status <key> | pass <key> <why> | resume');
+  throw new Error('usage: fb-groups.mjs read | list [--all] | use <n>... | skip <n>... | as <name> | due | next|done|status <key> | pass <key> <why> | resume');
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  main(process.argv.slice(2)).then((x) => console.log(x)).catch((e) => {
+  main(process.argv.slice(2)).then((x) => { if (x) console.log(x); }).catch((e) => {
     if (e.resetAt) { console.log(`hold: ${e.message}`); process.exitCode = 4; return; }
     if ('unsent' in e) { console.log(`HANDOFF groups: ${e.message}. Look at the davinci desktop (VNC, see media-studio "davinci")`); process.exitCode = 5; return; }
     console.error(e.message); process.exitCode = 1;

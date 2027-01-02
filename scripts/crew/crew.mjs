@@ -43,6 +43,7 @@ import { outside as envelopeOutside, envelopeWhy, ownWork } from './envelope.mjs
 import { RAMP, AUTO_VIA, RULING, basisOf, rampState, drawFor, gateMiss, rampLines } from './gate-ramp.mjs';
 import { checkoutFacts, checkoutLine } from './checkout.mjs';
 import { metrics as crewMetrics, tableText as metricsTable } from './metrics.mjs';
+import { groupCommand } from '../social/fb-groups.mjs';
 import { STOP_NAMES, stoppedBy, groupStopped, applyStop, stopLine } from './stops.mjs';
 import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, answerStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
@@ -54,7 +55,7 @@ import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health
 import { scriptSha, scriptPath, loadLedger as loadTeaserLedger } from '../notebook-studio/teaser.mjs';
 import { gflowReachable } from '../media/producers/quota.mjs';
 import { parseMaxArgs, startMax, stopMax, expireMax, parallelLimit, waivedFamilies, poolExtras, describe as describeMax } from './maxmode.mjs';
-import { withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
+import { paceRecord, withinHours, nextOpen, decide as paceDecide, limits as paceLimits, events as paceEvents, CHANNELS as PACE_CHANNELS } from '../media/pacing.mjs';
 import { mediaStatus, ownerSection } from '../media/status.mjs';
 import { DECISIONS_URL } from './links.mjs';
 import { readWaiting, waitingLine } from './waiting.mjs';
@@ -1939,7 +1940,7 @@ function ask(decisions, question, options = ['yes', 'no'], extra = {}) {
   return id;
 }
 
-const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa|publish [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
+const HELP = 'commands: crew status | crew doctor | crew metrics [days] | crew gates | crew gate-miss <gate> <key> <note> | crew pause | crew resume | crew prioritise <COURSE> | crew stop <job> | crew stop|start uploads|publish|flow|nlm|social|merge|all | crew retry <job> | crew note <directions for the crew> | crew maintenance now|skip|status | crew intel now|status | crew media on|off|status | crew approve-script <key> | crew reject <key> <note> | crew publish <key> | crew studio on|off|status | crew packs on|off|status | crew refresh on|off|status | crew flashcards on|off|status | crew slides on|off|status | crew approve-pack <course> <unit> <topic> script|cuts|shorts|qa|publish [ids] | crew reject-pack <course> <unit> <topic> <gate> <note> | crew approve-studio <course> <unit> [except <key>...] | crew reject-studio <course> <unit> <key> <note> | crew answer-studio <course> <unit> <key> try-again|leave-out [note] | crew social on|off|status | crew post <post id> | crew reject-post <post id> <note> | crew crosspost <key> | crew reject-crosspost <key> <note> | crew drafts-done | crew group done|skip <why>|status|resume | C-### <option> [note] | crew max on [30m|2h|...] [waive <family,...>] | crew max off | crew max status';
 
 /**
  * One owner message -> one reply (or null when it is not for the crew). Shared by the tick's
@@ -2025,6 +2026,7 @@ function handleCommand(text, { board, decisions, control, health }, via = 'cli')
       const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), v === 'crosspost' ? 'approve' : 'reject', key, ...(v === 'crosspost' ? [] : note), '--via', via], { encoding: 'utf8' });
       return (r.stdout || r.stderr || `crossposts gave no output`).trim();
     }
+    if (v === 'group') return groupCommand(arg, { record: () => paceRecord('social.facebook-group') });
     if (v === 'drafts-done') {
       const r = spawnSync(process.execPath, [join(ROOT, 'scripts/social/crossposts.mjs'), 'drafts-done'], { encoding: 'utf8' });
       return r.status === 0 ? r.stdout.trim() : refuse((r.stderr || 'crossposts gave no output').trim());

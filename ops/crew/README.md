@@ -293,6 +293,16 @@ decision per item, tied to the version shown. Videos get a planned day (one a da
 stays `queued` until then, so the owner can withdraw it and a changed item is refused. No yes: none of it goes out. G3, merges, rulings,
 questions, content pack gates and Facebook group posts are never in it. `node scripts/crew/weekly.mjs` prints the plan and its commands.
 
+**Facebook group posts** (`fb-groups.mjs due`, run by `tick.sh`, D-2026-0125): from 15:30 and from 20:00 PKT the newest public lecture is
+filled in for its next chosen group on the davinci desktop, and the owner gets a message. **The owner presses Post**, then replies
+`crew group done` or `crew group skip <why>`. Nothing more is prepared while one waits, after a Facebook warning (`crew group resume`) or
+under `crew stop social`. Group names stay in the private list: never in a message, a log or git.
+
+**Reports** (`scripts/ops/reports.mjs`, run by `tick.sh`, Feature 042): the Shorts report and, once Google's key is on the host, the search
+report on Mondays from 10:00 PKT; each lecture 5, 10 and 31 days after publishing. A failed one is tried again the next day, three
+times in all, and its reason shows on the Processes page. `reports.json` in the state folder holds times and reasons only; the figures
+stay under `~/.cache` and never enter git or the daily message, which only names a new report.
+
 Between ticks, `scripts/crew/decisions-fast.sh` (cron every 3 minutes, skips while `tick.lock` is
 held) runs the same sync, so a decision is applied within minutes; the next tick plans the job that
 follows from it. Content pack gates (script, cut points, Shorts) are decided on

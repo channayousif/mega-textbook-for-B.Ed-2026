@@ -10,7 +10,9 @@
 4. Google Analytics, Admin, Property access management: add the same email as **Viewer**.
 5. Copy the key to the server yourself as `~/.config/textbook-seo/sa.json`, then
    `chmod 600` it. Never paste it into a chat or a repository.
-6. Add `GA4_PROPERTY_ID=<numeric property id>` to `.env.local` (Admin, Property details).
+6. Put the numeric property id (Admin, Property details) in `~/.config/textbook-seo/config.json` as
+   `{"ga4_property_id": "<number>"}`, which the weekly run reads. `GA4_PROPERTY_ID` in `.env.local` also works for a
+   run by hand.
 
 Optional overrides: `SEO_SA_KEY` (key path), `GSC_SITE` (default `sc-domain:textbook.com.pk`).
 

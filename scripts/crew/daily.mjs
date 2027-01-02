@@ -68,6 +68,10 @@ export function goesOut({ rows, crossposts, board, groupPending, now, waiting = 
 const short = (s, n = 140) => { const t = String(s ?? '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n - 1)}…` : t; };
 const LABEL = { failed: 'Failed', late: 'Late', setup: 'Needs setup' };
 
+const REPORTS = { shorts: 'Shorts', lectures: 'lecture', search: 'search' };
+/** Names of the analytics reports made in the 24 hours before `now`; never their figures. Pure. */
+export const newReports = (last, now) => Object.keys(REPORTS).filter((k) => Date.parse(last?.[k] ?? '') > now - DAY).map((k) => REPORTS[k]);
+
 /** The plan that waits for the weekly yes: the news on Saturday, a reminder on Sunday. Pure. */
 export function weekLine(week, now) {
   const of = new Date(Date.parse(week.of)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
@@ -77,7 +81,7 @@ export function weekLine(week, now) {
 }
 
 /** The whole message. Pure. */
-export function dailyText({ now, rows, waiting, actions, crossposts = [], board = {}, groupPending = false, gateLog = [], stall = null }) {
+export function dailyText({ now, rows, waiting, actions, crossposts = [], board = {}, groupPending = false, gateLog = [], stall = null, reports = {} }) {
   const date = new Date(now + PKT).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
   const out = wentOut(actions, rows, now); const today = goesOut({ rows, crossposts, board, groupPending, now, waiting });
   const week = waiting?.week?.count ? waiting.week : null;
@@ -90,6 +94,7 @@ export function dailyText({ now, rows, waiting, actions, crossposts = [], board 
   return [`📘 ${date}`, '',
     ...(week ? [weekLine(week, now), ''] : []),
     `*Went out in the last 24 hours:* ${out.join(', ') || 'nothing'}`,
+    ...((r) => (r.length ? [`*New ${r.length === 1 ? 'report' : 'reports'}:* ${r.join(', ')}. Ask a session to read ${r.length === 1 ? 'it' : 'them'} with you.`] : []))(newReports(reports, now)),
     ...(today.length ? ['', '*Today:*', ...list(today)] : ['', '*Today:* nothing is approved to go out']),
     '', bad.length || stall ? `*Needs attention (${bad.length + (stall ? 1 : 0)}):*` : '*Needs attention:* nothing',
     ...(stall ? [`• New crew jobs are held: ${short(stall.detail ?? stall.reason)}`] : []),
@@ -110,7 +115,7 @@ function gather(now) {
     now, waiting, rows: processRows({ queue, now, list: loadList().processes }), actions: ledger.actions ?? ledger,
     crossposts: Object.values(readJson(process.env.CROSSPOSTS_FILE ?? join(homedir(), 'studio-media', 'social', 'crossposts.json'), {}).items ?? {}),
     board: readJson(join(STATE_DIR, 'board.json'), {}), groupPending: Boolean(readJson(join(homedir(), '.config', 'mega-book', 'facebook-groups.json'), {}).pending),
-    gateLog: readJson(join(STATE_DIR, 'media.json'), {}).approvals?.gateLog ?? [], stall: readJson(join(STATE_DIR, 'control.json'), {}).launchStall ?? null,
+    gateLog: readJson(join(STATE_DIR, 'media.json'), {}).approvals?.gateLog ?? [], stall: readJson(join(STATE_DIR, 'control.json'), {}).launchStall ?? null, reports: readJson(join(STATE_DIR, 'reports.json'), {}).last,
   };
 }
 
