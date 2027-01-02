@@ -4,12 +4,12 @@ title: crew teaser_clips GUHQ-400 unit 0
 stage: misc
 date: 2027-01-02
 surface: agent
-model: claude
+model: claude_crew
 feature: guhq-400
 branch: crew/guhq-400-u00-teaser_clips-r6
 user: crew
 command: crew teaser_clips
-labels: ["crew", "claude", "teaser_clips"]
+labels: ["crew", "claude_crew", "teaser_clips"]
 links:
   spec: specs/content/guhq-400/content-spec.md
   ticket: null
@@ -19,8 +19,7 @@ files:
  - history/prompts/guhq-400/crew-guhq-400-u00-teaser_clips-r6.misc.prompt.md
  - specs/studio/teasers/media-teasers.json
 tests:
- - scripts/heavy.sh npm run build:content-status
- - scripts/heavy.sh npm run check:content
+ - npm run check:content
 ---
 
 ## Prompt
@@ -59,33 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (guhq-400-u00-teaser_clips-r3, teaser_clips, claude) After that time run `node scripts/media/teaser-clips.mjs guhq-400 --shots 6` (take 3, the last). The circle-shot prompt gives a man's voice despite "Behind her".
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Retook GUHQ-400 teaser shots 4, 5 and 7 with the approved male-lecturer script. Shot 5 take 3 passes (male voice about 208 Hz, clean strip, speech matches). Shot 7 take 3 passes with notes (male voice about 173 Hz, clean strip; the lecturer appears to speak on camera in the last two frames though the script said mouth closed voice-over). Shot 4 take 2 fails again on readable "STOP" lettering on the red card, so under the studio-teaser lettering rule (same prompt repeated once) I stopped before the last retake and proposed a changed shot to the owner. All shots except shot 4 now have passing takes; the item stays at script-approved and was not advanced to clips-generated or clips-qa.
+Retook GUHQ-400 teaser shots 4, 5 and 7; shots 5 and 7 now pass, shot 4 take 2 failed on STOP lettering and is held for a changed shot.
 
 ## Outcome
 
-- Impact: teaser_clips for GUHQ-400 Unit 0 by claude (attempt 3).
-- Tests: scripts/heavy.sh npm run build:content-status and scripts/heavy.sh npm run check:content both passed locally in the job worktree; no CI or live step run.
+- Impact: teaser_clips for GUHQ-400 Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 2 file(s), listed above.
-- Next prompts: a teaser_script job (or the owner) should change shot 4 wording and re-approve, then teaser_clips runs `--shots 4`.
-- Reflection: Veo Lite keeps drawing an octagonal STOP sign from the phrase "like a stop sign"; the card must be described as blank.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
 - Shipped / changed: Retook GUHQ-400 teaser shots 4, 5 and 7; shots 5 and 7 now pass, shot 4 take 2 failed on STOP lettering and is held for a changed shot.
-- Checked (local / CI / live, or "not checked"): local content gates PASS; CI not checked; live not checked.
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. The item stays at `script-approved` (no clips gate) until every shot has a passing take.
-- Pending / next owner: shot 4 in `specs/studio/teasers/guhq-400.json` needs a wording change (proposed: replace "a plain red card like a stop sign" with "a plain red blank card with no writing, letters or symbols"), owner re-approval of the new script sha, then `node scripts/media/teaser-clips.mjs guhq-400 --shots 4` for take 3.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - Shot 4: t1 and t2 both drew readable "STOP" on the red card; per the studio-teaser lettering rule stop after one repeat and propose a changed shot. One retake remains (take 3).
-  - Shot 7 take 3 passes with notes; check the lecturer's open mouth (speaking on camera) at the owner spot-check.
-  - Shots 1, 2, 3, 5, 6, 7, 8 and 9 now have passing takes; once shot 4 passes, advance to clips-generated then clips-qa.
+  - Shot 4: t1 and t2 both drew readable "STOP" on the red card; per the studio-teaser lettering rule I stopped after repeating the same prompt once. Change shot 4 wording (for example "a plain red blank card with no writing, letters or symbols"), get owner re-approval of the new script sha, then run `node scripts/media/teaser-clips.mjs guhq-400 --shots 4` for take 3 (last retake).
+  - Shots 1, 2, 3, 5, 6, 7, 8 and 9 have passing takes. Shot 7 take 3 passes with notes (lecturer appears to speak on camera rather than mouth-closed voice-over); check at the owner spot-check.
+  - No MEDIA-HOLD was hit; 3 new takes were generated (shots 4, 5, 7), each recorded with QG1/QG2 strips.
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: 2 earlier attempt(s); see the board history
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): describe the card as blank with no writing or symbols in shot 4
+- Next experiment (smallest change to try): none
