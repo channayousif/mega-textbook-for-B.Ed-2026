@@ -5608,7 +5608,120 @@
      "note": "crew approve-script via web"
     }
    },
-   "clips": [],
+   "clips": [
+    {
+     "shot": 1,
+     "take": 1,
+     "at": "2027-01-02T10:41:02.814Z",
+     "artifact_id": "085a0044-5c79-477e-b551-bb4ca6531841",
+     "media_id": "085a0044-5c79-477e-b551-bb4ca6531841",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gcce-400/ur/shot-1-t1.mp4",
+     "sha256": "f1150eb1d00c08431750c4d902581d4eb622f7e8106bcb25d67583a7a276ac97",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.786,
+      "qg2_suggested": "pass-with-notes",
+      "qg2_engine": "cfai",
+      "heard": "چھت ٹپ کے تو خط کسے لکھیں میرپور خاص کی کلاس سکس میں یہی سوال اٹھا",
+      "missing": [
+       "ٹپکے",
+       "میرپورخاص",
+       "6"
+      ],
+      "strip": "~/studio-media/teasers/gcce-400/ur/qg2/shot-1-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Chalk Urdu-like lettering on the blackboard, which the script forbids. Speech matches the line. Retake."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 1,
+     "at": "2027-01-02T10:48:02.505Z",
+     "artifact_id": "dfe3a404-1d3a-480a-b5cc-08cf43f81664",
+     "media_id": "dfe3a404-1d3a-480a-b5cc-08cf43f81664",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gcce-400/ur/shot-2-t1.mp4",
+     "sha256": "b8af096bf660f1f25cae3a4b830d1af1e7542b07a28570bfcdefd7597078e33c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "ایک بچی بولی پرائم منسٹر کو لکھیں مگر 2010 سے سکول ایڈوکیشن سوبے کا کام ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/gcce-400/ur/qg2/shot-2-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn REC camera interface and viewfinder corners. Fixed free of charge as take 2 (82% crop)."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 1,
+     "at": "2027-01-02T10:55:36.468Z",
+     "artifact_id": "e494394e-4252-48e3-a0d0-e4c48bc16e5a",
+     "media_id": "e494394e-4252-48e3-a0d0-e4c48bc16e5a",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/gcce-400/ur/shot-3-t1.mp4",
+     "sha256": "21ad665ca6ff1bc1493e2708fd2d621e7ddada1f5035391f2a3f3744f9dbd574",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.944,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "اس لیے ہیڈ ٹیچر نے ڈسٹرک ایڈکیشن آفیس کو لکھا گلی کی سٹریٹ لائٹ وہ یونین کاؤنسل کا کام",
+      "missing": [
+       "light"
+      ],
+      "strip": "~/studio-media/teasers/gcce-400/ur/qg2/shot-3-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Modest dress, plain envelope, unlit street light, no text. Speech matches; light was transcribed in Urdu script."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2027-01-02T10:58:10.442Z",
+     "artifact_id": "crop82-dfe3a404-1d3a-480a-b5cc-08cf43f81664",
+     "media_id": "dfe3a404-1d3a-480a-b5cc-08cf43f81664",
+     "model": "veo_lite",
+     "credits": 0,
+     "crop_of": 1,
+     "file": "~/studio-media/teasers/gcce-400/ur/shot-2-t2.mp4",
+     "sha256": "75d1825dd3f12c3160922feb9488d5ede5dc8c0c078c0920216baafed06d030e",
+     "source": "cropped",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "strip": "~/studio-media/teasers/gcce-400/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "82% centre crop of take 1 removes the REC overlay. Uniforms and dupatta correct, no text, speech matches (1.0)."
+     }
+    }
+   ],
    "history": [
     {
      "state": "planned",
