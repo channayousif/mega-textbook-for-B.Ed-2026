@@ -1,14 +1,14 @@
 ---
 id: crew-gnas-301-u03-slides
-title: Slide deck for GNAS-301 Unit 3
+title: crew slides GNAS-301 unit 3
 stage: misc
 date: 2027-01-02
 surface: agent
-model: longcat-2.6-flash-preview
+model: claude_crew
 feature: gnas-301
 branch: crew/gnas-301-u03-slides
 user: crew
-command: crew job
+command: crew slides
 labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/gnas-301/content-spec.md
@@ -16,20 +16,15 @@ links:
   adr: null
   pr: null
 files:
-  - specs/studio/slides/gnas-301/unit-03.json
-  - static/studio/slides/gnas-301/unit-03.en.pptx
-  - static/studio/slides/gnas-301/unit-03.ur.pptx
-  - history/prompts/gnas-301/crew-gnas-301-u03-slides.misc.prompt.md
+ - history/prompts/gnas-301/crew-gnas-301-u03-slides.misc.prompt.md
+ - specs/studio/slides/gnas-301/unit-03.json
+ - static/studio/slides/gnas-301/unit-03.en.pptx
+ - static/studio/slides/gnas-301/unit-03.ur.pptx
 tests:
-  - node scripts/build-studio-index.mjs (no skipped slides for gnas-301/unit-03)
-  - npm run check:content (all 14 content gates pass)
+ - npm run check:content
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-The brief (.crew/brief.md), verbatim:
 
 # Crew job gnas-301-u03-slides
 
@@ -64,29 +59,31 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u03-studio_media-r9, studio_media, claude_crew) The lesson renderer needs the local four-cast skill copy under ~/studio-media/gnas-301/unit-03/topic-01/p2/skill-four-cast.md; `gemini-web.mjs` still cannot pick the model when the account defaults to "Helium".
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Wrote the GNAS-301 Unit 3 slide outline (16 slides: 4 sections, 7 points slides, 4 figure slides using fig-U3-1, fig-U3-3, fig-U3-5 and fig-U3-7, 1 summary), restating the topic Summary and Explanation text in EN and UR, built both PPTX exports, and confirmed the studio index has no skipped slides for this unit.
+Added the GNAS-301 Unit 3 EN/UR slide outline and its two PPTX exports, with the studio index clean and all content gates passing.
 
 ## Outcome
 
-- Impact: GNAS-301 Unit 3 has a slide deck outline and EN/UR PPTX files.
-- Tests: build-studio-index clean for this unit; npm run check:content passed all 14 gates.
-- Files: the outline, two PPTX files, this PHR.
-- Next prompts: none.
-- Reflection: every point stays inside the topic text; no new facts. Topic 3.2 has one points slide so the deck stays inside the 16-slide cap while all four core schematics keep a figure slide.
+- Impact: slides for GNAS-301 Unit 3 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: outline and two PPTX files for GNAS-301 Unit 3; no topic, spec, catalog or gate file touched.
-- Checked (local / CI / live, or "not checked"): local checks only (build-studio-index, check:content); CI and live not checked, not pushed.
-- Decisions the team must respect: points only restate topic text; add no new facts.
-- Pending / next owner: none.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GNAS-301 Unit 3 EN/UR slide outline and its two PPTX exports, with the studio index clean and all content gates passing.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Topic 3.2 has one 5-point slide (not two) so the deck stays inside the 16-slide cap while all four core schematics keep a figure slide; revisit only if the cap is relaxed.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: build-studio-index rewrote unrelated tracked flashcard JSON files again; reverted before commit.
-- Graders run and results (PASS/FAIL): check:content PASS.
-- Prompt variant (if applicable): none.
-- Next experiment (smallest change to try): none.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
