@@ -1,6 +1,6 @@
 ---
 id: crew-geng-300-u01-studio_media-r5
-title: crew studio_media GENG-300 unit 1 (r5)
+title: crew studio_media GENG-300 unit 1
 stage: misc
 date: 2027-01-02
 surface: agent
@@ -61,18 +61,29 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Set the thumbnail and synthetic-media disclosure on private video `-H7TqRUZmLA` (`t3-en-video-p2`), checked it with `list_videos` (private, right channel), and advanced it to `qa3-pass` (pass-with-notes). Every non-blocked audio and video item is now at `qa3-pass` or `placed`; the owner sheet was printed.
+Set the thumbnail on private video `-H7TqRUZmLA`, passed QG3 (list_videos only, embed check not run) and advanced `t3-en-video-p2` to `qa3-pass`; the owner sheet is ready and nothing was published.
 
 ## Outcome
 
-- Impact: GENG-300 Unit 1 studio media ready for the owner's spot-check.
-- Tests: QG3 via list_videos only. The 390 px EN/UR embed check was not run (no local server in a crew job). CI not run.
-- Files: ledger and this PHR.
+- Impact: studio_media for GENG-300 Unit 1 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `t3-en-video-p2` at `qa3-pass`, thumbnail set.
-- Decisions the team must respect: G3/G5 stay advisory; nothing was published.
-- Pending / next owner: owner replies `crew approve-studio GENG-300 1` after watching `https://youtu.be/-H7TqRUZmLA`; embed check at 390 px still to do after publish.
-- Notes: when `-H7TqRUZmLA` is published, replace or unlist the old `t3-en-video` row and public `XEeyIya0_1I` so topic 1.3 shows one video.
-- Paperclip issues affected: none.
+- Shipped / changed: Set the thumbnail on private video `-H7TqRUZmLA`, passed QG3 (list_videos only, embed check not run) and advanced `t3-en-video-p2` to `qa3-pass`; the owner sheet is ready and nothing was published.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Owner should watch the private video https://youtu.be/-H7TqRUZmLA (the only item on the must-hear sheet) and reply `crew approve-studio GENG-300 1`.
+  - After publishing, run the 390 px EN/UR embed check, and replace or unlist the old `t3-en-video` row and `XEeyIya0_1I`.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
+
+## Evaluation notes (flywheel)
+
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
+- Prompt variant (if applicable): crew brief v1
+- Next experiment (smallest change to try): none
