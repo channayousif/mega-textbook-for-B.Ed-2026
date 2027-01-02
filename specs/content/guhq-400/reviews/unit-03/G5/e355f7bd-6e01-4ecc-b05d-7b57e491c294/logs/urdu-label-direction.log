@@ -1,0 +1,3 @@
+$ node scripts/fix-urdu-label-direction.mjs <8 .ur.svg> (report only, no --write)
+0 label(s) in 0 figure(s) to fix; add --write
+exit_code: 0
