@@ -2,7 +2,7 @@
 id: crew-gcce-400-u00-teaser_clips-r1
 title: crew teaser_clips GCCE-400 unit 0
 stage: misc
-date: 2027-01-01
+date: 2027-01-02
 surface: agent
 model: claude
 feature: gcce-400
@@ -16,7 +16,9 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gcce-400/crew-gcce-400-u00-teaser_clips-r1-run2.misc.prompt.md
  - history/prompts/gcce-400/crew-gcce-400-u00-teaser_clips-r1.misc.prompt.md
+ - specs/studio/teasers/media-teasers.json
 tests:
  - npm run check:content
 ---
@@ -25,7 +27,7 @@ tests:
 
 # Crew job gcce-400-u00-teaser_clips-r1
 
-You are the claude_crew worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/gcce-400-u00-teaser_clips-r1`.
+You are the claude worker on the B.Ed bilingual textbook repo, working in this checkout on branch `crew/gcce-400-u00-teaser_clips-r1`.
 Read AGENTS.md first and obey it (CLAUDE.md only imports it): no em dash (U+2014) anywhere, heavy commands only through `scripts/heavy.sh`, never run `npm run build`, a dev server or the Playwright e2e suite (a review job may run `scripts/render-inspect.mjs` only with `--base https://textbook.com.pk`, never against a local server), keep all scratch files inside your worktree (for example `.crew/`), never use `/tmp`. Run `scripts/heavy.sh node scripts/measure-figure-text.mjs <svgs>` and again with `--ci-fonts` (the CI fallback face) on every added or edited SVG until both exit 0. `static/content-status.json` is git-ignored: run `npm run build:content-status` right before `npm run check:content` and never look it up through git, never mark G3/G5 done, never self-sign or use
 human initials, never edit the style guide, constitution, ADRs, gate scripts, catalog or an approved content-spec. After changing any English unit file, or any file under `specs/content/<course>/` that names the unit (its figures manifest, sources, coverage, concepts and `translations/unit-NN/`; `reviews/` and `intake/` do not count), the job commits, runs `node scripts/prepare-gate-evidence.mjs <course> <unit>`, commits the JSON and every `logs-*` directory it writes, and points the unit's G2 en-draft tracker row at the new file before `npm run check:content`.
 
@@ -57,31 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gcce-400-u00-teaser_script-r1, teaser_script, claude) Approval identity for gcce-400-ur is now sha256 7979fb9e5d8d2ca1949caab0c965b4a3bf0c854547bff7982d2b77e00492eac8; any script edit needs `teaser.mjs rehash` and a new owner approval.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-The ledger already held the owner's approval (script-approved, sha256 ec7bd01a..., matching the current script file), so no advance was needed. `gflow_auth_status` returned authenticated for profile a2ahs-alpha, and the Flow tunnel was up, so the earlier sign-in redirect was cleared. The clip run made no take: `gflow.video` is at its 200-credit daily pacing cap until 2027-01-01T19:00:00.000Z, and the producer contract treats a paced hold as our own limit and does not fall back. Exit 3 (MEDIA-HOLD quota), so the job stopped with no takes and no ledger change.
+Recorded and reviewed GCCE-400 teaser takes for shots 1 to 3 (2 and 3 pass, 1 needs a retake) with a PHR, and stopped on the Flow hourly cap.
 
 ## Outcome
 
-- Impact: teaser_clips for GCCE-400 Unit 0 by claude (attempt 2); the teaser stays at script-approved.
-- Tests: `npm run build:content-status` then `npm run check:content`: all 14 content gates passed.
-- Files: 1 file, this PHR only.
+- Impact: teaser_clips for GCCE-400 Unit 0 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 3 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: nothing in the teaser ledger; recorded this run and the hold. No clip was generated.
-- Decisions the team must respect: no credits were spent on gcce-400-ur; the owner approval and its sha256 are unchanged; G3/G5 stay advisory until a qualified sign-off.
-- Pending / next owner: crew lead (relaunch `teaser_clips` for gcce-400-ur after 2027-01-01T19:00:00Z, when the gflow.video daily cap resets).
+- Shipped / changed: Recorded and reviewed GCCE-400 teaser takes for shots 1 to 3 (2 and 3 pass, 1 needs a retake) with a PHR, and stopped on the Flow hourly cap.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - MEDIA-HOLD quota until 2027-01-01T19:00:00.000Z - paced: gflow.video: 200 of 200 units spent today; 10 more would pass the cap.
-  - `gflow2.video` still had 150/200 daily units this day, but `scripts/media/producers/index.mjs` stops on a paced hold without falling back, so the run ended at the first account's cap.
-  - The Flow sign-in redirect noted earlier is cleared: `gflow_auth_status` reported authenticated for a2ahs-alpha.
+  - MEDIA-HOLD quota until 2027-01-02T11:21:48.380Z - paced: gflow.video: hourly cap of 5 reached
+  - Retake shot 1 (`--shots 1`), then run `teaser-clips.mjs gcce-400` for shots 4 to 9; shots 2 (take 2, cropped) and 3 pass.
+  - Flow profile a2ahs-beta needs `gflow auth login --profile a2ahs-beta` on davinci.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none (host quota pacing, not a fault)
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
