@@ -14,7 +14,7 @@ links:
   spec: specs/038-content-pack-v2/spec.md
   ticket: null
   adr: null
-  pr: null
+  pr: 1481
 files:
   - scripts/media/pack/shorts-check.mjs
   - scripts/media/pack/highlights.mjs
