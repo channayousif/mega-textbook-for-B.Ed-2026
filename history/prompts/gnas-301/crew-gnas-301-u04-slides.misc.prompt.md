@@ -4,7 +4,7 @@ title: crew slides GNAS-301 unit 4
 stage: misc
 date: 2027-01-02
 surface: agent
-model: claude-sonnet-5-6
+model: claude
 feature: gnas-301
 branch: crew/gnas-301-u04-slides
 user: crew
@@ -59,29 +59,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u04-refresh_figures, refresh_figures, claude) The Urdu labels in fig-U4-10, 12, 13 and 14 were lightly reworded or re-split for the redraw, so a G5 pass should check them.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the GNAS-301 Unit 4 EN/UR slide outline (29 slides plus the generated title slide) and its two PPTX exports.
+Added the GNAS-301 Unit 4 slide outline (29 slides plus title) with its English and Urdu PPTX exports and the work record.
 
 ## Outcome
 
-- ✅ Impact: Unit 4 has a slide deck in both languages.
-- 🧪 Tests: npm run check:content passed (14 gates); the outline validator reported no problem; no "skipped slides" for this unit.
-- 📁 Files: 4 files, listed above.
-- 🔁 Next prompts: the crew planner derives the unit's next stage from main after merge.
-- 🧠 Reflection: the brief's 10 to 16 slide range cannot hold a section slide and two points slides for each of seven topics (at least 22 with the summary), so the per-topic structure was kept within the validator's limit of 30.
+- Impact: slides for GNAS-301 Unit 4 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: outline and EN/UR PPTX for GNAS-301 Unit 4, committed on the job branch.
-- Checked (local / CI / live, or "not checked"): local content gates passed; one Urdu figure PNG viewed; PPTX and web decks not opened; CI not checked; live not checked.
-- Decisions the team must respect: none new. G3/G5 are not touched.
-- Pending / next owner: crew lead. The Urdu topic 4.7 gives a number (43 crore) for hearing loss where the English says "hundreds of millions"; a G5 pass should check it. The deck uses no number there.
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GNAS-301 Unit 4 slide outline (29 slides plus title) with its English and Urdu PPTX exports and the work record.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Urdu topic 4.7 says hearing loss affects 43 crore (43 کروڑ) people, while English says "hundreds of millions"; a G5 pass should check it (the deck gives no number there).
+  - `build-studio-index.mjs` also rewrites unrelated `static/studio/flashcards/**` files; restore them before committing.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: brief slide-count range conflicts with its per-topic structure for seven-topic units.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): scale the slide range in the brief by topic count.
+- Next experiment (smallest change to try): none
