@@ -2,7 +2,7 @@
 id: crew-licence-a-u00-media_assemble-r2
 title: crew media_assemble LICENCE-A unit 0
 stage: misc
-date: 2027-01-03
+date: 2027-01-02
 surface: agent
 model: claude_crew
 feature: licence-a
@@ -58,33 +58,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (licence-a-u00-media_assemble, media_assemble, claude) Re-assembly overwrites the thumbnail with an overflowing badge; rebuild it with `buildThumbnail`, badge `Licence · تدریسی طریقے`, frames from shot 1.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Verified the already re-assembled cut of `licence-a-ur` (the fixed two-line page path on the end card) against QG1, checked eleven frames, the end card and a rebuilt thumbnail, and advanced the ledger item from `assembled` to `qa-pass` with the `qa1` gate. The private upload was held by the `youtube.upload` hourly pacing cap until 2027-01-02T20:15:42.596Z, so nothing was uploaded.
+Verified the licence-a-ur cut with QG1, checked its frames, end card and rebuilt thumbnail, and advanced its ledger item from assembled to qa-pass while the private upload waits on the youtube.upload pacing cap.
 
 ## Outcome
 
-- ✅ Impact: media_assemble for LICENCE-A Unit 0 by claude_crew (attempt 2, r2).
-- 🧪 Tests: `npm run check:content` passed in the job worktree (14 gates); QG1 `media-qa.mjs --kind short --stage encoded` passed (46.2 s, 1080x1920, -15.7 LUFS, -1.9 dBTP).
-- 📁 Files: 2 file(s): the teaser ledger (`qa-pass` plus the `qa1` gate) and this PHR.
-- 🔁 Next prompts: the crew relaunches `media_assemble` after `youtube.upload` resets to finish the private upload, QG3 and `qa3-pass`.
-- 🧠 Reflection: none recorded by the dispatcher.
+- Impact: media_assemble for LICENCE-A Unit 0 by claude_crew (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: `licence-a-ur` moved from `assembled` to `qa-pass`; QG1 on `~/studio-media/teasers/licence-a/ur/teaser.mp4` passed (46.2 s, inside the teaser@6 40-60 s band; eleven frames, end card and thumbnail checked). Nothing uploaded: `upload-intent licence-a-ur` returned `hold: paced: youtube.upload: hourly cap of 1 reached; next at 2027-01-02T20:15:42.596Z`.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` PASS; local QG1 PASS; upload/live not checked (paced hold).
-- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything. The thumbnail badge uses the full Urdu title with no `Licence` prefix, per the 2027-01-01 fix that removed the duplicate word.
+- Shipped / changed: Verified the licence-a-ur cut with QG1, checked its frames, end card and rebuilt thumbnail, and advanced its ledger item from assembled to qa-pass while the private upload waits on the youtube.upload pacing cap.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
 - Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - next `media_assemble` run continues at `qa-pass`: `upload-intent licence-a-ur --title "سوال پوچھ کر جواب خود دے دیا؟ Wait time کے 3 steps | ٹیچنگ لائسنس #Shorts"`, then `upload_video`, `update_video` (playlist `PLCJn7gAoYIJs` plus the thumbnail), advance `uploaded-private`, QG3 and `qa3-pass`.
-  - `~/studio-media/teasers/licence-a/ur/teaser.mp4` is the 46.2 s cut from the chosen takes (shot 2 take 2, the others take 1) with the fixed end card; no pip shots (recipe teaser@6). `~/studio-media/teasers/licence-a/ur/teaser.thumb.jpg` was rebuilt by hand from a shot 1 frame with the full title badge, so rebuild it again if the cut is ever re-assembled.
+  - next run starts at qa-pass: `upload-intent licence-a-ur --title "سوال پوچھ کر جواب خود دے دیا؟ Wait time کے 3 steps | ٹیچنگ لائسنس #Shorts"`, then `upload_video`, `update_video` (playlist PLCJn7gAoYIJs + thumbnail), advance `uploaded-private`, QG3 and `qa3-pass`.
+  - `~/studio-media/teasers/licence-a/ur/teaser.mp4` is the 46.2 s cut from the chosen takes with the fixed end card; `teaser.thumb.jpg` was rebuilt by hand from a shot 1 frame, so rebuild it again if the cut is ever re-assembled.
   - at spot-check the owner should still look at shot 5's plaque with invented lettering (a retake would be take 2), and listen to shots 3 (light blue dress) and 6 (two boys, both pass-with-notes).
 - Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none (the `youtube.upload` pacing hold is by design).
-- Graders run and results (PASS/FAIL): check:content PASS; QG1 encoded PASS.
+- Failure modes observed: none
+- Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
