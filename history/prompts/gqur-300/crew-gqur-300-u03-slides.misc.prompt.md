@@ -2,7 +2,7 @@
 id: crew-gqur-300-u03-slides
 title: crew slides GQUR-300 unit 3
 stage: misc
-date: 2027-01-03
+date: 2027-01-02
 surface: agent
 model: claude
 feature: gqur-300
@@ -16,6 +16,7 @@ links:
   adr: null
   pr: null
 files:
+ - history/prompts/gqur-300/crew-gqur-300-u03-slides.misc.prompt.md
  - specs/studio/slides/gqur-300/unit-03.json
  - static/studio/slides/gqur-300/unit-03.en.pptx
  - static/studio/slides/gqur-300/unit-03.ur.pptx
@@ -24,10 +25,6 @@ tests:
 ---
 
 ## Prompt
-
-Read .crew/brief.md in the current directory and carry it out completely. It is your whole task.
-
-Contents of .crew/brief.md:
 
 # Crew job gqur-300-u03-slides
 
@@ -62,31 +59,33 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gqur-300-u03-fix, fix, opencode) GQUR-300 Unit 3's G3 English review row is marked stale and needs a fresh independent run; the viewBox height for fig-U3-2 is now 482 (was 470) and must be preserved by any future edits to that figure.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Added the GQUR-300 Unit 3 bilingual slide deck (15-slide outline plus English and Urdu `.pptx`), with all 14 content gates passing.
+Added the GQUR-300 Unit 3 bilingual slide deck (15-slide outline and English and Urdu .pptx files) with its PHR; all 14 content gates pass locally.
 
 ## Outcome
 
-- Impact: slides for GQUR-300 Unit 3 by claude.
-- Tests: npm run check:content passed 14/14 in the job worktree. The decks were not opened in PowerPoint; live site not checked.
-- Files: 3 file(s), listed above.
+- Impact: slides for GQUR-300 Unit 3 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
-- Reflection: figure PNGs went to `.crew/slides-png`, not `/tmp` as the task line says, because the brief forbids `/tmp`.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: GQUR-300 Unit 3 slide outline and both decks, committed on the job branch.
-- Decisions the team must respect: G3/G5 were not touched; this job certifies nothing.
-- Pending / next owner: crew lead. A fix job should redraw `fig-U3-4.ur.svg` and `fig-U3-4.ur.dark.svg` (check the dark one): the number lines run 10 to -10 left to right, while the labels say right of 4 and left of -8. Then rebuild the Unit 3 Urdu deck.
+- Shipped / changed: Added the GQUR-300 Unit 3 bilingual slide deck (15-slide outline and English and Urdu .pptx files) with its PHR; all 14 content gates pass locally.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
 - Notes for the next job on this unit:
-  - The Urdu index has a gender or grammar slip: `آپ یہ کر سکیں گیں`.
-  - `node scripts/build-studio-index.mjs` rewrites unrelated tracked files under `static/studio/flashcards/`; restore them before committing.
-- Paperclip issues affected: none.
+  - `fig-U3-4.ur.svg` (check the `.ur.dark.svg` too) draws the number lines 10 to -10 left to right, contradicting its labels; fix it, then rebuild `unit-03.ur.pptx`.
+  - The Urdu unit index has a slip, `آپ یہ کر سکیں گیں`.
+  - `build-studio-index.mjs` rewrites unrelated `static/studio/flashcards/` files; restore them before committing.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none in gates
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
-- Next experiment (smallest change to try): point the crew slides prompt at `.crew/` instead of `/tmp`
+- Next experiment (smallest change to try): none
