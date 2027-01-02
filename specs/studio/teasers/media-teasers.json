@@ -6775,7 +6775,7 @@
    "id": "licence-a",
    "locale": "ur",
    "kind": "short",
-   "state": "assembled",
+   "state": "qa-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6790,6 +6790,12 @@
     "clips": {
      "verdict": "pass",
      "by": "claude"
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2027-01-03",
+     "notes": "QG1 encoded pass (media-qa): 46.2 s, inside the teaser@6 40-60 s band; 1080x1920 h264; -15.7 LUFS integrated, -1.9 dBTP; 0 silences, 0 black runs. Eleven frames checked across the cut: Roman Urdu kinetic captions fully visible, hook flash readable; end card shows textbook.com.pk and /ur/licence/pedagogy/a-methods-and-foundations/ over two lines with the headline, the question and the subscribe button. Thumbnail rebuilt from a shot 1 frame with the full title badge and reads at phone size."
     }
    },
    "clips": [
@@ -7096,6 +7102,10 @@
     {
      "state": "assembled",
      "at": "2026-12-28T02:02:05.669Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2027-01-02T19:08:53.600Z"
     }
    ],
    "script_sha256": "125c055573ec344e85b42a216fcca5113ed91956ac29bfdf4bdd19ba4dff0f32",
