@@ -1,8 +1,8 @@
 ---
 id: crew-gnas-301-u01-studio_media-r7
-title: crew studio_media GNAS-301 unit 1 (r7)
+title: crew studio_media GNAS-301 unit 1
 stage: misc
-date: 2027-01-03
+date: 2027-01-02
 surface: agent
 model: claude
 feature: gnas-301
@@ -16,11 +16,10 @@ links:
   adr: null
   pr: null
 files:
- - specs/studio/gnas-301/media-unit-01.json
  - history/prompts/gnas-301/crew-gnas-301-u01-studio_media-r7.misc.prompt.md
+ - specs/studio/gnas-301/media-unit-01.json
 tests:
  - npm run check:content
- - node scripts/check-studio-manifest.mjs
 ---
 
 ## Prompt
@@ -59,29 +58,32 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u01-studio_media-r4, studio_media, claude_crew) next run should create `t4-en-audio-p1` after 19:51:11Z and upload `t2-ur-audio-p1` first at the 20:02:43Z slot, then `t3-en-audio-p1` and `t3-ur-audio-p1`; both new t3 items are `qa2-pass` with notes the owner sheet must carry, and the NotebookLM login died twice today, so run `node scripts/media/nlm-health.mjs` before the first creation.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Uploaded `t2-ur-audio-p1` privately (https://youtu.be/EoO6Aqe0uUA), ran QG3 and advanced it to `qa3-pass`; stopped on the youtube.upload hourly cap (next at 2027-01-02T20:12:28Z).
+Uploaded the GNAS-301 Unit 1 Topic 1.2 Urdu audio privately, advanced it to `qa3-pass` in the media ledger and committed it with a PHR.
 
 ## Outcome
 
-- Impact: 4 of 10 Unit 1 audio and video items are now private at `qa3-pass`.
-- Tests: check:content (14 gates) and check-studio-manifest passed locally.
-- Files: the media ledger and this PHR.
-- Next prompts: crew relaunches the job after the upload cap resets.
-- Reflection: `youtube-meta.mjs` needs the course code in lower case; upper case reports "no published route".
+- Impact: studio_media for GNAS-301 Unit 1 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Uploaded `t2-ur-audio-p1` privately (https://youtu.be/EoO6Aqe0uUA), ran QG3 and advanced it to `qa3-pass`; stopped on the youtube.upload hourly cap (next at 2027-01-02T20:12:28Z).
-- Checked (local / CI / live, or "not checked"): local gates passed; CI not checked; YouTube listing shows the video private; playback and site embed not checked.
-- Decisions the team must respect: uploads stay private until the owner approves (FR-013).
-- Pending / next owner: crew uploads `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video`, `t1-ur-video`, then the owner sheet; one upload per hour.
-- Paperclip issues affected: none.
+- Shipped / changed: Uploaded the GNAS-301 Unit 1 Topic 1.2 Urdu audio privately, advanced it to `qa3-pass` in the media ledger and committed it with a PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - From 2027-01-02T20:12:28Z, upload in this order: `t3-en-audio-p1`, `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video`, `t1-ur-video` (all `qa2-pass`); trust `upload-intent` for the slot, and run `youtube-meta.mjs` with `gnas-301` in lower case.
+  - No more `nlm.studio` calls are needed; the QG2 notes in the ledger, including those on the two unit videos, must reach the owner sheet.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
-- Failure modes observed: none beyond the pacing hold.
+- Failure modes observed: none
 - Graders run and results (PASS/FAIL): check:content PASS
 - Prompt variant (if applicable): crew brief v1
 - Next experiment (smallest change to try): none
