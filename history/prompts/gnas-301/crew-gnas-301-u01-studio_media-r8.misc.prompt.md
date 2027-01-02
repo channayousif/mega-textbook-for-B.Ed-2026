@@ -2,7 +2,7 @@
 id: crew-gnas-301-u01-studio_media-r8
 title: crew studio_media GNAS-301 unit 1
 stage: misc
-date: 2027-01-03
+date: 2027-01-02
 surface: agent
 model: claude
 feature: gnas-301
@@ -58,25 +58,28 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 - (gnas-301-u01-studio_media-r5, studio_media, claude) From 02:21:08Z upload in order t2-ur, t3-en, t3-ur, t4-en, t4-ur audio (all `qa2-pass`, mp4 and thumbnail ready under ~/studio-media/gnas-301/unit-01/); nlm.studio reopens 02:34:32Z for t1-en-video and t1-ur-video.
 <<<END DATA earlier notes>>>
 
+
 ## Response snapshot
 
-Uploaded the GNAS-301 Unit 1 Topic 1.3 English audio privately (https://youtu.be/wRd6VgDabnY) and advanced it to `qa3-pass`. The next upload is held by the one-an-hour cap until 2027-01-02T22:09:12Z.
+Uploaded the GNAS-301 Unit 1 topic 1.3 English audio brief privately, advanced it to `qa3-pass` and committed the ledger with its PHR.
 
 ## Outcome
 
-- ✅ Impact: 5 of 10 audio and video items are at `qa3-pass`; 5 wait at `qa2-pass`.
-- 🧪 Tests: `npm run check:content` passed (14 gates).
-- 📁 Files: the media ledger and this PHR.
-- 🔁 Next prompts: upload `t3-ur-audio-p1` after the hold.
-- 🧠 Reflection: one upload per run while the hourly cap is 1.
+- Impact: studio_media for GNAS-301 Unit 1 by claude (attempt 1).
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
+- Files: 2 file(s), listed above.
+- Next prompts: the crew planner derives the unit's next stage from main after merge.
+- Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: one private upload (wRd6VgDabnY), in the English audio podcast playlist and the GNAS-301 English course playlist, with custom thumbnail and synthetic-media disclosure.
-- Checked (local / CI / live, or "not checked"): local `check:content` passed; CI not checked; video confirmed private through `list_videos`; processing state, embed in the Listen tab and playback not checked.
-- Decisions the team must respect: nothing was made public; G3/G5 untouched.
-- Pending / next owner: crew relaunches after the hold; upload order `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video`, `t1-ur-video`.
-- Paperclip issues affected: none.
+- Shipped / changed: Uploaded the GNAS-301 Unit 1 topic 1.3 English audio brief privately, advanced it to `qa3-pass` and committed the ledger with its PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - Next upload is allowed from 2027-01-02T22:09:46Z, in this order: `t3-ur-audio-p1`, `t4-en-audio-p1`, `t4-ur-audio-p1`, `t1-en-video`, `t1-ur-video` (all `qa2-pass`); run `node scripts/build-content-index.mjs` before `youtube-meta.mjs gnas-301`.
+  - No more `nlm.studio` calls are needed; the QG2 notes in the ledger, including those on the two unit videos, must reach the owner sheet.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
