@@ -50,6 +50,7 @@ import { resumeHere } from './resume.mjs';
 import { isMediaStage, teaserNeeds, teaserTargets, studioNeeds, limitMedia, mediaLaunchProblem, approveScript, rejectMedia, approvePublish, approveLecture, withdrawLecture, approveStudio, rejectStudio, answerStudio, studioKey, roundLoops, timedOutAfterHandoff, STUDIO_STAGES, ownerLine, mediaTask, mediaScope, mediaHold, teaserKey, packNeeds, PACK_STAGES, PACK_GATE_OF, PACK_GATE_FILE, decidePack, packKey } from './media.mjs';
 import { view as packView, derive as packDerive } from '../media/pack/pack.mjs';
 import { previewOf } from '../media/pack/preview.mjs';
+import { packProblems } from '../media/pack/shorts-check.mjs';
 import { loadPublish, publishPhase } from '../media/pack/publish.mjs';
 import { stageLanes, isLaneStage, laneOf, pickLane, ledgerOf, dailyRoom, dailyUse, todayPlan, LANE_PRODUCER } from './resources.mjs';
 import { laneHealthy, authFailure, recordAuthFailure } from '../media/nlm-health.mjs';
@@ -386,7 +387,7 @@ function planMedia(board, queue, added, inFlight, studioCandidates = []) {
   let pk = packNeeds(packs, load('media').approvals ?? {});
   if (control.packs === 'on' && rampPacks(pk.gates)) pk = packNeeds(packs, load('media').approvals ?? {});
   board.packs = { on: control.packs === 'on', count: packs.length, owner: pk.owner, gates: pk.gates, steps: pk.steps, at: now() };
-  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, progress: j.progress, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}) });
+  if (control.packs === 'on') for (const j of pk.jobs) queue(j.course, j.unit, j.stage, { topic: j.topic, step: j.step, progress: j.progress, ...(j.ownerGate ? { ownerGate: j.ownerGate } : {}), ...(j.problems ? { problems: j.problems } : {}) });
   const awaitingScripts = Object.values(items).filter((i) => i.state === 'scripted').length;
   const media = added.splice(before);
   added.push(...limitMedia(media, inFlight, { awaitingScripts }));
@@ -439,7 +440,9 @@ function packLedgers() {
       const m = /^unit-(\d{2})$/.exec(u); const n = /^topic-(\d{2})$/.exec(t);
       if (!m || !n || !existsSync(join(base, c, u, t, 'topic.json'))) continue;
       const unit = Number(m[1]); const topic = Number(n[1]);
-      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), publish: loadPublish(c, unit, topic), course: c, unit, topic, stages: packDerive(packView(c, unit, topic)), hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
+      const stages = packDerive(packView(c, unit, topic));
+      const problems = stages.find((x) => !['done', 'skipped'].includes(x.status))?.stage === 'qa' ? packProblems(c, unit, topic) : [];
+      out.push({ ...packFacts(join(base, c, u, t), previewOf(c, unit, topic)), publish: loadPublish(c, unit, topic), course: c, unit, topic, stages, problems, hasLinks: existsSync(join(base, c, u, t, 'links.json')) });
     }
   } catch { /* a malformed pack folder never breaks planning */ }
   return out;

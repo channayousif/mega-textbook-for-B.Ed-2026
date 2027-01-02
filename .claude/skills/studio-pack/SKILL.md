@@ -70,12 +70,19 @@ revise to the note. Never record an approval no brief names.
 7. **Shorts.**
    - `captions.mjs longform.mp4 --lang en --out-dir <media>`.
    - `highlights.mjs <words.json> --script script.md --out highlights.json`.
+   - Every range comes from `shorts-check.mjs ranges <course> <unit> <topic>`; never type a time by hand. A Short starts on a
+     sentence that makes sense alone, ends on one that finishes the idea, and shares its idea with no other Short. Write that
+     idea as one sentence in `idea`. (Owner, 2027-01-01: three packs came back because Shorts began or ended mid sentence.)
    - **Owner gate:** approve candidates on the console or set `"approved": true`.
+   - `shorts-check.mjs plan ...` must be clean before you render anything.
    - Per approved Short: cut the narration slice, render with
      `gemini-task.mjs --skill specs/studio/gemini/skills/pack-short/SKILL.md` (or
      `reframe.mjs` for a plain slide Short), add skit lines with
      `elevenlabs.mjs tts --cast <slug>` and sound effects with `elevenlabs.mjs sfx` if they help, then
      `frame.mjs ... --out shorts/short-NN.mp4`.
+   - `shorts-check.mjs run ...` measures the sound of the lesson and every Short, has each Short transcribed again and
+     compares it with its plan, and writes `shorts-check.json`. Until it passes the crew sends the pack back to work and
+     the owner does not see it. Run it again after any change to a file.
 8. **Static.** Optimise the deck PDF, mind map and infographic into `static/studio/...` (images WebP,
    readable on a phone). Check them against the topic page.
 9. **Metadata.**

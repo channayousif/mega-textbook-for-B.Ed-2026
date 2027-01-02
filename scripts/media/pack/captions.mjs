@@ -5,7 +5,7 @@
 //
 // Writes <dir>/<name>.<lang>.srt (for upload), <dir>/<name>.<lang>.words.json (word timings for
 // kinetic captions and highlight finding) and <dir>/<name>.<lang>.txt. Uses Workers AI whisper in
-// 2-minute chunks (scripts/media/transcribe.mjs chunker), offsetting each chunk's times; the free
+// chunks of up to 2 minutes (scripts/media/transcribe.mjs chunker), offsetting each chunk's times; the free
 // allowance is checked before each call (D-2026-0103). Translations of the SRT are drafted
 // separately and spot-checked (FR-002). Do not import this file from any content gate.
 import { mkdtempSync, readFileSync, rmSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -14,7 +14,7 @@ import { basename, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chunks } from '../transcribe.mjs';
 import { transcribeTimed } from '../producers/cfai.mjs';
-import { endsSentence } from './highlights.mjs';
+import { LOST_STOPS_S, endsSentence, sentences } from './highlights.mjs';
 
 /** Seconds to an SRT timestamp, `HH:MM:SS,mmm`. */
 export function srtTime(sec) {
@@ -54,11 +54,27 @@ export function mergeChunks(parts) {
   return { segments, words };
 }
 
-export async function captionFile(file, { lang = 'en', split = chunks, timed = transcribeTimed } = {}) {
+/**
+ * A chunk that begins in the middle of a sentence can come back without any full stops (GENG-300 1.2 and 1.3,
+ * 2026-12-12), and then nothing can be cut on a sentence. So the file is cut at other points and tried again, and the
+ * transcript with the shortest longest sentence is kept.
+ */
+export async function captionFile(file, { lang = 'en', split = chunks, timed = transcribeTimed, sizes = [120, 100, 75] } = {}) {
+  let best = null;
+  for (const size of sizes) {
+    const r = await captionOnce(file, { lang, split, timed, size });
+    const longest = Math.max(0, ...sentences(r.words).map((s) => s.end - s.start));
+    if (!best || longest < best.longest) best = { ...r, longest };
+    if (best.longest <= LOST_STOPS_S) break;
+  }
+  return best;
+}
+
+async function captionOnce(file, { lang, split, timed, size }) {
   const dir = mkdtempSync(join(tmpdir(), 'captions-'));
   try {
     const parts = []; let offset = 0;
-    for (const c of split(file, dir)) {
+    for (const c of split(file, dir, size)) {
       const r = await timed(readFileSync(c.path), { seconds: c.seconds, language: lang });
       parts.push({ offset, segments: r.segments });
       offset += c.seconds;

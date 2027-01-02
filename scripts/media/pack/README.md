@@ -11,6 +11,7 @@ to `specs/studio/packs/<course>/unit-NN/topic-NN/`. None of these files is impor
 | 6 Long-form | `debrand.mjs detect / confirm / render` | finds the NotebookLM outro logo card (and a logo intro if any), reports the title-slide span, trims only after the cut points are confirmed |
 | 7 Shorts | `captions.mjs <video> --lang en --out-dir <dir>` | SRT, word timings and text from Workers AI whisper (free allowance) |
 | 7 Shorts | `highlights.mjs <words.json> [--script script.md]` | ranks 20-60 s Short candidates, all unapproved until the owner approves |
+| 7 Shorts | `shorts-check.mjs ranges\|plan\|run <course> <unit> <topic>` | clean ranges to cut, the check of the chosen ones, and the check of the finished files (voice in step, sound not clipping, speech heard as planned); a pack that fails goes back to work, not to the owner |
 | 7 Shorts | `reframe.mjs <long.mp4> --start --end --out` | 9:16 base clip: stacked slide layout, or a centred crop for one-speaker shots |
 | 9 Metadata | `metadata.mjs draft / check / youtube` | metadata.json from topic and script; checks titles, chapters, sources, disclosure, captions; private upload payloads |
 | Console | `review.mjs` (run by `pack.mjs sync`) | uploads each stage's files to the private console bucket as `review-<name>`: script and angle text, cuts.json with stills of the title slide, last kept frame and removed end card, Short candidates with opening stills, NotebookLM images and deck; video only as stills |

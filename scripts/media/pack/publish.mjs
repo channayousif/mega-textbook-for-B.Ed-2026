@@ -26,6 +26,9 @@ const day = (t) => new Date(t + PKT).toISOString().slice(0, 10);
 const json = (f) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return null; } };
 export const videoLink = (id) => `https://youtu.be/${id}`;
 
+/** The uploader's key for an item. A video sent back after its upload is kept under `withdrawn`, and its successor needs a new key: under the old one the uploader answers "done" with the old video. Pure. */
+export const uploadKey = (c, u, t, id, record) => { const n = (record?.withdrawn ?? []).filter((w) => w.item === id).length; return `${c}-${u}-${t}:pack-${id}${n ? `-v${n + 1}` : ''}`; };
+
 /** What goes out, lesson first: [{ id, title, description, args }]. A Short names its lesson once that has an id. Pure. */
 export function publishItems(meta, uploads = {}) {
   const lesson = uploads.longform?.youtube_id;
@@ -118,14 +121,14 @@ async function main([cmd, c, u, t, item, videoId]) {
     const { digestNow } = await import('./preview.mjs');
     const qa = json(join(f.dir, 'qa.json'));
     if (qa?.verdict !== 'pass' || qa.digest !== digestNow(course, unit, topic)) throw new Error('the owner has not approved exactly these files; upload nothing');
-    const key = `${course}-${unit}-${topic}:pack-${missing.id}`;
+    const key = uploadKey(course, unit, topic, missing.id, record);
     console.log(JSON.stringify({ item: missing.id, key, file_path: missing.id === 'longform' ? join(mediaDir(course, unit, topic), 'longform.mp4') : join(mediaDir(course, unit, topic), 'shorts', `${missing.id}.mp4`),
       upload_video: { ...missing.args.upload_video, contains_synthetic_media: true }, ...(missing.id === 'longform' ? { thumbnail: await thumbnail(course, unit, topic, meta) } : {}),
       then: `node scripts/media/pack/publish.mjs uploaded ${course} ${unit} ${topic} ${missing.id} <video id>` }, null, 1));
   } else if (cmd === 'uploaded') {
     const it = items.find((i) => i.id === item);
     if (!it || !/^[\w-]{11}$/.test(videoId ?? '')) throw new Error('usage: uploaded <course> <unit> <topic> <longform|short-NN> <video id>');
-    if (Object.entries(record.items).some(([k, v]) => k !== item && v.youtube_id === videoId)) throw new Error(`${videoId} is another item of this pack`);
+    if (Object.entries(record.items).some(([k, v]) => k !== item && v.youtube_id === videoId) || (record.withdrawn ?? []).some((w) => w.youtube_id === videoId)) throw new Error(`${videoId} is another or a withdrawn item of this pack`);
     const { videoFacts } = await import('../youtube.mjs');
     const why = uploadProblem(await videoFacts(videoId), it); if (why) throw new Error(`${item} is not recorded: ${why}`);
     record.items[item] = { youtube_id: videoId, uploaded_at: new Date().toISOString() }; save(); console.log(`recorded ${item}: ${videoId}, private`);

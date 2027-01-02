@@ -57,7 +57,7 @@ export function derive({ spec, media, has, read, list }) {
   const made = list(join(media, 'shorts')).length;
   if (!hl.length) set('shorts', 'todo', '', `node scripts/media/pack/highlights.mjs <words.json> --script ${join(spec, 'script.md')} --out ${join(spec, 'highlights.json')}`);
   else if (!approved.length) set('shorts', 'waiting-owner', `${hl.length} candidates, none approved`, 'approve Shorts on /app/admin/content-packs or set "approved": true in highlights.json');
-  else set('shorts', made >= approved.length ? 'done' : 'in-progress', `${made}/${approved.length} Shorts made`, 'reframe or Gemini pack-short, then frame.mjs, into shorts/short-NN.mp4');
+  else set('shorts', made >= approved.length ? 'done' : 'in-progress', `${made}/${approved.length} Shorts made`, 'shorts-check.mjs plan, then reframe or Gemini pack-short, then frame.mjs, into shorts/short-NN.mp4; then shorts-check.mjs run');
   const statics = ['deck.pdf', 'mindmap.webp', 'infographic.webp'].filter((f) => has(join(ROOT, 'static', 'studio', t.course || 'x', `unit-${pad2(t.unit)}`, `topic-${pad2(t.topic)}`, f.replace('.', '.en.'))));
   set('static', statics.length === 3 ? 'done' : statics.length ? 'in-progress' : 'todo', `${statics.length}/3 static assets placed`, 'optimise deck PDF, mind map and infographic into static/studio/<course>/unit-NN/topic-NN/*.en.*');
   const meta = read(join(spec, 'metadata.json'));
