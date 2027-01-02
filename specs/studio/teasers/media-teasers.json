@@ -6426,6 +6426,114 @@
       "by": "claude",
       "notes": "Woman narrator: median voice pitch about 267 Hz (quartiles 235 to 308), against about 148 to 235 for the male takes of shots 1, 2, 6, 8, 9. Picture (male lecturer, plain green card, blank board, no text) and transcript (1.0) pass. The visual asks for a man voice but recipe teaser@5 prompt.voice_over asks for a woman narrator and wins. One retake left; do not use it, or shots 4 and 7, until that wording changes. Pitch measured, not heard."
      }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2027-01-02T03:06:57.260Z",
+     "artifact_id": "fb1cef18-2d6f-4e55-9068-a6cc8759eed6",
+     "media_id": "fb1cef18-2d6f-4e55-9068-a6cc8759eed6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-4-t2.mp4",
+     "sha256": "ae9f4677ed3984f1575d2a508e32f078ceb7c773972f092009b1ee0ed268cd3c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تیسرا سٹیپ لا کے بعد مجزوم فعل ہو تو منع جیسے کہ لا تعلم مرفوض ہو تو",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable STOP lettering on the red card in all three frames (a drawn octagonal stop sign); otherwise correct male lecturer, dress, classroom, male voice about 188 Hz, speech matches the line. Second take with the same card wording in a row came back lettered."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 3,
+     "at": "2027-01-02T03:13:23.226Z",
+     "artifact_id": "d5970579-2e26-41df-845b-e4d6379479f4",
+     "media_id": "d5970579-2e26-41df-845b-e4d6379479f4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-5-t3.mp4",
+     "sha256": "3adc02e9bbc985968727341a5e61952349a21108acc2374094ea536a59b2a28f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا سٹیپ مرفو ہو تو نفی جیسے کہ لا یعلوم وہ نہیں جانتا یہ خبر ہے حکم نہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "3-frame strip clean: male lecturer in dark green kurta and cream waistcoat holds a plain green card, blank green blackboard, no text, overlay, map or flag; speech matches the line (QG2 1.0); male voice about 208 Hz median (q1 188)."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 2,
+     "at": "2027-01-02T03:19:40.703Z",
+     "artifact_id": "d2cdd04a-1ed7-40be-90b7-fa18b2e23e87",
+     "media_id": "d2cdd04a-1ed7-40be-90b7-fa18b2e23e87",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-7-t2.mp4",
+     "sha256": "65af5dc4b1308d4e14a85beda939cec2bc9d58a03e2cbd747814d132df8a844d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی ہر لا کو منع سمجھنا جیسے کہ لا یعلوم کو مت جانو کہنا خبر حکم بن گئی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Woman narrator (median pitch about 244 Hz, q3 296), drawn camera interface (viewfinder corner brackets and small UI marks in frames 2 and 3), and the lecturer in frames 2 and 3 is an older clean-shaven man instead of the scripted young lecturer. Speech matches the line."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 3,
+     "at": "2027-01-02T03:27:56.773Z",
+     "artifact_id": "2c63c6c9-d7b7-41ff-a964-3d167d84dea6",
+     "media_id": "2c63c6c9-d7b7-41ff-a964-3d167d84dea6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-7-t3.mp4",
+     "sha256": "d13aa593575f22e92fb00d23f9e55d724128a019e99bdebe8b60413f71d915fa",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی ہر لا کو منع سمجھنا جیسے کہ لا یعلوم کو مت جانو کہنا خبر حکم بن گئی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "3-frame strip clean: whip-pan from a student raising a plain red card (blurred) to the male lecturer in dark green kurta and cream waistcoat holding a plain green card, blank green board, no text, overlay, map or flag; male voice about 173 Hz median; speech matches the line (QG2 1.0). Note: in the last two frames the lecturer appears to speak on camera though the script said mouth closed, voice-over; owner to check at spot-check."
+     }
     }
    ],
    "history": [
