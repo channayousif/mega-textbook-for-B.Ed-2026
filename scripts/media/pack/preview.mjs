@@ -19,6 +19,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, mediaDir, specDir } from './paths.mjs';
 import { derive, nextStep, view } from './pack.mjs';
+import { packProblems } from './shorts-check.mjs';
 
 const BUCKET = 'lecture-previews';
 const MAX_BYTES = 80 * 1024 * 1024;
@@ -43,10 +44,16 @@ export function previewOf(course, unit, topic, { store = json(FILE()), files = p
   return p && p.signature === signature(files) && p.meta === metaSha(meta) ? { digest: p.digest, videos: p.videos } : null;
 }
 
+/** Where the copies go. The tick passes it in the environment, as for decisions-sync; the crew's checkout has no .env.local. */
+export function storageAccess(env = process.env, file = join(ROOT, '.env.local')) {
+  const local = existsSync(file) ? Object.fromEntries(readFileSync(file, 'utf8').split('\n').map((l) => l.match(/^([A-Z_]+)=(.*)$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^"|"$/g, '')])) : {};
+  const url = env.SUPABASE_URL || env.DOCUSAURUS_SUPABASE_URL || local.DOCUSAURUS_SUPABASE_URL; const key = env.SUPABASE_SERVICE_ROLE_KEY || local.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) throw new Error('no SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY, in the environment or .env.local');
+  return { url, key };
+}
+
 function client() {
-  const env = Object.fromEntries(readFileSync(join(ROOT, '.env.local'), 'utf8').split('\n').map((l) => l.match(/^([A-Z_]+)=(.*)$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^"|"$/g, '')]));
-  const url = env.DOCUSAURUS_SUPABASE_URL; const key = env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!url || !key) throw new Error('.env.local needs DOCUSAURUS_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY');
+  const { url, key } = storageAccess();
   const call = async (method, path, body, type) => {
     const res = await fetch(`${url}/storage/v1/object/${BUCKET}${path}`, { method, headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': type, 'x-upsert': 'true' }, body });
     if (!res.ok) throw new Error(`${method} preview: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
@@ -79,7 +86,8 @@ async function next() {
   const save = () => { writeFileSync(`${FILE()}.tmp`, `${JSON.stringify(store, null, 1)}\n`, { mode: 0o600 }); renameSync(`${FILE()}.tmp`, FILE()); };
   const refs = new Set(waiting.map((p) => packRef(p.course, p.unit, p.topic)));
   const gone = Object.keys(store).filter((k) => !refs.has(k));
-  const todo = waiting.find((p) => packFiles(p.course, p.unit, p.topic).length && !previewOf(p.course, p.unit, p.topic, { store }));
+  const todo = waiting.find((p) => packFiles(p.course, p.unit, p.topic).length && !previewOf(p.course, p.unit, p.topic, { store })
+    && !packProblems(p.course, p.unit, p.topic).length); // a pack with known faults goes back to work first
   if (!gone.length && !todo) return;
   const api = client();
   for (const k of gone) { await api.remove(store[k].videos.map((v) => v.path)); delete store[k]; save(); console.log(`${k}: decided, its copies are deleted`); }

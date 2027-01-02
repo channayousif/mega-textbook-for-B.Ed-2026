@@ -511,6 +511,12 @@ export function packNeeds(packs, approvals = {}, nowMs = Date.now()) {
       else if (phase !== 'done') jobs.push({ ...base, progress: phase === 'rework' ? `${progress}|${d.at}` : progress, stage: 'pack_finish', step: phase, ...(phase === 'upload' ? {} : { ownerGate: d }) });
       continue;
     }
+    // A finished pack with faults a script can see goes back to work, whatever was decided on it, and is not shown to the owner.
+    if (open.stage === 'qa' && p.problems?.length) {
+      const d = approvals.packs?.[packKey(p.course, p.unit, p.topic)]; const back = d?.gate === 'qa' && d.verdict === 'reject' ? d : null;
+      jobs.push({ ...base, progress: `${packProgress(p, back)}|faults:${p.problems.join(';')}`.slice(0, 900), stage: 'pack_make', step: 'fix', problems: p.problems.slice(0, 30), ...(back ? { ownerGate: back } : {}) });
+      continue;
+    }
     // The final check is a gate too: on the videos the page shows (preview.mjs), not on one file in git.
     if (open.status === 'waiting-owner' || ['qa', 'learn'].includes(open.stage) || (open.stage === 'publish' && !p.hasLinks)) {
       const gate = open.stage === 'qa' ? 'qa' : open.status === 'waiting-owner' ? PACK_GATE_OF[open.stage] : null;
@@ -574,7 +580,7 @@ function ownerGateLines(j, ref) {
   const by = auto ? `"crew auto-accept under ${RULING} (${String(d.at).slice(0, 10)})"` : `"curriculum owner (${d.via} ${String(d.at).slice(0, 10)})"`;
   const spec = `specs/studio/packs/${j.course.toLowerCase()}/unit-${String(j.unit).padStart(2, '0')}/topic-${String(j.topic).padStart(2, '0')}`;
   if (d.gate === 'qa') return d.verdict === 'reject'
-    ? `The owner watched the finished pack and sent it BACK (${d.via}, ${d.at}) with this note: "${d.note}". Fix what the note names and nothing else: remake the lesson or the Short it is about from the existing renders where you can, keep the approved script and cut points, and check the metadata again. Then stop: the crew puts the new videos on the page for another check. Ignore any later step \`pack.mjs status\` names. `
+    ? `The owner watched the finished pack and sent it BACK (${d.via}, ${d.at}) with this note: "${d.note}". Fix what the note names and nothing else: remake the lesson or the Short it is about from the existing renders where you can, keep the approved script and the lesson's cut points, and check the metadata again. A Short's times come only from \`node scripts/media/pack/shorts-check.mjs ranges ${ref}\`, and \`shorts-check.mjs run ${ref}\` must pass at the end. Then stop: the crew puts the new videos on the page for another check. Ignore any later step \`pack.mjs status\` names. `
     : `The owner watched the finished pack and APPROVED it (${d.via}, ${d.at}). Record exactly that, which is the owner's and not yours: \`node scripts/media/pack/preview.mjs pass ${ref} --sha ${d.sha} --by ${by}\`. If it refuses, change nothing and print one CREW-HANDOFF line with its reason. Then stop: upload and publish nothing. `;
   const check = `First check that the sha256 of \`${spec}/${PACK_GATE_FILE[d.gate]}\` is ${d.sha}; if it is not, the file changed after the owner decided: change nothing for this gate, stop and print one CREW-HANDOFF line saying so.`;
   if (d.verdict === 'reject') return `The owner REJECTED the ${d.gate === 'cuts' ? 'cut points' : d.gate} of this pack (${d.via}, ${d.at}) with this note: "${d.note}". ${check} Then revise it to meet the note (the script with specs/studio/prompts/pack/script.md; cut points with \`debrand.mjs detect\` or \`confirm\` options only after the owner says which; Shorts by re-ranking with \`highlights.mjs\`), leave it waiting for the owner again, and stop. `;
@@ -591,8 +597,21 @@ function packUploadTask(j, ref) {
   return `Upload the videos of the content pack ${j.course} Unit ${j.unit} Topic ${j.topic} to YouTube, all PRIVATE. The owner watched and approved these files. Repeat until it says every video is uploaded or a hold stops you: run \`node scripts/media/pack/publish.mjs next ${ref}\`; it prints the item, its \`key\`, the file and the exact \`upload_video\` fields. Use them unchanged, on the channel UC7cQfkGkdNABCiyjmV5ZaFQ, with the printed \`key\` as the item key. For the lesson also set the printed \`thumbnail\` with \`update_video\` in the same step, after looking at it: no cut-off words, no covered face. Then record it with the \`then\` command, which checks the video on YouTube; if it refuses, put right what it names and run it again. ${PACE_UPLOAD} ${NEVER_PUBLIC} Commit \`uploads.json\` and your PHR.`;
 }
 
+/** Putting right a finished pack whose Shorts or sound fail shorts-check.mjs, with the owner's note when there is one. */
+function packFixTask(j, ref) {
+  const d = j.ownerGate; const C = `node scripts/media/pack/shorts-check.mjs`;
+  const c = j.course.toLowerCase(); const dir = `packs/${c}/unit-${String(j.unit).padStart(2, '0')}/topic-${String(j.topic).padStart(2, '0')}`;
+  return `${d ? `The owner watched the finished pack ${j.course} Unit ${j.unit} Topic ${j.topic} and sent it BACK (${d.via}, ${d.at}) with this note: "${d.note}". ` : ''}Put right the videos of the content pack ${j.course} Unit ${j.unit} Topic ${j.topic} (studio-pack skill, stage 7). The check found:\n${j.problems.map((x) => `- ${x}`).join('\n')}\n`
+    + `Work in this order. (1) If \`~/studio-media/${dir}/longform.en.words.json\` is missing, or a problem says the lesson has no transcript or no full stops, run \`node scripts/media/pack/captions.mjs ~/studio-media/${dir}/longform.mp4 --lang en --out-dir ~/studio-media/${dir}\`. `
+    + `If a problem says the voice is ahead of the picture or cannot be made out, first put the narration's own sound back: \`ffmpeg -y -i longform.gemini.mp4 -i narration.mp4 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k longform.synced.mp4\` in that folder, then \`node scripts/media/pack/frame.mjs longform.synced.mp4 --out longform.mp4\`, then the transcript; every Short was cut from the wrong sound, so make all of them again. `
+    + `(2) For each Short that is named, choose its range from \`${C} ranges ${ref} --from <s> --to <s>\`; never type a time of your own. Read the whole range: one idea that somebody who has not seen the lesson understands from the first sentence, and that is finished in the last one. In \`highlights.json\` set \`start\`, \`end\`, \`duration\`, \`text\` and \`idea\` (one sentence: what this Short teaches), and make \`hook\` say what the Short really delivers. Two Shorts never share an idea; where no range is left for one, set it to \`"approved": false\` with the reason in \`reasons\`, delete its \`shorts/short-NN.mp4\`, and name it in your handoff. Put the same \`start\`, \`end\` and \`hook\` in \`metadata.json\`. Run \`${C} plan ${ref}\` until it is clean, before you make anything. `
+    + `(3) Make only the named Shorts again, from the lesson's narration at exactly those times, as in stage 7, ending with \`frame.mjs\`, which now keeps the sound from clipping. Do not render a Short again that no problem names, unless the owner's note does. One named only for a missing \`idea\`, its times in the metadata or a missing check is not made again when its range stays. For a sound problem alone run only \`frame.mjs\` again on the file before it (\`longform.synced.mp4\` when there is one, else \`longform.gemini.mp4\`, for the lesson; the base render for a Short). A lesson that \`uploads.json\` lists is on YouTube: never change it. `
+    + `(4) Run \`${C} run ${ref}\` and \`node scripts/media/pack/metadata.mjs check\`; repeat until both are clean. Then stop: the crew shows the new videos to the owner. Never write \`shorts-check.json\` or \`qa.json\` by hand, change the script, or upload anything. If a producer holds, commit what you have, print \`MEDIA-HOLD: quota until <the next allowed time, ISO> - <channel> <reason>\` and one CREW-HANDOFF line, and stop. Run every long step in the foreground and wait for it. Commit the pack's text files and your PHR. ${NEVER_PUBLIC}`;
+}
+
 function packTask(j) {
   const ref = `${j.course.toLowerCase()} ${j.unit} ${j.topic}`;
+  if (j.step === 'fix') return packFixTask(j, ref);
   if (j.step === 'upload') return packUploadTask(j, ref);
   if (['release', 'rework'].includes(j.step) && j.ownerGate?.gate === 'publish') return `${ownerGateLines(j, ref)}${NEVER_PUBLIC.replace('Never make', 'Apart from that one command, never make')}`;
   const phase = { pack_prep: 'intake, angle and the script draft', pack_make: 'the NotebookLM pack, the long-form lesson and the Shorts', pack_finish: 'static assets, metadata and the site embed' }[j.stage];

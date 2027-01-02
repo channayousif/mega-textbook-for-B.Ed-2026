@@ -22,6 +22,9 @@ const bin = (t) => (process.env.FFMPEG_DIR ? join(process.env.FFMPEG_DIR, t) : t
 export const LOGO = join(ROOT, 'static', 'img', 'kit', 'horizontal-color.svg');
 export const PAPER = '#f8f5ef';
 export const TEAL = '#123e43';
+// loudnorm's own peak limit does not survive the AAC encode (EFMP-301 4.1 Short 7 left here at +3.4 dB, 2026-12-13), so a
+// real limiter follows it, at 192 kHz to catch the peaks between samples.
+export const SOUND_CHAIN = 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=192000,alimiter=limit=0.708:level=false:attack=2:release=50,aresample=48000';
 export const DEFAULT_CLOSER = 'Free notes, slides and mind map: textbook.com.pk';
 
 /** Logo bug geometry for a frame size: width about 13% of the short side doubled, margin 3%. Pure. */
@@ -68,7 +71,7 @@ export async function frame(input, { out, closer = DEFAULT_CLOSER, closerSeconds
       steps.push(`[2:v]scale=${w}:${h},format=yuv420p,setsar=1[c]`, `[0:a]aresample=48000[a0]`, `[v0]setsar=1[v1]`, `[v1][a0][c][3:a]concat=n=2:v=1:a=1[vc][ac]`);
       vOut = '[vc]'; aOut = '[ac]';
     }
-    steps.push(`${aOut}loudnorm=I=-14:TP=-1.5:LRA=11[aout]`);
+    steps.push(`${aOut}${SOUND_CHAIN}[aout]`);
     args.push('-filter_complex', steps.join(';'), '-map', vOut, '-map', '[aout]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', out);
     const r = await runEncode(args, { durationS });
     return { out, w, h, where: r.wallMin ? 'kaggle' : 'local' };
