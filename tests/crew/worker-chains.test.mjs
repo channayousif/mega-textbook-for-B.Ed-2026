@@ -57,6 +57,7 @@ test('2026-W49 M1: the distill and owner-gated maintenance chains end with claud
     'maint_adr': ['claude', 'agy_claude', 'codex', 'agy', 'qwen', 'claude_crew'],
     'maint_skill': ['claude', 'agy_claude', 'codex', 'qwen', 'claude_crew'],
     'maint_review': ['agy', 'agy2', 'codex', 'claude', 'agy_claude', 'agy2_claude', 'claude_crew', 'qwen'],
+    'triage': ['claude', 'codex', 'claude_crew', 'qwen'],
     // Independent review of non-crew PRs for the reviewer account: never the anthropic family.
     'pr_review': ['agy', 'agy2', 'codex'],
   };

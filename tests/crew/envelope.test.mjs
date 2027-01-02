@@ -37,7 +37,7 @@ test('corpus stages are observed, not enforced; open stages are unchecked', () =
 test('finishSuccess enforces before pushing and only logs observed files', () => {
   const src = readFileSync(new URL('../../scripts/crew/crew.mjs', import.meta.url), 'utf8');
   const fn = src.slice(src.indexOf('function finishSuccess('));
-  const at = fn.indexOf('envelopeOutside(j, ownWork(produced, branchDiff))');
+  const at = fn.indexOf('envelopeOutside(looked || j, ownWork(produced, branchDiff))');
   assert.ok(at > 0 && at < fn.indexOf('crewPush('), 'the envelope runs before the push');
   assert.match(fn, /env\.mode === 'enforce' && env\.files\.length\) return \{ ok: false, why: envelopeWhy/);
   assert.match(fn, /env\.mode === 'observe' && env\.files\.length\) log\(board, j/);

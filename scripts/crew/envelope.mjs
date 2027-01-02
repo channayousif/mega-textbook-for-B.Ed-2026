@@ -6,6 +6,7 @@
  * - enforce: stages whose scope is exact (media, packs, Study Studio, teasers, social, the daily
  *   intelligence note, the maintenance survey). A file outside it fails the job, which then
  *   gets the list back as feedback ("revert these").
+ *   The daily look (triage) may change scripts, tests and skills, but not what approves, publishes or gates.
  * - observe: corpus stages, which legitimately touch shared files (glossary, registries). Files
  *   outside the course are only logged on the job, to learn the real envelope before enforcing it.
  * - none: everything else (fix, salvage, maintenance tasks, batches), which may touch anything
@@ -22,7 +23,11 @@ const ALWAYS = [/^history\/prompts\//, /^\.crew\//, /^node_modules/];
 const TEASER_STAGES = ['teaser_script', 'teaser_clips', 'media_assemble', 'media_publish'];
 const CORPUS_STAGES = ['author', 'repair_en', 'translate', 'figures', 'illustrate', 'plan_illustrations', 'refresh_figures', 'flashcards', 'slides'];
 
-/** The envelope of a job: { mode: 'enforce'|'observe', allow: RegExp[] } or null (unchecked). */
+/** What the daily look may never change: gates, approvals, merging, publishing, pacing and its own limits. */
+const TRIAGE_DENY = [/^scripts\/lib\/gates\.mjs$/, /^scripts\/check-/, /^scripts\/(prepare-gate-evidence|review-evidence)\.mjs$/, /^scripts\/deploy/,
+  /^scripts\/crew\/(crew|envelope|triage|gate-ramp|reviewer|signoff-sync|decisions-sync|owner-queue|weekly|stops|maintenance|maintjobs|brief)\.mjs$/, /^scripts\/media\/(youtube|pacing|actions)\.mjs$/];
+
+/** The envelope of a job: { mode: 'enforce'|'observe', allow: RegExp[], deny?: RegExp[] } or null (unchecked). */
 export function envelopeOf(j) {
   const c = String(j.course || '').toLowerCase();
   const u = pad2(j.unit);
@@ -46,6 +51,7 @@ export function envelopeOf(j) {
       ...(j.stage === 'media_publish' ? [/^specs\/studio\/teaser-stats\.json$/] : []),
     ] };
   }
+  if (j.stage === 'triage') return { mode: 'enforce', deny: TRIAGE_DENY, allow: [/^scripts\//, /^tests\//, /^\.claude\/skills\//, ...(j.targetKind === 'short' ? [/^specs\/studio\/teasers\/media-teasers\.json$/] : [])] };
   if (j.stage === 'social_roundup') return { mode: 'enforce', allow: [/^specs\/social\/updates\.json$/] };
   if (j.stage === 'intel_distill') return { mode: 'enforce', allow: [/^specs\/intelligence\//] };
   if (j.stage === 'maint_survey' && j.week) return { mode: 'enforce', allow: [new RegExp(`^specs/maintenance/${esc(j.week)}/`)] };
@@ -57,7 +63,7 @@ export function envelopeOf(j) {
 export function outside(j, files) {
   const env = envelopeOf(j);
   if (!env) return { mode: null, files: [] };
-  const bad = files.filter((f) => f && !ALWAYS.some((re) => re.test(f)) && !env.allow.some((re) => re.test(f)));
+  const bad = files.filter((f) => f && !ALWAYS.some((re) => re.test(f)) && (!env.allow.some((re) => re.test(f)) || env.deny?.some((re) => re.test(f))));
   return { mode: env.mode, files: bad };
 }
 

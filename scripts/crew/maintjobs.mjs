@@ -8,7 +8,7 @@ import { ACTIVE, now } from './state.mjs';
 import { parseTasks } from './maintenance.mjs';
 
 /** Maintenance work that ships as its own reviewed PR, never in the hourly content batch. */
-export const OWN_PR = new Set(['maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill']);
+export const OWN_PR = new Set(['maint_refactor', 'maint_docs', 'maint_adr', 'maint_skill', 'triage']);
 /** Review rounds a maintenance PR gets before the lead is asked. */
 export const MAX_REVIEWS = 3;
 

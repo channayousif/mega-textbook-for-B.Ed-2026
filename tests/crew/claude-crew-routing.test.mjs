@@ -7,7 +7,7 @@ import { CLAUDE_CREW_FULL, CLAUDE_CREW_LIGHT, QWEN_ROUTING, WORKERS, claudeCrewR
 // The judgement set is QWEN_ROUTING's max tier, so both workers agree on what counts as judgement work.
 const COMPLEX = ['author', 'salvage', 'review_en', 'review_ur', 'translate', 'figures', 'refresh_figures',
   'plan_illustrations', 'teaser_script', 'teaser_clips', 'studio_media', 'audio_overview', 'pack_prep', 'pack_make',
-  'intel_distill', 'maint_survey', 'maint_refactor', 'maint_adr', 'maint_review'];
+  'intel_distill', 'maint_survey', 'maint_refactor', 'maint_adr', 'maint_review', 'triage'];
 const LIGHT = ['repair_en', 'fix', 'flashcards', 'slides', 'media_assemble', 'media_publish',
   'studio_publish', 'social_roundup', 'maint_docs', 'maint_skill', 'pack_finish', 'illustrate'];
 

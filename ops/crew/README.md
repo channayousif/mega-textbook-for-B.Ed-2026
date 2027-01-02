@@ -298,6 +298,12 @@ filled in for its next chosen group on the davinci desktop, and the owner gets a
 `crew group done` or `crew group skip <why>`. Nothing more is prepared while one waits, after a Facebook warning (`crew group resume`) or
 under `crew stop social`. Group names stay in the private list: never in a message, a log or git.
 
+**Daily look** (`scripts/crew/triage.mjs`, stage `triage`, D-2026-0125): from 10:00 PKT one worker looks at one stopped item, the oldest red job or
+blocked Short that no owner ruling holds. It fixes the cause in a PR of its own (reviewed by another model family; `scripts/` still needs the
+owner's word to merge), has the job retried once, or puts one question on the Decisions page. It cannot change gates, approvals, publishing
+code or its own limits, and in the Shorts ledger it may only lift that item's block. The same item is not looked at again for seven days
+unless the owner answers a question about it.
+
 **Reports** (`scripts/ops/reports.mjs`, run by `tick.sh`, Feature 042): the Shorts report and, once Google's key is on the host, the search
 report on Mondays from 10:00 PKT; each lecture 5, 10 and 31 days after publishing. A failed one is tried again the next day, three
 times in all, and its reason shows on the Processes page. `reports.json` in the state folder holds times and reasons only; the figures
