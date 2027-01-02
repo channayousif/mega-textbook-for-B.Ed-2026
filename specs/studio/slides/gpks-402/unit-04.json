@@ -1,0 +1,305 @@
+{
+  "course": "GPKS-402",
+  "unit": 4,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Governance, Fundamental Rights and Geography",
+    "ur": "حکمرانی، بنیادی حقوق اور جغرافیہ"
+  },
+  "subtitle": {
+    "en": "GPKS-402 Pakistan Studies, Unit 4",
+    "ur": "GPKS-402 پاکستان کا مطالعہ، یونٹ 4"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 4.1: How Pakistan is governed",
+        "ur": "موضوع 4.1: پاکستان پر حکومت کیسے ہوتی ہے"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "A federation",
+        "ur": "ایک وفاق"
+      },
+      "points": {
+        "en": [
+          "The Constitution divides power between the federal government and four provinces",
+          "Since 2010 provinces hold most powers not on the Federal List, including school education",
+          "The Council of Common Interests helps the centre and provinces settle shared matters",
+          "The National Finance Commission advises on sharing federal tax money"
+        ],
+        "ur": [
+          "آئین اختیارات کو وفاقی حکومت اور چار صوبوں کے درمیان تقسیم کرتا ہے",
+          "2010 سے وفاقی فہرست سے باہر کے زیادہ تر اختیارات صوبوں کے پاس ہیں، بشمول اسکول کی تعلیم",
+          "مشترکہ مفادات کونسل مرکز اور صوبوں کو مشترکہ معاملات طے کرنے میں مدد دیتی ہے",
+          "قومی مالیاتی کمیشن وفاقی ٹیکس کی رقم کی تقسیم پر سفارش دیتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "Three branches of government",
+        "ur": "حکومت کے تین شعبے"
+      },
+      "figure": "/img/figures/gpks-402/unit-04/fig-U4-1",
+      "caption": {
+        "en": "Legislature, executive and judiciary, with the same pattern in a province.",
+        "ur": "مقننہ، انتظامیہ اور عدلیہ؛ یہی ڈھانچہ صوبے میں بھی ہے۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Making, running and judging",
+        "ur": "قانون سازی، انتظام اور انصاف"
+      },
+      "points": {
+        "en": [
+          "The National Assembly and Senate make laws and control the government",
+          "The Prime Minister and Cabinet carry out the laws",
+          "The President is Head of State and mostly acts on advice",
+          "The courts interpret the law and settle disputes",
+          "Each branch can check the others"
+        ],
+        "ur": [
+          "قومی اسمبلی اور سینیٹ قانون بناتی ہیں اور حکومت پر اختیار رکھتی ہیں",
+          "وزیرِ اعظم اور کابینہ قوانین پر عمل درآمد کرتے ہیں",
+          "صدر سربراہِ مملکت ہے اور زیادہ تر مشورے پر عمل کرتا ہے",
+          "عدالتیں قانون کی تشریح کرتی ہیں اور تنازعات کا فیصلہ کرتی ہیں",
+          "ہر شعبہ دوسروں کی نگرانی کر سکتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "Civil-military relations",
+        "ur": "سول ملٹری تعلقات"
+      },
+      "points": {
+        "en": [
+          "The Constitution places the Armed Forces under the elected government's direction",
+          "Pakistan has had about 32 years of military rule, but not military rule always",
+          "Chief causes: weak civilian institutions and a strong sense of insecurity",
+          "Results include broken constitutions and weaker institutions",
+          "Study it calmly, with dates, articles and historians' views"
+        ],
+        "ur": [
+          "آئین مسلح افواج کو منتخب حکومت کی ہدایت کے تحت رکھتا ہے",
+          "پاکستان نے تقریباً 32 سال فوجی حکمرانی دیکھی، لیکن ہمیشہ فوج کی حکومت نہیں رہی",
+          "اہم اسباب: کمزور سول ادارے اور عدم تحفظ کا شدید احساس",
+          "نتائج میں آئینوں کا ٹوٹنا اور اداروں کی کمزوری شامل ہیں",
+          "اسے تحمل سے پڑھیں: تاریخیں، آرٹیکل اور مؤرخین کی آرا"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 4.2: Rights, principles and citizens",
+        "ur": "موضوع 4.2: حقوق، اصول اور شہری"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Fundamental rights",
+        "ur": "بنیادی حقوق"
+      },
+      "points": {
+        "en": [
+          "Articles 8 to 28 guarantee rights such as security, fair trial, speech and religion",
+          "Article 8 makes any law that conflicts with these rights void",
+          "Since 2010, children aged 5 to 16 have a right to free, compulsory education",
+          "Many freedoms have reasonable limits, which must be set by law"
+        ],
+        "ur": [
+          "آرٹیکل 8 تا 28 تحفظ، منصفانہ سماعت، تقریر اور مذہب جیسے حقوق کی ضمانت دیتے ہیں",
+          "آرٹیکل 8 ان حقوق سے متصادم ہر قانون کو کالعدم قرار دیتا ہے",
+          "2010 سے 5 سے 16 سال کے بچوں کو مفت اور لازمی تعلیم کا حق حاصل ہے",
+          "کئی آزادیوں پر معقول پابندیاں ہیں، جو قانون کے ذریعے ہی لگ سکتی ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "The route to a remedy",
+        "ur": "داد رسی کا راستہ"
+      },
+      "figure": "/img/figures/gpks-402/unit-04/fig-U4-5",
+      "caption": {
+        "en": "Record, complain, then go to the ombudsman or to court.",
+        "ur": "واقعہ درج کریں، شکایت کریں، پھر محتسب یا عدالت سے رجوع کریں۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "Principles of policy",
+        "ur": "حکمتِ عملی کے اصول"
+      },
+      "points": {
+        "en": [
+          "Articles 29 to 40 set goals the State must work towards",
+          "Courts cannot enforce these principles directly",
+          "A principle can grow into an enforceable right",
+          "Education moved from a principle in 1973 to a right in 2010"
+        ],
+        "ur": [
+          "آرٹیکل 29 تا 40 وہ مقاصد بتاتے ہیں جن کے لیے ریاست کو کام کرنا ہے",
+          "عدالتیں ان اصولوں کا براہِ راست نفاذ نہیں کر سکتیں",
+          "کوئی اصول قابلِ نفاذ حق بن سکتا ہے",
+          "تعلیم 1973 میں ایک اصول تھی اور 2010 میں حق بن گئی"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The role of citizens",
+        "ur": "شہریوں کا کردار"
+      },
+      "points": {
+        "en": [
+          "Citizens owe loyalty to the State and obedience to law",
+          "They vote and take part between elections",
+          "They seek information and hold officials to account",
+          "They respect the rights of others",
+          "They act lawfully and peacefully to solve a rights problem"
+        ],
+        "ur": [
+          "شہریوں پر ریاست سے وفاداری اور قانون کی اطاعت واجب ہے",
+          "وہ ووٹ دیتے ہیں اور انتخابات کے درمیان بھی حصہ لیتے ہیں",
+          "وہ معلومات حاصل کرتے ہیں اور عہدیداروں کا احتساب کرتے ہیں",
+          "وہ دوسروں کے حقوق کا احترام کرتے ہیں",
+          "حقوق کا مسئلہ حل کرنے کے لیے وہ قانونی اور پرامن طریقہ اپناتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 3,
+      "title": {
+        "en": "Topic 4.3: Geography, resources and location",
+        "ur": "موضوع 4.3: جغرافیہ، وسائل اور محلِ وقوع"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Five physical regions",
+        "ur": "پانچ طبعی خطے"
+      },
+      "points": {
+        "en": [
+          "Northern and western mountains, and the Potohar and Balochistan plateaus",
+          "The Indus Plain, where most people live",
+          "Deserts: Thal, Cholistan, Thar and Kharan, and a coastal belt",
+          "The Indus River system links the regions"
+        ],
+        "ur": [
+          "شمالی اور مغربی پہاڑ، اور پوٹھوہار اور بلوچستان کی سطح ہائے مرتفع",
+          "سندھ کا میدان، جہاں زیادہ تر لوگ رہتے ہیں",
+          "صحرا: تھل، چولستان، تھر اور خاران، اور ایک ساحلی پٹی",
+          "دریائے سندھ کا نظام ان خطوں کو جوڑتا ہے"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Climate and water",
+        "ur": "آب و ہوا اور پانی"
+      },
+      "points": {
+        "en": [
+          "The climate is mostly dry, with very hot summers on the plains",
+          "Winters in the north are long and cold",
+          "Most rain comes with the summer monsoon",
+          "The 2022 floods showed how climate and governance turn hazards into disasters"
+        ],
+        "ur": [
+          "آب و ہوا زیادہ تر خشک ہے اور میدانوں میں گرمیاں بہت شدید ہیں",
+          "شمال میں سردیاں طویل اور سخت ہوتی ہیں",
+          "زیادہ تر بارش گرمیوں کے مون سون سے ہوتی ہے",
+          "2022 کے سیلاب نے دکھایا کہ آب و ہوا اور حکمرانی خطرات کو آفات میں کیسے بدلتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 3,
+      "title": {
+        "en": "Natural resources",
+        "ur": "قدرتی وسائل"
+      },
+      "figure": "/img/figures/gpks-402/unit-04/fig-U4-7",
+      "caption": {
+        "en": "Agriculture, water, minerals and energy, and why they matter.",
+        "ur": "زراعت، پانی، معدنیات اور توانائی، اور ان کی اہمیت۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 3,
+      "title": {
+        "en": "Strategic location",
+        "ur": "تزویراتی محلِ وقوع"
+      },
+      "points": {
+        "en": [
+          "Pakistan lies between China, Central Asia, West Asia, India and the Arabian Sea",
+          "Its ports offer a short sea route for western China and Central Asia",
+          "Location brings opportunities, such as CPEC",
+          "It also brings challenges: security and fair sharing of benefits"
+        ],
+        "ur": [
+          "پاکستان چین، وسطی ایشیا، مغربی ایشیا، بھارت اور بحیرۂ عرب کے درمیان واقع ہے",
+          "اس کی بندرگاہیں مغربی چین اور وسطی ایشیا کو مختصر سمندری راستہ دیتی ہیں",
+          "محلِ وقوع سی پیک جیسے مواقع لاتا ہے",
+          "یہ مسائل بھی لاتا ہے: سلامتی اور فوائد کی منصفانہ تقسیم"
+        ]
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Unit 4 in short",
+        "ur": "یونٹ 4 کا خلاصہ"
+      },
+      "points": {
+        "en": [
+          "Pakistan is a federation whose three branches check one another",
+          "Fundamental rights are enforceable; principles of policy guide the State",
+          "Citizens hold rights and also owe duties",
+          "The land has five regions linked by the Indus",
+          "Geography sets many of the problems government must solve"
+        ],
+        "ur": [
+          "پاکستان ایک وفاق ہے جس کے تین شعبے ایک دوسرے کی نگرانی کرتے ہیں",
+          "بنیادی حقوق قابلِ نفاذ ہیں؛ حکمتِ عملی کے اصول ریاست کی رہنمائی کرتے ہیں",
+          "شہریوں کے حقوق بھی ہیں اور فرائض بھی",
+          "زمین کے پانچ خطے ہیں جنہیں دریائے سندھ جوڑتا ہے",
+          "جغرافیہ بہت سے ایسے مسائل طے کرتا ہے جو حکومت کو حل کرنے ہوتے ہیں"
+        ]
+      }
+    }
+  ]
+}
