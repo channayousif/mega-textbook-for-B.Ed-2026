@@ -2360,7 +2360,7 @@
    "id": "2027-01-01-feature",
    "kind": "feature",
    "date": "2027-01-01",
-   "state": "drafted",
+   "state": "posted",
    "headline": {
     "en": "Platform update",
     "ur": "پلیٹ فارم اپ ڈیٹ"
@@ -2388,7 +2388,154 @@
    "collected_at": "2027-01-01T10:03:29.370Z",
    "since": "2026-12-28T10:08:00.567Z",
    "card": "~/studio-media/social/2027-01-01-feature.jpg",
-   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-01-feature.jpg"
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-01-feature.jpg",
+   "approved": {
+    "by": "owner",
+    "at": "2027-01-01T10:28:02.045Z",
+    "via": "web"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122122479891545614",
+     "url": "https://www.facebook.com/1404300426106517_122122479891545614",
+     "at": "2027-01-01T10:34:07.899Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18029095919957986",
+     "url": "https://www.instagram.com/p/DhpmRcYjKBS/",
+     "at": "2027-01-01T10:34:07.899Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7544712557572472832",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7544712557572472832/",
+     "at": "2027-01-01T10:34:07.899Z"
+    }
+   }
+  },
+  {
+   "id": "2027-01-02-content",
+   "kind": "content",
+   "date": "2027-01-02",
+   "state": "posted",
+   "headline": {
+    "en": "New on textbook.com.pk",
+    "ur": "نیا مواد"
+   },
+   "highlights": [
+    {
+     "type": "review",
+     "ids": [
+      "review:GUHQ-400:3:G3",
+      "review:GUHQ-400:4:G3"
+     ],
+     "card_en": "GUHQ-400 Fehm-e-Quran - II: 2 units reviewed",
+     "card_ur": "فہمِ قرآن - II (GUHQ-400): 2 یونٹوں کی نظرثانی مکمل",
+     "en": "2 units of GUHQ-400 Fehm-e-Quran - II have completed their review.",
+     "ur": "فہمِ قرآن - II (GUHQ-400) کے 2 یونٹوں کی نظرثانی مکمل ہو گئی ہے۔",
+     "link": "/semester-4/guhq-400/",
+     "date": "2027-01-02T12:09:18+05:00",
+     "needs_copy": false
+    }
+   ],
+   "more": 0,
+   "items": [
+    "review:GUHQ-400:3:G3",
+    "review:GUHQ-400:4:G3"
+   ],
+   "link": "/semester-4/guhq-400/",
+   "collected_at": "2027-01-02T10:02:48.717Z",
+   "since": "2027-01-01T10:03:29.370Z",
+   "card": "~/studio-media/social/2027-01-02-content.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-02-content.jpg",
+   "approved": {
+    "by": "auto",
+    "at": "2027-01-02T10:05:41.317Z"
+   },
+   "platforms": {
+    "facebook": {
+     "state": "posted",
+     "post_id": "1404300426106517_122122672983545614",
+     "url": "https://www.facebook.com/1404300426106517_122122672983545614",
+     "at": "2027-01-02T10:06:02.641Z"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_id": "18140183653738446",
+     "url": "https://www.instagram.com/p/DhsH1zDnpe6/",
+     "at": "2027-01-02T10:06:02.641Z"
+    },
+    "linkedin": {
+     "state": "posted",
+     "post_id": "urn:li:share:7545067876655767552",
+     "url": "https://www.linkedin.com/feed/update/urn:li:share:7545067876655767552/",
+     "at": "2027-01-02T10:06:02.641Z"
+    }
+   }
+  },
+  {
+   "id": "2027-01-02-feature",
+   "kind": "feature",
+   "date": "2027-01-02",
+   "state": "drafted",
+   "headline": {
+    "en": "Platform update",
+    "ur": "پلیٹ فارم اپ ڈیٹ"
+   },
+   "highlights": [
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1458"
+     ],
+     "en": "Admin page: after a final yes, a checked lesson pack can be published, one video a day.",
+     "ur": "ایڈمن صفحہ: آخری منظوری کے بعد جانچا ہوا lesson pack شائع ہو سکتا ہے، روز ایک ویڈیو۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1458,
+     "card_en": "Admin page: approved lesson packs publish one video a day",
+     "card_ur": "ایڈمن صفحہ: منظور شدہ سبق، روز ایک ویڈیو"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1457"
+     ],
+     "en": "Admin page: every item waiting for the owner's decision now has a way to answer it.",
+     "ur": "ایڈمن صفحہ: مالک کے فیصلے کے منتظر ہر کام کا جواب اب وہیں دیا جا سکتا ہے۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1457,
+     "card_en": "Admin page: answer every waiting item in one place",
+     "card_ur": "ایڈمن صفحہ: ہر منتظر کام کا جواب ایک جگہ"
+    },
+    {
+     "type": "feature",
+     "ids": [
+      "pr:1453"
+     ],
+     "en": "Admin page: the coming week's posts can now be approved together, with one yes.",
+     "ur": "ایڈمن صفحہ: آنے والے ہفتے کی پوسٹس اب ایک ہی بار میں منظور کی جا سکتی ہیں۔",
+     "link": "/",
+     "needs_copy": false,
+     "pr": 1453,
+     "card_en": "Admin page: one weekly yes for the coming week",
+     "card_ur": "ایڈمن صفحہ: ہفتے بھر کی ایک ہی منظوری"
+    }
+   ],
+   "more": 0,
+   "items": [
+    "pr:1458",
+    "pr:1457",
+    "pr:1453"
+   ],
+   "link": "/",
+   "collected_at": "2027-01-02T10:02:48.717Z",
+   "since": "2027-01-01T10:03:29.370Z",
+   "card": "~/studio-media/social/2027-01-02-feature.jpg",
+   "card_url": "https://api.textbook.com.pk/storage/v1/object/public/social-cards/2027-01-02-feature.jpg"
   }
  ]
 }

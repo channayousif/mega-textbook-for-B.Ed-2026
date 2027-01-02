@@ -70,6 +70,17 @@ test('clips go on after two rounds only when a take or the script changed', () =
   assert.equal(roundLoops(merged, need([1]), now), true); assert.equal(roundLoops(merged, need([1, 2]), now), false); assert.equal(roundLoops(merged, need([1], 'y'), now), false);
 });
 
+test('a Short goes on after two assembly rounds when its state moved, and a held one is tried again the next day', () => {
+  const need = (state) => teaserNeeds({ courses: [{ code: 'LICENCE-B' }], items: { 'licence-b-ur': { key: 'licence-b-ur', state } }, shaOf: () => 'x' }).jobs[0];
+  assert.equal(need('qa-pass').stage, 'media_assemble');
+  const today = new Date(now).toISOString(); const day = 24 * 3600e3;
+  assert.equal(roundLoops([{}, { readyAt: today }], need('qa-pass').progress, now), false, 'rounds from before progress was recorded do not stop it');
+  const merged = [{ progress: need('assembled').progress }, { progress: need('qa-pass').progress, readyAt: today }];
+  assert.equal(roundLoops(merged, need('uploaded-private').progress, now), false);
+  assert.equal(roundLoops(merged, need('qa-pass').progress, now), true, 'the same state on the same day is still a loop');
+  assert.equal(roundLoops(merged, need('qa-pass').progress, now + day), false);
+});
+
 test('the saved list keeps first dates, and a missing or old list is never "nothing"', () => {
   const file = join(dir, 'q.json');
   saveWaiting(queue(), { file, at: '2026-12-30T00:00:00Z' }); saveWaiting(queue(), { file, at: '2026-12-31T04:00:00Z' });

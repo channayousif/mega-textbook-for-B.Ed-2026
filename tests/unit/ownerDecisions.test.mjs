@@ -3,7 +3,7 @@
  * payloads and the copy-command preview (mirror of scripts/crew/owner-queue.mjs commandFor).
  */
 import { describe, it, expect } from 'vitest';
-import { filterLog, logPage, kindLabel, groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions, weekCards, weekPayload, approvedWeek, statusText, STATUS_TEXT } from '../../src/lib/ownerDecisions.ts';
+import { filterLog, logPage, kindLabel, groupCards, actionReady, payloadFor, commandPreview, noteFor, itemComments, minutesSince, latestDecisions, splitGroups, decidedElsewhere, optionText, weekCards, weekPayload, approvedWeek, statusText, STATUS_TEXT } from '../../src/lib/ownerDecisions.ts';
 
 const item = (over) => ({
   item_key: 'short:efmp-406-ur', kind: 'short', title: 'Private Short: EFMP-406 (ur)', summary: null,
@@ -171,5 +171,27 @@ describe('the weekly yes', () => {
     expect(approvedWeek([dec({})])).toBeNull();
     expect(statusText(w.rows[0])).toMatch(/^Planned for Monday,? 4 January, 17:00\./);
     expect(statusText(dec({}))).toBe(STATUS_TEXT.queued);
+  });
+});
+
+describe('what to act on and what is only shown', () => {
+  it('never mixes an item with nothing to press with the ones that ask', () => {
+    const qa = item({ item_key: 'pack-qa:geng-300-1-1', kind: 'pack_gate', actions: ['approve', 'reject'], details: { gate: 'qa' } });
+    const making = item({ item_key: 'pack-qa:geng-300-1-2', kind: 'pack_gate', actions: [], details: { gate: 'qa' } });
+    const g3 = item({ item_key: 'g3', kind: 'g3', actions: [], details: { count: 2 } });
+    const progress = item({ item_key: 'studio-progress:X#1', kind: 'studio_progress', actions: ['remake'], details: { items: [] } });
+    const { act, info } = splitGroups(groupCards([qa, making, g3, progress], []));
+    const keys = (gs) => gs.flatMap((g) => g.cards.map((c) => c.item.item_key)).sort();
+    expect(keys(act)).toEqual(['g3', 'pack-qa:geng-300-1-1']);
+    expect(keys(info)).toEqual(['pack-qa:geng-300-1-2', 'studio-progress:X#1']);
+    expect([decidedElsewhere(qa), decidedElsewhere(g3)]).toEqual([false, true]);
+  });
+  it('keeps a sent decision in view so it can be withdrawn', () => {
+    expect(splitGroups(groupCards([item({})], [dec({})])).act).toHaveLength(1);
+  });
+  it('previews the same commands the crew runs', () => {
+    const r = item({ item_key: 'ruling:gnas-301-3-k', kind: 'crew_question', actions: ['answer'], details: { course: 'GNAS-301', unit: 3, key: 'k', options: ['try-again', 'leave-out'] } });
+    expect(commandPreview('answer', { note: '', answer: 'leave-out' }, r)).toBe('crew answer-studio GNAS-301 3 k leave-out');
+    expect(optionText('leave-out')).toMatch(/^Leave it out/); expect(optionText('two-boys')).toBe('two boys');
   });
 });

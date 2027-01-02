@@ -1,0 +1,229 @@
+{
+  "course": "GPKS-402",
+  "unit": 1,
+  "note": "Feature 032 phase B. Every point restates the unit's topic summaries and explanations (EN and UR); no new claims. Outside every review manifest.",
+  "title": {
+    "en": "Introduction and Ideological Foundations",
+    "ur": "تعارف اور نظریاتی بنیادیں"
+  },
+  "subtitle": {
+    "en": "GPKS-402 Pakistan Studies, Unit 1",
+    "ur": "GPKS-402 پاکستان کا مطالعہ، یونٹ 1"
+  },
+  "slides": [
+    {
+      "kind": "section",
+      "topic": 1,
+      "title": {
+        "en": "Topic 1.1: What Pakistan Studies is, and why it matters",
+        "ur": "موضوع 1.1: پاکستان کا مطالعہ کیا ہے اور کیوں اہم ہے"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "One subject, many connected areas",
+        "ur": "ایک مضمون، کئی جڑے ہوئے شعبے"
+      },
+      "points": {
+        "en": [
+          "Pakistan Studies is the study of Pakistan as a whole",
+          "History and ideology, constitution and civics, geography and economy",
+          "Society and culture, foreign relations and contemporary issues",
+          "It is far more than history: these areas connect in every real place"
+        ],
+        "ur": [
+          "پاکستان کے مطالعہ میں پورے پاکستان کو پڑھا جاتا ہے",
+          "تاریخ اور نظریہ، آئین اور شہریت، جغرافیہ اور معیشت",
+          "معاشرہ اور ثقافت، خارجہ تعلقات اور عصرِ حاضر کے مسائل",
+          "یہ تاریخ سے کہیں وسیع ہے: ہر حقیقی جگہ میں یہ شعبے جڑے ہوتے ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 1,
+      "title": {
+        "en": "The areas of Pakistan Studies",
+        "ur": "پاکستان کے مطالعہ کے شعبے"
+      },
+      "figure": "/img/figures/gpks-402/unit-01/fig-U1-1",
+      "caption": {
+        "en": "The main areas of the subject and its purpose in teacher education.",
+        "ur": "مضمون کے اہم شعبے اور استاد کی تعلیم میں اس کا مقصد۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "National ideology and identity",
+        "ur": "قومی نظریہ اور شناخت"
+      },
+      "points": {
+        "en": [
+          "Ideology: shared ideas about why a nation exists and what it stands for",
+          "Identity: a shared sense of belonging",
+          "People hold layered identities; the Constitution protects both national and regional layers",
+          "The Ideology of Pakistan draws on Islam but is not the same as religion",
+          "It includes democracy, separate Muslim nationhood and equal citizenship for minorities"
+        ],
+        "ur": [
+          "نظریہ (ideology): قوم کیوں ہے اور کن اصولوں کی علمبردار ہے",
+          "شناخت (identity): تعلق کا مشترکہ احساس",
+          "لوگوں کی شناخت تہ دار ہے؛ آئین قومی اور علاقائی دونوں تہوں کی حفاظت کرتا ہے",
+          "پاکستان کے نظریے کی بنیاد اسلام سے ہے، مگر یہ مذہب ہی کا دوسرا نام نہیں",
+          "اس میں جمہوریت، مسلمانوں کی الگ قومیت اور اقلیتوں کی مساوی شہریت شامل ہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 1,
+      "title": {
+        "en": "What the subject asks of a teacher",
+        "ur": "مضمون استاد سے کیا تقاضا کرتا ہے"
+      },
+      "points": {
+        "en": [
+          "Accuracy: teach what the evidence shows",
+          "Fairness: every child in the class is a citizen of Pakistan",
+          "Connection: link the national story to pupils' own place",
+          "Thinking: pupils explain, compare and use evidence, not only memorise"
+        ],
+        "ur": [
+          "درستگی: وہ پڑھائیں جو ثبوت سے ظاہر ہو",
+          "انصاف: جماعت کا ہر بچہ پاکستان کا شہری ہے",
+          "تعلق: قومی کہانی کو طالب علموں کی اپنی جگہ سے جوڑیں",
+          "سوچنا: صرف رٹنا نہیں، وضاحت، موازنہ اور ثبوت کا استعمال"
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "topic": 2,
+      "title": {
+        "en": "Topic 1.2: The ideological foundations of Pakistan",
+        "ur": "موضوع 1.2: پاکستان کی نظریاتی بنیادیں"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The Two-Nation Theory",
+        "ur": "دو قومی نظریہ"
+      },
+      "points": {
+        "en": [
+          "It held that the Muslims of South Asia were a separate nation",
+          "It explains why Pakistan exists as a separate country",
+          "It is a claim about political nationhood",
+          "It does not claim that people of different faiths cannot live together"
+        ],
+        "ur": [
+          "اس کے مطابق جنوبی ایشیا کے مسلمان ایک الگ قوم تھے",
+          "یہ بتاتا ہے کہ پاکستان الگ ملک کے طور پر کیوں موجود ہے",
+          "یہ سیاسی قومیت کا دعویٰ ہے",
+          "یہ دعویٰ نہیں کہ مختلف مذاہب کے لوگ ساتھ نہیں رہ سکتے"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "How the idea grew",
+        "ur": "خیال کیسے پروان چڑھا"
+      },
+      "figure": "/img/figures/gpks-402/unit-01/fig-U1-3",
+      "caption": {
+        "en": "From the reform era after 1857 to independence in 1947.",
+        "ur": "1857 کے بعد کے اصلاحی دور سے 1947 کی آزادی تک۔"
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The Islamic concept of state",
+        "ur": "اسلامی تصورِ ریاست"
+      },
+      "points": {
+        "en": [
+          "Sovereignty belongs to Allah",
+          "Authority is a trust, exercised by the people's chosen representatives",
+          "Justice, consultation, equality and protection for non-Muslims",
+          "It entered the Constitution through the Objectives Resolution",
+          "It is not a theocracy"
+        ],
+        "ur": [
+          "حاکمیت اللہ کی ہے",
+          "اختیار امانت ہے، جسے عوام کے منتخب نمائندے استعمال کرتے ہیں",
+          "انصاف، مشاورت، مساوات اور غیر مسلموں کا تحفظ",
+          "یہ قراردادِ مقاصد کے ذریعے آئین میں آیا",
+          "یہ مذہبی پیشوائی کی حکومت (theocracy) نہیں"
+        ]
+      }
+    },
+    {
+      "kind": "points",
+      "topic": 2,
+      "title": {
+        "en": "The vision of Quaid-e-Azam",
+        "ur": "قائدِ اعظم کا تصور"
+      },
+      "points": {
+        "en": [
+          "A homeland for a nation",
+          "Governed democratically, under the rule of law",
+          "Guided by Islamic values of justice and equality",
+          "Equal citizenship for all, with freedom of religion"
+        ],
+        "ur": [
+          "ایک قوم کے لیے وطن",
+          "جمہوری طریقے سے قانون کی حکمرانی میں حکومت",
+          "انصاف اور مساوات کی اسلامی اقدار رہنما ہوں",
+          "سب کے لیے مساوی شہریت اور مذہبی آزادی"
+        ]
+      }
+    },
+    {
+      "kind": "figure",
+      "topic": 2,
+      "title": {
+        "en": "The Ideology of Pakistan",
+        "ur": "پاکستان کا نظریہ"
+      },
+      "figure": "/img/figures/gpks-402/unit-01/fig-U1-4",
+      "caption": {
+        "en": "The Two-Nation Theory and the Islamic concept of state join into one ideology.",
+        "ur": "دو قومی نظریہ اور اسلامی تصورِ ریاست مل کر ایک نظریہ بناتے ہیں۔"
+      }
+    },
+    {
+      "kind": "summary",
+      "title": {
+        "en": "Unit summary",
+        "ur": "یونٹ کا خلاصہ"
+      },
+      "points": {
+        "en": [
+          "Pakistan Studies brings connected areas of one country into one subject",
+          "Ideology is about ideas; identity is about belonging",
+          "The Two-Nation Theory explains why Pakistan exists",
+          "The Islamic concept of state sets out how it should be run",
+          "The Quaid's vision joins them, with equal citizenship for all"
+        ],
+        "ur": [
+          "پاکستان کا مطالعہ ایک ملک کے جڑے ہوئے شعبوں کو ایک مضمون بناتا ہے",
+          "نظریہ خیالات کے بارے میں ہے؛ شناخت تعلق کے بارے میں",
+          "دو قومی نظریہ بتاتا ہے کہ پاکستان کیوں موجود ہے",
+          "اسلامی تصورِ ریاست بتاتا ہے کہ اسے کیسے چلنا چاہیے",
+          "قائد کا تصور انہیں ملاتا ہے، سب کے لیے مساوی شہریت کے ساتھ"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+$ npm run check:svg-style
+
+> bed-mega-textbook@0.1.0 check:svg-style
+> node scripts/check-svg-style.mjs
+
+✓ svg-style: 2079 figure(s) checked, 303 grandfathered.
+exit_code: 0

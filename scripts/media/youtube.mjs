@@ -17,6 +17,7 @@
 //   node scripts/media/youtube.mjs publish <youtube_id> --teaser <key>
 //   node scripts/media/youtube.mjs publish <youtube_id> --studio <COURSE>#<unit>:<item key>
 //   node scripts/media/youtube.mjs publish <youtube_id> --lecture lecture-c06-1-ur
+//   node scripts/media/youtube.mjs publish <youtube_id> --pack geng-300-1-2:short-01    (pack/publish.mjs release calls it)
 //   node scripts/media/youtube.mjs captions <lecture key> <file.srt> --lang ur     once per video and language
 //   node scripts/media/youtube.mjs comment  <lecture key>                          the drafted comment, once
 //   node scripts/media/youtube.mjs playlist <lecture key>                          only when the video is public
@@ -27,6 +28,7 @@ import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { begin, finish, abandon, resolve as settle, unresolved, get, actionId } from './actions.mjs';
 import { LICENCE_LECTURES, lectureGate, loadPackage } from './lecture/youtube-package.mjs';
+import { loadPublish, packGate } from './pack/publish.mjs';
 
 const API = 'https://www.googleapis.com/youtube/v3';
 export const CHANNEL = 'UC7cQfkGkdNABCiyjmV5ZaFQ';
@@ -47,7 +49,8 @@ export function publicStatus(cur) {
  * The owner's approval to make `videoId` public, from the crew's media.json approvals.
  * Returns { ok: true, key } or { ok: false, why }.
  */
-export function publishGate(approvals, { teaser, studio, lecture, digest }, videoId) {
+export function publishGate(approvals, { teaser, studio, lecture, pack, facts, digest }, videoId) {
+  if (pack) return packGate(approvals, pack, videoId, facts);
   if (lecture) {
     const g = lectureGate(approvals, lecture, { digest, youtube_id: videoId });
     return g.ok ? { ok: true, key: `lecture:${lecture}` } : g;
@@ -66,7 +69,7 @@ export function publishGate(approvals, { teaser, studio, lecture, digest }, vide
     if (!a.keys?.includes(m[3])) return { ok: false, why: `${m[3]} is not among the items the owner approved for ${m[1]} Unit ${m[2]}` };
     return { ok: true, key: `studio:${m[1].toLowerCase()}-${m[2]}:${m[3]}` };
   }
-  return { ok: false, why: 'name the approval: --teaser <key>, --studio <COURSE>#<unit>:<item> or --lecture <key>' };
+  return { ok: false, why: 'name the approval: --teaser <key>, --studio <COURSE>#<unit>:<item>, --lecture <key> or --pack <pack>:<item>' };
 }
 
 /** An uploaded video with this title, published (uploaded) at or after `sinceIso`, among recent uploads. */
@@ -88,6 +91,9 @@ async function api(path, init = {}, base = API) {
 const recentUploads = async () => (await api(`/playlistItems?part=snippet,contentDetails&maxResults=50&playlistId=${UPLOADS_PLAYLIST}`)).items;
 export const videoStatus = async (id) => (await api(`/videos?part=status&id=${encodeURIComponent(id)}`)).items?.[0]?.status ?? null;
 
+/** Title, description and status of one video, or null. */
+export const videoFacts = async (id) => (await api(`/videos?part=snippet,status&id=${encodeURIComponent(id)}`)).items?.[0] ?? null;
+
 async function paced(channel) {
   const { pace, PaceHold } = await import('./pacing.mjs');
   try { await pace(channel); return null; } catch (e) { if (e instanceof PaceHold) return e.message; throw e; }
@@ -96,7 +102,7 @@ async function paced(channel) {
 /** A pacing hold: the command line prints it and exits 4; a caller in code catches it and stops there. */
 export class Hold extends Error {}
 const hold = (msg) => { throw new Hold(msg); };
-const crewApprovals = () => { try { return JSON.parse(readFileSync(join(STATE_DIR(), 'media.json'), 'utf8')).approvals ?? {}; } catch { return {}; } };
+export const crewApprovals = () => { try { return JSON.parse(readFileSync(join(STATE_DIR(), 'media.json'), 'utf8')).approvals ?? {}; } catch { return {}; } };
 
 /**
  * Create a course playlist (owner, 2026-12-12: one per course and language). A playlist is public so
@@ -142,7 +148,9 @@ export async function publish(videoId, ref) {
   const approvals = crewApprovals();
   const pkg = ref.lecture ? loadPackage(ref.lecture) : null;
   if (pkg?.problems.length) throw new Error(`refused: ${pkg.problems.join('; ')}`);
-  const g = publishGate(approvals, { ...ref, digest: pkg?.digest }, videoId);
+  const packOf = ref.pack && !ref.facts ? /^(.+)-(\d+)-(\d+):/.exec(ref.pack) : null;
+  const facts = ref.facts ?? (packOf ? loadPublish(packOf[1], Number(packOf[2]), Number(packOf[3])) : undefined);
+  const g = publishGate(approvals, { ...ref, facts, digest: pkg?.digest }, videoId);
   if (!g.ok) throw new Error(`refused: ${g.why}; the video stays private`);
   const id = actionId('youtube.publish', g.key);
   const prev = get(id);
@@ -159,7 +167,7 @@ export async function publish(videoId, ref) {
   const b = begin('youtube.publish', g.key, { youtube_id: videoId });
   if (b.state !== 'new') return `done ${videoId} (${b.state})`;
   try {
-    await api('/videos?part=status', { method: 'PUT', body: JSON.stringify({ id: videoId, status: publicStatus(pkg ? { ...cur, containsSyntheticMedia: pkg.yt.contains_synthetic_media } : cur) }) });
+    await api('/videos?part=status', { method: 'PUT', body: JSON.stringify({ id: videoId, status: publicStatus(pkg ? { ...cur, containsSyntheticMedia: pkg.yt.contains_synthetic_media } : ref.pack ? { ...cur, containsSyntheticMedia: true } : cur) }) });
   } catch (e) {
     // A 4xx means YouTube refused the change; anything else leaves the outcome unknown for the next run.
     if (/-> 4\d\d /.test(e.message)) abandon(b.id, e.message);
@@ -280,7 +288,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     if (cmd === 'upload-intent') return uploadIntent(x, opt('title'));
     if (cmd === 'upload-done') return uploadDone(x, y);
     if (cmd === 'upload-failed') { abandon(actionId('youtube.upload', x), y ?? 'refused by the uploader'); return `released ${x}; a retry is safe`; }
-    if (cmd === 'publish') return publish(x, { teaser: opt('teaser'), studio: opt('studio'), lecture: opt('lecture') });
+    if (cmd === 'publish') return publish(x, { teaser: opt('teaser'), studio: opt('studio'), lecture: opt('lecture'), pack: opt('pack') });
     if (cmd === 'captions') return captions(x, y, opt('lang'));
     if (cmd === 'comment') return comment(x);
     if (cmd === 'playlist') return lecturePlaylist(x);

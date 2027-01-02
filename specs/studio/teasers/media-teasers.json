@@ -5595,11 +5595,17 @@
    "id": "gcce-400",
    "locale": "ur",
    "kind": "short",
-   "state": "scripted",
+   "state": "script-approved",
    "gates": {
     "qg0": {
      "verdict": "pass",
      "by": "teaser.mjs"
+    },
+    "script": {
+     "verdict": "approve",
+     "by": "owner",
+     "date": "2027-01-01",
+     "note": "crew approve-script via web"
     }
    },
    "clips": [],
@@ -5641,6 +5647,10 @@
      "state": "scripted",
      "at": "2026-12-31T14:18:34.386Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T12:17:44.954Z"
     }
    ],
    "script_sha256": "ec7bd01a20d96caa3a00526e1a8ffdc9311bf545ae415d188ccded8fae996dc5"
@@ -6219,6 +6229,305 @@
       "by": "claude",
       "notes": "Superseded by the owner rejection \"Replace narrator with a male character\": this take was requested with the recipe voice-over prompt (an unseen woman narrator) and measured at about 235 to 258 Hz median pitch (job r2). Picture and transcript had passed. Needs a retake with the male lecturer."
      }
+    },
+    {
+     "shot": 8,
+     "take": 1,
+     "at": "2027-01-01T19:37:32.320Z",
+     "artifact_id": "e1d748ac-a9f6-40b5-b6ad-790f1ce9a674",
+     "media_id": "e1d748ac-a9f6-40b5-b6ad-790f1ce9a674",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-8-t1.mp4",
+     "sha256": "085f7eb3ad1a7e82e95e2887101239c121ed6da3d12bd9a4865701d680e5ed8d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یاد رکھیں لا کے بعد موڈ دیکھیں جیسے کہ سکون ہو تو منع ذمہ ہو تو نفی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-8-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Drawn camera viewfinder overlay (REC dot and lettering, corner brackets, battery icons) on every sampled frame, and writing on the board behind the lecturer. Speech matches (damma heard as zamma-equivalent) and the voice is male (median about 167 Hz)."
+     }
+    },
+    {
+     "shot": 9,
+     "take": 1,
+     "at": "2027-01-01T19:43:31.195Z",
+     "artifact_id": "d0054fdb-641d-4412-a927-824ae1068862",
+     "media_id": "d0054fdb-641d-4412-a927-824ae1068862",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-9-t1.mp4",
+     "sha256": "645995cccfb480118185c2f864675a4ea66792c43c64a90a152347db790cdd4e",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تو لا کے بعد مرفو فیل نفی جیسے کہ لا یعلمو روز ایک تیچر ٹپ سبسکرائب کریں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-9-t1.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Blank board, no text, flag or camera interface; lecturer matches; speech matches the line; voice is male (median about 190 Hz). Owner to check at spot-check: some students behind are bare-headed, dupatta not covering the hair."
+     }
+    },
+    {
+     "shot": 8,
+     "take": 2,
+     "at": "2027-01-01T19:50:26.917Z",
+     "artifact_id": "7959eb23-efd5-4e4d-920e-d7854d85c366",
+     "media_id": "7959eb23-efd5-4e4d-920e-d7854d85c366",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-8-t2.mp4",
+     "sha256": "f98be0a74c5a2259c2785c55e929255e4b8372210380056adbe5e48caff4531a",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "یاد رکھیں لا کے بعد موڈ دیکھیں جیسے کہ سکون ہو تو منع ذمہ ہو تو نفی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-8-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Clean: no overlay, text, map or flag; correct lecturer and dress; speech matches (zamma heard as an equivalent spelling); male voice, median about 174 Hz."
+     }
+    },
+    {
+     "shot": 2,
+     "take": 2,
+     "at": "2027-01-01T19:59:05.006Z",
+     "artifact_id": "4fb3acef-c930-4df0-987b-fdb02b35d464",
+     "media_id": "4fb3acef-c930-4df0-987b-fdb02b35d464",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-2-t2.mp4",
+     "sha256": "16b5e83a0448be38dc2e2bb4931fe402e085a7bf29ff9b7f9f76963dbf99e0ef",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پہلا سٹپ فیل کے شروع کا حرف شخص بتاتا ہے جیسے کہ یعلم وہ جانتا ہے",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-2-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "Clean: no overlay or readable text; correct lecturer and dress; speech matches; male voice, median about 167 Hz."
+     }
+    },
+    {
+     "shot": 3,
+     "take": 2,
+     "at": "2027-01-01T20:05:11.912Z",
+     "artifact_id": "97d4b1a9-ec98-4b4c-b8ef-892be727597d",
+     "media_id": "97d4b1a9-ec98-4b4c-b8ef-892be727597d",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-3-t2.mp4",
+     "sha256": "7a3ba6411cddd1020dddf44ac5f975c13ebc726595ecad2a3a6444bfd6356625",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 0.938,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "دوسرا سٹیپ تین موڈز ہیں آخری حرکت دیکھیں جیسے کہ یعلوموں میں ذمہ ہے تو مرفوح",
+      "missing": [
+       "یعلم"
+      ],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-3-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "Male voice (median about 188 Hz); speech matches, yalamu run together with mein. Owner to check at spot-check: out-of-focus, unreadable script-like marks on the wall board behind the lecturer."
+     }
+    },
+    {
+     "shot": 6,
+     "take": 3,
+     "at": "2027-01-01T22:25:05.375Z",
+     "artifact_id": "d6ef2362-d652-45bd-a875-a107d38d7fcd",
+     "media_id": "d6ef2362-d652-45bd-a875-a107d38d7fcd",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-6-t3.mp4",
+     "sha256": "e014d857b54952760e5783e0e9f920fd533341be326e111827402114f080c997",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "پانچمہ سٹیپ مخاطب بدلے تو منع بدلتی ہے جیسے کہ لا تفعول لا تفعولو",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-6-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "3-frame strip clean: presenter in waistcoat, no camera UI, no readable text, no map or flag. Transcript matches the line (QG2 1.0). Voice is a man, consistent with the on-screen presenter."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 2,
+     "at": "2027-01-02T01:05:00.007Z",
+     "artifact_id": "f5e6ef9d-cd7d-4d39-bd12-1f30b5289538",
+     "media_id": "f5e6ef9d-cd7d-4d39-bd12-1f30b5289538",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-5-t2.mp4",
+     "sha256": "1c348c1bdbb526b77fc567d083215bebb6c84247aa25632da053c032fcd430e4",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا سٹیپ مرفو ہو تو نفی جیسے کہ لا یعلم وہ نہیں جانتا یہ خبر ہے حکم نہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Woman narrator: median voice pitch about 267 Hz (quartiles 235 to 308), against about 148 to 235 for the male takes of shots 1, 2, 6, 8, 9. Picture (male lecturer, plain green card, blank board, no text) and transcript (1.0) pass. The visual asks for a man voice but recipe teaser@5 prompt.voice_over asks for a woman narrator and wins. One retake left; do not use it, or shots 4 and 7, until that wording changes. Pitch measured, not heard."
+     }
+    },
+    {
+     "shot": 4,
+     "take": 2,
+     "at": "2027-01-02T03:06:57.260Z",
+     "artifact_id": "fb1cef18-2d6f-4e55-9068-a6cc8759eed6",
+     "media_id": "fb1cef18-2d6f-4e55-9068-a6cc8759eed6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-4-t2.mp4",
+     "sha256": "ae9f4677ed3984f1575d2a508e32f078ceb7c773972f092009b1ee0ed268cd3c",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "تیسرا سٹیپ لا کے بعد مجزوم فعل ہو تو منع جیسے کہ لا تعلم مرفوض ہو تو",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-4-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Readable STOP lettering on the red card in all three frames (a drawn octagonal stop sign); otherwise correct male lecturer, dress, classroom, male voice about 188 Hz, speech matches the line. Second take with the same card wording in a row came back lettered."
+     }
+    },
+    {
+     "shot": 5,
+     "take": 3,
+     "at": "2027-01-02T03:13:23.226Z",
+     "artifact_id": "d5970579-2e26-41df-845b-e4d6379479f4",
+     "media_id": "d5970579-2e26-41df-845b-e4d6379479f4",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-5-t3.mp4",
+     "sha256": "3adc02e9bbc985968727341a5e61952349a21108acc2374094ea536a59b2a28f",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "چوتھا سٹیپ مرفو ہو تو نفی جیسے کہ لا یعلوم وہ نہیں جانتا یہ خبر ہے حکم نہیں",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-5-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass",
+      "by": "claude",
+      "notes": "3-frame strip clean: male lecturer in dark green kurta and cream waistcoat holds a plain green card, blank green blackboard, no text, overlay, map or flag; speech matches the line (QG2 1.0); male voice about 208 Hz median (q1 188)."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 2,
+     "at": "2027-01-02T03:19:40.703Z",
+     "artifact_id": "d2cdd04a-1ed7-40be-90b7-fa18b2e23e87",
+     "media_id": "d2cdd04a-1ed7-40be-90b7-fa18b2e23e87",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-7-t2.mp4",
+     "sha256": "65af5dc4b1308d4e14a85beda939cec2bc9d58a03e2cbd747814d132df8a844d",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی ہر لا کو منع سمجھنا جیسے کہ لا یعلوم کو مت جانو کہنا خبر حکم بن گئی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t2.strip.jpg"
+     },
+     "qa": {
+      "verdict": "fail",
+      "by": "claude",
+      "notes": "Woman narrator (median pitch about 244 Hz, q3 296), drawn camera interface (viewfinder corner brackets and small UI marks in frames 2 and 3), and the lecturer in frames 2 and 3 is an older clean-shaven man instead of the scripted young lecturer. Speech matches the line."
+     }
+    },
+    {
+     "shot": 7,
+     "take": 3,
+     "at": "2027-01-02T03:27:56.773Z",
+     "artifact_id": "2c63c6c9-d7b7-41ff-a964-3d167d84dea6",
+     "media_id": "2c63c6c9-d7b7-41ff-a964-3d167d84dea6",
+     "model": "veo_lite",
+     "credits": 10,
+     "file": "~/studio-media/teasers/guhq-400/ur/shot-7-t3.mp4",
+     "sha256": "d13aa593575f22e92fb00d23f9e55d724128a019e99bdebe8b60413f71d915fa",
+     "source": "generated",
+     "producer": "gflow.video",
+     "precheck": {
+      "qg1": "pass",
+      "qg2_score": 1,
+      "qg2_suggested": "pass",
+      "qg2_engine": "cfai",
+      "heard": "غلطی ہر لا کو منع سمجھنا جیسے کہ لا یعلوم کو مت جانو کہنا خبر حکم بن گئی",
+      "missing": [],
+      "strip": "~/studio-media/teasers/guhq-400/ur/qg2/shot-7-t3.strip.jpg"
+     },
+     "qa": {
+      "verdict": "pass-with-notes",
+      "by": "claude",
+      "notes": "3-frame strip clean: whip-pan from a student raising a plain red card (blurred) to the male lecturer in dark green kurta and cream waistcoat holding a plain green card, blank green board, no text, overlay, map or flag; male voice about 173 Hz median; speech matches the line (QG2 1.0). Note: in the last two frames the lecturer appears to speak on camera though the script said mouth closed, voice-over; owner to check at spot-check."
+     }
     }
    ],
    "history": [
@@ -6284,9 +6593,29 @@
      "state": "scripted",
      "at": "2027-01-01T03:36:21.019Z",
      "note": "script revised and rehashed"
+    },
+    {
+     "state": "script-approved",
+     "at": "2027-01-01T17:32:43.953Z"
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-02T10:08:56.727Z",
+     "note": "owner script approval withdrawn: shot 4 wording revised: \"like a stop sign\" drew a readable STOP sign on the red card in takes 1 and 2 (both failed QG2), so the shot now asks for a plain blank red rectangular card with no writing, letters, numbers or symbols; the revision needs a new owner approval before the last retake (take 3)",
+     "withdrawn_gate": {
+      "verdict": "approve",
+      "by": "owner",
+      "date": "2027-01-01",
+      "note": "crew approve-script via web"
+     }
+    },
+    {
+     "state": "scripted",
+     "at": "2027-01-02T10:08:56.838Z",
+     "note": "script revised and rehashed"
     }
    ],
-   "script_sha256": "e6009a3816d64b782b3f02d433ecb7d5b1ae9a994f35ddaab73b030c8af58634"
+   "script_sha256": "68a84202592735ced8c62827ccc554182825f8425748edd1cbad3fa5c2553839"
   },
   {
    "key": "licence-ur",
@@ -6665,7 +6994,7 @@
    "id": "licence-b",
    "locale": "ur",
    "kind": "short",
-   "state": "assembled",
+   "state": "qa-pass",
    "gates": {
     "qg0": {
      "verdict": "pass",
@@ -6682,6 +7011,12 @@
      "by": "claude",
      "date": "2026-12-29",
      "notes": "Passing take per shot: 1 t3 (crop of t1), 2 to 8 t1. Contact sheets and transcripts reviewed."
+    },
+    "qa1": {
+     "verdict": "pass",
+     "by": "claude",
+     "date": "2027-01-01",
+     "notes": "QG1 encoded pass (media-qa): 45.6 s, inside the teaser@6 40-60 s band; 1080x1920 h264 30 fps; -15.7 LUFS integrated, -3.1 dBTP; 0 silences, 0 black runs. Eleven frames checked across the cut: Roman Urdu kinetic captions fully visible in the lower third, hook flash readable; end card shows textbook.com.pk and /ur/licence/pedagogy/b-child-dev-and-ed-psych/ with the headline wrapped over two lines, the question and the subscribe button. Thumbnail hook, badge and ribbon read at phone size (thumbnail.mjs preview)."
     }
    },
    "clips": [
@@ -7007,6 +7342,10 @@
     {
      "state": "assembled",
      "at": "2026-12-29T01:47:13.188Z"
+    },
+    {
+     "state": "qa-pass",
+     "at": "2027-01-01T18:43:04.289Z"
     }
    ],
    "script_sha256": "123c7d4448199842e72ed15cb0f099eeecdd728d9a1265c6d7a06133cdd13f94",

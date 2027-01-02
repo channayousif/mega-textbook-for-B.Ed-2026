@@ -1,0 +1,11 @@
+$ scripts/heavy.sh node scripts/measure-figure-text.mjs --ci-fonts static/img/figures/guhq-400/unit-03/*.ur.svg
+heavy: slot acquired; waiting for 30 seconds of memory/PSI headroom
+✓ static/img/figures/guhq-400/unit-03/fig-U3-1.ur.svg (780x360, widest text ends at 760.1, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-2.ur.svg (780x420, widest text ends at 760.6, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-3.ur.svg (780x430, widest text ends at 760.7, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-4.ur.svg (780x380, widest text ends at 760, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-5.ur.svg (780x420, widest text ends at 760, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-6.ur.svg (780x500, widest text ends at 760, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-7.ur.svg (780x460, widest text ends at 760, wordmark at 12)
+✓ static/img/figures/guhq-400/unit-03/fig-U3-8.ur.svg (780x420, widest text ends at 760, wordmark at 12)
+exit_code: 0

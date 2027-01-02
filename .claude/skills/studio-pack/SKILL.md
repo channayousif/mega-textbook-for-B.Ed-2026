@@ -84,16 +84,15 @@ revise to the note. Never record an approval no brief names.
    - Subtitles: English SRT from `captions.mjs`; Urdu and 2-4 more with
      `specs/studio/prompts/pack/translate.md`, marked `draft` until a fluent reader checks them.
    - Set `"uses_elevenlabs": true` in metadata when ElevenLabs audio is used (adds the credit line).
-10. **QA (owner).** The checklist on the console; `qa.json` `{ "verdict": "pass", ... }`.
-11. **Publish.**
-    - `metadata.mjs youtube metadata.json --kind longform|short` gives the youtube-uploader payloads.
-      Upload **private**, set the thumbnail. `youtube.mjs upload-done` puts the lesson and each Short
-      in the course playlist for its language (owner, 2026-12-12).
-    - **Owner gate:** spot-check, then public.
-    - Shorts go out over 1-2 weeks, each with the lesson as its Related Video.
-    - Write `links.json`, then
-      `embed.mjs <course> <unit> <topic> --links links.json --place --review-by "<role>"` and
-      `node scripts/build-studio-index.mjs`.
+10. **QA (owner).** The owner watches the lesson and the Shorts on the Decisions page (`preview.mjs next` puts private copies there)
+    and approves or sends back. Only `preview.mjs pass` writes `qa.json`, for exactly the files the owner watched.
+11. **Publish** (`publish.mjs`, one record: `uploads.json`).
+    - `next` prints the item, its key, the file and the exact fields; upload it **private**, then `uploaded` checks it on
+      YouTube and records it. Lesson first, so each Short's description can link to it. The lesson gets the printed thumbnail.
+    - **Owner gate** on the Decisions page: every private video with its title and description. A change needs a new yes.
+    - `release` makes the next due video public through `youtube.mjs --pack`: the lesson, then one Short a day. It writes
+      `links.json`; then `embed.mjs ... --place` and `node scripts/build-studio-index.mjs` put it on the topic page.
+    - By hand in YouTube Studio, when wanted: the lesson as Related Video on each Short, subtitles, the pinned comment.
 12. **Learn (owner).** 7- and 28-day analytics into `performance.csv`; winners get Urdu versions.
 
 ## Producers (D-2026-0105, D-2026-0106)
