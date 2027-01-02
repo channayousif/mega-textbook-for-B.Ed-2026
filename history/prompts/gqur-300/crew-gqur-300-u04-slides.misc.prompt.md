@@ -2,14 +2,14 @@
 id: crew-gqur-300-u04-slides
 title: crew slides GQUR-300 unit 4
 stage: misc
-date: 2027-01-03
+date: 2027-01-02
 surface: agent
-model: claude
+model: claude_crew
 feature: gqur-300
 branch: crew/gqur-300-u04-slides
 user: crew
 command: crew slides
-labels: ["crew", "claude", "slides"]
+labels: ["crew", "claude_crew", "slides"]
 links:
   spec: specs/content/gqur-300/content-spec.md
   ticket: null
@@ -62,23 +62,25 @@ Earlier attempts may have left work on this branch. Check `git log origin/main..
 
 ## Response snapshot
 
-Added the GQUR-300 Unit 4 bilingual slide deck (15-slide outline, English and Urdu .pptx files) with its PHR; all 14 content gates pass locally.
+Added the GQUR-300 Unit 4 bilingual slide outline (15 slides with five figure slides), rendered the figure PNGs, built English and Urdu PowerPoint decks, and committed them with the PHR.
 
 ## Outcome
 
 - Impact: slides for GQUR-300 Unit 4 by claude_crew (attempt 1).
-- Tests: npm run check:content passed in the job worktree (14/14 gates) before commit.
+- Tests: npm run check:content passed in the job worktree before the PR was opened.
 - Files: 4 file(s), listed above.
 - Next prompts: the crew planner derives the unit's next stage from main after merge.
 - Reflection: none recorded by the dispatcher.
 
 ## Handoff (for CEO and agents)
 
-- Shipped / changed: Added the GQUR-300 Unit 4 bilingual slide deck (15-slide outline, five placed schematics rendered to PNG and both language .pptx files) with its PHR; all 14 content gates pass locally.
-- Checked (local / CI / live, or "not checked"): local `npm run check:content` PASS, `node scripts/build-studio-index.mjs` no skipped slides for this unit, both .pptx files built and inspected with python-pptx (16 slides, 5 pictures each); CI and live: not checked.
-- Decisions the team must respect: this deck is outside every review manifest and certifies nothing; G3/G5 status is unchanged. Urdu points follow the draft Urdu mirror and may need a refresh after G5.
-- Pending / next owner: crew lead (commit on branch, no push or PR per the brief).
-- Paperclip issues affected: none.
+- Shipped / changed: Added the GQUR-300 Unit 4 bilingual slide outline (15 slides with five figure slides), rendered the figure PNGs, built English and Urdu PowerPoint decks, and committed them with the PHR.
+- Decisions the team must respect: G3/G5 stay advisory until a qualified sign-off; this PR does not certify anything.
+- Pending / next owner: crew lead (auto-merge when CI is green, unless the PR touches a protected path).
+- Notes for the next job on this unit:
+  - `build-studio-index.mjs` rewrites unrelated `static/studio/flashcards/*.json` files on this host; restore them before committing.
+  - Urdu points follow the draft Urdu mirror; refresh the deck if a G5 revision changes it. The included schematics are fig-U4-1 to fig-U4-5; fig-U4-6 was not used as a figure slide.
+- Paperclip issues affected: none (Paperclip paused; work tracked by the crew board).
 
 ## Evaluation notes (flywheel)
 
